@@ -452,6 +452,21 @@ G.gfix=function(){const p=gpt();if(!p){G.find();return}const items=gmix('fix',4)
   choose(html,['This sentence is wrong. Which one is right?'],ans,b=>good(b,[strip(f[1])]))})};
 const _dl=dayList;dayList=function(i,j){const l=_dl(i,j),g=GP();if(g&&g[i]&&GD[j]&&!l.includes(GD[j]))l.push(GD[j]);return l};
 })();
+// Viết câu: nghe câu rồi ghép từ thành câu (Năm 3 trở lên)
+ACT.wsent={n:'✍️ Nghe và viết câu',vi:'Con nghe câu, rồi chạm các từ để viết lại câu.',why:0,y:3};
+G.wsent=function(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[]).filter(r=>r[1].includes(' ')&&r[1].split(' ').length<=9).map(r=>({r,i})));
+ if(pool.length<2){G.spell();return}
+ const cand=shuf(pool.filter(x=>x.i===ui)).concat(shuf(pool).slice(0,3));let k=0;const allw=[...new Set(pool.flatMap(x=>x.r[1].split(' ')))];
+ round(Math.min(4,cand.length),()=>{const t=cand[k++%cand.length].r,ws=t[1].split(' '),ex=shuf(allw.filter(w=>!ws.includes(w))).slice(0,2);
+  const tiles=shuf(ws.map((w,i)=>({w,i})).concat(ex.map(w=>({w,i:-1}))));const used=new Set();let pos=0;cur.miss=0;
+  const draw=()=>{$('stage').innerHTML='<div class="scene" style="min-height:90px">'+picHTML(t[0])+'</div><div class="gline">'+esc(ws.slice(0,pos).join(' '))+(pos<ws.length?' <span class="gq">…</span>':'')+'</div>'+
+   '<div class="grid">'+tiles.map((x,j)=>'<button class="pic gt" data-j="'+j+'"'+(used.has(j)?' disabled style="opacity:.25"':'')+'><span class="gw">'+esc(x.w)+'</span></button>').join('')+'</div>';
+   const bs=[...$('stage').querySelectorAll('.gt')];
+   bs.forEach(b=>b.onclick=()=>{if(!cur||cur.lock)return;const j=+b.dataset.j;if(used.has(j))return;
+    if(tiles[j].w===ws[pos]){used.add(j);pos++;cur.miss=0;draw();if(pos>=ws.length)good(null,[t[1]]);else say([tiles[j].w])}
+    else{const h=bs.find(x=>!used.has(+x.dataset.j)&&tiles[+x.dataset.j].w===ws[pos]);bad(b,h,null)}})};
+  const q=['Listen and write.',t[1]];setQ(q);draw();say(q)})};
+{const _d2=dayList;dayList=function(i,j){const l=_d2(i,j);if(S.year>=3&&[1,5,9,13,17].includes(j)&&!l.includes('wsent'))l.push('wsent');return l}}
 // ==== NGỮ PHÁP (hết) ====
 home();
 }
