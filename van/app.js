@@ -112,7 +112,7 @@ function misspell(w){const ss=w.split(' ');const out=[];for(let n=0;n<14;n++){co
 T.chinhta=(i,done)=>{const ws=readable(i);if(ws.length<2)return T.nhan(i,done);const cur=ws.filter(t=>t.b===i);const src=shuf(cur.length>=2?cur:ws).slice(0,5);
  const it=src.map(t=>({q:['Con nghe rồi chọn cách viết đúng',t.w,t.w],show:'✏️ Chữ nào viết đúng?',ch:choices(t.w,misspell(t.w),v=>({h:'<span style="font-size:clamp(30px,7vw,48px)">'+esc(v)+'</span>',after:[]}),3)}));quiz('Chính tả',it,done)};
 // 8. Tập viết: tô chữ bằng ngón tay
-T.viet=(i,done)=>{const l=L[i];let tgt=(l.am.length?l.am:amsUpTo(i).slice(-3)).slice(0,3);if(l.van.length)tgt=l.van.slice(0,3);if(l.doc){const di=L.slice(0,i+1).filter(x=>x.doc).length-1;tgt=[HOA[di%HOA.length]];const w=l.tu.find(t=>t.w[0].toUpperCase()===tgt[0]);if(w)tgt.push(UP(w.w.split(' ')[0]))}let k=0,stars=0;const F=frame('Tập viết',tgt.length);
+T.viet=(i,done)=>{const l=L[i];let tgt=(l.am.length?l.am:amsUpTo(i).slice(-3)).slice(0,3);if(l.van.length)tgt=l.van.slice(0,3);if(l.doc){const di=L.slice(0,i+1).filter(x=>x.doc).length-1;tgt=[HOA[di%HOA.length]];const w=l.tu.find(t=>t.w[0].toUpperCase()===tgt[0]);if(w)tgt.push(UP(w.w.split(' ')[0]))}if(!tgt.length)tgt=[HOA[i%HOA.length]];let k=0,stars=0;const F=frame('Tập viết',tgt.length);
  function one(){if(k>=tgt.length){finish('Tập viết',stars,tgt.length,done);return}F.bar.style.width=(k/tgt.length*100)+'%';const a=tgt[k];F.body.innerHTML='';
   const cv=el('canvas');cv.width=cv.height=520;F.body.append(el('div','q','Con dùng ngón tay tô theo chữ '+esc(a)),cv);const ctx=cv.getContext('2d');
   const fs=a.length>2?190:a.length>1?250:380;function guide(){ctx.clearRect(0,0,520,520);ctx.fillStyle='#e8eef7';ctx.font='700 '+fs+'px system-ui,-apple-system,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(a,260,280);ctx.strokeStyle='#f0c4c4';ctx.lineWidth=2;[160,280,400].forEach(y=>{ctx.beginPath();ctx.moveTo(10,y);ctx.lineTo(510,y);ctx.stroke()})}
@@ -181,7 +181,8 @@ const PL=[['nhan','amvan','tuvung','viet'],['ghep','doctu','chinhta','viet'],['d
 const PO=[['truyen','on','tho'],['kechuyen','on','chinhta'],['tho','on','docau','viet'],['on','on','doctu','ghep']];
 const NB=4;
 const PD=[['truyen','tuvung','viet'],['docau','chinhta','kechuyen'],['truyen','doctu','tho'],['on','chinhta','docau','viet']];
-function plan(i,b){if(YR>1)return PD2[b%NB];return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
+const PO2=[['on','phanloai','dau','kechuyen'],['on','xepcau','chinhta','tho'],['on','dau','tuvung','docau'],['on','on','phanloai','xepcau']];
+function plan(i,b){if(YR>1)return (L[i].on?PO2:PD2)[b%NB];return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
 function nextLesson(){for(let i=0;i<L.length;i++)if((S.d[i]||0)<NB)return i;return L.length-1}
 function runList(i,list,cb){let k=0;const step=()=>{if(k>=list.length){cb();return}const kind=list[k++];try{T[kind](i,()=>step())}catch(e){console.error(e);step()}};step()}
 function today(){const i=nextLesson(),b=(S.d[i]||0)%NB;runList(i,plan(i,b),()=>{S.d[i]=(S.d[i]||0)+1;store();doneDay(i)})}
