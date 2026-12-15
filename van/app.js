@@ -42,7 +42,8 @@ function spell(syl){const p=split(syl),out=[];if(p.i)out.push(amName(p.i));if(p.
 /* ===== Dữ liệu ===== */
 const Y=window.VAN[1];
 const L=Y.bai.map((s,ix)=>{const f=s.split('|');const am=(f[1]||'').trim().split(/\s+/).filter(Boolean);
- return{ix,t:f[0],on:f[1]==='ôn',am:f[1]==='ôn'?[]:am.map(a=>a.replace(/^v:/,'')),van:am.filter(a=>a.startsWith('v:')).map(a=>a.slice(2)),cons:am.filter(a=>!a.startsWith('v:')&&!VW.includes(a)),vow:am.filter(a=>a.length===1&&VW.includes(a)),dau:(f[2]||'').split(' ').filter(Boolean).map(k=>DAU[k]),
+ const dc=f[1]==='đọc';if(dc)am.length=0;
+ return{ix,t:f[0],on:f[1]==='ôn',doc:dc,am:f[1]==='ôn'?[]:am.map(a=>a.replace(/^v:/,'')),van:am.filter(a=>a.startsWith('v:')).map(a=>a.slice(2)),cons:am.filter(a=>!a.startsWith('v:')&&!VW.includes(a)),vow:am.filter(a=>a.length===1&&VW.includes(a)),dau:(f[2]||'').split(' ').filter(Boolean).map(k=>DAU[k]),
   tu:(f[3]||'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(/^(\S*\p{Extended_Pictographic}\S*)\s+(.+)$/u);return m?{e:m[1],w:m[2]}:{e:'',w:x}}),
   cau:(f[4]||'').split(';').map(x=>x.trim()).filter(Boolean),truyen:f[5]!=null&&f[5]!==''?+f[5]:-1,tho:f[6]!=null&&f[6]!==''?+f[6]:-1}});
 /* điều đã học tới bài i */
@@ -55,6 +56,7 @@ function wordsUpTo(i,needPic){const a=[];for(let j=0;j<=i;j++)L[j].tu.forEach(t=
 function readable(i){return wordsUpTo(i).filter(t=>canRead(t.w,i))}
 function sentsUpTo(i){const a=[];for(let j=0;j<=i;j++)L[j].cau.forEach(c=>{if(canRead(c,i))a.push({c,b:j})});return a}
 function amsUpTo(i){const a=[];for(let j=0;j<=i;j++)L[j].am.forEach(x=>a.push(x));return uniq(a)}
+const HOA='A Ă Â B C D Đ E Ê G H I K L M N O Ô Ơ P Q R S T U Ư V X Y'.split(' ');
 const UP=s=>s.charAt(0).toUpperCase()+s.slice(1);
 /* ===== Khung một trò ===== */
 let G=null;
@@ -109,7 +111,7 @@ function misspell(w){const ss=w.split(' ');const out=[];for(let n=0;n<14;n++){co
 T.chinhta=(i,done)=>{const ws=readable(i);if(ws.length<2)return T.nhan(i,done);const cur=ws.filter(t=>t.b===i);const src=shuf(cur.length>=2?cur:ws).slice(0,5);
  const it=src.map(t=>({q:['Con nghe rồi chọn cách viết đúng',t.w,t.w],show:'✏️ Chữ nào viết đúng?',ch:choices(t.w,misspell(t.w),v=>({h:'<span style="font-size:clamp(30px,7vw,48px)">'+esc(v)+'</span>',after:[]}),3)}));quiz('Chính tả',it,done)};
 // 8. Tập viết: tô chữ bằng ngón tay
-T.viet=(i,done)=>{const l=L[i];let tgt=(l.am.length?l.am:amsUpTo(i).slice(-3)).slice(0,3);if(l.van.length)tgt=l.van.slice(0,3);let k=0,stars=0;const F=frame('Tập viết',tgt.length);
+T.viet=(i,done)=>{const l=L[i];let tgt=(l.am.length?l.am:amsUpTo(i).slice(-3)).slice(0,3);if(l.van.length)tgt=l.van.slice(0,3);if(l.doc){const di=L.slice(0,i+1).filter(x=>x.doc).length-1;tgt=[HOA[di%HOA.length]];const w=l.tu.find(t=>t.w[0].toUpperCase()===tgt[0]);if(w)tgt.push(UP(w.w.split(' ')[0]))}let k=0,stars=0;const F=frame('Tập viết',tgt.length);
  function one(){if(k>=tgt.length){finish('Tập viết',stars,tgt.length,done);return}F.bar.style.width=(k/tgt.length*100)+'%';const a=tgt[k];F.body.innerHTML='';
   const cv=el('canvas');cv.width=cv.height=520;F.body.append(el('div','q','Con dùng ngón tay tô theo chữ '+esc(a)),cv);const ctx=cv.getContext('2d');
   const fs=a.length>2?190:a.length>1?250:380;function guide(){ctx.clearRect(0,0,520,520);ctx.fillStyle='#e8eef7';ctx.font='700 '+fs+'px system-ui,-apple-system,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(a,260,280);ctx.strokeStyle='#f0c4c4';ctx.lineWidth=2;[160,280,400].forEach(y=>{ctx.beginPath();ctx.moveTo(10,y);ctx.lineTo(510,y);ctx.stroke()})}
@@ -157,7 +159,8 @@ const KINDS=[['nhan','🔤','Nhận biết chữ'],['amvan','🎵','Âm và vầ
 const PL=[['nhan','amvan','tuvung','viet'],['ghep','doctu','chinhta','viet'],['docau','ghep','tuvung','tho'],['chinhta','doctu','truyen','on']];
 const PO=[['truyen','on','tho'],['kechuyen','on','chinhta'],['tho','on','docau','viet'],['on','on','doctu','ghep']];
 const NB=4;
-function plan(i,b){return (L[i].on?PO:PL)[b%NB]}
+const PD=[['truyen','tuvung','viet'],['docau','chinhta','kechuyen'],['truyen','doctu','tho'],['on','chinhta','docau','viet']];
+function plan(i,b){return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
 function nextLesson(){for(let i=0;i<L.length;i++)if((S.d[i]||0)<NB)return i;return L.length-1}
 function runList(i,list,cb){let k=0;const step=()=>{if(k>=list.length){cb();return}const kind=list[k++];try{T[kind](i,()=>step())}catch(e){console.error(e);step()}};step()}
 function today(){const i=nextLesson(),b=(S.d[i]||0)%NB;runList(i,plan(i,b),()=>{S.d[i]=(S.d[i]||0)+1;store();doneDay(i)})}
@@ -167,7 +170,7 @@ function home(){hush();$m.innerHTML='';const i=nextLesson();
  const top=el('div','card');top.innerHTML='<div class="q">⭐ '+S.st+' sao · Bài '+(i+1)+': '+esc(L[i].t)+' (buổi '+((S.d[i]||0)%NB+1)+'/'+NB+')</div>';const go=el('button','go','▶ Bài hôm nay');go.onclick=today;addRow(top,go);$m.append(top);
  if(!hasVoice){$m.append(el('div','note','🔈 Máy chưa thấy giọng đọc tiếng Việt. Bố mẹ vào Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt, tải một giọng (ví dụ Linh), rồi mở lại trang. Chưa có giọng thì trang vẫn chạy nhưng có thể đọc sai.'))}
  $m.append(el('h2','','Chơi theo mảng'));const g=el('div','grid');KINDS.forEach(([k,e,n])=>{const b=el('button','les','<span class="e" style="font-size:48px">'+e+'</span>'+n);b.onclick=()=>T[k](nextLesson(),()=>home());g.append(b)});$m.append(g);
- $m.append(el('h2','','Các bài Năm 1'));const g2=el('div','grid');L.forEach((l,j)=>{const d=S.d[j]||0;const b=el('button','les'+(j>i?' lock':''),'<b>'+(j+1)+'</b><span>'+esc(l.t)+'</span><small>'+'⭐'.repeat(Math.min(d,NB))+(d?'':' chưa học')+'</small>');b.onclick=()=>{const bb=(S.d[j]||0)%NB;runList(j,plan(j,bb),()=>{S.d[j]=(S.d[j]||0)+1;store();doneDay(j)})};g2.append(b)});$m.append(g2);
+ $m.append(el('h2','','Các bài Năm 1 (bài 1–83: Tập 1 học chữ, vần; từ bài 84: Tập 2 đọc theo chủ đề)'));const g2=el('div','grid');L.forEach((l,j)=>{const d=S.d[j]||0;const b=el('button','les'+(j>i?' lock':''),'<b>'+(j+1)+'</b><span>'+esc(l.t)+'</span><small>'+'⭐'.repeat(Math.min(d,NB))+(d?'':' chưa học')+'</small>');b.onclick=()=>{const bb=(S.d[j]||0)%NB;runList(j,plan(j,bb),()=>{S.d[j]=(S.d[j]||0)+1;store();doneDay(j)})};g2.append(b)});$m.append(g2);
  $m.append(el('h2','','Năm 2 – Năm 5'));$m.append(el('div','note','Sắp có. Làm xong Năm 1 cho dày rồi mới làm các năm sau.'));
  const p=el('div','card par');p.innerHTML='<b>Dành cho bố mẹ</b><br>Mỗi ngày bấm <b>Bài hôm nay</b> (10–15 phút, 3–4 trò). Mỗi bài có '+NB+' buổi. Thứ tự bài theo sách Tiếng Việt 1 (bám chương trình GDPT 2018). Trang chỉ dùng giọng đọc có sẵn của máy, không gửi gì ra ngoài. Tiến độ lưu trên máy này.<br>';
  const sl=el('button','','🐢 Đọc chậm hơn'),fa=el('button','','🐇 Đọc nhanh hơn'),rs=el('button','','Xoá tiến độ');sl.onclick=()=>{S.rate=Math.max(.55,(S.rate||.85)-.1);store();say('Máy đọc thế này nhé')};fa.onclick=()=>{S.rate=Math.min(1.2,(S.rate||.85)+.1);store();say('Máy đọc thế này nhé')};rs.onclick=()=>{if(confirm('Xoá hết sao và tiến độ?')){S={d:{},st:0,y:1};store();home()}};addRow(p,sl,fa,rs);$m.append(p);
