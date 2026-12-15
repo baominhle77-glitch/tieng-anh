@@ -468,6 +468,7 @@ G.wsent=function(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[])
     else{const h=bs.find(x=>!used.has(+x.dataset.j)&&tiles[+x.dataset.j].w===ws[pos]);bad(b,h,null)}})};
   const q=['Listen and write.',t[1]];setQ(q);draw();say(q)})};
 {const _d2=dayList;dayList=function(i,j){const l=_d2(i,j);if(S.year>=3&&[1,5,9,13,17].includes(j)&&!l.includes('wsent'))l.push('wsent');return l}}
+{const _d3=dayList;dayList=function(i,j){const l=_d3(i,j);if([3,11,19].includes(j)&&!l.includes('speak'))l.push('speak');return l}}
 // ==== NGỮ PHÁP (hết) ====
 home();
 }
