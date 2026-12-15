@@ -130,7 +130,7 @@ units:[
  riddles:[{c:["The baby is ... than me."],a:"younger"},{c:["The snake is ... than the worm."],a:"longer"},{c:["It is the biggest animal in the sea."],a:"the biggest"},{c:["The turtle is ... than the rabbit."],a:"slower"},{c:["Grandpa is ... than Dad."],a:"older"}],
  chant:["Big, bigger, biggest, see the whale,","Fast, faster, fastest, catch its tail!","Tall, taller, tallest, giraffe so high,","Look at me, I touch the sky!"]},
 {t:"Adventure",vi:"Phiêu lưu · Ôn tập",e:"🏴‍☠️",q:"Where is the {w}?",
- letters:[["ar","🦜","parrot",["map","chart","dark"]],["ure","💰","treasure",["picture","nature"]]],
+ letters:[["ar","🦜","parrot",["farm","chart","dark"]],["ure","💰","treasure",["picture","nature"]]],
  reads:[["🗺️","map"],["🦜","parrot"],["💰","treasure"],["🔑","key"],["🧭","compass"],["🔦","torch"],["🗺️💰","a map to the treasure"],["🦜🗣️","The parrot can talk."],["🔦🕳️","Take a torch into the cave."]],
  sight:["once","again"],
  words:[["🏴‍☠️","pirate","cướp biển","The pirate has a ship.","adv"],["🗺️","map","bản đồ","Look at the map.","adv"],["🧭","compass","la bàn","The compass shows north.","adv"],["💰","treasure","kho báu","They found the treasure!","adv"],
