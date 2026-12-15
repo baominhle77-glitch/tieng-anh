@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tiếng Anh cho bé - bài thử</title>
+<title>Tiếng Anh cho Boo-Shin-Tủn</title>
 <meta name="claude:search" content="Sách tiếng Anh có tiếng cho trẻ 5 đến 10 tuổi tự học trên máy tính bảng. Mỗi ngày một bài 10–15 phút: nghe từ và câu, nghe truyện có hình rồi trả lời và xếp lại cảnh, làm theo lệnh nhiều bước, đếm theo màu, tìm cái khác nhóm, đoán đồ vật qua gợi ý, đoán quy luật, đọc vè và ôn lại từ cũ. Hình to, chạm để nghe, khen ngay khi đúng.">
 <style>
 :root{color-scheme:light;--bg:#fff8e7;--ink:#2b2140;--card:#fff;--acc:#ff6b35;--sun:#ffcf3f;--ok:#1fa35a;--bad:#e23b3b;--sky:#3aa0ff;--sh:#e9dcc0}
@@ -63,7 +63,7 @@ details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;alig
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head><body>
-<header><button id="bHome" aria-label="Về trang đầu" hidden>🏠</button><h1 id="ttl">Tiếng Anh cho bé</h1></header>
+<header><button id="bHome" aria-label="Về trang đầu" hidden>🏠</button><h1 id="ttl">Tiếng Anh cho Boo-Shin-Tủn</h1></header>
 <main>
 <section id="vHome">
 <div class="years" id="years"></div>
@@ -309,7 +309,7 @@ const G={
 };
 function picHTML1(s){return [...s].length<=2&&(s[0]==='#'||s.includes(':'))?picHTML(s):esc(s)}
 // ---------- màn hình ----------
-function home(){hush();run=null;cur=null;Y=B[S.year];view('vHome');$('ttl').textContent='Tiếng Anh cho bé';
+function home(){hush();run=null;cur=null;Y=B[S.year];view('vHome');$('ttl').textContent='Tiếng Anh cho Boo-Shin-Tủn';
  $('years').innerHTML=[1,2,3,4,5].map(y=>'<button data-y="'+y+'" aria-pressed="'+(y===S.year)+'"'+(B[y]?'':' disabled')+'>Năm '+y+'<small>'+(B[y]?B[y].age:'sắp có')+'</small></button>').join('');
  const nx=nextDay();$('today').innerHTML=nx?'▶ Bài hôm nay<small>Chủ đề '+(nx[0]+1)+': '+esc(Y.units[nx[0]].t)+' – ngày '+(nx[1]+1)+'/'+DAYS.length+'</small>':'🏆 Con đã học xong cả năm!<small>Chọn chủ đề bất kì để ôn</small>';
  $('units').innerHTML=Y.units.map((u,i)=>{const d=DAYS.filter((_,j)=>S.done[S.year+'-'+i+'-'+j]).length;return '<button data-u="'+i+'"><span class="e">'+u.e+'</span><span class="w" style="font-size:19px;text-align:center">'+(i+1)+'. '+esc(u.t)+'</span><span class="vi">'+esc(u.vi)+'</span><span class="prog"><i style="width:'+Math.round(d/DAYS.length*100)+'%"></i></span></button>'}).join('');
