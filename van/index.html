@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiếng Việt cho Boo-Shin-Tủn</title>
+<style>
+:root{color-scheme:light;--bg:#fff8e7;--ink:#2b2140;--card:#fff;--acc:#e8590c;--sun:#ffd43b;--ok:#1fa35a;--bad:#e23b3b;--sky:#3aa0ff;--sh:#e9dcc0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+header{background:var(--sun);padding:10px 14px;display:flex;gap:10px;align-items:center}
+h1{margin:0;font-size:clamp(22px,5vw,36px);line-height:1.1;font-weight:800;flex:1}
+h2{font-size:24px;margin:18px 0 10px}
+button{font:inherit;font-weight:800;border:0;border-radius:18px;cursor:pointer;min-height:64px;padding:6px 14px;color:var(--ink);background:var(--card);box-shadow:0 5px 0 var(--sh)}
+button:disabled{opacity:.45}
+#bHome{background:var(--ink);color:#fff;box-shadow:none;font-size:26px;min-width:64px}
+main{max-width:1040px;margin:0 auto;padding:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,44%),1fr));gap:14px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.big{font-size:clamp(44px,11vw,84px);line-height:1.1}
+.e{font-size:clamp(56px,13vw,90px);line-height:1.1}
+.w{font-size:clamp(26px,6vw,40px)}
+.q{font-size:clamp(24px,5.5vw,36px);font-weight:800;text-align:center;margin:10px 0 16px}
+.card{background:var(--card);border-radius:22px;padding:14px;box-shadow:0 5px 0 var(--sh);margin:10px 0}
+.line{font-size:clamp(26px,6vw,40px);font-weight:700;padding:6px 10px;border-radius:12px}
+.line.on{background:#fff3bf}
+.word{display:inline-block;padding:2px 6px;border-radius:10px;cursor:pointer}.word.on{background:#ffe066}
+.right{outline:7px solid var(--ok)}.wrong{outline:7px solid var(--bad);animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.go{background:var(--acc);color:#fff;box-shadow:0 5px 0 #a33f08;font-size:28px;padding:10px 26px}
+.star{color:#f5a400}
+.tile{font-size:clamp(34px,8vw,56px);min-width:90px}
+.tile.sel{background:#d0ebff}
+.les{display:flex;flex-direction:column;align-items:center;min-height:110px}
+.les small{font-size:15px;font-weight:600;opacity:.7}
+.lock{opacity:.5}
+canvas{background:#fff;border-radius:22px;box-shadow:0 5px 0 var(--sh);touch-action:none;width:100%;max-width:520px;aspect-ratio:1;display:block;margin:0 auto}
+.note{font-size:16px;background:#fff;border-radius:14px;padding:10px 12px;margin:10px 0;border:2px dashed #e0c88f}
+.bar{height:14px;background:#0001;border-radius:9px;overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;background:var(--ok)}
+.par{font-size:16px;line-height:1.5}
+</style></head><body>
+<header><button id="bHome" aria-label="Về trang đầu">🏠</button><h1>Tiếng Việt cho Boo-Shin-Tủn</h1><button id="bSay" aria-label="Nghe lại">🔊</button></header>
+<main id="m"></main>
+<script src="nam1.js"></script>
+<script src="app.js"></script>
+</body></html>
