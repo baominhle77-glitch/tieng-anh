@@ -470,7 +470,7 @@ G.wsent=function(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[])
 {const _d2=dayList;dayList=function(i,j){const l=_d2(i,j);if(S.year>=3&&[1,5,9,13,17].includes(j)&&!l.includes('wsent'))l.push('wsent');return l}}
 {const _d3=dayList;dayList=function(i,j){const l=_d3(i,j);if([3,11,19].includes(j)&&!l.includes('speak'))l.push('speak');return l}}
 {const NG=['learnB','findB','sent','count','two','learnC','findC','sent','odd','count','two','findB','sent','findC','count','two','odd','find','sent','findC','two'];
- const _d4=dayList;dayList=function(i,j){const l=_d4(i,j);const k=NG[j];if(S.year>=2&&k&&!l.includes(k))l.push(k);return l}}
+ const _d4=dayList;dayList=function(i,j){const l=_d4(i,j);let k=NG[j];if(k&&/^(learn|find)[BC]$/.test(k)&&PART[k.slice(-1)]>=nParts(Y.units[i]))k=k[0]==='l'?'learn':'find';if(k&&ACT[k]&&ACT[k].min&&i<ACT[k].min)k='find';if(S.year>=2&&k&&!l.includes(k))l.push(k);return l}}
 // ==== NGỮ PHÁP (hết) ====
 home();
 }
