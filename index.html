@@ -99,6 +99,7 @@ details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;alig
 <script src="nam3.js"></script>
 <script src="nam4.js"></script>
 <script src="nam5.js"></script>
+<script src="ngu-phap.js"></script>
 <script>
 {
 const B=window.BOOKS||{},$=id=>document.getElementById(id),R=a=>a[Math.floor(Math.random()*a.length)];
@@ -315,13 +316,13 @@ const G={
    const w='<div class="word">'+tok(t[1]).map(g=>g===' '?'&nbsp;':'<button class="g" data-g="'+esc(g)+'">'+esc(g)+'</button>').join('')+'</div>';
    choose(w+grid(ch.map(x=>({html:picHTML(x[0]),label:''}))),'Read the word. Which picture is it?',ch.indexOf(t),b=>good(b,[t[1]+'.']));
    $('stage').querySelectorAll('.g').forEach(b=>b.onclick=()=>{const g=b.dataset.g;if(cur&&cur.lock)return;say(kw[g]?(g.length===1?[g+', '+kw[g]+'.']:[kw[g]+'.']):[g])})})},
- spell(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[]).filter(r=>!r[1].includes(' ')).map(r=>({r,i})));if(pool.length<2){G.find();return}
+ spell(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[]).filter(r=>!r[1].includes(' ')).map(r=>({r,i})).concat(S.year>=2?(u.words||[]).filter(w=>/^[a-z]{3,10}$/.test(w[1])).map(w=>({r:[w[0],w[1],w[2]],i})):[]));if(pool.length<2){G.find();return}
   const gr=[...new Set(Y.units.slice(0,ui+1).flatMap(u=>(u.letters||[]).map(L=>L[0])))];const gl=gr.slice().sort((a,b)=>b.length-a.length);
   const tok=w=>{const t=[];let i=0;while(i<w.length){const g=gl.find(g=>g.length>1&&w.startsWith(g,i))||w[i];t.push(g);i+=g.length}return t};
   const cand=shuf(pool.filter(x=>x.i===ui)).concat(shuf(pool).slice(0,3));let k=0;
   round(Math.min(4,cand.length),()=>{const t=cand[k++%cand.length].r,ts=tok(t[1]);const extra=shuf(gr.filter(g=>!ts.includes(g))).slice(0,2);
    const tiles=shuf([...new Set(ts.concat(extra))]);let pos=0;cur.miss=0;
-   $('stage').innerHTML='<div class="scene" style="min-height:110px">'+picHTML(t[0])+'</div><div class="slots">'+ts.map(()=>'<span></span>').join('')+'</div>'+grid(tiles.map(g=>({html:'<span class="lt" style="font-size:48px">'+esc(g)+'</span>',label:g})),false);
+   $('stage').innerHTML='<div class="scene" style="min-height:110px">'+picHTML(t[0])+(t[2]?'<div class="cap">'+esc(t[2])+'</div>':'')+'</div><div class="slots">'+ts.map(()=>'<span></span>').join('')+'</div>'+grid(tiles.map(g=>({html:'<span class="lt" style="font-size:48px">'+esc(g)+'</span>',label:g})),false);
    const q=['Spell '+t[1]+'.'];setQ(q);const sl=[...$('stage').querySelectorAll('.slots span')],btns=[...$('stage').querySelectorAll('.pic')];
    btns.forEach((b,i)=>b.onclick=()=>{if(!cur||cur.lock)return;const g=tiles[i];
     if(g===ts[pos]){sl[pos].textContent=g;pos++;cur.miss=0;if(pos>=ts.length)good(null,[t[1]+'!']);else say(g)}
@@ -398,6 +399,61 @@ $('voice').onclick=()=>{pick();const vi=$('vinfo');
  say(['Hello! I am ready.',{vi:'Xin chào, cô sẵn sàng rồi.'}]);vi.textContent=(vvoice?'Có giọng tiếng Việt: '+vvoice.name+'. ':'Máy chưa có giọng tiếng Việt nên sẽ chỉ đọc tiếng Anh. ')+(voice?'Đã tìm thấy giọng tiếng Anh: '+voice.name+'. Nếu không nghe tiếng, bật âm lượng và tắt chế độ im lặng.':'Chưa thấy giọng tiếng Anh riêng, máy sẽ thử đọc bằng giọng mặc định.')};
 const viL=()=>{$('viT').textContent=S.vi===0?'Đọc nghĩa tiếng Việt: TẮT':'Đọc nghĩa tiếng Việt: BẬT'};viL();
 $('viT').onclick=()=>{S.vi=S.vi===0?1:0;store();viL()};
+// ==== NGỮ PHÁP (bắt đầu) ====
+// Phần Ngữ pháp: học (giải thích tiếng Việt + ví dụ), xếp câu, chọn từ đúng, sửa câu sai; ôn cách quãng
+(function(){
+const GD={0:'gram',2:'gord',4:'gch',6:'gfix',8:'gram',10:'gord',12:'gch',14:'gfix',16:'gord',18:'gch',20:'gfix'};
+Object.assign(ACT,{
+ gram:{n:'📘 Ngữ pháp',vi:'Con nghe cô giảng, rồi chạm vào từng câu để nghe tiếng Anh.',why:0},
+ gord:{n:'🧩 Xếp câu',vi:'Con nghe câu, rồi chạm các từ theo đúng thứ tự.',why:0},
+ gch:{n:'✅ Chọn từ đúng',vi:'Con chọn từ đúng để điền vào chỗ trống.',why:0},
+ gfix:{n:'🔧 Sửa câu sai',vi:'Câu màu đỏ bị sai. Con chọn câu đúng.',why:0}});
+const st=document.createElement('style');
+st.textContent='.gbox{background:#fff7e0;border-radius:16px;padding:12px 14px;margin:6px 0 10px;text-align:left}.gbox b{font-size:1.15em}.gbox p{margin:6px 0 0;line-height:1.45}'+
+'.gex{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:14px;border:2px solid #cfe3ff;background:#fff;font-size:1.05em}.gex small{display:block;color:#777}'+
+'.gline{font-size:1.4em;line-height:1.5;margin:10px 0 14px;min-height:1.6em}.gq{color:#e65100;font-weight:bold}.gbad{color:#c62828;text-decoration:line-through}'+
+'.gw{font-size:1.15em;font-weight:600}.g1col{grid-template-columns:1fr!important}.gt .e{font-size:1.6em;display:block}';
+document.head.appendChild(st);
+const strip=s=>String(s).replace(/\s*\([^)]*\)/g,'').trim();
+const GP=()=>(window.GRAM&&window.GRAM[S.year])||null;
+const gpt=()=>{const g=GP();return g?g[Math.min(ui,g.length-1)]:null};
+function gmix(key,n){const g=GP(),p=gpt(),own=shuf(p[key]);
+ let pts=[1,3,7].map(d=>g[ui-d]).filter(Boolean);
+ if(!pts.length&&S.year>1&&window.GRAM[S.year-1])pts=window.GRAM[S.year-1].slice(-3);
+ const rev=shuf(pts.flatMap(q=>q[key]));const res=[];let a=0,b=0;
+ for(let i=0;i<n;i++){if(i%3===2&&rev.length)res.push(rev[b++%rev.length]);else res.push(own[a++%own.length])}return res}
+let PICS=null;const wpic=w=>{if(S.year!==1)return '';if(!PICS){PICS={};for(const u of B[1].units)for(const x of u.words)PICS[x[1].toLowerCase()]=x[0]}
+ const k=w.toLowerCase().replace(/[^a-z' -]/g,'');const p=PICS[k]||PICS[k.replace(/s$/,'')];return p&&/^\p{Extended_Pictographic}/u.test(p)?'<span class="e">'+p+'</span>':''};
+G.gram=function(){const p=gpt();if(!p){G.find();return}cur={total:1,got:0};setDots();
+ $('stage').innerHTML='<div class="gbox"><b>'+esc(p.t)+'</b><p>'+esc(p.vi)+'</p></div>'+
+  p.ex.map((e,i)=>'<button class="gex" data-i="'+i+'">🔊 '+esc(e[0])+'<small>'+esc(e[1])+'</small></button>').join('')+
+  '<div style="text-align:center;margin-top:10px"><button id="nx" class="pic" style="width:auto;padding:10px 18px">Con hiểu rồi ▶</button></div>';
+ const all=[{vi:p.vi}].concat(p.ex.flatMap(e=>[e[0],{vi:e[1]}]));setQ(all);
+ $('stage').querySelectorAll('.gex').forEach(b=>b.onclick=()=>{if(cur&&cur.lock)return;const e=p.ex[+b.dataset.i];say([e[0],{vi:e[1]}])});
+ $('nx').onclick=()=>{if(!cur||cur.lock)return;good($('nx'),[p.ex[0][0]])};say(all)};
+G.gord=function(){const p=gpt();if(!p){G.find();return}const items=gmix('ord',4);let k=0;
+ round(items.length,()=>{const s=items[k++],ws=s.split(' '),order=shuf(ws.map((_,i)=>i)),used=new Set();let pos=0;cur.miss=0;
+  const draw=()=>{$('stage').innerHTML='<div class="gline">'+esc(ws.slice(0,pos).join(' '))+(pos<ws.length?' <span class="gq">…</span>':'')+'</div>'+
+   '<div class="grid">'+order.map(i=>'<button class="pic gt" data-i="'+i+'"'+(used.has(i)?' disabled style="opacity:.25"':'')+'>'+wpic(ws[i])+'<span class="gw">'+esc(ws[i])+'</span></button>').join('')+'</div>';
+   const bs=[...$('stage').querySelectorAll('.gt')];
+   bs.forEach(b=>b.onclick=()=>{if(!cur||cur.lock)return;const i=+b.dataset.i;if(used.has(i))return;
+    if(ws[i]===ws[pos]){used.add(i);pos++;cur.miss=0;if(pos>=ws.length){draw();good(null,[s])}else{draw();say([ws[i]])}}
+    else{const h=bs.find(x=>!used.has(+x.dataset.i)&&ws[+x.dataset.i]===ws[pos]);bad(b,h,null)}})};
+  setQ(['Listen and put the words in order.',s]);draw();say(['Listen.',s])})};
+G.gch=function(){const p=gpt();if(!p){G.find();return}const items=gmix('ch',6);let k=0;
+ round(items.length,()=>{const c=items[k++],opts=shuf([c[1]].concat(c[2])),ans=opts.indexOf(c[1]);
+  const show=o=>o==='—'?'(không cần từ)':o;
+  const full=strip(c[0].replace('___',c[1]==='—'?'':c[1]).replace(/\s+/g,' '));
+  const html='<div class="gline">'+esc(c[0]).replace('___','<span class="gq">___</span>')+'</div>'+grid(opts.map(o=>({html:'<span class="gw">'+esc(show(o))+'</span>',label:o})),false,'g1col');
+  choose(html,['Choose the right word.',strip(c[0].replace('___',', hmm,'))],ans,b=>good(b,[full]))})};
+G.gfix=function(){const p=gpt();if(!p){G.find();return}const items=gmix('fix',4);let k=0;
+ round(items.length,()=>{const f=items[k++],opts=shuf([f[1],f[0],f[2]].filter(Boolean)),ans=opts.indexOf(f[1]);
+  const html='<div class="gline gbad">'+esc(f[0])+'</div><p class="cap">Câu trên bị sai. Câu nào đúng?</p>'+grid(opts.map(o=>({html:'<span class="gw">'+esc(o)+'</span>',label:o})),false,'g1col');
+  choose(html,['This sentence is wrong. Which one is right?'],ans,b=>good(b,[strip(f[1])]))})};
+const _dl=dayList;dayList=function(i,j){const l=_dl(i,j),g=GP();if(g&&g[i]&&GD[j]&&!l.includes(GD[j]))l.push(GD[j]);return l};
+})();
+// ==== NGỮ PHÁP (hết) ====
 home();
 }
-</script></body></html>
+</script>
+</body></html>
