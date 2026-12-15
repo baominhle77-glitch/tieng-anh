@@ -35,6 +35,7 @@ svg.o{width:clamp(70px,16vw,110px);height:auto}
 #dots{text-align:center;font-size:26px;letter-spacing:4px;color:var(--acc);min-height:34px}
 .scene{background:var(--card);border-radius:22px;box-shadow:0 5px 0 var(--sh);padding:16px;text-align:center;font-size:clamp(54px,13vw,96px);line-height:1.2;min-height:150px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px}
 .cap{font-size:22px;text-align:center;margin:10px 0}
+.lt{font-size:clamp(56px,14vw,90px);font-weight:800;line-height:1;color:#1d3557}.word{font-size:clamp(48px,12vw,80px);font-weight:800;text-align:center;letter-spacing:2px;margin:6px 0}.word button{font-size:inherit;font-weight:800;padding:2px 6px;min-height:0;box-shadow:none;background:#fff3c4;margin:0 2px}.slots{display:flex;gap:8px;justify-content:center;margin:8px 0}.slots span{min-width:64px;height:76px;border-bottom:5px solid #1d3557;font-size:56px;font-weight:800;text-align:center}
 .field{background:var(--card);border-radius:22px;box-shadow:0 5px 0 var(--sh);padding:12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-end}
 .field button{box-shadow:none;background:transparent;min-height:0;padding:4px}
 .seq{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;font-size:clamp(44px,10vw,70px);background:var(--card);border-radius:22px;padding:12px;box-shadow:0 5px 0 var(--sh);margin-bottom:14px}
@@ -94,6 +95,7 @@ details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;alig
 </section>
 </main>
 <script src="nam1.js"></script>
+<script src="nam2.js"></script>
 <script>
 {
 const B=window.BOOKS||{},$=id=>document.getElementById(id),R=a=>a[Math.floor(Math.random()*a.length)];
@@ -154,6 +156,11 @@ const ACT={
  order:{n:'🧩 Xếp lại truyện',vi:'Chạm các cảnh theo đúng thứ tự.',why:2},
  chant:{n:'🎶 Đọc vè',vi:'Nghe từng câu rồi nói theo.',why:4},
  review:{n:'🔄 Ôn từ cũ',vi:'Ôn lại từ của các bài trước.',why:3},
+ abc:{n:'🔤 Học chữ',vi:'Chạm từng chữ để nghe tên chữ và từ bắt đầu bằng chữ đó.',why:7,y:2},
+ lfind:{n:'👂 Nghe tìm chữ',vi:'Nghe từ, tìm chữ có trong từ đó.',why:7,y:2},
+ read:{n:'📖 Tự đọc từ',vi:'Con tự đọc chữ, rồi chạm đúng hình. Chạm từng chữ cái để nghe gợi ý.',why:7,y:2},
+ spell:{n:'✏️ Ghép chữ',vi:'Nghe từ, chạm các chữ theo đúng thứ tự.',why:7,y:2},
+ sight:{n:'👀 Từ nhìn quen',vi:'Nghe từ, tìm đúng từ viết.',why:7,y:2},
  speak:{n:'🎤 Con nói',vi:'Nghe từ rồi bấm micro, con nói to từ đó.',why:5},
  pat:{n:'💬 Hiểu câu',vi:'Nghe cả câu, chạm hình đúng với câu.',why:1},
  clap:{n:'👏 Vỗ tay đếm tiếng',vi:'Nghe từ, vỗ tay theo từng tiếng, rồi chạm số lần vỗ.',why:6},
@@ -162,6 +169,8 @@ const ACT={
  story2:{n:'📗 Truyện thứ hai',vi:'Nghe truyện thứ hai có hình.',why:2},
  storyq2:{n:'❓ Hỏi truyện thứ hai',vi:'Trả lời câu hỏi về truyện thứ hai.',why:2},
  order2:{n:'🧩 Xếp truyện thứ hai',vi:'Chạm các cảnh theo đúng thứ tự.',why:2}};
+const DY=()=>(Y&&Y.days)||DAYS;
+const NUMW=['one','two','three','four','five','six','seven','eight','nine','ten'];
 const VIRT={learnA:'learn',learnB:'learn',learnC:'learn',findA:'find',findB:'find',findC:'find',phon:'clap'};
 const PART={A:0,B:1,C:2};let pi=-1,si=0;
 const nParts=u=>Math.min(3,Math.ceil(u.words.length/10));
@@ -178,6 +187,7 @@ const WHY=[
  ['Vè, bài hát chỉ là phần phụ: bằng chứng về bài hát lẫn lộn, truyện hiệu quả hơn.','Hamilton và cs., tổng quan hệ thống 2023','https://ora.ox.ac.uk/objects/uuid:05751923-ec6e-4de7-bb2f-17860aa26e14/files/sgb19f835g'],
  ['Nói chuyện với người thật mới học được cách nói; máy không thay được phần này.','Kuhl và cs., PNAS 2003','https://pmc.ncbi.nlm.nih.gov/articles/PMC166444'],
  ['Nhận biết âm theo thứ tự trẻ bản ngữ thường làm được: vỗ tay đếm tiếng (5 tuổi), nhận vần (5 tuổi), nhận âm đầu (5 tuổi rưỡi). Áp dụng cho trẻ Việt học tiếng Anh là phỏng theo, chưa có nghiên cứu riêng.','Moats & Tolman 2009, qua Reading Rockets','https://www.readingrockets.org/topics/developmental-milestones/articles/development-phonological-skills'],
+ ['Năm 2 dạy chữ và âm theo lối phonics có hệ thống (học chữ, nghe âm, tự ghép và đọc từ), cách có bằng chứng tốt nhất cho tập đọc tiếng Anh ở trẻ nhỏ. Giọng máy đọc tên chữ và từ mẫu, không phát được âm rời thật chuẩn.','National Reading Panel 2000','https://www.nichd.nih.gov/sites/default/files/publications/pubs/nrp/Documents/report.pdf'],
  ['Nút micro (nếu máy cho phép): con tự nói từ và máy nghe thử. Máy nghe giọng trẻ con không chuẩn, nên trang không chấm điểm, chỉ khen và cho nghe lại. Tiếng nói đi qua dịch vụ nhận giọng của Apple trong Safari, không qua Claude.','Hỗ trợ SpeechRecognition trên Safari iOS 14.5 trở lên (một phần)','https://caniuse.com/speech-recognition'],
  ['Danh mục từ chọn theo danh sách từ chính thức của kỳ thi Cambridge Pre A1 Starters (dành cho trẻ 6–7 tuổi), ưu tiên từ có hình rõ.','Cambridge English, Starters Word List Picture Book','https://www.cambridgeenglish.org/Images/starters-word-list-picture-book.pdf']];
 // ---------- khung chạy trò ----------
@@ -229,7 +239,7 @@ const G={
    let items=[];for(let i=0;i<n;i++)items.push(tc);const others=2+Math.floor(Math.random()*4);for(let i=0;i<others;i++)items.push(R(cs.slice(1)));items=shuf(items);
    const pl=o==='fish'?'fish':o+'s',q='How many '+tc+' '+pl+'?',opts=shuf([n,...shuf([1,2,3,4,5,6].filter(x=>x!==n)).slice(0,2)]);
    const field='<div class="field">'+items.map(c=>svg(o,COL[c],64)).join('')+'</div><div style="height:14px"></div>';
-   choose(field+grid(opts.map(x=>({html:picHTML('n:'+x),label:String(x)})),false,'g3'),q,opts.indexOf(n),b=>good(b,[Y.units[3].words[n-1][1]+' '+tc+' '+(n===1&&o!=='fish'?o:pl)+'.']))})},
+   choose(field+grid(opts.map(x=>({html:picHTML('n:'+x),label:String(x)})),false,'g3'),q,opts.indexOf(n),b=>good(b,[NUMW[n-1]+' '+tc+' '+(n===1&&o!=='fish'?o:pl)+'.']))})},
  two(){const objs=['star','heart','fish'].concat(ui>=7?['ball','car']:[]);round(3,()=>{let pool=[];
    const cs=shuf(Object.keys(COL));for(let i=0;i<5;i++)pool.push({o:objs[i%objs.length],c:cs[i]});pool=shuf(pool);
    const a=pool[0],b2=pool[1],q='Touch the '+a.c+' '+a.o+', then the '+b2.c+' '+b2.o+'.';
@@ -252,7 +262,7 @@ const G={
  cmp(){const things=allBefore(ui).map(x=>x.w).filter(w=>['animal','food','toy'].includes(w[4])&&!['rice','bread','milk','mango','box','water','noodles','grapes','juice','ice cream','potato','tomato','beans','fries','meat','candy','chocolate','mouse','sheep','lemonade','teddy bear'].includes(w[1])&&/^\p{Extended_Pictographic}/u.test(w[0]));
   round(4,()=>{const w=R(things);if(Math.random()<.5){let a=1+Math.floor(Math.random()*6),b=1+Math.floor(Math.random()*6);if(a===b)b=a<6?a+1:a-1;
     const pl=w[1].endsWith('s')||w[1]==='fish'?w[1]:w[1]+'s',q='Which box has more '+pl+'?',ch=[a,b];
-    choose(grid(ch.map(n=>({html:'<span style="font-size:42px;line-height:1.2">'+w[0].repeat(n)+'</span>',label:n+' '+pl})),false,'g2'),q,a>b?0:1,bt=>good(bt,[Y.units[3].words[Math.max(a,b)-1][1]+' is more than '+Y.units[3].words[Math.min(a,b)-1][1]+'.']))}
+    choose(grid(ch.map(n=>({html:'<span style="font-size:42px;line-height:1.2">'+w[0].repeat(n)+'</span>',label:n+' '+pl})),false,'g2'),q,a>b?0:1,bt=>good(bt,[NUMW[Math.max(a,b)-1]+' is more than '+NUMW[Math.min(a,b)-1]+'.']))}
    else{const big=Math.random()<.5;const q='Which '+w[1]+' is '+(big?'bigger':'smaller')+'?';const ch=shuf(['b','s']);
     choose(grid(ch.map(s=>({html:'<span style="font-size:'+(s==='b'?110:46)+'px;line-height:1.1">'+w[0]+'</span>',label:s==='b'?'big':'small'})),false,'g2'),q,ch.indexOf(big?'b':'s'),bt=>good(bt,['This one is '+(big?'big':'small')+'.']))}})},
  riddle(){const rs=shuf(U.riddles);let k=0;round(Math.min(3,rs.length),()=>{const r=rs[k++%rs.length],t=U.words.find(w=>w[1]===r.a);
@@ -265,7 +275,7 @@ const G={
    choose('<div class="seq">'+seq.map(w=>'<span>'+(w[0][0]==='#'||w[0].includes(':')?picHTML(w[0]):w[0])+'</span>').join('')+'<span class="q">?</span></div>'+grid(ch2.map(it),true),q,ch2.indexOf(ans),b=>{b.parentNode.classList.remove('hidew');good(b,[ans[1]+'!'])})})},
  story(){const st=U.stories[si]||U.stories[0];cur={total:st.scenes.length,got:0};let i=0;
   const show=()=>{if(!cur)return;if(i>=st.scenes.length){finish();return}const s=st.scenes[i];cur.got=i+1;setDots();
-   $('stage').innerHTML='<div class="cap"><b>'+esc(st.t)+'</b></div><div class="scene">'+picHTML1(s[0])+'</div><div class="top"><button id="nx">Tiếp ▶</button></div>';setQ(s[1]);
+   $('stage').innerHTML='<div class="cap"><b>'+esc(st.t)+'</b></div><div class="scene">'+picHTML1(s[0])+'</div>'+(Y.text?'<p class="cap" style="font-size:26px;font-weight:700">'+esc(s[1])+'</p>':'')+'<div class="top"><button id="nx">Tiếp ▶</button></div>';setQ(s[1]);
    $('nx').onclick=()=>{i++;show()};i===0?say([st.t,s[1]],()=>{}):say(s[1],()=>{})};show()},
  storyq(){const st=U.stories[si]||U.stories[0];let k=0;round(st.q.length,()=>{const qq=st.q[k++%st.q.length],ch=shuf([qq[1],...qq[2]]);
    choose(grid(ch.map(p=>({html:picHTML(p),label:''})),false),qq[0],ch.indexOf(qq[1]),b=>good(b,[]))})},
@@ -282,6 +292,41 @@ const G={
    $('go').onclick=()=>{i=0;line()}};
   const line=()=>{if(i>=L.length||!cur){if(cur)finish();return}show();cur.got=i+1;setDots();$('tip').textContent='Nghe, rồi con nói theo 🗣️';say(L[i],()=>setTimeout(()=>{i++;line()},2600),.75)};
   setQ(L.join(' '));say('Listen and say it with me.',()=>line())},
+ abc(){const Ls=U.letters||[];cur={total:0,got:0};setDots();
+  $('stage').innerHTML='<div class="top"><button id="okL">✓ Xong</button></div>'+grid(Ls.map(L=>({html:'<span class="lt">'+esc(L[0])+'</span><span class="e" style="font-size:44px">'+L[1]+'</span>',label:L[0]})));
+  const btns=[...$('stage').querySelectorAll('.pic')];setQ('Touch a letter.');
+  btns.forEach((b,i)=>b.onclick=()=>{btns.forEach(z=>z.classList.remove('on'));b.classList.add('on');const L=Ls[i];
+   say(L[0].length===1?[L[0]+'.',L[0]+' is for '+L[2]+'.',L[3].join(', ')+'.']:[{vi:'Các chữ này đọc liền nhau, như trong'},L[2]+'.',L[3].join(', ')+'.'])});
+  $('okL').onclick=()=>{hush();finish()};say('Touch a letter and listen.')},
+ lfind(){const own=U.letters||[],all=Y.units.slice(0,ui+1).flatMap(u=>u.letters||[]);if(own.length<1||all.length<3){G.find();return}
+  round(6,()=>{const L=R(own),useKw=Math.random()<.5,ex=useKw?L[2]:R(L[3]),lw=ex.toLowerCase();
+   const ds=shuf(all.filter(x=>x[0]!==L[0]&&!lw.includes(x[0]))).slice(0,2);const ch=shuf([L,...ds]);
+   const top='<div class="scene" style="min-height:110px">'+(useKw?picHTML(L[1]):'<span class="e">👂</span>')+'</div><div style="height:10px"></div>';
+   choose(top+grid(ch.map(x=>({html:'<span class="lt">'+esc(x[0])+'</span>',label:x[0]})),false),[ex+'.','Which letter is in '+ex+'?'],ch.indexOf(L),b=>good(b,[ex+'. '+(L[0].length===1?L[0]+' is in '+ex+'.':'Yes!')]))})},
+ read(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[]).map(r=>({r,i})));if(pool.length<3){G.find();return}
+  const gr=[...new Set(Y.units.slice(0,ui+1).flatMap(u=>(u.letters||[]).map(L=>L[0])))].sort((a,b)=>b.length-a.length);
+  const kw={};Y.units.slice(0,ui+1).forEach(u=>(u.letters||[]).forEach(L=>kw[L[0]]=L[2]));
+  const tok=w=>{const t=[];let i=0;while(i<w.length){if(w[i]===' '){t.push(' ');i++;continue}const g=gr.find(g=>g.length>1&&w.startsWith(g,i))||w[i];t.push(g);i+=g.length}return t};
+  const cand=shuf(pool.filter(x=>x.i===ui)).concat(shuf(pool).slice(0,4));let k=0;
+  round(Math.min(6,cand.length),()=>{const t=cand[k++%cand.length].r,ds=shuf(pool.map(x=>x.r).filter(x=>x[0]!==t[0]&&x[1]!==t[1])).slice(0,2),ch=shuf([t,...ds]);
+   const w='<div class="word">'+tok(t[1]).map(g=>g===' '?'&nbsp;':'<button class="g" data-g="'+esc(g)+'">'+esc(g)+'</button>').join('')+'</div>';
+   choose(w+grid(ch.map(x=>({html:picHTML(x[0]),label:''}))),'Read the word. Which picture is it?',ch.indexOf(t),b=>good(b,[t[1]+'.']));
+   $('stage').querySelectorAll('.g').forEach(b=>b.onclick=()=>{const g=b.dataset.g;if(cur&&cur.lock)return;say(kw[g]?(g.length===1?[g+', '+kw[g]+'.']:[kw[g]+'.']):[g])})})},
+ spell(){const pool=Y.units.slice(0,ui+1).flatMap((u,i)=>(u.reads||[]).filter(r=>!r[1].includes(' ')).map(r=>({r,i})));if(pool.length<2){G.find();return}
+  const gr=[...new Set(Y.units.slice(0,ui+1).flatMap(u=>(u.letters||[]).map(L=>L[0])))];const gl=gr.slice().sort((a,b)=>b.length-a.length);
+  const tok=w=>{const t=[];let i=0;while(i<w.length){const g=gl.find(g=>g.length>1&&w.startsWith(g,i))||w[i];t.push(g);i+=g.length}return t};
+  const cand=shuf(pool.filter(x=>x.i===ui)).concat(shuf(pool).slice(0,3));let k=0;
+  round(Math.min(4,cand.length),()=>{const t=cand[k++%cand.length].r,ts=tok(t[1]);const extra=shuf(gr.filter(g=>!ts.includes(g))).slice(0,2);
+   const tiles=shuf([...new Set(ts.concat(extra))]);let pos=0;cur.miss=0;
+   $('stage').innerHTML='<div class="scene" style="min-height:110px">'+picHTML(t[0])+'</div><div class="slots">'+ts.map(()=>'<span></span>').join('')+'</div>'+grid(tiles.map(g=>({html:'<span class="lt" style="font-size:48px">'+esc(g)+'</span>',label:g})),false);
+   const q=['Spell '+t[1]+'.'];setQ(q);const sl=[...$('stage').querySelectorAll('.slots span')],btns=[...$('stage').querySelectorAll('.pic')];
+   btns.forEach((b,i)=>b.onclick=()=>{if(!cur||cur.lock)return;const g=tiles[i];
+    if(g===ts[pos]){sl[pos].textContent=g;pos++;cur.miss=0;if(pos>=ts.length)good(null,[t[1]+'!']);else say(g)}
+    else bad(b,btns[tiles.indexOf(ts[pos])],()=>say(q))});say(q)})},
+ sight(){const pool=[...new Set(Y.units.slice(0,ui+1).flatMap(u=>u.sight||[]))];if(pool.length<3){G.find();return}
+  const own=U.sight&&U.sight.length?U.sight:pool;
+  round(5,()=>{const t=R(Math.random()<.6?own:pool),ch=shuf([t,...shuf(pool.filter(x=>x!==t)).slice(0,2)]);
+   choose(grid(ch.map(x=>({html:'<span class="lt" style="font-size:54px">'+esc(x)+'</span>',label:x})),false),['Find the word: '+t+'.'],ch.indexOf(t),b=>good(b,[t+'.']))})},
  speak(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){G.find();return}
   const ws=shuf(partWords().filter(w=>w[1].split(' ').length<=3));let k=0;
   const norm=t=>(t||'').toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim();
@@ -300,12 +345,12 @@ const G={
    say([w[1],'Now you say it.'])})},
  pat(){const ps=shuf(U.pats);let k=0;round(Math.min(5,ps.length),()=>{const p=ps[k++%ps.length],ch=shuf([p[1],...p[2]]);
    choose(grid(ch.map(x=>({html:picHTML(x),label:''}))),['Listen.',p[0],'Which picture?'],ch.indexOf(p[1]),b=>good(b,[p[0]]))})},
- clap(){const sy=Y.syl||{},pool=allBefore(Math.max(ui,Y.units.length>4?4:ui)).map(x=>x.w).filter(w=>sy[w[1]]&&/^\p{Extended_Pictographic}/u.test(w[0]));
+ clap(){const sy=Y.syl||B[1].syl||{},pool=allBefore(Math.max(ui,Y.units.length>4?4:ui)).map(x=>x.w).filter(w=>sy[w[1]]&&/^\p{Extended_Pictographic}/u.test(w[0]));
   if(pool.length<4){G.find();return}const ws=shuf(pool);let k=0;
   round(5,()=>{const w=ws[k++%ws.length],n=sy[w[1]],opts=[1,2,3,4];const q=[w[1]+'.','Clap with me. '+w[1]+'.','How many claps?'];
    choose('<div class="scene" style="min-height:120px">'+picHTML(w[0])+'</div><div style="height:12px"></div>'+grid(opts.map(x=>({html:'<span class="e" style="font-size:34px">'+'👏'.repeat(x)+'</span>',w:String(x),label:String(x)})),false,'g2'),
     q,opts.indexOf(n),b=>good(b,[w[1]+'. '+['','One clap.','Two claps.','Three claps.','Four claps.'][n]]))})},
- rhyme(){const gs=Y.rhyme||[];if(gs.length<3){G.find();return}let used=shuf(gs);let k=0;
+ rhyme(){const gs=Y.rhyme||B[1].rhyme||[];if(gs.length<3){G.find();return}let used=shuf(gs);let k=0;
   round(5,()=>{const g=used[k++%used.length],sg=shuf(g),base=sg[0],ans=sg[1],oth=shuf(gs.filter(x=>x!==g)).slice(0,2).map(x=>R(x)),ch=shuf([ans,...oth]);
    const q=['Which one rhymes with '+base[1]+'?','Listen. '+ch.map(x=>x[1]).join('. ')+'.'];
    choose('<div class="scene" style="min-height:110px">'+picHTML(base[0])+'</div><div style="height:12px"></div>'+grid(ch.map(x=>({html:picHTML(x[0]),w:x[1],label:x[1]}))),
@@ -329,15 +374,15 @@ function picHTML1(s){return [...s].length<=2&&(s[0]==='#'||s.includes(':'))?picH
 // ---------- màn hình ----------
 function home(){hush();run=null;cur=null;Y=B[S.year];view('vHome');$('ttl').textContent='Tiếng Anh cho Boo-Shin-Tủn';
  $('years').innerHTML=[1,2,3,4,5].map(y=>'<button data-y="'+y+'" aria-pressed="'+(y===S.year)+'"'+(B[y]?'':' disabled')+'>Năm '+y+'<small>'+(B[y]?B[y].age:'sắp có')+'</small></button>').join('');
- const nx=nextDay();$('today').innerHTML=nx?'▶ Bài hôm nay<small>Chủ đề '+(nx[0]+1)+': '+esc(Y.units[nx[0]].t)+' – ngày '+(nx[1]+1)+'/'+DAYS.length+'</small>':'🏆 Con đã học xong cả năm!<small>Chọn chủ đề bất kì để ôn</small>';
- $('units').innerHTML=Y.units.map((u,i)=>{const d=DAYS.filter((_,j)=>S.done[S.year+'-'+i+'-'+j]).length;return '<button data-u="'+i+'"><span class="e">'+u.e+'</span><span class="w" style="font-size:19px;text-align:center">'+(i+1)+'. '+esc(u.t)+'</span><span class="vi">'+esc(u.vi)+'</span><span class="prog"><i style="width:'+Math.round(d/DAYS.length*100)+'%"></i></span></button>'}).join('');
+ const nx=nextDay();$('today').innerHTML=nx?'▶ Bài hôm nay<small>Chủ đề '+(nx[0]+1)+': '+esc(Y.units[nx[0]].t)+' – ngày '+(nx[1]+1)+'/'+DY().length+'</small>':'🏆 Con đã học xong cả năm!<small>Chọn chủ đề bất kì để ôn</small>';
+ $('units').innerHTML=Y.units.map((u,i)=>{const d=DY().filter((_,j)=>S.done[S.year+'-'+i+'-'+j]).length;return '<button data-u="'+i+'"><span class="e">'+u.e+'</span><span class="w" style="font-size:19px;text-align:center">'+(i+1)+'. '+esc(u.t)+'</span><span class="vi">'+esc(u.vi)+'</span><span class="prog"><i style="width:'+Math.round(d/DY().length*100)+'%"></i></span></button>'}).join('');
  $('why').innerHTML=WHY.map(w=>'<li>'+esc(w[0])+' <a href="'+w[2]+'" target="_blank" rel="noopener">'+esc(w[1])+'</a></li>').join('')}
-function nextDay(){for(let i=0;i<Y.units.length;i++)for(let j=0;j<DAYS.length;j++)if(!S.done[S.year+'-'+i+'-'+j])return [i,j];return null}
-function dayList(i,j){const u=Y.units[i],n=nParts(u);return DAYS[j].map(k=>{if(/^(learn|find)[BC]$/.test(k)&&PART[k.slice(-1)]>=n)return k==='learnB'?'pat':k==='findB'?'find':k==='learnC'?'pattern':'riddle';if(/2$/.test(k)&&(u.stories||[]).length<2)return k.slice(0,-1);return k}).map(k=>ACT[k]&&ACT[k].min&&i<ACT[k].min?(k==='count'||k==='two'?'pattern':'find'):k)}
+function nextDay(){for(let i=0;i<Y.units.length;i++)for(let j=0;j<DY().length;j++)if(!S.done[S.year+'-'+i+'-'+j])return [i,j];return null}
+function dayList(i,j){const u=Y.units[i],n=nParts(u);return DY()[j].map(k=>{if(/^(learn|find)[BC]$/.test(k)&&PART[k.slice(-1)]>=n)return k==='learnB'?'pat':k==='findB'?'find':k==='learnC'?'pattern':'riddle';if(/2$/.test(k)&&(u.stories||[]).length<2)return k.slice(0,-1);return k}).map(k=>ACT[k]&&ACT[k].min&&i<ACT[k].min?(k==='count'||k==='two'?'pattern':'find'):k)}
 function runDay(i,j){ui=i;U=Y.units[i];startActs(dayList(i,j),()=>{S.done[S.year+'-'+i+'-'+j]=1;store();$('ttl').textContent='Hôm nay xong rồi!';$('stage').innerHTML='<div class="big">🏆</div><p class="cap">Hẹn con ngày mai nhé!</p><div class="top"><button id="back">🏠 Về trang đầu</button></div>';$('dots').textContent='';$('back').onclick=home;say('See you tomorrow!')})}
 function openUnit(i){hush();run=null;cur=null;ui=i;U=Y.units[i];view('vUnit');$('ttl').textContent=(i+1)+'. '+U.t;
- $('days').innerHTML=DAYS.map((_,j)=>'<button data-d="'+j+'" class="'+(S.done[S.year+'-'+i+'-'+j]?'dn':'')+'">'+(S.done[S.year+'-'+i+'-'+j]?'✓':j+1)+'</button>').join('');
- const ks=Object.keys(ACT).filter(k=>!(ACT[k].min&&i<ACT[k].min));$('acts').innerHTML=ks.map(k=>'<button data-k="'+k+'">'+ACT[k].n+'</button>').join('');
+ $('days').innerHTML=DY().map((_,j)=>'<button data-d="'+j+'" class="'+(S.done[S.year+'-'+i+'-'+j]?'dn':'')+'">'+(S.done[S.year+'-'+i+'-'+j]?'✓':j+1)+'</button>').join('');
+ const ks=Object.keys(ACT).filter(k=>!(ACT[k].min&&i<ACT[k].min)&&!(ACT[k].y&&S.year<ACT[k].y)&&!(Y.days&&k==='clap'));$('acts').innerHTML=ks.map(k=>'<button data-k="'+k+'">'+ACT[k].n+'</button>').join('');
  $('song').hidden=!U.link;if(U.link)$('song').innerHTML='Bài hát thật cho chủ đề này (British Council, miễn phí, bố mẹ mở cùng con): <a href="'+BC+U.link[1]+'" target="_blank" rel="noopener">'+esc(U.link[0])+'</a>'}
 $('years').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;S.year=+b.dataset.y;store();home()};
 $('today').onclick=()=>{const nx=nextDay();if(nx)runDay(nx[0],nx[1])};
