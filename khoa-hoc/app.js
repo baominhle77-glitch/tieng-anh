@@ -17,11 +17,16 @@ function pick(){try{VIS=speechSynthesis.getVoices().filter(function(x){return /^
 try{pick();speechSynthesis.onvoiceschanged=pick}catch(e){}
 function say(list,cb){var my=++tok;lastSay=[].concat(list);var done=false;
  function end(){if(done||my!==tok)return;done=true;if(cb)cb()}
- try{speechSynthesis.cancel();var a=[].concat(list).filter(Boolean);if(!a.length){end();return}
+ try{try{window.AU&&AU.stop()}catch(e){}speechSynthesis.cancel();var a=[].concat(list).filter(Boolean);if(!a.length){end();return}
+  var it=a.map(function(t){return{t:String(t),l:'vi'}});
+  if((S.gv===1||(S.gv!==0&&window.AU_VI==='hoaimy'))&&window.AU&&AU.can(it)){AU.play(it,(S.rate||.85)/.85,end,function(){if(my===tok){try{tts(a,end)}catch(e){setTimeout(end,300)}}});return}
+  tts(a,end);
+ }catch(e){setTimeout(end,300)}}
+function tts(a,end){try{speechSynthesis.cancel();
   a.forEach(function(t,i){t=String(t).normalize('NFC');var u=new SpeechSynthesisUtterance(t);u.lang='vi-VN';if(vvoice)u.voice=vvoice;u.rate=S.rate||.85;if(i===a.length-1){u.onend=end;u.onerror=end}speechSynthesis.speak(u)});
   setTimeout(end,1500+a.join(' ').length*110);
  }catch(e){setTimeout(end,300)}}
-function hush(){tok++;try{speechSynthesis.cancel()}catch(e){}}
+function hush(){tok++;try{window.AU&&AU.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 var unlocked=false;['pointerdown','touchend','click'].forEach(function(ev){document.addEventListener(ev,function(){if(unlocked)return;unlocked=true;try{var u=new SpeechSynthesisUtterance(' ');u.volume=0;u.lang='vi-VN';speechSynthesis.speak(u)}catch(e){}},true)});
 document.getElementById('bSay').onclick=function(){say(lastSay)};
 document.getElementById('bHome').onclick=function(){home()};
