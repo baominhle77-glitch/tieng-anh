@@ -75,7 +75,7 @@ function lesson(i){hush();var L=Y().bai[i];
 function nextLesson(){var b=Y().bai;for(var i=0;i<b.length;i++)if(!S.d[S.y+'-'+i])return i;return 0}
 function sources(i){hush();var L=Y().bai[i],NG=window.KH.NG;$m.innerHTML='';var c=el('div','card src');
  c.innerHTML='<h2>📚 Nguồn bài '+esc(L.t)+'</h2><p class="par">Mỗi câu trong bài lấy từ các nguồn dưới đây (đọc ngày 16–17/12/2026). Câu đố là tự viết, chỉ hỏi lại ý đã có nguồn.</p>';
- var ks=(L.n||[]).concat(['ml']);ks.forEach(function(k){var s=NG[k];if(s)c.appendChild(el('p','par','<a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(s.t)+'</a>'))});
+ var ks=(L.n||[]).concat([Y().ml||'ml']);ks.forEach(function(k){var s=NG[k];if(s)c.appendChild(el('p','par','<a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(s.t)+'</a>'))});
  $m.appendChild(c);addRow(c,btn('go','Về trang đầu',home))}
 function home(){hush();$m.innerHTML='';var y=Y(),ni=nextLesson();
  if(!hasVoice)$m.appendChild(el('div','note','🔈 Máy chưa thấy giọng đọc tiếng Việt. Bố mẹ vào Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt, tải một giọng (ví dụ Linh), rồi mở lại trang.'));
