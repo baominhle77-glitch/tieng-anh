@@ -94,6 +94,7 @@ details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;alig
 <div id="stage"></div>
 </section>
 </main>
+<script src="compat.js"></script>
 <script src="nam1.js"></script>
 <script src="nam2.js"></script>
 <script src="nam3.js"></script>
@@ -112,14 +113,14 @@ S.done=S.done||{};S.rev=S.rev||{};S.year=B[S.year]?S.year:1;
 function store(){try{localStorage.setItem('ta2',JSON.stringify(S))}catch(e){}}
 // ---------- giọng đọc ----------
 let voice=null,vvoice=null,tok=0;
-function pick(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en[-_]US/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;vvoice=v.find(x=>/^vi/i.test(x.lang))||null}catch(e){}}
+function pick(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en[-_]US/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;const vs=v.filter(x=>/^vi/i.test(x.lang));vvoice=vs.find(x=>/enhanced|premium|nâng cao|cao cấp/i.test(x.name))||vs.find(x=>x.localService)||vs[0]||null}catch(e){}}
 try{pick();speechSynthesis.onvoiceschanged=pick}catch(e){}
 function say(list,done,rate){const my=++tok;let fin=false;const end=()=>{if(!fin&&my===tok){fin=true;done&&done()}};
  try{speechSynthesis.cancel();const a=[].concat(list).filter(Boolean).filter(t=>typeof t==='string'||(vvoice&&S.vi!==0));if(!a.length){end();return}
-  a.forEach((t,i)=>{const vi=typeof t!=='string';const u=new SpeechSynthesisUtterance(vi?t.vi:t);u.lang=vi?'vi-VN':'en-US';if(vi?vvoice:voice)u.voice=vi?vvoice:voice;u.rate=vi?1:(rate||.8);if(i===a.length-1){u.onend=end;u.onerror=end}speechSynthesis.speak(u)});
+  a.forEach((t,i)=>{const vi=typeof t!=='string';let tx=vi?String(t.vi).normalize('NFC'):t;if(vi&&/^[^\s.,!?;:…]+$/.test(tx))tx+='.';const u=new SpeechSynthesisUtterance(tx);u.lang=vi?'vi-VN':'en-US';if(vi?vvoice:voice)u.voice=vi?vvoice:voice;u.rate=vi?1:(rate||.8);if(i===a.length-1){u.onend=end;u.onerror=end}speechSynthesis.speak(u)});
   if(done)setTimeout(end,1500+a.map(t=>t.vi||t).join(' ').length*140)}catch(e){end()}}
 function hush(){tok++;try{speechSynthesis.cancel()}catch(e){}}
-let unlocked=false;document.addEventListener('pointerdown',()=>{if(unlocked)return;unlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},true);
+let unlocked=false;['pointerdown','touchend','click'].forEach(ev=>document.addEventListener(ev,()=>{if(unlocked)return;unlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},true));
 // ---------- hình ----------
 const COL={red:'#e53935',blue:'#1e88e5',yellow:'#fdd835',green:'#43a047',orange:'#fb8c00',pink:'#ec407a',purple:'#8e24aa'};
 const SH={circle:c=>'<circle cx="50" cy="50" r="40" fill="'+c+'"/>',square:c=>'<rect x="12" y="12" width="76" height="76" rx="4" fill="'+c+'"/>',
@@ -210,7 +211,7 @@ function finish(){cur=null;setDots();$('stage').innerHTML='<div class="big">🌟
  say(R(PRAISE),()=>setTimeout(nextAct,800))}
 function round(total,make){cur={total,got:0,make};setDots();make()}
 function good(b,extra){if(!cur||cur.lock)return;cur.lock=true;if(b)b.classList.add('right');cur.got++;setDots();const done=cur.got>=cur.total;
- say([R(PRAISE)].concat((extra||[]).map(x=>x.charAt(0).toUpperCase()+x.slice(1))),()=>setTimeout(()=>{if(!cur)return;cur.lock=false;done?finish():cur.make()},400))}
+ say([R(PRAISE)].concat((extra||[]).map(x=>x.charAt(0).toUpperCase()+x.slice(1))),()=>setTimeout(()=>{if(!cur)return;cur.lock=false;done?finish():cur.make&&cur.make()},400))}
 function bad(b,hintEl,again){if(cur&&cur.lock)return;if(b){b.classList.add('wrong');setTimeout(()=>b.classList.remove('wrong'),700)}
  cur.miss=(cur.miss||0)+1;
  if(cur.miss>=2&&hintEl){hintEl.classList.add('hint');say(['Look! Here it is.'],()=>{})}
@@ -236,7 +237,7 @@ const G={
  sent(){const objs=['star','heart','fish'].concat(ui>=7?['ball','car']:[]),cols=Object.keys(COL),useSize=ui>=9;
   round(5,()=>{const t={o:R(objs),c:R(cols),s:useSize?R(['big','small']):'big'};const ds=[];
    const alt=(o)=>{const k=JSON.stringify(o);if(k!==JSON.stringify(t)&&!ds.some(d=>JSON.stringify(d)===k))ds.push(o)};
-   alt({...t,c:R(cols.filter(c=>c!==t.c))});if(useSize)alt({...t,s:t.s==='big'?'small':'big'});alt({...t,o:R(objs.filter(o=>o!==t.o))});
+   alt(Object.assign({},t,{c:R(cols.filter(c=>c!==t.c))}));if(useSize)alt(Object.assign({},t,{s:t.s==='big'?'small':'big'}));alt(Object.assign({},t,{o:R(objs.filter(o=>o!==t.o))}));
    let guard=0;while(ds.length<3&&guard++<30)alt({o:R(objs),c:R(cols),s:useSize?R(['big','small']):'big'});
    const ch=shuf([t,...ds.slice(0,3)]);const q='Touch the '+(useSize?t.s+' ':'')+t.c+' '+t.o+'.';
    choose(grid(ch.map(x=>({html:svg(x.o,COL[x.c],x.s==='big'?110:62),label:x.c+' '+x.o}))),q,ch.indexOf(t),b=>good(b,['The '+(useSize?t.s+' ':'')+t.c+' '+t.o+'.']))})},
@@ -264,7 +265,7 @@ const G={
   round(6,()=>{const c=R(two),w=R(by[c]),q='Is it '+CATA[c1]+' or '+CATA[c2]+'? '+w[1]+'.';
    const top='<div class="scene" style="min-height:120px">'+picHTML(w[0])+'</div><div style="height:14px"></div>';
    choose(top+grid(two.map(k=>({html:'<span class="e">'+CATI[k]+'</span>',w:CATN[k],label:CATN[k]})),false,'g2'),q,two.indexOf(c),b=>good(b,['Yes! The '+w[1]+' is '+CATA[c]+'.']))})},
- cmp(){const things=allBefore(ui).concat(Y!==B[1]?B[1].units.flatMap(u=>u.words.map(w=>({w}))):[]).map(x=>x.w).filter(w=>['animal','food','toy'].includes(w[4])&&!['rice','bread','milk','mango','box','water','noodles','grapes','juice','ice cream','potato','tomato','beans','fries','meat','candy','chocolate','mouse','sheep','lemonade','teddy bear'].includes(w[1])&&/^\p{Extended_Pictographic}/u.test(w[0]));
+ cmp(){const things=allBefore(ui).concat(Y!==B[1]?B[1].units.flatMap(u=>u.words.map(w=>({w}))):[]).map(x=>x.w).filter(w=>['animal','food','toy'].includes(w[4])&&!['rice','bread','milk','mango','box','water','noodles','grapes','juice','ice cream','potato','tomato','beans','fries','meat','candy','chocolate','mouse','sheep','lemonade','teddy bear'].includes(w[1])&&EMO_START.test(w[0]));
   round(4,()=>{const w=R(things);if(Math.random()<.5){let a=1+Math.floor(Math.random()*6),b=1+Math.floor(Math.random()*6);if(a===b)b=a<6?a+1:a-1;
     const pl=w[1].endsWith('s')||w[1]==='fish'?w[1]:w[1]+'s',q='Which box has more '+pl+'?',ch=[a,b];
     choose(grid(ch.map(n=>({html:'<span style="font-size:42px;line-height:1.2">'+w[0].repeat(n)+'</span>',label:n+' '+pl})),false,'g2'),q,a>b?0:1,bt=>good(bt,[NUMW[Math.max(a,b)-1]+' is more than '+NUMW[Math.min(a,b)-1]+'.']))}
@@ -350,7 +351,7 @@ const G={
    say([w[1],'Now you say it.'])})},
  pat(){const ps=shuf(U.pats);let k=0;round(Math.min(5,ps.length),()=>{const p=ps[k++%ps.length],ch=shuf([p[1],...p[2]]);
    choose(grid(ch.map(x=>({html:picHTML(x),label:''}))),['Listen.',p[0],'Which picture?'],ch.indexOf(p[1]),b=>good(b,[p[0]]))})},
- clap(){const sy=Y.syl||B[1].syl||{},pool=allBefore(Math.max(ui,Y.units.length>4?4:ui)).map(x=>x.w).filter(w=>sy[w[1]]&&/^\p{Extended_Pictographic}/u.test(w[0]));
+ clap(){const sy=Y.syl||B[1].syl||{},pool=allBefore(Math.max(ui,Y.units.length>4?4:ui)).map(x=>x.w).filter(w=>sy[w[1]]&&EMO_START.test(w[0]));
   if(pool.length<4){G.find();return}const ws=shuf(pool);let k=0;
   round(5,()=>{const w=ws[k++%ws.length],n=sy[w[1]],opts=[1,2,3,4];const q=[w[1]+'.','Clap with me. '+w[1]+'.','How many claps?'];
    choose('<div class="scene" style="min-height:120px">'+picHTML(w[0])+'</div><div style="height:12px"></div>'+grid(opts.map(x=>({html:'<span class="e" style="font-size:34px">'+'👏'.repeat(x)+'</span>',w:String(x),label:String(x)})),false,'g2'),
@@ -361,7 +362,7 @@ const G={
    choose('<div class="scene" style="min-height:110px">'+picHTML(base[0])+'</div><div style="height:12px"></div>'+grid(ch.map(x=>({html:picHTML(x[0]),w:x[1],label:x[1]}))),
     q,ch.indexOf(ans),b=>good(b,[base[1]+', '+ans[1]+'. They rhyme!']))})},
  first(){const bad1=w=>/^(ch|sh|th|ph|wh|kn|wr|qu)/.test(w)||/^[cg][eiy]/.test(w)||/^[aeiou]/.test(w)||/[^a-z]/.test(w);
-  const pool=Y.units.slice(0,ui+1).flatMap(u=>u.words).filter(w=>!bad1(w[1])&&/^\p{Extended_Pictographic}/u.test(w[0]));const by={};
+  const pool=Y.units.slice(0,ui+1).flatMap(u=>u.words).filter(w=>!bad1(w[1])&&EMO_START.test(w[0]));const by={};
   pool.forEach(w=>{const c=w[1][0]==='c'?'k':w[1][0];if(!(by[c]=by[c]||[]).some(x=>x[1]===w[1]))by[c].push(w)});const ls=Object.keys(by).filter(c=>by[c].length>=2);
   if(ls.length<3){G.find();return}
   round(5,()=>{const c=R(ls),two=shuf(by[c]).slice(0,2),base=two[0],ans=two[1],oth=shuf(ls.filter(x=>x!==c)).slice(0,2).map(x=>R(by[x])),ch=shuf([ans,...oth]);
@@ -424,7 +425,7 @@ function gmix(key,n){const g=GP(),p=gpt(),own=shuf(p[key]);
  const rev=shuf(pts.flatMap(q=>q[key]));const res=[];let a=0,b=0;
  for(let i=0;i<n;i++){if(i%3===2&&rev.length)res.push(rev[b++%rev.length]);else res.push(own[a++%own.length])}return res}
 let PICS=null;const wpic=w=>{if(S.year!==1)return '';if(!PICS){PICS={};for(const u of B[1].units)for(const x of u.words)PICS[x[1].toLowerCase()]=x[0]}
- const k=w.toLowerCase().replace(/[^a-z' -]/g,'');const p=PICS[k]||PICS[k.replace(/s$/,'')];return p&&/^\p{Extended_Pictographic}/u.test(p)?'<span class="e">'+p+'</span>':''};
+ const k=w.toLowerCase().replace(/[^a-z' -]/g,'');const p=PICS[k]||PICS[k.replace(/s$/,'')];return p&&EMO_START.test(p)?'<span class="e">'+p+'</span>':''};
 G.gram=function(){const p=gpt();if(!p){G.find();return}cur={total:1,got:0};setDots();
  $('stage').innerHTML='<div class="gbox"><b>'+esc(p.t)+'</b><p>'+esc(p.vi)+'</p></div>'+
   p.ex.map((e,i)=>'<button class="gex" data-i="'+i+'">🔊 '+esc(e[0])+'<small>'+esc(e[1])+'</small></button>').join('')+
