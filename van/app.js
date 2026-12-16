@@ -46,7 +46,7 @@ const L=Y.bai.map((s,ix)=>{const f=s.split('|');const am=(f[1]||'').trim().split
  const dc=f[1]==='đọc';if(dc)am.length=0;
  return{ix,t:f[0],on:f[1]==='ôn',doc:dc,am:f[1]==='ôn'?[]:am.map(a=>a.replace(/^v:/,'')),van:am.filter(a=>a.startsWith('v:')).map(a=>a.slice(2)),cons:am.filter(a=>!a.startsWith('v:')&&!VW.includes(a)),vow:am.filter(a=>a.length===1&&VW.includes(a)),dau:(f[2]||'').split(' ').filter(Boolean).map(k=>DAU[k]),
   tu:(f[3]||'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(EMO_WORD);return m?{e:m[1],w:m[2]}:{e:'',w:x}}),
-  cau:(f[4]||'').split(';').map(x=>x.trim()).filter(Boolean),truyen:f[5]!=null&&f[5]!==''?+f[5]:-1,tho:f[6]!=null&&f[6]!==''?+f[6]:-1,lt:(f[7]||'//').split('/').map(x=>x.split(',').map(y=>y.trim()).filter(Boolean)),ct:f[8]||'',chu:f[9]||''}});
+  cau:(f[4]||'').split(';').map(x=>x.trim()).filter(Boolean),truyen:f[5]!=null&&f[5]!==''?+f[5]:-1,tho:f[6]!=null&&f[6]!==''?+f[6]:-1,lt:(f[7]||'//').split('/').map(x=>x.split(',').map(y=>y.trim()).filter(Boolean)),ct:f[8]||'',chu:f[9]||'',ss:(f[10]||'').split('~')}});
 /* điều đã học tới bài i */
 const KN=[];{let c=new Set(),v=new Set(),vn=new Set(),d=new Set();L.forEach((l,i)=>{l.cons.forEach(x=>c.add(x));l.vow.forEach(x=>v.add(x));l.van.forEach(x=>vn.add(x));l.dau.forEach(x=>d.add(x));KN[i]={c:new Set(c),v:new Set(v),vn:new Set(vn),d:new Set(d)}})}
 function canRead(word,i){if(YR>1)return true;const k=KN[i];return sylls(word).every(s=>{const p=split(s);if(p.i&&!k.c.has(p.i))return false;if(p.t&&!k.d.has(p.t))return false;if(!p.v)return p.i==='gi';
@@ -170,20 +170,29 @@ T.xepcau=(i,done)=>{const ss=sentPool(i).map(x=>x.c).filter(c=>{const n=c.split(
   order.forEach(o=>{const b=el('button','',esc(o.w));b.onclick=()=>{if(b.disabled)return;if(o.w===ws[need]){b.disabled=true;b.classList.add('right');built.push(o.w);line.textContent=built.join(' ');need++;if(need>=ws.length){if(!miss)stars++;k++;say([praise(),c],one)}else say(o.w.replace(/[.,!?]/g,''))}else{miss=true;b.classList.add('wrong');setTimeout(()=>b.classList.remove('wrong'),400);say(['Chưa đúng. Câu là',c])}};g.append(b)});
   say(['Con nghe câu này',c,'Con bấm các từ cho đúng thứ tự nhé.'])}
  one()};
+const KC=[['Ai là gì?','🪪','giới thiệu'],['Ai làm gì?','🏃','kể hoạt động'],['Ai thế nào?','🌈','nói đặc điểm']];
+T.kieucau=(i,done)=>{const src=[];for(let j=i;j>=0&&src.length<12;j--)if(L[j].cau.length===3)L[j].cau.forEach((c,k)=>src.push({c,k,b:j}));if(src.length<3)return T.dau(i,done);
+ const cur=src.filter(x=>x.b===i);const pk=shuf(cur.length?cur.concat(shuf(src.filter(x=>x.b!==i)).slice(0,2)):src).slice(0,5);
+ quiz('Kiểu câu',pk.map(x=>({q:['Con nghe câu này',x.c,'Câu này thuộc kiểu câu nào?'],show:'<div class="line">'+esc(x.c)+'</div>',ch:KC.map((t,k)=>({v:k,ok:k===x.k,h:'<span class="e">'+t[1]+'</span>'+t[0],after:['Câu '+t[0]+' dùng để '+t[2]+'.',x.c]}))})),done)};
+T.sosanh=(i,done)=>{const src=[];for(let j=0;j<L.length;j++)if(L[j].ss.length===3&&L[j].ss[2])src.push({a:L[j].ss,b:j});const pool=src.filter(x=>x.b<=i);if(src.length<3||!pool.length)return T.tuvung(i,done);
+ const cur=pool.filter(x=>x.b===i);const pk=uniq(cur.concat(shuf(pool))).slice(0,3);
+ quiz('So sánh',pk.map(x=>{const [A,m,B]=x.a;const others=shuf(src.filter(y=>y.a[2]!==B)).slice(0,2).map(y=>y.a[2]);return{q:['Con nghe',A+' '+m+' gì?','Con chọn từ đúng nhé.'],show:'<div class="line">'+esc(A+' '+m)+' ___</div>',ch:shuf([B].concat(others)).map(w=>({v:w,ok:w===B,h:esc(w),after:[A+' '+m+' '+B+'.']}))}}),done)};
 // 12. Ôn tập: trộn trò của các bài đã học
 T.on=(i,done)=>{const past=[];for(let j=0;j<i;j++)if(!L[j].on)past.push(j);if(!past.length)return T.nhan(i,done);
  const w=past.map(j=>({j,w:1+(S.d[j]?0:2)+((i-j)%7===0?2:0)}));let tot=w.reduce((a,b)=>a+b.w,0),r=Math.random()*tot,j=past[past.length-1];for(const x of w){r-=x.w;if(r<=0){j=x.j;break}}
- const kind=R(YR>1?['phanloai','dau','xepcau','chinhta','tuvung','docau','doctu']:['nhan','ghep','doctu','chinhta','tuvung','docau','amvan']);T[kind](j,done)};
+ const kind=R(YR>2?['kieucau','sosanh','phanloai','dau','xepcau','chinhta','tuvung','docau']:YR>1?['phanloai','dau','xepcau','chinhta','tuvung','docau','doctu']:['nhan','ghep','doctu','chinhta','tuvung','docau','amvan']);T[kind](j,done)};
 const KINDS0=[['nhan','🔤','Nhận biết chữ'],['amvan','🎵','Âm và vần'],['ghep','🧩','Ghép tiếng'],['doctu','📖','Đọc từ'],['docau','📜','Đọc câu'],['truyen','📚','Đọc hiểu truyện'],['chinhta','✏️','Chính tả'],['viet','🖍️','Tập viết'],['tuvung','🖼️','Từ ngữ'],['kechuyen','🗣️','Kể chuyện'],['tho','🎶','Thơ, đồng dao'],['on','🔁','Ôn tập']];
 /* ===== Kế hoạch buổi học ===== */
-const KINDS=YR>1?[['phanloai','🗂️','Từ chỉ sự vật, hoạt động'],['dau','❗','Dấu câu'],['xepcau','🧱','Xếp câu']].concat(KINDS0.slice(3)):KINDS0;
+const KINDS=YR>1?(YR>2?[['kieucau','🪪','Kiểu câu Ai là gì, làm gì, thế nào'],['sosanh','🔗','So sánh']]:[]).concat([['phanloai','🗂️','Từ chỉ sự vật, hoạt động'],['dau','❗','Dấu câu'],['xepcau','🧱','Xếp câu']]).concat(KINDS0.slice(3)):KINDS0;
 const PD2=[['truyen','phanloai','viet'],['docau','dau','chinhta','kechuyen'],['truyen','xepcau','tuvung','tho'],['on','phanloai','dau','xepcau']];
 const PL=[['nhan','amvan','tuvung','viet'],['ghep','doctu','chinhta','viet'],['docau','ghep','tuvung','tho'],['chinhta','doctu','truyen','on']];
 const PO=[['truyen','on','tho'],['kechuyen','on','chinhta'],['tho','on','docau','viet'],['on','on','doctu','ghep']];
 const NB=4;
 const PD=[['truyen','tuvung','viet'],['docau','chinhta','kechuyen'],['truyen','doctu','tho'],['on','chinhta','docau','viet']];
 const PO2=[['on','phanloai','dau','kechuyen'],['on','xepcau','chinhta','tho'],['on','dau','tuvung','docau'],['on','on','phanloai','xepcau']];
-function plan(i,b){if(YR>1)return (L[i].on?PO2:PD2)[b%NB];return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
+const PD3=[['truyen','kieucau','viet'],['docau','sosanh','chinhta','kechuyen'],['truyen','phanloai','xepcau','tho'],['on','dau','kieucau','sosanh']];
+const PO3=[['on','kieucau','sosanh','kechuyen'],['on','xepcau','chinhta','tho'],['on','dau','phanloai','docau'],['on','on','kieucau','sosanh']];
+function plan(i,b){if(YR>2)return (L[i].on?PO3:PD3)[b%NB];if(YR>1)return (L[i].on?PO2:PD2)[b%NB];return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
 function nextLesson(){for(let i=0;i<L.length;i++)if((S.d[i]||0)<NB)return i;return L.length-1}
 function runList(i,list,cb){let k=0;const step=()=>{if(k>=list.length){cb();return}const kind=list[k++];try{T[kind](i,()=>step())}catch(e){console.error(e);step()}};step()}
 function today(){const i=nextLesson(),b=(S.d[i]||0)%NB;runList(i,plan(i,b),()=>{S.d[i]=(S.d[i]||0)+1;store();doneDay(i)})}
