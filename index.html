@@ -77,7 +77,7 @@ details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;alig
 <details><summary>Vì sao sách làm thế này (có nguồn)</summary><ul id="why"></ul></details>
 <p>Khi con mới bắt đầu, máy đọc cả nghĩa tiếng Việt và nói hướng dẫn mỗi trò bằng tiếng Việt (cần máy có giọng tiếng Việt). Khi con đã quen, bố mẹ có thể tắt.</p>
 <p>Lần đầu: bật âm lượng, tắt chế độ im lặng, rồi bấm nút dưới.</p>
-<button id="voice">Kiểm tra giọng đọc</button> <button id="viT"></button>
+<button id="voice">Kiểm tra giọng đọc</button> <button id="viT"></button> <button id="gvT"></button>
 <p id="vinfo"></p>
 </div>
 </section>
@@ -102,6 +102,9 @@ details summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;alig
 <script src="nam5.js"></script>
 <script src="ngu-phap.js"></script>
 <script src="tu-them.js"></script>
+<script src="audio.js"></script>
+<script src="au/en.js"></script>
+<script src="au/vi.js"></script>
 <script>
 {
 const B=window.BOOKS||{},$=id=>document.getElementById(id),R=a=>a[Math.floor(Math.random()*a.length)];
@@ -113,13 +116,17 @@ S.done=S.done||{};S.rev=S.rev||{};S.year=B[S.year]?S.year:1;
 function store(){try{localStorage.setItem('ta2',JSON.stringify(S))}catch(e){}}
 // ---------- giọng đọc ----------
 let voice=null,vvoice=null,tok=0;
-function pick(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en[-_]US/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;const vs=v.filter(x=>/^vi/i.test(x.lang));vvoice=vs.find(x=>/enhanced|premium|nâng cao|cao cấp/i.test(x.name))||vs.find(x=>x.localService)||vs[0]||null}catch(e){}}
+function pick(){try{const v=speechSynthesis.getVoices();const NOV=/Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley/i;const en=v.filter(x=>/^en/i.test(x.lang)&&!NOV.test(x.name)),us=en.filter(x=>/en[-_]US/i.test(x.lang));voice=us.find(x=>/premium|enhanced|nâng cao|cao cấp/i.test(x.name))||us.find(x=>/Samantha|Ava|Allison|Susan|Zoe|Nicky|Google US English/i.test(x.name))||en.find(x=>/premium|enhanced/i.test(x.name))||us.find(x=>x.localService)||us[0]||en[0]||v.find(x=>/^en/i.test(x.lang))||null;const vs=v.filter(x=>/^vi/i.test(x.lang));vvoice=vs.find(x=>/enhanced|premium|nâng cao|cao cấp/i.test(x.name))||vs.find(x=>x.localService)||vs[0]||null}catch(e){}}
 try{pick();speechSynthesis.onvoiceschanged=pick}catch(e){}
-function say(list,done,rate){const my=++tok;let fin=false;const end=()=>{if(!fin&&my===tok){fin=true;done&&done()}};
- try{speechSynthesis.cancel();const a=[].concat(list).filter(Boolean).filter(t=>typeof t==='string'||(vvoice&&S.vi!==0));if(!a.length){end();return}
+function ttsEn(list,rate,end,done){const a=list.filter(t=>typeof t==='string'||vvoice);if(!a.length){end();return}
   a.forEach((t,i)=>{const vi=typeof t!=='string';let tx=vi?String(t.vi).normalize('NFC'):t;if(vi&&/^[^\s.,!?;:…]+$/.test(tx))tx+='.';const u=new SpeechSynthesisUtterance(tx);u.lang=vi?'vi-VN':'en-US';if(vi?vvoice:voice)u.voice=vi?vvoice:voice;u.rate=vi?1:(rate||.8);if(i===a.length-1){u.onend=end;u.onerror=end}speechSynthesis.speak(u)});
-  if(done)setTimeout(end,1500+a.map(t=>t.vi||t).join(' ').length*140)}catch(e){end()}}
-function hush(){tok++;try{speechSynthesis.cancel()}catch(e){}}
+  if(done)setTimeout(end,1500+a.map(t=>t.vi||t).join(' ').length*140)}
+function say(list,done,rate){const my=++tok;let fin=false;const end=()=>{if(!fin&&my===tok){fin=true;done&&done()}};
+ try{try{window.AU&&AU.stop()}catch(e){}speechSynthesis.cancel();const a=[].concat(list).filter(Boolean).filter(t=>typeof t==='string'||((vvoice||window.AU)&&S.vi!==0));if(!a.length){end();return}
+  const it=a.map(t=>typeof t==='string'?{t:t,l:'en'}:{t:String(t.vi),l:'vi'});
+  if(S.gv!==0&&window.AU&&AU.can(it)){AU.play(it,(rate||.8)/.8,end,()=>{if(my===tok){try{ttsEn(a,rate,end,done)}catch(e){end()}}});return}
+  ttsEn(a,rate,end,done)}catch(e){end()}}
+function hush(){tok++;try{window.AU&&AU.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 let unlocked=false;['pointerdown','touchend','click'].forEach(ev=>document.addEventListener(ev,()=>{if(unlocked)return;unlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},true));
 // ---------- hình ----------
 const COL={red:'#e53935',blue:'#1e88e5',yellow:'#fdd835',green:'#43a047',orange:'#fb8c00',pink:'#ec407a',purple:'#8e24aa'};
@@ -205,7 +212,7 @@ function startActs(list,onDone){run={list,i:0,onDone};nextAct()}
 function nextAct(){if(!run)return;if(run.i>=run.list.length){const f=run.onDone;run=null;f&&f();return}
  let k=run.list[run.i++];pi=-1;si=0;if(/^(learn|find)[ABC]$/.test(k)){pi=PART[k.slice(-1)];k=k.slice(0,-1)}if(k==='phon')k=ui<5?'clap':ui<11?'rhyme':'first';if(/2$/.test(k)){si=1;k=k.slice(0,-1)}
  view('vAct');const a=ACT[k+(si?'2':'')]||ACT[k];$('ttl').textContent=a.n;$('tip').textContent=a.vi;$('stage').innerHTML='';
- if(vvoice&&S.vi!==0&&!told[k]){told[k]=1;say([{vi:a.vi}],()=>G[k]())}else G[k]()}
+ if((vvoice||window.AU)&&S.vi!==0&&!told[k]){told[k]=1;say([{vi:a.vi}],()=>G[k]())}else G[k]()}
 const told={};
 function finish(){cur=null;setDots();$('stage').innerHTML='<div class="big">🌟</div><p class="cap">Xong rồi! Con giỏi quá.</p>';
  say(R(PRAISE),()=>setTimeout(nextAct,800))}
@@ -401,6 +408,7 @@ $('voice').onclick=()=>{pick();const vi=$('vinfo');
  say(['Hello! I am ready.',{vi:'Xin chào, cô sẵn sàng rồi.'}]);vi.textContent=(vvoice?'Có giọng tiếng Việt: '+vvoice.name+'. ':'Máy chưa có giọng tiếng Việt nên sẽ chỉ đọc tiếng Anh. ')+(voice?'Đã tìm thấy giọng tiếng Anh: '+voice.name+'. Nếu không nghe tiếng, bật âm lượng và tắt chế độ im lặng.':'Chưa thấy giọng tiếng Anh riêng, máy sẽ thử đọc bằng giọng mặc định.')};
 const viL=()=>{$('viT').textContent=S.vi===0?'Đọc nghĩa tiếng Việt: TẮT':'Đọc nghĩa tiếng Việt: BẬT'};viL();
 $('viT').onclick=()=>{S.vi=S.vi===0?1:0;store();viL()};
+const gvL=()=>{$('gvT').textContent=S.gv===0?'Giọng: của máy (bấm để đổi sang giọng ghi sẵn)':'Giọng: ghi sẵn, rõ nhất (bấm để đổi sang giọng của máy)'};gvL();$('gvT').onclick=()=>{S.gv=S.gv===0?1:0;store();gvL();say(['Hello! I am ready.',{vi:'Xin chào, cô sẵn sàng rồi.'}])};
 // ==== NGỮ PHÁP (bắt đầu) ====
 // Phần Ngữ pháp: học (giải thích tiếng Việt + ví dụ), xếp câu, chọn từ đúng, sửa câu sai; ôn cách quãng
 (function(){
