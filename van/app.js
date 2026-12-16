@@ -46,7 +46,7 @@ const L=Y.bai.map((s,ix)=>{const f=s.split('|');const am=(f[1]||'').trim().split
  const dc=f[1]==='đọc';if(dc)am.length=0;
  return{ix,t:f[0],on:f[1]==='ôn',doc:dc,am:f[1]==='ôn'?[]:am.map(a=>a.replace(/^v:/,'')),van:am.filter(a=>a.startsWith('v:')).map(a=>a.slice(2)),cons:am.filter(a=>!a.startsWith('v:')&&!VW.includes(a)),vow:am.filter(a=>a.length===1&&VW.includes(a)),dau:(f[2]||'').split(' ').filter(Boolean).map(k=>DAU[k]),
   tu:(f[3]||'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(EMO_WORD);return m?{e:m[1],w:m[2]}:{e:'',w:x}}),
-  cau:(f[4]||'').split(';').map(x=>x.trim()).filter(Boolean),truyen:f[5]!=null&&f[5]!==''?+f[5]:-1,tho:f[6]!=null&&f[6]!==''?+f[6]:-1,lt:(f[7]||'//').split('/').map(x=>x.split(',').map(y=>y.trim()).filter(Boolean)),ct:f[8]||'',chu:f[9]||'',ss:(f[10]||'').split('~'),cn:(f[11]||'').split(';')}});
+  cau:(f[4]||'').split(';').map(x=>x.trim()).filter(Boolean),truyen:f[5]!=null&&f[5]!==''?+f[5]:-1,tho:f[6]!=null&&f[6]!==''?+f[6]:-1,lt:(f[7]||'//').split('/').map(x=>x.split(',').map(y=>y.trim()).filter(Boolean)),ct:f[8]||'',chu:f[9]||'',ss:(f[10]||'').split('~'),cn:(f[11]||'').split(';'),dn:(f[12]||'').split('~')}});
 /* điều đã học tới bài i */
 const KN=[];{let c=new Set(),v=new Set(),vn=new Set(),d=new Set();L.forEach((l,i)=>{l.cons.forEach(x=>c.add(x));l.vow.forEach(x=>v.add(x));l.van.forEach(x=>vn.add(x));l.dau.forEach(x=>d.add(x));KN[i]={c:new Set(c),v:new Set(v),vn:new Set(vn),d:new Set(d)}})}
 function canRead(word,i){if(YR>1)return true;const k=KN[i];return sylls(word).every(s=>{const p=split(s);if(p.i&&!k.c.has(p.i))return false;if(p.t&&!k.d.has(p.t))return false;if(!p.v)return p.i==='gi';
@@ -181,13 +181,17 @@ T.chungu=(i,done)=>{const src=[];for(let j=i;j>=0&&src.length<12;j--)if(L[j].cau
  const cur=src.filter(x=>x.b===i);const pk=shuf(cur.length?cur.concat(shuf(src.filter(x=>x.b!==i)).slice(0,2)):src).slice(0,5);
  quiz('Chủ ngữ',pk.map(x=>{const ws=x.c.replace(/[.?!]$/,'').split(' ');const n=x.a.split(' ').length;const opts=uniq([n,Math.max(1,n-1),n+1,n+2].filter(m=>m>=1&&m<ws.length)).slice(0,3);while(opts.length<2&&opts[opts.length-1]+1<ws.length)opts.push(opts[opts.length-1]+1);
   return{q:['Con nghe câu này',x.c,'Bộ phận nào là chủ ngữ, trả lời câu hỏi Ai hoặc Cái gì?'],show:'<div class="line">'+esc(x.c)+'</div>',ch:shuf(opts).map(m=>{const t=ws.slice(0,m).join(' ');return{v:m,ok:m===n,h:esc(t),after:['Chủ ngữ là: '+x.a+'.','Vị ngữ là phần còn lại: '+x.c.slice(x.a.length+1)]}})}}),done)};
+T.dongnghia=(i,done)=>{const src=[];for(let j=0;j<L.length;j++)if(L[j].dn.length===3&&L[j].dn[2])src.push({a:L[j].dn,b:j});const pool=src.filter(x=>x.b<=i);if(src.length<4||!pool.length)return T.chungu(i,done);
+ const cur=pool.filter(x=>x.b===i);const pk=uniq(cur.concat(shuf(pool))).slice(0,4);
+ quiz('Đồng nghĩa, trái nghĩa',pk.map((x,n)=>{const [w,d,t]=x.a;const tr=(n%2===1);const ok=tr?t:d;const others=shuf(src.filter(y=>y.b!==x.b).map(y=>y.a[tr?2:1]).filter(v=>v!==ok&&v!==w&&v!==d&&v!==t)).slice(0,2);const k=tr?'trái nghĩa':'đồng nghĩa';
+  return{q:['Từ nào '+k+' với từ',w+'?'],show:'<div class="line">'+esc(w)+' ↔ ___</div><div class="q">Từ '+k+'</div>',ch:shuf([ok].concat(others)).map(v=>({v,ok:v===ok,h:esc(v),after:[w+' '+k+' với '+ok+'.']}))}}),done)};
 // 12. Ôn tập: trộn trò của các bài đã học
 T.on=(i,done)=>{const past=[];for(let j=0;j<i;j++)if(!L[j].on)past.push(j);if(!past.length)return T.nhan(i,done);
  const w=past.map(j=>({j,w:1+(S.d[j]?0:2)+((i-j)%7===0?2:0)}));let tot=w.reduce((a,b)=>a+b.w,0),r=Math.random()*tot,j=past[past.length-1];for(const x of w){r-=x.w;if(r<=0){j=x.j;break}}
- const kind=R(YR>3?['chungu','kieucau','sosanh','phanloai','dau','xepcau','chinhta','tuvung','docau']:YR>2?['kieucau','sosanh','phanloai','dau','xepcau','chinhta','tuvung','docau']:YR>1?['phanloai','dau','xepcau','chinhta','tuvung','docau','doctu']:['nhan','ghep','doctu','chinhta','tuvung','docau','amvan']);T[kind](j,done)};
+ const kind=R(YR>4?['dongnghia','chungu','kieucau','sosanh','phanloai','dau','xepcau','chinhta','tuvung','docau']:YR>3?['chungu','kieucau','sosanh','phanloai','dau','xepcau','chinhta','tuvung','docau']:YR>2?['kieucau','sosanh','phanloai','dau','xepcau','chinhta','tuvung','docau']:YR>1?['phanloai','dau','xepcau','chinhta','tuvung','docau','doctu']:['nhan','ghep','doctu','chinhta','tuvung','docau','amvan']);T[kind](j,done)};
 const KINDS0=[['nhan','🔤','Nhận biết chữ'],['amvan','🎵','Âm và vần'],['ghep','🧩','Ghép tiếng'],['doctu','📖','Đọc từ'],['docau','📜','Đọc câu'],['truyen','📚','Đọc hiểu truyện'],['chinhta','✏️','Chính tả'],['viet','🖍️','Tập viết'],['tuvung','🖼️','Từ ngữ'],['kechuyen','🗣️','Kể chuyện'],['tho','🎶','Thơ, đồng dao'],['on','🔁','Ôn tập']];
 /* ===== Kế hoạch buổi học ===== */
-const KINDS=YR>1?(YR>3?[['chungu','🎯','Chủ ngữ, vị ngữ']]:[]).concat(YR>2?[['kieucau','🪪','Kiểu câu Ai là gì, làm gì, thế nào'],['sosanh','🔗','So sánh']]:[]).concat([['phanloai','🗂️',YR>3?'Danh từ, động từ, tính từ':'Từ chỉ sự vật, hoạt động'],['dau','❗','Dấu câu'],['xepcau','🧱','Xếp câu']]).concat(KINDS0.slice(3)):KINDS0;
+const KINDS=YR>1?(YR>4?[['dongnghia','↔️','Đồng nghĩa, trái nghĩa']]:[]).concat(YR>3?[['chungu','🎯','Chủ ngữ, vị ngữ']]:[]).concat(YR>2?[['kieucau','🪪','Kiểu câu Ai là gì, làm gì, thế nào'],['sosanh','🔗','So sánh']]:[]).concat([['phanloai','🗂️',YR>3?'Danh từ, động từ, tính từ':'Từ chỉ sự vật, hoạt động'],['dau','❗','Dấu câu'],['xepcau','🧱','Xếp câu']]).concat(KINDS0.slice(3)):KINDS0;
 const PD2=[['truyen','phanloai','viet'],['docau','dau','chinhta','kechuyen'],['truyen','xepcau','tuvung','tho'],['on','phanloai','dau','xepcau']];
 const PL=[['nhan','amvan','tuvung','viet'],['ghep','doctu','chinhta','viet'],['docau','ghep','tuvung','tho'],['chinhta','doctu','truyen','on']];
 const PO=[['truyen','on','tho'],['kechuyen','on','chinhta'],['tho','on','docau','viet'],['on','on','doctu','ghep']];
@@ -198,7 +202,9 @@ const PD3=[['truyen','kieucau','viet'],['docau','sosanh','chinhta','kechuyen'],[
 const PO3=[['on','kieucau','sosanh','kechuyen'],['on','xepcau','chinhta','tho'],['on','dau','phanloai','docau'],['on','on','kieucau','sosanh']];
 const PD4=[['truyen','chungu','viet'],['docau','sosanh','chinhta','kechuyen'],['truyen','phanloai','kieucau','tho'],['on','dau','chungu','xepcau']];
 const PO4=[['on','chungu','sosanh','kechuyen'],['on','phanloai','chinhta','tho'],['on','kieucau','dau','docau'],['on','on','chungu','xepcau']];
-function plan(i,b){if(YR>3)return (L[i].on?PO4:PD4)[b%NB];if(YR>2)return (L[i].on?PO3:PD3)[b%NB];if(YR>1)return (L[i].on?PO2:PD2)[b%NB];return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
+const PD5=[['truyen','dongnghia','viet'],['docau','chungu','chinhta','kechuyen'],['truyen','phanloai','sosanh','tho'],['on','dongnghia','kieucau','xepcau']];
+const PO5=[['on','dongnghia','chungu','kechuyen'],['on','phanloai','chinhta','tho'],['on','sosanh','dau','docau'],['on','on','dongnghia','xepcau']];
+function plan(i,b){if(YR>4)return (L[i].on?PO5:PD5)[b%NB];if(YR>3)return (L[i].on?PO4:PD4)[b%NB];if(YR>2)return (L[i].on?PO3:PD3)[b%NB];if(YR>1)return (L[i].on?PO2:PD2)[b%NB];return (L[i].on?PO:L[i].doc?PD:PL)[b%NB]}
 function nextLesson(){for(let i=0;i<L.length;i++)if((S.d[i]||0)<NB)return i;return L.length-1}
 function runList(i,list,cb){let k=0;const step=()=>{if(k>=list.length){cb();return}const kind=list[k++];try{T[kind](i,()=>step())}catch(e){console.error(e);step()}};step()}
 function today(){const i=nextLesson(),b=(S.d[i]||0)%NB;runList(i,plan(i,b),()=>{S.d[i]=(S.d[i]||0)+1;store();doneDay(i)})}
