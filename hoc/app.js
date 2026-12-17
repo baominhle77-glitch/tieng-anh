@@ -29,7 +29,7 @@ var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1
 '<p class="mut">Bạn đã đọc '+nr+' bài và đã làm luyện tập '+nd+' bài trên máy này.</p>'+
 '<h2>Các mảng</h2>';
 for(var k in MANG){var bs=B.filter(function(b){return b.m===k});var c=bs.filter(function(b){return r[b.id]}).length;h+='<a class="card" href="#mang/'+k+'"><b class="big">'+MANG[k]+'</b><span>'+bs.length+' bài, đã đọc '+c+' bài</span></a>'}
-h+='<h2>Chuyên đề</h2><a class="card" href="#bai/md1"><b class="big">Hiệu ứng Mandela</b><span>4 bài: hiện tượng là gì, giải thích của tâm lý học trí nhớ và khoa học thần kinh, góc xã hội và triết học (kể cả thuyết vũ trụ song song), cách tự kiểm một ký ức của mình.</span></a>';
+h+='<h2>Chuyên đề</h2><a class="card" href="#bai/md1"><b class="big">Hiệu ứng Mandela</b><span>8 bài: hiện tượng là gì; tâm lý học trí nhớ và khoa học thần kinh; góc xã hội; cách tự kiểm một ký ức; vật lý nói gì về đa vũ trụ và máy CERN; triết học về trí nhớ và sự thật; các thuyết giả khoa học và vì sao bị bác; tôn giáo và niềm tin “Kinh Thánh bị đổi chữ”.</span></a>';
 h+='<h2>Luyện tập tổng hợp</h2><p>Mỗi lượt lấy ngẫu nhiên 10 câu hỏi trắc nghiệm từ các bài, làm xong được chấm điểm và xem giải thích.</p><div class="row"><a class="btn pri" href="#luyen/all">Trộn cả 4 mảng</a>';for(k in MANG)h+='<a class="btn" href="#luyen/'+k+'">'+MANG[k]+'</a>';h+='</div>'+
 '<h2>Cách đọc nhãn</h2>'+
 '<div class="y BC"><span class="lb BC">BẰNG CHỨNG</span>Điều có dữ liệu nghiên cứu ủng hộ vững, hoặc là điều nguồn thật sự viết. Ví dụ, câu “Kant cho rằng…” là sự thật về tác phẩm của Kant, chứ không có nghĩa ý của Kant chắc chắn đúng.</div>'+
