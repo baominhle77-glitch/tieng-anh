@@ -1,39 +1,37 @@
-/* Khoa học Năm 2 – theo Tự nhiên và Xã hội 2 (Kết nối tri thức, chương trình GDPT 2018).
-   Mỗi ý lấy từ trang nguồn ghi ở trường n (xem NG). Câu hỏi đố là tự viết, chỉ hỏi lại ý đã có nguồn. */
+/* Khoa học Năm 2 – đối chiếu với SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam).
+   Mỗi câu lấy từ trang sách ghi ở trường n (xem NG). Câu hỏi đố là tự viết, chỉ hỏi lại ý có trong sách. */
 window.KH=window.KH||{};
 (function(){
-var V='https://vietjack.com/tu-nhien-xa-hoi-2-kn/',NG=window.KH.NG=window.KH.NG||{};
-function s(k,t,u){NG[k]={t:t+' (VietJack, giải SGK Tự nhiên và Xã hội 2 Kết nối tri thức)',u:V+u+'.jsp'}}
-NG.ml2={t:'Mục lục Tự nhiên và Xã hội 2, Kết nối tri thức (VietJack)',u:V+'index.jsp'};
-s('h1','Bài 1 Các thế hệ trong gia đình','bai-1-cac-the-he-trong-gia-dinh');
-s('h2','Bài 2 Nghề nghiệp của người lớn trong gia đình','bai-2-nghe-nghiep-cua-nguoi-lon-trong-gia-dinh');
-s('h3','Bài 3 Phòng tránh ngộ độc khi ở nhà','bai-3-phong-tranh-ngo-doc-khi-o-nha');
-s('h4','Bài 4 Giữ sạch nhà ở','bai-4-giu-sach-nha-o');
-s('h6','Bài 6 Chào đón ngày khai giảng','bai-6-chao-don-ngay-khai-giang');
-s('h7','Bài 7 Ngày hội đọc sách của chúng em','bai-7-ngay-hoi-doc-sach-cua-chung-em');
-s('h8','Bài 8 An toàn khi ở trường','bai-8-an-toan-khi-o-truong');
-s('h9','Bài 9 Giữ vệ sinh trường học','bai-9-giu-ve-sinh-truong-hoc');
-s('h11','Bài 11 Hoạt động mua bán hàng hóa','bai-11-hoat-dong-mua-ban-hang-hoa');
-s('h12','Bài 12 Thực hành mua bán hàng hóa','bai-12-thuc-hanh-mua-ban-hang-hoa');
-s('h13','Bài 13 Hoạt động giao thông','bai-13-hoat-dong-giao-thong');
-s('h14','Bài 14 Cùng tham gia giao thông','bai-14-cung-tham-gia-giao-thong');
-s('h16','Bài 16 Thực vật sống ở đâu','bai-16-thuc-vat-song-o-dau');
-s('h17','Bài 17 Động vật sống ở đâu','bai-17-dong-vat-song-o-dau');
-s('h18','Bài 18 Cần làm gì để bảo vệ môi trường sống của thực vật và động vật','bai-18-can-lam-gi-de-bao-ve-moi-truong-song-cua-thuc-vat-va-dong-vat');
-s('h19','Bài 19 Thực vật và động vật quanh em','bai-19-thuc-vat-va-dong-vat-quanh-em');
-s('h21','Bài 21 Tìm hiểu cơ quan vận động','bai-21-tim-hieu-co-quan-van-dong');
-s('h22','Bài 22 Chăm sóc, bảo vệ cơ quan vận động','bai-22-cham-soc-bao-ve-co-quan-van-dong');
-s('h23','Bài 23 Tìm hiểu cơ quan hô hấp','bai-23-tim-hieu-co-quan-ho-hap');
-s('h24','Bài 24 Chăm sóc, bảo vệ cơ quan hô hấp','bai-24-cham-soc-bao-ve-co-quan-ho-hap');
-s('h25','Bài 25 Tìm hiểu cơ quan bài tiết nước tiểu','bai-25-tim-hieu-co-quan-bai-tiet-nuoc-tieu');
-s('h26','Bài 26 Chăm sóc, bảo vệ cơ quan bài tiết nước tiểu','bai-26-cham-soc-bao-ve-co-quan-bai-tiet-nuoc-tieu');
-s('h28','Bài 28 Các mùa trong năm','bai-28-cac-mua-trong-nam');
-s('h29','Bài 29 Một số thiên tai thường gặp','bai-29-mot-so-thien-tai-thuong-gap');
-s('h30','Bài 30 Luyện tập ứng phó với thiên tai','bai-30-luyen-tap-ung-pho-voi-thien-tai');
-/* y: [hình, câu đọc]; q: [câu hỏi, đáp án đúng 'hình#chữ', sai, sai]; nn: ['hình#việc', 1 nên / 0 không nên] */
-window.KH[2]={ten:'Năm 2',ml:'ml2',cd:['Gia đình','Trường học','Cộng đồng địa phương','Thực vật và động vật','Con người và sức khỏe','Trái Đất và bầu trời'],bai:[
-{t:'Các thế hệ trong gia đình',c:0,n:['h1'],y:[
- ['🏡','Có gia đình nhiều thế hệ cùng chung sống.'],
+var NG=window.KH.NG=window.KH.NG||{},U='https://drive.google.com/file/d/1e8RhE3hWlZv9vpGbUad_Ph_LWh3HxRay/view';
+NG.s2={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam)',u:U};
+NG.s2_0={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 1 Các thế hệ trong gia đình, trang 6–9',u:U};
+NG.s2_1={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 2 Nghề nghiệp của người lớn, trang 10–13',u:U};
+NG.s2_2={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 3 Phòng tránh ngộ độc khi ở nhà, trang 14–17',u:U};
+NG.s2_3={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 4 Giữ sạch nhà ở, trang 18–21',u:U};
+NG.s2_5={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 6 Chào đón ngày khai giảng, trang 24–27',u:U};
+NG.s2_6={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 7 Ngày hội đọc sách, trang 28–31',u:U};
+NG.s2_7={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 8 An toàn khi ở trường, trang 32–35',u:U};
+NG.s2_8={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 9 Giữ vệ sinh trường học, trang 36–39',u:U};
+NG.s2_10={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 11 Mua bán hàng hóa, trang 42–45',u:U};
+NG.s2_11={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 12 Thực hành mua bán, trang 46–47',u:U};
+NG.s2_12={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 13 Hoạt động giao thông, trang 48–51',u:U};
+NG.s2_13={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 14 Cùng tham gia giao thông, trang 52–55',u:U};
+NG.s2_15={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 16 Thực vật sống ở đâu, trang 58–61',u:U};
+NG.s2_16={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 17 Động vật sống ở đâu, trang 62–65',u:U};
+NG.s2_17={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 18 Bảo vệ nơi sống của cây và con vật, trang 66–71',u:U};
+NG.s2_18={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 19 Quan sát cây và con vật quanh em, trang 72–75',u:U};
+NG.s2_20={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 21 Cơ quan vận động, trang 78–81',u:U};
+NG.s2_21={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 22 Chăm sóc cơ quan vận động, trang 82–85',u:U};
+NG.s2_22={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 23 Cơ quan hô hấp, trang 86–89',u:U};
+NG.s2_23={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 24 Chăm sóc cơ quan hô hấp, trang 90–93',u:U};
+NG.s2_24={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 25 Cơ quan bài tiết nước tiểu, trang 94–97',u:U};
+NG.s2_25={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 26 Chăm sóc cơ quan bài tiết nước tiểu, trang 98–101',u:U};
+NG.s2_27={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 28 Các mùa trong năm, trang 104–107',u:U};
+NG.s2_28={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 29 Một số thiên tai, trang 108–111',u:U};
+NG.s2_29={t:'SGK Tự nhiên và Xã hội 2 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 30 Ứng phó với thiên tai, trang 112–115',u:U};
+window.KH[2]={ten:'Năm 2',ml:'s2',cd:['Gia đình','Trường học','Cộng đồng địa phương','Thực vật và động vật','Con người và sức khỏe','Trái Đất và bầu trời'],bai:[
+{t:'Các thế hệ trong gia đình',c:0,n:['s2_0'],y:[
+ ['🏡','Mỗi gia đình thường có các thế hệ cùng chung sống.'],
  ['👪','Gia đình bạn Hoa có sáu người: ông, bà, bố, mẹ, Hoa và em trai.'],
  ['3️⃣','Gia đình bạn Hoa có ba thế hệ.'],
  ['👴','Thế hệ thứ nhất là ông và bà.'],
@@ -41,293 +39,275 @@ window.KH[2]={ten:'Năm 2',ml:'ml2',cd:['Gia đình','Trường học','Cộng �
  ['🧒','Thế hệ thứ ba là Hoa và em trai.'],
  ['💆','Mẹ bóp vai cho bà. Ông dạy cháu gấp máy bay.'],
  ['🍎','Bố chuẩn bị hoa quả cho cả nhà.'],
- ['🤗','Mọi người trong gia đình cần yêu thương, chia sẻ, chăm sóc nhau.'],
- ['👋','Khi mẹ đi làm về, con chào hỏi và giúp mẹ mang đồ vào nhà.']],
- q:[['Gia đình bạn Hoa có mấy thế hệ?','3️⃣#Ba thế hệ','2️⃣#Hai thế hệ','5️⃣#Năm thế hệ'],
-  ['Thế hệ thứ nhất trong gia đình Hoa là ai?','👴#Ông và bà','👫#Bố và mẹ','🧒#Hoa và em trai'],
-  ['Hoa và em trai là thế hệ thứ mấy?','3️⃣#Thế hệ thứ ba','1️⃣#Thế hệ thứ nhất','2️⃣#Thế hệ thứ hai'],
-  ['Mọi người trong gia đình cần đối với nhau thế nào?','🤗#Yêu thương, chăm sóc nhau','😠#Cãi nhau','🙈#Không quan tâm']],
- nn:[['👋#Chào hỏi và giúp mẹ mang đồ khi mẹ đi làm về',1],['📰#Đọc báo cho ông nghe khi ông cần',1]]},
-{t:'Nghề nghiệp của người lớn',c:0,n:['h2'],y:[
+ ['🤗','Mọi người luôn yêu thương, chăm sóc và chia sẻ công việc nhà với nhau.'],
+ ['👨‍👩‍👧','Gia đình hai thế hệ thường có bố mẹ và con. Gia đình ba thế hệ có ông bà, bố mẹ và con.']],
+ q:[['Gia đình bạn Hoa có mấy thế hệ?','3️⃣#Ba thế hệ','2️⃣#Hai thế hệ','5️⃣#Năm thế hệ'],['Thế hệ thứ nhất trong gia đình Hoa là ai?','👴#Ông và bà','👫#Bố và mẹ','🧒#Hoa và em trai'],['Hoa và em trai là thế hệ thứ mấy?','3️⃣#Thế hệ thứ ba','1️⃣#Thế hệ thứ nhất','2️⃣#Thế hệ thứ hai'],['Mọi người trong gia đình cần đối với nhau thế nào?','🤗#Yêu thương, chăm sóc nhau','😠#Cãi nhau','🙈#Không quan tâm']],
+ nn:[['💆#Bóp vai cho bà',1],['📰#Đọc báo cho ông nghe khi ông cần',1]]},
+{t:'Nghề nghiệp của người lớn',c:0,n:['s2_1'],y:[
  ['🩺','Bác sĩ khám và chữa bệnh cho người bệnh.'],
  ['👩‍🏫','Giáo viên dạy học sinh kiến thức mới.'],
- ['✈️','Tiếp viên hàng không phục vụ hành khách trên các chuyến bay.'],
- ['🪖','Bộ đội bảo vệ Tổ quốc.'],
- ['🎣','Nghề đánh bắt cá cung cấp hải sản tươi sống cho mọi người.'],
+ ['🧑‍🌾','Có nhiều nghề: đánh bắt cá, may quần áo, đan nón, trồng lúa, bán hàng.'],
  ['⚓','Bộ đội hải quân làm việc ở các đảo để bảo vệ đất nước.'],
  ['🤝','Có công việc tình nguyện, làm mà không nhận lương.'],
- ['🏫','Lớp học tình thương giúp trẻ em khó khăn được đến trường, học chữ.'],
- ['🧹','Dọn rác giúp nơi sống sạch đẹp hơn.']],
- q:[['Ai khám và chữa bệnh?','🩺#Bác sĩ','👩‍🏫#Giáo viên','✈️#Tiếp viên hàng không'],
-  ['Ai dạy học sinh kiến thức mới?','👩‍🏫#Giáo viên','🩺#Bác sĩ','🎣#Người đánh bắt cá'],
-  ['Ai phục vụ hành khách trên máy bay?','✈️#Tiếp viên hàng không','🪖#Bộ đội','👩‍🏫#Giáo viên'],
-  ['Bộ đội làm gì?','🪖#Bảo vệ Tổ quốc','🩺#Chữa bệnh','🎣#Đánh bắt cá']]},
-{t:'Phòng tránh ngộ độc khi ở nhà',c:0,n:['h3'],y:[
+ ['🏫','Khám bệnh miễn phí và lớp học tình thương là những công việc tình nguyện.'],
+ ['💰','Nghề nghiệp tạo ra thu nhập để đảm bảo cuộc sống và của cải, vật chất cho gia đình và xã hội.'],
+ ['🌟','Bác Hồ nói: Lao động là vinh quang.']],
+ q:[['Ai khám và chữa bệnh?','🩺#Bác sĩ','👩‍🏫#Giáo viên','✈️#Tiếp viên hàng không'],['Ai dạy học sinh kiến thức mới?','👩‍🏫#Giáo viên','🩺#Bác sĩ','🎣#Người đánh bắt cá'],['Bộ đội làm gì?','🪖#Bảo vệ Tổ quốc','🩺#Chữa bệnh','🎣#Đánh bắt cá']]},
+{t:'Phòng tránh ngộ độc khi ở nhà',c:0,n:['s2_2'],y:[
  ['📅','Ăn thức ăn quá hạn sử dụng có thể bị ngộ độc.'],
- ['💊','Uống thuốc bừa bãi có thể bị ngộ độc.'],
+ ['💊','Uống thuốc không đúng cách có thể bị ngộ độc.'],
  ['🪰','Thức ăn ôi thiu, hoặc bị ruồi muỗi đậu vào, có thể gây ngộ độc.'],
- ['🍞','Đồ ăn có mốc trắng, mốc xanh và có mùi là đã hỏng.'],
- ['🍎','Hoa quả bị mốc, thối hoặc đổi màu là đã hỏng.'],
- ['🧊','Cất thức ăn vào tủ lạnh. Thức ăn chưa ăn hết phải bịt kín.'],
+ ['🍞','Đồ ăn bị mốc, có mùi thiu là đã hỏng.'],
+ ['🍎','Hoa quả bị thối, mốc là đã hỏng.'],
+ ['🧊','Cất sữa chua, thức ăn vào tủ lạnh.'],
  ['🍽️','Che đậy thức ăn để tránh ruồi muỗi.'],
- ['🧴','Cất hóa chất đúng nơi quy định, không để nhầm với đồ ăn.'],
- ['📦','Trên bao bì có ghi hạn sử dụng.'],
+ ['🧴','Không để nước rửa bát lẫn với dầu ăn. Cất mỗi thứ đúng chỗ.'],
+ ['📦','Trên bao bì có ghi ngày sản xuất, hạn sử dụng và cách bảo quản.'],
  ['👨‍⚕️','Chỉ dùng thuốc theo hướng dẫn của bác sĩ.'],
  ['♨️','Ăn chín, uống sôi.'],
- ['🚑','Khi bị ốm mà không rõ vì sao, người lớn gọi cấp cứu 115 hoặc đưa đến cơ sở y tế gần nhất.']],
- q:[['Đồ ăn có mốc xanh và có mùi là thế nào?','🚫#Đã hỏng, không ăn','😋#Vẫn ngon','🧊#Ăn ngay'],
- ['Muốn tránh ruồi muỗi đậu vào thức ăn, ta làm gì?','🍽️#Che đậy thức ăn','🪟#Để hở thức ăn','🗑️#Để cạnh thùng rác'],
- ['Ai hướng dẫn mình dùng thuốc?','👨‍⚕️#Bác sĩ','🧒#Bạn cùng lớp','📺#Tự đoán'],
- ['Số gọi cấp cứu là số mấy?','🚑#115','🔢#123','🔢#999']],
- nn:[['🍞#Ăn bánh mì bị mốc',0],['🍽️#Che đậy thức ăn',1],['💊#Tự uống thuốc bừa bãi',0],['♨️#Ăn chín, uống sôi',1],['🧴#Cất hóa chất đúng nơi quy định',1]]},
-{t:'Giữ sạch nhà ở',c:0,n:['h4'],y:[
- ['🧹','Hằng ngày có thể quét nhà, lau nhà, rửa bát, giặt quần áo.'],
- ['🗑️','Đổ rác, dọn nhà tắm, quét sân cũng giữ nhà sạch.'],
- ['✨','Nhà được dọn dẹp thì sạch sẽ, thơm tho và đẹp hơn.'],
- ['🪳','Nhà bẩn, bừa bộn thì vi khuẩn, côn trùng làm mất vệ sinh.'],
- ['🧸','Sắp xếp đồ dùng gọn gàng.'],
- ['📦','Dùng hộp cũ làm hộp đựng đồ giúp nhà gọn gàng hơn.'],
- ['🌍','Không vứt hộp đã dùng là góp phần hạn chế ô nhiễm môi trường.']],
- q:[['Nhà được dọn dẹp thì thế nào?','✨#Sạch sẽ, thơm tho','🪳#Có nhiều côn trùng','😵#Bừa bộn'],
-  ['Hộp cũ có thể dùng làm gì?','📦#Làm hộp đựng đồ','🔥#Đốt đi','🌊#Vứt xuống sông']],
+ ['🚑','Khi em bị đau bụng, gọi bố mẹ, hoặc gọi cấp cứu 115.'],
+ ['⚠️','Cất giữ thức ăn không cẩn thận, ăn đồ ôi thiu, mốc, hỏng, uống thuốc không đúng cách là những nguyên nhân có thể gây ngộ độc.']],
+ q:[['Đồ ăn có mốc xanh và có mùi là thế nào?','🚫#Đã hỏng, không ăn','😋#Vẫn ngon','🧊#Ăn ngay'],['Muốn tránh ruồi muỗi đậu vào thức ăn, ta làm gì?','🍽️#Che đậy thức ăn','🪟#Để hở thức ăn','🗑️#Để cạnh thùng rác'],['Ai hướng dẫn mình dùng thuốc?','👨‍⚕️#Bác sĩ','🧒#Bạn cùng lớp','📺#Tự đoán'],['Số gọi cấp cứu là số mấy?','🚑#115','🔢#123','🔢#999']],
+ nn:[['🍞#Ăn bánh mì bị mốc',0],['🍽️#Che đậy thức ăn',1],['💊#Uống thuốc không đúng cách',0],['♨️#Ăn chín, uống sôi',1],['🧴#Cất đồ dùng đúng chỗ',1]]},
+{t:'Giữ sạch nhà ở',c:0,n:['s2_3'],y:[
+ ['🧹','Các bạn lau bàn, quét sân, rửa bát, rửa cốc chén để giữ sạch nhà ở.'],
+ ['🗑️','Đổ rác, quét nhà, dọn nhà tắm cũng giúp giữ sạch nhà ở.'],
+ ['✨','Nhà sạch thì mát, bát sạch ngon cơm.'],
+ ['📦','Có thể làm hộp đựng đồ từ hộp giấy đã qua sử dụng.'],
+ ['🏠','Giữ gìn nhà ở sạch sẽ là yêu quý ngôi nhà của mình.'],
+ ['🧹','Hãy cùng bố mẹ dọn dẹp nhà cửa, làm những việc phù hợp với mình nhé!']],
+ q:[['Nhà sạch thì thế nào?','😌#Nhà sạch thì mát','🪳#Nhà có nhiều côn trùng'],['Hộp cũ có thể dùng làm gì?','📦#Làm hộp đựng đồ','🔥#Đốt đi','🌊#Vứt xuống sông']],
  nn:[['🧹#Quét nhà giúp bố mẹ',1],['🧸#Vứt đồ chơi bừa bộn',0],['📦#Dùng hộp cũ làm hộp đựng đồ',1]]},
 {t:'Ôn tập chủ đề Gia đình',c:0,on:1},
-{t:'Chào đón ngày khai giảng',c:1,n:['h6'],y:[
+{t:'Chào đón ngày khai giảng',c:1,n:['s2_5'],y:[
  ['📅','Ngày khai giảng là ngày 5 tháng 9 hằng năm.'],
  ['🇻🇳','Lễ khai giảng có chào cờ, diễu hành, đánh trống khai giảng và văn nghệ.'],
- ['🎤','Thầy cô hiệu trưởng phát biểu, có đọc thư của Chủ tịch nước.'],
- ['👋','Ngày khai giảng chào đón các bạn học sinh mới.'],
- ['🤗','Đây là dịp gặp lại thầy cô, bạn bè sau ba tháng nghỉ hè.'],
+ ['🥁','Cô hiệu trưởng phát biểu và đánh trống khai giảng.'],
+ ['👋','Các em học sinh lớp 1 rất háo hức trong ngày khai giảng.'],
  ['🧑‍🤝‍🧑','Các bạn hướng dẫn học sinh mới về lớp.'],
- ['🎁','Các bạn trao quà cho bạn có hoàn cảnh khó khăn.']],
- q:[['Ngày khai giảng là ngày nào?','📅#Ngày 5 tháng 9','🌸#Ngày Tết','📚#Ngày hội đọc sách'],
-  ['Lễ khai giảng có gì?','🥁#Đánh trống khai giảng','🎣#Câu cá','🛒#Đi chợ'],
-  ['Các bạn giúp học sinh mới thế nào?','🧑‍🤝‍🧑#Hướng dẫn bạn về lớp','🙈#Không chơi với bạn','😝#Trêu bạn']],
+ ['🎁','Các bạn trao quà cho bạn có hoàn cảnh khó khăn.'],
+ ['🧹','Các bạn tham gia dọn dẹp sân trường cho ngày khai giảng.'],
+ ['🎉','Ngày khai giảng thật là vui. Sau tiếng trống khai giảng, các em bắt đầu năm học mới.']],
+ q:[['Ngày khai giảng là ngày nào?','📅#Ngày 5 tháng 9','🌸#Ngày Tết','📚#Ngày hội đọc sách'],['Lễ khai giảng có gì?','🥁#Đánh trống khai giảng','🎣#Câu cá','🛒#Đi chợ'],['Các bạn giúp học sinh mới thế nào?','🧑‍🤝‍🧑#Hướng dẫn bạn về lớp','🙈#Không chơi với bạn','😝#Trêu bạn']],
  nn:[['🧑‍🤝‍🧑#Hướng dẫn bạn mới về lớp',1],['🎁#Giúp đỡ bạn có hoàn cảnh khó khăn',1]]},
-{t:'Ngày hội đọc sách',c:1,n:['h7'],y:[
+{t:'Ngày hội đọc sách',c:1,n:['s2_6'],y:[
  ['📚','Ngày hội đọc sách có trưng bày sách, giới thiệu sách, kể chuyện và đọc sách.'],
- ['🧠','Đọc sách giúp học thêm kiến thức của nhiều lĩnh vực.'],
- ['🌈','Đọc sách làm tâm hồn tươi sáng hơn.'],
+ ['🧠','Sách giúp chúng ta khám phá thế giới, tìm hiểu lịch sử.'],
+ ['🌈','Sách không chỉ là người bạn, người thầy, sách còn cho ta niềm vui và nhiều điều bổ ích.'],
  ['🦗','Dế Mèn phiêu lưu kí là sách của nhà văn Tô Hoài.'],
  ['🗣️','Khi giới thiệu sách, con nói tên sách, tác giả, nhân vật con thích và nội dung.'],
  ['📝','Con có thể lập kế hoạch đọc sách trong tháng.'],
  ['👨‍👩‍👦','Con đọc sách cùng bạn hoặc người thân.'],
- ['🤝','Ngày hội giúp các bạn biết thêm sách hay và kết bạn.']],
- q:[['Sách Dế Mèn phiêu lưu kí do ai viết?','✍️#Nhà văn Tô Hoài','👩‍🏫#Cô giáo','👴#Ông nội'],
-  ['Đọc sách giúp con điều gì?','🧠#Học thêm kiến thức','😴#Buồn ngủ cả ngày','🙈#Không biết gì']]},
-{t:'An toàn khi ở trường',c:1,n:['h8'],y:[
- ['🏃','Đuổi bắt nhau trên hành lang và cầu thang là nguy hiểm.'],
- ['🧗','Đu người vào lan can là nguy hiểm.'],
- ['🚶','Chen lấn, xô đẩy khi xếp hàng dễ làm bạn bị đau.'],
- ['🏊','Sàn bể bơi rất trơn, chạy nhảy ở đó dễ bị ngã.'],
- ['🔵','Bắn bi gần cầu thang có thể làm người khác bị ngã.'],
- ['🍲','Xô vào người đang bưng canh nóng thì có thể bị bỏng.'],
- ['🔌','Không lấy que cắm vào ổ điện, vì có thể bị điện giật.'],
- ['🙋','Thấy bạn tự ý vào bể bơi, con khuyên bạn và báo thầy cô.']],
- q:[['Vì sao không chạy nhảy ở bể bơi?','🏊#Vì sàn trơn, dễ ngã','🌞#Vì trời nắng','🎵#Vì ồn ào'],
-  ['Thấy bạn tự ý vào bể bơi, con làm gì?','🙋#Khuyên bạn và báo thầy cô','🏊#Nhảy vào cùng','🙈#Lờ đi']],
- nn:[['🏃#Đuổi nhau trên cầu thang',0],['🧗#Đu người vào lan can',0],['🚶#Xếp hàng trật tự, không xô đẩy',1],['🔌#Lấy que cắm vào ổ điện',0]]},
-{t:'Giữ vệ sinh trường học',c:1,n:['h9'],y:[
+ ['📚','Các bạn góp thêm sách cho thư viện trường.'],
+ ['📅','Ngày 21 tháng 4 hằng năm là Ngày Sách Việt Nam.']],
+ q:[['Sách Dế Mèn phiêu lưu kí do ai viết?','✍️#Nhà văn Tô Hoài','👩‍🏫#Cô giáo','👴#Ông nội'],['Sách giúp chúng ta điều gì?','🌍#Khám phá thế giới, tìm hiểu lịch sử','😴#Buồn ngủ cả ngày','🙈#Không biết gì']]},
+{t:'An toàn khi ở trường',c:1,n:['s2_7'],y:[
+ ['🏃','Đuổi nhau khi tham gia các hoạt động ở trường là không nên.'],
+ ['🍽️','Chen lấn, xô đẩy trong nhà ăn là nguy hiểm.'],
+ ['🏊','Chạy nhảy, đùa nghịch ở bể bơi là nguy hiểm.'],
+ ['🔌','Không tự ý cắm thử đồ điện, nghịch ổ điện.'],
+ ['🚽','Không nghịch nước ở nhà vệ sinh.'],
+ ['😷','Khi làm vệ sinh sân trường, nên đeo khẩu trang.'],
+ ['🛡️','Khi tham gia các hoạt động ở trường, nhớ giữ an toàn và phòng tránh nguy hiểm, rủi ro.']],
+ q:[['Chạy nhảy, đùa nghịch ở bể bơi có an toàn không?','⚠️#Không, rất nguy hiểm','👍#Có, rất an toàn']],
+ nn:[['🏃#Đuổi nhau ở trường',0],['🍽️#Không chen lấn, xô đẩy trong nhà ăn',1],['🔌#Tự ý cắm thử ổ điện',0],['😷#Đeo khẩu trang khi làm vệ sinh sân trường',1]]},
+{t:'Giữ vệ sinh trường học',c:1,n:['s2_8'],y:[
  ['🗑️','Vứt rác đúng nơi quy định.'],
  ['🪑','Sau hoạt động, dọn giấy rác và xếp ghế gọn gàng.'],
  ['🌷','Tưới cây và dọn bồn hoa giúp trường sạch đẹp.'],
  ['🌱','Trồng và chăm sóc cây xanh trong trường.'],
- ['🧹','Quét dọn lớp học và sân trường.'],
- ['🥀','Không bẻ cây, không ngắt hoa.'],
- ['⚠️','Không đuổi nhau trên sàn vừa lau.']],
- q:[['Uống nước xong, cốc nhựa bỏ ở đâu?','🗑️#Vào thùng rác','🏫#Giữa sân trường','🌷#Vào bồn hoa']],
- nn:[['🗑️#Vứt rác đúng nơi quy định',1],['🥀#Ngắt hoa trong vườn trường',0],['🌱#Tưới cây trong trường',1],['🥤#Vứt cốc nước trên sân trường',0]]},
+ ['🧹','Quét dọn sân trường.'],
+ ['⚠️','Không chạy nhảy trên sàn vừa lau còn ướt.'],
+ ['🧤','Khi làm vệ sinh, cần chuẩn bị chổi, găng tay, khẩu trang, bình tưới và thùng rác.'],
+ ['🏫','Trường học là ngôi nhà thứ hai của em.'],
+ ['💚','Giữ gìn vệ sinh, bảo vệ cảnh quan là cách thể hiện tình yêu đối với trường, lớp của mình.']],
+ q:[['Rác bỏ vào đâu?','🗑️#Vào thùng rác','🏫#Giữa sân trường','🌺#Vào bồn hoa']],
+ nn:[['🗑️#Vứt rác đúng nơi quy định',1],['🏃#Chạy trên sàn vừa lau còn ướt',0],['🌱#Tưới cây trong trường',1],['🥤#Vứt cốc nước trên sân trường',0]]},
 {t:'Ôn tập chủ đề Trường học',c:1,on:1},
-{t:'Mua bán hàng hóa',c:2,n:['h11'],y:[
+{t:'Mua bán hàng hóa',c:2,n:['s2_10'],y:[
  ['🏠','Gia đình cần đồ dùng, thực phẩm, đồ uống hằng ngày.'],
  ['🏬','Người ta mua bán ở siêu thị, cửa hàng và chợ. Có cả chợ trên sông.'],
- ['🛒','Ở siêu thị, hàng bày trên kệ, có giá sẵn, khách tự chọn rồi trả tiền ở quầy.'],
- ['🧺','Ở chợ, hàng bày trên sạp, người mua có thể trả giá.'],
+ ['🛒','Ở siêu thị, hàng hoá bày theo từng quầy: hoa quả, thực phẩm, thời trang, gia dụng, bánh kẹo.'],
+ ['🧺','Ở chợ, người mua hỏi giá người bán: Cô ơi, thịt giá bao nhiêu?'],
  ['⛑️','Mũ bảo hiểm để đội khi đi đường.'],
  ['📅','Khi mua hàng, xem ngày sản xuất và hạn sử dụng.'],
- ['🥬','Mua thực phẩm thì chọn loại tươi, không héo úa.'],
- ['👕','Mua quần áo thì xem kích cỡ và xem có bị rách không.']],
- q:[['Ở siêu thị, khách trả tiền ở đâu?','💳#Ở quầy thanh toán','🧺#Ở sạp','🏠#Ở nhà'],
-  ['Mua rau thì chọn rau thế nào?','🥬#Tươi, không héo','🥀#Héo úa','🟤#Đổi màu']],
- nn:[['📅#Xem hạn sử dụng trước khi mua',1],['🥀#Chọn rau héo úa',0]]},
-{t:'Thực hành mua bán',c:2,n:['h12'],y:[
- ['🎲','Cả lớp chơi bán hàng: bày hàng và mua bán.'],
- ['💵','Dùng thẻ tiền giả để mua bán.'],
+ ['🇻🇳','Người Việt Nam tự hào dùng hàng Việt Nam.'],
+ ['📝','Trước năm học mới, em lập danh sách đồ dùng học tập cần mua: tên đồ dùng, số lượng, nơi mua.'],
+ ['🛍️','Ai cũng cần thực phẩm, đồ uống, trang phục, đồ dùng. Khi mua hàng hoá, em cần lựa chọn cẩn thận.']],
+ q:[['Ở siêu thị, khách trả tiền ở đâu?','💳#Ở quầy thanh toán','🧺#Ở sạp','🏠#Ở nhà']],
+ nn:[['📅#Xem hạn sử dụng trước khi mua',1]]},
+{t:'Thực hành mua bán',c:2,n:['s2_11'],y:[
+ ['🎲','Cả lớp bày hàng thành siêu thị và chợ quê rồi chơi mua bán.'],
+ ['💵','Dùng bộ thẻ các loại mệnh giá tiền để mua bán.'],
  ['🗣️','Mua xong, con kể đã mua gì và mua ở đâu.'],
- ['⚖️','Khi mua bán, con chú ý giá cả và chất lượng hàng.']],
+ ['⚖️','Khi mua hàng hoá, em cần lựa chọn phù hợp về giá cả và chất lượng.'],
+ ['🏷️','Mình xem giá rồi hãy mua.']],
  q:[['Khi mua hàng, con chú ý điều gì?','⚖️#Giá cả và chất lượng','🎨#Chỉ màu túi','🎵#Tiếng nhạc']]},
-{t:'Hoạt động giao thông',c:2,n:['h13'],y:[
+{t:'Hoạt động giao thông',c:2,n:['s2_12'],y:[
  ['🚗','Ô tô, xe máy, xe đạp, xe buýt đi trên đường bộ.'],
  ['🚆','Tàu hỏa đi trên đường sắt.'],
  ['🚢','Tàu thủy đi trên đường thủy.'],
  ['✈️','Máy bay đi đường hàng không.'],
- ['📦','Phương tiện giao thông giúp người đi đến nơi mình muốn và chở nhiều hàng hóa.'],
- ['⭕','Biển cấm hình tròn, viền đỏ, nền trắng.'],
- ['⚠️','Biển nguy hiểm hình tam giác, viền đỏ, nền vàng.'],
- ['🟦','Biển chỉ dẫn hình vuông hoặc chữ nhật, màu xanh.'],
- ['🚧','Biển công trường báo đoạn đường đang sửa chữa.'],
- ['🚦','Đi bộ sang đường thì chờ đèn xanh.']],
- q:[['Máy bay đi đường nào?','✈️#Đường hàng không','🚆#Đường sắt','🚢#Đường thủy'],
-  ['Tàu hỏa đi trên đường nào?','🚆#Đường sắt','✈️#Đường hàng không','🚢#Đường thủy'],
-  ['Biển cấm có hình gì?','⭕#Hình tròn, viền đỏ','⚠️#Hình tam giác','🟦#Hình vuông xanh'],
-  ['Biển nguy hiểm có hình gì?','⚠️#Tam giác, viền đỏ, nền vàng','⭕#Hình tròn','🟦#Hình vuông xanh']]},
-{t:'Cùng tham gia giao thông',c:2,n:['h14'],y:[
+ ['🚗','Phương tiện giao thông giúp con người di chuyển nhanh hơn và vận chuyển hàng hoá đi khắp nơi.'],
+ ['⭕','Biển báo cấm thường có hình tròn, viền đỏ, nền trắng.'],
+ ['⚠️','Biển báo nguy hiểm có hình tam giác, viền đỏ, nền vàng.'],
+ ['🟦','Biển chỉ dẫn có hình vuông hoặc hình chữ nhật, nền xanh.'],
+ ['🚧','Biển Công trường đang thi công là biển báo nguy hiểm.'],
+ ['🚦','Có cầu vượt thì người đi bộ đi theo cầu vượt để sang đường.'],
+ ['🛣️','Mỗi phương tiện thường chỉ đi trên một loại đường giao thông.'],
+ ['🚸','Để đảm bảo an toàn, chúng ta cần tuân thủ theo các biển báo giao thông.']],
+ q:[['Máy bay đi đường nào?','✈️#Đường hàng không','🚆#Đường sắt','🚢#Đường thủy'],['Tàu hỏa đi trên đường nào?','🚆#Đường sắt','✈️#Đường hàng không','🚢#Đường thủy'],['Biển cấm có hình gì?','⭕#Hình tròn, viền đỏ','⚠️#Hình tam giác','🟦#Hình vuông xanh'],['Biển nguy hiểm có hình gì?','⚠️#Tam giác, viền đỏ, nền vàng','⭕#Hình tròn','🟦#Hình vuông xanh']]},
+{t:'Cùng tham gia giao thông',c:2,n:['s2_13'],y:[
  ['⛑️','Đội mũ bảo hiểm khi đi xe trên đường bộ.'],
  ['🚗','Thắt dây an toàn khi đi ô tô.'],
  ['🦺','Mặc áo phao khi đi đường thủy.'],
  ['🚌','Xếp hàng lần lượt khi lên xe buýt.'],
- ['🏃','Không đuổi theo xe ô tô, vì có thể bị ngã.'],
- ['🛤️','Không đi trên đường ray, vì tàu có thể đến bất cứ lúc nào.'],
- ['🔴','Người đi bộ không vượt đèn đỏ.'],
- ['🤚','Thấy bạn đi trên đường ray, con kéo bạn lại và nói cho bạn biết là nguy hiểm.']],
- q:[['Đi thuyền thì cần mặc gì?','🦺#Áo phao','🧥#Áo khoác','👗#Váy đẹp'],
-  ['Vì sao không đi trên đường ray?','🚆#Tàu có thể đến bất cứ lúc nào','🌧️#Vì trời mưa','🎵#Vì ồn']],
+ ['🏃','Không chạy đuổi theo xe buýt, xe ô tô.'],
+ ['🛤️','Không đi, chơi trên đường ray.'],
+ ['🍺','Người đã uống rượu, bia thì không được lái xe.'],
+ ['📱','Khi cần nghe điện thoại, người lái xe dừng xe sát vào lề đường rồi mới nghe.'],
+ ['🛡️','Cần tuân thủ quy định khi đi trên các phương tiện giao thông để đảm bảo an toàn cho bản thân và những người xung quanh.']],
+ q:[['Đi thuyền thì cần mặc gì?','🦺#Áo phao','🧥#Áo khoác','👗#Váy đẹp']],
  nn:[['⛑️#Đội mũ bảo hiểm khi đi xe máy',1],['🛤️#Đi chơi trên đường ray',0],['🚌#Xếp hàng lên xe buýt',1],['🏃#Đuổi theo xe ô tô',0]]},
 {t:'Ôn tập chủ đề Cộng đồng địa phương',c:2,on:1},
-{t:'Thực vật sống ở đâu',c:3,n:['h16'],y:[
- ['🌳','Có cây sống trên cạn, có cây sống dưới nước.'],
- ['🍈','Cây ổi sống trên cạn.'],
- ['🌊','Rong biển sống dưới nước.'],
- ['🪷','Cây hoa sen và rau muống sống ở ao, hồ.'],
+{t:'Thực vật sống ở đâu',c:3,n:['s2_15'],y:[
+ ['🌳','Thực vật có thể sống ở nhiều nơi trên Trái Đất. Có loài sống trên cạn, có loài sống dưới nước.'],
+ ['🪷','Cây hoa sen và rau muống sống dưới nước.'],
  ['🌵','Cây xương rồng sống ở sa mạc.'],
- ['🌴','Cây chuối, cây dừa sống ở vườn, đồi, bờ kênh.'],
+ ['🌴','Cây chuối, cây dừa sống trên cạn.'],
  ['🌾','Cây lúa sống ở ruộng.'],
- ['🟢','Rêu sống trên mái nhà, chân tường.'],
- ['🥀','Cây lục bình đưa lên cạn một thời gian thì héo.'],
- ['⚠️','Nơi sống bị thay đổi, cây có thể chết.']],
- q:[['Cây hoa sen sống ở đâu?','🪷#Ở ao, hồ','🌵#Ở sa mạc','🏠#Trên mái nhà'],
-  ['Cây xương rồng sống ở đâu?','🌵#Ở sa mạc','🪷#Ở ao, hồ','🌊#Dưới biển'],
-  ['Cây lúa sống ở đâu?','🌾#Ở ruộng','🌵#Ở sa mạc','🏠#Trên mái nhà']]},
-{t:'Động vật sống ở đâu',c:3,n:['h17'],y:[
- ['🌍','Động vật sống ở nhiều nơi: rừng, biển, vườn, đồng ruộng.'],
- ['🐦','Chim sống trên bầu trời.'],
- ['🐄','Bò sống ở cánh đồng.'],
- ['🐝','Ong ở trên bông hoa.'],
- ['🦆','Vịt, cá, cua, tôm sống ở ao, hồ.'],
- ['🐅','Hổ và voi sống trong rừng.'],
+ ['🟢','Rêu sống trên mái nhà.'],
+ ['🥀','Cây lục bình sống dưới nước. Đưa lên cạn một thời gian thì cây bị héo.'],
+ ['⚠️','Cây sống trên cạn mà bị tưới ngập nước thì có thể chết.']],
+ q:[['Cây hoa sen sống ở đâu?','🪷#Dưới nước','🏜️#Ở sa mạc','🏠#Trên mái nhà'],['Cây xương rồng sống ở đâu?','🌵#Ở sa mạc','🪷#Ở ao, hồ','🌊#Dưới biển'],['Cây lúa sống ở đâu?','🌾#Ở ruộng','🌵#Ở sa mạc','🏠#Trên mái nhà']]},
+{t:'Động vật sống ở đâu',c:3,n:['s2_16'],y:[
+ ['🌍','Động vật có thể sống trên cạn, dưới nước hoặc vừa sống trên cạn, vừa sống dưới nước.'],
+ ['🐦','Chim én bay trên bầu trời.'],
+ ['🐄','Bò sống trên cạn.'],
+ ['🦀','Cá, tôm, cua sống dưới nước ở ao, hồ.'],
+ ['🐅','Hổ, voi, mèo sống trên cạn.'],
  ['🐬','Cá heo và rùa biển sống dưới biển.'],
- ['🐈','Mèo, chó, gà sống trên cạn.'],
- ['💧','Nơi sống của con vật có trên cạn và dưới nước.']],
- q:[['Cá heo sống ở đâu?','🐬#Dưới biển','🌳#Trong rừng','🐄#Ở cánh đồng'],
-  ['Hổ sống ở đâu?','🌳#Trong rừng','🌊#Dưới biển','🪷#Ở ao, hồ'],
-  ['Con nào sống dưới nước?','🐟#Con cá','🐈#Con mèo','🐄#Con bò']]},
-{t:'Bảo vệ nơi sống của cây và con vật',c:3,n:['h18'],y:[
- ['🗑️','Xả rác bừa bãi làm bẩn đất, nước, không khí và làm sinh vật mất nơi ở.'],
- ['🪓','Chặt phá rừng làm cây chết và con vật mất nơi ở.'],
- ['🧪','Dùng quá nhiều thuốc trừ sâu có thể làm chết cây và con vật.'],
- ['🌲','Trồng và chăm sóc rừng giúp bảo vệ nơi sống của cây và con vật.'],
+ ['🐸','Con ếch vừa sống trên cạn, vừa sống dưới nước.'],
+ ['🐟','Bắt cá ra khỏi nước thì cá sẽ chết.']],
+ q:[['Cá heo sống ở đâu?','🐬#Dưới biển','🌳#Trong rừng','🐄#Ở cánh đồng'],['Hổ sống ở đâu?','🐯#Trên cạn','🌊#Dưới nước'],['Con nào sống dưới nước?','🐟#Con cá','🐈#Con mèo','🐄#Con bò']]},
+{t:'Bảo vệ nơi sống của cây và con vật',c:3,n:['s2_17'],y:[
+ ['🗑️','Vứt rác bừa bãi, xả nước thải trực tiếp ra môi trường là việc làm gây hại cho môi trường sống của thực vật và động vật.'],
+ ['🪓','Chặt phá rừng, lấp ao, hồ là việc làm gây hại.'],
+ ['🧪','Sử dụng thuốc trừ sâu, phân hoá học là việc làm có thể gây hại.'],
+ ['🌲','Trồng và chăm sóc rừng giúp môi trường sống của thực vật và động vật tốt hơn.'],
  ['🧤','Nhặt rác cũng là bảo vệ nơi sống của chúng.'],
- ['🏞️','Lập khu bảo tồn thiên nhiên để bảo vệ cây và con vật.'],
- ['🍾','Không vứt rác, chai nhựa xuống hồ vì làm bẩn nước.'],
- ['🙋','Thấy người vứt rác sai chỗ, con nhắc họ bỏ vào thùng rác.']],
- q:[['Chặt phá rừng thì con vật thế nào?','🏚️#Mất nơi ở','🏡#Có nhà mới','😊#Vui hơn'],
-  ['Việc nào bảo vệ nơi sống của cây và con vật?','🌲#Trồng rừng','🪓#Chặt cây','🗑️#Xả rác']],
+ ['🏞️','Bảo tồn thiên nhiên và xử lí rác thải là việc làm có lợi.'],
+ ['🚯','Không vứt rác xuống sông, hồ.'],
+ ['♻️','Để rác đúng nơi quy định: thùng rác hữu cơ, rác tái chế, rác vô cơ.'],
+ ['🌏','Con người có thể cải tạo làm cho môi trường sống của thực vật và động vật tốt hơn.'],
+ ['🤝','Bảo vệ môi trường sống của thực vật và động vật là trách nhiệm chung của mỗi người.']],
+ q:[['Chặt phá rừng là việc làm thế nào?','⚠️#Gây hại cho môi trường sống','👍#Có lợi cho môi trường sống'],['Việc nào bảo vệ nơi sống của cây và con vật?','🌲#Trồng rừng','🪓#Chặt cây','🗑️#Xả rác']],
  nn:[['🍾#Vứt chai nhựa xuống hồ',0],['🌲#Trồng cây',1],['🧤#Nhặt rác',1],['🪓#Chặt phá rừng',0]]},
-{t:'Quan sát cây và con vật quanh em',c:3,n:['h19'],y:[
- ['🧢','Trước khi đi quan sát, con mặc gọn gàng, đi giày, đội mũ và mang bình nước.'],
- ['📝','Mang giấy, bút để ghi lại.'],
+{t:'Quan sát cây và con vật quanh em',c:3,n:['s2_18'],y:[
+ ['🧢','Trước khi đi quan sát, em mặc trang phục gọn gàng, đi giày dép, đội mũ nón.'],
+ ['📝','Mang phiếu quan sát, giấy và bút để ghi chép.'],
  ['🔍','Tìm cây và con vật, rồi kể chúng sống ở đâu.'],
- ['🚱','Đổ nước bẩn xuống ao, hồ làm thay đổi nơi sống của sinh vật.']],
- q:[['Đi quan sát cây cối, con mang theo gì?','🧴#Bình nước, giấy và bút','🔪#Dao','🎮#Máy chơi điện tử']],
+ ['🚱','Đổ nước bẩn xuống ao, hồ làm thay đổi nơi sống của sinh vật.'],
+ ['⚠️','Không đến gần khu vực nước sâu, nguy hiểm.'],
+ ['🐛','Đừng sờ vào con sâu trên cây, sẽ bị ngứa.'],
+ ['🌳','Xung quanh ta có rất nhiều loài thực vật và động vật. Chúng mình cùng bảo vệ môi trường sống của chúng nhé!']],
+ q:[['Đi quan sát cây cối, con mang theo gì?','📝#Phiếu quan sát, giấy và bút','🔪#Dao','🎮#Máy chơi điện tử']],
  nn:[['🚱#Đổ nước bẩn xuống ao',0],['🧢#Đội mũ khi đi ra ngoài quan sát',1]]},
 {t:'Ôn tập chủ đề Thực vật và động vật',c:3,on:1},
-{t:'Cơ quan vận động',c:4,n:['h21'],y:[
- ['🦴','Cơ quan vận động gồm xương, cơ và khớp.'],
- ['🏃','Nhờ cơ quan vận động, cơ thể cử động và di chuyển được.'],
+{t:'Cơ quan vận động',c:4,n:['s2_20'],y:[
+ ['🦴','Cơ quan vận động gồm bộ xương và hệ cơ. Cơ bám vào xương. Khớp nối giữa các xương.'],
+ ['🏃','Sự phối hợp giữa bộ xương, hệ cơ và khớp giúp cơ thể cử động và di chuyển.'],
  ['💪','Có cơ mặt, cơ ngực, cơ cánh tay, cơ bụng, cơ đùi.'],
- ['💀','Có xương đầu, xương sườn, xương cột sống, xương tay, xương chân.'],
+ ['🦴','Có xương đầu, xương mặt, xương sườn, xương cột sống, xương tay, xương chậu, xương chân.'],
  ['🦵','Có khớp vai, khớp khuỷu tay, khớp đầu gối.'],
- ['🙂','Cơ mặt giúp ta tỏ ra vui, buồn, tức giận.'],
- ['🤕','Nếu xương tay bị gãy, tay không cử động được và rất đau.']],
- q:[['Cơ quan vận động gồm những gì?','🦴#Xương, cơ và khớp','👃#Mũi và phổi','🫘#Thận'],
-  ['Cơ nào giúp ta tỏ ra vui, buồn?','🙂#Cơ mặt','🦵#Cơ đùi','💪#Cơ bụng'],
-  ['Đầu gối có khớp gì?','🦵#Khớp đầu gối','💪#Khớp vai','✋#Khớp khuỷu tay']]},
-{t:'Chăm sóc cơ quan vận động',c:4,n:['h22'],y:[
- ['🍚','Ăn uống đủ chất giúp xương, cơ, khớp chắc khỏe.'],
- ['🏸','Tập thể dục, chơi thể thao giúp xương, cơ, khớp phát triển.'],
+ ['🙂','Cơ mặt giúp biểu lộ cảm xúc như vui, buồn, tức giận.']],
+ q:[['Cơ quan vận động gồm những gì?','🦴#Bộ xương và hệ cơ','👃#Mũi và phổi','🫘#Thận'],['Cơ nào giúp ta tỏ ra vui, buồn?','🙂#Cơ mặt','🦵#Cơ đùi','💪#Cơ bụng'],['Đầu gối có khớp gì?','🦵#Khớp đầu gối','💪#Khớp vai','✋#Khớp khuỷu tay']]},
+{t:'Chăm sóc cơ quan vận động',c:4,n:['s2_21'],y:[
+ ['🍚','Để chăm sóc, bảo vệ cơ quan vận động cần ăn uống đầy đủ, vận động đúng tư thế và tránh để bị chấn thương.'],
+ ['🏸','Tập thể dục đều đặn, chơi cầu lông, đi xe đạp là việc làm có lợi cho cơ quan vận động.'],
  ['🪑','Ngồi học đúng: lưng thẳng, hai tay đặt trên bàn, mắt cách vở khoảng 30 xăng ti mét.'],
- ['⚠️','Ngồi sai tư thế có thể bị đau hoặc cong vẹo cột sống.'],
- ['⏰','Không ngồi quá lâu, giữa giờ nên đứng dậy vận động.'],
- ['🚲','Đi xe đạp có đồ bảo vệ để tránh chấn thương.'],
- ['⚽','Chơi thể thao đúng tư thế, tránh va chạm mạnh.']],
- q:[['Ngồi học đúng tư thế là thế nào?','🪑#Lưng thẳng, tay trên bàn','🐢#Cúi sát xuống vở','🛌#Nằm ra bàn'],
-  ['Ngồi sai tư thế lâu có thể bị gì?','⚠️#Cong vẹo cột sống','😊#Cao hơn','💪#Khỏe hơn']],
+ ['⚠️','Ngồi sai tư thế có thể bị cong vẹo cột sống.'],
+ ['⏰','Ngồi học lâu, có thể đứng dậy tập thể dục một lát cho đỡ mỏi.'],
+ ['🚲','Đi xe đạp thì đội mũ bảo hiểm.'],
+ ['⚽','Khi chơi thể thao, không tranh bóng, va chạm mạnh để tránh bị chấn thương.'],
+ ['🩼','Bị gãy xương tay thì cần đi khám, bác sĩ sẽ bó bột cho tay.'],
+ ['🧍','Cần có tư thế đúng khi đi, đứng, ngồi và mang vác để phòng tránh cong vẹo cột sống.']],
+ q:[['Ngồi học đúng tư thế là thế nào?','🪑#Lưng thẳng, tay trên bàn','🐢#Cúi sát xuống vở','🛌#Nằm ra bàn'],['Ngồi sai tư thế lâu có thể bị gì?','⚠️#Cong vẹo cột sống','😊#Cao hơn','💪#Khỏe hơn']],
  nn:[['🪑#Ngồi thẳng lưng khi học',1],['⏰#Ngồi một chỗ cả ngày không vận động',0],['🍚#Ăn uống đủ chất',1],['⚽#Va chạm mạnh khi đá bóng',0]]},
-{t:'Cơ quan hô hấp',c:4,n:['h23'],y:[
+{t:'Cơ quan hô hấp',c:4,n:['s2_22'],y:[
  ['👃','Cơ quan hô hấp gồm mũi, khí quản, phế quản và phổi.'],
  ['🫁','Khi hít vào, lồng ngực phồng lên. Khi thở ra, lồng ngực xẹp xuống.'],
  ['➡️','Khi hít vào, không khí đi qua mũi, khí quản, phế quản rồi vào phổi.'],
- ['🌬️','Cơ quan hô hấp giúp cơ thể luôn có đủ không khí.'],
- ['🤐','Bịt mũi và nín thở thì thấy khó thở.'],
- ['🍽️','Ăn chậm, nhai kĩ, không ngậm đồ vật nhỏ trong miệng để không bị tắc đường thở.']],
- q:[['Không khí vào phổi qua đâu đầu tiên?','👃#Qua mũi','👂#Qua tai','👁️#Qua mắt'],
-  ['Khi hít vào, lồng ngực thế nào?','🎈#Phồng lên','🫓#Xẹp xuống','🪨#Không đổi']],
- nn:[['🔵#Ngậm hòn bi trong miệng',0],['🍽️#Ăn chậm, nhai kĩ',1]]},
-{t:'Chăm sóc cơ quan hô hấp',c:4,n:['h24'],y:[
+ ['🌬️','Nhờ hoạt động hít vào và thở ra của cơ quan hô hấp mà cơ thể luôn có đủ không khí để sống.'],
+ ['🍽️','Không ngậm đồ vật nhỏ trong miệng. Không vừa ăn vừa cười, dễ bị sặc.'],
+ ['⚠️','Chúng ta có thể chết nếu đường hô hấp bị tắc. Vì vậy, cần giữ cho đường hô hấp an toàn.']],
+ q:[['Không khí vào phổi qua đâu đầu tiên?','👃#Qua mũi','👂#Qua tai','👁️#Qua mắt'],['Khi hít vào, lồng ngực thế nào?','🎈#Phồng lên','🫓#Xẹp xuống','🪨#Không đổi']],
+ nn:[['🔵#Ngậm hòn bi trong miệng',0],['😂#Vừa ăn vừa cười đùa',0]]},
+{t:'Chăm sóc cơ quan hô hấp',c:4,n:['s2_23'],y:[
  ['👃','Nên thở bằng mũi, vì trong mũi có lông giúp ngăn bụi bẩn.'],
- ['🌳','Hít thở không khí trong lành.'],
- ['🧣','Trời lạnh, mặc ấm và giữ ấm cổ.'],
- ['🚭','Tránh xa nơi có khói, bụi và khói thuốc lá.'],
- ['🧼','Rửa tay trước khi ăn và sau khi đi vệ sinh.'],
- ['🧂','Súc miệng bằng nước muối loãng và vệ sinh mũi.'],
- ['🤸','Tập thể dục thường xuyên.']],
- q:[['Vì sao nên thở bằng mũi?','👃#Lông mũi ngăn bụi bẩn','👄#Vì miệng to hơn','🎵#Vì vui hơn'],
-  ['Trời lạnh con nên làm gì?','🧣#Mặc ấm, giữ ấm cổ','🍦#Ăn kem lạnh','👕#Mặc áo mỏng']],
- nn:[['🚭#Đứng gần chỗ hút thuốc lá',0],['🧼#Rửa tay trước khi ăn',1],['🧣#Quàng khăn khi trời lạnh',1],['🧊#Uống nước lạnh khi đang đau họng',0]]},
-{t:'Cơ quan bài tiết nước tiểu',c:4,n:['h25'],y:[
+ ['🌬️','Tập hít thở đúng cách: hít thật chậm và sâu bằng mũi cho đến khi bụng phồng lên, rồi thở ra chậm qua mũi cho đến khi bụng xẹp xuống.'],
+ ['🧣','Giữ ấm cơ thể.'],
+ ['🚭','Tránh xa nơi có khói, bụi, khói thuốc lá.'],
+ ['🧼','Rửa tay đúng cách.'],
+ ['🧂','Vệ sinh mũi, họng: súc miệng bằng nước muối.'],
+ ['🤸','Ăn uống đủ chất, tập thể dục đều đặn.'],
+ ['🏠','Giữ nơi ở sạch sẽ, đủ ấm, thoáng khí.'],
+ ['😷','Khi đi đường, đeo khẩu trang che kín mũi và miệng.']],
+ q:[['Vì sao nên thở bằng mũi?','👃#Lông mũi ngăn bụi bẩn','👄#Vì miệng to hơn','🎵#Vì vui hơn'],['Để chăm sóc cơ quan hô hấp, con nên làm gì?','🧣#Giữ ấm cơ thể','🧊#Uống nước đá lạnh','🚬#Đứng gần chỗ hút thuốc']],
+ nn:[['🚭#Đứng gần chỗ hút thuốc lá',0],['🧼#Rửa tay trước khi ăn',1],['🧣#Quàng khăn khi trời lạnh',1],['🧊#Uống nước đá lạnh',0]]},
+{t:'Cơ quan bài tiết nước tiểu',c:4,n:['s2_24'],y:[
  ['🫘','Cơ quan bài tiết nước tiểu gồm thận, ống dẫn nước tiểu, bóng đái và ống đái.'],
- ['🧽','Thận lọc máu, bỏ chất thải độc hại và tạo ra nước tiểu.'],
- ['⬇️','Nước tiểu đi từ thận xuống bóng đái qua ống dẫn nước tiểu.'],
+ ['🩺','Thận có chức năng lọc máu, loại bỏ các chất thải độc hại, tạo thành nước tiểu.'],
+ ['⬇️','Nước tiểu từ thận theo ống dẫn nước tiểu xuống bóng đái.'],
  ['🫙','Bóng đái chứa nước tiểu.'],
  ['🚽','Nước tiểu được thải ra ngoài qua ống đái.'],
- ['🙋','Buồn tiểu thì con đi tiểu.']],
- q:[['Bộ phận nào tạo ra nước tiểu?','🫘#Thận','👃#Mũi','🦴#Xương'],
-  ['Bộ phận nào chứa nước tiểu?','🫙#Bóng đái','🫁#Phổi','💪#Cơ tay']]},
-{t:'Chăm sóc cơ quan bài tiết nước tiểu',c:4,n:['h26'],y:[
+ ['🚧','Có vật cản trong ống dẫn nước tiểu sẽ gây khó khăn cho việc thải nước tiểu.']],
+ q:[['Bộ phận nào tạo ra nước tiểu?','🫘#Thận','👃#Mũi','🦴#Xương'],['Bộ phận nào chứa nước tiểu?','🫙#Bóng đái','🫁#Phổi','💪#Cơ tay']]},
+{t:'Chăm sóc cơ quan bài tiết nước tiểu',c:4,n:['s2_25'],y:[
  ['💧','Uống đủ nước mỗi ngày.'],
- ['🚽','Không nhịn tiểu. Buồn tiểu thì đi tiểu.'],
- ['🛁','Tắm rửa sạch sẽ mỗi ngày.'],
- ['🩲','Thay đồ lót hằng ngày.'],
- ['🧂','Hạn chế ăn mặn.'],
- ['☀️','Phơi quần áo ở nơi có nắng.']],
+ ['🚽','Không nhịn tiểu. Buồn đi tiểu thì đi tiểu.'],
+ ['🛁','Thường xuyên tắm rửa sạch sẽ.'],
+ ['🩲','Thay quần áo, đồ lót hằng ngày.'],
+ ['🧂','Không ăn mặn, dễ bị sỏi thận.'],
+ ['☀️','Phơi quần áo ở nơi có nắng.'],
+ ['💧','Uống đủ nước để phòng tránh sỏi thận và loại bỏ các chất thải độc hại.']],
  q:[['Buồn tiểu thì con làm gì?','🚽#Đi tiểu ngay','⏳#Cố nhịn','🎮#Chơi tiếp']],
  nn:[['💧#Uống đủ nước mỗi ngày',1],['⏳#Nhịn tiểu',0],['🩲#Thay đồ lót hằng ngày',1],['🧂#Ăn thật mặn',0]]},
 {t:'Ôn tập chủ đề Con người và sức khỏe',c:4,on:1},
-{t:'Các mùa trong năm',c:5,n:['h28'],y:[
- ['🗓️','Có nơi một năm có bốn mùa: xuân, hè, thu, đông.'],
- ['🌸','Mùa xuân cây cối nở hoa, trời có mưa phùn nhẹ.'],
- ['☀️','Mùa hè trời nắng nóng. Mặc quần áo ngắn, thoáng mát.'],
- ['🍂','Mùa thu mát mẻ, lá cây rụng.'],
- ['🧣','Mùa đông trời lạnh. Mặc áo ấm, đội mũ, quàng khăn.'],
- ['🌧️','Có nơi có mùa mưa và mùa khô.'],
- ['🧢','Trời nắng thì đội mũ và mang nước uống.'],
- ['☔','Trời mưa thì mang áo mưa.']],
- q:[['Mùa nào lá cây rụng?','🍂#Mùa thu','🌸#Mùa xuân','☀️#Mùa hè'],
-  ['Mùa đông con mặc gì?','🧣#Áo ấm, quàng khăn','👙#Đồ bơi','👕#Áo mỏng'],
-  ['Trời mưa con mang gì?','☔#Áo mưa','🕶️#Kính râm','🏖️#Phao bơi']]},
-{t:'Một số thiên tai',c:5,n:['h29'],y:[
- ['🌪️','Thiên tai gồm bão, lũ lụt, sạt lở đất, sấm sét, hạn hán.'],
- ['🌊','Mưa quá to có thể gây lũ lụt.'],
- ['💨','Gió quá lớn có thể làm đổ cây.'],
- ['🏚️','Thiên tai có thể làm mất mùa, cuốn trôi nhà cửa, nguy hiểm đến tính mạng.'],
- ['🌲','Trồng rừng giúp hạn chế sạt lở đất do bão, lũ.'],
- ['🔥','Phá rừng, đốt rừng làm thiên tai tăng lên.']],
- q:[['Mưa quá to có thể gây ra gì?','🌊#Lũ lụt','🌵#Hạn hán','❄️#Tuyết'],
-  ['Việc nào giúp hạn chế sạt lở đất?','🌲#Trồng rừng','🔥#Đốt rừng','🪓#Chặt cây']],
+{t:'Các mùa trong năm',c:5,n:['s2_27'],y:[
+ ['🗓️','Nhiều nơi trên Trái Đất, một năm có bốn mùa: xuân, hè, thu, đông.'],
+ ['🌸','Mùa xuân ấm áp, hoa đua nở.'],
+ ['☀️','Mùa hè nóng nực, cây xanh tốt. Mặc quần áo ngắn, thoáng mát.'],
+ ['🍂','Mùa thu mát mẻ, cây rụng lá.'],
+ ['🧣','Mùa đông giá rét, cây trơ trụi lá. Mặc áo ấm, đội mũ, quàng khăn.'],
+ ['🌧️','Có nơi chỉ có hai mùa: mùa mưa và mùa khô.'],
+ ['🧢','Trời nắng thì đội mũ, nón.'],
+ ['☔','Mùa hay mưa thì mang theo áo mưa.'],
+ ['👕','Mỗi mùa có đặc điểm khác nhau. Cần lựa chọn trang phục phù hợp theo mùa để cơ thể khoẻ mạnh.']],
+ q:[['Mùa nào lá cây rụng?','🍂#Mùa thu','🌸#Mùa xuân','☀️#Mùa hè'],['Mùa đông con mặc gì?','🧣#Áo ấm, quàng khăn','👙#Đồ bơi','👕#Áo mỏng'],['Trời mưa con mang gì?','☔#Áo mưa','🕶️#Kính râm','🏖️#Phao bơi']]},
+{t:'Một số thiên tai',c:5,n:['s2_28'],y:[
+ ['🌪️','Các hiện tượng thiên tai như: bão, lũ, lụt, giông sét, hạn hán, giá rét, động đất, sạt lở đất.'],
+ ['🌊','Mưa lớn có thể gây lũ quét, ngập lụt, sạt lở đất.'],
+ ['💨','Bão có thể làm đổ cây, tốc mái nhà.'],
+ ['🏚️','Thiên tai có thể gây ra nhiều thiệt hại về người và tài sản: nhà bị sập, cuốn trôi, đồng lúa và hoa màu bị phá huỷ.'],
+ ['🌲','Rừng có tác dụng giữ đất, giữ nước, cản gió, làm giảm thiên tai.'],
+ ['🔥','Phá rừng, đốt rừng có thể làm tăng thiên tai.'],
+ ['🎁','Em có thể ủng hộ các bạn ở vùng bị lũ.']],
+ q:[['Mưa quá to có thể gây ra gì?','🌊#Lũ lụt','🌵#Hạn hán','❄️#Tuyết'],['Việc nào giúp làm giảm thiên tai?','🌳#Trồng rừng','🔥#Đốt rừng','🪓#Chặt cây']],
  nn:[['🌲#Trồng cây gây rừng',1],['🔥#Đốt rừng',0]]},
-{t:'Ứng phó với thiên tai',c:5,n:['h30'],y:[
- ['📺','Nghe tin về thiên tai trên tivi, loa, đài.'],
- ['🌩️','Có giông sét, không trú dưới gốc cây.'],
- ['🌧️','Mưa bão to thì không ra về.'],
- ['🌊','Nước lũ chảy xiết thì không đi qua, vì rất nguy hiểm.'],
- ['🧭','Đi sơ tán theo hướng dẫn của chính quyền.'],
- ['🔦','Khi sơ tán, mang thức ăn, nước uống, đèn pin, áo mưa.'],
- ['⛰️','Đến nơi cao ráo, nhà kiên cố.'],
- ['🚫','Tránh xa sông, suối, ao, hồ khi có lũ.'],
- ['💧','Tiết kiệm nước sạch để phòng hạn hán.']],
- q:[['Có giông sét, con không trú ở đâu?','🌳#Dưới gốc cây','🏠#Trong nhà kiên cố','🏫#Trong lớp học'],
-  ['Khi sơ tán, mang theo gì?','🔦#Đèn pin, nước uống','🎮#Đồ chơi điện tử','🪁#Diều']],
- nn:[['🌳#Đứng dưới gốc cây khi có sét',0],['📺#Nghe tin thời tiết trên tivi',1],['🌊#Lội qua dòng lũ chảy xiết',0],['💧#Tiết kiệm nước sạch',1]]},
+{t:'Ứng phó với thiên tai',c:5,n:['s2_29'],y:[
+ ['📺','Khi có thiên tai, chú ý lắng nghe thông tin từ ti vi, loa, đài.'],
+ ['🌩️','Không trú dưới gốc cây khi có giông sét.'],
+ ['🌧️','Đang mưa, gió to thì không ra về, vì nguy hiểm.'],
+ ['🌊','Có lũ thì không đi về, vì rất nguy hiểm.'],
+ ['🧭','Đi sơ tán theo hướng dẫn của chính quyền địa phương.'],
+ ['🔦','Khi sơ tán, mang theo thức ăn, nước uống, đèn pin, áo mưa.'],
+ ['⛰️','Nhanh chóng di chuyển đến nơi an toàn gần nhất như nhà kiên cố, nơi cao ráo.'],
+ ['🚫','Tránh xa nơi nguy hiểm như vùng trũng thấp, sông, suối, hồ, ao.'],
+ ['💧','Tích trữ nước sạch, chằng chống nhà cửa, trồng cây.'],
+ ['⚡','Nhà bị ngập nước thì không xuống nghịch nước, vì có thể bị điện giật.']],
+ q:[['Có giông sét, con không trú ở đâu?','🌳#Dưới gốc cây','🏠#Trong nhà kiên cố','🏫#Trong lớp học'],['Khi sơ tán, mang theo gì?','🔦#Đèn pin, nước uống','🎮#Đồ chơi điện tử','🪁#Diều']],
+ nn:[['🌳#Đứng dưới gốc cây khi có sét',0],['📺#Nghe tin thời tiết trên tivi',1],['🌊#Đi về nhà khi đang có lũ',0],['💧#Tích trữ nước sạch',1]]},
 {t:'Ôn tập chủ đề Trái Đất và bầu trời',c:5,on:1}
 ]};
 })();
