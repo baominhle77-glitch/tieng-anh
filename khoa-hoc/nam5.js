@@ -1,266 +1,269 @@
-/* Khoa học Năm 5 – theo môn Khoa học 5 (Kết nối tri thức, chương trình GDPT 2018).
-   Mỗi ý lấy từ trang nguồn ghi ở trường n (xem NG). Câu đố là tự viết, chỉ hỏi lại ý đã có nguồn.
-   Bài về sinh sản, dậy thì: chỉ giữ ý hợp với trẻ nhỏ (xem nguon.md). */
+/* Khoa học Năm 5 – đối chiếu với SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam).
+   Mỗi câu lấy từ trang sách ghi ở trường n (xem NG). Câu hỏi đố là tự viết, chỉ hỏi lại ý có trong sách. */
 window.KH=window.KH||{};
 (function(){
-var V='https://vietjack.com/khoa-hoc-5-kn/',NG=window.KH.NG=window.KH.NG||{};
-function s(k,t,u){NG[k]={t:t+' (VietJack, giải SGK Khoa học 5 Kết nối tri thức)',u:V+u+'.jsp'}}
-NG.ml5={t:'Mục lục Khoa học 5, Kết nối tri thức (VietJack)',u:V+'index.jsp'};
-s('v1','Bài 1 Thành phần và vai trò của đất đối với cây trồng','bai-1-thanh-phan-va-vai-tro-cua-dat-doi-voi-cay-trong');
-s('v2','Bài 2 Ô nhiễm, xói mòn đất và bảo vệ môi trường đất','bai-2-o-nhiem-xoi-mon-dat-va-bao-ve-moi-truong-dat');
-s('v3','Bài 3 Hỗn hợp và dung dịch','bai-3-hon-hop-va-dung-dich');
-s('v4','Bài 4 Đặc điểm của chất ở trạng thái rắn, lỏng, khí. Sự biến đổi trạng thái của chất','bai-4-dac-diem-cua-chat-o-trang-thai-ran-long-khi-su-bien-doi');
-s('v5','Bài 5 Sự biến đổi hoá học của chất','bai-5-su-bien-doi-hoa-hoc-cua-chat');
-s('v7','Bài 7 Vai trò của năng lượng','bai-7-vai-tro-cua-nang-luong');
-s('v8','Bài 8 Sử dụng năng lượng điện','bai-8-su-dung-nang-luong-dien');
-s('v9','Bài 9 Mạch điện đơn giản. Vật dẫn điện và vật cách điện','bai-9-mach-dien-don-gian-vat-dan-dien-va-vat-cach-dien');
-s('v10','Bài 10 Năng lượng chất đốt','bai-10-nang-luong-chat-dot');
-s('v11','Bài 11 Sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy','bai-11-su-dung-nang-luong-mat-troi-nang-luong-gio-nang-luong-nuoc');
-s('v13','Bài 13 Sinh sản của thực vật có hoa','bai-13-sinh-san-cua-thuc-vat-co-hoa');
-s('v14','Bài 14 Sự phát triển của cây con','bai-14-su-phat-trien-cua-cay-con');
-s('v15','Bài 15 Sinh sản của động vật','bai-15-sinh-san-cua-dong-vat');
-s('v16','Bài 16 Vòng đời và sự phát triển của động vật','bai-16-vong-doi-va-su-phat-trien-cua-dong-vat');
-s('v18','Bài 18 Vi khuẩn xung quanh chúng ta','bai-18-vi-khuan-xung-quanh-chung-ta');
-s('v19','Bài 19 Vi khuẩn có ích trong chế biến thực phẩm','bai-19-vi-khuan-co-ich-trong-che-bien-thuc-pham');
-s('v20','Bài 20 Vi khuẩn gây bệnh ở người và cách phòng tránh','bai-20-vi-khuan-gay-benh-o-nguoi-va-cach-phong-tranh');
-s('v22','Bài 22 Sự hình thành cơ thể người','bai-22-su-hinh-thanh-co-the-nguoi');
-s('v23','Bài 23 Các giai đoạn phát triển chính của con người','bai-23-cac-giai-doan-phat-trien-chinh-cua-con-nguoi');
-s('v24','Bài 24 Nam và nữ','bai-24-nam-va-nu');
-s('v25','Bài 25 Chăm sóc sức khoẻ tuổi dậy thì','bai-25-cham-soc-suc-khoe-tuoi-day-thi');
-s('v26','Bài 26 Phòng tránh bị xâm hại','bai-26-phong-tranh-bi-xam-hai');
-s('v28','Bài 28 Chức năng của môi trường đối với sinh vật','bai-28-chuc-nang-cua-moi-truong-doi-voi-sinh-vat');
-s('v29','Bài 29 Tác động của con người và một số biện pháp bảo vệ môi trường','bai-29-tac-dong-cua-con-nguoi-va-mot-so-bien-phap-bao-ve');
-window.KH[5]={ten:'Năm 5',ml:'ml5',cd:['Chất','Năng lượng','Thực vật và động vật','Vi khuẩn','Con người và sức khỏe','Sinh vật và môi trường'],bai:[
-{t:'Đất nuôi cây',c:0,n:['v1'],y:[
- ['🟫','Trong đất có nước, không khí, chất khoáng và mùn.'],
- ['🪨','Chất khoáng là phần nhiều nhất trong đất.'],
- ['🌱','Rễ cây hút nước, chất khoáng và không khí từ đất.'],
- ['🌳','Cây đứng vững nhờ bộ rễ ăn sâu trong đất.'],
- ['🌽','Đất giữ cho cây đứng vững và cho cây nước, không khí, chất dinh dưỡng.'],
- ['⛏️','Xới đất làm đất tơi xốp, thoáng khí, giúp rễ phát triển.'],
- ['🍂','Bón phân hữu cơ cho cây thêm chất dinh dưỡng.'],
- ['⛰️','Vun gốc giúp cây ít bị nghiêng đổ và giữ ẩm cho đất.']],
- q:[['Rễ cây hút gì từ đất?','🌱#Nước và chất khoáng','🍬#Kẹo','🪙#Tiền'],
-  ['Cây đứng vững nhờ gì?','🌳#Bộ rễ ăn sâu trong đất','🍃#Lá to','🌸#Hoa đẹp']]},
-{t:'Giữ đất sạch',c:0,n:['v2'],y:[
- ['🗑️','Rác thải, nước thải bẩn, thuốc trừ sâu làm đất bị ô nhiễm.'],
- ['🥀','Đất ô nhiễm làm hại cây, con vật và con người.'],
- ['🌧️','Lũ lụt, gió mạnh, khô hạn làm đất bị xói mòn.'],
- ['🔥','Đốt rừng, chặt gỗ trái phép làm đất xói mòn nhiều hơn.'],
- ['🌲','Trồng cây gây rừng giúp chống xói mòn đất. Tán lá giúp nước mưa không xối thẳng xuống đất.'],
- ['🌾','Người ta làm ruộng bậc thang trên sườn đồi.'],
- ['♻️','Phân loại rác giúp giảm ô nhiễm.'],
- ['🚮','Bỏ rác đúng nơi quy định.']],
+var NG=window.KH.NG=window.KH.NG||{},U='https://giaokhoaonline.com/khoa-hoc-lop-5-ket-noi-tri-thuc/';
+NG.s5={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam)',u:U};
+NG.s5_0={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 1 Đất nuôi cây, trang 5–8',u:U};
+NG.s5_1={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 2 Giữ đất sạch, trang 9–13',u:U};
+NG.s5_2={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 3 Trộn và hòa tan, trang 14–16',u:U};
+NG.s5_3={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 4 Rắn, lỏng, khí, trang 17–20',u:U};
+NG.s5_4={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 5 Biến thành chất mới, trang 21–24',u:U};
+NG.s5_6={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 7 Năng lượng, trang 27–29',u:U};
+NG.s5_7={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 8 An toàn với điện, trang 30–33',u:U};
+NG.s5_8={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 9 Mạch điện, trang 34–37',u:U};
+NG.s5_9={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 10 Chất đốt, trang 38–41',u:U};
+NG.s5_10={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 11 Nắng, gió, nước chảy, trang 42–45',u:U};
+NG.s5_12={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 13 Hoa và quả, trang 48–51',u:U};
+NG.s5_13={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 14 Cây con mọc từ đâu?, trang 52–56',u:U};
+NG.s5_14={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 15 Đẻ trứng và đẻ con, trang 57–59',u:U};
+NG.s5_15={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 16 Vòng đời con vật, trang 60–63',u:U};
+NG.s5_17={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 18 Vi khuẩn ở quanh ta, trang 66–68',u:U};
+NG.s5_18={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 19 Vi khuẩn có ích, trang 69–71',u:U};
+NG.s5_19={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 20 Phòng bệnh do vi khuẩn, trang 72–74',u:U};
+NG.s5_21={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 22 Em bé được sinh ra, trang 77–80',u:U};
+NG.s5_22={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 23 Con lớn lên thế nào?, trang 81–84',u:U};
+NG.s5_23={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 24 Bạn trai, bạn gái, trang 85–87',u:U};
+NG.s5_24={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 25 Giữ cơ thể khỏe, sạch, trang 88–92',u:U};
+NG.s5_25={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 26 Giữ an toàn cho mình, trang 93–97',u:U};
+NG.s5_27={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 28 Môi trường cho ta những gì?, trang 100–103',u:U};
+NG.s5_28={t:'SGK Khoa học 5 (Kết nối tri thức, NXB Giáo dục Việt Nam), Bài 29 Bảo vệ môi trường, trang 104–107',u:U};
+window.KH[5]={ten:'Năm 5',ml:'s5',cd:['Chất','Năng lượng','Thực vật và động vật','Vi khuẩn','Con người và sức khỏe','Sinh vật và môi trường'],bai:[
+{t:'Đất nuôi cây',c:0,n:['s5_0'],y:[
+ ['🟫','Chất khoáng, mùn, nước, không khí là những thành phần chính có trong đất.'],
+ ['🪨','Trong đất, chất khoáng chiếm phần nhiều nhất.'],
+ ['🌱','Đất cung cấp cho cây chất khoáng, mùn, không khí và nước.'],
+ ['🌳','Mùn được hình thành chủ yếu do xác động vật và thực vật phân huỷ.'],
+ ['🌽','Đất giữ cho cây đứng vững, giúp cây sống và phát triển.'],
+ ['⛏️','Người ta làm tơi đất và bón phân hữu cơ cho đất.'],
+ ['☕','Đất bazan ở Tây Nguyên trồng được cao su, cà phê, hồ tiêu.'],
+ ['🌾','Đất phù sa ở vùng đồng bằng trồng được lúa, ngô, khoai.']],
+ q:[['Rễ cây lấy gì từ đất?','💧#Nước, chất khoáng','🍬#Kẹo','💰#Tiền'],['Cái gì giữ cho cây đứng vững?','🟫#Đất','🍃#Lá to','🌸#Hoa đẹp']]},
+{t:'Giữ đất sạch',c:0,n:['s5_1'],y:[
+ ['🗑️','Chất thải chưa được xử lí, dùng phân bón hoá học lâu ngày làm đất bị ô nhiễm.'],
+ ['🥀','Đất bị ô nhiễm gây hại cho thực vật, động vật và con người.'],
+ ['🌧️','Mưa, gió, độ dốc, chặt phá rừng làm đất bị xói mòn.'],
+ ['🔥','Đất bị xói mòn mất chất dinh dưỡng, trở nên khô cằn.'],
+ ['🌲','Trồng cây gây rừng, trồng thảm cỏ, xây bờ kè giúp phòng chống xói mòn đất.'],
+ ['♻️','Em có thể phân loại rác thải sinh hoạt trong gia đình.'],
+ ['🚮','Để bảo vệ đất: xử lí chất thải, dùng phân bón hữu cơ, hạn chế đồ nhựa.']],
  q:[['Việc gì giúp chống xói mòn đất?','🌲#Trồng cây gây rừng','🔥#Đốt rừng','🪓#Chặt hết cây']],
- nn:[['🚮#Bỏ rác đúng nơi quy định',1],['♻️#Phân loại rác',1],['🗑️#Vứt rác ra vườn',0]]},
-{t:'Trộn và hòa tan',c:0,n:['v3'],y:[
+ nn:[['🚮#Bỏ rác đúng nơi quy định',1],['♻️#Phân loại rác',1],['🗑️#Vứt rác ra vườn',0],['🥤#Hạn chế dùng đồ nhựa',1]]},
+{t:'Trộn và hòa tan',c:0,n:['s5_2'],y:[
  ['🧂','Trộn đều muối và hạt tiêu ta được hỗn hợp. Mỗi chất vẫn giữ nguyên tính chất.'],
- ['🥛','Khuấy muối vào nước, muối tan đều, ta được dung dịch nước muối.'],
+ ['🥛','Khuấy muối vào nước, muối hoà tan và phân bố đều, ta được dung dịch muối.'],
  ['🍯','Đường tan trong nước tạo thành dung dịch nước đường.'],
- ['🌊','Nước biển mặn vì có muối, dù ta không nhìn thấy muối.'],
- ['♨️','Đun dung dịch muối, nước bay hơi hết, còn lại muối.'],
- ['🏖️','Người dân ven biển đưa nước biển vào ruộng muối, phơi nắng cho nước bay hơi để lấy muối.']],
- q:[['Vì sao nước biển mặn?','🧂#Vì có muối','🍯#Vì có đường','🍋#Vì có chanh'],
-  ['Làm muối ở ruộng muối, người ta làm gì?','☀️#Phơi nắng cho nước bay hơi','🧊#Bỏ tủ đá','🌬️#Thổi bằng quạt']]},
-{t:'Rắn, lỏng, khí',c:0,n:['v4'],y:[
- ['🪨','Chất ở thể rắn có hình dạng xác định, như viên đá.'],
- ['🥛','Chất ở thể lỏng có hình dạng của vật chứa nó.'],
- ['🎈','Chất ở thể khí cũng có hình dạng của vật chứa, như khí trong quả bóng bay.'],
- ['🧂','Muối ăn, nhôm, thủy tinh ở thể rắn.'],
- ['🫗','Nước uống, dầu ăn, giấm ăn ở thể lỏng.'],
- ['💨','Hơi nước, khí ô xi ở thể khí.'],
- ['🕯️','Đun nóng, nến rắn chảy thành lỏng. Để nguội, nến lại rắn.'],
- ['🧴','Cồn dễ bay hơi, nên có trong nước rửa tay khô.']],
- q:[['Dầu ăn ở thể nào?','🫗#Thể lỏng','🪨#Thể rắn','💨#Thể khí'],
-  ['Đun nóng nến thì nến thế nào?','🕯️#Chảy thành lỏng','🧊#Đông cứng hơn','🎈#Bay lên trời']]},
-{t:'Biến thành chất mới',c:0,n:['v5'],y:[
- ['📄','Đốt mẩu giấy, giấy trắng thành màu đen. Đó là biến đổi tạo ra chất mới.'],
- ['🍬','Đun nóng đường, đường đổi màu nâu vàng rồi nâu đen, thành ca ra men có vị đắng.'],
- ['🔩','Đinh sắt để lâu ở nơi ẩm bị gỉ màu nâu đỏ.'],
- ['🖌️','Người ta sơn hoặc bôi dầu mỡ lên đồ sắt để sắt không bị gỉ.'],
- ['🔥','Than, củi cháy trong không khí tạo ra chất khác.']],
- q:[['Đinh sắt để lâu nơi ẩm thì sao?','🔩#Bị gỉ nâu đỏ','✨#Sáng bóng hơn','🌸#Nở hoa'],
-  ['Làm gì để cửa sắt không bị gỉ?','🖌️#Sơn lên cửa','💧#Tưới nước','🧂#Rắc muối']]},
+ ['🌊','Nước biển mặn vì có muối.'],
+ ['♨️','Đun nóng dung dịch muối làm nước bay hơi, ta tách được muối ra.'],
+ ['💧','Nước muối 0,9% dùng để súc miệng, rửa mũi, làm sạch vết thương.']],
+ q:[['Vì sao nước biển mặn?','🧂#Vì có muối','🍯#Vì có đường','🍋#Vì có chanh'],['Muốn tách muối ra khỏi dung dịch muối, ta làm gì?','🔥#Đun nóng cho nước bay hơi','🍬#Cho thêm đường','🥄#Khuấy thật nhiều']]},
+{t:'Rắn, lỏng, khí',c:0,n:['s5_3'],y:[
+ ['🪨','Chất ở trạng thái rắn thường có hình dạng xác định, như viên đá.'],
+ ['🥛','Chất ở trạng thái lỏng không có hình dạng xác định, nó có hình dạng của vật chứa.'],
+ ['🎈','Chất ở trạng thái khí không có hình dạng xác định, nó chiếm toàn bộ bên trong vật chứa, như khí trong quả bóng bay.'],
+ ['🧂','Ở nhiệt độ bình thường, muối ăn, nhôm, thuỷ tinh ở trạng thái rắn.'],
+ ['🫗','Ở nhiệt độ bình thường, nước uống, dầu ăn, giấm ăn ở trạng thái lỏng.'],
+ ['💨','Ở nhiệt độ bình thường, hơi nước, ni-tơ, ô-xi ở trạng thái khí.'],
+ ['🕯️','Đun nóng, nến vụn chảy thành lỏng. Để nguội, nến lại rắn.'],
+ ['🧴','Cồn là chất lỏng, dễ bay hơi ở nhiệt độ phòng, dùng để sát trùng trong y tế.'],
+ ['🔄','Ở nhiệt độ phù hợp, chất có thể biến đổi từ trạng thái này sang trạng thái khác.'],
+ ['🏥','Ô-xi lỏng trong bình chuyển thành khí để bệnh nhân hít thở.'],
+ ['🐻‍❄️','Trái Đất nóng lên làm băng ở Bắc Cực tan, gấu Bắc Cực có thể mất nơi sống.']],
+ q:[['Ở nhiệt độ bình thường, dầu ăn ở trạng thái nào?','🫗#Lỏng','🧱#Rắn','💨#Khí'],['Đun nóng nến thì nến thế nào?','🕯️#Chảy thành lỏng','🧊#Đông cứng hơn','🎈#Bay lên trời']]},
+{t:'Biến thành chất mới',c:0,n:['s5_4'],y:[
+ ['📄','Đốt mẩu giấy, giấy chuyển màu đen. Đó là biến đổi hoá học, tạo ra chất mới.'],
+ ['🍬','Đun nóng đường trắng, ta được ca-ra-men màu nâu, vị đắng và ngọt dịu.'],
+ ['🔩','Đinh sắt để lâu ngoài không khí hoặc nơi ẩm ướt sẽ bị gỉ màu nâu đỏ.'],
+ ['🖌️','Người ta sơn hoặc bôi dầu mỡ lên đồ sắt để chống gỉ.'],
+ ['🔥','Than, củi, giấy bị cháy đều là biến đổi hoá học.'],
+ ['🔁','Sự biến đổi từ chất này thành chất khác gọi là sự biến đổi hoá học.']],
+ q:[['Đinh sắt để lâu nơi ẩm thì sao?','🔩#Bị gỉ nâu đỏ','✨#Sáng bóng hơn','🌸#Nở hoa'],['Làm gì để cửa sắt không bị gỉ?','🖌️#Sơn lên cửa','💧#Tưới nước','🧂#Rắc muối']]},
 {t:'Ôn tập chủ đề Chất',c:0,on:1},
-{t:'Năng lượng',c:1,n:['v7'],y:[
- ['⚡','Con người, con vật, cây cối và máy móc hoạt động đều cần năng lượng.'],
- ['☀️','Năng lượng có từ mặt trời, gió, nước chảy, điện, chất đốt và thức ăn.'],
- ['⛽','Xăng, dầu chạy máy bơm nước, máy xúc, tàu hỏa.'],
- ['🛵','Điện làm xe đạp điện chạy, làm quạt quay.'],
- ['🚲','Khi đạp xe, năng lượng từ cơ thể ta. Ta có năng lượng nhờ ăn uống.']],
- q:[['Ta có năng lượng để chạy nhảy nhờ đâu?','🍚#Nhờ ăn uống','🛌#Nhờ nằm im','📺#Nhờ xem ti vi'],
-  ['Cái gì làm quạt điện quay?','⚡#Điện','💧#Nước','🍚#Cơm']]},
-{t:'An toàn với điện',c:1,n:['v8'],y:[
- ['🏭','Điện thường lấy từ nhà máy thủy điện và nhiệt điện.'],
- ['💡','Điện dùng để thắp sáng, chạy máy, nấu cơm, làm lạnh tủ lạnh.'],
- ['🪁','Không thả diều, không leo trèo gần đường dây điện và trạm biến áp.'],
- ['🔌','Không cầm vật bằng kim loại cắm vào ổ điện.'],
- ['🤲','Lau khô tay trước khi cắm phích điện.'],
- ['⛈️','Không cắm điện khi trời có sấm sét.'],
- ['🧯','Cắm quá nhiều đồ vào một ổ cắm có thể gây chập, cháy.'],
- ['📣','Thấy điện bị hở thì báo ngay người lớn.'],
- ['🔦','Tắt đèn, tắt quạt khi không dùng để tiết kiệm điện.']],
- q:[['Thấy dây điện bị hở, con làm gì?','📣#Báo ngay người lớn','✋#Lấy tay sờ thử','🙈#Lờ đi']],
- nn:[['🔌#Cắm chìa khóa vào ổ điện',0],['🪁#Thả diều gần đường dây điện',0],['🤲#Lau khô tay trước khi cắm điện',1],['🔦#Tắt đèn khi ra khỏi phòng',1]]},
-{t:'Mạch điện',c:1,n:['v9'],y:[
- ['🔦','Đèn pin gồm bóng đèn, công tắc, pin và dây dẫn điện.'],
- ['🔋','Pin cho năng lượng để đèn sáng.'],
- ['💡','Bật công tắc, mạch kín, đèn sáng. Tắt công tắc, mạch hở, đèn tắt.'],
- ['🥄','Đồng, sắt là vật dẫn điện, cho điện đi qua.'],
- ['🧤','Nhựa, cao su, gỗ, thủy tinh, bìa là vật cách điện, không cho điện đi qua.'],
- ['🔌','Dây điện có lõi kim loại dẫn điện, bên ngoài bọc nhựa cách điện để tránh nguy hiểm.']],
- q:[['Vật nào là vật cách điện?','🧤#Cao su','🥄#Thìa sắt','🔩#Đinh sắt'],
-  ['Pin trong đèn pin để làm gì?','🔋#Cho năng lượng để đèn sáng','💧#Chứa nước','🎨#Tô màu']]},
-{t:'Chất đốt',c:1,n:['v10'],y:[
- ['🪵','Than, củi, rơm, dầu mỏ, khí thiên nhiên là chất đốt có sẵn trong tự nhiên.'],
- ['🔥','Khí gas, khí bi ô ga là chất đốt do con người tạo ra.'],
- ['🍳','Chất đốt dùng để nấu ăn, sưởi ấm, thắp sáng, chạy máy móc.'],
- ['✈️','Máy bay, thuyền, xe lu chạy bằng chất đốt.'],
- ['🔒','Khóa van ga sau khi nấu xong và trước khi đi ngủ.'],
- ['🚪','Đốt than, củi trong phòng kín có thể làm người ngạt thở, rất nguy hiểm.'],
+{t:'Năng lượng',c:1,n:['s5_6'],y:[
+ ['⚡','Con người, động vật, thực vật đều cần năng lượng để sống và hoạt động.'],
+ ['☀️','Nguồn năng lượng thường dùng là điện, chất đốt, gió, mặt trời, nước chảy, lương thực và thực phẩm.'],
+ ['⛽','Con người dùng năng lượng để thắp sáng, đun nấu, vui chơi, chạy máy móc và xe cộ.'],
+ ['🛵','Năng lượng điện lấy từ ổ điện làm quạt điện quay.'],
+ ['🚲','Con người lấy năng lượng từ thức ăn, đồ uống để sống, lớn lên và vận động.'],
+ ['🕯️','Ngọn nến cháy cung cấp năng lượng để phát sáng và toả nhiệt.']],
+ q:[['Ta có năng lượng để chạy nhảy nhờ đâu?','🍚#Nhờ ăn uống','🛌#Nhờ nằm im','📺#Nhờ xem ti vi'],['Cái gì làm quạt điện quay?','⚡#Điện','💧#Nước','🍚#Cơm']]},
+{t:'An toàn với điện',c:1,n:['s5_7'],y:[
+ ['🏭','Điện được truyền từ nhà máy điện qua trạm biến thế, đường dây cao thế đến nơi sử dụng điện.'],
+ ['💡','Điện dùng để thắp sáng, chạy máy, đun nấu.'],
+ ['🪁','Không chơi hoặc đến gần đường dây điện, trạm biến áp.'],
+ ['🔌','Tuyệt đối không chạm tay vào chỗ hở của dây điện, lỗ ổ cắm điện.'],
+ ['🔦','Tắt các thiết bị điện khi không sử dụng để tiết kiệm điện.'],
+ ['⚠️','Tuân theo các biển báo an toàn điện.'],
+ ['❄️','Dùng đèn tiết kiệm điện, không mở tủ lạnh quá lâu và nhiều lần.']],
+ q:[['Để an toàn, con làm gì với đường dây điện, trạm biến áp?','🚶#Không chơi, không đến gần','🪁#Thả diều ở gần','🧗#Trèo lên chơi']],
+ nn:[['🪁#Thả diều gần đường dây điện',0],['🔦#Tắt đèn khi ra khỏi phòng',1],['👆#Chạm tay vào lỗ ổ cắm điện',0],['🧊#Mở tủ lạnh thật lâu, thật nhiều lần',0]]},
+{t:'Mạch điện',c:1,n:['s5_8'],y:[
+ ['🔦','Đèn pin có pin, bóng đèn, công tắc và dây dẫn điện.'],
+ ['🔋','Pin là nguồn điện. Bật công tắc, pin cung cấp năng lượng làm bóng đèn sáng.'],
+ ['💡','Đóng công tắc, mạch kín, đèn sáng. Mở công tắc, mạch hở, đèn không sáng.'],
+ ['🥄','Vật làm bằng sắt, thép, đồng, thiếc, bạc, vàng, chì cho dòng điện chạy qua, là vật dẫn điện.'],
+ ['🧤','Vật làm bằng sứ, nhựa, gỗ, cao su, thuỷ tinh không cho dòng điện chạy qua, là vật cách điện.'],
+ ['🌩️','Khi có sấm sét, không khí chỗ đó trở thành dẫn điện. Tia chớp là dòng điện trong không khí.']],
+ q:[['Vật nào là vật cách điện?','🧤#Cao su','🥄#Thìa sắt','🔩#Đinh sắt'],['Pin trong đèn pin để làm gì?','🔋#Cho năng lượng để đèn sáng','💧#Chứa nước','🎨#Tô màu']]},
+{t:'Chất đốt',c:1,n:['s5_9'],y:[
+ ['🪵','Củi, than, xăng, dầu hoả, khí tự nhiên, khí sinh học là những chất đốt thường dùng.'],
+ ['🔥','Khí sinh học được tạo ra bằng cách ủ mùn, rác, phân động vật trong bể chứa.'],
+ ['🍳','Chất đốt dùng để nấu ăn, đun nước, sưởi ấm, thắp sáng, chạy máy móc và sản xuất điện.'],
+ ['✈️','Máy bay, tàu thuỷ, xe lu, máy cấy chạy bằng năng lượng chất đốt.'],
+ ['🔒','Khoá van bếp ga sau khi nấu xong.'],
+ ['🚪','Chất đốt khi cháy sinh ra khí có hại, nên không đốt bếp than, củi để sưởi ấm trong phòng kín.'],
  ['🚌','Đi bộ, đi xe đạp, đi xe buýt điện giúp tiết kiệm chất đốt.']],
  q:[['Nấu xong, cần làm gì với bếp ga?','🔒#Khóa van ga','🔥#Để lửa cháy mãi','🎈#Không cần làm gì']],
- nn:[['🔒#Khóa van ga khi nấu xong',1],['🚪#Đốt than trong phòng kín để ngủ',0]]},
-{t:'Nắng, gió, nước chảy',c:1,n:['v11'],y:[
- ['☀️','Năng lượng mặt trời dùng để phơi lúa, làm muối, làm nóng nước.'],
+ nn:[['🔒#Khóa van ga khi nấu xong',1],['🔥#Đốt bếp than để sưởi ấm trong phòng kín',0]]},
+{t:'Nắng, gió, nước chảy',c:1,n:['s5_10'],y:[
+ ['☀️','Năng lượng mặt trời dùng để chiếu sáng, sưởi ấm, làm khô đồ vật, làm nóng nước.'],
  ['🔆','Tấm pin mặt trời làm ra điện để thắp đèn, chạy máy bơm.'],
- ['⛵','Gió đẩy thuyền buồm đi, giúp thả diều, làm quay cánh quạt để làm ra điện.'],
- ['👕','Gió giúp phơi khô quần áo.'],
- ['🌊','Nước chảy làm quay bánh xe nước, làm ra điện ở nhà máy thủy điện.'],
+ ['⛵','Gió làm quay tua-bin máy phát điện, giúp thuyền buồm chạy xuôi chiều gió, giúp thả diều.'],
+ ['🌾','Người ta dùng gió để rê thóc.'],
+ ['🌊','Nước chảy làm quay bánh xe nước đưa nước lên cao, làm quay tua-bin ở nhà máy thuỷ điện.'],
  ['🪵','Bè gỗ trôi trên sông nhờ nước chảy.']],
- q:[['Thuyền buồm đi được nhờ gì?','⛵#Nhờ gió','🔋#Nhờ pin','🍚#Nhờ cơm'],
-  ['Bè gỗ trôi trên sông chủ yếu nhờ gì?','🌊#Nước chảy','☀️#Ánh nắng','🧲#Nam châm']]},
+ q:[['Thuyền buồm đi được nhờ gì?','⛵#Nhờ gió','🔋#Nhờ pin','🍚#Nhờ cơm'],['Bè gỗ trôi trên sông chủ yếu nhờ gì?','🌊#Nước chảy','☀️#Ánh nắng','🧲#Nam châm']]},
 {t:'Ôn tập chủ đề Năng lượng',c:1,on:1},
-{t:'Hoa và quả',c:2,n:['v13'],y:[
- ['🌸','Hoa là cơ quan sinh sản của cây có hoa.'],
- ['🌼','Hoa có nhị và nhụy.'],
- ['🍊','Hoa bưởi, hoa cam, hoa cải có cả nhị và nhụy trong một hoa.'],
- ['🎃','Hoa bí, hoa mướp, hoa dưa chuột chỉ có nhị hoặc chỉ có nhụy.'],
- ['🐝','Hạt phấn từ nhị rơi vào đầu nhụy gọi là thụ phấn.'],
- ['🍅','Sau đó bầu nhụy lớn thành quả, trong quả có hạt.'],
- ['🥀','Hoa không được thụ phấn thì héo úa.']],
- q:[['Bộ phận nào giúp cây sinh sản?','🌸#Hoa','🪵#Thân','🍃#Lá'],
-  ['Bầu nhụy lớn lên thành gì?','🍅#Quả','🌱#Rễ','🍃#Lá']]},
-{t:'Cây con mọc từ đâu?',c:2,n:['v14'],y:[
- ['🫘','Cây con có thể mọc lên từ hạt. Hạt đậu có vỏ hạt, phôi và chất dinh dưỡng.'],
+{t:'Hoa và quả',c:2,n:['s5_12'],y:[
+ ['🌸','Hoa là cơ quan sinh sản của thực vật có hoa.'],
+ ['🌼','Hoa gồm đài, cánh, nhị và nhuỵ.'],
+ ['🍊','Hoa bưởi có cả nhị và nhuỵ trên cùng một hoa, gọi là hoa lưỡng tính.'],
+ ['🎃','Hoa bí ngô chỉ có nhị hoặc chỉ có nhuỵ, gọi là hoa đơn tính.'],
+ ['🐝','Đầu nhuỵ nhận được hạt phấn gọi là sự thụ phấn.'],
+ ['🍅','Sau khi thụ phấn, thụ tinh, noãn thành hạt, bầu nhuỵ thành quả chứa hạt.'],
+ ['🥀','Hoa không được thụ phấn, thụ tinh thì héo, không tạo thành quả.'],
+ ['🐝','Nhiều hoa có màu sặc sỡ, mật ngọt, hương thơm, hấp dẫn ong, bướm đến thụ phấn.']],
+ q:[['Bộ phận nào giúp cây sinh sản?','🌸#Hoa','🪵#Thân','🍃#Lá'],['Bầu nhụy lớn lên thành gì?','🍅#Quả','🌱#Rễ','🍃#Lá']]},
+{t:'Cây con mọc từ đâu?',c:2,n:['s5_13'],y:[
+ ['🫘','Cây con có thể mọc lên từ hạt. Hạt gồm vỏ hạt, chất dinh dưỡng dự trữ và phôi.'],
  ['🌱','Khi nảy mầm, rễ mầm đâm xuống đất, chồi mầm vươn lên cao.'],
  ['🌿','Cây đậu lớn qua ba giai đoạn: nảy mầm, cây con, cây trưởng thành.'],
- ['🍠','Cây khoai lang mọc từ rễ củ. Khoai tây mọc từ củ.'],
+ ['🍠','Cây khoai lang mọc lên từ củ. Củ khoai lang là rễ phình to.'],
  ['🍓','Cây dâu tây mọc từ thân cây mẹ.'],
- ['🎋','Cây mía mọc từ thân.']],
+ ['🍃','Cây lá bỏng có thể mọc lên từ lá.'],
+ ['🥔','Củ khoai tây là đoạn cành nằm dưới đất phình to. Cây khoai tây mọc lên từ củ.'],
+ ['🌿','Rau muống, rau khoai lang, sắn có thể trồng bằng đoạn thân.']],
  q:[['Khi hạt nảy mầm, rễ mầm đi đâu?','⬇️#Đâm xuống đất','⬆️#Bay lên trời','➡️#Bò ra ngoài']]},
-{t:'Đẻ trứng và đẻ con',c:2,n:['v15'],y:[
+{t:'Đẻ trứng và đẻ con',c:2,n:['s5_14'],y:[
  ['🥚','Có con vật đẻ trứng, có con vật đẻ con.'],
  ['🐦','Chim bồ câu, ốc sên, bướm, cá đẻ trứng.'],
  ['🐈','Mèo, lợn, bò đẻ con.'],
  ['🐟','Trứng cá nở thành cá con.'],
- ['🐸','Ếch đẻ trứng, trứng nở thành nòng nọc, nòng nọc mọc chân rồi thành ếch.']],
- q:[['Con nào đẻ con?','🐈#Con mèo','🐦#Chim bồ câu','🐌#Ốc sên'],
-  ['Trứng ếch nở thành gì?','🐸#Nòng nọc','🐟#Cá','🐦#Chim']]},
-{t:'Vòng đời con vật',c:2,n:['v16'],y:[
+ ['🐟','Cá cái đẻ trứng, cá đực bơi theo tưới tinh trùng thụ tinh cho trứng.'],
+ ['🐄','Bò con lớn lên trong cơ thể bò mẹ, rồi được sinh ra.']],
+ q:[['Con nào đẻ con?','🐈#Con mèo','🐦#Chim bồ câu','🐌#Ốc sên'],['Con cá con nở ra từ đâu?','🥚#Từ trứng','🌱#Từ hạt','🍃#Từ lá']]},
+{t:'Vòng đời con vật',c:2,n:['s5_15'],y:[
  ['🦟','Muỗi: trứng, ấu trùng, nhộng, muỗi trưởng thành.'],
  ['💧','Ấu trùng muỗi sống trong nước.'],
  ['🦋','Bướm: trứng nở thành sâu bướm, sâu hóa nhộng, nhộng thành bướm.'],
  ['🐣','Gà: trứng, gà con mới nở, gà con, gà trưởng thành.'],
  ['🐕','Chó con mới sinh được chó mẹ nuôi bằng sữa.'],
- ['🐱','Mèo con bú sữa mẹ, rồi lớn thành mèo trưởng thành.']],
- q:[['Sâu bướm lớn lên thành con gì?','🦋#Con bướm','🐦#Con chim','🐟#Con cá'],
-  ['Ấu trùng muỗi sống ở đâu?','💧#Trong nước','🔥#Trong lửa','☁️#Trên mây']]},
+ ['🐱','Con non của động vật đẻ con được bú sữa mẹ, đến khi tự kiếm ăn được rồi lớn lên.'],
+ ['🦟','Muỗi đốt có thể truyền bệnh sốt rét, sốt xuất huyết, viêm não Nhật Bản.'],
+ ['🐋','Cá voi sống dưới nước nhưng thở bằng phổi, đẻ con và nuôi con bằng sữa.']],
+ q:[['Sâu bướm lớn lên thành con gì?','🦋#Con bướm','🐦#Con chim','🐟#Con cá'],['Ấu trùng muỗi sống ở đâu?','💧#Trong nước','🔥#Trong lửa','☁️#Trên mây']]},
 {t:'Ôn tập chủ đề Thực vật và động vật',c:2,on:1},
-{t:'Vi khuẩn ở quanh ta',c:3,n:['v18'],y:[
- ['🦠','Vi khuẩn rất nhỏ. Muốn nhìn thấy phải dùng kính hiển vi.'],
- ['🌍','Vi khuẩn sống khắp nơi: trong đất, nước, không khí, thức ăn, đồ vật và trên cơ thể.'],
+{t:'Vi khuẩn ở quanh ta',c:3,n:['s5_17'],y:[
+ ['🦠','Vi khuẩn có kích thước rất nhỏ, không nhìn thấy bằng mắt thường. Muốn quan sát phải dùng kính hiển vi.'],
+ ['🌍','Vi khuẩn sống ở khắp nơi: trong đất, nước, không khí, thực phẩm, trên đồ vật và trên cơ thể sinh vật khác.'],
  ['🚪','Vi khuẩn có ở tay nắm cửa, nhà vệ sinh, trên rau.'],
- ['🧼','Rửa tay bằng xà phòng và nước sạch trước khi ăn, sau khi đi vệ sinh.'],
- ['🤒','Rửa tay giúp tránh đau bụng, giun.'],
- ['📦','Bọc thức ăn hoặc để trong hộp kín giúp ngăn vi khuẩn.']],
- q:[['Muốn nhìn thấy vi khuẩn phải dùng gì?','🔬#Kính hiển vi','👓#Kính râm','🔭#Ống nhòm'],
-  ['Khi nào cần rửa tay bằng xà phòng?','🧼#Trước khi ăn, sau khi đi vệ sinh','🛌#Khi ngủ','📺#Khi xem ti vi']],
+ ['🧼','Rửa tay bằng nước sạch, xà phòng trước khi ăn, sau khi đi vệ sinh.'],
+ ['🤒','Giữ đôi bàn tay sạch sẽ giúp phòng chống lây nhiễm các bệnh nhiễm khuẩn.'],
+ ['📦','Để riêng từng loại thực phẩm trong hộp kín hoặc túi kín khi cất vào tủ lạnh.'],
+ ['💧','Uống nước đã đun sôi.']],
+ q:[['Muốn nhìn thấy vi khuẩn phải dùng gì?','🔬#Kính hiển vi','👓#Kính râm','🔭#Ống nhòm'],['Khi nào cần rửa tay bằng xà phòng?','🧼#Trước khi ăn, sau khi đi vệ sinh','🛌#Khi ngủ','📺#Khi xem ti vi']],
  nn:[['🧼#Rửa tay trước khi ăn',1],['📦#Đậy kín thức ăn',1],['🍽️#Để thức ăn hở cả ngày',0]]},
-{t:'Vi khuẩn có ích',c:3,n:['v19'],y:[
- ['🥒','Có vi khuẩn có ích. Người ta dùng vi khuẩn để muối chua rau, củ, quả.'],
- ['🥬','Có thể muối chua cải bắp, su hào, măng, quả sung.'],
- ['🥛','Làm sữa chua cũng nhờ vi khuẩn có ích.'],
- ['💪','Sữa chua có nhiều chất đạm, can xi và vi ta min.'],
- ['😋','Sữa chua có lợi cho tiêu hóa.'],
- ['🧊','Cất sữa chua trong ngăn mát tủ lạnh.']],
+{t:'Vi khuẩn có ích',c:3,n:['s5_18'],y:[
+ ['🥒','Vi khuẩn lactic là vi khuẩn có ích, được dùng để muối chua rau, củ, quả.'],
+ ['🥬','Muối chua quả sung: hoà tan muối, đường vào nước, cho quả sung đã rửa sạch vào lọ, đậy nắp từ 3 đến 4 ngày.'],
+ ['🥛','Sữa chua được làm từ sữa nhờ vi khuẩn lactic.'],
+ ['💪','Sữa chua có nhiều dinh dưỡng và vi khuẩn có ích giúp tăng cường sức khoẻ.'],
+ ['😋','Sữa chua giúp hệ tiêu hoá hoạt động tốt hơn.'],
+ ['🧊','Sữa chua làm xong nên cất trong ngăn mát tủ lạnh.'],
+ ['🥛','Sau khi ủ, sữa đặc lại, có mùi thơm và vị chua nhẹ.']],
  q:[['Làm sữa chua nhờ gì?','🦠#Vi khuẩn có ích','🔥#Lửa','🧂#Muối']]},
-{t:'Phòng bệnh do vi khuẩn',c:3,n:['v20'],y:[
- ['🦷','Vi khuẩn trong miệng gây sâu răng khi thức ăn ngọt còn bám trên răng.'],
- ['😬','Răng sâu có đốm đen, có lỗ, ê buốt khi ăn đồ nóng lạnh.'],
- ['🪥','Đánh răng sau khi ăn và trước khi đi ngủ.'],
+{t:'Phòng bệnh do vi khuẩn',c:3,n:['s5_19'],y:[
+ ['🦷','Vi khuẩn trong miệng dùng đường, tinh bột từ thức ăn, tạo ra chất có hại làm thủng răng, gây sâu răng.'],
+ ['😬','Răng sâu có lỗ thủng, ê buốt khi ăn đồ nóng hay lạnh, đau nhức thường xuyên.'],
+ ['🪥','Chải răng hai lần mỗi ngày, súc miệng sau mỗi lần ăn.'],
  ['🍭','Không ăn đồ ngọt vào buổi tối.'],
- ['🩺','Khám răng sáu tháng một lần.'],
- ['🍲','Phòng bệnh tả: ăn chín, uống sôi.'],
- ['🍱','Che đậy thức ăn cẩn thận, rửa tay bằng xà phòng.']],
- q:[['Khi nào nên đánh răng?','🪥#Sau khi ăn và trước khi ngủ','🍭#Chỉ khi ăn kẹo','🗓️#Mỗi tháng một lần'],
-  ['Phòng bệnh tả cần nhớ câu gì?','🍲#Ăn chín, uống sôi','🍧#Ăn sống, uống lạnh','🍬#Ăn nhiều kẹo']],
- nn:[['🍭#Ăn kẹo trước khi đi ngủ',0],['🪥#Đánh răng trước khi đi ngủ',1],['💧#Uống nước đã đun sôi',1]]},
+ ['🩺','Khám răng định kì sáu tháng một lần.'],
+ ['🍲','Bệnh tả do vi khuẩn tả gây ra, làm đau bụng, đi ngoài, nôn nhiều. Ăn thức ăn nấu chín, uống nước đun sôi để phòng bệnh tả.'],
+ ['🍱','Rửa tay bằng xà phòng trước khi ăn, sau khi đi vệ sinh, và che đậy thức ăn để ruồi không đậu vào.'],
+ ['🍬','Ăn nhiều đồ ngọt, để thức ăn bám trên răng dễ làm sâu răng.']],
+ q:[['Mỗi ngày nên chải răng mấy lần?','🪥#Hai lần','🚫#Không lần nào','📅#Một tháng một lần'],['Vi khuẩn tả bị chết khi làm gì?','🔥#Đun sôi','🧊#Để vào nước đá','🍽️#Để ngoài không đậy']],
+ nn:[['🍭#Ăn kẹo trước khi đi ngủ',0],['💧#Uống nước đã đun sôi',1],['🪥#Chải răng hai lần mỗi ngày',1]]},
 {t:'Ôn tập chủ đề Vi khuẩn',c:3,on:1},
-{t:'Em bé được sinh ra',c:4,n:['v22'],y:[
- ['👨‍👩‍👧','Gia đình bạn An có ông bà, bố mẹ, An và em An.'],
- ['🤰','Em bé lớn lên trong bụng mẹ.'],
- ['🗓️','Mẹ mang thai khoảng 9 tháng 10 ngày thì em bé ra đời.'],
- ['🧒','Trẻ em lớn lên, đi học, sau này góp phần xây dựng đất nước.']],
- q:[['Em bé lớn lên ở đâu trước khi ra đời?','🤰#Trong bụng mẹ','🥚#Trong quả trứng','🌳#Trên cây']]},
-{t:'Con lớn lên thế nào?',c:4,n:['v23'],y:[
+{t:'Em bé được sinh ra',c:4,n:['s5_21'],y:[
+ ['👨‍👩‍👧','Sinh sản ở người tạo ra thế hệ mới, tiếp nối các thế hệ trong mỗi gia đình, dòng họ.'],
+ ['🤰','Cơ thể người được hình thành từ trứng của mẹ và tinh trùng của bố. Em bé lớn lên trong tử cung của mẹ.'],
+ ['🗓️','Khoảng 9 tháng sau thụ tinh, em bé được sinh ra.'],
+ ['🧒','Sinh sản tạo ra người lao động, góp phần xây dựng và phát triển xã hội.'],
+ ['👪','Trẻ em sinh ra có những đặc điểm giống bố, mẹ.']],
+ q:[['Em bé lớn lên ở đâu trước khi được sinh ra?','🤰#Trong tử cung của mẹ','🥚#Trong quả trứng','🌳#Trên cây']]},
+{t:'Con lớn lên thế nào?',c:4,n:['s5_22'],y:[
  ['👶','Con người lớn lên qua bốn giai đoạn: ấu thơ, vị thành niên, trưởng thành, tuổi già.'],
  ['🍼','Sáu tháng đầu, em bé uống sữa mẹ là chính.'],
  ['🚶','Gần 1 tuổi, em bé tập đi.'],
- ['🗣️','Từ 1 đến 3 tuổi, trẻ mọc đủ răng sữa, biết nói, đi vững.'],
- ['🦷','Từ 6 đến 9 tuổi, răng sữa được thay bằng răng mới.'],
- ['👴','Người già sức khỏe giảm dần, nên rèn luyện thân thể.']],
- q:[['Sáu tháng đầu em bé ăn gì là chính?','🍼#Sữa mẹ','🍖#Thịt','🍚#Cơm'],
-  ['Khoảng 6 đến 9 tuổi, răng sữa thế nào?','🦷#Được thay bằng răng mới','🧊#Cứng lại mãi','🌈#Đổi màu']]},
-{t:'Bạn trai, bạn gái',c:4,n:['v24'],y:[
- ['🧒','Bạn trai và bạn gái có thể giống nhau ở sở thích.'],
- ['👂','Tôn trọng bạn là lắng nghe, quan tâm, giúp đỡ bạn khi cần.'],
+ ['🗣️','Từ 1 đến dưới 3 tuổi, trẻ mọc đủ răng sữa, bắt đầu biết nói, đi vững và chạy nhảy.'],
+ ['🦷','Từ 6 đến 9 tuổi, răng sữa dần được thay bằng răng vĩnh viễn.'],
+ ['👴','Người già sức khoẻ giảm dần, nên tham gia hoạt động phù hợp và rèn luyện thân thể.'],
+ ['🎨','Từ 3 đến 5 tuổi, trẻ nói được nhiều hơn, tham gia vẽ, nặn, dán.'],
+ ['💞','Con có thể làm những việc thể hiện sự quan tâm, chăm sóc người thân trong gia đình.']],
+ q:[['Sáu tháng đầu em bé ăn gì là chính?','🍼#Sữa mẹ','🍖#Thịt','🍚#Cơm'],['Từ 6 đến 9 tuổi, răng sữa thế nào?','🦷#Dần được thay bằng răng vĩnh viễn','🧱#Cứng lại mãi không thay','🎨#Đổi sang màu khác']]},
+{t:'Bạn trai, bạn gái',c:4,n:['s5_23'],y:[
+ ['🧒','Tính cách, sở thích, trang phục của mỗi người hình thành khi lớn lên và có thể thay đổi.'],
+ ['👂','Tôn trọng các bạn cùng giới và khác giới, quan tâm, giúp đỡ bạn khi bạn cần.'],
  ['🧹','Việc chung là của cả bạn trai và bạn gái.'],
- ['🙅','Không trêu chọc bạn khi bạn mắc lỗi.'],
- ['🍳','Trong nhà, mọi người cùng làm việc nhà như nấu cơm.']],
+ ['🙅','Không trêu chọc bạn về đặc điểm cơ thể như mái tóc.'],
+ ['🍳','Trong nhà, mọi người cùng làm việc nhà như nấu cơm.'],
+ ['👀','Màu mắt, màu tóc là đặc điểm có từ khi sinh ra và ít thay đổi.']],
  q:[['Việc trực nhật lớp là của ai?','🧹#Của cả bạn trai và bạn gái','👦#Chỉ bạn trai','👧#Chỉ bạn gái']],
- nn:[['🤝#Giúp bạn học bài',1],['🙅#Trêu chọc khi bạn mắc lỗi',0]]},
-{t:'Giữ cơ thể khỏe, sạch',c:4,n:['v25'],y:[
- ['🥗','Ăn đủ chất, ăn đúng bữa.'],
- ['🛌','Ngủ đủ giấc, đi ngủ đúng giờ.'],
- ['🏃','Tập thể dục, thể thao.'],
- ['🚿','Tắm rửa, gội đầu bằng nước sạch.'],
- ['👕','Tắm xong mặc quần áo khô, không mặc quần áo ẩm.'],
- ['🥛','Ăn thức ăn có nhiều can xi giúp xương chắc, cao lớn.']],
+ nn:[['🤝#Giúp đỡ bạn khi bạn bị mệt',1],['😝#Trêu chọc mái tóc của bạn',0]]},
+{t:'Giữ cơ thể khỏe, sạch',c:4,n:['s5_24'],y:[
+ ['🥗','Ăn uống đủ chất.'],
+ ['🛌','Ngủ đủ giấc, không thức quá khuya.'],
+ ['🏃','Vận động, chơi thể thao như bóng rổ, bơi.'],
+ ['🚿','Thường xuyên rửa mặt, tắm và gội đầu bằng nước sạch.'],
+ ['👕','Tắm xong lau khô người, không mặc quần áo ẩm.'],
+ ['🥛','Ăn thực phẩm giàu can-xi, tích cực chơi thể thao giúp cơ thể phát triển chiều cao.'],
+ ['🧼','Dùng xà phòng khi tắm, tắm bằng nước sạch.'],
+ ['👕','Thay quần lót hằng ngày, mặc quần áo khô thoáng.']],
  q:[['Tắm xong, con mặc quần áo thế nào?','👕#Quần áo khô','💧#Quần áo ướt','🧦#Không cần mặc']],
- nn:[['🌙#Thức khuya',0],['🍟#Ăn nhiều đồ ăn vặt',0],['🛌#Đi ngủ đúng giờ',1],['🚿#Tắm rửa sạch sẽ',1]]},
-{t:'Giữ an toàn cho mình',c:4,n:['v26'],y:[
+ nn:[['🌙#Thức khuya',0],['🚿#Tắm rửa sạch sẽ',1],['😴#Ngủ đủ giấc',1]]},
+{t:'Giữ an toàn cho mình',c:4,n:['s5_25'],y:[
  ['🙅','Không nhận đồ của người lạ, không đi theo người lạ.'],
  ['🚪','Ở nhà một mình, không mở cửa cho người lạ.'],
  ['🏫','Tan học, đợi bố mẹ đón.'],
- ['🚻','Đi vệ sinh nên rủ bạn đi cùng.'],
- ['📣','Khi bị đe dọa, kiên quyết từ chối, la hét kêu cứu.'],
- ['🤫','Có những bí mật cần kể cho người lớn biết.'],
- ['👨‍👩‍👧','Ông bà, bố mẹ, anh chị, thầy cô là người đáng tin cậy, luôn sẵn sàng bảo vệ con.'],
- ['🗣️','Gặp chuyện không an toàn, kể ngay cho người lớn tin cậy.']],
- q:[['Người lạ cho kẹo và rủ đi theo, con làm gì?','🙅#Không nhận, không đi theo','🍬#Nhận kẹo rồi đi theo','🤐#Đi theo và giữ bí mật'],
-  ['Gặp chuyện làm con sợ, con kể cho ai?','👨‍👩‍👧#Bố mẹ, thầy cô','🙈#Không kể cho ai','👤#Người lạ']],
+ ['📣','Khi gặp tình huống không an toàn, kiên quyết từ chối, nói "Không!".'],
+ ['🤫','Bí mật làm con lo lắng, sợ hãi, khó chịu thì cần kể cho người con tin cậy.'],
+ ['👨‍👩‍👧','Người thân trong gia đình, thầy cô ở trường là những người sẵn sàng giúp đỡ, bảo vệ con.'],
+ ['🗣️','Có nguy cơ bị xâm hại, kể ngay cho người con tin cậy.'],
+ ['🛡️','Mọi trẻ em đều có quyền được bảo vệ an toàn.'],
+ ['⚠️','Người lạ hay người quen đều có thể gây nguy hiểm, cần cẩn thận khi thấy dấu hiệu nguy hiểm.']],
+ q:[['Người lạ cho kẹo và rủ đi theo, con làm gì?','🙅#Không nhận, không đi theo','🍬#Nhận kẹo rồi đi theo','🤐#Đi theo và giữ bí mật'],['Gặp chuyện làm con sợ, con kể cho ai?','👨‍👩‍👧#Bố mẹ, thầy cô','🙈#Không kể cho ai','👤#Người lạ']],
  nn:[['🚪#Mở cửa cho người lạ khi ở nhà một mình',0],['🏫#Đợi bố mẹ đón khi tan học',1],['🗣️#Kể với bố mẹ khi gặp chuyện không an toàn',1],['🍬#Nhận quà của người lạ',0]]},
 {t:'Ôn tập chủ đề Con người và sức khỏe',c:4,on:1},
-{t:'Môi trường cho ta những gì?',c:5,n:['v28'],y:[
+{t:'Môi trường cho ta những gì?',c:5,n:['s5_27'],y:[
  ['🌍','Môi trường cho sinh vật thức ăn, chỗ ở, ánh sáng, nước, không khí.'],
- ['🐅','Hổ, khỉ sống trong rừng.'],
- ['🐄','Trâu, bò ăn cỏ ở cánh đồng.'],
  ['🦁','Đàn sư tử tránh nắng dưới bóng cây.'],
  ['🌲','Rừng là nhà của nhiều con vật, rừng giúp hạn chế sạt lở đất.'],
  ['🌊','Rừng ngập mặn chắn sóng, bảo vệ bờ biển.'],
- ['🍂','Chất thải trong môi trường được phân hủy nhờ sinh vật.']],
+ ['🍂','Vi khuẩn, nấm trong môi trường giúp phân huỷ chất thải thành chất dinh dưỡng cho cây.'],
+ ['🌍','Tầng ozone bao quanh Trái Đất ngăn tia sáng có hại từ Mặt Trời.'],
+ ['🐻','Gấu Bắc Cực đào hang để tránh rét.']],
  q:[['Rừng ngập mặn giúp gì?','🌊#Chắn sóng, bảo vệ bờ biển','🔥#Làm nóng biển','🧂#Làm mặn nước']]},
-{t:'Bảo vệ môi trường',c:5,n:['v29'],y:[
- ['🌳','Trồng rừng giúp giữ đất, chống lũ quét, sạt lở.'],
+{t:'Bảo vệ môi trường',c:5,n:['s5_28'],y:[
+ ['🌳','Trồng rừng là việc làm tốt cho môi trường. Rừng giúp hạn chế sạt lở đất.'],
  ['🔆','Làm điện từ mặt trời và gió là dùng năng lượng tự nhiên.'],
  ['🗑️','Xả rác, nước thải bẩn làm ô nhiễm đất, nước.'],
  ['🍂','Ủ rác hữu cơ thành phân bón.'],
  ['🌲','Kiểm lâm tuần tra để bảo vệ rừng và các con vật.'],
  ['💡','Tắt đèn khi không dùng để tiết kiệm điện.'],
- ['🥤','Dùng ít đồ nhựa dùng một lần, phân loại rác, đi bộ hoặc đi xe đạp.']],
- q:[['Việc nào bảo vệ môi trường?','🌳#Trồng cây','🗑️#Xả rác ra sông','🥤#Dùng thật nhiều cốc nhựa']],
- nn:[['🥤#Dùng nhiều đồ nhựa dùng một lần',0],['💡#Tắt đèn khi không dùng',1],['🚲#Đi xe đạp',1]]},
+ ['🥤','Giảm lượng rác thải sinh hoạt hằng ngày, không vứt rác xuống sông, hồ.'],
+ ['🪓','Phá rừng, đốt rừng làm hại môi trường và các loài sinh vật.']],
+ q:[['Việc nào bảo vệ môi trường?','🌳#Trồng rừng','🪓#Phá rừng','🗑️#Xả rác xuống sông']],
+ nn:[['💡#Tắt đèn khi không dùng',1],['🗑️#Vứt rác xuống sông, hồ',0],['🍌#Ủ rác hữu cơ làm phân bón',1]]},
 {t:'Ôn tập chủ đề Sinh vật và môi trường',c:5,on:1}
 ]};
 })();
