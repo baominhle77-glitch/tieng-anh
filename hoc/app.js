@@ -1,47 +1,91 @@
 (function(){
 var MANG={ht:"Tư duy hệ thống",tl:"Tâm lý học",xh:"Bản chất xã hội",tr:"Triết học"};
 var NHAN={BC:"BẰNG CHỨNG",GT:"GIẢ THUYẾT",PD:"PHỎNG ĐOÁN"};
-var B=window.BAI,N=window.NGUON,byId={};B.forEach(function(b){byId[b.id]=b});
+var B=window.BAI,N=window.NGUON,byId={};
+function ord(b){var o={ht:0,tl:1,xh:2,tr:3}[b.m]*1000,mm=b.id.match(/^([a-z]+?)(\d+)$/);var pre=mm[1],n=+mm[2];return o+({tra:100,trb:200}[pre]||0)+n}
+B.sort(function(a,c){return ord(a)-ord(c)});B.forEach(function(b){byId[b.id]=b});
 var m=document.getElementById('m'),q=document.getElementById('q'),nav=document.getElementById('nav');
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function bo(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase()}
-function link(k){var s=N[k];if(s.d)return 'https://doi.org/'+s.d;return s.u||''}
-function srcHtml(k){var s=N[k],l=link(k);return esc(s.t)+(l?' <a href="'+esc(l)+'" target="_blank" rel="noopener">Mở nguồn</a>':' <span class="mut">(sách in)</span>')}
-function readSet(){try{return JSON.parse(localStorage.getItem('hoc_da_doc')||'{}')}catch(e){return{}}}
-function markRead(id){var r=readSet();r[id]=1;try{localStorage.setItem('hoc_da_doc',JSON.stringify(r))}catch(e){}}
+function link(k){var s=N[k];if(!s)return '';if(s.d)return 'https://doi.org/'+s.d;return s.u||''}
+function srcHtml(k){var s=N[k],l=link(k);if(!s)return esc(k);return esc(s.t)+(l?' <a href="'+esc(l)+'" target="_blank" rel="noopener">Mở nguồn</a>':' <span class="mut">(sách in)</span>')}
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function readSet(){return lsGet('hoc_da_doc',{})}
+function markRead(id){var r=readSet();r[id]=1;lsSet('hoc_da_doc',r)}
+function diem(){return lsGet('hoc_diem',{})}
 var fs=18;try{fs=+localStorage.getItem('hoc_co')||18}catch(e){}
 function setFs(v){fs=Math.max(15,Math.min(26,v));document.body.style.fontSize=fs+'px';try{localStorage.setItem('hoc_co',fs)}catch(e){}}
 setFs(fs);
 document.getElementById('bA').onclick=function(){setFs(fs-1)};document.getElementById('bB').onclick=function(){setFs(fs+1)};
-function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
-function card(b,hl){var r=readSet();return '<a class="card" href="#bai/'+b.id+'"><b><span class="tag">'+MANG[b.m]+'</span>'+(hl?hl(b.t):esc(b.t))+(r[b.id]?'<span class="done">✓</span>':'')+'</b><span>'+(hl?hl(b.tom):esc(b.tom))+'</span></a>'}
-function home(){navHtml('home');var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1>'+
-'<p class="tom">'+B.length+' bài ngắn, viết cho người ngoài ngành. Mỗi ý đều ghi nguồn; ý nào không tìm được nguồn uy tín thì không đưa vào.</p>'+
-'<h2>Cách đọc nhãn</h2>'+
-'<div class="y BC"><span class="lb BC">BẰNG CHỨNG</span>Điều có dữ liệu nghiên cứu ủng hộ vững, hoặc là điều nguồn thật sự viết (ví dụ: “Kant cho rằng…” là sự thật về tác phẩm của Kant, không có nghĩa ý của Kant chắc chắn đúng).</div>'+
-'<div class="y GT"><span class="lb GT">GIẢ THUYẾT</span>Lý thuyết, cách giải thích có cơ sở nhưng còn tranh luận hoặc chưa được kiểm chứng đủ.</div>'+
-'<div class="y PD"><span class="lb PD">PHỎNG ĐOÁN</span>Ý mang tính suy đoán, khó kiểm chứng.</div>'+
-'<div class="vd"><small>VÍ DỤ MINH HOẠ</small>Khung vàng là ví dụ đời thường do web soạn để dễ hiểu, không phải dữ kiện có nguồn.</div>'+
+/* xáo thứ tự phương án cố định theo mã câu, để đáp án đúng không dồn một chỗ */
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=(h*16777619)>>>0}return h}
+function perm(key,n){var a=[],i;for(i=0;i<n;i++)a.push(i);var h=hash(key);for(i=n-1;i>0;i--){h=(h*1103515245+12345)>>>0;var j=h%(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
+function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#luyen/all" class="'+(cur==='luyen'?'on':'')+'">Luyện tập</a><a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
+function card(b){var r=readSet(),d=diem()[b.id];return '<a class="card" href="#bai/'+b.id+'"><b><span class="tag">'+MANG[b.m]+'</span>'+esc(b.t)+(r[b.id]?'<span class="done"> ✓ đã đọc</span>':'')+(d?'<span class="sc"> · luyện tập '+d+'/'+b.lt.length+'</span>':'')+'</b><span>'+esc(b.tom)+'</span></a>'}
+function home(){navHtml('home');var r=readSet(),dm=diem(),nr=0,nd=0;B.forEach(function(b){if(r[b.id])nr++;if(dm[b.id]!=null)nd++});
+var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1>'+
+'<p class="tom">Có '+B.length+' bài, viết cho người ngoài ngành. Mỗi bài gồm phần diễn giải từng bước, các ý chính cần nhớ, ví dụ, bốn câu luyện tập có giải thích và câu hỏi vận dụng vào đời sống. Mọi ý đều ghi nguồn; ý nào không tìm được nguồn uy tín thì không đưa vào.</p>'+
+'<p class="mut">Bạn đã đọc '+nr+' bài và đã làm luyện tập '+nd+' bài trên máy này.</p>'+
 '<h2>Các mảng</h2>';
-for(var k in MANG){var n=B.filter(function(b){return b.m===k}).length;h+='<a class="card" href="#mang/'+k+'"><b class="big">'+MANG[k]+'</b><span>'+n+' bài</span></a>'}
-h+='<p class="mut">Mẹo: gõ từ khoá vào ô tìm kiếm, có dấu hay không dấu đều được.</p>';m.innerHTML=h}
-function mang(k){navHtml(k);var h='<h1>'+MANG[k]+'</h1>';B.filter(function(b){return b.m===k}).forEach(function(b){h+=card(b)});m.innerHTML=h}
+for(var k in MANG){var bs=B.filter(function(b){return b.m===k});var c=bs.filter(function(b){return r[b.id]}).length;h+='<a class="card" href="#mang/'+k+'"><b class="big">'+MANG[k]+'</b><span>'+bs.length+' bài, đã đọc '+c+' bài</span></a>'}
+h+='<h2>Luyện tập tổng hợp</h2><p>Mỗi lượt lấy ngẫu nhiên 10 câu hỏi trắc nghiệm từ các bài, làm xong được chấm điểm và xem giải thích.</p><div class="row"><a class="btn pri" href="#luyen/all">Trộn cả 4 mảng</a>';for(k in MANG)h+='<a class="btn" href="#luyen/'+k+'">'+MANG[k]+'</a>';h+='</div>'+
+'<h2>Cách đọc nhãn</h2>'+
+'<div class="y BC"><span class="lb BC">BẰNG CHỨNG</span>Điều có dữ liệu nghiên cứu ủng hộ vững, hoặc là điều nguồn thật sự viết. Ví dụ, câu “Kant cho rằng…” là sự thật về tác phẩm của Kant, chứ không có nghĩa ý của Kant chắc chắn đúng.</div>'+
+'<div class="y GT"><span class="lb GT">GIẢ THUYẾT</span>Lý thuyết hoặc cách giải thích có cơ sở nhưng giới nghiên cứu còn tranh luận, hoặc chưa được kiểm chứng đủ.</div>'+
+'<div class="y PD"><span class="lb PD">PHỎNG ĐOÁN</span>Ý mang tính suy đoán, khó kiểm chứng.</div>'+
+'<div class="vd that"><small>VÍ DỤ CÓ THẬT</small>Khung xanh là ví dụ lấy từ sự việc hoặc nghiên cứu có thật, có ghi nguồn.</div>'+
+'<div class="vd"><small>VÍ DỤ MINH HOẠ</small>Khung vàng là ví dụ đời thường do web soạn để dễ hiểu, không phải dữ kiện có nguồn.</div>'+
+'<p class="mut">Mẹo: gõ từ khoá vào ô tìm kiếm, có dấu hay không dấu đều được.</p>';m.innerHTML=h}
+function mang(k){navHtml(k);var bs=B.filter(function(b){return b.m===k});var h='<h1>'+MANG[k]+'</h1><p class="mut">'+bs.length+' bài. Nên đọc theo thứ tự từ trên xuống.</p><div class="row"><a class="btn pri" href="#luyen/'+k+'">Luyện tập 10 câu ngẫu nhiên của mảng này</a></div>';bs.forEach(function(b){h+=card(b)});m.innerHTML=h}
+function supH(arr,num){if(!arr||!arr.length)return '';return ' <sup>'+arr.map(function(s){return '<a href="#" data-n="'+num[s]+'">['+num[s]+']</a>'}).join('')+'</sup>'}
+function khoi(y,num){return '<div class="y '+y[0]+'"><span class="lb '+y[0]+'">'+(NHAN[y[0]]||y[0])+'</span>'+esc(y[1])+supH(y[2],num)+'</div>'}
+function cauHtml(id,qi,c,dDone){var p=perm(id+'#'+qi,c.c.length);var h='<div class="cau" data-id="'+id+'" data-qi="'+qi+'"><p class="cq"><b>Câu '+(qi+1)+'.</b> '+esc(c.q)+'</p>';
+p.forEach(function(o,i){h+='<button class="op" data-o="'+o+'">'+String.fromCharCode(65+i)+'. '+esc(c.c[o])+'</button>'});
+return h+'<div class="gi" hidden></div></div>'}
 function bai(id){var b=byId[id];if(!b)return home();navHtml(b.m);markRead(id);var srcs=[],num={};
-b.y.forEach(function(y){y[2].forEach(function(s){if(!(s in num)){num[s]=srcs.length+1;srcs.push(s)}})});
-var h='<p class="mut"><a href="#mang/'+b.m+'">'+MANG[b.m]+'</a></p><h1>'+esc(b.t)+'</h1><p class="tom">'+esc(b.tom)+'</p>';
-b.y.forEach(function(y){h+='<div class="y '+y[0]+'"><span class="lb '+y[0]+'">'+NHAN[y[0]]+'</span>'+esc(y[1])+' <sup>'+y[2].map(function(s){return '<a href="#n-'+num[s]+'" onclick="document.getElementById(\'n-'+num[s]+'\').scrollIntoView();return false">['+num[s]+']</a>'}).join('')+'</sup></div>'});
-if(b.vd)h+='<div class="vd"><small>VÍ DỤ MINH HOẠ (không phải dữ kiện có nguồn)</small>'+esc(b.vd)+'</div>';
+function add(a){(a||[]).forEach(function(s){if(!(s in num)){num[s]=srcs.length+1;srcs.push(s)}})}
+(b.giai||[]).forEach(function(y){add(y[2])});b.y.forEach(function(y){add(y[2])});(b.vd||[]).forEach(function(v){add(v.n)});
+var h='<p class="mut"><a href="#mang/'+b.m+'">'+MANG[b.m]+'</a></p><h1>'+esc(b.t)+'</h1><p class="tom">'+esc(b.tom)+'</p>'+
+'<div class="muc"><a href="#" data-to="s1">Diễn giải</a><a href="#" data-to="s2">Ý chính</a><a href="#" data-to="s3">Ví dụ</a><a href="#" data-to="s4">Luyện tập</a></div>';
+h+='<h2 id="s1">1. Diễn giải từng bước</h2>';(b.giai||[]).forEach(function(y){h+=khoi(y,num)});
+h+='<h2 id="s2">2. Ý chính cần nhớ</h2>';b.y.forEach(function(y){h+=khoi(y,num)});
+h+='<h2 id="s3">3. Ví dụ</h2>';(b.vd||[]).forEach(function(v){var that=v.n&&v.n.length;h+='<div class="vd'+(that?' that':'')+'"><small>'+(that?'VÍ DỤ CÓ THẬT (có nguồn)':'VÍ DỤ MINH HOẠ (do web soạn, không phải dữ kiện có nguồn)')+'</small>'+esc(v.t)+supH(v.n,num)+'</div>'});
+h+='<h2 id="s4">4. Luyện tập</h2><p class="mut">Chọn một đáp án. Web sẽ cho biết đúng hay sai và giải thích vì sao.</p>';
+b.lt.forEach(function(c,qi){h+=cauHtml(b.id,qi,c)});h+='<p id="kq" class="kq"></p>';
+if(b.vdg&&b.vdg.length){h+='<h2>5. Câu hỏi vận dụng</h2><p class="mut">Tự suy nghĩ hoặc viết câu trả lời vào ô bên dưới (chỉ lưu trên máy này), rồi mở gợi ý để so sánh.</p>';var gc=lsGet('hoc_ghi',{});
+b.vdg.forEach(function(v,i){var k=b.id+'_'+i;h+='<div class="vdg"><p><b>'+esc(v.q)+'</b></p><textarea data-k="'+k+'" rows="3" placeholder="Câu trả lời của bạn…">'+esc(gc[k]||'')+'</textarea><details><summary>Xem gợi ý</summary><p>'+esc(v.g)+'</p></details></div>'})}
 if(b.lq&&b.lq.length){h+='<h2>Bài liên quan</h2>';b.lq.forEach(function(l){if(byId[l])h+=card(byId[l])})}
 h+='<h2>Nguồn</h2><ol class="src">'+srcs.map(function(s,i){return '<li id="n-'+(i+1)+'">'+srcHtml(s)+'</li>'}).join('')+'</ol>';
-var i=B.indexOf(b),p=B[i-1],n=B[i+1];h+='<div class="row">'+(p&&p.m===b.m?'<a class="btn" href="#bai/'+p.id+'">← Bài trước</a>':'')+(n&&n.m===b.m?'<a class="btn" href="#bai/'+n.id+'">Bài sau →</a>':'')+'</div>';
-m.innerHTML=h;window.scrollTo(0,0)}
+var bs=B.filter(function(x){return x.m===b.m}),i=bs.indexOf(b),p=bs[i-1],n=bs[i+1];h+='<div class="row">'+(p?'<a class="btn" href="#bai/'+p.id+'">← Bài trước</a>':'')+(n?'<a class="btn" href="#bai/'+n.id+'">Bài sau →</a>':'')+'</div>';
+m.innerHTML=h;window.scrollTo(0,0);quiz={mode:'bai',id:b.id,n:b.lt.length,done:0,ok:0}}
+var quiz=null;
+function luyen(k){navHtml('luyen');var pool=[];B.forEach(function(b){if(k==='all'||b.m===k)b.lt.forEach(function(c,qi){pool.push([b,qi])})});
+for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=pool[i];pool[i]=pool[j];pool[j]=t}pool=pool.slice(0,10);
+var h='<h1>Luyện tập: '+(k==='all'?'trộn cả 4 mảng':MANG[k])+'</h1><p class="mut">10 câu lấy ngẫu nhiên. Mỗi câu ghi tên bài gốc để bạn mở lại đọc khi trả lời sai.</p>';
+pool.forEach(function(x,n){var c=x[0].lt[x[1]];var s=cauHtml(x[0].id,x[1],c);s=s.replace('<b>Câu '+(x[1]+1)+'.</b>','<b>Câu '+(n+1)+'.</b>');h+=s.replace('<div class="gi"','<p class="mut nho">Từ bài: <a href="#bai/'+x[0].id+'">'+esc(x[0].t)+'</a></p><div class="gi"')});
+h+='<p id="kq" class="kq"></p><div class="row"><a class="btn pri" href="#luyen/'+k+'" id="lai">Làm lượt mới</a></div>';m.innerHTML=h;window.scrollTo(0,0);quiz={mode:'mix',n:pool.length,done:0,ok:0}}
+m.addEventListener('click',function(e){var t=e.target;
+if(t.getAttribute&&t.getAttribute('data-n')){e.preventDefault();var el=document.getElementById('n-'+t.getAttribute('data-n'));if(el)el.scrollIntoView();return}
+if(t.getAttribute&&t.getAttribute('data-to')){e.preventDefault();var s=document.getElementById(t.getAttribute('data-to'));if(s)s.scrollIntoView();return}
+if(t.id==='lai'&&location.hash==t.getAttribute('href')){e.preventDefault();route();return}
+var op=t.closest?t.closest('.op'):null;if(!op)return;var cau=op.parentNode;if(cau.getAttribute('data-xong'))return;
+var b=byId[cau.getAttribute('data-id')],qi=+cau.getAttribute('data-qi'),c=b.lt[qi],o=+op.getAttribute('data-o'),dung=o===c.d;
+cau.setAttribute('data-xong','1');var ops=cau.querySelectorAll('.op');for(var i=0;i<ops.length;i++){var oo=+ops[i].getAttribute('data-o');if(oo===c.d)ops[i].className+=' dung';else if(oo===o)ops[i].className+=' sai';ops[i].disabled=true}
+var gi=cau.querySelector('.gi');gi.hidden=false;gi.className='gi '+(dung?'ok':'no');gi.innerHTML='<b>'+(dung?'Đúng rồi.':'Chưa đúng.')+'</b> '+esc(c.g);
+if(quiz){quiz.done++;if(dung)quiz.ok++;if(quiz.done===quiz.n){var kq=document.getElementById('kq');kq.textContent='Kết quả: đúng '+quiz.ok+' trên '+quiz.n+' câu.'+(quiz.ok===quiz.n?' Rất tốt!':' Hãy đọc lại phần giải thích của những câu sai.');
+if(quiz.mode==='bai'){var d=diem();d[quiz.id]=quiz.ok;lsSet('hoc_diem',d)}}}});
+m.addEventListener('input',function(e){var k=e.target.getAttribute&&e.target.getAttribute('data-k');if(!k)return;var g=lsGet('hoc_ghi',{});g[k]=e.target.value;lsSet('hoc_ghi',g)});
 function nguon(){navHtml('nguon');var ks=Object.keys(N).sort(function(a,b){return N[a].t.localeCompare(N[b].t)});
-var h='<h1>Tất cả nguồn ('+ks.length+')</h1><p class="mut">Gồm mục từ Bách khoa Triết học Stanford (SEP), Bách khoa Triết học Internet (IEP), bài nghiên cứu đã bình duyệt (có mã DOI) và sách học thuật. Các nguồn đã được đối chiếu ngày 17/12/2026.</p><ol class="src">'+ks.map(function(k){return '<li>'+srcHtml(k)+'</li>'}).join('')+'</ol>';m.innerHTML=h}
-function tim(s){var low=String(s).normalize('NFC').toLowerCase().trim(),t=bo(s).trim();if(!t){route();return}navHtml('');var f=(low!==t)?function(x){return String(x).normalize('NFC').toLowerCase()}:bo;var ws=f(low).split(/\s+/);
-var res=B.map(function(b){var all=f(b.t+' '+b.tom+' '+b.y.map(function(y){return y[1]}).join(' ')+' '+b.vd+' '+MANG[b.m]);var tt=f(b.t);var sc=0;for(var i=0;i<ws.length;i++){if(all.indexOf(ws[i])<0)return null;sc+=(tt.indexOf(ws[i])>=0?5:1)}return{b:b,sc:sc}}).filter(Boolean).sort(function(a,c){return c.sc-a.sc});
+var h='<h1>Tất cả nguồn ('+ks.length+')</h1><p class="mut">Gồm mục từ Bách khoa Triết học Stanford (SEP), Bách khoa Triết học Internet (IEP), bài nghiên cứu đã bình duyệt (có mã DOI), tài liệu của các tổ chức như WHO, và sách học thuật. Nguồn được đối chiếu ngày 17/12/2026.</p><ol class="src">'+ks.map(function(k){return '<li>'+srcHtml(k)+'</li>'}).join('')+'</ol>';m.innerHTML=h}
+function text(b){return [b.t,b.tom,MANG[b.m]].concat((b.giai||[]).map(function(y){return y[1]}),b.y.map(function(y){return y[1]}),(b.vd||[]).map(function(v){return v.t}),b.lt.map(function(c){return c.q})).join(' ')}
+var cache={};
+function tim(s){var low=String(s).normalize('NFC').toLowerCase().trim(),t=bo(s).trim();if(!t){route();return}navHtml('');var acc=low!==t;var f=acc?function(x){return String(x).normalize('NFC').toLowerCase()}:bo;var ws=f(low).split(/\s+/);
+var res=B.map(function(b){var key=(acc?'a':'b')+b.id;var all=cache[key]||(cache[key]=f(text(b)));var tt=f(b.t+' '+b.tom);var sc=0;for(var i=0;i<ws.length;i++){if(all.indexOf(ws[i])<0)return null;sc+=(tt.indexOf(ws[i])>=0?5:1)}return{b:b,sc:sc}}).filter(Boolean).sort(function(a,c){return c.sc-a.sc});
+var ph=ws.join(' ');if(ws.length>1){var r2=res.filter(function(r){return cache[(acc?'a':'b')+r.b.id].indexOf(ph)>=0});if(r2.length)res=r2}
 var h='<h1>Tìm “'+esc(s)+'”: '+res.length+' bài</h1>';res.forEach(function(r){h+=card(r.b)});if(!res.length)h+='<p class="mut">Không thấy bài nào. Thử từ khác, hoặc bỏ bớt từ.</p>';m.innerHTML=h}
-var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){tim(q.value)},200)});
+var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){tim(q.value)},250)});
 function route(){var h=decodeURIComponent(location.hash.slice(1));if(q.value&&h)q.value='';var p=h.split('/');
-if(p[0]==='bai')bai(p[1]);else if(p[0]==='mang'&&MANG[p[1]])mang(p[1]);else if(p[0]==='nguon')nguon();else home()}
+if(p[0]==='bai')bai(p[1]);else if(p[0]==='mang'&&MANG[p[1]])mang(p[1]);else if(p[0]==='luyen'&&(MANG[p[1]]||p[1]==='all'))luyen(p[1]);else if(p[0]==='nguon')nguon();else home()}
 window.addEventListener('hashchange',route);route();
 })();
