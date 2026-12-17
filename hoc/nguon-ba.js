@@ -11,3 +11,7 @@ ba_baishya2024:{t:"Baishya, A. và Metri, K. (2024). Effects of yoga on hypothyr
 ba_anjana2022:{t:"Anjana, K., Archana, R. và Mukkadan, J. K. (2022). Effect of om chanting and yoga nidra on blood pressure and lipid profile in hypertension – A randomized controlled trial. Journal of Ayurveda and Integrative Medicine, 13(4), 100657.",d:"10.1016/j.jaim.2022.100657"},
 ba_pubmed:{t:"PubMed (Thư viện Y khoa Quốc gia Hoa Kỳ). Kết quả tìm các bài có chữ “mudra” trong tên bài, tra ngày 18/12/2026.",u:"https://pubmed.ncbi.nlm.nih.gov/?term=mudra[title]"}
 });
+Object.assign(window.NGUON,{
+ba_dogen:{t:"Dōgen (1227). Fukanzazengi (Phổ khuyến toạ thiền nghi). Bản dịch tiếng Anh “Zazen for Anyone Anywhere” của Hakuun Barnhard, trên Terebess Asia Online.",u:"https://terebess.hu/zen/dogen/Fukanzazengi.html"},
+ba_mn118:{t:"Kinh Quán niệm hơi thở (Ānāpānasati Sutta, Trung Bộ kinh số 118). Bản dịch tiếng Anh của Thanissaro Bhikkhu, dhammatalks.org.",u:"https://dhammatalks.org/suttas/MN/MN118.html"}
+});
