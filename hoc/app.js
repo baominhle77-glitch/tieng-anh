@@ -46,10 +46,10 @@ p.forEach(function(o,i){h+='<button class="op" data-o="'+o+'">'+String.fromCharC
 return h+'<div class="gi" hidden></div></div>'}
 function bai(id){var b=byId[id];if(!b)return home();navHtml(b.m);markRead(id);var srcs=[],num={};
 function add(a){(a||[]).forEach(function(s){if(!(s in num)){num[s]=srcs.length+1;srcs.push(s)}})}
-(b.giai||[]).forEach(function(y){add(y[2])});b.y.forEach(function(y){add(y[2])});(b.vd||[]).forEach(function(v){add(v.n)});
+(b.giai||[]).forEach(function(y){add(y[2])});(b.th||[]).forEach(function(t){t.muc.forEach(function(x){add(x[3])})});b.y.forEach(function(y){add(y[2])});(b.vd||[]).forEach(function(v){add(v.n)});
 var h='<p class="mut"><a href="#mang/'+b.m+'">'+MANG[b.m]+'</a></p><h1>'+esc(b.t)+'</h1><p class="tom">'+esc(b.tom)+'</p>'+
-'<div class="muc"><a href="#" data-to="s1">Diễn giải</a><a href="#" data-to="s2">Ý chính</a><a href="#" data-to="s3">Ví dụ</a><a href="#" data-to="s4">Luyện tập</a></div>';
-h+='<h2 id="s1">1. Diễn giải từng bước</h2>';(b.giai||[]).forEach(function(y){h+=khoi(y,num)});
+'<div class="muc"><a href="#" data-to="s1">Diễn giải</a>'+(b.th?'<a href="#" data-to="s1b">Thực hành</a>':'')+'<a href="#" data-to="s2">Ý chính</a><a href="#" data-to="s3">Ví dụ</a><a href="#" data-to="s4">Luyện tập</a></div>';
+h+='<h2 id="s1">1. Diễn giải từng bước</h2>';if(b.hc)h+='<div class="hinh">'+b.hc+'</div>';(b.giai||[]).forEach(function(y){h+=khoi(y,num)});if(b.th){h+='<h2 id="s1b">Thực hành từng ấn</h2>';b.th.forEach(function(t){h+='<h3>'+esc(t.t)+'</h3><div class="hinh">'+t.svg+'</div>';t.muc.forEach(function(x){h+=khoi([x[0],x[1]+': '+x[2],x[3]],num)})})}
 h+='<h2 id="s2">2. Ý chính cần nhớ</h2>';b.y.forEach(function(y){h+=khoi(y,num)});
 h+='<h2 id="s3">3. Ví dụ</h2>';(b.vd||[]).forEach(function(v){var that=v.n&&v.n.length;h+='<div class="vd'+(that?' that':'')+'"><small>'+(that?'VÍ DỤ CÓ THẬT (có nguồn)':'VÍ DỤ MINH HOẠ (do web soạn, không phải dữ kiện có nguồn)')+'</small>'+esc(v.t)+supH(v.n,num)+'</div>'});
 h+='<h2 id="s4">4. Luyện tập</h2><p class="mut">Chọn một đáp án. Web sẽ cho biết đúng hay sai và giải thích vì sao.</p>';
