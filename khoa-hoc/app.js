@@ -1,6 +1,6 @@
 /* Khoa học cho bé – đọc bằng giọng tiếng Việt của máy (iPad). Không dùng regex Unicode để chạy được Safari 16. */
 (function(){'use strict';
-var KEY='kh';var S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
+var KEY='kh';var S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}if(S.gvv!==2){delete S.gv;S.gvv=2}
 S.d=S.d||{};S.st=S.st||0;S.y=S.y||1;
 function store(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 var $m=document.getElementById('m');
