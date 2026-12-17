@@ -2,7 +2,7 @@
 var MANG={ht:"Tư duy hệ thống",tl:"Tâm lý học",xh:"Bản chất xã hội",tr:"Triết học"};
 var NHAN={BC:"BẰNG CHỨNG",GT:"GIẢ THUYẾT",PD:"PHỎNG ĐOÁN"};
 var B=window.BAI,N=window.NGUON,byId={};
-function ord(b){var o={ht:0,tl:1,xh:2,tr:3}[b.m]*1000,mm=b.id.match(/^([a-z]+?)(\d+)$/);var pre=mm[1],n=+mm[2];return o+({tra:100,trb:200,md:50}[pre]||0)+n}
+function ord(b){var o={ht:0,tl:1,xh:2,tr:3}[b.m]*1000,mm=b.id.match(/^([a-z]+?)(\d+)$/);var pre=mm[1],n=+mm[2];return o+({tra:100,trb:200,md:50,ba:60}[pre]||0)+n}
 B.sort(function(a,c){return ord(a)-ord(c)});B.forEach(function(b){byId[b.id]=b});
 var m=document.getElementById('m'),q=document.getElementById('q'),nav=document.getElementById('nav');
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -29,7 +29,7 @@ var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1
 '<p class="mut">Bạn đã đọc '+nr+' bài và đã làm luyện tập '+nd+' bài trên máy này.</p>'+
 '<h2>Các mảng</h2>';
 for(var k in MANG){var bs=B.filter(function(b){return b.m===k});var c=bs.filter(function(b){return r[b.id]}).length;h+='<a class="card" href="#mang/'+k+'"><b class="big">'+MANG[k]+'</b><span>'+bs.length+' bài, đã đọc '+c+' bài</span></a>'}
-h+='<h2>Chuyên đề</h2><a class="card" href="#bai/md1"><b class="big">Hiệu ứng Mandela</b><span>8 bài: hiện tượng là gì; tâm lý học trí nhớ và khoa học thần kinh; góc xã hội; cách tự kiểm một ký ức; vật lý nói gì về đa vũ trụ và máy CERN; triết học về trí nhớ và sự thật; các thuyết giả khoa học và vì sao bị bác; tôn giáo và niềm tin “Kinh Thánh bị đổi chữ”.</span></a>';
+h+='<h2>Chuyên đề</h2><a class="card" href="#bai/md1"><b class="big">Hiệu ứng Mandela</b><span>9 bài: hiện tượng là gì; tâm lý học trí nhớ và khoa học thần kinh; góc xã hội; cách tự kiểm một ký ức; vật lý nói gì về đa vũ trụ và máy CERN; triết học về trí nhớ và sự thật; các thuyết giả khoa học và vì sao bị bác; tôn giáo và niềm tin “Kinh Thánh bị đổi chữ”; bài tổng kết nối tám góc nhìn.</span></a><a class="card" href="#bai/ba1"><b class="big">Bắt ấn (thủ ấn, mudra)</b><span>3 bài: nguồn gốc và ý nghĩa trong Phật giáo, Ấn Độ giáo, Mật tông, Đạo giáo; cách bắt từng ấn phổ biến theo từng bước; tác dụng: điều được tin, điều đã kiểm và điều chưa kiểm được.</span></a>';
 h+='<h2>Luyện tập tổng hợp</h2><p>Mỗi lượt lấy ngẫu nhiên 10 câu hỏi trắc nghiệm từ các bài, làm xong được chấm điểm và xem giải thích.</p><div class="row"><a class="btn pri" href="#luyen/all">Trộn cả 4 mảng</a>';for(k in MANG)h+='<a class="btn" href="#luyen/'+k+'">'+MANG[k]+'</a>';h+='</div>'+
 '<h2>Cách đọc nhãn</h2>'+
 '<div class="y BC"><span class="lb BC">BẰNG CHỨNG</span>Điều có dữ liệu nghiên cứu ủng hộ vững, hoặc là điều nguồn thật sự viết. Ví dụ, câu “Kant cho rằng…” là sự thật về tác phẩm của Kant, chứ không có nghĩa ý của Kant chắc chắn đúng.</div>'+
