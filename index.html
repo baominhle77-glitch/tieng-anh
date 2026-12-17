@@ -111,7 +111,7 @@ const B=window.BOOKS||{},$=id=>document.getElementById(id),R=a=>a[Math.floor(Mat
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const BC='https://learnenglishkids.britishcouncil.org';
-let S={};try{S=JSON.parse(localStorage.getItem('ta2')||'{}')||{}}catch(e){}
+let S={};try{S=JSON.parse(localStorage.getItem('ta2')||'{}')||{}}catch(e){}if(S.gvv!==2){delete S.gv;S.gvv=2}
 S.done=S.done||{};S.rev=S.rev||{};S.year=B[S.year]?S.year:1;
 function store(){try{localStorage.setItem('ta2',JSON.stringify(S))}catch(e){}}
 // ---------- giọng đọc ----------

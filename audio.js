@@ -13,7 +13,8 @@ function pieces(t,l){t=String(t).normalize('NFC').replace(/\s+/g,' ').trim();if(
    if((m=s.match(VS))&&m.index>0){out.push(key(s.slice(0,m.index)));out.push('là '+m[1]);return}}
   out.push(s)});
  return out}
-function url(l,p){return base+l+'/'+h(p)+'.mp3'}
+window.AU_VI='hoaimy';
+function url(l,p){return base+l+'/'+h(p)+'.mp3'+(l==='vi'?'?v=hm':'')}
 var A=null,tok=0,on=true;
 function el(){if(!A){A=new Audio();A.preload='auto'}return A}
 function can(items){if(!on)return false;for(var i=0;i<items.length;i++){var ps=pieces(items[i].t,items[i].l);if(!ps.length)continue;for(var j=0;j<ps.length;j++)if(!HAS[items[i].l][h(ps[j])])return false}return true}
