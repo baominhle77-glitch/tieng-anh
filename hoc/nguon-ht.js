@@ -23,5 +23,6 @@ jacob2003:{t:"Jacob, B. A., & Levitt, S. D. (2003). Rotten apples: An investigat
 campbell1979:{t:"Campbell, D. T. (1979). Assessing the impact of planned social change. Evaluation and Program Planning, 2(1), 67–90 (bản in lại: Journal of MultiDisciplinary Evaluation, 7(15), 2011).",u:"https://jmde.com/index.php/jmde_1/article/download/297/292/988"},
 cox2010:{t:"Cox, M., Arnold, G., & Villamayor Tomás, S. (2010). A review of design principles for community-based natural resource management. Ecology and Society, 15(4), 38.",d:"10.5751/ES-03704-150438"},
 sterman2006:{t:"Sterman, J. D. (2006). Learning from evidence in a complex world. American Journal of Public Health, 96(3), 505–514.",d:"10.2105/AJPH.2005.066043"},
-sterman2001:{t:"Sterman, J. D. (2001). System dynamics modeling: Tools for learning in a complex world. California Management Review, 43(4).",u:"https://cmr.berkeley.edu/2001/08/43-4-system-dynamics-modeling-tools-for-learning-in-a-complex-world/"}
+sterman2001:{t:"Sterman, J. D. (2001). System dynamics modeling: Tools for learning in a complex world. California Management Review, 43(4).",u:"https://cmr.berkeley.edu/2001/08/43-4-system-dynamics-modeling-tools-for-learning-in-a-complex-world/"},
+kim_archetypes:{t:"Kim, D. H. Systems Archetypes at a Glance. Pegasus Communications (tái bản từ The Systems Thinker)",u:"https://library.alnap.org/system/files/content/resource/files/main/PG01E-System-Archetypes-at-a-Glance.pdf"}
 });
