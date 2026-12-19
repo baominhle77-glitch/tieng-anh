@@ -1,0 +1,12 @@
+Object.assign(window.NGUON,{
+tle_yeung2022:{t:"Yeung, A., Ng, E., & Abi-Jaoude, E. (2022). TikTok and attention-deficit/hyperactivity disorder: A cross-sectional study of social media content quality. The Canadian Journal of Psychiatry, 67(12), 899–906.",d:"10.1177/07067437221082854"},
+tle_nielsen2013:{t:"Nielsen, J. A., Zielinski, B. A., Ferguson, M. A., Lainhart, J. E., & Anderson, J. S. (2013). An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging. PLOS ONE, 8(8), e71275.",d:"10.1371/journal.pone.0071275"},
+tle_dekker2012:{t:"Dekker, S., Lee, N. C., Howard-Jones, P., & Jolles, J. (2012). Neuromyths in education: Prevalence and predictors of misconceptions among teachers. Frontiers in Psychology, 3, 429.",d:"10.3389/fpsyg.2012.00429"},
+tle_mccrae1989:{t:"McCrae, R. R., & Costa, P. T., Jr. (1989). Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality. Journal of Personality, 57(1), 17–40.",d:"10.1111/j.1467-6494.1989.tb00759.x"},
+tle_nhandan2024:{t:"Báo Nhân Dân điện tử (12/01/2024). Cẩn trọng với dịch vụ “chữa lành” (mục Bình luận – Phê phán). Dùng cho sự kiện, không dùng làm bằng chứng khoa học.",u:"https://nhandan.vn/can-trong-voi-dich-vu-chua-lanh-post791688.html"},
+tle_kroenke2001:{t:"Kroenke, K., Spitzer, R. L., & Williams, J. B. W. (2001). The PHQ-9: Validity of a brief depression severity measure. Journal of General Internal Medicine, 16(9), 606–613.",d:"10.1046/j.1525-1497.2001.016009606.x"},
+tle_spitzer2006:{t:"Spitzer, R. L., Kroenke, K., Williams, J. B. W., & Löwe, B. (2006). A brief measure for assessing generalized anxiety disorder: The GAD-7. Archives of Internal Medicine, 166, 1092–1097.",u:"https://depts.washington.edu/psychres/wordpress/wp-content/uploads/2017/09/gad7_ref.pdf"},
+tle_mullervahl2022:{t:"Müller-Vahl, K. R., Pisarenko, A., Jakubovski, E., & Fremer, C. (2022). Stop that! It’s not Tourette’s but a new type of mass sociogenic illness. Brain, 145(2), 476–480.",d:"10.1093/brain/awab316"},
+tle_who_vn:{t:"Tổ chức Y tế Thế giới, Văn phòng tại Việt Nam. Sức khỏe tâm thần (trang chủ đề, đọc ngày 19/12/2026).",u:"https://www.who.int/vietnam/vi/health-topics/mental-health"},
+tle_vnexpress2026:{t:"VnExpress (10/7/2026). Tự chẩn đoán bệnh tâm thần qua mạng xã hội (tác giả Thúy Quỳnh). Dùng cho sự kiện, không dùng làm bằng chứng khoa học.",u:"https://vnexpress.net/tu-chan-doan-benh-tam-than-5094800.html"}
+});
