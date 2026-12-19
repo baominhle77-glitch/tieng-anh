@@ -1,0 +1,8 @@
+Object.assign(window.NGUON,{
+tlk_cdc_sleep:{t:"Centers for Disease Control and Prevention (cập nhật 20/11/2023). About Sleep. Bảng số giờ ngủ khuyến nghị theo tuổi dẫn theo American Academy of Sleep Medicine, Sleep Research Society và National Sleep Foundation.",u:"https://www.cdc.gov/sleep/about/index.html"},
+tlk_pilcher1997:{t:"Pilcher, J. J., & Walters, A. S. (1997). How sleep deprivation affects psychological variables related to college students’ cognitive performance. Journal of American College Health, 46(3), 121–126.",d:"10.1080/07448489709595597"},
+tlk_gillen2013:{t:"Gillen-O’Neel, C., Huynh, V. W., & Fuligni, A. J. (2013). To study or to sleep? The academic costs of extra studying at the expense of sleep. Child Development, 84(1), 133–142.",d:"10.1111/j.1467-8624.2012.01834.x"},
+tlk_tuoitre2025:{t:"Thùy Linh (04/11/2025). Nỗi ám ảnh “giấc ngủ trắng” của sinh viên mùa thi cử. Tuổi Trẻ Online (chỉ dùng cho sự kiện và lời chuyên gia được báo dẫn, không dùng làm bằng chứng khoa học).",u:"https://tuoitre.vn/noi-am-anh-giac-ngu-trang-cua-sinh-vien-mua-thi-cu-2025110414120574.htm"},
+tlk_vnexpress2022:{t:"Đức Trung, theo CNN (26/07/2022). Cơn sốt trắc nghiệm tính cách để hẹn hò ở Hàn Quốc. VnExpress (chỉ dùng cho sự kiện và lời chuyên gia được báo dẫn, không dùng làm bằng chứng khoa học).",u:"https://vnexpress.net/con-sot-trac-nghiem-tinh-cach-de-hen-ho-o-han-quoc-4491215.html"},
+tlk_soto2017:{t:"Soto, C. J., & John, O. P. (2017). The next Big Five Inventory (BFI-2): Developing and assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and predictive power. Journal of Personality and Social Psychology, 113(1), 117–143.",d:"10.1037/pspp0000096"}
+});
