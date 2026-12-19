@@ -1,0 +1,10 @@
+Object.assign(window.NGUON,{
+tlg_gardner2012:{t:"Gardner, B., Lally, P., & Wardle, J. (2012). Making health habitual: the psychology of ‘habit-formation’ and general practice. British Journal of General Practice, 62(605), 664–666.",d:"10.3399/bjgp12X659466"},
+tlg_ucl2012:{t:"Gardner, B., & Meisel, S. (29/06/2012). Busting the 21 days habit formation myth. Blog của Khoa Khoa học Hành vi và Sức khoẻ, University College London (nhóm nghiên cứu của Lally).",u:"https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/"},
+tlg_gollwitzer2006:{t:"Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69–119.",d:"10.1016/S0065-2601(06)38002-1"},
+tlg_vnexpress2026:{t:"Mỹ Ý (03/06/2026). Bẫy tâm lý “thức khuya trả thù”. VnExpress (chỉ dùng cho sự kiện và lời chuyên gia được báo dẫn, không dùng làm bằng chứng khoa học).",u:"https://vnexpress.net/bay-tam-ly-thuc-khuya-tra-thu-5080403.html"},
+tlg_who2019burnout:{t:"World Health Organization (28/05/2019). Burn-out an “occupational phenomenon”: International Classification of Diseases (tin chính thức của WHO).",u:"https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"},
+tlg_cbc2022:{t:"CBC News (24/08/2022). ‘Quiet quitting’ isn’t really quitting, but it is forcing employers to adapt (chỉ dùng cho sự kiện).",u:"https://www.cbc.ca/1.6560226"},
+tlg_holman2014:{t:"Holman, E. A., Garfin, D. R., & Silver, R. C. (2014). Media’s role in broadcasting acute stress following the Boston Marathon bombings. Proceedings of the National Academy of Sciences, 111(1), 93–98.",d:"10.1073/pnas.1316265110"},
+tlg_jamieson2012:{t:"Jamieson, J. P., Nock, M. K., & Mendes, W. B. (2012). Mind over matter: Reappraising arousal improves cardiovascular and cognitive responses to stress. Journal of Experimental Psychology: General, 141(3), 417–422.",d:"10.1037/a0025719"}
+});
