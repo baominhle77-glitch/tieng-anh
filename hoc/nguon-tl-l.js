@@ -1,0 +1,7 @@
+Object.assign(window.NGUON,{
+tll_who2019:{t:"World Health Organization (24/4/2019). To grow up healthy, children need to sit less and play more (thông cáo về hướng dẫn hoạt động thể chất, hành vi ít vận động và giấc ngủ cho trẻ dưới 5 tuổi).",u:"https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"},
+tll_mcdaniel2018:{t:"McDaniel, B. T., & Radesky, J. S. (2018). Technoference: Parent distraction with technology and associations with child behavior problems. Child Development, 89(1), 100–109.",d:"10.1111/cdev.12822"},
+tll_kuhl2003:{t:"Kuhl, P. K., Tsao, F.-M., & Liu, H.-M. (2003). Foreign-language experience in infancy: Effects of short-term exposure and social interaction on phonetic learning. Proceedings of the National Academy of Sciences, 100(15), 9096–9101.",d:"10.1073/pnas.1532872100"},
+tll_irishtimes2023:{t:"The Irish Times (9/9/2023). Attachment theory: what social media gets badly wrong about human psychology (dùng cho sự kiện và lời người được phỏng vấn, không dùng làm bằng chứng khoa học).",u:"https://www.irishtimes.com/health/your-wellness/2023/09/09/attachment-theory-what-social-media-gets-badly-wrong-about-human-psychology/"},
+tll_vnexpress2021:{t:"Lê Nga (5/12/2021). Trẻ chậm nói do thiếu tương tác xã hội. VnExpress (dùng cho sự kiện và lời chuyên gia được phỏng vấn, không dùng làm bằng chứng khoa học).",u:"https://vnexpress.net/tre-cham-noi-do-thieu-tuong-tac-xa-hoi-4395867.html"}
+});
