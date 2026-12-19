@@ -1,0 +1,11 @@
+Object.assign(window.NGUON,{
+tld_gigerenzer2004:{t:"Gigerenzer, G. (2004). Dread risk, September 11, and fatal traffic accidents. Psychological Science, 15(4), 286–287.",d:"10.1111/j.0956-7976.2004.00668.x"},
+tld_bystranowski2021:{t:"Bystranowski, P., Janik, B., Próchnicki, M., & Skórska, P. (2021). Anchoring effect in legal decision-making: A meta-analysis. Law and Human Behavior, 45(1), 1–23.",d:"10.1037/lhb0000438"},
+tld_cfr233:{t:"Federal Trade Commission. Guides Against Deceptive Pricing, 16 C.F.R. § 233.1 – Former price comparisons (văn bản quy định chính thức của Hoa Kỳ, bản trên trang Viện Thông tin Pháp luật, Đại học Cornell).",u:"https://www.law.cornell.edu/cfr/text/16/233.1"},
+tld_tuoitre2025hy:{t:"Tuổi Trẻ Online. (12/08/2025). Công an Hưng Yên bác bỏ tin đồn bắt cóc trên mạng xã hội. Dùng cho sự kiện, không dùng làm bằng chứng khoa học.",u:"https://tuoitre.vn/cong-an-hung-yen-bac-bo-tin-don-bat-coc-tren-mang-xa-hoi-2025081210120312.htm"},
+tld_gallup2023:{t:"Jones, J. M. (16/11/2023). Americans continue to say crime is a serious problem (kết quả khảo sát Gallup tháng 10/2023, 1.009 người lớn). Gallup News.",u:"https://news.gallup.com/poll/544442/americans-crime-problem-serious.aspx"},
+tld_harmonjones2019:{t:"Harmon-Jones, E., & Mills, J. (2019). An introduction to cognitive dissonance theory and an overview of current perspectives on the theory. Trong E. Harmon-Jones (chủ biên), Cognitive Dissonance: Reexamining a Pivotal Theory in Psychology (tái bản lần 2, trang 3–23). American Psychological Association.",d:"10.1037/0000135-001"},
+tld_vaidis2024:{t:"Vaidis, D. C., … Priolo, D. (2024). A multilab replication of the induced-compliance paradigm of cognitive dissonance (107 tác giả). Advances in Methods and Practices in Psychological Science, 7(1), 25152459231213375.",d:"10.1177/25152459231213375"},
+tld_cohen2014:{t:"Cohen, G. L., & Sherman, D. K. (2014). The psychology of change: Self-affirmation and social psychological intervention. Annual Review of Psychology, 65, 333–371.",d:"10.1146/annurev-psych-010213-115137"},
+tld_znews2025:{t:"Đào Phương & Minh Vũ. (11/04/2025). Thấy gì khi fan bênh vực Quang Linh Vlogs mù quáng. Tri thức – Znews. Chỉ dùng cho sự kiện và lời bình luận được báo đưa, không dùng làm bằng chứng khoa học.",u:"https://znews.vn/thay-gi-khi-fan-benh-vuc-quang-linh-vlogs-mu-quang-post1544720.html"}
+});
