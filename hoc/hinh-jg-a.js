@@ -164,5 +164,22 @@ n+=hop(10,y,420,40,XANH,'Mẹo: câu có chữ “mọi người”, “bẩm si
 n+=chuthich(y+58,'Bảng do web soạn. Dòng 3: Roesler 2012; dòng 4: Bechter 2016;|dòng 5: Dickson và Kelly 1985.');
 return svg(id,y+82,'Bảng năm câu nói về cổ mẫu, phân loại thành mô tả, tuyên bố khoa học, tuyên bố nhân quả hay kết quả công cụ, kèm điều cần để tin',n)}
 
-window.HINH_JG_A={jg1dong:jg1dong(),jg1trich:jg1trich(),jg1sosanh:jg1sosanh(),jg2tang:jg2tang(),jg2quytrinh:jg2quytrinh(),jg2phieu:jg2phieu(),jg3giaithich:jg3giaithich(),jg3quangcao:jg3quangcao(),jg3phanbiet:jg3phanbiet()};
+/* 4. Thuật ngữ đổi qua các năm (đọc nguyên văn) */
+function jg3thuatngu(){var id='a3d',n=ch(220,22,'Jung gọi “tầng chung” bằng chữ gì, năm nào?',{s:13,a:'middle',b:1});
+var m=[['1916','(bản Anh của|sách Đức 1912)','Psychology of the Unconscious: hình ảnh thần thoại được đọc là|biểu tượng của libido. «The city is a maternal symbol…»|Phần đã đọc chưa thấy chữ “primordial image”.',XAM],
+['1917','Collected|Papers','Chương XV: “impersonal unconscious”, “collective psyche”,|“primordial image”; mục lục phân tích có “dominants”.|!Chưa thấy chữ “archetype” trong phần đã đọc.',XANH],
+['1923','Psychological|Types','Chương Định nghĩa: mục “Image” (hình ảnh nguyên thuỷ) và câu đặt tên|«I term these contents the collective unconscious.» (tr. 616)|Chưa thấy mục từ “Archetype”; chữ “archetypes” chỉ thấy ở lời người dịch.',VANG],
+['1928','Two Essays','“archetype” = “primordial image” = “dominants” (tr. 68, 139).|«The archetype is a disposition to produce over and over again|the same, or similar mythical conceptions.» (tr. 71)',LUC],
+['1934–1954','Collected|Works 9/1','Các bài về cổ mẫu người mẹ, đứa trẻ, kẻ lừa lọc… (theo mục lục|của Nhà xuất bản Đại học Princeton). Web chưa đọc toàn văn.',TIM]];
+n+=ln(80,40,80,40+m.length*62,VIEN,2);
+for(var i=0;i<m.length;i++){var y=40+i*62;
+n+='<rect x="75" y="'+(y+22)+'" width="10" height="10" rx="5" fill="'+XD+'"/>';
+n+=ch(68,y+22,m[i][0],{s:9.6,a:'end',b:1});n+=ch(68,y+35,m[i][1],{s:7.6,a:'end',c:'#555'});
+n+=hop(92,y+3,340,52,m[i][3],m[i][2],{s:8.4,a:'start',dash:i===4})}
+var yy=40+m.length*62+4;
+n+=hop(10,yy,420,40,DO,'“Shadow” (cái bóng): đến năm 1928 vẫn chỉ là cách nói mô tả (“shadow side”),|chưa phải thuật ngữ trong các sách đã đọc. Câu “Jung discovered the collective|unconscious” trong Two Essays là lời người dịch, không phải lời Jung.',{s:8.6,a:'start'});
+n+=chuthich(yy+56,'Hình do web vẽ từ câu trích đã chép (chưa đối chiếu ảnh trang gốc).|Nguồn: Hinkle 1916; Long 1917; Baynes 1923; Baynes 1928; Princeton (CW 9/1).');
+return svg(id,yy+80,'Dòng thời gian các thuật ngữ Jung dùng cho tầng vô thức chung, từ năm 1916 đến 1928, kèm câu trích nguyên văn',n)}
+
+window.HINH_JG_A={jg1dong:jg1dong(),jg1trich:jg1trich(),jg1sosanh:jg1sosanh(),jg2tang:jg2tang(),jg2quytrinh:jg2quytrinh(),jg2phieu:jg2phieu(),jg3giaithich:jg3giaithich(),jg3quangcao:jg3quangcao(),jg3phanbiet:jg3phanbiet(),jg3thuatngu:jg3thuatngu()};
 })();
