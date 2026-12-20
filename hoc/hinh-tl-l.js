@@ -76,16 +76,18 @@ n+=chuthich(y+130,'Số liệu theo thông cáo của WHO ngày 24/4/2019.|Bản
 return svg(id,y+156,'Bảng khuyến nghị màn hình, vận động và giấc ngủ của WHO cho trẻ dưới 5 tuổi',n)}
 
 function kuhl(){var id='tllm6',n=ch(220,22,'Trẻ 9 tháng học âm tiếng lạ: người thật và video',{s:13,a:'middle',b:1});
-var r=[['Người nói tiếng Quan Thoại thật,|gặp trực tiếp (12 buổi)','Có học: khả năng|phân biệt âm phục hồi',LUC],
-['Cùng người, cùng tài liệu,|nhưng qua video có hình và tiếng','Không có|tác dụng',DO],
-['Cùng người nói, cùng tài liệu,|chỉ nghe tiếng ghi âm','Không có|tác dụng',DO]];
-for(var i=0;i<3;i++){var y=38+i*56;n+=hop(10,y,250,44,XAM,r[i][0]);n+=mt(262,y+22,286,y+22,id);n+=hop(290,y,140,44,r[i][2],r[i][1])}
-n+=ch(14,224,'Phiếu ghi màn hình của con trong tuần',{s:11,b:1});
-var b=bang(232,[['Ngày',60],['Con xem gì, bao lâu',140],['Có người lớn|xem cùng, hỏi?',130],['Thay bằng',90]],[
+n+=ch(14,40,'Mỗi nhóm: 12 buổi × 25 phút trong 4 tuần, cùng bốn người nói Quan Thoại.',{s:10});
+var r=[['Gặp người nói thật|(đọc truyện, chơi đồ chơi)','Có học: 65,7% đúng|(đối chứng: 56,7%)',LUC],
+['Cùng người, cùng tài liệu,|qua video trên màn hình 17 inch','Không học: ngang|nhóm đối chứng',DO],
+['Cùng người nói, cùng tài liệu,|chỉ nghe tiếng ghi âm','Không học: ngang|nhóm đối chứng',DO]];
+for(var i=0;i<3;i++){var y=50+i*54;n+=hop(10,y,250,44,XAM,r[i][0]);n+=mt(262,y+22,286,y+22,id);n+=hop(290,y,140,44,r[i][2],r[i][1])}
+n+=ch(14,224,'Mức chú ý (thang 1–5): người thật khoảng 3,5; video 2,79; ghi âm 1,48.|Trẻ xem video chú ý hơn trẻ nghe ghi âm nhưng vẫn không học được.|Đối chứng = trẻ gặp người nói tiếng Anh; 50% đúng là mức đoán mò.',{s:10,lh:14});
+n+=ch(14,282,'Phiếu ghi màn hình của con trong tuần',{s:11,b:1});
+var b=bang(290,[['Ngày',60],['Con xem gì, bao lâu',140],['Có người lớn|xem cùng, hỏi?',130],['Thay bằng',90]],[
 ['(Thứ hai)','(Hoạt hình, 20 phút)','(Có, hỏi 2 câu)','(Đọc truyện)'],['','','',''],['','','',''],['','','','']],{hh:34});
 n+=b.n;
 n+=ch(14,b.y+18,'!Dòng ví dụ do web tự soạn. Số ngày ghi: nguồn không quy định.',{s:10});
-n+=chuthich(b.y+38,'Ba hàng trên theo Kuhl, Tsao và Liu (2003), trẻ Mỹ 9 tháng tuổi.|Sơ đồ do web vẽ, không phải hình của nguồn.');
+n+=chuthich(b.y+38,'Số liệu theo toàn văn Kuhl, Tsao và Liu (2003), PNAS.|Mỗi nhóm 10–15 trẻ hoàn thành. Sơ đồ do web vẽ, không phải hình của nguồn.');
 return svg(id,b.y+62,'So sánh trẻ học âm tiếng Quan Thoại từ người thật, từ video và từ ghi âm; phiếu ghi màn hình',n)}
 
 window.HINH_TL_L={gbvideo:gbvideo(),gbphieu:gbphieu(),gbdienthoai:gbdienthoai(),vungpt:vungpt(),whotuoi:whotuoi(),kuhl:kuhl()};
