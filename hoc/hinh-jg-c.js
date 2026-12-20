@@ -29,20 +29,20 @@ n+=chuthich(y+58,'Sơ đồ do web vẽ để tóm tắt các bước, không ph
 n+=chuthich(y+71,'Cột xám ghi bước nào có trong nghiên cứu, bước nào nguồn không quy định.');
 return svg(id,y+82,'Năm bước ghi nhật ký giấc mơ và nhật ký ban ngày song song trong hai tuần',n)}
 
-/* 2. Hai cách đọc cùng một giấc mơ */
-function jg7sosanh(){var id='c7b',n=ch(220,22,'Hai cách đọc cùng một giấc mơ',{s:13,a:'middle',b:1});
+/* 2. Ba cách đọc cùng một giấc mơ (cột phải theo nguyên văn Jung 1917) */
+function jg7sosanh(){var id='c7b',n=ch(220,22,'Ba cách đọc cùng một giấc mơ',{s:13,a:'middle',b:1});
 n+=hop(12,32,416,34,VANG,'Giấc mơ minh hoạ (tự soạn): “Tôi đi thi nhưng quên mang bút,|cả phòng nhìn tôi, tôi bị rụng một chiếc răng.”',{s:10,a:'start'});
-var cot=[92,162,162],td=['Câu hỏi','Tra “từ điển|biểu tượng”','Nối với đời sống|ban ngày'];
-var h=[['Hỏi gì?','Răng rụng nghĩa là gì?','Tuần này mình lo|chuyện gì giống “đi thi”?'],
-['Dựa vào gì?','Một bảng nghĩa cố định,|giống nhau cho mọi người','Nhật ký ban ngày và cảm|xúc của chính người mơ'],
-['Kết quả ví dụ','“Sắp có chuyện xấu|với người thân”','“Mai thuyết trình, mình|sợ bị đánh giá”'],
-['Kiểm lại được?','Không: không có cách|đối chiếu với thực tế','Được một phần: so với|sự kiện đã ghi trong ngày'],
-['Bằng chứng','Domhoff, Wamsley: nội dung|mơ không mang mã biểu|tượng riêng cho mỗi giấc','Hơn 80% giấc mơ có mảnh|ký ức tự truyện (Malinowski|và Horton 2014)']];
-h[2].mh=1;n+=bang(12,74,cot,td,h,{rh:42,hh:36});
-n+=hop(12,328,416,46,XAM,'Ngay cả nghiên cứu ChatGPT giải mơ (Blagrove và cộng sự 2026) cũng đưa vào máy|bản tóm tắt đời sống gần đây và liên tưởng của người mơ, tức là đi theo|cột phải, chứ không chỉ tra nghĩa biểu tượng.',{s:9.5,a:'start'});
-n+=chuthich(392,'Bảng do web soạn; hàng vàng là kết quả minh hoạ tự soạn.');
-n+=chuthich(405,'Ý kiến Domhoff và Wamsley theo lời họ nói với báo The Guardian (2021).');
-return svg(id,416,'So sánh cách tra nghĩa biểu tượng cố định với cách nối giấc mơ vào sự kiện và mối lo ban ngày',n)}
+var cot=[62,118,118,118],td=['Câu hỏi','Tra “từ điển|biểu tượng”','Nối với đời|sống ban ngày','Câu hỏi bù trừ|(Jung, 1917)'];
+var h=[['Hỏi gì?','Răng rụng|nghĩa là gì?','Tuần này mình lo|chuyện gì giống|“đi thi”?','Lúc thức mình lệch|về phía nào? Giấc|mơ bù phía nào?'],
+['Dựa vào|gì?','Bảng nghĩa cố định,|như nhau cho|mọi người','Nhật ký ban ngày|và cảm xúc của|chính người mơ','Liên tưởng, kỷ niệm|của người mơ với|từng chi tiết'],
+['Kết quả|ví dụ','“Sắp có chuyện|xấu với|người thân”','“Mai thuyết trình,|mình sợ bị|đánh giá”','“Mình luôn tỏ ra|tự tin; giấc mơ|đưa ra phía lo sợ”'],
+['Kiểm lại|được?','Không: không có|cách đối chiếu|với thực tế','Một phần: so với|sự kiện đã ghi|trong ngày','Khó: “bù trừ hoặc|bổ sung” khớp với|mọi nội dung'],
+['Cơ sở','Jung 1917: «no fixed|meaning of symbols»;|Domhoff, Wamsley','Hơn 80% giấc mơ|có mảnh ký ức tự|truyện (2014)','Văn bản Jung 1917|(chương XII, XV);|chưa kiểm chứng']];
+h[2].mh=1;n+=bang(12,74,cot,td,h,{rh:46,hh:36});
+n+=hop(12,350,416,48,XAM,'Cột giữa có dữ liệu ủng hộ nhất. Cột phải đúng với văn bản của Jung nhưng|chưa kiểm chứng được. Cột trái trái với cả văn bản Jung lẫn dữ liệu. Nghiên|cứu ChatGPT giải mơ (2026) cũng đưa vào máy đời sống và liên tưởng người mơ.',{s:9.5,a:'start'});
+n+=chuthich(414,'Bảng do web soạn; hàng vàng là kết quả minh hoạ tự soạn. Ý kiến Domhoff, Wamsley');
+n+=chuthich(427,'theo báo The Guardian (2021); câu Jung theo Collected Papers (1917), chương XII.');
+return svg(id,438,'So sánh ba cách đọc giấc mơ: tra nghĩa biểu tượng cố định, nối với sự kiện ban ngày, và câu hỏi bù trừ theo nguyên văn Jung 1917',n)}
 
 /* 3. Phiếu ghi giấc mơ */
 function jg7phieu(){var id='c7c',n=ch(220,22,'Phiếu ghi giấc mơ (mỗi sáng một dòng)',{s:13,a:'middle',b:1});

@@ -19,18 +19,18 @@ return r}
 /* ===== jg4 ===== */
 function jg4sodo(){var id='jgb4a',n=ch(220,22,'Các phần của tâm trí theo mô tả của Jung',{s:13,a:'middle',b:1});
 n+=hop(30,34,380,24,XAM,'Xã hội, người khác, thế giới bên ngoài',{s:10,b:1});
-n+=hop(60,76,320,40,XANH,'Mặt nạ (persona): vai trò ta khoác ra trước|người khác; Jung gọi là “mặt nạ” (Tập 7)',{s:10});
+n+=hop(60,76,320,40,XANH,'Mặt nạ (persona): vai trò khoác ra trước người khác|Có nguyên văn: 1917, 1923, 1928',{s:10});
 n+=mt(220,76,220,60,id);
-n+=hop(100,134,240,40,LUC,'Bản ngã (ego): trung tâm của ý thức,|không phải trung tâm của cả nhân cách',{s:10});
+n+=hop(100,134,240,40,LUC,'Bản ngã (ego): trung tâm của ý thức (1923),|không phải trung tâm của cả nhân cách',{s:10});
 n+=mt(220,134,220,118,id);
 n+=ln(20,190,420,190,DOD,1.2,{dash:1})+ch(415,186,'ranh giới ý thức',{s:9,a:'end',c:DOD,i:1});
-n+=hop(30,200,180,58,'#ececec','Bóng tối (shadow): những|phần “tối” của nhân cách,|chủ yếu thuộc vô thức cá nhân',{s:10});
-n+=hop(230,200,180,58,TIM,'Anima / animus: hình ảnh|“giới bên kia” trong tâm trí,|khó nhận ra hơn bóng tối',{s:10});
+n+=hop(30,200,180,58,'#ececec','Bóng tối (shadow): thuật ngữ|chỉ ở tác phẩm sau (tóm tắt|Aion); năm 1928 chỉ là mô tả',{s:10,dash:1});
+n+=hop(230,200,180,58,TIM,'Anima / animus: “thái độ|bên trong” (1923); nhân vật|tự trị, bù trừ mặt nạ (1928)',{s:10});
 n+=mt(120,258,120,284,id,{do:1})+mt(320,258,320,284,id,{do:1});
-n+=hop(30,286,380,38,DO,'Phóng chiếu (projection): thấy nét của chính mình ở người|khác mà không nhận ra nguồn gốc nằm trong mình',{s:10});
-n+=hop(30,338,380,38,VANG,'Cái tôi toàn thể (self): trung tâm của cả nhân cách,|gồm cả ý thức lẫn vô thức (Aion, Tập 9.2)',{s:10,dash:1});
-n+=chuthich(394,'Sơ đồ do web vẽ theo bản tóm tắt Collected Works tập 7 và 9.2 của IAAP.');
-n+=chuthich(408,'Đây là mô hình lý thuyết, không phải bản đồ não, chưa được đo thực nghiệm.');
+n+=hop(30,286,380,38,DO,'Phóng chiếu (projection): thấy nét của chính mình ở người|khác; nguyên văn 1928 về anima, tóm tắt Aion về bóng tối',{s:10});
+n+=hop(30,338,380,38,VANG,'Cái tôi toàn thể (self): “đứng trên bản ngã ý thức”|(1928), gồm cả ý thức lẫn vô thức',{s:10,dash:1});
+n+=chuthich(394,'Sơ đồ do web vẽ theo nguyên văn 1917, 1923, 1928 và tóm tắt Aion của IAAP.');
+n+=chuthich(408,'Nét đứt: chưa có nguyên văn trước 1929. Mô hình lý thuyết, chưa đo thực nghiệm.');
 return svg(id,420,'Sơ đồ các khái niệm mặt nạ, bản ngã, bóng tối, anima và animus, cái tôi toàn thể theo Jung',n)}
 
 function jg4viet(){var id='jgb4b',n=ch(220,22,'Viết bày tỏ theo khuôn mẫu đã được nghiên cứu',{s:13,a:'middle',b:1});
@@ -77,11 +77,11 @@ return svg(id,406,'Minh hoạ khác biệt giữa xếp kiểu bằng điểm c�
 function jg5bang(){var id='jgb5b',n=ch(220,22,'Kiểu của Jung, MBTI và Big Five: so sánh nhanh',{s:13,a:'middle',b:1});
 n+=bang(8,34,[76,112,112,124],['','Kiểu tâm lý|của Jung (1921)','MBTI','Big Five|(năm nhân tố)'],[
 ['Gốc','Kinh nghiệm lâm|sàng, văn học,|triết học, tôn giáo','Bảng hỏi lấy|lý thuyết kiểu|của Jung làm nền','Thống kê trên|nhiều bảng hỏi|và người chấm'],
-['Hình thức','2 thái độ × 4|chức năng; một|chức năng trội','4 cặp chữ,|xếp vào 16 kiểu','5 chiều liên tục;|mỗi người một|điểm trên mỗi chiều'],
+['Hình thức','2 thái độ × 4 chức|năng; trội tương đối;|phần lớn ở giữa','4 cặp chữ,|xếp vào 16 kiểu','5 chiều liên tục;|mỗi người một|điểm trên mỗi chiều'],
 ['Cách đo','Mô tả bằng lời|của nhà phân tích','Tự trả lời|bảng hỏi','Tự trả lời và|người quen chấm'],
 ['Bằng chứng','Lý thuyết; McCrae|và Costa: hoặc sai,|hoặc đo chưa đúng','Điểm khá ổn định|nhưng không thấy|kiểu tách biệt','Năm chiều lặp lại|qua nhiều công cụ|và người chấm']],{rh:48,hh:34,cot0:1});
-n+=chuthich(276,'Bảng do web soạn theo Jung (Tập 6, tóm tắt của IAAP), McCrae và Costa (1987, 1989),');
-n+=chuthich(290,'Capraro và Capraro (2002). Mỗi ô là tóm tắt rút gọn, xem nguồn trong bài.');
+n+=chuthich(276,'Bảng do web soạn theo Jung (nguyên văn 1923, tóm tắt Tập 6), McCrae và Costa');
+n+=chuthich(290,'(1987, 1989), Capraro và Capraro (2002). Mỗi ô là tóm tắt rút gọn.');
 return svg(id,302,'Bảng so sánh lý thuyết kiểu của Jung, trắc nghiệm MBTI và mô hình năm nhân tố',n)}
 
 function jg5phieu(){var id='jgb5c',n=ch(220,22,'Tự đối chiếu kết quả MBTI với bảng hỏi có kiểm chứng',{s:13,a:'middle',b:1});
