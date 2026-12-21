@@ -32,9 +32,9 @@ var R=['*Gọi tên nó là nghi thức|“Đây là nghi thức trước khi th
 '*Một câu chốt nói thầm, giống nhau mỗi lần|Ví dụ: “Mình đã chuẩn bị. Bắt đầu.”',
 '*Bắt đầu làm việc ngay sau câu chốt|Nghi thức không thay cho việc luyện tập và chuẩn bị.'];
 for(var i=0;i<4;i++){var y=38+i*64;n+=so(24,y+24,i+1,LD);n+=hop(40,y,390,48,i==3?LUC:XANH,R[i],{s:10,a:'start'});if(i<3)n+=mt(235,y+48,235,y+62,id)}
-n+=hop(10,300,205,86,LUC,'*Có dữ liệu (Brooks 2016)|Làm nghi thức trước khi hát,|làm toán: lo âu thấp hơn, kết quả|tốt hơn; chỉ có tác dụng khi|được gọi là “nghi thức”.',{s:9.5,a:'start'});
+n+=hop(10,300,205,86,DO,'*Bằng chứng yếu|Bài chính (Brooks 2016) đã bị|rút năm 2024. Còn lại: một bài|chưa kiểm chứng độc lập và một|bài nhỏ đo tín hiệu não (48 người).',{s:9.5,a:'start'});
 n+=hop(225,300,205,86,VANG,'*Do web soạn|Chuỗi động tác và câu chốt ở|trên là ví dụ, chưa được|nghiên cứu nào thử riêng.|Tự chọn động tác của mình.',{s:9.5,a:'start'});
-n+=chuthich(402,'Định nghĩa nghi thức: chuỗi hành động biểu tượng định sẵn,');n+=chuthich(415,'trang trọng, lặp lại (Brooks 2016, tr. 73).');
+n+=chuthich(402,'Làm như một thí nghiệm cá nhân: chấm mức lo 0–10 trước và sau,');n+=chuthich(415,'so với những lần không làm (sổ ở phần 3).');
 return svg(id,426,'Bốn bước một nghi thức ngắn trước việc khó',n)}
 
 /* hm5 — Phần 3: sổ kiểm chứng */
@@ -77,10 +77,10 @@ return svg(id,364,'Bảng bốn ô tự kiểm thiên kiến khi manifest',n)}
 
 /* hm7 — Phần 1: thang mức bằng chứng */
 function hm7thang(){var id='hmb7a',n=ch(220,22,'Thang mức bằng chứng của chuyên đề Hỗn mang',{s:13,a:'middle',b:1});
-var B=[[LUC,'Nhiều nghiên cứu,|có tổng hợp','Kế hoạch nếu–thì (tổng hợp 94 nghiên cứu, d = 0,65)|Mục tiêu cụ thể, khó (Locke và Latham 2002)|Mơ tưởng tích cực làm giảm nỗ lực (Oettingen, Kappes)'],
-[VANG,'Có dữ liệu,|còn ít hoặc nhỏ','Nghi thức giảm lo âu (Brooks 2016; Norton và Gino 2014)|Giả dược mở cho hội chứng ruột kích thích (80 người)|Tin manifest đi kèm rủi ro tài chính (tương quan)'],
-[DO,'Chưa ai đo|trực tiếp','Gnosis là “trạng thái để phép thuật có hiệu lực”|Đổi hệ niềm tin theo ý muốn đem lại kết quả|Sigil “luôn thành” (chỉ là lời Spare 1913)'],
-[XAM,'Không có|bằng chứng','Phép thuật tác động thẳng lên vật chất, tiền, người khác|(các nguồn đã đọc: không có; Dixon 2023: không thấy|bằng chứng khách quan cho manifest)']];
+var B=[[LUC,'Nhiều nghiên cứu,|có tổng hợp','Kế hoạch nếu–thì (tổng hợp 94 nghiên cứu, d = 0,65)|WOOP/MCII (21 nghiên cứu, g ≈ 0,24–0,34)|Mục tiêu cụ thể, khó (Locke và Latham 2002)|Mơ tưởng tích cực làm giảm nỗ lực (Oettingen)'],
+[VANG,'Có dữ liệu,|còn ít hoặc nhỏ','Giả dược mở cho hội chứng ruột kích thích (80 người)|Tin manifest đi kèm rủi ro tài chính (tương quan)|Nghi thức làm dịu tín hiệu não (Hobson 2017, 48 người)'],
+[DO,'Chưa ai đo, hoặc|bằng chứng hỏng','Nghi thức giảm lo âu: bài chính đã bị rút (2024)|Gnosis là “trạng thái để phép thuật có hiệu lực”|Đổi hệ niềm tin theo ý muốn đem lại kết quả|Sigil “luôn thành” (chỉ là lời Spare 1913)'],
+[XAM,'Không có|bằng chứng','Phép thuật tác động thẳng lên vật chất, tiền, người khác|(các nguồn đã đọc: không có; Dixon 2023: ít bằng|chứng về thành công khách quan ở người tin manifest)']];
 for(var i=0;i<4;i++){var y=36+i*76;n+=hop(10,y,118,66,B[i][0],B[i][1],{s:9.5,b:1});n+=hop(132,y,298,66,TRANG,B[i][2],{s:9.5,a:'start'})}
 n+=chuthich(358,'Xếp loại do web đặt theo các nguồn đã đọc của chuyên đề (bảng 1 ở đầu bài).');
 return svg(id,370,'Thang mức bằng chứng các khái niệm chaos magic',n)}
@@ -105,5 +105,29 @@ n+=hop(20,304,410,52,LUC,'Có thể dùng như một nghi thức cá nhân. Sau 
 n+=chuthich(374,'Sơ đồ do web soạn theo kết luận của chuyên đề; mốc 4–8 tuần là gợi ý, nguồn không quy định.');
 return svg(id,386,'Sơ đồ quyết định có nên thử một thực hành chaos magic',n)}
 
-window.HINH_HM_B={hm5neuthi:hm5neuthi(),hm5nghile:hm5nghile(),hm5so:hm5so(),hm6kiem:hm6kiem(),hm6lua:hm6lua(),hm6thienkien:hm6thienkien(),hm7thang:hm7thang(),hm7quyetdinh:hm7quyetdinh()};
+/* hm5 — Phần 4: kiểm một nghiên cứu trước khi tin (bài học từ Brooks 2016) */
+function hm5kiemnc(){var id='hmb5d',n=ch(220,22,'Năm bước kiểm một nghiên cứu trước khi tin',{s:13,a:'middle',b:1});
+var Q=['*Tra DOI trên Crossref|Có mục “updated-by” (rút bài,|đính chính) không?','*Tìm trong Retraction Watch|Database (tên bài hoặc DOI)','*Ai thu dữ liệu? Dữ liệu|có công khai để người khác|tính lại không?','*Có nhóm độc lập nào làm|lại và ra kết quả giống không?','*Xếp mức tin|theo bốn câu trên'];
+var A=['Brooks 2016: CÓ,|trỏ tới thông báo|rút bài năm 2024','Bản ghi 58007:|“dữ liệu không|đáng tin”','Norton và Gino 2014:|Gino thu cả 4|nghiên cứu; không|dữ liệu công khai','Nghi thức: mới thấy|một bài nhỏ đo não|(Hobson 2017)','Rút → bỏ hẳn.|Chưa lặp lại →|“chưa kiểm chứng”'];
+var F=[DO,DO,VANG,VANG,LUC];
+for(var i=0;i<5;i++){var y=38+i*70;n+=so(22,y+27,i+1);n+=hop(36,y,240,56,XANH,Q[i],{s:10,a:'start'});n+=mt(276,y+28,294,y+28,id,{do:i<2});n+=hop(296,y,134,56,F[i],A[i],{s:9.5})}
+n+=hop(10,394,420,44,TRANG,'Cột phải là kết quả web đã tra cho các bài về nghi thức (Crossref,|Retraction Watch bản 18/12/2026, Many Co-Authors, PeerJ).',{s:9.5,a:'start'});
+n+=chuthich(456,'Năm bước do web soạn từ chính các bước đã làm khi kiểm các nguồn của chuyên đề.');
+return svg(id,468,'Năm bước kiểm một nghiên cứu trước khi tin',n)}
+
+/* hm7 — Phần 3: truy nguồn câu “nothing is true” */
+function hm7truynguon(){var id='hmb7c',n=ch(220,22,'Truy nguồn câu “Nothing is true, everything is permitted”',{s:12,a:'middle',b:1});
+var R=[[XAM,'*Thời Hasan-i Sabbah: tự truyện của ông không còn;|không văn bản Nizari nào đã đọc có câu này',1],
+[VANG,'*1818 Hammer (tiếng Đức): “Nichts wahr und Alles erlaubt”|Bản sớm nhất đọc được; KHÔNG dẫn nguồn sơ cấp',0],
+[XANH,'*1835 bản dịch Anh, tr. 55:|“Nothing is true and all is allowed”',0],
+[XANH,'*1887 Nietzsche (bản Anh 1899): “Nought is true,|all is permitted”, gán cho dòng Assassins',0],
+[XANH,'*1938 Bartol, tiểu thuyết Alamut (chỉ biết thư mục)|1959/1960 Burroughs (hai nguồn ghi năm khác nhau)',0],
+[LUC,'*Từ 1978: chaos magic dùng làm khẩu hiệu|(Otto 2019, tr. 770, chú 30: lấy qua Burroughs)',0]];
+for(var i=0;i<6;i++){var y=36+i*58;n+=hop(10,y,300,46,R[i][0],R[i][1],{s:9.5,a:'start',dash:R[i][2]});if(i<5)n+=mt(160,y+46,160,y+56,id)}
+n+=hop(318,36,112,104,DO,'*Daftary 1994:|truyền thuyết|Assassin do|người châu Âu|dựng nên',{s:9.5});
+n+=hop(318,150,112,150,TRANG,'*Kết luận (GT|mạnh): không có|bằng chứng|Hasan-i Sabbah|nói câu này.|Chuỗi văn bản|bắt đầu ở châu|Âu năm 1818.',{s:9.5});
+n+=chuthich(390,'Mốc và câu trích theo các bản đã đọc: Hammer 1818, 1835;');n+=chuthich(403,'Nietzsche 1899; Otto 2019; Daftary 1994.');
+return svg(id,414,'Dòng thời gian truy nguồn câu nothing is true',n)}
+
+window.HINH_HM_B={hm5neuthi:hm5neuthi(),hm5nghile:hm5nghile(),hm5so:hm5so(),hm6kiem:hm6kiem(),hm6lua:hm6lua(),hm6thienkien:hm6thienkien(),hm7thang:hm7thang(),hm7quyetdinh:hm7quyetdinh(),hm5kiemnc:hm5kiemnc(),hm7truynguon:hm7truynguon()};
 })();

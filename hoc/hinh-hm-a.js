@@ -24,9 +24,12 @@ for(var i=0;i<L.length;i++){var p=[];for(var j=0;j<L[i].length;j++)p.push((x+L[i
 /* ===== hm1 ===== */
 function hm1dong(){var id='hma1',n=ch(220,22,'Dòng thời gian: chữ “chaos” và trào lưu chaos magic',{s:13,a:'middle',b:1});
 var m=[['Hy Lạp cổ','bản Anh 1914','Hesiod, Theogony (dòng 116–123): “Chaos” là cái có ra trước tiên,|rồi mới tới Đất. Nghĩa là khởi nguyên, không phải “lộn xộn”.',XAM],
-['1887','bản Anh 1899','Nietzsche, Phả hệ đạo đức (III, mục 24) gán câu «Nought is true,|all is permitted» cho dòng Assassins. Hassan-i Sabbah nói: chưa kiểm.',XAM],
+['1818','bản Anh 1835','Hammer, Lịch sử dòng Assassins: «Nothing is true and all is allowed»|(bản Anh, tr. 55). Văn bản sớm nhất đọc được; không dẫn nguồn gốc.',XAM],
+['1887','bản Anh 1899','Nietzsche, Phả hệ đạo đức (III, mục 24): «Nought is true, all is|permitted». Hassan-i Sabbah có nói không: không có bằng chứng.',XAM],
+['1909','The Equinox','Crowley, Liber O (tr. 13): các thực thể «có tồn tại hay không thì|không quan trọng», làm thì có kết quả. Người đi trước, đọc gốc.',XANH],
 ['1913','tự xuất bản','Austin Osman Spare, The Book of Pleasure: sigil, Kia, niềm tin,|trạng thái “trống rỗng”. Sách chưa có cụm từ “chaos magic”.',XANH],
 ['1921, 1927','sách khác','Chữ “Zos” xuất hiện trong The Focus of Life (1921) và|The Anathema of Zos (1927). Sách năm 1913 không có chữ này.',XANH],
+['1929','tr. xii','Crowley, Magick in Theory and Practice: Magick là “gây Thay đổi|phù hợp với Ý chí”; ví dụ đầu tiên là viết và phát hành sách.',XANH],
 ['1960','theo Otto','Burroughs, Minutes to Go: nơi chaos magic lấy khẩu hiệu|«Nothing is true, everything is permitted» (Otto, tr. 770).',VANG],
 ['1976–78','nguồn lệch','Carroll và Sherwin công bố một dòng tu mới trên The New Equinox|(1976–77); năm 1978 in Liber Null và The Book of Results.',VANG],
 ['1987','Raabs, Áo','Tuyên ngôn “The Pact” (tháng 8/1987) và cuộc họp World Pact|đầu tiên ở Raabs, Áo (Otto, tr. 775; IOT British Isles).',LUC],
@@ -35,7 +38,7 @@ var m=[['Hy Lạp cổ','bản Anh 1914','Hesiod, Theogony (dòng 116–123): �
 for(var i=0;i<m.length;i++){var y=36+i*50;n+=ch(76,y+22,m[i][0],{s:9.6,a:'end',b:1});n+=ch(76,y+35,m[i][1],{s:7.8,a:'end',c:'#555'});
 n+=hop(86,y+3,346,42,m[i][3],m[i][2],{s:8.4,a:'start'})}
 var yy=36+m.length*50+6;
-n+=chuthich(yy+8,'Hình do web vẽ. Nguồn: Hesiod (1914); Nietzsche (1899); Spare 1913, 1921, 1927;|Otto (2020); Woodman (2003); IOT British Isles.|Năm lập IOT: các nguồn ghi 1976, 1977 hoặc 1978.');
+n+=chuthich(yy+8,'Hình do web vẽ. Nguồn: Hesiod (1914); Hammer (1835); Nietzsche (1899);|Crowley (1909, 1929); Spare 1913, 1921, 1927; Otto (2020); Woodman (2003);|IOT British Isles. Năm lập IOT: các nguồn ghi 1976, 1977 hoặc 1978.');
 return svg(id,yy+46,'Dòng thời gian từ chữ Chaos trong Hesiod tới trào lưu chaos magic và tổ chức IOT',n)}
 
 function hm1chu(){var id='hma2',n=ch(220,22,'Ba nghĩa của chữ “chaos” — đừng trộn với nhau',{s:13,a:'middle',b:1});
@@ -49,14 +52,27 @@ n+=chuthich(342,'Hình do web vẽ. Nguồn: Hesiod (1914, dòng 116); Otto (202
 return svg(id,368,'Bảng ba nghĩa của chữ chaos: trong Hesiod, nghĩa thường ngày và trong lý thuyết hỗn loạn',n)}
 
 function hm1khau(){var id='hma3',n=ch(220,22,'Lần theo khẩu hiệu “Nothing is true, everything is permitted”',{s:12,a:'middle',b:1});
-var b=[['Truyền thuyết về dòng Assassins (Nizari Ismaili) và Hassan-i Sabbah:|ông có nói câu này không? Không có nguồn gốc nào web đọc được → CHƯA KIỂM.',DO,1],
-['Nietzsche 1887 (bản Anh 1899, III mục 24): «Nought is true, all is permitted»|là “mật khẩu” chỉ dành cho bậc cao nhất của dòng Assassins. → BC (đọc gốc)',XANH,0],
-['Burroughs, Minutes to Go (1960): chaos magic lấy câu từ đây (Otto, tr. 770,|chú 30). Sách còn bản quyền, web chưa đọc → BC qua nguồn học thuật.',VANG,0],
-['Song song: Discordianism (Malaclypse the Younger, 1965): «Everything is true;|everything is permissible». Chaos magic đảo một phần câu này (theo Otto).',VANG,0],
-['Chaos magic: châm ngôn phổ biến, thể hiện thuyết tương đối về niềm tin|(Woodman 2003, tr. 14–15). Không phải lời cho phép làm hại người khác (GT).',LUC,0]];
-for(var i=0;i<b.length;i++){var y=36+i*62;n+=so(22,y+24,i+1,i===0?DOD:XD);n+=hop(38,y,394,46,b[i][1],b[i][0],{s:8.7,a:'start',dash:b[i][2]});if(i<b.length-1)n+=mt(235,y+46,235,y+60,id,{do:i===0})}
-n+=chuthich(36+b.length*62+6,'Mũi tên đỏ nét đứt: mắt xích chưa kiểm. Hình do web vẽ.|Nguồn: Nietzsche (1899); Otto (2020), tr. 770; Woodman (2003), tr. 14–15.');
-return svg(id,36+b.length*62+32,'Chuỗi nguồn gốc của khẩu hiệu Nothing is true everything is permitted, có đánh dấu mắt xích chưa kiểm',n)}
+var b=[['Lời gán cho Hassan-i Sabbah (dòng Nizari Ismaili, thời Trung cổ): không có|văn bản gốc nào; tự truyện của ông không còn → KHÔNG CÓ BẰNG CHỨNG.',DO,1],
+['Hammer 1818 (bản Anh 1835, tr. 55): «Nothing is true and all is allowed»|là nền của “học thuyết bí mật”. Không dẫn nguồn gốc → BC (đọc gốc).',XANH,0],
+['Nietzsche 1887 (bản Anh 1899, III mục 24): «Nought is true, all is permitted»|là “mật khẩu” của bậc cao nhất dòng Assassins → BC (đọc gốc).',XANH,0],
+['Bartol, tiểu thuyết Alamut (1938): một châm ngôn tương tự (chỉ biết qua|Wikipedia; truyện còn bản quyền, web không đọc) → BC thứ cấp.',XAM,0],
+['Burroughs: Minutes to Go 1960 (theo Otto, tr. 770) hoặc Naked Lunch 1959|(theo Wikipedia) → hai nguồn lệch; Discordianism 1965 có câu đảo ngược.',VANG,0],
+['Chaos magic: châm ngôn phổ biến, thể hiện thuyết tương đối về niềm tin|(Woodman 2003, tr. 14–15). Không phải lời cho phép làm hại người khác (GT).',LUC,0],
+['Carroll 2014 viết lại: «Nothing has Ultimate Truth. Anything Remains|Possible. NUTARP!» (specularium.org, đọc qua công cụ đọc web).',LUC,0]];
+for(var i=0;i<b.length;i++){var y=36+i*62;n+=so(22,y+24,i+1,i===0?DOD:XD);n+=hop(38,y,394,46,b[i][1],b[i][0],{s:8.6,a:'start',dash:b[i][2]});if(i<b.length-1)n+=mt(235,y+46,235,y+60,id,{do:i===0,dash:i===0})}
+n+=hop(10,36+b.length*62,422,40,VANG,'Học giả về Ismaili: các truyền thuyết về Assassins «actually fabricated and put|into circulation by Europeans» (Daftary 1994). → Kết luận: GT mạnh.',{s:8.6,a:'start'});
+n+=chuthich(36+b.length*62+58,'Mũi tên đỏ nét đứt: mắt xích không có nguồn. Hình do web vẽ. Nguồn: Hammer (1835);|Nietzsche (1899); Otto (2020), tr. 770; Woodman (2003); Daftary (1994); Carroll (2014).');
+return svg(id,36+b.length*62+84,'Chuỗi nguồn gốc của khẩu hiệu Nothing is true everything is permitted, có đánh dấu mắt xích không có nguồn',n)}
+
+function hm1nguon(){var id='hma4',n=ch(220,22,'Bản đồ nguồn của chuyên đề: đọc tới đâu?',{s:12.5,a:'middle',b:1});
+var cot=[['Đọc văn bản gốc|(phạm vi công cộng)',XANH,['Hesiod, Theogony|(bản dịch 1914)','Hammer 1818,|bản Anh 1835','Nietzsche 1887,|bản Anh 1899','Crowley 1909 (tr. 13),|1929 (tr. xii)','Spare 1913, 1921,|1927 (bản chép)']],
+['Qua trang chính thức,|phỏng vấn, học giả',VANG,['Carroll: specularium|2014, 2021','Hine: phỏng vấn|2010','Sherwin: trích lại|qua Spiral Nature 2013','Otto 2020,|Woodman 2003','IOT British Isles|(trang của nhóm)']],
+['Đã thử, chưa|đọc được',DO,['Số trang bản in|1913 của Spare','Lời trực tiếp|của Sherwin','Trang chính thức|philhine.org.uk','Sách Carroll, Sherwin,|Hine (bản quyền)','Burroughs 1960,|Bartol 1938 (bản quyền)']]];
+for(var c=0;c<3;c++){var x=10+c*144;n+=hop(x,36,136,40,cot[c][1],cot[c][0],{s:9.4,b:1,v:c===2?DOD:VIEN});
+for(var r=0;r<5;r++){n+=hop(x,84+r*48,136,40,'#fff',cot[c][2][r],{s:8.6,v:c===2?DOD:VIEN,dash:c===2})}}
+n+=hop(10,330,420,52,XAM,'Cột 1: câu trích nguyên văn, có tên sách, năm, trang hoặc mục. Cột 2: trích ngắn,|ghi rõ “đọc qua công cụ đọc web” hay “trích lại”. Cột 3: ghi “đã thử: …”,|không đoán nội dung, không mở bản không rõ được phép.',{s:8.8,a:'start'});
+n+=chuthich(400,'Hình do web vẽ theo các ghi chép kiểm nguồn của chuyên đề (đọc 21–22/12/2026).');
+return svg(id,412,'Ba cột xếp nguồn theo mức đọc: đọc gốc, qua trang chính thức hoặc học giả, đã thử mà chưa đọc được',n)}
 
 /* ===== hm2 ===== */
 function hm2vong(){var id='hmb1',n=ch(220,22,'Thử một niềm tin như thử một giả thuyết: vòng 5 bước',{s:12.5,a:'middle',b:1});
@@ -90,9 +106,23 @@ for(var i=0;i<r.length;i++){var y=36+i*36;n+=hop(10,y,120,30,r[i][2],r[i][0],{s:
 var d=['T2','T3','T4','T5','T6','T7','CN'],k=[1,1,0,1,1,0,1];
 for(var j=0;j<7;j++){var x=40+j*54;n+='<rect x="'+x+'" y="262" width="40" height="34" rx="5" fill="'+(k[j]?LUC:XAM)+'" stroke="'+VIEN+'"/>'+ch(x+20,276,d[j],{s:9,a:'middle',b:1})+ch(x+20,290,k[j]?'có':'không',{s:8.4,a:'middle',c:k[j]?LD:'#777'})}
 n+=ch(220,314,'Ví dụ: 5/7 ngày → đạt dự đoán (≥ 4/7) → giữ thêm 7 ngày.',{s:9.4,a:'middle',b:1});
-n+=hop(10,324,420,38,DO,'Không dùng mẫu này cho niềm tin về bệnh, thuốc, đầu tư hay vay nợ: người tin|“manifestation” dễ từng phá sản hơn (tương quan; Dixon và cộng sự 2023).',{s:9,a:'start'});
+n+=hop(10,324,420,38,DO,'Không dùng mẫu này cho niềm tin về bệnh, thuốc, đầu tư hay khoản vay: người tin|“manifestation” có khả năng từng phá sản cao gấp 1,42 lần (tương quan; Dixon 2023).',{s:9,a:'start'});
 n+=chuthich(378,'Mẫu do web soạn; con số 7 ngày và 4/7 là ví dụ, không do nguồn nào quy định.');
 return svg(id,390,'Mẫu nhật ký bảy ngày để thử một niềm tin, có ví dụ đã điền và ô theo dõi từng ngày',n)}
+
+
+function hm2or(){var id='hmb4',n=ch(220,22,'Niềm tin manifestation và các hành vi tài chính (nghiên cứu 3)',{s:12,a:'middle',b:1});
+n+=ch(220,38,'Tỷ số chênh (OR): 1,0 = không khác biệt; lớn hơn 1 = đi cùng nhiều hơn',{s:9,a:'middle',c:'#555'});
+function X(v){return 200+(v-1)*400}
+for(var t=10;t<=15;t++){var v=t/10,x=X(v);n+='<line x1="'+x+'" y1="54" x2="'+x+'" y2="226" stroke="#ccc" stroke-width="0.8"/>'+ch(x,240,String(v).replace('.',','),{s:8.6,a:'middle',c:'#555'})}
+n+='<line x1="200" y1="50" x2="200" y2="230" stroke="'+VIEN+'" stroke-width="1.6" stroke-dasharray="5 4"/>';
+var d=[['Từng phá sản',1.42,1],['Sở hữu tiền mã hoá',1.33,1],['Từng bị lừa đảo',1.28,1],['Giao dịch cổ phiếu',1.16,0]];
+for(var i=0;i<d.length;i++){var y=62+i*42;n+=ch(192,y+17,d[i][0],{s:9.4,a:'end',b:1});
+n+='<rect x="200" y="'+y+'" width="'+(X(d[i][1])-200).toFixed(1)+'" height="26" fill="'+(d[i][2]?DO:XAM)+'" stroke="'+(d[i][2]?DOD:'#888')+'" stroke-width="1.2"/>';
+n+=ch(X(d[i][1])+6,y+17,String(d[i][1]).replace('.',',')+(d[i][2]?'':' (không ý nghĩa)'),{s:9,b:1,c:d[i][2]?DOD:'#666'})}
+n+=hop(10,252,420,62,VANG,'35% mẫu có niềm tin ở mức nào đó. Tác giả: «little evidence» về thành công khách quan.|Thiết kế TƯƠNG QUAN, tự khai: không được viết “manifest làm phá sản”.|Bài KHÔNG đo nợ. Số người phân tích: 306 + 348 + 369 = 1.023.',{s:8.8,a:'start'});
+n+=chuthich(332,'Hình do web vẽ từ số liệu của Dixon, Hornsey và Hartley (2023), nghiên cứu 3 (n = 369).|Độ dài thanh tính từ vạch 1,0.');
+return svg(id,356,'Biểu đồ thanh các tỷ số chênh giữa niềm tin manifestation với phá sản, tiền mã hoá, bị lừa đảo và cổ phiếu',n)}
 
 /* ===== hm3 ===== */
 function hm3hai(){var id='hmc1',n=ch(220,22,'Gnosis: hai đường, và đường web hướng dẫn',{s:12,a:'middle',b:1});
@@ -119,15 +149,31 @@ n+=chuthich(338,'Các bước và thời lượng do web gợi ý (PHỎNG ĐOÁ
 return svg(id,374,'Các bước một buổi tập năm phút thở chậm và tập trung, kèm dấu hiệu phải dừng',n)}
 
 function hm3an(){var id='hmc3',n=ch(220,22,'Trước khi tập: ai không nên tự tập một mình?',{s:12.5,a:'middle',b:1});
-var q=[['Đang hoặc từng bị loạn thần, hưng cảm, phân ly,|nghe/thấy điều người khác không thấy?','Không tự tập. Hỏi bác sĩ|tâm thần trước.'],
-['Có động kinh, bệnh tim, hen, đang mang thai,|hoặc đang dùng thuốc an thần?','Hỏi bác sĩ trước; tuyệt đối|không làm bài thở mạnh.'],
-['Đang trầm cảm, lo âu nặng, mất ngủ kéo dài,|hoặc vừa trải qua sang chấn?','Chỉ tập khi có người hướng|dẫn có chuyên môn.']];
-for(var i=0;i<q.length;i++){var y=38+i*72;n+=hop(10,y,250,50,VANG,q[i][0],{s:8.8,a:'start'});n+=mt(260,y+25,290,y+25,id,{do:1});n+=ch(275,y+19,'Có',{s:9,a:'middle',b:1,c:DOD});
-n+=hop(292,y,138,50,DO,q[i][1],{s:8.8,v:DOD});n+=mt(135,y+50,135,y+70,id);n+=ch(150,y+64,'Không',{s:9,b:1,c:LD})}
-n+=hop(10,254,420,40,LUC,'Không có điều nào ở trên → có thể thử buổi 5 phút (Phần 2), ngồi, không nín thở,|không nhịn ăn, không rượu bia hay chất kích thích, dừng khi có dấu hiệu lạ.',{s:9,a:'start'});
-n+=hop(10,302,420,40,XANH,'Mức bằng chứng: lo âu và trầm cảm là tác dụng bất lợi hay gặp nhất của thiền|(BC, Farias 2020). Các nhóm còn lại: PHỎNG ĐOÁN thận trọng của web, chưa kiểm.',{s:9,a:'start'});
-n+=chuthich(360,'Hình do web vẽ để sàng lọc an toàn; không thay cho ý kiến bác sĩ.');
-return svg(id,372,'Sơ đồ sàng lọc an toàn trước khi tập trạng thái tập trung sâu',n)}
+var q=[['Đang hoặc từng bị loạn thần, hưng cảm, phân ly,|hoặc từng trải qua sang chấn?','Không tự tập. Hỏi bác sĩ|tâm thần trước.','Lindahl 2017; Wright 2025'],
+['Có hoặc nghi có động kinh, bệnh tim, bệnh phổi|nặng, hồng cầu hình liềm, đột quỵ trong 12 tháng?','Hỏi bác sĩ; tuyệt đối|không làm bài thở mạnh.','BSCN 2013; Epilepsy Action'],
+['Đang trầm cảm, lo âu nặng, mất ngủ kéo dài?','Chỉ tập khi có người hướng|dẫn có chuyên môn.','Farias 2020'],
+['Đang mang thai, dùng thuốc an thần, bị hen?','Hỏi bác sĩ trước.','PHỎNG ĐOÁN, chưa có nguồn đo riêng']];
+for(var i=0;i<q.length;i++){var y=38+i*66;n+=hop(10,y,250,44,VANG,q[i][0],{s:8.6,a:'start'});n+=mt(260,y+22,290,y+22,id,{do:1});n+=ch(275,y+16,'Có',{s:9,a:'middle',b:1,c:DOD});
+n+=hop(292,y,138,44,DO,q[i][1],{s:8.6,v:DOD});n+=ch(14,y+54,'Nguồn: '+q[i][2],{s:7.8,c:'#555',i:1});if(i<q.length-1){n+=mt(200,y+44,200,y+64,id);n+=ch(214,y+58,'Không',{s:8.6,b:1,c:LD})}}
+n+=hop(10,306,420,40,LUC,'Không có điều nào ở trên → có thể thử buổi 5 phút (Phần 2): ngồi, không nín thở,|không thở dồn, không nhịn ăn, không chất kích thích, dừng khi có dấu hiệu lạ.',{s:8.8,a:'start'});
+n+=chuthich(364,'Hình do web vẽ để sàng lọc an toàn; không thay cho ý kiến bác sĩ.');
+return svg(id,376,'Sơ đồ bốn câu hỏi sàng lọc an toàn trước khi tập trạng thái tập trung sâu, kèm nguồn từng câu',n)}
+
+function hm3sinhly(){var id='hmc4',n=ch(220,22,'Vì sao thở dồn rồi nín thở có thể gây ngất không báo trước',{s:12,a:'middle',b:1});
+n+=so(22,52,1,XD);n+=hop(38,36,250,34,XANH,'Thở nhanh, sâu liên tục (thở dồn)',{s:9.4,b:1});
+n+=mt(163,70,163,84,id);
+n+=so(22,102,2,XD);n+=hop(38,86,250,34,VANG,'Lượng CO2 trong máu giảm',{s:9.4,b:1});
+n+=mt(110,120,90,136,id);n+=mt(216,120,236,136,id);
+n+=hop(10,138,150,62,VANG,'Tín hiệu “phải thở”|đến chậm → nín thở|lâu mà không thấy ngộp',{s:8.6});
+n+=hop(168,138,150,62,VANG,'Mạch máu não co lại|→ não nhận ít máu',{s:8.6});
+n+=mt(85,200,150,222,id,{do:1});n+=mt(243,200,180,222,id,{do:1});
+n+=so(22,240,3,DOD);n+=hop(38,224,250,34,DO,'Ngất, mất ý thức không báo trước',{s:9.4,b:1,v:DOD});
+n+=mt(163,258,163,272,id,{do:1});
+n+=hop(10,274,308,46,DO,'Nếu đang ở trong nước, lái xe, đứng trên cao|hay ở một mình: đuối nước, tai nạn.',{s:9,v:DOD});
+n+=hop(326,36,104,284,XANH,'Ở người|động kinh:|thở nhanh|sâu 3–5 phút|là thủ thuật|khi đo điện|não để làm|lộ bất|thường;|2,2% lên cơn|(BSCN 2013).',{s:8.6});
+n+=hop(10,330,420,40,XAM,'Cơ chế theo lời các chuyên gia trên Live Science (F. Pernett, M. Tipton) và hướng dẫn|BSCN 2013. Hình chỉ để nhận diện nguy cơ, KHÔNG phải hướng dẫn tập.',{s:8.6,a:'start'});
+n+=chuthich(388,'Hình do web vẽ. Nguồn: Live Science (Pester, 2024); ANS/BSCN (2013).');
+return svg(id,400,'Chuỗi cơ chế: thở dồn làm giảm CO2 máu, chậm tín hiệu thở và co mạch não, có thể gây ngất không báo trước',n)}
 
 /* ===== hm4 ===== */
 function hm4hai(){var id='hmd1',n=ch(220,22,'Sigil: điều Spare 1913 viết và cách làm phổ biến về sau',{s:12.5,a:'middle',b:1});
@@ -163,5 +209,16 @@ n+=hop(10,274,420,54,XANH,'Bằng chứng nằm ở cột phải: mục tiêu c�
 n+=chuthich(346,'Ví dụ do web soạn; giờ giấc và 14 ngày là gợi ý, không do nguồn quy định.');
 return svg(id,358,'Phiếu ghép sigil với mục tiêu cụ thể, kế hoạch nếu thì và bảng theo dõi mười bốn ngày',n)}
 
-window.HINH_HM_A={hm1dong:hm1dong(),hm1chu:hm1chu(),hm1khau:hm1khau(),hm2vong:hm2vong(),hm2bang:hm2bang(),hm2nhat:hm2nhat(),hm3hai:hm3hai(),hm3tho:hm3tho(),hm3an:hm3an(),hm4hai:hm4hai(),hm4ve:hm4ve(),hm4kh:hm4kh()};
+function hm4woop(){var id='hmd4',n=ch(220,22,'WOOP bốn bước (ví dụ đã điền: ngủ sớm)',{s:12.5,a:'middle',b:1});
+var r=[['W','Wish|Mong muốn','Tắt đèn trước 22:30, 5 tối mỗi tuần,|trong 4 tuần.',XANH],
+['O','Outcome|Kết quả tốt nhất','Sáng dậy tỉnh táo, làm việc ít mỏi.|(Hình dung chừng một phút.)',XANH],
+['O','Obstacle|Trở ngại bên trong','Tôi muốn xem nốt video trên điện thoại.|(Sigil của Spare không có bước này.)',VANG],
+['P','Plan|Kế hoạch nếu–thì','Nếu tôi muốn xem nốt video, thì tôi|lưu lại để xem vào sáng mai.',LUC]];
+for(var i=0;i<r.length;i++){var y=36+i*58;n+='<rect x="12" y="'+(y+6)+'" width="36" height="36" rx="18" fill="'+XD+'"/>'+ch(30,y+30,r[i][0],{s:16,a:'middle',b:1,c:'#fff'});
+n+=hop(56,y,110,48,r[i][3],r[i][1],{s:9,b:1});n+=hop(172,y,258,48,'#fff',r[i][2],{s:8.8,a:'start'});if(i<3)n+=mt(30,y+42,30,y+56,id)}
+n+=hop(10,272,420,62,XAM,'Phân tích tổng hợp Wang, Wang và Gai (2021): 21 nghiên cứu, 15.907 người,|g = 0,336 (nhỏ–trung bình); sau hiệu chỉnh thiên lệch xuất bản còn 0,242.|Có người hướng dẫn: g = 0,465; chỉ đọc tài liệu: g = 0,277.',{s:8.8,a:'start'});
+n+=chuthich(352,'Tên WOOP do nhóm Oettingen đặt thay tên khoa học MCII (phỏng vấn TK 2019);|công khai muộn nhất 10/2014. Ví dụ do web soạn.');
+return svg(id,376,'Bốn bước WOOP với ví dụ ngủ sớm và số liệu phân tích tổng hợp',n)}
+
+window.HINH_HM_A={hm1dong:hm1dong(),hm1chu:hm1chu(),hm1khau:hm1khau(),hm1nguon:hm1nguon(),hm2vong:hm2vong(),hm2bang:hm2bang(),hm2nhat:hm2nhat(),hm2or:hm2or(),hm3hai:hm3hai(),hm3tho:hm3tho(),hm3an:hm3an(),hm3sinhly:hm3sinhly(),hm4hai:hm4hai(),hm4ve:hm4ve(),hm4kh:hm4kh(),hm4woop:hm4woop()};
 })();
