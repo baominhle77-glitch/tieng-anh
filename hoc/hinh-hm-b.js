@@ -32,7 +32,7 @@ var R=['*Gọi tên nó là nghi thức|“Đây là nghi thức trước khi th
 '*Một câu chốt nói thầm, giống nhau mỗi lần|Ví dụ: “Mình đã chuẩn bị. Bắt đầu.”',
 '*Bắt đầu làm việc ngay sau câu chốt|Nghi thức không thay cho việc luyện tập và chuẩn bị.'];
 for(var i=0;i<4;i++){var y=38+i*64;n+=so(24,y+24,i+1,LD);n+=hop(40,y,390,48,i==3?LUC:XANH,R[i],{s:10,a:'start'});if(i<3)n+=mt(235,y+48,235,y+62,id)}
-n+=hop(10,300,205,86,DO,'*Bằng chứng yếu|Bài chính (Brooks 2016) đã bị|rút năm 2024. Còn lại: một bài|chưa kiểm chứng độc lập và một|bài nhỏ đo tín hiệu não (48 người).',{s:9.5,a:'start'});
+n+=hop(10,300,205,86,DO,'*Bằng chứng yếu|Brooks 2016 đã bị rút (2024).|Còn: một bài chưa thấy lặp lại,|hai bài nhỏ (48 người: tín hiệu|não; 180 người: sinh lý).',{s:9.5,a:'start'});
 n+=hop(225,300,205,86,VANG,'*Do web soạn|Chuỗi động tác và câu chốt ở|trên là ví dụ, chưa được|nghiên cứu nào thử riêng.|Tự chọn động tác của mình.',{s:9.5,a:'start'});
 n+=chuthich(402,'Làm như một thí nghiệm cá nhân: chấm mức lo 0–10 trước và sau,');n+=chuthich(415,'so với những lần không làm (sổ ở phần 3).');
 return svg(id,426,'Bốn bước một nghi thức ngắn trước việc khó',n)}

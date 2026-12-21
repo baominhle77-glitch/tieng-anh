@@ -44,10 +44,10 @@ return svg(id,yy+46,'Dòng thời gian từ chữ Chaos trong Hesiod tới trào
 function hm1chu(){var id='hma2',n=ch(220,22,'Ba nghĩa của chữ “chaos” — đừng trộn với nhau',{s:13,a:'middle',b:1});
 var c=[['Chaos trong Hesiod','Bản dịch Loeb 1914:|«at the first Chaos|came to be»','Nghĩa: cái có trước|tiên, khoảng trống|nguyên sơ.','BC: đọc văn bản gốc',XANH],
 ['Nghĩa thường ngày','Lộn xộn, hỗn độn,|không có trật tự.','Ví dụ: “căn phòng|hỗn loạn”.','Nghĩa phổ thông|trong từ điển',XAM],
-['Lý thuyết hỗn loạn','Toán học, vật lý: hệ|có quy luật xác định|nhưng rất nhạy với|điều kiện ban đầu.','Không liên quan|tới phép thuật.','Định nghĩa phổ thông;|chưa dẫn nguồn ở đây',LUC]];
+['Lý thuyết hỗn loạn','Khoa học: động lực|phi tuyến, “hiệu ứng|cánh bướm” (chữ của|Lorenz, 1972).','Chaos magic mượn|làm ẩn dụ, không|phải bằng chứng.','Nguồn: Otto 2020,|tr. 764–765',LUC]];
 for(var i=0;i<3;i++){var x=10+i*143;n+=hop(x,36,137,30,c[i][4],c[i][0],{s:10,b:1});n+=hop(x,72,137,66,'#fff',c[i][1],{s:9});n+=hop(x,144,137,50,'#fff',c[i][2],{s:9});n+=hop(x,200,137,34,XAM,c[i][3],{s:8.4})}
 n+=mt(220,240,220,256,id);
-n+=hop(10,260,420,64,VANG,'Chữ “chaos” trong “chaos magic” (từ khoảng năm 1978): Carroll định nghĩa thế nào|thì web CHƯA đọc, vì sách của ông còn bản quyền. Học giả Otto mô tả trào lưu|qua cách làm: thử nghiệm, nhìn vào kết quả, “thực dụng nghi lễ”, chứ không qua|một học thuyết về vũ trụ. Spare 1913 chỉ dùng “chaos” 2 lần với nghĩa thường.',{s:9,a:'start'});
+n+=hop(10,260,420,64,VANG,'Chữ “chaos” trong “chaos magic” (từ khoảng năm 1978): theo Otto (tr. 764–765),|các tác giả mượn ý “động lực phi tuyến” của lý thuyết hỗn loạn, còn Carroll nâng|“Chaos” thành sinh lực vũ trụ, mô tả bằng lời lẽ tôn giáo chứ không phải khoa học.|Spare 1913 chỉ dùng “chaos” 2 lần với nghĩa thường.',{s:9,a:'start'});
 n+=chuthich(342,'Hình do web vẽ. Nguồn: Hesiod (1914, dòng 116); Otto (2020), tr. 767;|Spare 1913 (tìm chữ trong bản chép).');
 return svg(id,368,'Bảng ba nghĩa của chữ chaos: trong Hesiod, nghĩa thường ngày và trong lý thuyết hỗn loạn',n)}
 
@@ -66,13 +66,13 @@ return svg(id,36+b.length*62+84,'Chuỗi nguồn gốc của khẩu hiệu Nothi
 
 function hm1nguon(){var id='hma4',n=ch(220,22,'Bản đồ nguồn của chuyên đề: đọc tới đâu?',{s:12.5,a:'middle',b:1});
 var cot=[['Đọc văn bản gốc|(phạm vi công cộng)',XANH,['Hesiod, Theogony|(bản dịch 1914)','Hammer 1818,|bản Anh 1835','Nietzsche 1887,|bản Anh 1899','Crowley 1909 (tr. 13),|1929 (tr. xii)','Spare 1913, 1921,|1927 (bản chép)']],
-['Qua trang chính thức,|phỏng vấn, học giả',VANG,['Carroll: specularium|2014, 2021','Hine: phỏng vấn|2010','Sherwin: trích lại|qua Spiral Nature 2013','Otto 2020,|Woodman 2003','IOT British Isles|(trang của nhóm)']],
-['Đã thử, chưa|đọc được',DO,['Số trang bản in|1913 của Spare','Lời trực tiếp|của Sherwin','Trang chính thức|philhine.org.uk','Sách Carroll, Sherwin,|Hine (bản quyền)','Burroughs 1960,|Bartol 1938 (bản quyền)']]];
+['Qua trang chính thức,|phỏng vấn, học giả',VANG,['Carroll: specularium|2014, 2021','Hine: phỏng vấn 2010;|định nghĩa qua Otto','Sherwin: qua Otto|và Spiral Nature','Otto 2020 (toàn văn),|Woodman 2003','IOT British Isles|(trang của nhóm)']],
+['Không đọc được|bản gốc (ghi lý do)',DO,['Số trang 1913: bản|đọc được không có','Thông báo rút bài|Brooks: không mở được','Trang philhine.org.uk:|không mở được','Sách Carroll, Sherwin,|Hine (bản quyền)','Burroughs 1960,|Bartol 1938 (bản quyền)']]];
 for(var c=0;c<3;c++){var x=10+c*144;n+=hop(x,36,136,40,cot[c][1],cot[c][0],{s:9.4,b:1,v:c===2?DOD:VIEN});
 for(var r=0;r<5;r++){n+=hop(x,84+r*48,136,40,'#fff',cot[c][2][r],{s:8.6,v:c===2?DOD:VIEN,dash:c===2})}}
-n+=hop(10,330,420,52,XAM,'Cột 1: câu trích nguyên văn, có tên sách, năm, trang hoặc mục. Cột 2: trích ngắn,|ghi rõ “đọc qua công cụ đọc web” hay “trích lại”. Cột 3: ghi “đã thử: …”,|không đoán nội dung, không mở bản không rõ được phép.',{s:8.8,a:'start'});
+n+=hop(10,330,420,52,XAM,'Cột 1: câu trích nguyên văn, có tên sách, năm, trang hoặc mục. Cột 2: trích ngắn,|ghi rõ “đọc qua công cụ đọc web” hay “trích lại”. Cột 3: ghi lý do,|tìm đường hợp pháp khác; không đoán nội dung, không mở bản không rõ được phép.',{s:8.8,a:'start'});
 n+=chuthich(400,'Hình do web vẽ theo các ghi chép kiểm nguồn của chuyên đề (đọc 21–22/12/2026).');
-return svg(id,412,'Ba cột xếp nguồn theo mức đọc: đọc gốc, qua trang chính thức hoặc học giả, đã thử mà chưa đọc được',n)}
+return svg(id,412,'Ba cột xếp nguồn theo mức đọc: đọc gốc, qua trang chính thức hoặc học giả, không đọc được bản gốc',n)}
 
 /* ===== hm2 ===== */
 function hm2vong(){var id='hmb1',n=ch(220,22,'Thử một niềm tin như thử một giả thuyết: vòng 5 bước',{s:12.5,a:'middle',b:1});
@@ -181,7 +181,7 @@ n+=hop(10,34,205,30,XANH,'Spare 1913 (đọc nguyên văn)',{s:10,b:1});n+=hop(2
 var a=['Viết câu ý muốn. Mẫu của Spare:|«This my wish to obtain the|strength of a tiger.»','«combining the letters of the|alphabet simplified»: ghép các|chữ cái, nét đơn giản hoá.','Hình gọn, dễ hình dung, «not too|much pictorial relation» với|điều mong muốn.','Lúc “trống rỗng” chỉ giữ hình;|ngoài lúc đó: «a deliberate|striving to forget it».'];
 var b=['Viết câu ý định (thường ở thì|hiện tại, khẳng định).','!Bỏ nguyên âm và chữ trùng|(Vice 2021 mô tả).|Spare 1913 KHÔNG có bước này.','Sắp các chữ còn lại thành|một hình (giống Spare).','“Nạp” (charge) rồi quên|(giống Spare về ý).'];
 for(var i=0;i<4;i++){var y=72+i*66;n+=so(22,y+28,i+1,XD);n+=hop(36,y,179,56,XANH,a[i],{s:8.6,a:'start'});n+=hop(225,y,205,56,i===1?DO:VANG,b[i],{s:8.6,a:'start',v:i===1?DOD:VIEN})}
-n+=hop(10,340,420,40,XAM,'Người đầu tiên đưa bước “bỏ chữ trùng”: chưa xác định (sách của Carroll 1978 còn|bản quyền, web chưa đọc). Otto chỉ viết «re-arranging the letters above one another».',{s:8.8,a:'start'});
+n+=hop(10,340,420,40,XAM,'Người đặt ra bước “bỏ chữ trùng”: không nguồn nào web đọc nêu tên; web không gán|cho Spare hay Carroll. Otto chỉ viết «re-arranging the letters above one another».',{s:8.8,a:'start'});
 n+=chuthich(398,'Nguồn: Spare 1913, mục “Sigils. Belief with Protection” và “Sigils. The Psychology of Believing”;|Vice (22/2/2021); Otto (2020), tr. 766. Hình do web vẽ.');
 return svg(id,422,'So sánh bốn bước làm sigil theo Spare 1913 với cách làm phổ biến về sau',n)}
 
