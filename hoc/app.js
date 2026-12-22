@@ -29,7 +29,7 @@ function perm(key,n){var a=[],i;for(i=0;i<n;i++)a.push(i);var h=hash(key);for(i=
 function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';h+='<a href="#chuyende" class="'+(cur==='cd'?'on':'')+'">Chuyên đề</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#luyen/all" class="'+(cur==='luyen'?'on':'')+'">Luyện tập</a><a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
 function card(b){var r=readSet(),d=diem()[b.id];return '<a class="card" href="#bai/'+b.id+'"><b><span class="tag">'+MANG[b.m]+'</span>'+esc(b.t)+(r[b.id]?'<span class="done"> ✓ đã đọc</span>':'')+(d?'<span class="sc"> · luyện tập '+d+'/'+b.lt.length+'</span>':'')+'</b><span>'+esc(b.tom)+'</span></a>'}
 function home(){navHtml('home');var r=readSet(),dm=diem(),nr=0,nd=0;B.forEach(function(b){if(r[b.id])nr++;if(dm[b.id]!=null)nd++});
-var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1>'+
+var h='<h1>Góc tự học của Nhi Đồng Nát: hệ thống, tâm lý, xã hội, triết học</h1>'+
 '<p class="tom">Có '+B.length+' bài, viết cho người ngoài ngành. Mỗi bài gồm phần diễn giải từng bước, các ý chính cần nhớ, ví dụ, bốn câu luyện tập có giải thích và câu hỏi vận dụng vào đời sống. Mọi ý đều ghi nguồn; ý nào không tìm được nguồn uy tín thì không đưa vào.</p>'+
 '<p class="mut">Bạn đã đọc '+nr+' bài và đã làm luyện tập '+nd+' bài trên máy này.</p>'+
 '<h2>Các mảng</h2>';
