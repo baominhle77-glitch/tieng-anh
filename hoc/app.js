@@ -60,7 +60,7 @@ for(var i=0;i<ng;i++)S.push({k:'giai',a:i*per,z:Math.min(g.length,(i+1)*per),t:'
 (b.th||[]).forEach(function(t,i){S.push({k:'th',i:i,t:'Thực hành: '+t.t})});
 S.push({k:'y',t:'Ý chính cần nhớ'});var v=b.vd||[];for(i=0;i<v.length;i+=2)S.push({k:'vd',a:i,z:Math.min(v.length,i+2),t:'Ví dụ'+(v.length>2?' '+(i/2+1)+'/'+Math.ceil(v.length/2):'')});
 S.push({k:'lt',t:'Luyện tập '+b.lt.length+' câu'});if(b.vdg&&b.vdg.length)S.push({k:'vdg',t:'Câu hỏi vận dụng'});S.push({k:'het',t:'Nguồn và bài tiếp theo'});return S}
-function tach(t){t=String(t);var i=t.indexOf(':');return i>6&&i<90?[t.slice(0,i),t.slice(i+1).trim()]:[t,'']}
+function tach(t){t=String(t);var i=t.indexOf(':');return i>3&&i<90?[t.slice(0,i),t.slice(i+1).trim()]:[t,'']}
 function tieude(t){var x=tach(t);return esc(x[0])+(x[1]?'<span class="phu">'+esc(x[1])+'</span>':'')}
 function ngan(s){s=String(s).replace(/\s+/g,' ');var c=s.search(/[.:;?!]/);if(c>8&&c<70)return s.slice(0,c);return s.length>60?s.slice(0,57).replace(/\s\S*$/,'')+'…':s}
 function bai(id,si){var b=byId[id];if(!b)return home();navHtml(cdOf(b)?'cd':b.m);markRead(id);var srcs=[],num={};
