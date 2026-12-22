@@ -101,7 +101,7 @@ else{var p=dsach[vi-1],nx=dsach[vi+1];body='<h2>Xong bài '+(vi+1)+'/'+dsach.len
 if(b.lq&&b.lq.length){body+='<h2>Bài liên quan</h2>';b.lq.forEach(function(l){if(byId[l])body+=card(byId[l])})}
 body+='<details class="nguon"><summary>Nguồn của bài ('+srcs.length+')</summary><ol class="src">'+srcs.map(function(x,i){return '<li id="n-'+(i+1)+'">'+srcHtml(x)+'</li>'}).join('')+'</ol></details>'}
 h+='<div class="buoc">'+body+'</div>';
-h+='<div class="chan">'+(s>1?'<a class="btn" href="#bai/'+id+'/'+(s-1)+'">← Trước</a>':'<span></span>')+(s<n?'<a class="btn pri" href="#bai/'+id+'/'+(s+1)+'">Tiếp: '+esc(ngan(S[s].t))+' →</a>':'')+'</div>';
+h+='<div class="chan">'+(s>1?'<a class="btn" href="#bai/'+id+'/'+(s-1)+'">← Trước</a>':'<span></span>')+(s<n?'<a class="btn pri" href="#bai/'+id+'/'+(s+1)+'">Tiếp →<small>'+esc(ngan(S[s].t))+'</small></a>':'')+'</div>';
 m.innerHTML=h;m.__src=srcs}
 var quiz=null;
 function luyen(k){navHtml('luyen');var pool=[];B.forEach(function(b){if(k==='all'||b.m===k)b.lt.forEach(function(c,qi){pool.push([b,qi])})});
