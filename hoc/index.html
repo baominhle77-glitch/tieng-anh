@@ -11,7 +11,7 @@ header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:
 .top a{color:#fff;text-decoration:none;font-weight:800;font-size:20px;flex:1}
 .top button{font:inherit;font-size:15px;background:#ffffff22;color:#fff;border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
 #q{display:block;width:100%;max-width:860px;margin:8px auto 0;font:inherit;font-size:17px;padding:9px 12px;border-radius:10px;border:0}
-nav{display:flex;gap:6px;flex-wrap:wrap;max-width:860px;margin:8px auto 0}
+nav{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;max-width:860px;margin:8px auto 0;padding-bottom:2px}nav::-webkit-scrollbar{display:none}nav a{flex:0 0 auto}
 nav a{color:#fff;text-decoration:none;font-size:14px;background:#ffffff1f;padding:4px 10px;border-radius:20px}
 nav a.on{background:#fff;color:var(--ink)}
 main{max-width:860px;margin:0 auto;padding:14px}
@@ -55,6 +55,21 @@ details summary{cursor:pointer;color:var(--acc);font-weight:700;margin-top:6px}
 .btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
 .sc{color:var(--acc);font-weight:700;font-size:14px}.nho{font-size:13px;margin:4px 0}
 [hidden]{display:none}
+.dong{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 10px}
+.btn.ve{font-weight:700;padding:6px 12px}
+.bc{font-size:14px;color:var(--mut)}.bc a{color:var(--acc);text-decoration:none}
+.tien{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:4px 0 6px}.tien div{height:100%;background:var(--acc);border-radius:6px}
+details.mlb{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;margin:0 0 12px}
+details.mlb summary{font-size:15px;color:var(--ink);font-weight:700;margin:0}
+details.mlb ol{margin:6px 0 2px;padding-left:22px;font-size:15px}details.mlb li{margin:5px 0}details.mlb li.on a{font-weight:800;color:var(--ink)}
+ol.ml{padding-left:22px}ol.ml li{margin:8px 0}ol.ml a{text-decoration:none}
+.buoc{min-height:40vh}
+.chan{position:sticky;bottom:0;display:flex;gap:8px;justify-content:space-between;background:var(--bg);padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);margin-top:18px}
+.chan .btn{padding:10px 14px;font-weight:700}.chan .btn.pri{flex:1;text-align:center}
+.ng{margin-top:8px;padding:8px 10px;background:#f4f1ea;border-radius:8px;font-size:14px;line-height:1.45;word-break:break-word}
+.card span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+details.nguon summary{margin:16px 0 6px}
+
 </style></head><body>
 <header><div class="top"><a href="#">📚 Góc tự học</a><button id="bA" aria-label="Chữ nhỏ hơn">A−</button><button id="bB" aria-label="Chữ to hơn">A+</button></div>
 <input id="q" type="search" placeholder="Tìm: phản hồi, thiên kiến, trầm cảm, Kant…" autocomplete="off">

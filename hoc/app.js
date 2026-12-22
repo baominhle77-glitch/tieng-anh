@@ -1,5 +1,6 @@
 (function(){
 var MANG={ht:"Tư duy hệ thống",tl:"Tâm lý học",xh:"Bản chất xã hội",tr:"Triết học"};
+var CD=[{k:"md",t:"Hiệu ứng Mandela",mo:"hiện tượng là gì; tâm lý học trí nhớ và khoa học thần kinh; góc xã hội; cách tự kiểm một ký ức; vật lý nói gì về đa vũ trụ và máy CERN; triết học về trí nhớ và sự thật; các thuyết giả khoa học và vì sao bị bác; tôn giáo và niềm tin “Kinh Thánh bị đổi chữ”; bài tổng kết nối tám góc nhìn."},{k:"ba",t:"Bắt ấn (thủ ấn, mudra)",mo:"nguồn gốc và ý nghĩa trong Phật giáo, Ấn Độ giáo, Mật tông, Đạo giáo; cách bắt từng ấn phổ biến theo từng bước; tác dụng: điều được tin, điều đã kiểm và điều chưa kiểm được."},{k:"at",t:"Ám thị, thôi miên và các hiện tượng tương tự",mo:"ám thị, tự ám thị và tự nói với bản thân; thôi miên: lịch sử, cách đo, các thuyết, não; thôi miên trong chữa bệnh, sân khấu và rủi ro; giả dược và nocebo; hiệu ứng mồi và khủng hoảng tái lập; NLP; hiệu ứng Barnum và đọc nguội; thao túng và tẩy não (nhận diện, tự vệ); lây lan cảm xúc, bệnh tâm lý tập thể và xuất thần; thôi miên và trí nhớ giả; các bước tự thôi miên theo nguồn lâm sàng; bài tổng kết có bảng so sánh và kết luận cuối."},{k:"jg",t:"Tâm lý học Carl Jung",mo:"Jung là ai và cuộc chia tay với Freud; cấu trúc tâm thần, phức cảm và thí nghiệm liên tưởng từ; vô thức tập thể và cổ mẫu; bóng tối, mặt nạ và trào lưu “shadow work”; kiểu tâm lý, MBTI và Big Five; đồng hiện và việc thấy quy luật trong ngẫu nhiên; giấc mơ; cá nhân hoá và liệu pháp phân tích; bài tổng kết phần nào có bằng chứng, phần nào chưa."},{k:"hm",t:"Hỗn mang và chaos magic",mo:"hỗn mang là gì và lịch sử chaos magic; niềm tin như công cụ; gnosis và trạng thái ý thức; sigil theo Spare 1913, làm từng bước có hình; ứng dụng trong đời sống, tâm linh, vật chất và phần nào có bằng chứng; ca WitchTok, sigil, manifest trên mạng xã hội; tổng kết mức bằng chứng; hệ tư tưởng chaos magic; năm loại thao tác của Carroll; servitor, egregore, godform; chương trình tập và nhật ký thực hành; nghi thức mở, đóng và trục xuất."}];
 var NHAN={BC:"BẰNG CHỨNG",GT:"GIẢ THUYẾT",PD:"PHỎNG ĐOÁN"};
 var B=window.BAI,N=window.NGUON,byId={};
 function ord(b){var o={ht:0,tl:1,xh:2,tr:3}[b.m]*1000,mm=b.id.match(/^([a-z]+?)(\d+)$/);var pre=mm[1],n=+mm[2];return o+({tra:100,trb:200,md:50,ba:60,at:70,jg:80,hm:90}[pre]||0)+n}
@@ -21,7 +22,7 @@ document.getElementById('bA').onclick=function(){setFs(fs-1)};document.getElemen
 /* xáo thứ tự phương án cố định theo mã câu, để đáp án đúng không dồn một chỗ */
 function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=(h*16777619)>>>0}return h}
 function perm(key,n){var a=[],i;for(i=0;i<n;i++)a.push(i);var h=hash(key);for(i=n-1;i>0;i--){h=(h*1103515245+12345)>>>0;var j=h%(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
-function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#luyen/all" class="'+(cur==='luyen'?'on':'')+'">Luyện tập</a><a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
+function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';h+='<a href="#chuyende" class="'+(cur==='cd'?'on':'')+'">Chuyên đề</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#luyen/all" class="'+(cur==='luyen'?'on':'')+'">Luyện tập</a><a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
 function card(b){var r=readSet(),d=diem()[b.id];return '<a class="card" href="#bai/'+b.id+'"><b><span class="tag">'+MANG[b.m]+'</span>'+esc(b.t)+(r[b.id]?'<span class="done"> ✓ đã đọc</span>':'')+(d?'<span class="sc"> · luyện tập '+d+'/'+b.lt.length+'</span>':'')+'</b><span>'+esc(b.tom)+'</span></a>'}
 function home(){navHtml('home');var r=readSet(),dm=diem(),nr=0,nd=0;B.forEach(function(b){if(r[b.id])nr++;if(dm[b.id]!=null)nd++});
 var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1>'+
@@ -29,7 +30,7 @@ var h='<h1>Góc tự học: hệ thống, tâm lý, xã hội, triết học</h1
 '<p class="mut">Bạn đã đọc '+nr+' bài và đã làm luyện tập '+nd+' bài trên máy này.</p>'+
 '<h2>Các mảng</h2>';
 for(var k in MANG){var bs=B.filter(function(b){return b.m===k});var c=bs.filter(function(b){return r[b.id]}).length;h+='<a class="card" href="#mang/'+k+'"><b class="big">'+MANG[k]+'</b><span>'+bs.length+' bài, đã đọc '+c+' bài</span></a>'}
-h+='<h2>Chuyên đề</h2><a class="card" href="#bai/md1"><b class="big">Hiệu ứng Mandela</b><span>9 bài: hiện tượng là gì; tâm lý học trí nhớ và khoa học thần kinh; góc xã hội; cách tự kiểm một ký ức; vật lý nói gì về đa vũ trụ và máy CERN; triết học về trí nhớ và sự thật; các thuyết giả khoa học và vì sao bị bác; tôn giáo và niềm tin “Kinh Thánh bị đổi chữ”; bài tổng kết nối tám góc nhìn.</span></a><a class="card" href="#bai/ba1"><b class="big">Bắt ấn (thủ ấn, mudra)</b><span>3 bài: nguồn gốc và ý nghĩa trong Phật giáo, Ấn Độ giáo, Mật tông, Đạo giáo; cách bắt từng ấn phổ biến theo từng bước; tác dụng: điều được tin, điều đã kiểm và điều chưa kiểm được.</span></a><a class="card" href="#bai/at1"><b class="big">Ám thị, thôi miên và các hiện tượng tương tự</b><span>12 bài: ám thị, tự ám thị và tự nói với bản thân; thôi miên: lịch sử, cách đo, các thuyết, não; thôi miên trong chữa bệnh, sân khấu và rủi ro; giả dược và nocebo; hiệu ứng mồi và khủng hoảng tái lập; NLP; hiệu ứng Barnum và đọc nguội; thao túng và tẩy não (nhận diện, tự vệ); lây lan cảm xúc, bệnh tâm lý tập thể và xuất thần; thôi miên và trí nhớ giả; các bước tự thôi miên theo nguồn lâm sàng; bài tổng kết có bảng so sánh và kết luận cuối.</span></a><a class="card" href="#bai/jg1"><b class="big">Tâm lý học Carl Jung</b><span>9 bài: Jung là ai và cuộc chia tay với Freud; cấu trúc tâm thần, phức cảm và thí nghiệm liên tưởng từ; vô thức tập thể và cổ mẫu; bóng tối, mặt nạ và trào lưu “shadow work”; kiểu tâm lý, MBTI và Big Five; đồng hiện và việc thấy quy luật trong ngẫu nhiên; giấc mơ; cá nhân hoá và liệu pháp phân tích; bài tổng kết phần nào có bằng chứng, phần nào chưa.</span></a><a class="card" href="#bai/hm1"><b class="big">Hỗn mang và chaos magic</b><span>12 bài: hỗn mang là gì và lịch sử chaos magic; niềm tin như công cụ; gnosis và trạng thái ý thức; sigil theo Spare 1913, làm từng bước có hình; ứng dụng trong đời sống, tâm linh, vật chất và phần nào có bằng chứng; ca WitchTok, sigil, manifest trên mạng xã hội; tổng kết mức bằng chứng; hệ tư tưởng chaos magic; năm loại thao tác của Carroll; servitor, egregore, godform; chương trình tập và nhật ký thực hành; nghi thức mở, đóng và trục xuất.</span></a>';
+h+='<h2>Chuyên đề</h2><p class="mut">Mỗi chuyên đề là một chuỗi bài đọc theo thứ tự. Bấm vào để xem mục lục.</p>';CD.forEach(function(c){h+=cdCard(c)});
 h+='<h2>Luyện tập tổng hợp</h2><p>Mỗi lượt lấy ngẫu nhiên 10 câu hỏi trắc nghiệm từ các bài, làm xong được chấm điểm và xem giải thích.</p><div class="row"><a class="btn pri" href="#luyen/all">Trộn cả 4 mảng</a>';for(k in MANG)h+='<a class="btn" href="#luyen/'+k+'">'+MANG[k]+'</a>';h+='</div>'+
 '<h2>Cách đọc nhãn</h2>'+
 '<div class="y BC"><span class="lb BC">BẰNG CHỨNG</span>Điều có dữ liệu nghiên cứu ủng hộ vững, hoặc là điều nguồn thật sự viết. Ví dụ, câu “Kant cho rằng…” là sự thật về tác phẩm của Kant, chứ không có nghĩa ý của Kant chắc chắn đúng.</div>'+
@@ -44,30 +45,54 @@ function khoi(y,num){return '<div class="y '+y[0]+'"><span class="lb '+y[0]+'">'
 function cauHtml(id,qi,c,dDone){var p=perm(id+'#'+qi,c.c.length);var h='<div class="cau" data-id="'+id+'" data-qi="'+qi+'"><p class="cq"><b>Câu '+(qi+1)+'.</b> '+esc(c.q)+'</p>';
 p.forEach(function(o,i){h+='<button class="op" data-o="'+o+'">'+String.fromCharCode(65+i)+'. '+esc(c.c[o])+'</button>'});
 return h+'<div class="gi" hidden></div></div>'}
-function bai(id){var b=byId[id];if(!b)return home();navHtml(b.m);markRead(id);var srcs=[],num={};
+function pre(b){var mm=b.id.match(/^([a-z]+?)(\d+)$/);return mm?mm[1]:''}
+function cdOf(b){var p=pre(b);for(var i=0;i<CD.length;i++)if(CD[i].k===p)return CD[i];return null}
+function cdBai(k){return B.filter(function(b){return pre(b)===k}).sort(function(a,c){return +a.id.replace(/\D/g,'')-+c.id.replace(/\D/g,'')})}
+function cdCard(c){var bs=cdBai(c.k),r=readSet(),d=bs.filter(function(b){return r[b.id]}).length;return '<a class="card" href="#cd/'+c.k+'"><b class="big">'+esc(c.t)+'</b><span>'+bs.length+' bài, đã đọc '+d+'. '+esc(c.mo)+'</span></a>'}
+function backBtn(){return '<button class="btn ve" id="ve" type="button">← Quay lại</button>'}
+function chuyende(){navHtml('cd');var h='<div class="dong">'+backBtn()+'<span class="bc"><a href="#">Trang đầu</a> › Chuyên đề</span></div><h1>Chuyên đề</h1><p class="mut">'+CD.length+' chuyên đề. Mỗi chuyên đề là một chuỗi bài nên đọc theo thứ tự.</p>';CD.forEach(function(c){h+=cdCard(c)});m.innerHTML=h}
+function cdTrang(k){var c=null;CD.forEach(function(x){if(x.k===k)c=x});if(!c)return chuyende();navHtml('cd');var bs=cdBai(k),r=readSet(),dm=diem(),vt=lsGet('hoc_vt',{});
+var h='<div class="dong">'+backBtn()+'<span class="bc"><a href="#">Trang đầu</a> › <a href="#chuyende">Chuyên đề</a> › '+esc(c.t)+'</span></div><h1>'+esc(c.t)+'</h1><p class="tom">'+esc(c.mo)+'</p>';
+var dang=null;bs.forEach(function(b){if(!dang&&!r[b.id])dang=b});if(dang)h+='<div class="row"><a class="btn pri" href="#bai/'+dang.id+'">'+(dang===bs[0]?'Bắt đầu từ bài 1':'Đọc tiếp: bài '+(bs.indexOf(dang)+1))+' →</a></div>';
+h+='<h2>Mục lục ('+bs.length+' bài)</h2><ol class="ml">';bs.forEach(function(b,i){h+='<li><a href="#bai/'+b.id+'"><b>Bài '+(i+1)+'.</b> '+esc(b.t)+'</a>'+(r[b.id]?' <span class="done">✓</span>':'')+(dm[b.id]!=null?' <span class="sc">'+dm[b.id]+'/'+b.lt.length+'</span>':'')+'</li>'});h+='</ol>';m.innerHTML=h}
+function buoc(b){var S=[{k:'mo',t:'Tổng quan và mục lục bài'}],g=b.giai||[],per=4,ng=Math.ceil(g.length/per);
+for(var i=0;i<ng;i++)S.push({k:'giai',a:i*per,z:Math.min(g.length,(i+1)*per),t:'Diễn giải '+(i+1)+'/'+ng+': '+ngan(g[i*per][1])});
+(b.th||[]).forEach(function(t,i){S.push({k:'th',i:i,t:'Thực hành: '+t.t})});
+S.push({k:'y',t:'Ý chính cần nhớ'});var v=b.vd||[];for(i=0;i<v.length;i+=2)S.push({k:'vd',a:i,z:Math.min(v.length,i+2),t:'Ví dụ'+(v.length>2?' '+(i/2+1)+'/'+Math.ceil(v.length/2):'')});
+S.push({k:'lt',t:'Luyện tập '+b.lt.length+' câu'});if(b.vdg&&b.vdg.length)S.push({k:'vdg',t:'Câu hỏi vận dụng'});S.push({k:'het',t:'Nguồn và bài tiếp theo'});return S}
+function ngan(s){s=String(s).replace(/\s+/g,' ');var c=s.search(/[.:;?!]/);if(c>8&&c<70)return s.slice(0,c);return s.length>60?s.slice(0,57).replace(/\s\S*$/,'')+'…':s}
+function bai(id,si){var b=byId[id];if(!b)return home();navHtml(b.m);markRead(id);var srcs=[],num={};
 function add(a){(a||[]).forEach(function(s){if(!(s in num)){num[s]=srcs.length+1;srcs.push(s)}})}
 (b.giai||[]).forEach(function(y){add(y[2])});(b.th||[]).forEach(function(t){t.muc.forEach(function(x){add(x[3])})});b.y.forEach(function(y){add(y[2])});(b.vd||[]).forEach(function(v){add(v.n)});
-var h='<p class="mut"><a href="#mang/'+b.m+'">'+MANG[b.m]+'</a></p><h1>'+esc(b.t)+'</h1><p class="tom">'+esc(b.tom)+'</p>'+
-'<div class="muc"><a href="#" data-to="s1">Diễn giải</a>'+(b.th?'<a href="#" data-to="s1b">Thực hành</a>':'')+'<a href="#" data-to="s2">Ý chính</a><a href="#" data-to="s3">Ví dụ</a><a href="#" data-to="s4">Luyện tập</a></div>';
-h+='<h2 id="s1">1. Diễn giải từng bước</h2>';if(b.hc)h+='<div class="hinh">'+b.hc+'</div>';(b.giai||[]).forEach(function(y){h+=khoi(y,num)});if(b.th){h+='<h2 id="s1b">'+(/^ba/.test(b.id)?'Thực hành từng ấn':'Hướng dẫn thực hành có hình')+'</h2>';b.th.forEach(function(t){h+='<h3>'+esc(t.t)+'</h3><div class="hinh">'+t.svg+'</div>';t.muc.forEach(function(x){h+=khoi([x[0],x[1]+': '+x[2],x[3]],num)})})}
-h+='<h2 id="s2">2. Ý chính cần nhớ</h2>';b.y.forEach(function(y){h+=khoi(y,num)});
-h+='<h2 id="s3">3. Ví dụ</h2>';(b.vd||[]).forEach(function(v){var that=v.n&&v.n.length;h+='<div class="vd'+(that?' that':'')+'"><small>'+(that?'VÍ DỤ CÓ THẬT (có nguồn)':'VÍ DỤ MINH HOẠ (do web soạn, không phải dữ kiện có nguồn)')+'</small>'+esc(v.t)+supH(v.n,num)+'</div>'});
-h+='<h2 id="s4">4. Luyện tập</h2><p class="mut">Chọn một đáp án. Web sẽ cho biết đúng hay sai và giải thích vì sao.</p>';
-b.lt.forEach(function(c,qi){h+=cauHtml(b.id,qi,c)});h+='<p id="kq" class="kq"></p>';
-if(b.vdg&&b.vdg.length){h+='<h2>5. Câu hỏi vận dụng</h2><p class="mut">Tự suy nghĩ hoặc viết câu trả lời vào ô bên dưới (chỉ lưu trên máy này), rồi mở gợi ý để so sánh.</p>';var gc=lsGet('hoc_ghi',{});
-b.vdg.forEach(function(v,i){var k=b.id+'_'+i;h+='<div class="vdg"><p><b>'+esc(v.q)+'</b></p><textarea data-k="'+k+'" rows="3" placeholder="Câu trả lời của bạn…">'+esc(gc[k]||'')+'</textarea><details><summary>Xem gợi ý</summary><p>'+esc(v.g)+'</p></details></div>'})}
-if(b.lq&&b.lq.length){h+='<h2>Bài liên quan</h2>';b.lq.forEach(function(l){if(byId[l])h+=card(byId[l])})}
-h+='<h2>Nguồn</h2><ol class="src">'+srcs.map(function(s,i){return '<li id="n-'+(i+1)+'">'+srcHtml(s)+'</li>'}).join('')+'</ol>';
-var bs=B.filter(function(x){return x.m===b.m}),i=bs.indexOf(b),p=bs[i-1],n=bs[i+1];h+='<div class="row">'+(p?'<a class="btn" href="#bai/'+p.id+'">← Bài trước</a>':'')+(n?'<a class="btn" href="#bai/'+n.id+'">Bài sau →</a>':'')+'</div>';
-m.innerHTML=h;window.scrollTo(0,0);quiz={mode:'bai',id:b.id,n:b.lt.length,done:0,ok:0}}
+var S=buoc(b),n=S.length,s=Math.max(1,Math.min(n,+si||1)),st=S[s-1],c=cdOf(b),vt=lsGet('hoc_vt',{});if(s>1){vt[id]=s;lsSet('hoc_vt',vt)}
+var dsach=c?cdBai(c.k):B.filter(function(x){return x.m===b.m}),vi=dsach.indexOf(b);
+var h='<div class="dong">'+backBtn()+'<span class="bc">'+(c?'<a href="#chuyende">Chuyên đề</a> › <a href="#cd/'+c.k+'">'+esc(c.t)+'</a> › Bài '+(vi+1)+'/'+dsach.length:'<a href="#mang/'+b.m+'">'+MANG[b.m]+'</a> › Bài '+(vi+1)+'/'+dsach.length)+'</span></div>';
+h+='<div class="tien" title="Phần '+s+'/'+n+'"><div style="width:'+Math.round(s/n*100)+'%"></div></div><details class="mlb"><summary>Phần '+s+'/'+n+': '+esc(st.t)+' <span class="mut">(mở mục lục)</span></summary><ol>'+S.map(function(x,i){return '<li'+(i+1===s?' class="on"':'')+'><a href="#bai/'+id+'/'+(i+1)+'">'+esc(x.t)+'</a></li>'}).join('')+'</ol></details>';
+var body='';quiz=null;
+if(st.k==='mo'){body='<h1>'+esc(b.t)+'</h1><p class="tom">'+esc(b.tom)+'</p>';if(vt[id]>1&&vt[id]<=n)body+='<div class="row"><a class="btn pri" href="#bai/'+id+'/'+vt[id]+'">Đọc tiếp từ phần '+vt[id]+' →</a></div>';
+body+='<h2>Bài này có '+n+' phần</h2><ol class="ml">'+S.map(function(x,i){return '<li><a href="#bai/'+id+'/'+(i+1)+'">'+esc(x.t)+'</a></li>'}).join('')+'</ol><p class="mut">Mỗi lần đọc một phần. Bấm “Tiếp” ở cuối trang để sang phần sau, hoặc mở mục lục ở đầu trang để nhảy tới phần cần đọc. Số nhỏ trong ngoặc vuông là nguồn: bấm vào để xem nguồn ngay tại chỗ.</p>'}
+else if(st.k==='giai'){body='<h2>'+esc(st.t)+'</h2>';if(st.a===0&&b.hc)body+='<div class="hinh">'+b.hc+'</div>';b.giai.slice(st.a,st.z).forEach(function(y){body+=khoi(y,num)})}
+else if(st.k==='th'){var t=b.th[st.i];body='<h2>'+esc(st.t)+'</h2><div class="hinh">'+t.svg+'</div>';t.muc.forEach(function(x){body+=khoi([x[0],x[1]+': '+x[2],x[3]],num)})}
+else if(st.k==='y'){body='<h2>Ý chính cần nhớ</h2>';b.y.forEach(function(y){body+=khoi(y,num)})}
+else if(st.k==='vd'){body='<h2>'+esc(st.t)+'</h2>';b.vd.slice(st.a,st.z).forEach(function(v){var that=v.n&&v.n.length;body+='<div class="vd'+(that?' that':'')+'"><small>'+(that?'VÍ DỤ CÓ THẬT (có nguồn)':'VÍ DỤ MINH HOẠ (do web soạn, không phải dữ kiện có nguồn)')+'</small>'+esc(v.t)+supH(v.n,num)+'</div>'})}
+else if(st.k==='lt'){body='<h2>Luyện tập</h2><p class="mut">Chọn một đáp án. Web sẽ cho biết đúng hay sai và giải thích vì sao.</p>';b.lt.forEach(function(q,qi){body+=cauHtml(b.id,qi,q)});body+='<p id="kq" class="kq"></p>';quiz={mode:'bai',id:b.id,n:b.lt.length,done:0,ok:0}}
+else if(st.k==='vdg'){body='<h2>Câu hỏi vận dụng</h2><p class="mut">Tự suy nghĩ hoặc viết câu trả lời vào ô bên dưới (chỉ lưu trên máy này), rồi mở gợi ý để so sánh.</p>';var gc=lsGet('hoc_ghi',{});
+b.vdg.forEach(function(v,i){var k=b.id+'_'+i;body+='<div class="vdg"><p><b>'+esc(v.q)+'</b></p><textarea data-k="'+k+'" rows="3" placeholder="Câu trả lời của bạn…">'+esc(gc[k]||'')+'</textarea><details><summary>Xem gợi ý</summary><p>'+esc(v.g)+'</p></details></div>'})}
+else{var p=dsach[vi-1],nx=dsach[vi+1];body='<h2>Xong bài '+(vi+1)+'/'+dsach.length+'</h2><div class="row">'+(nx?'<a class="btn pri" href="#bai/'+nx.id+'">Bài sau: '+esc(ngan(nx.t))+' →</a>':'')+(p?'<a class="btn" href="#bai/'+p.id+'">← Bài trước</a>':'')+'<a class="btn" href="'+(c?'#cd/'+c.k:'#mang/'+b.m)+'">'+(c?'Mục lục chuyên đề':'Danh sách bài của mảng')+'</a></div>';
+if(b.lq&&b.lq.length){body+='<h2>Bài liên quan</h2>';b.lq.forEach(function(l){if(byId[l])body+=card(byId[l])})}
+body+='<details class="nguon"><summary>Nguồn của bài ('+srcs.length+')</summary><ol class="src">'+srcs.map(function(x,i){return '<li id="n-'+(i+1)+'">'+srcHtml(x)+'</li>'}).join('')+'</ol></details>'}
+h+='<div class="buoc">'+body+'</div>';
+h+='<div class="chan">'+(s>1?'<a class="btn" href="#bai/'+id+'/'+(s-1)+'">← Trước</a>':'<span></span>')+(s<n?'<a class="btn pri" href="#bai/'+id+'/'+(s+1)+'">Tiếp: '+esc(ngan(S[s].t))+' →</a>':'')+'</div>';
+m.innerHTML=h;m.__src=srcs}
 var quiz=null;
 function luyen(k){navHtml('luyen');var pool=[];B.forEach(function(b){if(k==='all'||b.m===k)b.lt.forEach(function(c,qi){pool.push([b,qi])})});
 for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=pool[i];pool[i]=pool[j];pool[j]=t}pool=pool.slice(0,10);
 var h='<h1>Luyện tập: '+(k==='all'?'trộn cả 4 mảng':MANG[k])+'</h1><p class="mut">10 câu lấy ngẫu nhiên. Mỗi câu ghi tên bài gốc để bạn mở lại đọc khi trả lời sai.</p>';
 pool.forEach(function(x,n){var c=x[0].lt[x[1]];var s=cauHtml(x[0].id,x[1],c);s=s.replace('<b>Câu '+(x[1]+1)+'.</b>','<b>Câu '+(n+1)+'.</b>');h+=s.replace('<div class="gi"','<p class="mut nho">Từ bài: <a href="#bai/'+x[0].id+'">'+esc(x[0].t)+'</a></p><div class="gi"')});
-h+='<p id="kq" class="kq"></p><div class="row"><a class="btn pri" href="#luyen/'+k+'" id="lai">Làm lượt mới</a></div>';m.innerHTML=h;window.scrollTo(0,0);quiz={mode:'mix',n:pool.length,done:0,ok:0}}
+h+='<p id="kq" class="kq"></p><div class="row"><a class="btn pri" href="#luyen/'+k+'" id="lai">Làm lượt mới</a></div>';m.innerHTML=h;quiz={mode:'mix',n:pool.length,done:0,ok:0}}
 m.addEventListener('click',function(e){var t=e.target;
-if(t.getAttribute&&t.getAttribute('data-n')){e.preventDefault();var el=document.getElementById('n-'+t.getAttribute('data-n'));if(el)el.scrollIntoView();return}
+if(t.getAttribute&&t.getAttribute('data-n')){e.preventDefault();var k=+t.getAttribute('data-n'),blk=t.closest('.y,.vd'),src=(m.__src||[])[k-1];if(!blk||!src)return;var ex=blk.querySelector('.ng[data-k="'+k+'"]');if(ex){ex.parentNode.removeChild(ex);return}var d=document.createElement('div');d.className='ng';d.setAttribute('data-k',k);d.innerHTML='<b>['+k+']</b> '+srcHtml(src);blk.appendChild(d);return}
+if(t.id==='ve'){e.preventDefault();quayLai();return}
 if(t.getAttribute&&t.getAttribute('data-to')){e.preventDefault();var s=document.getElementById(t.getAttribute('data-to'));if(s)s.scrollIntoView();return}
 if(t.id==='lai'&&location.hash==t.getAttribute('href')){e.preventDefault();route();return}
 var op=t.closest?t.closest('.op'):null;if(!op)return;var cau=op.parentNode;if(cau.getAttribute('data-xong'))return;
@@ -86,7 +111,20 @@ var res=B.map(function(b){var key=(acc?'a':'b')+b.id;var all=cache[key]||(cache[
 var ph=ws.join(' ');if(ws.length>1){var r2=res.filter(function(r){return cache[(acc?'a':'b')+r.b.id].indexOf(ph)>=0});if(r2.length)res=r2}
 var h='<h1>Tìm “'+esc(s)+'”: '+res.length+' bài</h1>';res.forEach(function(r){h+=card(r.b)});if(!res.length)h+='<p class="mut">Không thấy bài nào. Thử từ khác, hoặc bỏ bớt từ.</p>';m.innerHTML=h}
 var tmr;q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){tim(q.value)},250)});
-function route(){var h=decodeURIComponent(location.hash.slice(1));if(q.value&&h)q.value='';var p=h.split('/');
-if(p[0]==='bai')bai(p[1]);else if(p[0]==='mang'&&MANG[p[1]])mang(p[1]);else if(p[0]==='luyen'&&(MANG[p[1]]||p[1]==='all'))luyen(p[1]);else if(p[0]==='nguon')nguon();else home()}
-window.addEventListener('hashchange',route);route();
+function hkey(h){return decodeURIComponent((h||'').replace(/^#/,''))}
+function chaVe(h){var p=hkey(h).split('/');if(p[0]==='bai'&&byId[p[1]]){var c=cdOf(byId[p[1]]);return c?'#cd/'+c.k:'#mang/'+byId[p[1]].m}if(p[0]==='cd')return '#chuyende';return '#'}
+function ssGet(k,d){try{var v=sessionStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function ssSet(k,v){try{sessionStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var ST=ssGet('hoc_st',[]),POS=ssGet('hoc_pos',{}),bam=false,bamT;
+function baiCua(h){var p=hkey(h).split('/');return p[0]==='bai'?p[1]:null}
+function quayLai(){var cur=hkey(location.hash),L=baiCua(cur),k=0;for(var i=ST.length-1;i>=0;i--){k++;var x=ST[i];if(L?baiCua(x)!==L:x!==cur){history.go(-k);return}}
+bam=true;location.hash=chaVe(location.hash)}
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href^="#"]'):null;if(!a||a.getAttribute('data-n')||a.getAttribute('data-to'))return;if(a.getAttribute('href')===(location.hash||'#'))return;bam=true;clearTimeout(bamT);bamT=setTimeout(function(){bam=false},1500)},true);
+try{history.scrollRestoration='manual'}catch(e){}
+function route(){var h=hkey(location.hash);if(q.value&&h)q.value='';var p=h.split('/');
+if(p[0]==='bai')bai(p[1],p[2]);else if(p[0]==='chuyende')chuyende();else if(p[0]==='cd')cdTrang(p[1]);else if(p[0]==='mang'&&MANG[p[1]])mang(p[1]);else if(p[0]==='luyen'&&(MANG[p[1]]||p[1]==='all'))luyen(p[1]);else if(p[0]==='nguon')nguon();else home()}
+window.addEventListener('hashchange',function(e){var old=hkey((e.oldURL||'').split('#')[1]||''),cur=hkey(location.hash);POS[old]=window.scrollY||0;
+if(bam){ST.push(old);if(ST.length>200)ST=ST.slice(-200)}else{var i=ST.lastIndexOf(cur);if(i>=0)ST=ST.slice(0,i)}
+ssSet('hoc_st',ST);ssSet('hoc_pos',POS);var dung=bam;bam=false;route();window.scrollTo(0,dung?0:(POS[cur]||0))});
+route();
 })();
