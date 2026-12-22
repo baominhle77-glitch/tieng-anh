@@ -52,16 +52,18 @@ function cdCard(c){var bs=cdBai(c.k),r=readSet(),d=bs.filter(function(b){return 
 function backBtn(){return '<button class="btn ve" id="ve" type="button">← Quay lại</button>'}
 function chuyende(){navHtml('cd');var h='<div class="dong">'+backBtn()+'<span class="bc"><a href="#">Trang đầu</a> › Chuyên đề</span></div><h1>Chuyên đề</h1><p class="mut">'+CD.length+' chuyên đề. Mỗi chuyên đề là một chuỗi bài nên đọc theo thứ tự.</p>';CD.forEach(function(c){h+=cdCard(c)});m.innerHTML=h}
 function cdTrang(k){var c=null;CD.forEach(function(x){if(x.k===k)c=x});if(!c)return chuyende();navHtml('cd');var bs=cdBai(k),r=readSet(),dm=diem(),vt=lsGet('hoc_vt',{});
-var h='<div class="dong">'+backBtn()+'<span class="bc"><a href="#">Trang đầu</a> › <a href="#chuyende">Chuyên đề</a> › '+esc(c.t)+'</span></div><h1>'+esc(c.t)+'</h1><p class="tom">'+esc(c.mo)+'</p>';
+var h='<div class="dong">'+backBtn()+'<span class="bc"><a href="#">Trang đầu</a> › <a href="#chuyende">Chuyên đề</a> › '+esc(c.t)+'</span></div><h1>'+esc(c.t)+'</h1><p class="mut">Nội dung: '+esc(c.mo)+'</p>';
 var dang=null;bs.forEach(function(b){if(!dang&&!r[b.id])dang=b});if(dang)h+='<div class="row"><a class="btn pri" href="#bai/'+dang.id+'">'+(dang===bs[0]?'Bắt đầu từ bài 1':'Đọc tiếp: bài '+(bs.indexOf(dang)+1))+' →</a></div>';
-h+='<h2>Mục lục ('+bs.length+' bài)</h2><ol class="ml">';bs.forEach(function(b,i){h+='<li><a href="#bai/'+b.id+'"><b>Bài '+(i+1)+'.</b> '+esc(b.t)+'</a>'+(r[b.id]?' <span class="done">✓</span>':'')+(dm[b.id]!=null?' <span class="sc">'+dm[b.id]+'/'+b.lt.length+'</span>':'')+'</li>'});h+='</ol>';m.innerHTML=h}
+h+='<h2>Mục lục ('+bs.length+' bài)</h2><ol class="ml">';bs.forEach(function(b,i){h+='<li><a href="#bai/'+b.id+'"><b>Bài '+(i+1)+'. '+tieude(b.t)+'</b></a>'+(r[b.id]?' <span class="done">✓</span>':'')+(dm[b.id]!=null?' <span class="sc">'+dm[b.id]+'/'+b.lt.length+'</span>':'')+'</li>'});h+='</ol>';m.innerHTML=h}
 function buoc(b){var S=[{k:'mo',t:'Tổng quan và mục lục bài'}],g=b.giai||[],per=4,ng=Math.ceil(g.length/per);
 for(var i=0;i<ng;i++)S.push({k:'giai',a:i*per,z:Math.min(g.length,(i+1)*per),t:'Diễn giải '+(i+1)+'/'+ng+': '+ngan(g[i*per][1])});
 (b.th||[]).forEach(function(t,i){S.push({k:'th',i:i,t:'Thực hành: '+t.t})});
 S.push({k:'y',t:'Ý chính cần nhớ'});var v=b.vd||[];for(i=0;i<v.length;i+=2)S.push({k:'vd',a:i,z:Math.min(v.length,i+2),t:'Ví dụ'+(v.length>2?' '+(i/2+1)+'/'+Math.ceil(v.length/2):'')});
 S.push({k:'lt',t:'Luyện tập '+b.lt.length+' câu'});if(b.vdg&&b.vdg.length)S.push({k:'vdg',t:'Câu hỏi vận dụng'});S.push({k:'het',t:'Nguồn và bài tiếp theo'});return S}
+function tach(t){t=String(t);var i=t.indexOf(':');return i>6&&i<90?[t.slice(0,i),t.slice(i+1).trim()]:[t,'']}
+function tieude(t){var x=tach(t);return esc(x[0])+(x[1]?'<span class="phu">'+esc(x[1])+'</span>':'')}
 function ngan(s){s=String(s).replace(/\s+/g,' ');var c=s.search(/[.:;?!]/);if(c>8&&c<70)return s.slice(0,c);return s.length>60?s.slice(0,57).replace(/\s\S*$/,'')+'…':s}
-function bai(id,si){var b=byId[id];if(!b)return home();navHtml(b.m);markRead(id);var srcs=[],num={};
+function bai(id,si){var b=byId[id];if(!b)return home();navHtml(cdOf(b)?'cd':b.m);markRead(id);var srcs=[],num={};
 function add(a){(a||[]).forEach(function(s){if(!(s in num)){num[s]=srcs.length+1;srcs.push(s)}})}
 (b.giai||[]).forEach(function(y){add(y[2])});(b.th||[]).forEach(function(t){t.muc.forEach(function(x){add(x[3])})});b.y.forEach(function(y){add(y[2])});(b.vd||[]).forEach(function(v){add(v.n)});
 var S=buoc(b),n=S.length,s=Math.max(1,Math.min(n,+si||1)),st=S[s-1],c=cdOf(b),vt=lsGet('hoc_vt',{});if(s>1){vt[id]=s;lsSet('hoc_vt',vt)}
@@ -69,7 +71,7 @@ var dsach=c?cdBai(c.k):B.filter(function(x){return x.m===b.m}),vi=dsach.indexOf(
 var h='<div class="dong">'+backBtn()+'<span class="bc">'+(c?'<a href="#chuyende">Chuyên đề</a> › <a href="#cd/'+c.k+'">'+esc(c.t)+'</a> › Bài '+(vi+1)+'/'+dsach.length:'<a href="#mang/'+b.m+'">'+MANG[b.m]+'</a> › Bài '+(vi+1)+'/'+dsach.length)+'</span></div>';
 h+='<div class="tien" title="Phần '+s+'/'+n+'"><div style="width:'+Math.round(s/n*100)+'%"></div></div><details class="mlb"><summary>Phần '+s+'/'+n+': '+esc(st.t)+' <span class="mut">(mở mục lục)</span></summary><ol>'+S.map(function(x,i){return '<li'+(i+1===s?' class="on"':'')+'><a href="#bai/'+id+'/'+(i+1)+'">'+esc(x.t)+'</a></li>'}).join('')+'</ol></details>';
 var body='';quiz=null;
-if(st.k==='mo'){body='<h1>'+esc(b.t)+'</h1><p class="tom">'+esc(b.tom)+'</p>';if(vt[id]>1&&vt[id]<=n)body+='<div class="row"><a class="btn pri" href="#bai/'+id+'/'+vt[id]+'">Đọc tiếp từ phần '+vt[id]+' →</a></div>';
+if(st.k==='mo'){body='<h1>'+esc(tach(b.t)[0])+'</h1>'+(tach(b.t)[1]?'<p class="phu1">'+esc(tach(b.t)[1])+'</p>':'')+'<p class="tom">'+esc(b.tom)+'</p>';if(vt[id]>1&&vt[id]<=n)body+='<div class="row"><a class="btn pri" href="#bai/'+id+'/'+vt[id]+'">Đọc tiếp từ phần '+vt[id]+' →</a></div>';
 body+='<h2>Bài này có '+n+' phần</h2><ol class="ml">'+S.map(function(x,i){return '<li><a href="#bai/'+id+'/'+(i+1)+'">'+esc(x.t)+'</a></li>'}).join('')+'</ol><p class="mut">Mỗi lần đọc một phần. Bấm “Tiếp” ở cuối trang để sang phần sau, hoặc mở mục lục ở đầu trang để nhảy tới phần cần đọc. Số nhỏ trong ngoặc vuông là nguồn: bấm vào để xem nguồn ngay tại chỗ.</p>'}
 else if(st.k==='giai'){body='<h2>'+esc(st.t)+'</h2>';if(st.a===0&&b.hc)body+='<div class="hinh">'+b.hc+'</div>';b.giai.slice(st.a,st.z).forEach(function(y){body+=khoi(y,num)})}
 else if(st.k==='th'){var t=b.th[st.i];body='<h2>'+esc(st.t)+'</h2><div class="hinh">'+t.svg+'</div>';t.muc.forEach(function(x){body+=khoi([x[0],x[1]+': '+x[2],x[3]],num)})}
