@@ -1,0 +1,26 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+utdieutri_cgpdq:{"t":"Viện Ung thư Quốc gia Mỹ. Gastric Cancer Treatment (PDQ), bản cho nhân viên y tế. Đã đọc phần giai đoạn TNM và điều trị theo giai đoạn.","u":"https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq"},
+utdieutri_cgstage:{"t":"Viện Ung thư Quốc gia Mỹ. Stomach Cancer Survival Rates. Đã đọc tỉ lệ sống 5 năm theo mức lan.","u":"https://www.cancer.gov/types/stomach/survival"},
+utdieutri_lnm:{"t":"Incidence and pathology-based predictive modeling of lymph node metastasis in early gastric cancer. Journal of Gastrointestinal Oncology, 2026. 918 người. Đã đọc tóm tắt.","d":"10.21037/jgo-2026-0729"},
+utdieutri_eszd:{"t":"Undifferentiated-type early gastric cancer: from margin demarcation to complete resection. Clinical Endoscopy, 2026. Đã đọc tóm tắt.","d":"10.5946/ce.2026.062"},
+utdieutri_esd75:{"t":"Long-term outcomes of ESD versus surgery in patients aged 75 years or older with early gastric cancer. Journal of Gastric Cancer, 2026. 4.241 người. Đã đọc tóm tắt.","d":"10.5230/jgc.2026.26.e32"},
+utdieutri_lnd:{"t":"Optimal lymph node dissection for gastric cancer: a narrative review. 2024. Đã đọc tóm tắt.","d":"10.1186/s12957-024-03388-4"},
+utdieutri_d1d2:{"t":"Surgical treatment of gastric cancer: 15-year follow-up results of the randomised nationwide Dutch D1D2 trial. The Lancet Oncology, 2010. Đã đọc tóm tắt.","d":"10.1016/s1470-2045(10)70070-x"},
+utdieutri_magic:{"t":"Cunningham D. và cộng sự. Perioperative chemotherapy versus surgery alone for resectable gastroesophageal cancer (MAGIC). New England Journal of Medicine, 2006. 503 người. Đã đọc tóm tắt.","d":"10.1056/nejmoa055531"},
+utdieutri_classic:{"t":"Bang Y.J. và cộng sự. Adjuvant capecitabine and oxaliplatin for gastric cancer after D2 gastrectomy (CLASSIC). The Lancet, 2012. 1.035 người. Đã đọc tóm tắt.","d":"10.1016/s0140-6736(11)61873-4"},
+utdieutri_flot4:{"t":"Perioperative chemotherapy with FLOT versus ECF/ECX (FLOT4). The Lancet, 2019. 716 người. Đã đọc tóm tắt.","d":"10.1016/s0140-6736(18)32557-1"},
+utdieutri_matter:{"t":"Perioperative durvalumab in gastric and gastroesophageal junction cancer (MATTERHORN). New England Journal of Medicine, 2025. 948 người. Đã đọc tóm tắt, kèm tóm tắt kết quả sống còn cuối cùng trên The Lancet 2026 (10.1016/s0140-6736(26)01254-7).","d":"10.1056/nejmoa2503701"},
+utdieutri_durv:{"t":"Perioperative immunotherapy in resectable gastric adenocarcinoma: a critical review of current evidence. 2026. Đã đọc tóm tắt, gồm kết quả KEYNOTE-585.","d":"10.1590/0102-672020260000053e1982"},
+utdieutri_toga:{"t":"Bang Y.J. và cộng sự. Trastuzumab in combination with chemotherapy for HER2-positive advanced gastric cancer (ToGA). The Lancet, 2010. 594 người. Đã đọc tóm tắt.","d":"10.1016/s0140-6736(10)61121-x"},
+utdieutri_kn811:{"t":"FDA Approval Summary: Pembrolizumab for the treatment of HER2-positive gastric cancer. Clinical Cancer Research, 2026. Kết quả sống còn cuối cùng của KEYNOTE-811. Đã đọc tóm tắt.","d":"10.1158/1078-0432.ccr-25-3726"},
+utdieutri_cm649:{"t":"Nivolumab plus chemotherapy as first-line treatment: 5-year follow-up results from CheckMate 649. Annals of Oncology, 2026. Đã đọc tóm tắt.","d":"10.1016/j.annonc.2026.02.003"},
+utdieutri_spot:{"t":"Shitara K. và cộng sự. Zolbetuximab plus mFOLFOX6 in CLDN18.2-positive gastric cancer (SPOTLIGHT). The Lancet, 2023. 565 người. Đã đọc tóm tắt.","d":"10.1016/s0140-6736(23)00620-7"},
+utdieutri_spotrev:{"t":"CLDN18.2-targeted therapy in gastric and gastroesophageal junction adenocarcinoma: a narrative review. 2026. Đã đọc tóm tắt.","d":"10.1177/03008916261501040"},
+utdieutri_dg04:{"t":"Trastuzumab deruxtecan or ramucirumab plus paclitaxel in gastric cancer. New England Journal of Medicine, 2025. 494 người. Đã đọc tóm tắt.","d":"10.1056/nejmoa2503119"},
+utdieutri_dmmr:{"t":"Neoadjuvant dual immunotherapy in T4 locally advanced deficient mismatch repair gastric or esophagogastric junction adenocarcinoma. International Journal of Cancer, 2026. 23 người. Đã đọc tóm tắt.","d":"10.1002/ijc.70763"},
+utdieutri_dump:{"t":"Pylorus-preserving laparoscopic gastrectomy versus distal gastrectomy: systematic review of dumping syndrome. Cureus, 2026. Đã đọc tóm tắt.","d":"10.7759/cureus.119598"},
+utdieutri_b12:{"t":"Vitamin B12 deficiency after total gastrectomy for gastric cancer: systematic review and meta-analysis. European Journal of Cancer Prevention, 2024. 2.627 người. Đã đọc tóm tắt.","d":"10.1097/cej.0000000000000838"},
+utdieutri_b12ca:{"t":"Acute mental disorder caused by vitamin B12 deficiency eight years after total gastrectomy. Cureus, 2024. Đã đọc tóm tắt.","d":"10.7759/cureus.68507"},
+utdieutri_bgastro:{"t":"Proximal gastrectomy with double-tract reconstruction versus total gastrectomy for stage II-III upper gastric cancer. Journal of Gastric Cancer, 2026. 62 cặp. Đã đọc tóm tắt.","d":"10.5230/jgc.2026.26.e44"}
+});
