@@ -10,6 +10,7 @@ const ANH=[
 ['h',/^(Tarot|Chữ rune)/,'04'],['h',/^(Chiêm tinh|Human Design)/,'02'],['h',/^Bói ngày sinh/,'03'],['h',/^Bói bệnh/,'09'],
 ['i',/^Then/,'09'],['i',/^(Phương thuật|Bùa|Vật hộ mệnh)/,'08'],['i',/chữa/i,'12'],['i',/^(Điều tức|Tư thế|Kinh mạch)/,'11'],
 ['j',/./,'13'],['k',/./,'14'],['l',/./,'13'],
+['m',/^Dòng tu Sufi/,'19'],['m',/^Đạo mới/,'17'],['m',/./,'15'],
 ['n',/./,'24'],['q',/^(Mê tín|Vật và con số|Mắt quỷ)/,'07'],['q',/./,'25'],['p',/./,'26'],
 ['o',/^Quỷ học/,'08'],['o',/^(Kabbalah|Các trạm)/,'19'],['o',/^(Tam Điểm|Hội ma)/,'10'],['o',/./,'18'],
 ['r',/^Thực hành tâm linh/,'17'],['r',/^Ma thuật/,'10'],['r',/^(Khái niệm tâm linh|Đề tài)/,'21'],['r',/^(Kinh Thánh học|Thần học)/,'18'],['r',/^Tôn giáo cổ/,'16'],['r',/^(Hệ phái|Do Thái|Hồi giáo|Phật giáo|Ấn Độ giáo)/,'15'],

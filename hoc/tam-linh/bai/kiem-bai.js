@@ -5,7 +5,7 @@ function kiem(d,k){const L=[];let r;try{r=nap(d,k)}catch(e){return{L:['cú pháp
  if(!B.length)L.push('không có bài');
  for(const s in N){if(!s.startsWith(k+'_'))L.push('mã nguồn phải bắt đầu bằng '+k+'_: '+s);if(!N[s].t)L.push('nguồn thiếu t: '+s);if(!N[s].d&&!N[s].u)L.push('nguồn thiếu d hoặc u: '+s);if(N[s].u&&!/^https?:\/\//.test(N[s].u))L.push('link sai: '+s)}
  for(const b of B){const e=x=>L.push((b.id||'?')+': '+x);let svg=0,anh=0;
-  if(!/^tl[a-z]\d{1,2}$/.test(b.id||''))e('id phải dạng tla1');if(!/^\d\d$/.test(b.mon||''))e('thiếu mon NN');['t','tom','hoi'].forEach(x=>b[x]||e('thiếu '+x));
+  if(!/^tl[a-z]\d{1,4}$/.test(b.id||''))e('id phải dạng tla1');if(!/^\d\d$/.test(b.mon||''))e('thiếu mon NN');['t','tom','hoi'].forEach(x=>b[x]||e('thiếu '+x));
   const ng=(a,w)=>(a||[]).forEach(s=>N[s]||e(w+': nguồn chưa khai '+s)),ar=x=>x?[].concat(x):[];
   const A=(a,w)=>ar(a).forEach(x=>{anh++;if(!/^https:\/\//.test(x.u||''))e(w+' ảnh thiếu u');if(!/^https:\/\//.test(x.trang||''))e(w+' ảnh thiếu trang');['t','tg','gp'].forEach(q=>x[q]||e(w+' ảnh thiếu '+q));if(x.gp&&/NC|ND|fair|bản quyền/i.test(x.gp))e(w+' giấy phép cần xem lại: '+x.gp)});
   const X=(o,w)=>{if(!o)return;ar(o.svg).forEach(s=>{svg++;if(!/^\s*<svg[^>]*viewBox/.test(s)||/<script|onload=|javascript:/i.test(s))e(w+' svg sai')});ar(o.bang).forEach(t=>{if(!t.dau||!t.hang)return e(w+' bảng thiếu dau/hang');t.hang.forEach(h=>h.length===t.dau.length||e(w+' bảng lệch cột: '+h[0]))});A(o.anh,w)};
