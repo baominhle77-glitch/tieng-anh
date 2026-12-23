@@ -1,0 +1,21 @@
+/* Hình tự vẽ cho tlc2202 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,cotSo,x,y,w,mau){var r='';for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%cotSo)*w)+"' y='"+(y+Math.floor(i/cotSo)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+mau(i)+"'/>";}return r;}
+window.HINH_CHAMKATE={
+lop:svg(214,c(170,20,'Một ngôi tháp, ba lớp',{a:'middle',b:1,s:14})
+ +"<path d='M40 196 V110 L56 84 V66 L72 46 L88 66 V84 L104 110 V196 Z' fill='#d7a27a' stroke='#8d4f2a' stroke-width='2'/><rect x='60' y='140' width='24' height='56' fill='#4e342e'/><circle cx='72' cy='122' r='11' fill='#ffe0b2' stroke='#8d4f2a'/>"
+ +c(126,70,'Dáng tháp, hình Shiva trên cửa',{b:1,s:12})+c(126,86,'lớp Ấn Độ',{s:12,f:'#8d4f2a'})+c(126,118,'Vị vua bên trong',{b:1,s:12})+c(126,134,'người Chăm có công với đất',{s:12,f:'#8d4f2a'})+c(126,166,'Rước áo, tắm, hát, dâng cơm',{b:1,s:12})+c(126,182,'cách chăm người trong nhà',{s:12,f:'#8d4f2a'})),
+ba:svg(220,cot(10,'#e8f5e9','#2e7d32','Trời đất: núi, sông, lúa',['không nhà, không tượng','cúng ngoài đồng'])+cot(80,'#fff3e0','#ef6c00','Người có công: các vua, Mẹ xứ sở',['có tháp, có đền, có áo','chức sắc hát và dâng lễ'])+cot(150,'#e3f2fd','#1565c0','Vị gốc Hồi giáo: Po Awloah',['không tượng, không rượu','thầy Awal đọc kinh'])),
+doi:svg(176,c(170,20,'Hai nửa một nhà',{a:'middle',b:1,s:14})
+ +[['Ahiér','tháp, tượng, vua','lễ Katê','#fff3e0','#ef6c00'],['Awal (Bàni)','thánh đường, kinh','tháng Ramưwan','#e3f2fd','#1565c0']].map(function(d,i){var x=8+i*174;return "<rect x='"+x+"' y='34' width='150' height='84' rx='12' fill='"+d[3]+"' stroke='"+d[4]+"'/>"+c(x+75,58,d[0],{a:'middle',b:1})+c(x+75,80,d[1],{a:'middle',s:12})+c(x+75,102,d[2],{a:'middle',s:12})}).join('')+"<path d='M158 76 H182 M176 70 L182 76 L176 82 M164 70 L158 76 L164 82' stroke='#555' fill='none' stroke-width='2'/>"+c(170,142,'mời nhau làm lễ, cùng làm lễ đầu năm',{a:'middle',s:12})+c(170,162,'mỗi bên giữ một chìa khoá',{a:'middle',b:1,s:12})),
+buoc:svg(226,c(170,20,'Một buổi sáng Katê',{a:'middle',b:1,s:14})
+ +[['Rước áo','người Raglai trao cho người Chăm'],['Té nước, xin mở cửa','dân hứng nước xoa mặt'],['Tắm tượng','nước có trầm hương'],['Mặc áo','bà bóng và các thầy'],['Đại lễ','đàn, hát kể công, dâng cơm']].map(function(d,i){var y=36+i*37;return "<circle cx='26' cy='"+(y+14)+"' r='13' fill='#ef6c00'/>"+c(26,y+19,''+(i+1),{a:'middle',b:1,f:'#fff'})+c(50,y+11,d[0],{b:1,s:13})+c(50,y+27,d[1],{s:12})+(i<4?"<path d='M26 "+(y+28)+" v8' stroke='#ef6c00' stroke-width='2'/>":'')}).join('')),
+salih:svg(170,c(170,20,'Hình bột gạo mang điều xui ra sông',{a:'middle',b:1,s:13.5})
+ +"<path d='M10 130 q40 -14 80 0 t80 0 t80 0 t80 0 V165 H10 Z' fill='#90caf9'/><path d='M80 112 H260 L240 136 H100 Z' fill='#a1887f'/>"+[110,140].map(function(x){return "<circle cx='"+x+"' cy='78' r='8' fill='#fffde7' stroke='#555'/><path d='M"+x+" 86 v18 M"+(x-8)+" 94 h16' stroke='#555' stroke-width='3'/>"}).join('')+[178,216].map(function(x){return "<ellipse cx='"+x+"' cy='94' rx='14' ry='8' fill='#fffde7' stroke='#555'/><path d='M"+(x-8)+" 101 v8 M"+(x+8)+" 101 v8' stroke='#555' stroke-width='2'/>"}).join('')+c(125,58,'người, một đôi',{a:'middle',s:11})+c(200,74,'vật nuôi, từng đôi',{a:'middle',s:11})),
+thap:svg(196,"<path d='M110 186 V96 L128 70 V54 L150 28 L172 54 V70 L190 96 V186 Z' fill='#d7a27a' stroke='#8d4f2a' stroke-width='2'/><rect x='136' y='128' width='28' height='58' fill='#4e342e'/><circle cx='150' cy='112' r='11' fill='#ffe0b2' stroke='#8d4f2a'/><path d='M60 112 H136 M222 150 H166 M60 60 H128' stroke='#1565c0' stroke-width='1.5'/>"
+ +c(6,64,'1. Dáng',{b:1,s:12})+c(6,116,'2. Trên cửa',{b:1,s:11})+c(226,146,'3. Ai ở trong?',{b:1,s:12})+c(226,162,'hỏi người trông',{s:11})+c(226,60,'4. Ai giữ áo?',{b:1,s:12}))
+};
+})();
