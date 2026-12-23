@@ -15,7 +15,7 @@ window.TL_MON=[
 {"id":"13","t":"Tôn giáo và tín ngưỡng Việt Nam","n":1339,"v":"9e043260"},
 {"id":"14","t":"Tín ngưỡng 54 dân tộc","n":1186,"v":"efc03fd3"},
 {"id":"15","t":"Tôn giáo thế giới","n":3434,"v":"e1bdb6bb"},
-{"id":"16","t":"Tôn giáo bản địa và cổ đại","n":1553,"v":"69eed25d"},
+{"id":"16","t":"Tôn giáo bản địa và cổ đại","n":1553,"v":"1f648ca2"},
 {"id":"17","t":"Tôn giáo mới, phong trào tâm linh hiện đại","n":378,"v":"cd013ec0"},
 {"id":"18","t":"Thần học","n":2184,"v":"6b2f307c"},
 {"id":"19","t":"Thần bí học","n":480,"v":"49f62986"},

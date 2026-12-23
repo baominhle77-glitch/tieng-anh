@@ -204,7 +204,7 @@
 - Hồ Diana | Diana's Pool | hồ nơi hồn linh ở | X203
 - Hang Chinhoyi | Chinhoyi Caves | hang nơi hồn linh ở | X203
 - Kupfupira | kupfupira | lễ làm dịu đất thiêng | X203
-- Điều kiêng Zviera | ziviera | điều cấm mang ý đạo đức | X203
+- Điều kiêng Zviera | zviera | điều cấm mang ý đạo đức | X203
 ### Madagascar | Malagasy |  | X204
 - Đạo Fomba Gasy | Fomba Gasy | tín ngưỡng truyền thống Madagascar | X204
 - Famadihana | famadihana | bốc xác, thay khăn liệm mỗi 5–10 năm | X204
