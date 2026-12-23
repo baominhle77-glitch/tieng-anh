@@ -1,2 +1,2 @@
 /* Tự dựng bằng: node hoc/tam-linh/bai/kiem-bai.js --dung */
-window.TL_BAI=[];
+window.TL_BAI=[{"mon":"01","tep":["nguon-tuvi.js?v=8ff1b902","hinh-tuvi.js?v=69349f9d","bai-tuvi.js?v=e30f1ff8"],"bai":[{"id":"tla1","t":"Nền chung mệnh lý Á Đông: âm dương, ngũ hành, can chi, giờ và tiết khí","hoi":"Các môn xem số Á Đông dùng chung bộ chữ nào, bộ chữ đó tính ra sao, và nó có cho biết số phận không?","nhom":"Nền chung và Tử vi"}]}];
