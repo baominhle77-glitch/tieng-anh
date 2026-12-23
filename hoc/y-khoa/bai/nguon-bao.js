@@ -1,0 +1,18 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+bao_alarm:{t:"Rasmussen, S., Haastrup, P. F., Balasubramaniam, K., Christensen, R. D. P., Søndergaard, J., & Jarbøl, D. E. (2018). Predictive values of upper gastrointestinal cancer alarm symptoms in the general population: a nationwide cohort study. BMC Cancer. Đã đọc toàn bộ phần tóm tắt, phần kết quả và kết luận.",d:"10.1186/s12885-018-4376-8"},
+bao_nice:{t:"NICE, Anh. Suspected cancer: recognition and referral (NG12). Đã đọc phần ung thư đường tiêu hoá trên và dưới: nuốt nghẹn, sụt cân từ 55 tuổi, ai được thử máu ẩn trong phân.",u:"https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"},
+bao_nci_stomach:{t:"National Cancer Institute, Mỹ. Symptoms of Stomach Cancer. Đã đọc toàn bộ phần triệu chứng giai đoạn sớm và giai đoạn lan rộng.",u:"https://www.cancer.gov/types/stomach/symptoms"},
+bao_niddk_ulcer:{t:"NIDDK, Viện Y tế Quốc gia Mỹ. Peptic Ulcers (Stomach or Duodenal Ulcers). Đã đọc phần dấu hiệu biến chứng cần gọi bác sĩ ngay.",u:"https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/all-content"},
+bao_niddk_gib:{t:"NIDDK, Viện Y tế Quốc gia Mỹ. Gastrointestinal (GI) Bleeding. Đã đọc phần định nghĩa, phần điều trị và lời khuyên đi khám.",u:"https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding"},
+bao_niddk_constip:{t:"NIDDK, Viện Y tế Quốc gia Mỹ. Constipation. Đã đọc phần triệu chứng và khi nào cần gặp bác sĩ.",u:"https://www.niddk.nih.gov/health-information/digestive-diseases/constipation"},
+bao_cg184:{t:"NICE, Anh. Gastro-oesophageal reflux disease and dyspepsia in adults (CG184). Đã đọc mục 1.3: chảy máu phải chuyển trong ngày, xem lại thuốc đau khớp, nghĩ tới bệnh tim và đường mật.",u:"https://www.nice.org.uk/guidance/cg184/chapter/recommendations"},
+bao_duoi:{t:"Nghiên cứu toàn quốc Đan Mạch (2019). Predictive values of colorectal cancer alarm symptoms in the general population: a nationwide cohort study. British Journal of Cancer. Đã đọc tóm tắt, bảng số từng dấu và phần bàn luận.",d:"10.1038/s41416-019-0385-x"},
+bao_tre:{t:"Tổng quan hệ thống (2024). Red Flag Signs and Symptoms for Patients With Early-Onset Colorectal Cancer. JAMA Network Open. Đã đọc tóm tắt: 81 nghiên cứu ở người dưới 50 tuổi.",d:"10.1001/jamanetworkopen.2024.13157"},
+bao_fit:{t:"Nghiên cứu tại vùng Örebro, Thuỵ Điển (2020). Qualitative faecal immunochemical tests for diagnosing colorectal cancer in patients with histories of rectal bleeding in primary care. International Journal of Colorectal Disease. Đã đọc tóm tắt; số người bị bệnh trong nhóm 606 người được tính lại từ các tỷ lệ trong đó.",d:"10.1007/s00384-020-03672-1"},
+bao_vn:{t:"Khảo sát 441 người tại phòng khám Hoà Hảo, Thành phố Hồ Chí Minh (2023). Assessing Awareness of Colorectal Cancer Symptoms among Outpatients. Healthcare. Đã đọc tóm tắt.",d:"10.3390/healthcare11233063"},
+bao_phanden:{t:"MedlinePlus, Thư viện Y khoa Quốc gia Mỹ. Black or tarry stools. Đã đọc: phân đen từ đâu, thức ăn và thuốc nào cũng làm phân đen.",u:"https://medlineplus.gov/ency/article/003130.htm"},
+bao_gib_dau:{t:"NIDDK, Viện Y tế Quốc gia Mỹ. Symptoms & Causes of GI Bleeding. Đã đọc: dấu chảy máu cấp, dấu sốc, chảy máu rỉ rả gây thiếu máu, các nguyên nhân phía dưới.",u:"https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/symptoms-causes"},
+bao_mayo:{t:"Upper Gastrointestinal Bleeding: Etiologies and Management. Mayo Clinic Proceedings, 2019. Đã đọc: phần tóm tắt.",u:"https://doi.org/10.1016/j.mayocp.2019.01.022"},
+bao_nhs:{t:"NHS, Anh. Stomach ache. Đã đọc phần khi nào khám thường, khám gấp và đi cấp cứu.",u:"https://www.nhs.uk/symptoms/stomach-ache/"}
+});
