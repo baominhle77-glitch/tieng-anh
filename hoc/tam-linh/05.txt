@@ -1,0 +1,89 @@
+@ A4 | Feng shui | https://en.wikipedia.org/wiki/Feng_shui | Wikipedia
+@ A15 | Geomancy | https://en.wikipedia.org/wiki/Geomancy | Wikipedia
+@ A36 | Nine Star Ki | https://en.wikipedia.org/wiki/Nine_Star_Ki | Wikipedia
+@ A2 | Chinese fortune telling | https://en.wikipedia.org/wiki/Chinese_fortune_telling | Wikipedia
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+@ A22 | Geomantic figures | https://en.wikipedia.org/wiki/Geomantic_figures | Wikipedia
+@ A17 | Vastu shastra | https://en.wikipedia.org/wiki/Vastu_shastra | Wikipedia
+## Phong thuỷ và bói đất | Feng shui, Geomancy | Chọn và sắp đặt nhà, mộ theo thế đất, hướng; bói bằng hình vẽ trên đất | A4,A15
+### Phong thuỷ Trung Hoa | 風水 | A4 | A4
+- Phái Loan đầu (Hình thế) | 巒頭派, 形法派 | xem thế núi, dòng nước | A4
+-- Phái Hình tượng | 形象派 |  | A4
+- Phái Lý khí (la bàn) | Compass branch | dùng la bàn | A4
+- Tam Nguyên | 三元派 |  | A4
+-- Huyền Không | 玄空 |  | A4
+-- Huyền Không phi tinh | 玄空飛星 |  | A4
+-- Huyền Không đại quái | 玄空大卦 |  | A4
+-- Huyền Không lục pháp | 玄空六法 |  | A4
+-- Huyền Không bí chỉ | 玄空秘旨 |  | A4
+-- Tử bạch quyết | 紫白訣 |  | A4
+-- Long môn bát pháp | 龍門八法 |  | A4
+- Tam Hợp | 三合派 |  | A4
+-- Phép tiếp long | Accessing Dragon Methods |  | A4
+-- Phép thuỷ Hà Lạc | 河洛水法 |  | A4
+- Bát Trạch | 八宅 | còn gọi Tám Toà Nhà | A4
+-- Mệnh quái | Ming Gua 命卦 | số mệnh dùng tìm hướng hợp | A36
+-- Đại du niên, tiểu du niên | Major and Minor Wandering Stars |  | A4
+- Dương Công phong thuỷ | 楊公風水 |  | A4
+- Âm trạch | 陰宅風水 | đất mộ | A4
+- Dương trạch | Yang House Feng Shui | nhà ở | A4
+- Phong thuỷ Mật tông Mũ Đen | BTB Black Hat Sect |  | A4
+- Phong thuỷ biểu tượng | Symbolic Feng Shui |  | A4
+- Phép Pierce | Pierce Method |  | A4
+- Lạc thư | Lo Shu Square | ma phương chín ô | A36
+- Bát quái | bagua | tám quẻ | A4
+- La bàn phong thuỷ | luopan 羅盤 |  | A2,A4
+- Thước phong thuỷ (thước Lỗ Ban) | feng shui ruler | đo cửa, đồ gỗ theo cung | A4
+- Lỗ Ban kinh | 魯班經 | sách nghề mộc, dựng nhà | A4
+### Bói đất, xem đất ở nơi khác |  | A15 | A15
+- Phong thuỷ Hàn Quốc | P'ungsu | chọn chỗ dựng thành, nhà, mộ | A15
+- Phong thuỷ Hawaii cổ | kahuna kuhikuhipu'uone | thầy chọn thế đất | A15
+- Tiang Seri | Tiang Seri | hệ ở Đông Nam Á | A15
+- Dò mạch bằng que | dowsing | tìm nước, vật dưới đất | A1,A15
+- Đường long mạch phương Tây | ley lines | đường nối các di tích cổ | A15
+- Bí ẩn Trái Đất | Earth mysteries | niềm tin về lực đất thiêng | A15
+- Bản đồ tâm linh | spiritual mapping | một số phái Tin Lành ân tứ | A15
+### Bói cát, bói chấm | geomancy, ilm al-raml | chấm ngẫu nhiên thành 16 hình | A10,A15
+- Bói cát Ả Rập | ilm al-raml, khatt al-raml | chấm trên cát | A10,A15
+- Bói đất châu Âu 16 hình | geomantic figures | 16 hình bốn dòng chấm | A22
+-- Đám đông | Populus |  | A22
+-- Con đường | Via |  | A22
+-- Nhà tù | Carcer |  | A22
+-- Hội hợp | Conjunctio |  | A22
+-- Mất | Amissio |  | A22
+-- Được | Acquisitio |  | A22
+-- Đại cát | Fortuna Major |  | A22
+-- Tiểu cát | Fortuna Minor |  | A22
+-- Chàng trai | Puer |  | A22
+-- Cô gái | Puella |  | A22
+-- Đỏ | Rubeus |  | A22
+-- Trắng | Albus |  | A22
+-- Buồn | Tristitia |  | A22
+-- Vui | Laetitia |  | A22
+-- Đầu Rồng | Caput Draconis |  | A22
+-- Đuôi Rồng | Cauda Draconis |  | A22
+- Kumalak | Kumalak | bói bằng hạt, Kazakhstan và Tuva | A15
+- Ném đất châu Phi | dirt-toss | rải đất rồi xem hình | A15
+- Vạch đất khi lên đồng | trance ground markings | người phụ đọc hình, Trung Hoa | A15
+### Vastu Ấn Độ | Vastu shastra | phép dựng nhà, đền theo phương hướng | A17
+- Vastu Vidya | Vastu Vidya | tri thức rộng về dựng nhà | A17
+- Ô lưới đất thiêng | mandala | chia đất thành ô vuông | A17
+-- Sakala | Sakala | 1 ô | A17
+-- Pechaka | Pechaka | 4 ô | A17
+-- Pitha | Pitha | 9 ô | A17
+-- Mahapitha | Mahaapitha | 16 ô | A17
+-- Upapitha | Upapitha | 25 ô | A17
+-- Ugrapitha | Ugrapitha | 36 ô | A17
+-- Sthandila | Sthandila | 49 ô | A17
+-- Manduka | Manduka, Chandita | 64 ô | A17
+-- Paramasayika | Paramasaayika | 81 ô | A17
+-- Asana | Aasana | 100 ô | A17
+-- Bhadramahasana | Bhadrmahasana | 196 ô | A17
+- Khoảng giữa thiêng | Brahmasthana | tâm của mọi ô lưới | A17
+- Kiểu đền Nagara | Nagara | miền bắc Ấn | A17
+- Truyền thống Nam Ấn | Manasara, Mayamata | hai sách chính miền nam | A17
+- Truyền thống Odisha | Silpa Prakasa | miền đông | A17
+- Truyền thống Rajasthan | Prasadamandana | miền tây | A17
+- Samarangana Sutradhara | Samarangana Sutradhara | sách của Bhoja | A17
+- Brihat Samhita | Brihat Samhita | sách của Varahamihira, thế kỷ 6 | A17

@@ -1,0 +1,363 @@
+@ A12 | Vietcetera: 4 lối xem bói quen thuộc của người Việt | https://vietcetera.com/en/vietnams-everyday-spirituality-explained-through-4-fortune-telling-traditions | báo chí
+@ A18 | Facts and Details: Superstitions, astrology and fortunetelling in Vietnam | https://factsanddetails.com/southeast-asia/Vietnam/sub5_9d/entry-3381.html | trang tổng hợp
+@ A25 | RFA: Xem bói ngày Tết | https://www.rfa.org/vietnamese/news/programs/OneStoryaWeek/VNSeekingForFortunetellers_PAnh-20060131.html | báo chí
+@ A32 | Báo Hà Tĩnh: Xin xăm, xin keo, bấm quẻ đầu năm | https://baohatinh.vn/tv/xin-xam-xin-keo-bam-que-dau-nam-phong-tuc-tam-linh-nguoi-viet-moi-dip-tet-den-xuan-ve-30989.html | báo chí
+@ A24 | VnExpress: Xem bói đầu năm | https://vnexpress.net/xem-boi-dau-nam-2107697.html | báo chí
+@ A19 | VnExpress: Bói toán thời hiện đại | https://vnexpress.net/boi-toan-thoi-hien-dai-2013818.html | báo chí
+@ A34 | VnExpress: Bi hài xem bói đầu năm | https://vnexpress.net/bi-hai-xem-boi-dau-nam-4567016.html | báo chí
+@ A33 | Cục Di sản văn hoá: Tản mạn về hình tượng con gà trong di sản văn hoá Việt | https://dsvh.gov.vn/Upload/files/5821_Tan%20man%20ve%20hinh%20tuong%20con%20ga%20trong%20di%20san%20van%20hoa%20Viet.pdf | nhà nước
+@ A20 | Nguyễn Văn Thông, Quan niệm của người Việt qua tục ngữ về tử vi và tướng số, Tạp chí Khoa học ĐHQGHN 2007 | https://js.vnu.edu.vn/SSH/article/view/2299/2186 | học thuật
+@ A14 | Astrology | https://en.wikipedia.org/wiki/Astrology | Wikipedia
+@ A26 | Trịnh Thị Lan, Một số sinh hoạt tín ngưỡng của các dân tộc thiểu số ở phía Bắc Việt Nam, Tạp chí Dân tộc học | https://vjol.info.vn/tapchiviendantochoc/article/download/125573/103167/ | học thuật
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+@ A27 | African divination | https://en.wikipedia.org/wiki/African_divination | Wikipedia
+@ A37 | Mo (divination) | https://en.wikipedia.org/wiki/Mo_(divination) | Wikipedia
+@ A15 | Geomancy | https://en.wikipedia.org/wiki/Geomancy | Wikipedia
+## Bói toán của người Việt |  | Các lối xem bói, xin quẻ, xem ngày quen thuộc ở Việt Nam | A12,A18,A25
+### Xin quẻ nơi đền chùa |  | hỏi ý thần thánh bằng thẻ, bằng keo | A25,A32
+- Xin xăm (xin thẻ) |  | lắc ống tre cho rơi một thẻ rồi đổi lấy lời giải | A25,A32
+-- Xăm thường | Tướng Quân Linh Sám | bộ 100 lá, hỏi cưới gả, cầu tài, kiện cáo | A32
+-- Xăm thuốc | Tả Tướng Quân Hoàng Tiên Lương Phương | bộ 100 lá hỏi về bệnh tật | A32
+- Xin keo âm dương | 掷筊 | thả hai mảnh gỗ bán nguyệt xem sấp ngửa | A32
+- Bấm quẻ đầu năm |  | đoán vận hạn năm mới | A32
+- Gieo quẻ |  | thầy gieo quẻ cho từng người | A24
+### Bói bằng truyện, tuồng và bài |  | lấy điềm từ câu thơ, vở diễn, lá bài | A12,A25
+- Bói Kiều |  | mở Truyện Kiều, lấy câu thơ gặp được mà đoán | A12,A25
+- Bói tuồng (bói cải lương, bói kịch) |  | lấy cảnh diễn mùng Một làm điềm cả năm | A25
+- Bói bài tây (bài tú lơ khơ, bài tiến lên) |  | rô, cơ, chuồn, bích mỗi chất một nghĩa | A12,A19
+- Bói bài |  | thầy tráo bài, khách bốc lá | A24,A25,A34
+### Bói bằng con vật và cây trái |  | xem điềm trên vật cúng | A33,A34
+- Bói chân gà (xem giò gà) |  | xem chân gà luộc sau khi cúng | A33
+-- Chiêm kê túc toàn tập |  | sách chữ Nôm về xem chân gà | A33
+-- Xem đầu gà |  | cách xem có trong sách Chiêm kê túc | A33
+-- Xem 16 quả soạn |  | cách xem có trong sách Chiêm kê túc | A33
+- Chân gà treo sau Tết |  | chân gà thâm đen bị coi là điềm xấu | A18
+- Xem hướng đầu gà cắt tiết đầu năm |  | tục người Mông, Tày và một số tộc khác | A33
+- Bói trầu cau |  | xem qua lá trầu, quả cau | A34
+- Bói rùa bằng chân nhang |  | có thầy ở Sài Gòn làm, theo RFA | A25
+### Xem người |  | đoán qua thân thể, chữ viết | A20,A25
+- Nhân tướng học (xem tướng) |  | đoán tính tình, số phận qua mặt và dáng | A20
+- Tướng số (lý số) |  | gộp xem tướng với tính số mệnh | A20
+- Xem chỉ tay |  | đọc đường chỉ trên bàn tay | A12,A25
+-- Nam tả nữ hữu |  | nam xem tay trái, nữ xem tay phải | A12
+- Coi chữ ký |  | đoán vận qua nét ký | A25
+### Xem số, xem tuổi, xem ngày |  | tính theo ngày giờ sinh và lịch | A18,A20
+- Tử vi |  | lập lá số từ ngày giờ sinh | A20,A25
+- Bói dịch |  | bói theo Kinh Dịch, âm dương, bát quái | A20,A25
+- Xem tuổi (coi tuổi) |  | so tuổi hai người theo 12 con giáp | A18,A19
+- Xem mạng ngũ hành |  | so mệnh kim, mộc, thuỷ, hoả, thổ khi cưới hỏi | A18
+- Xem mệnh số chọn màu tóc, màu áo |  | chọn màu theo mệnh | A19
+- Xem ngày tốt (chọn ngày) |  | cưới hỏi, ma chay, khai trương, động thổ | A18,A24
+- Tính năm tốt, mùa tốt |  | như chọn năm sinh con | A19
+- Xem vận hạn đầu năm |  | xem hạn cả năm cho gia đình | A34
+- Tờ lịch Thái Ất tử vi |  | tờ xem vận năm phát ở chùa dịp Tết | A12
+- Xem hệ sao bắc, sao nam | northern and southern star system | đoán nhà đông con trai hay con gái | A18
+- Tử vi 12 con giáp Việt | Vietnamese zodiac | có Trâu và Mèo thay Bò và Thỏ | A14
+- Xông đất |  | người khách đầu tiên định vận cả năm | A18
+### Hỏi người âm và thầy |  | qua thầy, qua hồn nhập | A18,A25,A26
+- Gọi hồn |  | mời hồn người chết về hỏi chuyện | A18
+- Thỉnh thầy nhập (lên đồng xem bói) |  | thần nhập vào thầy để nói | A25,A26
+- Đồng xu trên đĩa |  | dùng để tìm mộ liệt sĩ | A18
+- Trứng đứng trên đũa |  | đũa cắm đất, trứng đứng được thì tin có hài cốt | A18
+- Cho số xổ số |  | thầy đưa số để khách mua xổ số | A24
+- Bói trong nghi lễ Then |  | ông bà Then người Tày bói, cầu an, giải hạn | A26
+- Xem bói rồi gọi hồn của người Hà Nhì |  | làm khi có người ốm | A26
+- Trí nềnh người Hmông |  | thầy xuất hồn đi tìm hồn ma gây ốm | A26
+- Xem phong thuỷ, đất đai |  | nhà cửa, cửa hàng, mồ mả | A18,A24,A25
+## Các phép bói trên thế giới, xếp theo vật dùng để bói | Methods of divination | Danh sách các phép bói có tên trong sử sách phương Tây và nhiều nước | A1
+### Con vật | theriomancy, zoomancy | xem dáng vẻ, hành vi loài vật | A1
+- Bói mèo | ailuromancy, felidomancy |  | A1
+- Bói chó | canomancy |  | A1
+- Bói tiếng chó tru | ololygmancy |  | A1
+- Bói gà mổ | alectryomancy |  | A1
+- Bói gà hiến tế | alectormancy |  | A1
+- Gà thiêng La Mã | sacred chickens | gà ăn là lành, bỏ ăn là dữ | A33
+- Bói chim | ornithomancy, auspicy |  | A1,A10
+-- Bói bầy chim bay | augury |  | A1
+- Bói ngựa | hippomancy |  | A1
+- Bói lợn rừng | hyomancy |  | A1
+- Bói chuột | myomancy |  | A1
+- Bói ếch nhái | batrachomancy |  | A1
+- Bói cá | ichthyomancy |  | A1
+- Bói rắn | ophidiomancy |  | A1
+- Bói rồng | dracomancy |  | A1
+- Bói nhện | arachnomancy |  | A1
+- Bói kiến | myrmomancy |  | A1
+- Bói côn trùng | entomomancy |  | A1
+- Bói vết bọ cánh cứng | skatharomancy |  | A1
+- Bói vật gặp tình cờ | apantomancy |  | A1
+### Xương, nội tạng và đồ hiến tế |  | A1 | A1
+- Xem ruột con vật tế | haruspicy, extispicy, aruspicina |  | A1,A10
+- Xem gan | hepatoscopy |  | A1
+-- Hiera | hiera | xem gan trước trận, Hy Lạp | A10
+-- Sphagia | sphagia | xem con dê tế trước trận, Hy Lạp | A10
+- Xem vật tế | hieromancy |  | A1
+- Xem bụng ruột | splanchnomancy |  | A1
+- Xem xương vai | scapulimancy, omoplatoscopy |  | A1
+-- Xem xương vai kiểu Scotland | slinneanachd |  | A1
+- Bói xương | osteomancy |  | A1
+- Ném xương | bone-throwing |  | A1
+- Bói mai rùa | plastromancy |  | A1
+- Bói bong bóng lợn | choriomancy |  | A1
+- Bói đầu lừa luộc | cephaleonomancy |  | A1
+- Bói phân | scatomancy, spatilomancy |  | A1
+- Bói hạt trong phân chim | stercomancy |  | A1
+### Thân thể người |  | A1 | A1
+- Bói máu | hematomancy |  | A1
+-- Bói máu nhỏ giọt | dririmancy |  | A1
+- Bói dịch cơ thể | drimimancy |  | A1
+- Bói mồ hôi | idromancy |  | A1
+- Bói nước tiểu | uromancy |  | A1
+- Bói nhau thai | amniomancy |  | A1
+- Bói dây rốn | umbilicomancy |  | A1
+- Bói rốn | omphalomancy |  | A1
+- Bói bú mẹ | mazomancy |  | A1
+- Bói bé bò chọn đồ | crawling baby |  | A1
+- Bói hắt hơi | ptarmoscopy |  | A1
+- Bói co giật | spasmatomancy |  | A1
+- Bói dương vật | phallomancy |  | A1
+- Bói chóng mặt | gyromancy | xoay tới khi ngã | A1
+- Bói tiếng bụng | gastromancy |  | A1
+- Bói hơi thổi | pneumancy |  | A1
+- Bói sọ | cephalomancy |  | A1
+- Bói hiến tế người | anthropomancy | tục cổ, chỉ còn trong sử sách | A1
+### Lửa, khói, tro, nến |  | A1 | A1
+- Bói lửa | pyromancy |  | A1
+- Bói đốt đồ vật | causimancy |  | A1
+- Bói than hồng | anthracomancy |  | A1
+- Bói ngọn đèn | lampadomancy |  | A1
+- Bói nến | lychnomancy |  | A1
+- Bói khói | capnomancy |  | A1
+- Bói hình trong khói | turifumy |  | A1
+- Bói khói hương | libanomancy, knissomancy |  | A1
+- Bói tro | spodomancy, tephramancy |  | A1
+- Bói rơm đốt trên sắt | sideromancy |  | A1
+- Bói đốt lá nguyệt quế | daphnomancy |  | A1
+- Bói đốt cây | botanomancy |  | A1
+- Bói chữ đốt trên vỏ cây | stigonomancy |  | A1
+### Sáp, kim loại, phèn nóng chảy |  | A1 | A1
+- Bói sáp | ceromancy, carromancy |  | A1
+- Bói kim loại nóng chảy | molybdomancy |  | A1
+- Bói chì chảy | plumbomancy |  | A1
+- Bói phèn chảy | Pagtatawas | ở Philippines | A1
+### Nước, băng, dầu, rượu |  | A1 | A1
+- Bói nước | hydromancy |  | A1
+- Bói nước mưa | hydatomancy |  | A1
+- Bói suối phun | pegomancy |  | A1
+- Bói dòng nước ngầm | bletonism |  | A1
+- Bói chậu nước | lecanomancy |  | A1
+- Bói nước xoáy trong chén | cyclicomancy |  | A1
+- Bói bình nước phơi gió | eromancy |  | A1
+- Bói băng | cryomancy |  | A1
+- Bói dầu | eleomancy |  | A1
+- Bói vết mực dầu | encromancy |  | A1
+- Bói rượu vang | oenomancy |  | A1
+- Bói rượu hắt vào chậu đồng | cottabomancy |  | A1
+- Bói chén | cyathomancy |  | A1
+### Đất, đá, muối, núi |  | A1 | A1
+- Bói cát bụi | abacomancy |  | A1
+- Bói đá quý | lithomancy |  | A1
+- Bói khoáng vật | oryctomancy |  | A1
+- Bói sỏi | pessomancy |  | A1
+- Bói muối | alomancy, adromancy |  | A1
+- Bói núi | oromancy |  | A1
+- Bói thế đất | topomancy |  | A1
+- Bói bốn nguyên tố | stareomancy |  | A1
+- Bói vết bánh xe | trochomancy |  | A1
+### Cây, hoa, lá, đồ ăn |  | A1 | A1
+- Bói cây | dendromancy |  | A1
+- Bói dáng cây | phytognomy |  | A1
+- Bói hoa | anthomancy, floriography |  | A1
+- Bói cánh hoa hồng | phyllorhodomancy |  | A1
+- Bói lá | phyllomancy |  | A1
+- Bói lá sung | sycomancy |  | A1
+- Bói gỗ | xylomancy |  | A1
+- Bói trái cây | fructomancy |  | A1
+- Bói mầm hành | cromniomancy |  | A1
+- Bói đậu | favomancy |  | A1
+- Bói lúa mạch | alphitomancy |  | A1
+- Bói bánh lúa mạch | crithomancy |  | A1
+- Bói bột, bánh may mắn | aleuromancy |  | A1
+- Bói bã trà, bã cà phê | tasseography |  | A1
+- Bói pho mát | tyromancy |  | A1
+- Bói trứng | oomancy |  | A1
+- Bói bã kẹo cao su, nhựa thơm | styramancy |  | A1
+### Đồ vật |  | A1 | A1
+- Bói gương | catoptromancy, enoptromancy |  | A1
+- Nhìn quả cầu pha lê | crystallomancy |  | A1
+- Soi mặt phản chiếu | scrying |  | A1
+- Con lắc | pallomancy |  | A1
+- Cảm xạ | radiesthesia | dùng que hoặc con lắc | A1
+- Bói que, gậy | rhabdomancy |  | A1
+- Bói mũi tên | belomancy |  | A1
+- Bói rìu | axinomancy |  | A1
+- Bói dao kiếm | macharomancy |  | A1
+- Bói vật nhọn | aichmomancy |  | A1
+- Bói kim | acultomancy |  | A1
+- Bói chìa khoá | cleidomancy |  | A1
+- Bói sàng treo | coscinomancy |  | A1
+- Bói nhẫn | dactyliomancy |  | A1
+- Bói vỏ ốc | conchomancy |  | A1
+- Bói ngọc trai nảy | margaritomancy |  | A1
+- Bói đồng xu | numismatomancy |  | A1
+- Bói chiêng, bát đồng | chalcomancy |  | A1
+- Bói con suốt | sphondulomancy |  | A1
+- Bói bánh xe | cyclomancy |  | A1
+- Bói vải chải | pecthimancy |  | A1
+- Bói giấy gấp | papyromancy |  | A1
+- Bói tượng | agalmatomancy |  | A1
+- Bói tượng thần | idolomancy |  | A1
+- Bói tranh thánh | iconomancy |  | A1
+- Bói cân nặng | zygomancy |  | A1
+- Bói vật nhỏ | micromancy |  | A1
+- Bói vật lớn | macromancy |  | A1
+- Bói vật nhặt trên đường | symbolomancy |  | A1
+- Bói ngồi trong vòng tròn, khiên | aspidomancy |  | A1
+- Bói bàn thờ | ariolation |  | A1
+- Bói di vật thiêng | archeomancy |  | A1
+### Trời, gió, mây, sấm, sao |  | A1 | A1
+- Bói không khí, thời tiết | aeromancy |  | A1
+- Bói gió | austromancy, anemoscopy |  | A1
+- Bói mây | nephomancy |  | A1
+- Bói sấm | brontomancy |  | A1
+- Bói chớp | astrapomancy |  | A1
+- Bói sấm chớp | ceraunoscopy |  | A1
+- Bói bầu trời | uranomancy |  | A1
+- Bói Mặt Trời | heliomancy |  | A1
+- Bói Mặt Trăng | selenomancy |  | A1
+- Bói chòm sao | roadomancy |  | A1
+- Bói sao chổi | cometomancy |  | A1
+- Bói sao băng | meteormancy |  | A1
+- Bói cảnh hiện trên không | chaomancy |  | A1
+- Bói bóng | sciomancy |  | A1
+- Bói ánh sáng | photomancy |  | A1
+- Bói màu | colormancy |  | A1
+- Điềm lạ thiên nhiên | ostenta, portenta |  | A1
+### Rút thăm, xúc xắc, chữ cổ | cleromancy, sortilege | để may rủi trả lời | A1
+- Rút thăm | cleromancy, sortilege |  | A1,A10
+- Bói xúc xắc | cubomancy |  | A1
+- Bói xúc xắc xương | astragalomancy |  | A1
+- Bói phiếu | psephomancy |  | A1
+- Bói chữ rune | runecasting | chữ cổ Bắc Âu | A1
+- Bói chữ Ogham | Ogham casting |  | A1
+- Sortes Sanctorum | Sortes Sanctorum | sách thánh gieo xúc xắc | A10
+- Urim và Thummim | Urim and Thummim | vật thiêng hỏi thần của Israel cổ | A10
+### Sách, chữ, lời nói |  | A1 | A1
+- Bói sách | bibliomancy | mở sách ngẫu nhiên | A1
+-- Bói dòng sách | stichomancy |  | A1
+-- Bói Homer, Virgil | stoicheomancy |  | A1
+-- Bói thơ | rhapsodomancy |  | A1
+-- Bói từ điển | dictiomancy |  | A1
+-- Bói Kinh Qur'an | Qur'an bibliomancy |  | A10
+-- Falnama | Falnama | sách điềm có tranh, thế kỷ 16 | A10
+- Bói đồ giấy | chartomancy |  | A1
+- Bói từ ngữ | logomancy |  | A1
+- Bói từng chữ cái | grammomancy |  | A1
+- Bói lời nghe lỏm | cledonism, clamancy |  | A1
+- Bói lời người điên | chresmomancy |  | A1
+- Bói âm thanh | alveromancy |  | A1
+- Điềm nghe thấy tình cờ | transataumancy |  | A1
+- Khoa điềm Hồi giáo | ilm al-fa'l |  | A10
+### Người chết, thần, quỷ |  | A1 | A1
+- Hỏi người chết | necromancy, psychomancy |  | A1
+- Gọi hồn bị đoạ | necyomancy |  | A1
+- Bói quỷ | demonomancy |  | A1
+- Bói thánh | hagiomancy |  | A1
+- Sấm thần | theomancy |  | A1
+- Lời người bị nhập | enthusiasm |  | A1
+- Bảng cầu cơ | Ouija |  | A1,A10
+- Bàn cơ có bút | planchette |  | A1
+- Viết tự động | automatic writing | viết không chủ ý | A10
+- Bói bằng ma thuật đen | nigromancy |  | A1
+- Biết trước bằng phép | metagnomy |  | A1
+### Hành vi, tình huống, người lạ |  | A1 | A1
+- Bói thời điểm hợp | chronomancy |  | A1
+- Bói điềm | cryptomancy |  | A1
+- Bói người lạ | xenomancy |  | A1
+- Bói ngoái nhìn sau vai | retromancy |  | A1
+- Bói cái nhìn lần hai | deuteroscopy |  | A1
+- Bói nỗi sợ | phobomancy |  | A1
+- Bói sự khờ dại | moromancy |  | A1
+- Bói bí mật | letnomancy |  | A1
+- Bói từ chính linh hồn mình | thumomancy |  | A1
+- Bói tìm hiểu biết | zeteomancy |  | A1
+- Bói giả | pseudomancy |  | A1
+- Đêm giao thừa Thuỵ Điển | årsgång | đi đêm xem điềm năm mới | A1,A10
+### Kiểu mới, máy móc |  | A1 | A1
+- Bói máy tính | cybermancy |  | A1
+- Bói trí tuệ nhân tạo | aiomancy |  | A1
+- Bói công nghệ | technomancy |  | A1
+- Bói nhảy bài hát ngẫu nhiên | shufflemancy |  | A1
+- Bói hình fractal | fractomancy |  | A1
+- Bói thành phố lớn | megapolisomancy |  | A1
+- Bói điện | electromancy, galvanoscopy |  | A1
+## Bói toán và lời sấm theo vùng |  | Các hệ bói riêng của từng dân tộc, ngoài Trung Hoa và châu Âu | A10,A27
+### Nơi sấm truyền cổ | oracles | A10 | A10
+- Đền sấm Delphi | Delphi | thần Apollo, Hy Lạp | A10
+- Đền sấm Amun ở Siwa | Oracle of Siwa | Ai Cập | A10
+- Lửa vĩnh cửu Nymphaion | Nymphaion | Illyria, Albania nay | A10
+- Thầy tiên tri Hy Lạp | mantis |  | A10
+- Đền sấm Aro | Ibinukpabi | Arochukwu, Nigeria | A27
+- Nhà sấm Nechung | Nechung Oracle | quốc sư nhập thần Tây Tạng | A10
+### Tây Tạng, Nepal |  | A10,A37 | A10
+- Mo Tây Tạng | Mo | gieo xúc xắc rồi tra sách | A37
+-- Sách Mo của Mipham | Mipham | dựa Kalachakra và Biển Dakini | A37
+-- Bói tràng hạt | mala divination |  | A37
+- Thầy nhập thần Nepal | dhaamee, jhaakri |  | A10
+### Ấn Độ |  | A10 | A10
+- Theyyam | Theyyam | thần nhập trả lời, Kerala | A10
+- Arulvaakku | Arulvaakku | lời thần nhập, Tamil Nadu | A10
+- Buta Kola | Buta Kola | thần nhập, người Tulu | A10
+- Prashnavali | Prashnaavali | bảng câu hỏi, Karnataka | A10
+### Trung Mỹ | Mesoamerican divination | A10 | A10
+- Soi gương, soi nước | scrying | Aztec và Maya | A10
+- Gương khói của Tezcatlipoca | smoking mirror | Aztec | A10
+- Bói hạt ngô | maize kernels | cặp thần Oxomoco và Cipactonal | A10
+- Bói bằng tay của Xmucane và Xpiacoc |  | cặp thần bói Maya | A10
+- Bói qua ảo ảnh | hallucinogenic visions | nghi lễ cổ Mexico | A10
+### Tây Phi |  | A27 | A27
+- Ifá | Ifá | người Yoruba, thầy babalawo đọc thơ Odu | A1,A27
+-- Bói 16 vỏ ốc | sixteen cowries |  | A27
+-- Bói hạt cọ | palm nuts |  | A27
+- Afa (Fa) | Afa | người Ewe, Togo | A27
+- Ebo và Osun | Ebo, Osun | Benin | A27
+- Bói nắm tay thầy | Lobi bateba | người Lobi, Burkina Faso | A27
+- Bói cua | dlera | người Kapsiki và Higi | A27
+- Bói chuột trong hộp | mouse divination | người Baule, Bờ Biển Ngà | A27
+- Lễ Xooy | Xooy | thầy Saltigue người Serer, Senegal | A10,A27
+- Bói Temne | Temne | Sierra Leone | A27
+- Bói Tongo | Kpa-Mende Tongo | tìm phù thuỷ, Sierra Leone | A27
+- Upon | upon | người Batammaliba, Togo | A27
+- Bói Hồi giáo Tây Phi |  | Senegal, Gambia, kèm bùa | A10
+### Trung Phi |  | A27 | A27
+- Bói rổ | basket divination | Angola, Zambia, Congo | A27
+- Nggam (bói nhện, bói cua) | nggàm | Cameroon, người Mambila | A1,A27
+- Benge | benge | thử độc trên gà, người Zande | A27
+- Hỏi có không Nzakara | Nzakara |  | A27
+- Bói bằng nhạc cụ, đồ nghề | Pende instruments | người Pende | A27
+- Bói Yaka | ngoombu | thầy nhập thần | A27
+- Bói giáo đồng | copper lance | Burundi | A27
+### Đông Phi |  | A27 | A27
+- Bói dép | sandal divination | hơn 10 tộc ở Ethiopia | A10,A27
+- Bói xương Bertha | Bertha osteomancy | Ethiopia | A27
+- Xem ruột vật tế Me'en | Me'en | Ethiopia | A27
+- Zar | zar | thần nhập, người Amhara | A27
+- Bói đá Nandi | Nandi stones | lắc đá trong bầu, Kenya | A27
+- Aganga a mburuga | aganga | thầy nhập thần Malindi, Kenya | A27
+- Ajuoga | ajuoga | thầy bói chữa người Luo | A27
+- Lamuli | Nyole lamuli | dùng Kinh Qur'an, Uganda | A27
+- Bói Atuot | Atuot | Nam Sudan | A27
+### Bắc Phi |  | A27 | A27
+- Buqalah | būqālah | bình gốm và thơ của phụ nữ Algeria | A27
+- Hỏi vua chết ở Ai Cập cổ |  |  | A27
+### Nam Phi và Madagascar |  | A27 | A27
+- Sikidy | Sikidy | bói hạt cây, Madagascar | A1,A15,A27
+- Bói Antemoro | Antemoro | Madagascar | A27
+- Hakata | hakata | ném xương hoặc xúc xắc | A1
+- Ditaolo | ditaolo | ném xương, người Tswapong | A27
+- Tinholo | tinholo | bộ vật theo cặp, Mozambique | A27
+- Nyamso lo | Nyamso lo | thầy nhập thần người Ndau | A27
+- Sangoma | sangoma | tên gọi thầy bói ở Nam Phi | A27
+- Inyanga Zulu | izinyanga zokubula | thầy bói qua nhập thần | A27
+- Bói Xhosa | Xhosa divination |  | A27

@@ -1,0 +1,206 @@
+@ B48 | Alchemy | https://en.wikipedia.org/wiki/Alchemy | Wikipedia
+@ B47 | Neidan | https://en.wikipedia.org/wiki/Neidan | Wikipedia
+@ E5 | Western esotericism | https://en.wikipedia.org/wiki/Western_esotericism | Wikipedia
+@ E14 | Christian mysticism | https://en.wikipedia.org/wiki/Christian_mysticism | Wikipedia
+@ E15 | Mysticism | https://en.wikipedia.org/wiki/Mysticism | Wikipedia
+@ E13 | Kabbalah | https://en.wikipedia.org/wiki/Kabbalah | Wikipedia
+@ E32 | Martinism | https://en.wikipedia.org/wiki/Martinism | Wikipedia
+@ E6 | Outline of Christian theology | https://en.wikipedia.org/wiki/Outline_of_Christian_theology | Wikipedia
+@ E25 | Rosicrucianism | https://en.wikipedia.org/wiki/Rosicrucianism | Wikipedia
+@ E7 | Magical organization | https://en.wikipedia.org/wiki/Magical_organization | Wikipedia
+@ E31 | List of Masonic rites | https://en.wikipedia.org/wiki/List_of_Masonic_rites | Wikipedia
+@ E39 | Theosophy | https://en.wikipedia.org/wiki/Theosophy | Wikipedia
+@ E17 | Stanford Encyclopedia of Philosophy, mục Mysticism | https://plato.stanford.edu/entries/mysticism/ | học thuật
+## Giả kim thuật | Alchemy | Biến đổi chất và tìm thuốc trường sinh, vừa vật chất vừa tâm linh | B48
+### Giả kim Hy Lạp - Ai Cập | Hellenistic alchemy |  | B48
+- Phiến Ngọc Lục Bảo | Emerald Tablet |  | B48
+- Zosimos xứ Panopolis | Zosimos |  | B48
+- Maria người Do Thái | Mary the Jewess |  | B48
+- Giấy cói Leyden X | Leyden papyrus X |  | B48
+- Giấy cói Stockholm | Stockholm papyrus |  | B48
+- Làm vàng | Chrysopoeia |  | B48
+### Giả kim Hồi giáo | Islamic alchemy |  | B48
+- Trường phái Jabir | Jābir ibn Hayyān |  | B48
+- Tạo sinh nhân tạo | Takwin |  | B48
+- Thuyết lưu huỳnh - thủy ngân | Sulphur-mercury theory |  | B48
+- Bí mật của Tạo hóa | Sirr al-Khalīqa |  | B48
+- Bí mật của các Bí mật | Sirr al-Asrār |  | B48
+### Giả kim Ấn Độ | Rasaśāstra |  | B48
+- Rasayana | Rasāyana | trường thọ, hồi xuân | B48
+- Rasashastra | Rasaśāstra | khoa thủy ngân | B48
+- Thân thiêng | Divya-deham |  | B48
+- Kinh Rasārṇava | Rasārṇava |  | B48
+- Rasendramangalam | Rasendramangalam | gán cho Nagarjuna | B48
+- Rasaratnākara | Rasaratnākara |  | B48
+- Rasahṛdayatantra | Rasahṛdayatantra |  | B48
+### Ngoại đan Trung Hoa | Waidan | luyện đan bằng khoáng chất, nhiều chất độc | B47,B48
+- Kinh Thái Thanh | Scripture of Great Clarity |  | B48
+- Kinh Cửu Đan | Scripture of the Nine Elixirs |  | B48
+- Kinh Kim Dịch | Scripture of the Golden Liquor |  | B48
+- Thần đan | Shendan |  | B47
+- Nấm linh chi tiên | Zhi |  | B47
+### Giả kim châu Âu | European alchemy |  | B48
+- Đá triết gia | Philosopher's stone |  | B48
+- Đại công trình | Magnum opus |  | B48
+-- Giai đoạn đen | Nigredo |  | B48
+-- Giai đoạn trắng | Albedo |  | B48
+-- Giai đoạn vàng | Citrinitas |  | B48
+-- Giai đoạn đỏ | Rubedo |  | B48
+- Vật chất đầu tiên | Prima materia |  | B48
+- Thuốc bách bệnh | Panacea |  | B48
+- Turba Philosophorum | Turba Philosophorum |  | B48
+- Splendor Solis | Splendor Solis |  | B48
+- Monas Hieroglyphica | Monas Hieroglyphica | John Dee | B48
+- Giả kim Paracelsus | Paracelsus |  | B48
+### Giả kim hiện đại | modern alchemy |  | B48
+- Thuốc spagyric | Spagyric | chiết cây theo giả kim | B48
+- Giả kim tâm lý Jung | Jungian alchemy |  | B48
+- Biến tố sinh học | Biological transmutation | Kervran nêu, chưa được thừa nhận | B48
+## Bí truyền phương Tây | Western esotericism | Các dòng tri thức ẩn kín ở châu Âu và Mỹ | E5
+### Nguồn cổ đại và Phục Hưng | Ancient and Renaissance currents |  | E5
+- Hermes học | Hermeticism | dựa vào sách gán cho Hermes | E5,E14
+- Tân Platon | Neoplatonism | linh hồn trở về Nhất Thể | E5,E14,E15
+- Pythagoras học | Pythagoreanism | con số | E5
+- Thần thuật | Theurgy | nghi lễ gọi thần | E5,E13
+- Sấm truyền Chaldea | Chaldean Oracles |  | E5
+- Giả kim thuật | Alchemy |  | E5
+- Ma thuật Phục Hưng | Renaissance magic |  | E5
+- Sách phép | Grimoires |  | E5
+- Platon Phục Hưng | Renaissance Platonism |  | E5
+- Phái Platon Cambridge | Cambridge Platonists |  | E5
+- Paracelsus học | Paracelsianism |  | E5
+- Phái Weigel | Weigelianism |  | E5
+- Triết học tự nhiên Đức | Naturphilosophie |  | E5
+- Thông thiên học Kitô | Christian theosophy | theo Jakob Böhme | E5,E14,E32
+- Hội Philadelphia | Philadelphian Society | Anh, theo Böhme | E5
+- Huynh đệ Thiên thần | Angelic Brethren | Amsterdam, Gichtel | E5
+- Giáo hội Mới Swedenborg | Swedenborgian New Church |  | E5,E6
+- Từ tính động vật | Mesmerism |  | E5
+- Thông linh học | Spiritualism | liên lạc người chết | E5
+- Nghiên cứu tâm linh | Psychical research |  | E5
+- Huyền bí học | Occultism |  | E5
+### Hoa Hồng Thập Tự | Rosicrucianism | khởi từ các tuyên ngôn thế kỷ 17 | E5,E25
+- Tuyên ngôn Fama Fraternitatis | Fama Fraternitatis | 1614 | E25
+- Tuyên ngôn Confessio | Confessio Fraternitatis | 1615 | E25
+- Hôn lễ Giả kim | Chymical Wedding of Christian Rosenkreutz | 1616 | E25
+- Dòng Hoa Hồng Thập Tự Vàng | Order of the Golden and Rosy Cross | Đức, thế kỷ 18 | E7,E25
+- Hội Hoa Hồng Thập Tự Anh | Societas Rosicruciana in Anglia |  | E5,E7,E25
+- Hội Hoa Hồng Thập Tự Canada | Societas Rosicruciana in Canadiensis | 1876 | E25
+- Hội Hoa Hồng Thập Tự Mỹ | Societas Rosicruciana in America | 1878 | E25
+- Societas Rosicruciana in Civitatibus Foederatis | Societas Rosicruciana in Civitatibus Foederatis | 1878 | E25
+- Fraternitas Rosae Crucis | Fraternitas Rosae Crucis | 1861 | E25
+- Dòng Kabbalah Hoa Hồng Thập Tự | Cabalistic Order of the Rosicrucian | Pháp, 1888 | E25,E32
+- Dòng Hoa Hồng Thập Tự Công giáo | Order of the Temple & the Graal and of the Catholic Order of the Rose-Croix | 1890 | E25
+- Rosicrucian Fellowship | Rosicrucian Fellowship | 1909 | E25
+- Đền Hoa Hồng Thập Tự | Order of the Temple of the Rosy Cross | 1912, đã tan | E25
+- AMORC | Ancient Mystical Order Rosae Crucis | 1915, San Jose | E25
+- Fellowship of the Rosy Cross | Fellowship of the Rosy Cross | 1915 | E25
+- Lectorium Rosicrucianum | Lectorium Rosicrucianum | 1924 | E25
+- Crotona Fellowship | Rosicrucian Order Crotona Fellowship | 1924, đã tan | E25
+- Fraternitas Rosicruciana Antiqua | Fraternitas Rosicruciana Antiqua | 1932 | E25
+- Hội Archeosophical | Archeosophical Society | 1968 | E25
+- Fraternity of the Hidden Light | Fraternity of the Hidden Light | 1982 | E25
+- Confraternity Rosae + Crucis | Confraternity Rosae + Crucis | 1989 | E25
+- Order of the Hermetic Gold and Rose | Order of the Hermetic Gold and Rose | 2002 | E25
+- Sodalitas Rosae + Crucis | Sodalitas Rosae + Crucis | 2003 | E25
+### Tam Điểm và các nghi thức huyền bí | Freemasonry, esoteric rites | hội kín có lễ nhập môn; danh mục nghi thức | E5,E31
+- Nghi thức Scotland Cổ và Được nhận | Ancient and Accepted Scottish Rite | 1801 | E25,E31
+- Nghi thức York | York Rite | Mỹ | E31
+- Nghi thức Pháp | French Rite |  | E31
+- Nghi thức Thuỵ Điển | Swedish Rite | 1759 | E31
+- Nghi thức Scotland Chỉnh lý | Rectified Scottish Rite | 1778 | E25,E31,E32
+- Nghi thức Tuân thủ Nghiêm ngặt | Rite of Strict Observance | 1751 | E31,E32
+- Nghi thức Memphis | Rite of Memphis | 1838 | E31
+- Nghi thức Misraim | Rite of Misraïm | 1805 | E31
+- Nghi thức Memphis-Misraim | Rite of Memphis-Misraïm | 1881 | E25,E31,E32
+- Nghi thức Ai Cập của Cagliostro | Egyptian Rite | 1782 | E31,E32
+- Élus Coëns | Order of Elect Priests of the Universe | Pháp, thế kỷ 18 | E7,E31,E32
+- Nghi thức Swedenborg | Rite of Swedenborg |  | E31
+- Nghi thức Pernety | Pernetty Rite | 1760, Pháp | E31
+- Nghi thức Hermetic Avignon | Hermetic Rite of Avignon | Pháp | E31
+- Nghi thức Philalethes | Philalethes Rite | 1773 | E31
+- Nghi thức Nguyên thuỷ Narbonne | Rite Primitif de Narbonne | 1779 | E31
+- Nghi thức Scotland Triết học | Philosophical Scottish Rite | 1776 | E31
+- Nghi thức Kiến trúc sư châu Phi | African Architect Rite | 1767 | E31
+- Nghi thức Zinnendorf | Zinnendorf Rite | 1770 | E31
+- Nghi thức Schröder | Schröder Rite | 1801, Đức | E31
+- Nghi thức Fessler | Fessler Rite | 1797 | E31
+- Nghi thức Sophisians | Sophisians Rite | 1801, Pháp | E31
+- Nghi thức Chastannier | Chastannier Rite | 1767 | E31
+- Nghi thức Schroepffer | Schroepffer Rite |  | E31
+- Nghi thức Adonhiramite | Adonhiramite Rite | 1781 | E31
+- Nghi thức Emulation | Emulation Rite | Anh | E31
+- Nghi thức cho nữ | Rite of Adoption |  | E31
+### Martin giáo | Martinism | con đường nội tâm từ Saint-Martin, Pháp | E5,E32
+- Phái Martinez | Martinezism | thần thuật | E32
+- Phái Willermoz | Willermozism |  | E32
+- Dòng Martinist | Ordre Martiniste | Paris, thập niên 1880 | E32
+- Dòng Martinist Truyền thống | Ordre Martiniste Traditionnel | 1931 | E32
+- Martinist và Synarchy | Ordre Martiniste et Synarchique |  | E32
+- Dòng Rose+Croix Martinist | Rose+Croix Martinist Order | Canada | E32
+- Martinist-Martinezist cổ | Ancient Order of Martinists-Martinezists | Nga | E32
+- Hội Polaires | Fraternité des Polaires | Pháp | E32
+### Thông thiên học và nhánh tách | Theosophy | Blavatsky và Hội Thông Thiên | E5,E39
+- Hội Thông Thiên Adyar | Theosophical Society Adyar | trụ sở Adyar | E39
+- Hội Thông Thiên Pasadena | Theosophical Society, Pasadena |  | E39
+- Hội Thông Thiên Hargrove | Theosophical Society (Hargrove) |  | E39
+- United Lodge of Theosophists | United Lodge of Theosophists |  | E39
+- Lomaland | Lomaland | cộng đồng Point Loma | E39
+- Dòng Ngôi Sao phương Đông | Order of the Star in the East | gắn với Krishnamurti | E39
+- Giáo hội Công giáo Tự do | Liberal Catholic Church |  | E39
+- Tân Thông thiên học | Neo-Theosophy | Besant và Leadbeater | E39
+- Trường Arcane | Arcane School | Alice Bailey | E39
+- Hoạt động I AM | "I AM" Activity |  | E39
+- Giáo hội Phổ quát và Khải hoàn | Church Universal and Triumphant |  | E39
+- Ariosophy | Ariosophy | huyền bí theo thuyết chủng tộc, Đức Áo | E39
+- Nhân trí học | Anthroposophy | Rudolf Steiner | E5,E25,E39
+- Khoa học tinh thần Martinus | Martinus Spiritual Science |  | E5,E15
+- Giáo lý Chân sư | Masters, Mahatmas |  | E39
+- Bảy thể của con người | Septenary constitution |  | E39
+- Ký ức Akasha | Akashic record |  | E39
+### Các trường ngoài khuôn chung | Independent schools |  | E5
+- Con đường thứ Tư | Fourth Way | Gurdjieff, Ouspensky | E5,E15
+- Chủ nghĩa Truyền thống | Traditionalism | một truyền thống gốc chung | E5
+- Hội Priory of Sion | Priory of Sion | nguồn nhắc trong mục Hoa Hồng Thập Tự | E25
+- Phong trào Thời Đại Mới | New Age |  | E5,E17
+- Phong trào Nữ thần | Goddess movement |  | E5
+- Tân ngoại giáo | Modern paganism |  | E5,E15
+-- Wicca | Wicca | Gardner | E5
+-- Tân Druid | Neo-druidry |  | E5
+-- Phù thuỷ truyền thống | Traditional witchcraft |  | E5
+-- Nghi lễ Odin | Odinic Rite | Anh | E7
+- Tân shaman | Neoshamanism |  | E5,E15
+### Các hội ma thuật nghi lễ | Magical orders | hội nhóm có lễ nhập môn, thực hành nghi lễ | E5,E7
+- Ma thuật nghi lễ | Ceremonial magic |  | E5
+- Dòng Bình Minh Vàng | Hermetic Order of the Golden Dawn | Anh, 1888 | E5,E7,E25
+-- Alpha et Omega | Alpha et Omega |  | E7
+-- Stella Matutina | Stella Matutina |  | E7
+-- Bình Minh Vàng Mỹ | The Hermetic Order of the Golden Dawn, Inc. | 1977 | E7
+-- Thelemic Golden Dawn | Thelemic Order of the Golden Dawn | 1990 | E7
+-- Open Source Golden Dawn | Open Source Order of the Golden Dawn | 2002, ngừng 2019 | E7
+- Huynh đệ Hermetic Luxor | Hermetic Brotherhood of Luxor |  | E7
+- Hermetic Brotherhood of Light | Hermetic Brotherhood of Light |  | E7
+- Huynh đệ Myriam | Brotherhood of Myriam | Ý | E7,E25
+- Thelema | Thelema | đạo do Aleister Crowley lập | E5
+- A∴A∴ | A∴A∴ | 1907 | E7
+- O.T.O. | Ordo Templi Orientis |  | E5,E7
+-- Dòng Typhonian | Typhonian Order |  | E7
+-- New Isis Lodge | New Isis Lodge |  | E7
+- Builders of the Adytum | Builders of the Adytum | 1922 | E7,E25
+- Hội Ánh Sáng Nội Tâm | Fraternity of the Inner Light | 1924 | E7
+- Fraternitas Saturni | Fraternitas Saturni | Đức | E5,E7
+- Nhóm UR | UR Group | Ý, Evola | E5,E7
+- Hội Thule | Thule Society | Đức, dân tộc chủ nghĩa | E5
+- Sangreal Sodality | Sangreal Sodality | 1980 | E7
+- Hội Atheopagan | Atheopagan Society | 2012 | E7
+- Trường Grey | Grey School of Wizardry | California, 2004 | E7
+- Ma thuật hỗn mang | Chaos magick |  | E5
+-- Illuminates of Thanateros | Illuminates of Thanateros |  | E5,E7
+-- Thee Temple ov Psychick Youth | Thee Temple ov Psychick Youth |  | E7
+-- Arcanorium College | Arcanorium College |  | E7
+### Nhóm Satan giáo và Tả đạo | Satanism, Left-hand path | chỉ liệt kê tên | E5,E7
+- Giáo hội Satan | Church of Satan | Mỹ, 1966, LaVey | E5,E7
+- Đền Set | Temple of Set | 1975, Aquino | E5,E7
+- Dòng Chín Góc | Order of Nine Angles | Anh, thập niên 1970 | E7
+### Ngành nghiên cứu | Academic study |  | E5
+- Nghiên cứu học thuật về bí truyền | Academic study of Western esotericism |  | E5

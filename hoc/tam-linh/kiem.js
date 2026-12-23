@@ -6,8 +6,8 @@ for(const m of D){const f=path.join(d,m.id+'.txt');if(!fs.existsSync(f)){m.n=0;m
  L.forEach((l,i)=>{if(!l.startsWith('@ '))return;const c=l.slice(2).split('|').map(x=>x.trim()),w=`${m.id}.txt:${i+1}`;if(c.length!==4)bao(w+' nguồn phải đủ 4 cột');if(ng.has(c[0]))bao(w+' trùng mã nguồn '+c[0]);ng.add(c[0]);if(!/^https?:\/\/\S+$/.test(c[2]||''))bao(w+' link nguồn sai')});
  L.forEach((l,i)=>{const w=`${m.id}.txt:${i+1}`;if(!l.trim()||/^(@|#|\?|!) /.test(l))return;const x=l.match(/^(##|###|-|--) (.+)$/);if(!x){bao(w+' dòng lạ: '+l.slice(0,50));return}
   const c=x[2].split('|').map(s=>s.trim());n++;if(c.length!==4)bao(w+' phải đủ 4 cột, đang có '+c.length);if(!c[0])bao(w+' thiếu tên');
-  const s=(c[3]||'').split(/[,\s]+/).filter(Boolean);if(!s.length)bao(w+' thiếu nguồn');s.forEach(k=>{if(!ng.has(k))bao(w+' mã nguồn chưa khai: '+k)});
-  if(x[1][0]==='#')cha=c[0];else{const k=cha+'|'+c[0].toLowerCase();if(da.has(k))bao(w+' trùng mục trong cùng nhánh: '+c[0]);da.add(k)}});
+  const s=(c[3]||'').split(/[,\s]+/).filter(Boolean);if(!s.length&&x[1][0]!=='#')bao(w+' thiếu nguồn');s.forEach(k=>{if(!ng.has(k))bao(w+' mã nguồn chưa khai: '+k)});
+  if(x[1][0]==='#')cha=c[0]+i;else if(x[1]==='-'){const k=cha+'|'+c[0].toLowerCase();if(da.has(k))bao(w+' trùng mục trong cùng nhánh: '+c[0]);da.add(k)}});
  m.n=n;m.v=bam(t);tong+=n;console.log(m.id,m.t,n+' mục',ng.size+' nguồn')}
 if(loi){console.log('Có '+loi+' lỗi, chưa ghi gì.');process.exit(1)}
 const p=path.join(d,'danh-sach.js'),dau=fs.readFileSync(p,'utf8').split('\n')[0],ra=dau+'\nwindow.TL_MON=[\n'+D.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n';fs.writeFileSync(p,ra);

@@ -1,0 +1,588 @@
+@ D1 | List of religions and spiritual traditions | https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions | Wikipedia
+@ D2 | List of new religious movements | https://en.wikipedia.org/wiki/List_of_new_religious_movements | Wikipedia
+@ D10 | List of modern pagan movements | https://en.wikipedia.org/wiki/List_of_modern_pagan_movements | Wikipedia
+@ D21 | Australian Aboriginal religion and mythology | https://en.wikipedia.org/wiki/Australian_Aboriginal_religion_and_mythology | Wikipedia
+@ D15 | Cargo cult | https://en.wikipedia.org/wiki/Cargo_cult | Wikipedia
+@ D16 | Shamanism in Siberia | https://en.wikipedia.org/wiki/Shamanism_in_Siberia | Wikipedia
+@ D6 | Hindu denominations | https://en.wikipedia.org/wiki/Hindu_denominations | Wikipedia
+@ D17 | Greco-Roman mysteries | https://en.wikipedia.org/wiki/Greco-Roman_mysteries | Wikipedia
+@ D18 | Gnosticism | https://en.wikipedia.org/wiki/Gnosticism | Wikipedia
+@ D20 | Iranian religions | https://en.wikipedia.org/wiki/Iranian_religions | Wikipedia
+## Tôn giáo bản địa châu Phi | African traditional religions | Tín ngưỡng tổ tiên và thần linh của từng dân tộc châu Phi | D1
+### Tây, Đông, Bắc Phi và Sừng châu Phi | non-Bantu peoples |  | D1
+- Tín ngưỡng người Abwoi | Abwoi religion |  | D1
+- Tín ngưỡng người Acholi | Acholi religion |  | D1
+- Tín ngưỡng người Afizere | Afizere religion |  | D1
+- Tín ngưỡng người Akan (Akom) | Akom religion |  | D1
+- Tín ngưỡng người Azande | Azande religion |  | D1
+- Tín ngưỡng người Bafia | Bafia religion |  | D1
+- Tín ngưỡng người Baka | Baka religion |  | D1
+- Tín ngưỡng người Baoule | Baoule religion |  | D1
+- Tín ngưỡng người Bari | Bari religion |  | D1
+- Tín ngưỡng người Bassa | Bassa religion |  | D1
+- Tín ngưỡng người Biri | Biri religion |  | D1
+- Tín ngưỡng người Bobo | Bobo religion |  | D1
+- Tín ngưỡng người Bwa | Bwa religion |  | D1
+- Tín ngưỡng người Chamba | Chamba religion |  | D1
+- Tín ngưỡng người Dahomey | Dahomean religion |  | D1
+- Tín ngưỡng người Damara | Damara religion |  | D1
+- Tín ngưỡng người Dan | Dan religion |  | D1
+- Tín ngưỡng người Dinka | Dinka religion |  | D1
+- Tín ngưỡng người Dogon | Dogon religion |  | D1
+- Tín ngưỡng người Ebira | Ebira religion |  | D1
+- Tín ngưỡng người Edo | Edo religion |  | D1
+- Tín ngưỡng người Efik | Efik religion |  | D1
+- Tín ngưỡng người Ekoi | Ekoi religion |  | D1
+- Tín ngưỡng người Esan | Esan religion |  | D1
+- Tín ngưỡng người Fali | Fali religion |  | D1
+- Tín ngưỡng người Frafra | Frafra religion |  | D1
+- Tín ngưỡng người Gbagyi | Gbagyi religion |  | D1
+- Tín ngưỡng người Hadza | Hadza religion |  | D1
+- Tín ngưỡng người Idoma | Idoma religion |  | D1
+- Tín ngưỡng người Ijaw | Ijaw religion |  | D1
+- Tín ngưỡng người Jola | Jola religion |  | D1
+- Tín ngưỡng người Khoekhoe | Khoekhoen religion |  | D1
+- Tín ngưỡng người Kissi | Kissi religion |  | D1
+- Tín ngưỡng người Kono | Kono religion |  | D1
+- Tín ngưỡng người Koore | Koore religion |  | D1
+- Tín ngưỡng người Krahn | Krahn religion |  | D1
+- Tín ngưỡng người Kuku | Kuku religion |  | D1
+- Tín ngưỡng người Libya-Berber | Libyco-Berber religion |  | D1
+- Tín ngưỡng người Lobi | Lobi religion |  | D1
+- Tín ngưỡng người Maasai | Maasai religion |  | D1
+- Tín ngưỡng người Madi | Madi religion |  | D1
+- Tín ngưỡng người Manjak | Manjak religion |  | D1
+- Tín ngưỡng người Moba | Moba religion |  | D1
+- Tín ngưỡng người Mursi | Mursi religion |  | D1
+- Tín ngưỡng người Nso | Nso religion |  | D1
+- Tín ngưỡng người Nuer | Nuer religion |  | D1
+- Tín ngưỡng người Oropom | Oropom religion |  | D1
+- Tín ngưỡng người Otuho | Otuho religion |  | D1
+- Tín ngưỡng người Safwa | Safwa religion |  | D1
+- Tín ngưỡng người Samburu | Samburu religion |  | D1
+- Tín ngưỡng người San | San religion |  | D1
+- Tín ngưỡng người ǃKung | ǃKung religion |  | D1
+- Tín ngưỡng người Serer | Serer religion |  | D1
+- Tín ngưỡng người Sidama | Sidama religion |  | D1
+- Tín ngưỡng người Surma | Surma religion |  | D1
+- Tín ngưỡng người Tammari | Tammari religion |  | D1
+- Tín ngưỡng người Temne | Temne religion |  | D1
+- Tín ngưỡng người Turkana | Turkana religion |  | D1
+- Tín ngưỡng người Urhobo | Urhobo religion |  | D1
+- Bori |  | lễ nhập hồn của người Hausa | D1
+- Odinani | Odinala/Odinani | của người Igbo | D1
+- Vodun Tây Phi | Vodun |  | D1
+- Đạo Yoruba | Yoruba religion | thờ các orisha | D1
+- Waaqeffanna |  | của người Oromo | D1
+- Phù thủy ở Ghana | Ghanaian witchcraft |  | D1
+- Hyel |  |  | D1
+- Inam |  |  | D1
+- Hội Nyongo | Nyongo Society |  | D1
+- Yakan |  |  | D1
+- Tín ngưỡng bản địa Zimbabwe | Indigenous religion in Zimbabwe |  | D1
+### Các dân tộc Bantu | Bantu religion | Trung, Đông và Nam Phi | D1
+- Tín ngưỡng người Abagusii | Abagusii religion |  | D1
+- Tín ngưỡng người Akamba | Akamba religion |  | D1
+- Tín ngưỡng người AmaMpondomise | AmaMpondomise religion |  | D1
+- Tín ngưỡng người Balondo | Balondo religion |  | D1
+- Tín ngưỡng người Baluba | Baluba religion |  | D1
+- Tín ngưỡng người Bamileke | Bamileke religion |  | D1
+- Tín ngưỡng người Bamum | Bamum religion |  | D1
+- Tín ngưỡng người Banyole | Banyole religion |  | D1
+- Tín ngưỡng người Bubi | Bubi religion |  | D1
+- Tín ngưỡng người Bushongo | Bushongo religion |  | D1
+- Tín ngưỡng người Chokwe | Chokwe religion |  | D1
+- Tín ngưỡng người Duala | Duala religion |  | D1
+- Tín ngưỡng người Embu | Embu religion |  | D1
+- Tín ngưỡng người Fipa | Fipa religion |  | D1
+- Tín ngưỡng người Furiiru | Furiiru religion |  | D1
+- Tín ngưỡng người Giriama | Giriama religion |  | D1
+- Tín ngưỡng người Herero | Herero religion |  | D1
+- Tín ngưỡng người Himba | Himba religion |  | D1
+- Tín ngưỡng người Kikuyu | Kikuyu religion |  | D1
+- Tín ngưỡng người Kongo | Kongo religion |  | D1
+- Tín ngưỡng người Kwe | Kwe religion |  | D1
+- Tín ngưỡng người Luhya | Luhya religion |  | D1
+- Tín ngưỡng người Luvale | Luvale religion |  | D1
+- Tín ngưỡng người Makua | Makua religion |  | D1
+- Tín ngưỡng người Mbole | Mbole religion |  | D1
+- Tín ngưỡng người Nyakyusa | Nyakyusa religion |  | D1
+- Tín ngưỡng người Ovambo | Ovambo religion |  | D1
+- Tín ngưỡng người Pedi | Pedi religion |  | D1
+- Tín ngưỡng người Songye | Songye religion |  | D1
+- Tín ngưỡng người Suku | Suku religion |  | D1
+- Tín ngưỡng người Swazi | Swazi religion |  | D1
+- Tín ngưỡng người Tonga | Tonga religion |  | D1
+- Tín ngưỡng người Tsonga | Tsonga religion |  | D1
+- Tín ngưỡng người Xhosa | Xhosa religion |  | D1
+- Tín ngưỡng người Zulu | Zulu religion |  | D1
+- Badimo |  | tổ tiên của người Tswana | D1
+- Bwiti |  | dùng rễ iboga, ở Gabon | D1
+- Nyau |  | hội múa mặt nạ của người Chewa | D1
+- Oro | Oro Religion |  | D1
+- Vanruvairuwa |  |  | D1
+- Phù thủy Makonde | Makonde witchcraft |  | D1
+- Phù thủy Ndau | Ndau witchcraft |  | D1
+### Phong trào mới ở châu Phi | African new movements |  | D1
+- Godian giáo | Godianism |  | D1,D2
+- Dini Ya Msambwa |  |  | D1
+- Hauka |  |  | D1
+- Igbe | Igbe religion |  | D1
+- Mumbo giáo | Mumboism |  | D1
+- Mungiki |  | ở Kenya | D1
+- Ausar Auset | Ausar Auset Society | lấy cảm hứng Ai Cập cổ | D1,D2,D10
+## Tôn giáo gốc Phi ở châu Mỹ | African diaspora religions | Đạo của người gốc Phi, pha Công giáo và tín ngưỡng bản địa | D1
+### Vùng Caribê | Caribbean |  | D1
+- Vodou Haiti | Haitian Vodou |  | D1
+- Vodú Cuba | Cuban Vodú |  | D1
+- Vudú Dominica | Dominican Vudú |  | D1
+- Santería |  | Cuba, gốc Yoruba | D1
+- Palo |  | Cuba, gốc Kongo | D1
+- Abakuá |  | hội kín nam, Cuba | D1
+- Arará |  |  | D1
+- Espiritismo |  | chiêu hồn | D1
+- Obeah |  |  | D1
+- Myal |  | Jamaica | D1
+- Kumina |  | Jamaica | D1
+- Convince |  | Jamaica | D1
+- Đạo người Maroon Jamaica | Jamaican Maroon religion |  | D1
+- Trinidad Orisha |  |  | D1
+- Rada |  |  | D1
+- Kélé |  | Saint Lucia | D1
+- Montamentu |  | Curaçao | D1
+- Rastafari |  | Jamaica, từ thập niên 1930 | D2
+### Brazil và Nam Mỹ | South America |  | D1
+- Candomblé |  | Brazil | D1
+- Umbanda |  | Brazil, pha chiêu hồn | D1,D2
+- Quimbanda |  | Brazil | D1
+- Batuque |  | Brazil | D1
+- Tambor de Mina |  | Brazil | D1
+- Jarê |  | Brazil | D1
+- Encantaria |  | Brazil | D1
+- Birongo |  |  | D1
+- Santidade de Jaguaripe | Sanctity of Jaguaripe | Brazil thời thuộc địa | D1
+- Winti |  | Suriname | D1
+- Comfa |  | Guyana | D1
+### Bắc Mỹ | North America |  | D1
+- Voodoo Louisiana | Louisiana Voodoo |  | D1
+- Hoodoo |  | phép dân gian người Mỹ gốc Phi | D1
+- Tổng giáo phận Phi châu | African Theological Archministry |  | D2
+## Tôn giáo bản địa Bắc Mỹ | Native American religions | Tín ngưỡng của người bản địa Bắc Mỹ, mỗi bộ tộc một khác | D1
+### Theo dân tộc | By people |  | D1
+- Tín ngưỡng người Achomawi | Achomawi religion |  | D1
+- Tín ngưỡng người Acjachemen | Acjachemen religion |  | D1
+- Tín ngưỡng người Alaska bản địa | Alaska Native religion |  | D1
+- Tín ngưỡng người Anishinaabe | Anishinaabe religion |  | D1
+- Tín ngưỡng người Apache | Apache religion |  | D1
+- Tín ngưỡng người Blackfoot | Blackfoot religion |  | D1
+- Tín ngưỡng người Caddo | Caddo religion |  | D1
+- Tín ngưỡng người Calusa | Calusa religion |  | D1
+- Tín ngưỡng người Cree | Cree religion |  | D1
+- Tín ngưỡng người Croatan | Croatan religion |  | D1
+- Tín ngưỡng người Crow | Crow religion |  | D1
+- Tín ngưỡng người Gwich'in | Gwich'in religion |  | D1
+- Tín ngưỡng người Illinois | Illinois religion |  | D1
+- Tín ngưỡng người Iroquois | Iroquoian religion |  | D1
+- Tín ngưỡng người Karankawa | Karankawa religion |  | D1
+- Tín ngưỡng người Mandan | Mandan religion |  | D1
+- Tín ngưỡng người Mi'kmaq | Mi'kmaq religion |  | D1
+- Tín ngưỡng người Mohave | Mohave religion |  | D1
+- Tín ngưỡng người Navajo | Navajo religion |  | D1
+- Tín ngưỡng người Omaha | Omaha religion |  | D1
+- Tín ngưỡng người Osage | Osage religion |  | D1
+- Tín ngưỡng người Penobscot | Penobscot religion |  | D1
+- Tín ngưỡng người Pericues | Pericues religion |  | D1
+- Tín ngưỡng người Pueblo | Pueblo religion |  | D1
+- Tín ngưỡng người Seminole | Seminole religion |  | D1
+- Tín ngưỡng người Seri | Seri religion |  | D1
+- Tín ngưỡng người Sioux | Sioux religion |  | D1
+- Tín ngưỡng người Taensa | Taensa religion |  | D1
+- Tín ngưỡng người Tlingit | Tlingit religion |  | D1
+- Tín ngưỡng người Wiyot | Wiyot religion |  | D1
+- Tín ngưỡng người Yaqui | Yaqui religion |  | D1
+- Kuksu |  | lễ của các tộc ở California | D1
+- Phức hợp Nghi lễ Đông Nam | Southeastern Ceremonial Complex | thời các gò đất cổ | D1
+### Phong trào tôn giáo bản địa | Native movements |  | D2
+- Vũ điệu Hồn ma | Ghost Dance | từ 1889 | D2
+- Vũ điệu Mặt trời | Sun Dance |  | D2
+- Đạo Nhà Dài | Longhouse Religion | lập 1797 | D2
+- Washat (Người Mộng) | Washat Dreamers Religion |  | D1,D2
+- Hội Keetoowah | Keetoowah Society |  | D2
+## Tôn giáo bản địa Trung và Nam Mỹ | Indigenous religions of Latin America | Tín ngưỡng các dân tộc từ Mexico tới Patagonia | D1
+### Trung Mỹ còn thực hành | Mesoamerica, living |  | D1
+- Tín ngưỡng người Cora | Cora religion |  | D1
+- Tín ngưỡng người Huichol | Huichol religion |  | D1
+- Tín ngưỡng người Mixe | Mixe religion |  | D1
+- Tín ngưỡng người Tepehuan | Tepehuan religion |  | D1
+- Tín ngưỡng người Tlapanec | Tlapanec religion |  | D1
+- Tín ngưỡng người Totonac | Totonac religion |  | D1
+- Tín ngưỡng người Zapotec | Zapotec religion |  | D1
+- Tín ngưỡng người Garifuna | Garifuna religion |  | D1
+- Tín ngưỡng người Maleku | Maleku religion |  | D1
+- Tín ngưỡng người Pech | Pech religion |  | D1
+- Mama Tata |  | của người Ngäbe, Panama | D1
+- Nagual | Nagualism | tin người có linh vật song hành | D1
+### Andes và Nam Mỹ | Andes, Amazon and the south |  | D1
+- Tín ngưỡng người Andes | Andean religion |  | D1
+- Tín ngưỡng người Ache | Ache religion |  | D1
+- Tín ngưỡng người Akawaio | Akawaio religion |  | D1
+- Tín ngưỡng người Andoque | Andoque religion |  | D1
+- Tín ngưỡng người Arhuaco | Arhuaco religion |  | D1
+- Tín ngưỡng người Atacama | Atacama religion |  | D1
+- Tín ngưỡng người Bororo | Bororo religion |  | D1
+- Tín ngưỡng người Guarayos | Guarayos religion |  | D1
+- Tín ngưỡng người Guayupe | Guayupe religion |  | D1
+- Tín ngưỡng người Huaorani | Huaorani religion |  | D1
+- Tín ngưỡng người Hupda | Hupda religion |  | D1
+- Tín ngưỡng người Jivaro | Jivaroan religion |  | D1
+- Tín ngưỡng người Kayabi | Kayabi religion |  | D1
+- Tín ngưỡng người Kalapalo | Kalapalo religion |  | D1
+- Tín ngưỡng người Kalinago | Kalinago religion |  | D1
+- Tín ngưỡng người Kichwa | Kichwa religion |  | D1
+- Tín ngưỡng người Kogi | Kogi religion |  | D1
+- Tín ngưỡng người Kuikoro | Kuikoro religion |  | D1
+- Tín ngưỡng người Lokono | Lokono religion |  | D1
+- Tín ngưỡng người Mapuche | Mapuche religion |  | D1
+- Tín ngưỡng người Matses | Matses religion |  | D1
+- Tín ngưỡng người Muisca | Muisca religion |  | D1
+- Tín ngưỡng người Muzo | Muzo religion |  | D1
+- Tín ngưỡng người Parakanã | Parakanã religion |  | D1
+- Tín ngưỡng người Pemon | Pemon religion |  | D1
+- Tín ngưỡng người Piaroa | Piaroa religion |  | D1
+- Tín ngưỡng người Puruhá | Puruhá religion |  | D1
+- Tín ngưỡng người Q'ero | Q'ero religion |  | D1
+- Tín ngưỡng người Rikbaktsa | Rikbaktsa religion |  | D1
+- Tín ngưỡng người Taino | Taino religion |  | D1
+- Tín ngưỡng người Tairona | Tairona religion |  | D1
+- Tín ngưỡng người Tapirape | Tapirape religion |  | D1
+- Tín ngưỡng người Tehuelche | Tehuelche religion |  | D1
+- Tín ngưỡng người Ticuna | Ticuna religion |  | D1
+- Tín ngưỡng người Toba | Toba religion |  | D1
+- Tín ngưỡng người Wai-Wai | Wai-Wai religion |  | D1
+- Tín ngưỡng người Wapishana | Wapishana religion |  | D1
+- Tín ngưỡng người Warao | Warao religion |  | D1
+- Tín ngưỡng người Wari' | Wari' religion |  | D1
+- Tín ngưỡng người Wayuu | Wayuu religion |  | D1
+- Tín ngưỡng người Yaruro | Yaruro religion |  | D1
+- Tín ngưỡng người Marajoara | Marajoara religion |  | D1
+## Tôn giáo bản địa châu Úc và châu Đại Dương | Religions of Australia and Oceania | Tín ngưỡng thổ dân Úc và các đảo Thái Bình Dương | D21
+### Thổ dân Úc | Australian Aboriginal religion |  | D21
+- Thời Mộng (Dreaming) | Dreamtime | thời tổ tiên tạo ra đất đai | D21
+- Đường ca | Songlines | đường đi của tổ tiên ghi bằng bài hát | D21
+- Rắn Cầu vồng | Rainbow Serpent | có nhiều tên theo vùng | D21
+-- Kanmare |  | Boulia, Queensland | D21
+-- Tulloun |  | Mount Isa | D21
+-- Andrenjinyi |  | sông Pennefather | D21
+-- Takkan |  | Maryborough | D21
+-- Targan |  | Brisbane | D21
+-- Kurreah |  | Broken Hill | D21
+-- Wawi |  | Riverina | D21
+-- Neitee và Yeutta | Neitee and Yeutta | Wilcannia | D21
+-- Myndie |  | Melbourne | D21
+-- Arkaroo |  | dãy Flinders | D21
+-- Wagyl | Wogal/Wagyl | Perth | D21
+-- Wanamangura |  | Laverton | D21
+-- Kajura |  | Carnarvon | D21
+-- Numereji |  | Kakadu | D21
+- Bunyip |  | quái vật đầm nước, tây Victoria | D21
+- Thời Mộng Murrinh-Patha | Murrinh-Patha Dreaming | Wadeye | D21
+- Bà già Mutjinga | Mutjinga | Murrinh-Patha | D21
+- Thời Mộng Pintupi | Pintupi Dreaming | sa mạc Gibson | D21
+- Tingari |  | tổ tiên của người Pintupi | D21
+- Chị em Wawalag | Wawalag sisters | Arnhem Land | D21
+- Mimi | Mimis | tinh linh, Arnhem Land | D21
+- Tín ngưỡng Yolngu | Yolngu mythology | Arnhem Land | D21
+- Tang lễ Sorry Business | Sorry Business |  | D21
+- Lễ xông khói | smoking ceremony |  | D21
+### Polynesia và Micronesia | Polynesia and Micronesia |  | D1
+- Tín ngưỡng người Hawaii | Hawaiian religion |  | D1
+- Tín ngưỡng người Maori | Maori religion |  | D1
+- Tín ngưỡng người Carolines | Carolinian religion |  | D1
+- Tín ngưỡng người Chamorro | Chamorro religion |  | D1
+- Tín ngưỡng người Chuuk | Chuukese religion |  | D1
+- Tín ngưỡng người Nauru | Nauruan indigenous religion |  | D1
+- Arioi |  | hội tu kín ở Tahiti | D1
+- Tala-ē-fonua |  | tín ngưỡng cổ Tonga | D1
+- Modekngei |  | ở Palau, pha Kitô giáo | D1,D2
+- Huna |  | thuật Mới đặt tên Hawaii, 1936 | D2
+### Đạo hàng hóa | Cargo cults | tin tổ tiên sẽ mang hàng hóa tới | D15
+- Phong trào Tuka | Tuka Movement | Fiji | D15
+- Đạo Khoai môn | Taro Cult | Papua New Guinea | D15
+- Cơn cuồng Vailala | Vailala Madness | Papua New Guinea, 1919–1922 | D15
+- John Frum | John Frum movement | Tanna, Vanuatu | D15
+- Tom Navy | Tom Navy cult | Tanna, Vanuatu | D15
+- Phong trào Hoàng thân Philip | Prince Philip Movement | Tanna, thờ Hoàng thân Philip | D15
+- Hội Hahalis | Hahalis Welfare Society | đảo Buka | D15
+- Turaga | Turaga movement | đảo Pentecost | D15
+- Đạo Yali | Yali's cargo cult | Madang | D15
+- Phong trào Paliau | Paliau movement | đảo Manus | D15
+- Hội Peli | Peli association | Papua New Guinea | D15
+- Pomio Kivung |  | Papua New Guinea | D15
+- Đạo Johnson | Johnson cult | Papua New Guinea, 1964 | D15
+- Makasol |  | Papua New Guinea | D2
+## Shaman giáo Siberia, Bắc Cực và Bắc Âu | Siberian and Arctic shamanism | Thầy shaman đánh trống, xuất hồn, nói chuyện với thần linh | D16
+### Theo dân tộc | By people |  | D16
+- Shaman Nganasan | Nganasan | có thầy bắt chước gấu trắng | D16
+- Shaman Ket | Ket |  | D16
+- Shaman Nivkh | Nivkh (ch'am) | đảo Sakhalin | D16
+- Shaman Oroqen | Oroqen | đông bắc Trung Quốc | D16
+- Shaman Evenki | Evenki |  | D16
+- Shaman Daur | Daghur |  | D16
+- Shaman Hách Triết | Hezhe | có truyện nữ shaman Nisan | D16
+- Shaman Tofalar (Karagas) | Tofalar |  | D16
+- Shaman Buryat | Buryat (böö) |  | D16
+- Shaman Khanty-Mansi | Khanty-Mansi (ńajt) |  | D16
+- Shaman Altai | Altai Turk (qam) |  | D16
+- Shaman Inuit | Inuit |  | D16
+- Shaman Yupik | Yupik |  | D16
+- Noaidi người Sámi | Sámi noaidi | có trống và hát joik | D16
+### Mông Cổ và Đột Quyết | Mongolic and Turkic | thờ Trời xanh Tengri | D10
+- Tengri giáo Mông Cổ | Mongolian shamanism (Tengerism) |  | D10
+- Shaman giáo Vàng | Yellow Shamanism | pha Phật giáo Tây Tạng | D1
+- Burkhan giáo (Đạo Trắng) | Burkhanism (Ak Jang) | vùng Altai | D2,D10
+- Tân Tengri giáo | Neo-Tengrism |  | D1
+- Aar Aiyy | Aar Aiyy Faith | người Yakut | D10
+- Aiyy | Aiyy Faith |  | D2,D10
+- Aiyy Tangara | Aiyy Tangara Faith |  | D10
+- Tengir Ordo |  | Kyrgyzstan | D10
+- Vattisen Yaly |  | người Chuvash | D10
+## Tôn giáo bản địa Đông Á | Indigenous religions of East Asia | Đạo của các dân tộc ít người Trung Quốc và Đài Loan | D1
+### Tây Nam Trung Quốc | Southwest China |  | D1
+- Tất Ma giáo | Bimoism | của người Di | D1
+- Bản Chủ giáo | Benzhuism | của người Bạch | D1
+- Đông Ba giáo | Dongba | của người Nạp Tây | D1
+- Đạt Ba | Daba | của người Mosuo | D1
+- Đinh Ba | Dingba |  | D1
+- Tín ngưỡng dân gian người Khương | Qiang folk religion |  | D1
+- Tín ngưỡng người Hà Nhì | Hani religion |  | D1
+- Tín ngưỡng người Cảnh Pha | Jingpo religion |  | D1
+### Thổ dân Đài Loan | Taiwanese indigenous |  | D1
+- Tín ngưỡng người Amis | Amis religion |  | D1
+- Tín ngưỡng người Kanakanavu | Kanakanavu religion |  | D1
+- Tín ngưỡng người Paiwan | Paiwan religion |  | D1
+- Tín ngưỡng người Sakizaya | Sakizaya religion |  | D1
+- Tín ngưỡng người Taivoan | Taivoan religion |  | D1
+- Tín ngưỡng người Tao | Tao religion |  | D1
+## Tôn giáo bản địa Đông Nam Á | Indigenous religions of Southeast Asia | Thờ thần linh, tổ tiên ở lục địa và các đảo (trừ Việt Nam) | D1
+### Lục địa | Mainland |  | D1
+- Nat và dân gian Myanmar | Burmese folk religion | thờ các thần Nat | D1
+- Vật linh Karen | Karen animism |  | D1
+- Krama |  | của người Mro | D1
+- Tín ngưỡng người Mro | Mro religion |  | D1
+- Tín ngưỡng người Môn | Mon religion |  | D1
+- Vật linh Tampuan | Tampuan animism | Campuchia | D1
+- Vật linh Ta Oi | Ta Oi animism |  | D1
+- Vật linh Pacoh | Pacoh animism |  | D1
+- Tín ngưỡng người Bru | Bru religion |  | D1
+- Kan Khwan |  |  | D1
+### Mã Lai | Malaysia |  | D1
+- Momolianism |  | của người Kadazan-Dusun, Sabah | D1
+- Pengarap Iban |  | của người Iban | D1
+- Datuk Keramat |  | thờ thần đất, pha người Hoa | D1
+- Tín ngưỡng người Jakun | Jakun religion |  | D1
+- Tín ngưỡng người Melanau | Melanau religion |  | D1
+- Tín ngưỡng người Murut | Murut religion |  | D1
+- Tín ngưỡng người Orang Kanaq | Orang Kanaq religion |  | D1
+- Tín ngưỡng người Orang Seletar | Orang Seletar religion |  | D1
+- Tín ngưỡng người Semai | Semai religion |  | D1
+- Tín ngưỡng người Semaq Beri | Semaq Beri religion |  | D1
+- Tín ngưỡng người Senoi | Senoi religion |  | D1
+- Tín ngưỡng người Temuan | Temuan religion |  | D1
+### Indonesia |  |  | D1
+- Kejawen | Kejawèn | tâm linh Java | D1
+- Kapitayan |  | đạo cổ Java | D1
+- Sunda Wiwitan |  | của người Sunda | D1
+- Adat Pu'un |  |  | D1
+- Aluk To Dolo | Aluk | của người Toraja | D1
+- Marapu |  | đảo Sumba | D1
+- Pemena Karo | Karo Pemena | của người Karo | D1
+- Jingi Tiu |  | đảo Savu | D1
+- Wai Apu | Wai Apu religion |  | D1
+- Phong trào Saminism | Saminism Movement | Java | D1
+- Tín ngưỡng người Batak (Sumatra) | Batak (Sumatra) religion |  | D1
+- Tín ngưỡng người Dayak | Dayak religion |  | D1
+- Tín ngưỡng người Kendayan | Kendayan religion |  | D1
+- Tín ngưỡng người Rejang | Rejang religion |  | D1
+- Tín ngưỡng người Rote | Rotenese religion |  | D1
+- Tín ngưỡng người Sangir | Sangirese religion |  | D1
+- Tín ngưỡng người Sumbawa | Sumbawa religion |  | D1
+### Philippines |  |  | D1
+- Tín ngưỡng người Batak (Palawan) | Batak (Palawan) religion |  | D1
+- Tín ngưỡng người Bicol | Bicolano religion |  | D1
+- Tín ngưỡng người Blaan | Blaan religion |  | D1
+- Tín ngưỡng người Capiznon | Capiznon religion |  | D1
+- Tín ngưỡng người Cuyunon | Cuyunon religion |  | D1
+- Tín ngưỡng người Gaddang | Gaddang religion |  | D1
+- Tín ngưỡng người Ifugao | Ifugao religion |  | D1
+- Tín ngưỡng người Ilocano | Ilocano religion |  | D1
+- Tín ngưỡng người Itneg | Itneg religion |  | D1
+- Tín ngưỡng người Kalinga | Kalinga religion |  | D1
+- Tín ngưỡng người Kankanaey | Kankanaey religion |  | D1
+- Tín ngưỡng người Karay-a | Karay-a religion |  | D1
+- Tín ngưỡng người Mangyan | Mangyan religion |  | D1
+- Tín ngưỡng người Palawan | Palawan religion |  | D1
+- Tín ngưỡng người Pangasinan | Pangasinan religion |  | D1
+- Tín ngưỡng người Sama Bajau | Sama Bajau religion |  | D1
+- Tín ngưỡng người Sambal | Sambal religion |  | D1
+- Tín ngưỡng người Subanon | Subanon religion |  | D1
+- Tín ngưỡng người Tagalog | Tagalog religion |  | D1
+- Tín ngưỡng người Tagbanwa | Tagbanwa religion |  | D1
+- Tín ngưỡng người Tboli | Tboli religion |  | D1
+- Tín ngưỡng người Teduray | Teduray religion |  | D1
+- Tín ngưỡng người Visayas | Visayan religion |  | D1
+## Tôn giáo bản địa Nam Á | Indigenous religions of South Asia | Đạo của các bộ tộc Ấn Độ, Nepal, Bangladesh, Pakistan | D1
+### Trung và Đông Ấn | Central and East India |  | D1
+- Sarna | Sarnaism | thờ rừng thiêng | D1
+- Sari Dharam |  | của người Santal | D1
+- Tín ngưỡng người Asur | Asur religion |  | D1
+- Tín ngưỡng người Birhor | Birhor traditional religion |  | D1
+- Tín ngưỡng người Sora | Sora traditional beliefs |  | D1
+- Tín ngưỡng Nagpuria | Nagpuria religion |  | D1
+- Satya Mahima | Satya Mahima Dharma |  | D1
+### Đông Bắc Ấn | Northeast India |  | D1
+- Donyi-Polo | Donyipoloism | thờ Mặt trời và Mặt trăng | D1
+- Sanamahi | Sanamahism | của người Meitei, Manipur | D1
+- Niam Khasi | Ka Niam Khasi | của người Khasi | D1
+- Niamtre |  | của người Jaintia | D1
+- Songsarek |  | của người Garo | D1
+- Bathou | Bathouism | của người Bodo | D1
+- Sakhua |  | đạo cổ người Mizo | D1
+- Heraka |  | của người Naga | D1
+- Tingkao Ragwang Chapriak |  |  | D1
+- Pfutsana |  |  | D1
+- Nyezi-No |  |  | D1
+- Lalpa Kohhran Thar |  |  | D1
+- Tín ngưỡng người Biate | Biate religion |  | D1
+- Tín ngưỡng người Chang | Chang religion |  | D1
+- Tín ngưỡng người Chutia | Chutia religion |  | D1
+- Tín ngưỡng người Maring | Maring religion |  | D1
+- Tín ngưỡng người Miji | Miji religion |  | D1
+- Tín ngưỡng người Nocte | Nocte religion |  | D1
+- Tín ngưỡng người Reang | Reang religion |  | D1
+- Tín ngưỡng người Tangsa | Tangsa religion |  | D1
+- Tín ngưỡng người Wancho | Wancho religion |  | D1
+- Tín ngưỡng người Toto | Toto religion |  | D1
+- Tín ngưỡng người Nicobar | Nicobarese traditional religion |  | D1
+### Himalaya và Tây Bắc | Himalaya and northwest |  | D1
+- Kirat Mundhum | Kiratism | Nepal và Sikkim | D1
+- Shaman Gurung | Gurung shamanism | Nepal | D1
+- Tín ngưỡng người Tharu | Tharu religion | Nepal | D1
+- Tín ngưỡng Banrawat | Banrawat religion |  | D1
+- Đạo người Kalash | Kalash religion | Pakistan | D1
+- Đạo người Nuristan | Nuristani religion |  | D6
+- Tín ngưỡng dân gian Punjab | Punjabi folk religion |  | D1
+## Tôn giáo cổ đại Cận Đông | Ancient Near Eastern religions | Các đạo cổ nay không còn theo như xưa | D1
+### Ai Cập và châu Phi cổ | Egypt and ancient Africa |  | D1
+- Tôn giáo Ai Cập cổ | Egyptian religion |  | D1
+- Tôn giáo Aksum | Aksumite religion |  | D1
+- Tôn giáo Guanche | Guanche religion | quần đảo Canary | D1
+- Tôn giáo Punic | Punic religion | Carthage | D1
+### Lưỡng Hà | Mesopotamia |  | D1
+- Tôn giáo Babylon | Babylonian religion |  | D1
+- Tôn giáo Assyria | Assyrian religion |  | D1
+- Tôn giáo Harran | Harranian religion |  | D1
+- Tôn giáo Sabian | Sabian religion |  | D1
+### Levant và Ả Rập | Levant and Arabia |  | D1
+- Tôn giáo Canaan | Canaanite religion |  | D1
+- Yahweh giáo | Yahwism | Israel thời cổ | D1
+- Tôn giáo Ebla | Eblaite religion |  | D1
+- Tôn giáo Amorite | Amorite religion |  | D1
+- Tôn giáo Midian | Midianite religion |  | D1
+- Tôn giáo Nabatea | Nabataean religion |  | D1
+- Đa thần Ả Rập | Arabian paganism |  | D1
+- Đa thần Nam Ả Rập | South Arabian paganism |  | D1
+- Shaman Bedouin | Beduin shamanism |  | D1
+### Tiểu Á và Iran cổ | Anatolia and Iran |  | D1
+- Tôn giáo Hitti | Hittite religion |  | D1
+- Tôn giáo Hatti | Hattian religion |  | D1
+- Tôn giáo Luwi | Luwian religion |  | D1
+- Tôn giáo Pala | Palà religion |  | D1
+- Tôn giáo Lydia | Lydian religion |  | D1
+- Tôn giáo Phrygia | Phrygian religion |  | D1
+- Tôn giáo Iran cổ | Ancient Iranian religion |  | D1
+- Tôn giáo Ấn-Iran nguyên thủy | Proto-Indo-Iranian religion | giới học giả phục dựng | D1
+- Tôn giáo Scythia | Scythian religion |  | D1
+- Tôn giáo Tochari | Tocharian religion |  | D1
+## Tôn giáo cổ đại châu Âu | Ancient European religions | Đa thần giáo châu Âu trước Kitô giáo | D1
+### Hy Lạp | Greek |  | D1
+- Tôn giáo Hy Lạp cổ | Ancient Greek religion |  | D1
+- Tôn giáo Mycenae | Mycenaean religion |  | D1
+### La Mã và Ý cổ | Roman and Italic |  | D1
+- Tôn giáo La Mã | Roman religion |  | D1
+- Tôn giáo Sabine | Sabine religion |  | D1
+- Tôn giáo Samnite | Samnite religion |  | D1
+- Tôn giáo Umbria | Umbrian religion |  | D1
+- Tôn giáo Marsi | Marsi religion |  | D1
+### Đạo bí truyền Hy-La | Greco-Roman mysteries | chỉ người đã nhập môn mới được biết | D17
+- Bí lễ Eleusis | Eleusinian Mysteries | thờ Demeter và Persephone | D17
+- Bí lễ Dionysos | Dionysian Mysteries |  | D17
+- Bí lễ Orpheus | Orphic Mysteries |  | D17
+- Bí lễ Mithras | Mithraic Mysteries | phổ biến trong lính La Mã | D17
+- Bí lễ Samothrace | Samothracian Mysteries |  | D17
+- Bí lễ Cabeiri | Cabeiri mysteries |  | D17
+- Bí lễ Isis | Mysteries of Isis |  | D17
+- Thờ Cybele | Cults of Cybele | Đại Mẫu | D17
+- Thờ Attis | Cult of Attis |  | D17
+- Thờ Despoina | Cult of Despoina |  | D17
+- Thờ Jupiter Dolichenus | Jupiter Dolichenus |  | D17
+- Thờ Trophonius | Cult of Trophonius |  | D17
+- Thờ Sabazios | Cult of Sabazios |  | D17
+- Thờ Serapis | Cult of Serapis |  | D17
+### Celt | Celtic |  | D1
+- Tôn giáo Celt | Celtic religion |  | D1
+- Tôn giáo Gallaecia | Gallaecian religion |  | D1
+- Celt nguyên thủy | Proto-Celtic paganism | giới học giả phục dựng | D1
+### German và Bắc Âu | Germanic and Norse |  | D1
+- Đa thần German | Germanic paganism |  | D1
+- Tôn giáo Bắc Âu cổ | Norse religion | thờ Odin, Thor | D1
+- Đa thần Anglo-Saxon | Anglo-Saxon paganism |  | D1
+- Đa thần Frank | Frankish paganism |  | D1
+- Đa thần Goth | Gothic paganism |  | D1
+- Đa thần Saxon | Saxon paganism |  | D1
+- Tôn giáo Cimbri | Cimbri religion |  | D1
+- Tôn giáo Đồ đồng Bắc Âu | Nordic Bronze Age religion |  | D1
+- German nguyên thủy | Proto-Germanic paganism | giới học giả phục dựng | D1
+### Slav, Balkan và vùng khác | Slavic, Balkan and other |  | D1
+- Đa thần Slav | Slavic paganism |  | D1
+- Tôn giáo Dacia | Dacian religion |  | D1
+- Tôn giáo Thracia | Thracian religion |  | D1
+- Tôn giáo Illyria | Illyrian religion |  | D1
+- Tôn giáo Paeonia | Paeonian religion |  | D1
+- Đa thần Albania | Albanian paganism |  | D1
+- Benandanti |  | người đi hồn, Friuli thế kỷ 16–17 | D1
+- Tín ngưỡng dân gian Ba Lan | Polish folk beliefs |  | D1
+## Tôn giáo cổ đại châu Mỹ | Ancient American religions | Tín ngưỡng các nền văn minh trước Columbus | D1
+### Trung Mỹ | Mesoamerica |  | D1
+- Tôn giáo Aztec | Aztec religion |  | D1
+- Tôn giáo Maya | Maya religion |  | D1
+- Tôn giáo Olmec | Olmec religion |  | D1
+- Tôn giáo Teotihuacan | Teotihuacan religion |  | D1
+- Tôn giáo Purépecha | Purépecha religion |  | D1
+- Tôn giáo Veracruz cổ điển | Classical Veracruz religion |  | D1
+## Ngộ đạo (Gnosis) và Mani giáo | Gnosticism | Các phái cầu tri thức bí nhiệm để giải thoát, thế kỷ 1–4 | D18
+### Phái cổ | Ancient sects |  | D18
+- Seth | Sethianism |  | D18
+- Valentinus | Valentinianism |  | D18
+- Basilides | Basilideans | ở Alexandria | D18
+- Truyền thống Tôma | Thomasine traditions |  | D18
+- Ophite | Ophites | tôn kính con rắn | D18
+- Naassene | Naassenes |  | D18
+- Serpentarian | Serpentarians |  | D18
+- Simon | Simonians | theo Simon Phù thủy | D18
+- Menander | Menander's school |  | D18
+- Cerinthus | Cerinthus's school |  | D18
+- Quq | Quqites |  | D18
+- Cain | Cainites |  | D18
+- Carpocrates | Carpocratians |  | D18
+- Justin | School of Justin |  | D18
+- Borborite | Borborites |  | D18
+- Archontic | Archontics |  | D18
+- Audian | Audians |  | D18
+- Phibionite | Phibionites |  | D18
+- Stratiotici |  |  | D18
+- Secundus | Secundians |  | D18
+- Elkesai | Elkesaites | phái lễ rửa | D18
+### Mani giáo | Manichaeism | sáng và tối, do Mani lập thế kỷ 3 | D18,D20
+- Mani giáo | Manichaeism | từng lan từ La Mã tới Trung Quốc | D18,D20
+### Dòng gần gũi | Related currents |  | D18
+- Thuyết Hermes | Hermeticism | dựa văn bản gắn tên Hermes | D18

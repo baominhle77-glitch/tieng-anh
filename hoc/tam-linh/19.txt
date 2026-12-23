@@ -1,0 +1,416 @@
+@ B53 | Tantra | https://en.wikipedia.org/wiki/Tantra | Wikipedia
+@ B52 | Kundalini | https://en.wikipedia.org/wiki/Kundalini | Wikipedia
+@ E15 | Mysticism | https://en.wikipedia.org/wiki/Mysticism | Wikipedia
+@ E17 | Stanford Encyclopedia of Philosophy, mục Mysticism | https://plato.stanford.edu/entries/mysticism/ | học thuật
+@ E5 | Western esotericism | https://en.wikipedia.org/wiki/Western_esotericism | Wikipedia
+@ E14 | Christian mysticism | https://en.wikipedia.org/wiki/Christian_mysticism | Wikipedia
+@ E2 | Christian theology | https://en.wikipedia.org/wiki/Christian_theology | Wikipedia
+@ E6 | Outline of Christian theology | https://en.wikipedia.org/wiki/Outline_of_Christian_theology | Wikipedia
+@ E13 | Kabbalah | https://en.wikipedia.org/wiki/Kabbalah | Wikipedia
+@ E22 | Jewish philosophy | https://en.wikipedia.org/wiki/Jewish_philosophy | Wikipedia
+@ E27 | Sufism | https://en.wikipedia.org/wiki/Sufism | Wikipedia
+@ E8 | List of Sufi orders | https://en.wikipedia.org/wiki/List_of_Sufi_orders | Wikipedia
+@ E19 | Islamic schools and branches | https://en.wikipedia.org/wiki/Islamic_schools_of_thought | Wikipedia
+@ E3 | Schools of Islamic theology | https://en.wikipedia.org/wiki/Schools_of_Islamic_theology | Wikipedia
+@ E24 | Tantra | https://en.wikipedia.org/wiki/Tantra | Wikipedia
+@ E33 | Shaivism | https://en.wikipedia.org/wiki/Shaivism | Wikipedia
+@ E10 | Schools of Buddhism | https://en.wikipedia.org/wiki/Schools_of_Buddhism | Wikipedia
+@ E9 | Buddhist philosophy | https://en.wikipedia.org/wiki/Buddhist_philosophy | Wikipedia
+@ E30 | Gnosticism | https://en.wikipedia.org/wiki/Gnosticism | Wikipedia
+@ E7 | Magical organization | https://en.wikipedia.org/wiki/Magical_organization | Wikipedia
+@ E32 | Martinism | https://en.wikipedia.org/wiki/Martinism | Wikipedia
+## Tantra | Tantra | Dòng tu bí truyền Ấn Độ và Phật giáo dùng thần chú, đồ hình, thủ ấn | B53
+### Dòng Ấn Độ giáo |  |  | B53
+- Shaiva Siddhanta | Shaiva Siddhanta |  | B53
+- Trika | Trika | Kashmir | B53
+- Krama | Krama | thờ Kali | B53
+- Shiva giáo Kashmir | Kashmir Shaivism |  | B53
+- Kaula | Kaula |  | B53
+- Kapalika | Kapalika | khổ hạnh mang sọ | B53
+- Pashupata | Pashupata |  | B53
+- Aghori | Aghori |  | B53
+- Dòng Nath | Nath |  | B53
+- Sri Vidya | Sri Vidya | thờ Tripura Sundari | B53
+- Dòng Kubjika | Kubjika |  | B53
+- Dòng Guhyakali | Guhyakali |  | B53
+- Sarvamnaya | Sarvamnaya | Nepal | B53
+- Pancharatra | Pancharatra | dòng Vishnu | B53
+- Vaishnava Sahajiya | Sahajiya | Bengal | B53
+- Baul | Bauls | ca sĩ hành đạo Bengal | B53
+- Đường tay phải | Dakshinachara |  | B53
+- Đường tay trái | Vamachara |  | B53
+### Dòng Phật giáo và Jain |  |  | B53
+- Kim Cương thừa | Vajrayana |  | B53
+- Mật tông Tạng | Indo-Tibetan Buddhism |  | B53
+- Mật tông Trung Hoa | Chinese Esoteric Buddhism |  | B53
+- Chân Ngôn tông | Shingon | Nhật | B53
+- Phật giáo Newar | Newar Buddhism | Nepal | B53
+- Mật giáo Nam truyền | Southern Esoteric Buddhism |  | B53
+- Tantra Jain | Jain tantra |  | B53
+- Thời Luân | Kalachakra |  | B53
+- Mật điển Bí Mật Tập Hội | Guhyasamaja |  | B53
+- Mật điển Hỷ Kim Cương | Hevajra |  | B53
+- Mật điển Thắng Lạc | Cakrasamvara |  | B53
+- Mật điển Bí Mật Tạng | Guhyagarbha |  | B53
+- Đại Du-già | Mahayoga |  | B53
+- Vô Thượng Du-già | Anuttarayoga |  | B53
+### Phép tu |  |  | B53
+- Nghi quỹ tu tập | Sadhana |  | B53
+- Quán đảnh, thọ pháp | Diksha |  | B53
+- Đặt thần lên thân | Nyasa |  | B53
+- Bổn tôn du-già | Deity yoga | quán mình là vị tôn | B53
+- Nội hỏa | Tummo |  | B53
+- Chuyển di thần thức | Phowa |  | B53
+- Tu nơi bãi thiêu xác | Charnel ground practice |  | B53
+- Tantra tính dục | Sexual yoga |  | B53
+- Tân Tantra | Neo-Tantra | bản phương Tây hiện đại | B52
+- Thủy lục pháp hội | Shuilu Fahui | lễ cứu độ cõi nước, đất | B53
+- Du-già diệm khẩu | Yujia Yankou | cúng thí quỷ đói | B53
+## Thần bí học so sánh | Study of mysticism | Nghiên cứu các trải nghiệm hợp nhất, giác ngộ ở nhiều đạo | E15,E17
+### Các loại trải nghiệm thần bí | Types of mystical experience | theo cách chia của giới học thuật | E17
+- Hướng ngoại | Extrovertive | thấy vạn vật là một | E17
+- Hướng nội | Introvertive | ý thức lắng hoàn toàn | E17
+- Thần bí hữu thần | Theistic mysticism | kết hợp với Thượng Đế | E17
+- Thần bí nhất nguyên | Monistic mysticism | mọi phân biệt tan biến | E17
+- Thần bí toàn thể | Panenhenic | Zaehner: hoà với thiên nhiên | E17
+- Thần bí thiên nhiên | Nature mysticism |  | E15,E17
+- Thần bí tình cảm | Affective mysticism |  | E15
+- Ý thức vũ trụ | Cosmic consciousness |  | E17
+- Ý thức thuần tuý | Pure consciousness events | tỉnh mà không có nội dung | E17
+- Xuất thần tôn giáo | Religious ecstasy |  | E15
+- Hợp nhất thần bí | Unio mystica |  | E15,E17
+### Các cách giải thích | Theories |  | E17
+- Trường cửu luận | Perennialism | các đạo chung một cốt lõi | E15,E17
+- Kiến tạo luận | Constructivism | văn hoá nhào nặn trải nghiệm | E17
+- Bối cảnh luận | Contextualism |  | E17
+- Bản chất luận | Essentialism | có lõi chung mọi nền văn hoá | E17
+- Tự nhiên luận | Naturalism | giải thích bằng nguyên nhân tự nhiên | E17
+- Quy gán luận | Attributionism | người ta gán nghĩa tôn giáo về sau | E17
+- Thần bí thế tục | Secular mysticism |  | E17
+### Bí giáo cổ Hy Lạp La Mã | Greco-Roman mysteries | đạo có lễ nhập môn kín | E5,E15
+- Bí giáo Eleusis | Eleusinian Mysteries | thờ Demeter và Persephone | E15
+- Orpheus giáo | Orphism |  | E15
+- Bí giáo Dionysus | Dionysian Mysteries |  | E15
+- Henosis, hợp với Nhất Thể | Henosis |  | E15
+### Nhánh thần bí hiện đại | Modern mystical currents |  | E15
+- Chủ nghĩa siêu nghiệm | Transcendentalism |  | E15
+- Tâm lý học siêu cá nhân | Transpersonal psychology |  | E15
+## Thần bí Kitô giáo | Christian mysticism | Tìm kết hợp trực tiếp với Thiên Chúa qua cầu nguyện | E14
+### Ba chặng đường | Three ways |  | E14
+- Đường thanh luyện | Purgative way | bỏ tội lỗi | E14
+- Đường chiếu sáng | Illuminative way | được soi sáng | E14
+- Đường kết hợp | Unitive way | nên một với Chúa | E14
+- Đêm tối giác quan | Dark night of the senses |  | E14
+- Đêm tối tâm hồn | Dark night of the soul |  | E14
+- Hôn phối thiêng liêng | Spiritual marriage | bậc kết hợp biến đổi | E14
+### Cách cầu nguyện | Prayer practices |  | E14
+- Lectio Divina, đọc lời Chúa | Lectio Divina |  | E14
+- Chiêm niệm | Contemplatio, Theoria |  | E14,E15
+-- Chiêm niệm tập được | Acquired contemplation |  | E14
+-- Chiêm niệm thiên phú | Infused contemplation |  | E14
+- Cầu nguyện tĩnh lặng | Prayer of quiet |  | E14
+- Cầu nguyện kết hợp | Prayer of union |  | E14
+- Cầu nguyện hướng tâm | Centering prayer |  | E14
+- Cầu nguyện đơn sơ | Prayer of simplicity |  | E14
+- Kinh Mân Côi | Holy Rosary |  | E14
+- Kinh Giêsu | Jesus Prayer | lặp lời khẩn cầu Chúa Giêsu | E14
+- Lời cầu của trái tim | Prayer of the Heart |  | E14
+- Linh Thao | Spiritual Exercises | của thánh Inhã | E14
+- Chiêm niệm kiểu Inhã | Ignatian contemplation | hình dung cảnh Tin Mừng | E14
+- Hồi tâm | Recogimiento | Tây Ban Nha | E14
+- Linh hướng | Spiritual direction |  | E14
+- Poustinia | Poustinia | ẩn mình cầu nguyện | E14
+### Thần bí Đông phương Kitô | Eastern Christian mysticism |  | E14
+- Tĩnh toạ, Hesychasm | Hesychasm | tĩnh lặng và Kinh Giêsu | E14,E15
+- Tỉnh thức | Nepsis |  | E14,E15
+- Yếu tính và năng lực | Essence–energies distinction |  | E14
+- Ánh sáng phi tạo | Uncreated light |  | E14
+- Philokalia | Philokalia | tuyển tập sách tu đức | E15
+- Các Giáo phụ sa mạc | Desert Fathers and Mothers |  | E14
+- Ẩn tu | Anchoritism, hermits |  | E14
+- Cộng tu | Cenobitism |  | E14
+### Trường phái và phong trào | Schools and movements |  | E14,E15
+- Thần bí Dionysius giả danh | Pseudo-Dionysian mysticism | con đường không biết | E14,E17
+- Trường Đa Minh | Dominican school | Eckhart | E14,E15
+- Trường Phan Sinh | Franciscan school | Bonaventura | E14,E15
+- Thần bí sông Rhein | Rhineland mystics | Eckhart, Tauler, Ruusbroec | E14,E15
+- Thần bí Tây Ban Nha | Spanish mystics |  | E15
+- Thần bí Anh | English mystics |  | E15
+- Thần bí hôn ước | Bridal mysticism | linh hồn là hiền thê của Chúa | E14
+- Phụ nữ Beguine | Beguines |  | E14,E15
+- Lòng sùng kính mới | Devotio Moderna |  | E14,E15
+- Thần bí Đức Kitô | Christ mysticism |  | E2
+- Thần bí Cải cách triệt để | Radical Reformation mysticism | Schwenckfeld, Franck | E14
+- Huynh đệ Tự do Tâm linh | Free Spirit |  | E6,E17
+- Quaker, ánh sáng nội tâm | Quakers |  | E14,E15
+- Huynh đệ Moravia | Moravians |  | E14
+## Thần bí Do Thái, Kabbalah | Kabbalah, Jewish mysticism | Truyền thống bí truyền của Do Thái giáo | E13
+### Dòng và trường | Traditions and schools |  | E13
+- Thần bí Merkavah | Merkavah mysticism | thị kiến cỗ xe trời | E13,E15
+- Văn chương Hekhalot | Hekhalot literature | đi lên các cung điện trời | E13
+- Hiền giả Provence | Hachmei Provence | nguồn gốc Kabbalah | E13
+- Phái mộ đạo Rhineland | Rhineland school |  | E13
+- Kabbalah Zohar | Zoharic Kabbalah | Tây Ban Nha Trung cổ | E13
+- Kabbalah thông thần | Theosophical Kabbalah | bàn về cõi thần | E13
+- Kabbalah xuất thần, ngôn sứ | Ecstatic, Prophetic Kabbalah | Abulafia | E13
+- Kabbalah thực hành | Practical Kabbalah | bùa, danh thánh | E13
+- Kabbalah Cordovero | Cordoveran Kabbalah |  | E13
+- Kabbalah Luria | Lurianic Kabbalah | ra đời ở Safed | E13
+- Phong trào Sabbatai Zevi | Sabbatean movement |  | E13,E22
+- Hasid | Hasidism | sùng kính vui tươi | E13,E22
+-- Chabad | Chabad | thiên về trí tuệ | E13,E22
+-- Breslov | Breslov | thiên về cảm xúc | E22
+- Tân Hasid | Neo-Hasidism |  | E22
+- Kabbalah Kitô giáo | Christian Kabbalah |  | E5,E13
+- Qabalah Hermetic | Hermetic Qabalah | bí truyền phương Tây | E13
+### Khái niệm | Concepts |  | E13
+- Ein Sof, Vô Tận | Ein Sof |  | E13,E15
+- Mười Sephirot | Sephirot | mười sự phát xuất | E13
+-- Keter, vương miện | Keter |  | E13
+-- Chokhmah, khôn ngoan | Chokhmah |  | E13
+-- Binah, hiểu biết | Binah |  | E14
+-- Chesed, nhân từ | Chesed |  | E13
+-- Gevurah, nghiêm minh | Gevurah |  | E13
+-- Tiferet, vẻ đẹp | Tiferet |  | E13
+-- Yesod, nền móng | Yesod |  | E13
+-- Malkuth, vương quốc | Malkuth |  | E13
+- Cây Sự Sống | Tree of Life |  | E13
+- Bốn thế giới | Four Worlds |  | E13
+- Tzimtzum, Thượng Đế thu mình | Tzimtzum |  | E13
+- Shevirah, vỡ bình | Shevirah |  | E13
+- Tikkun, sửa lại thế giới | Tikkun olam |  | E13
+- Qliphoth, vỏ tối | Qlippoth |  | E13
+- Partzufim, các dung mạo | Partzufim |  | E13
+- Adam Kadmon | Adam Kadmon | con người nguyên thuỷ | E13
+- Gilgul, luân chuyển linh hồn | Gilgul |  | E13
+- Năm phần linh hồn | Nephesh, Ruach, Neshamah, Chayyah, Yehidah |  | E13
+### Phép và sách | Practices and books |  | E13
+- Gematria | Gematria | chữ quy ra số | E13
+- Kavanah, chú tâm | Kavanah |  | E13
+- Yichudim, hợp nhất | Yichudim | thiền theo Luria | E13
+- Thiền hoán vị chữ | Abulafian meditation |  | E13
+- Sefer Yetzirah | Sefer Yetzirah | Sách Tạo Thành | E13
+- Bahir | Bahir |  | E13
+- Zohar | Zohar | sách trung tâm của Kabbalah | E13
+- Sefer Raziel | Sefer Raziel HaMalakh |  | E13
+- Sefer HaRazim | Sefer HaRazim |  | E13
+- Pardes Rimonim | Pardes Rimonim |  | E13
+- Etz Chaim | Etz Chaim |  | E13
+- Tanya | Tanya | sách nền của Chabad | E13
+## Sufi, thần bí Hồi giáo | Tasawwuf, Sufism | Con đường thanh lọc lòng để gần Thượng Đế | E27
+### Phép tu | Practices |  | E27
+- Dhikr, tưởng niệm Thượng Đế | Dhikr |  | E15,E27
+-- Dhikr thành tiếng | Dhikr jahri |  | E27
+-- Dhikr trong tim | Dhikr-e-Qulb |  | E27
+- Muraqaba, thiền quán | Muraqabah |  | E15,E27
+- Sama, nghe nhạc đạo | Sema |  | E15,E27
+- Điệu múa xoay | Sufi whirling |  | E15,E27
+- Qawwali | Qawwali | nhạc sùng kính Nam Á | E27
+- Bay'ah, thề theo thầy | Bay'ah |  | E27
+- Tawajjuh, thầy truyền chú tâm | Tawajjuh |  | E27
+- Ziyarat, viếng mộ thánh | Ziyarat |  | E27
+- Tazkiyah, thanh lọc bản thân | Tazkiyah |  | E27
+- Hizb al-Bahr | Hizb al-Bahr | bài kinh dòng Shadhili | E27
+### Bậc và khái niệm | Stations and concepts |  | E27
+- Bốn tầng đường đạo | Shari'a, Tariqa, Haqiqa, Ma'rifa | luật, đường, chân lý, hiểu biết | E27
+- Maqam, trạm | Maqamat | bậc đạt được bằng tu tập | E27
+- Hal, trạng thái | Hal | trạng thái thoáng đến | E15
+- Fana, tan bản ngã | Fana |  | E15,E27
+- Baqa, còn mãi trong Thượng Đế | Baqa |  | E27
+- Nafs, cái tôi thấp | Nafs |  | E15,E27
+- Qalb, trái tim | Qalb |  | E15,E27
+- Ruh, tinh thần | Ruh |  | E27
+- Lataif, các tâm điểm tinh tế | Lata'if |  | E27
+- Nhất thể của hiện hữu | Wahdat al-wujud |  | E27
+- Con người hoàn hảo | Al-Insan al-Kamil |  | E27
+- Qutb, cực | Qutb | bậc thánh đứng đầu | E27
+- Wali, bạn của Thượng Đế | Wali |  | E27
+- Silsila, chuỗi thầy trò | Silsila |  | E15,E27
+- Irfan, thần bí Shia | Irfan |  | E27
+- Tâm lý học Sufi | Sufi psychology |  | E27
+### Các dòng lớn | Major tariqas |  | E8,E27
+- Qadiriyya | Qadiriyya | Baghdad | E8,E27
+-- Qadiri-Barkati | Qadiri-Barkati | Ấn Độ, Pakistan | E8
+-- Qadiri-Mukhtari | Qadiri-Mukhtari | Tây Phi | E8
+-- Sarwari Qadiri | Sarwari Qadiri |  | E8
+- Naqshbandiyya | Naqshbandiyya | Bukhara, dhikr thầm | E8,E19
+-- Mujaddidiyya | Mujaddidiyya | Ấn Độ | E8
+-- Khalidiyya | Khalidiyya |  | E8,E19
+-- Haqqaniyya | Haqqaniyya |  | E8
+-- Süleymancılar | Süleymancılar | Thổ Nhĩ Kỳ | E8
+-- İsmailağa | İsmailağa | Thổ Nhĩ Kỳ | E8
+-- Jahriyya | Jahriyya |  | E8
+-- Khufiyya | Khufiyya |  | E8
+- Khwajagan | Khwajagan |  | E8
+- Chishtiyya | Chishtiyya | Ajmer, Nam Á | E8,E27
+-- Nizamiyya | Chishti-Nizami |  | E8
+-- Sabiriyya | Chishti-Sabiri |  | E8
+- Suhrawardiyya | Suhrawardiyya | Baghdad | E8,E27
+- Shadhiliyya | Shadhiliyya | Alexandria | E8,E27
+-- Darqawiyya | Darqawiyya | Maroc | E8
+-- Alawiyya | Alawiyya |  | E8
+-- Wafa'iyya | Wafa'iyya | Syria, Ai Cập | E8
+-- Zarruqiyya | Zarruqiyya | Maroc | E8
+-- Maryamiyya | Maryamiyya |  | E8
+- Rifa'iyya | Rifa'iyya | Iraq | E8,E27
+- Kubrawiyya | Kubrawiyya | Trung Á | E8,E19
+-- Firdawsiyya | Firdawsiyya | Ấn Độ, Bangladesh | E8
+-- Hamadaniyya | Hamadaniyya |  | E8,E27
+-- Noorbakshia | Noorbakshia |  | E8,E19
+- Khalwatiyya | Khalwatiyya |  | E8
+-- Jerrahi | Jerrahi |  | E8
+-- Sunbuli | Sunbuli |  | E8
+-- Ussaki | Ussaki |  | E8
+-- Gulshani | Gulshani |  | E8
+-- Rahmaniyya | Rahmaniyya |  | E8
+-- Sammaniyya | Sammaniyya |  | E8
+- Mevlevi | Mevlevi | Konya, dòng của Rumi | E8,E27
+- Bektashi | Bektashiyya | Thổ Nhĩ Kỳ | E8,E27
+- Yasaviyya | Yasaviyya | Trung Á | E8
+- Tijaniyya | Tijaniyya | Bắc và Tây Phi | E8,E27
+- Sanusiyya | Sanusiyya | Libya | E8,E27
+- Mouride | Muridiyya | Senegal | E8,E19
+- Layene | Layene |  | E8
+- Ni'matullahi | Nimatullahi | Iran | E8,E19
+- Safaviyya | Safaviyya | Iran | E8,E27
+- Dahabiyya | Zahabiya |  | E8
+- Badawiyya | Badawiyyah |  | E8
+- Burhaniyya | Dasuqiya-Burhaniya | Ai Cập | E8
+- Ba 'Alawiyya | Ba 'Alawiyya | Hadhramaut, Yemen | E8,E19
+- Shattariyya | Shattariyya |  | E8
+- Madariyya | Madariyya |  | E8,E27
+- Maizbhandaria | Maizbhandaria |  | E8
+- Isawiyya | Aissawa |  | E8
+- Idrisiyya | Idrisiyya |  | E8
+- Khatmiyya | Khatmiyya |  | E8
+- Salihiyya | Salihiyya |  | E8
+- Bayramiye | Bayramiye |  | E8
+- Jelveti | Jelveti |  | E8
+- Galibi | Galibi Order |  | E8
+- Kasnazani | Kasnazani |  | E8
+- Akbariyya | Akbariyya | theo Ibn Arabi | E8,E27
+- Uwaisi | Uwaisi |  | E8
+- Azeemiyya | Azeemiyya |  | E8,E19
+- Rishi | Rishi order |  | E8
+- Roshani | Roshani movement |  | E8
+- Hurufi, thần bí chữ cái | Hurufiyya |  | E3,E8
+- Qalandariyya | Qalandariyya | sống ngoài khuôn phép | E8,E27
+- Malamatiyya | Malamatiyya | chịu tiếng chê để diệt kiêu | E8,E27
+### Sufi hiện đại và phương Tây | Western Sufism |  | E8
+- Tân Sufi | Neo-Sufism |  | E27
+- Dòng Inayati | Inayati Order |  | E8
+- Sufi Ruhaniat | Sufi Ruhaniat International |  | E8
+- Sufism Reoriented | Sufism Reoriented |  | E8
+- Con đường Sufi | The Sufi Way |  | E8
+- Trường Beshara | Chisholme Institute, Beshara School |  | E8
+- Quỹ Idries Shah | The Idries Shah Foundation |  | E8
+- Murabitun | Murabitun |  | E8
+- Bawa Muhaiyaddeen | Bawa Muhaiyaddeen Fellowship |  | E8
+- Subud | Subud | nguồn xếp cạnh các dòng Sufi | E8
+## Tantra, Mật giáo Ấn Độ | Tantra | Truyền thống bí truyền có thầy truyền pháp, thần chú, mandala | E24
+### Dòng Ấn giáo | Hindu tantra |  | E24
+- Atimarga | Atimarga | đường khổ hạnh vượt ngoài | E24,E33
+- Mantramarga | Mantramarga | đường thần chú | E24,E33
+- Kaula, Kulamarga | Kaula | đường của các Gia tộc | E24,E33
+- Trika mật truyền | Trika |  | E24
+- Krama mật truyền | Krama |  | E24
+- Sri Vidya | Sri Vidya | thờ Tripura Sundari | E24
+- Srikula | Srikula | dòng Lalita miền nam | E24
+- Kalikula | Kalikula | dòng Kali | E24
+- Kubjika | Kubjika |  | E24
+- Vidyapitha | Vidyapitha | dòng nữ thần, yogini | E24
+- Mantrapitha | Mantrapitha |  | E24
+- Bốn hướng truyền | Amnaya | đông, tây, nam, bắc của Kaula | E24,E33
+- Vaishnava Sahajiya | Sahajiya | Bengal | E24
+- Baul | Bauls | người hát rong Bengal | E24
+- Mật giáo thờ Mặt Trời | Saura tradition |  | E24
+- Mật giáo Jain | Jain tantrism |  | E24
+- Tả đạo | Vamachara | dùng thứ trái lệ thường | E24
+- Hữu đạo | Dakshinachara | theo lệ chính thống | E24
+### Dòng Phật giáo | Buddhist tantra |  | E24
+- Mật thừa, Chân ngôn thừa | Vajrayana, Mantrayana |  | E24
+- Mật giáo Trung Hoa | Chinese Esoteric Buddhism |  | E10,E24
+- Mật giáo phương Nam | Southern Esoteric Buddhism | Đông Nam Á | E24
+- Đại Du-già | Mahayoga |  | E24
+- Vô thượng Du-già | Anuttarayoga Tantra |  | E24
+-- Yogini tantra | Yogini tantras |  | E24
+- Đại Cứu Cánh | Dzogchen | nhận ra tánh giác | E15
+- Đại Thủ Ấn | Mahamudra |  | E15
+- Bổn tôn du-già | Deity yoga | quán mình là vị thần | E15,E24
+- Tummo, nội hoả | Tummo |  | E24
+- Thời Luân | Kalachakra |  | E9,E24
+- Bí Mật Tập Hội | Guhyasamaja |  | E9,E24
+- Hỷ Kim Cương | Hevajra |  | E24
+- Thắng Lạc | Cakrasamvara |  | E24
+- Bí Mật Tạng | Guhyagarbha |  | E9,E24
+- Đại Nhật kinh | Vairocanabhisambodhi |  | E24
+- Thuỷ lục pháp hội | Shuilu Fahui | Trung Hoa | E24
+- Du-già diệm khẩu | Yujia Yankou | lễ thí thực | E24
+- Chú Chuẩn Đề | Cundi Dharani |  | E24
+- Chú Lăng Nghiêm | Shurangama Mantra |  | E24
+### Pháp tu | Practices |  | E24
+- Quán đảnh, truyền pháp | Diksha |  | E24
+- Thần chú | Mantra |  | E15,E24
+- Ấn | Mudra | cử chỉ tay | E24
+- Yantra | Yantra | hình thiêng | E24
+- Mandala | Mandala |  | E15,E24
+- Nyasa, đặt âm lên thân | Nyasa |  | E24
+- Kundalini | Kundalini yoga |  | E24
+- Hatha yoga | Hatha Yoga |  | E24
+- Luân xa và kinh mạch vi tế | Chakras, Nadis |  | E24
+- Đà-la-ni | Dharani |  | E24
+- Sadhana | Sadhana | bài tu hằng ngày | E15,E24
+## Thần bí Phật giáo và Đạo gia | Buddhist and Daoist mysticism | Đường giác ngộ và hoà với Đạo | E15
+### Phật giáo | Buddhist |  | E15
+- Chỉ quán đả toạ | Shikantaza | chỉ ngồi | E15
+- Kiến tánh, ngộ | Kenshō, Satori |  | E15
+- Đốn ngộ | Subitism | ngộ ngay lập tức | E15
+- Mười bức tranh chăn trâu | Ten Bulls |  | E15
+- Ba cửa huyền của Hakuin | Three Mysterious Gates |  | E15
+- Tánh giác | Rigpa |  | E15
+### Đạo gia | Daoist |  | E15
+- Thần bí Đạo gia | Daoist mysticism | hoà với Đạo | E15,E17
+- Khí và âm dương | Qi, Yin-yang |  | E15
+- Thái cực quyền | Tai chi |  | E15
+## Ngộ giáo và các đạo nhị nguyên | Gnosticism | Tin được cứu nhờ hiểu biết bí mật; thế giới do đấng thấp kém tạo | E5,E30
+### Các phái cổ | Ancient schools |  | E30
+- Phái Seth | Sethians |  | E30
+- Phái Valentinus | Valentinians |  | E30
+- Phái Basilides | Basilideans |  | E30
+- Truyền thống Tôma | Thomasines |  | E30
+- Phái Simon Phù thuỷ | Simonians |  | E30
+- Phái Ophite | Ophites | tôn con rắn | E30
+- Phái Naassene | Naassenes |  | E30
+- Phái Cain | Cainites |  | E30
+- Phái Carpocrates | Carpocratians |  | E30
+- Phái Cerinthus | Cerinthus school |  | E30
+- Phái Menander | Menander's school |  | E30
+- Phái Justin Ngộ giáo | School of Justin |  | E30
+- Phái Borborite | Borborites |  | E30
+- Phái Archontic | Archontics |  | E30
+- Phái Barbelo | Barbeloites |  | E30
+- Phái Marcion | Marcionists | nguồn xếp gần Ngộ giáo | E30
+- Phái Elkesai | Elkesaites |  | E30
+- Phái Quq | Quqites | Edessa | E30
+- Phái Dositheus | Dositheans |  | E30
+- Phái Priscillian | Priscillianists | Tây Ban Nha | E30
+### Nhánh Ba Tư và Trung cổ | Persian and medieval |  | E30
+- Mandaean | Mandaeism | còn tồn tại, lễ rửa nhiều lần | E30
+- Mani giáo | Manichaeism | ánh sáng và bóng tối | E6,E30
+- Phái Paulician | Paulicians |  | E6,E30
+- Tondrak | Tondrakianism | Armenia | E6
+- Bogomil | Bogomils | Bulgaria | E6,E30
+- Giáo hội Bosnia | Bosnian Church |  | E6
+- Cathar | Cathars | nam Pháp | E6,E14,E30
+### Khái niệm | Concepts |  | E30
+- Gnosis, tri thức cứu độ | Gnosis |  | E14,E30
+- Pleroma, cõi viên mãn | Pleroma |  | E30
+- Aeon | Aeons | các đấng phát xuất | E30
+- Archon | Archons | kẻ cai quản thế giới | E30
+- Sophia | Sophia |  | E30
+- Barbelo | Barbelo |  | E30
+- Yaldabaoth | Yaldabaoth | tên của Hoá công | E30
+- Ba hạng người | Hylic, Psychic, Pneumatic |  | E30
+### Ngộ giáo mới | Neo-Gnosticism |  | E5
+- Giáo hội Ngộ đạo Công giáo | Ecclesia Gnostica Catholica | gắn với O.T.O. | E7
+- Giáo hội Ngộ đạo Pháp | Gnostic Church | Palingenius, khoảng 1909 | E32

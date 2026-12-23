@@ -1,0 +1,83 @@
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A7 | Cartomancy | https://en.wikipedia.org/wiki/Cartomancy | Wikipedia
+@ A8 | Tarot | https://en.wikipedia.org/wiki/Tarot | Wikipedia
+@ A28 | Tarot card reading | https://en.wikipedia.org/wiki/Tarot_card_reading | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+## Bói bài | Cartomancy | Rút và đọc lá bài, phổ biến ở châu Âu từ thế kỷ 18 | A1,A7
+### Bộ bài Tarot | Tarot | 78 lá, gốc bài chơi ở Ý thế kỷ 15 | A7,A8,A28
+- Tarot de Marseille | Tarot de Marseille | mẫu bài cổ của Pháp | A7,A8,A28
+-- Tarot de Besançon | Tarot de Besançon |  | A7
+- Visconti-Sforza | Visconti-Sforza | bộ vẽ tay giữa thế kỷ 15 | A8
+-- Visconti di Mondrone | Visconti di Mondrone |  | A8
+- Sola Busca | Sola Busca | bộ những năm 1490 | A8,A28
+- Boiardo-Viti | Boiardo–Viti |  | A8
+- Minchiate | Minchiate | 97 lá, vùng Florence | A8
+- Tarot Bỉ | Belgian Tarot |  | A8
+- Tarot Thuỵ Sĩ 1JJ | Swiss 1JJ |  | A8,A28
+- Tarocco Piemonte | Tarocco Piemontese |  | A8
+- Tarocco Bologna | Tarocco Bolognese | 62 lá | A8
+- Tarocco Sicilia | Tarocco Siciliano | 64 lá | A8
+- Tarot Etteilla | Grand Etteilla | bộ đầu tiên làm riêng để bói | A8,A28
+- Tarot Wirth | Oswald Wirth, 1889 | chỉ có 22 lá ẩn chính | A7,A28
+- Rider-Waite-Smith | Rider–Waite–Smith, 1909 | Waite thiết kế, Pamela Colman Smith vẽ | A7,A8,A28
+- Thoth | Thoth Tarot | Crowley và Frieda Harris | A8,A28
+- Tarot Bình Minh Vàng | Golden Dawn deck | hội viên tự vẽ | A28
+-- Golden Dawn Tarot 1978 | Israel Regardie |  | A28
+-- New Golden Dawn Ritual Tarot | Chic và Sandra Cicero |  | A28
+- Tarot B.O.T.A. | Builders of the Adytum | Paul Foster Case | A28
+- Tarot Knapp-Hall | Revised New Art Tarot | Manly P. Hall | A28
+- Tarot Church of Light | Church of Light | Elbert Benjamine | A28
+- Aquarian Tarot | Aquarian Tarot | năm 1968 | A28
+- Mountain Dream Tarot | Mountain Dream Tarot | bộ ảnh chụp đầu tiên | A28
+### Cách hiểu Tarot |  | các trường phái đọc bài | A28
+- Tarot huyền bí Ai Cập | Book of Thoth claims | thuyết gốc Ai Cập, không có bằng chứng | A28
+- Tarot Hermes và Kabbalah | Hermetic Qabalistic tarot |  | A28
+- Tarot theo tâm lý Jung | Jungian approach | lá bài là nguyên mẫu | A28
+- Tarot để tự hiểu mình | personal growth school | Greer, Pollack | A28
+- Hành trình Chàng Khờ | Fool's Journey | cách kể 22 lá của Eden Gray | A28
+- Tarot Nhật Bản |  | loại Cảm hứng, Kinh Dịch, Tâm linh, Tây, Đông | A10
+### Cấu trúc bộ Tarot |  | A8 | A8
+- 22 lá ẩn chính | Major Arcana |  | A8
+-- 0 Chàng Khờ | The Fool |  | A8
+-- I Pháp Sư | The Magician |  | A8
+-- II Nữ Tư Tế | The High Priestess |  | A8
+-- III Hoàng Hậu | The Empress |  | A8
+-- IV Hoàng Đế | The Emperor |  | A8
+-- V Giáo Hoàng | The Hierophant |  | A8
+-- VI Tình Nhân | The Lovers |  | A8
+-- VII Cỗ Xe | The Chariot |  | A8
+-- VIII Sức Mạnh | Strength |  | A8
+-- IX Ẩn Sĩ | The Hermit |  | A8
+-- X Bánh Xe Số Phận | Wheel of Fortune |  | A8
+-- XI Công Lý | Justice |  | A8
+-- XII Người Treo Ngược | The Hanged Man |  | A8
+-- XIII Cái Chết | Death |  | A8
+-- XIV Điều Độ | Temperance |  | A8
+-- XV Ác Quỷ | The Devil |  | A8
+-- XVI Toà Tháp | The Tower |  | A8
+-- XVII Ngôi Sao | The Star |  | A8
+-- XVIII Mặt Trăng | The Moon |  | A8
+-- XIX Mặt Trời | The Sun |  | A8
+-- XX Phán Xét | Judgement |  | A8
+-- XXI Thế Giới | The World |  | A8
+- Bốn chất của Tarot |  |  | A8
+-- Gậy | Wands |  | A8
+-- Cốc | Cups |  | A8
+-- Kiếm | Swords |  | A8
+-- Tiền | Coins, Pentacles |  | A8
+### Bài Lenormand và các bộ sấm | Lenormand, oracle | A7,A28 | A7
+- Petit Lenormand | Petit Lenormand | 36 lá, gốc trò chơi Đức | A7,A28
+- Grand Jeu Lenormand | Grand Jeu de Mlle Lenormand | 52 lá, năm 1845 | A7,A28
+- Oracle Belline | L'Oracle Belline | bộ sấm Pháp | A7
+- Oracle Gé | L'Oracle Gé | bộ sấm Pháp | A7
+### Bói bài thường |  | A7 | A7
+- Bói bộ 52 lá | 52-card cartomancy |  | A7
+- Bói bộ 32 lá | Piquet deck | lối Pháp | A7
+- Petit Etteilla | Le petit Etteilla | 32 lá | A7
+- Bộ bài bói cho quý bà | Cartomancy game, 1788 | 66 lá | A7
+- Bói bài của người Di-gan | Romani cartomancy |  | A7
+### Quân cờ và vật rút thay bài |  | A1 | A1
+- Bói quân domino | domino divination |  | A1
+- Bói quân mạt chược | mahjong divination |  | A1
+- Bói vẹt rút lá bài | parrot astrology | vẹt chọn thẻ | A1
+- Cờ Enoch | Enochian chess |  | A1

@@ -1,0 +1,28 @@
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A30 | Dream interpretation | https://en.wikipedia.org/wiki/Dream_interpretation | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+## Giải mộng | Dream interpretation, oneiromancy | Tìm ý nghĩa, điềm báo trong giấc mơ | A1,A30
+### Giải mộng theo nền văn hoá |  | A30 | A30
+- Giải mộng Lưỡng Hà | Mesopotamian | mơ là lời thần | A30
+-- Sách điềm mộng Iškar Zaqīqu | Iškar Zaqīqu |  | A30
+- Giải mộng Ai Cập cổ |  | do tư tế làm | A30
+- Ngủ đền cầu mộng Hy Lạp | dream incubation | ở đền thần Asclepius | A30
+- Oneirocritica | Oneirocritica | sách của Artemidorus, thế kỷ 2 | A30
+- Giải mộng Hồi giáo | Ta'bir al-Ru'ya | sách gắn tên Ibn Sirin | A10,A30
+- Giải mộng Trung Hoa | 夢占逸旨 | Mộng chiêm dật chỉ của Trần Sĩ Nguyên | A30
+### Giải mộng hiện đại |  | A30 | A30
+- Giải mộng Freud | psychoanalysis | mơ là ước muốn che giấu | A30
+-- Liên tưởng tự do | free association |  | A30
+-- Nội dung hiện và nội dung ẩn | manifest, latent content |  | A30
+- Giải mộng Jung | analytical psychology |  | A30
+-- Bù trừ | compensation |  | A30
+-- Nguyên mẫu | archetypes |  | A30
+- Giải mộng Gestalt | Gestalt therapy |  | A30
+- Tóm mộng thành tít báo | headline method | Stekel | A30
+- Thuyết nhận thức của Calvin Hall | cognitive theory |  | A30
+- Tự giải mộng của Ann Faraday | do-it-yourself approach |  | A30
+- Lối biểu tượng của Clift | symbolic approach |  | A30
+### Bói bằng giấc ngủ |  | A1 | A1
+- Bói mộng | oneiromancy, brizomancy |  | A1
+- Bói lúc ngủ | hypnomancy, narcomancy |  | A1
+- Nói trong lúc ngủ | meconomancy |  | A1

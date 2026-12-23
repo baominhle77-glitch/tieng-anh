@@ -1,0 +1,484 @@
+@ F5 | Tôn giáo học | https://en.wikipedia.org/wiki/Religious_studies | Wikipedia
+@ F12 | Các lý thuyết về tôn giáo | https://en.wikipedia.org/wiki/Theories_about_religion | Wikipedia
+@ F11 | Nhân học tôn giáo | https://en.wikipedia.org/wiki/Anthropology_of_religion | Wikipedia
+@ F25 | Thần thoại học so sánh | https://en.wikipedia.org/wiki/Comparative_mythology | Wikipedia
+@ F36 | Khảo cổ học tôn giáo và nghi lễ | https://en.wikipedia.org/wiki/Archaeology_of_religion_and_ritual | Wikipedia
+@ F23 | Xã hội học tôn giáo | https://en.wikipedia.org/wiki/Sociology_of_religion | Wikipedia
+@ F13 | Tâm lý học tôn giáo | https://en.wikipedia.org/wiki/Psychology_of_religion | Wikipedia
+@ F14 | Khoa học nhận thức về tôn giáo | https://en.wikipedia.org/wiki/Cognitive_science_of_religion | Wikipedia
+@ F24 | Triết học tôn giáo | https://en.wikipedia.org/wiki/Philosophy_of_religion | Wikipedia
+@ F29 | Thần kinh học tôn giáo | https://en.wikipedia.org/wiki/Neurotheology | Wikipedia
+@ F33 | Tôn giáo và địa lý | https://en.wikipedia.org/wiki/Religion_and_geography | Wikipedia
+@ F26 | Folklore học | https://en.wikipedia.org/wiki/Folklore_studies | Wikipedia
+@ F16 | Huyền bí học phương Tây | https://en.wikipedia.org/wiki/Western_esotericism | Wikipedia
+@ F15 | Tâm lý học siêu cá nhân | https://en.wikipedia.org/wiki/Transpersonal_psychology | Wikipedia
+@ F28 | Trạng thái biến đổi ý thức | https://en.wikipedia.org/wiki/Altered_state_of_consciousness | Wikipedia
+@ F27 | Tử học | https://en.wikipedia.org/wiki/Thanatology | Wikipedia
+@ F34 | Dân tộc y học | https://en.wikipedia.org/wiki/Ethnomedicine | Wikipedia
+@ F31 | Tạp chí Nghiên cứu Tôn giáo (bài về nghiên cứu lý thuyết của Viện) | https://vjol.info.vn/rsr/article/download/85878/73049 | học thuật
+@ F32 | Tạp chí Nghiên cứu Tôn giáo: Tôn giáo học trong công trình của GS Đặng Nghiêm Vạn | https://vjol.info.vn/rsr/article/download/85877/73048 | học thuật
+## Tôn giáo học | religious studies | Ngành nghiên cứu tôn giáo khách quan, không nhằm truyền đạo; dạy ở đại học nhiều nước | F5
+### Phân ngành | subfields |  | F5
+- Lịch sử tôn giáo | history of religion | Tôn giáo đổi thay qua thời gian | F5,F12
+- Tôn giáo so sánh | comparative religion | So các đạo với nhau | F5,F12
+- Hiện tượng học tôn giáo | phenomenology of religion | Tả trải nghiệm như người trong đạo thấy | F5
+- Nghiên cứu liên tôn | interreligious studies | Quan hệ giữa các đạo | F5
+- Luật và tôn giáo | law and religion |  | F5
+- Tôn giáo và điện ảnh | religion and film |  | F5
+- Tôn giáo sống | lived religion | Đạo trong đời sống hằng ngày | F5,F12
+- Nguồn gốc tôn giáo | origin of religion |  | F5
+- Khoa học và tôn giáo | science and religion |  | F11
+### Cách tiếp cận | methods |  | F5,F12
+- Chức năng luận | functionalism | Tôn giáo dùng để làm gì | F5
+- Bản chất luận | substantive theories | Tôn giáo là gì về nội dung | F12
+- Giải thích học | hermeneutics | Đọc hiểu văn bản thiêng | F5
+- Phân tích văn chương kinh sách | literary approach |  | F5
+- Người trong và người ngoài | emic, etic | Hai góc nhìn khi nghiên cứu | F12
+- Tự nhiên luận phương pháp | methodological naturalism | Không dùng lời giải siêu nhiên | F12
+- Gác lại phán xét | epoché | Husserl, Ninian Smart dùng | F5
+- Phê phán khái niệm tôn giáo | critique of "religion" | Asad, Masuzawa, McCutcheon, Fitzgerald | F5
+### Hiện tượng học: người và khái niệm | phenomenology |  | F5,F12
+- Cái linh thánh khác hẳn | numinous | Rudolf Otto | F12
+- Huyền nhiệm đáng sợ | mysterium tremendum | Otto | F12
+- Huyền nhiệm cuốn hút | mysterium fascinans | Otto | F12
+- Cái thiêng hiển lộ | hierophany | Mircea Eliade | F12
+- Thần hiện | theophany | Thần xuất hiện | F12
+- Quy hồi vĩnh cửu | eternal return | Eliade | F12
+- Thời gian tuần hoàn | cyclic time | Eliade | F12
+- Trục thế giới | axis mundi | Eliade | F25
+- Tôn giáo trong bản chất và biểu hiện | van der Leeuw | Sách năm 1933, sáu bước | F5
+- Phân loại của Chantepie de la Saussaye |  | Giáo trình năm 1887 | F5
+### Học giả mở đường | founders |  | F5
+- Max Müller |  | Nhập môn khoa học tôn giáo, 1873 | F5
+- Cornelis Tiele |  |  | F5
+- al-Shahrastani |  | Sách về các giáo phái, 1127 | F5
+- Ninian Smart |  | Các tôn giáo trên thế giới | F5
+- Jonathan Z. Smith |  |  | F5
+- Mircea Eliade |  | Đại học Chicago | F5
+## Nhân học tôn giáo | anthropology of religion | Nghiên cứu tín ngưỡng trong đời sống từng cộng đồng, bằng cách sống cùng họ | F11
+### Lý thuyết có tên | theories |  | F11,F12
+- Thuyết vạn vật hữu linh của Tylor | animism | Tôn giáo là tin vào linh hồn | F11,F12
+- Ma thuật, tôn giáo, khoa học của Frazer | The Golden Bough | Ba chặng phát triển | F11,F12
+- Ma thuật giao cảm | sympathetic magic | Dựa vào bắt chước và tiếp xúc | F11,F12
+- Nguyên lý lây truyền | principle of contagion |  | F11
+- Thuyết vật tổ | totemism | Vật thiêng đại diện thị tộc | F11,F12
+- Tàn dư văn hoá | survivals | Tục cũ còn sót lại | F12
+- Chức năng luận Malinowski | functionalism | Tôn giáo nảy từ cái chết | F12
+- Phù thuỷ, sấm truyền của người Azande | Evans-Pritchard |  | F11
+- Nghi lễ chuyển đổi | rite of passage | Arnold van Gennep | F11
+- Ngưỡng và cộng cảm | liminality, communitas | Victor Turner | F11
+- Trong sạch và nguy hiểm | Purity and Danger | Mary Douglas | F11
+- Tôn giáo là hệ biểu tượng | symbolic anthropology | Clifford Geertz | F11,F12
+- Miêu tả dày | thick description | Geertz | F12
+- Duy vật văn hoá | cultural materialism |  | F12
+- Cấu trúc luận về vật tổ và huyền thoại | structuralism | Lévi-Strauss | F36
+- Tư duy tiền logic | prelogical thinking | Lévy-Bruhl | F12
+- Thuyết của Marett |  | Bổ sung thuyết Tylor | F12
+- Bốn loại tôn giáo của Wallace |  | Cá nhân, sa man, cộng đồng, giáo hội | F11
+### Đề tài nghiên cứu | topics |  | F11
+- Sa man giáo | shamanism |  | F11
+- Mana | mana | Quyền lực thiêng châu Đại Dương | F11
+- Điều cấm kỵ | taboo |  | F11
+- Thờ vật thiêng | fetishism |  | F11
+- Thờ cúng tổ tiên | veneration of the dead |  | F11
+- Hiến tế | sacrifice |  | F11
+- Bùa trừ tà | apotropaic magic |  | F11
+- Bùa đeo | amulet |  | F11
+- Trừ tà | exorcism |  | F11
+- Bói toán | divination |  | F11
+- Điềm báo | omen |  | F11
+- Gọi hồn đoán việc | necromancy |  | F11
+- Nghi lễ phồn thực | fertility rite |  | F11
+- Nữ thần mẹ | mother goddess |  | F11
+- Mặt nạ | mask |  | F11
+- Kachina | kachina |  | F11
+- Xuất thần tôn giáo | religious ecstasy |  | F11
+- Tìm thị kiến | vision quest |  | F11
+- Phong thần | apotheosis | Người được tôn thành thần | F11
+- Bí nhiệm Hy - La | Greco-Roman mysteries |  | F11
+## Xã hội học tôn giáo | sociology of religion | Nghiên cứu tôn giáo và xã hội tác động nhau thế nào | F23
+### Lý thuyết | theories |  | F23,F12
+- Thiêng và tục | sacred–profane | Durkheim chia hai cõi | F23,F12
+- Sôi trào tập thể | collective effervescence | Durkheim | F12
+- Cộng đồng đạo đức | moral community | Durkheim | F23
+- Thuốc phiện của nhân dân | opium of the people | Karl Marx | F23,F12
+- Tha hoá | alienation | Feuerbach, Marx | F12,F23
+- Đạo đức Tin Lành và chủ nghĩa tư bản | Protestant ethic | Max Weber | F23
+- Uy quyền sức hút và thường nhật hoá | charismatic authority | Weber | F12
+- Duy lý hoá | rationalization | Weber | F23
+- Thế tục hoá | secularization | Hiện đại thì đạo giảm; bị tranh cãi | F23,F12
+- Tấm màn thiêng | The Sacred Canopy | Peter Berger | F5,F23
+- Tôn giáo dân sự | civil religion | Robert Bellah | F23
+- Lựa chọn hợp lý | rational choice theory | Stark, Bainbridge | F12,F23
+- Kinh tế tôn giáo | religious economy | Các đạo cạnh tranh như chợ | F12,F23
+- Vật bù đắp | compensators | Stark, Bainbridge | F12
+- Tôn giáo vô hình của cá nhân | Thomas Luckmann | Coi đời người là vấn đề tôn giáo | F23
+- Biện thần luận | theodicy | Vì sao có đau khổ | F23
+- Lý thuyết hệ thống về tôn giáo | Niklas Luhmann |  | F12
+### Kiểu tổ chức | church-sect typology | Troeltsch và Weber | F12,F23
+- Giáo hội chính thống | ecclesia |  | F12,F23
+- Hệ phái | denomination |  | F12,F23
+- Giáo phái | sect | Nhóm căng thẳng với xã hội | F12,F23
+- Phong trào tôn giáo mới | cult, new religious movement |  | F12,F23
+### Mô hình lập đạo | founding models |  | F12
+- Mô hình tâm bệnh | psychopathological model | Lập đạo lúc khủng hoảng nặng | F12
+- Mô hình doanh nhân | entrepreneurial model | Người lập như làm sản phẩm | F12
+- Mô hình xã hội | social model | Nhóm khép kín sinh đạo | F12
+- Mô hình mặc khải thường | normal revelations model | Hiểu điều thường thành siêu nhiên | F12
+### Đo mộ đạo | religiosity |  | F23
+- Năm chiều của Glock | Glock dimensions | Tin, hiểu, trải nghiệm, thực hành, hệ quả | F23
+- Sáu thành phần của Verbit | Verbit |  | F23
+- Chênh lệch giới trong mộ đạo | gender gap |  | F23
+- Bỏ đạo | apostasy |  | F23
+- Toàn cầu hoá tôn giáo | globalization |  | F23
+- Không tôn giáo | irreligion |  | F23
+## Tâm lý học tôn giáo | psychology of religion | Nghiên cứu tâm trí khi tin, cầu nguyện, cải đạo | F13
+### Lý thuyết và người khởi xướng | theories |  | F13
+- Các loại trải nghiệm tôn giáo | William James | Sách năm 1902 | F13,F5
+- Bốn dấu hiệu huyền nhiệm của James | ineffability, noetic, transiency, passivity |  | F13
+- Tôn giáo là ảo tưởng | Freud | Mong ước thời thơ ấu | F13,F12
+- Vật tổ và cấm kỵ | Totem and Taboo | Freud | F12
+- Nguyên mẫu, vô thức tập thể | Carl Jung |  | F13
+- Bù đắp tự ti | Alfred Adler |  | F13
+- Khung định hướng | Erich Fromm |  | F13
+- Tôn giáo trưởng thành và chưa trưởng thành | Gordon Allport |  | F13
+- Tôn giáo nội tại và ngoại tại | intrinsic, extrinsic | Allport và Ross | F13
+- Tôn giáo là tìm kiếm | religion as quest | Daniel Batson | F13
+- Các giai đoạn đức tin | stages of faith | James Fowler | F13
+- Đối phó bằng tôn giáo | religious coping | Kenneth Pargament | F13
+- Tâm trí hai ngăn | bicameral mind | Julian Jaynes | F13
+- Gắn bó và cải đạo | correspondence, compensation hypotheses |  | F13
+- Kiểm soát bù trừ | compensatory control |  | F13
+- Cỗ máy tạo Thượng đế | God engine | James Alcock | F13
+- Quản lý nỗi sợ chết | terror management theory |  | F12
+### Nhánh | branches |  | F13
+- Tâm lý học tiến hoá về tôn giáo | evolutionary psychology of religion |  | F13,F14
+- Tâm lý học mục vụ | pastoral psychology |  | F13
+- Tôn giáo và sức khoẻ | religion and health |  | F13
+- Tâm lý trị liệu hữu thần | theistic psychotherapy |  | F13
+- Tâm lý học cầu nguyện | prayer research |  | F13
+### Thang đo | scales |  | F13
+- Thang định hướng tôn giáo | Religious Orientation Scale |  | F13
+- Bảng kê đời sống tôn giáo | Religious Life Inventory |  | F13
+- RCOPE | RCOPE | Đo cách đối phó | F13
+- Chỉ số trải nghiệm tâm linh | Spiritual Experiences Index |  | F13
+- Thang phát triển đức tin | Faith Development Scale |  | F13
+## Triết học tôn giáo | philosophy of religion | Dùng lý lẽ xét các khái niệm và niềm tin tôn giáo | F24
+### Quan niệm về thần | concepts of God |  | F24
+- Độc thần | monotheism | Một thần tối cao | F24
+- Đa thần | polytheism | Nhiều thần | F24
+- Vô thần | atheism |  | F24
+- Bất khả tri | agnosticism | Chưa biết có thần không | F24
+- Phi hữu thần | non-theism | Thực tại cuối không phải thần | F24
+- Thần học tiến trình | process theology |  | F24
+- Thần học phủ định | via negativa | Biết thần qua điều không phải | F24
+### Lý lẽ và vấn đề | arguments, problems |  | F24
+- Thần học tự nhiên | natural theology | Chứng minh thần bằng lý trí | F24
+- Lý lẽ đạo đức của Kant | moral argument |  | F24
+- Vấn đề cái ác | problem of evil |  | F24
+- Biện hộ tự do ý chí | free will defense |  | F24
+- Lý lẽ từ người không tin | argument from nonbelief |  | F24
+- Lý lẽ mặc khải mâu thuẫn | inconsistent revelations |  | F24
+- Lý lẽ Hume chống phép lạ | Hume on miracles |  | F24
+- Nghịch lý Euthyphro | Euthyphro dilemma |  | F24
+- Đạo đức theo lệnh thần | divine command theory |  | F24
+- Tiền định | predestination |  | F24
+- Bước nhảy đức tin | leap of faith | Kierkegaard | F24
+- Mối bận tâm tối hậu | ultimate concern | Paul Tillich | F24
+### Đức tin và lý trí | faith and reason |  | F24
+- Duy chứng luận | evidentialism | Tin phải có bằng chứng | F24
+- Nhận thức luận cải cách | Reformed epistemology | Tin thần là niềm tin nền | F24
+- Duy tín luận | fideism | Đức tin tách khỏi lý trí | F24
+- Thuyết Thomas | Thomism | Đức tin và lý trí đi cùng | F24
+- Ý chí muốn tin | will to believe | William James | F24
+- Hai lĩnh vực không chồng lấn | non-overlapping magisteria |  | F24
+- Luận đề xung đột | conflict thesis | Khoa học và đạo luôn chống nhau | F24
+### Nhiều đạo, một sự thật? | religious diversity |  | F24
+- Loại trừ luận | exclusivism | Chỉ một đạo đúng | F24
+- Bao hàm luận | inclusivism |  | F24
+- Đa nguyên luận | pluralism | John Hick | F24
+- Tương đối luận | relativism |  | F24
+- Trường cửu luận | perennialism | Mọi đạo chung lõi | F24
+- Kiến tạo luận về huyền nhiệm | constructivism | Văn hoá định hình trải nghiệm | F24
+### Sau khi chết | afterlife |  | F24
+- Hồn tồn tại | soul survival |  | F24
+- Thân xác sống lại | bodily resurrection |  | F24
+- Tái sinh | rebirth |  | F24
+- Vô ngã | anatta | Không có cái tôi cố định | F24
+### Truyền thống phương Đông được xét | Asian traditions |  | F24
+- Trung quán | Madhyamaka | Tính không | F24
+- Duy thức | Yogacara | Mọi sự do tâm | F24
+- Nyaya | Nyaya | Phái Ấn bênh vực một thần | F24
+- Bất nhị Vedanta | Advaita Vedanta |  | F24
+- Carvaka | Carvaka | Phái Ấn hoài nghi siêu nhiên | F24
+- Huyền học | Xuanxue | Vương Bật: gốc ở vô | F24
+- Thuyết nhiều mặt | anekantavada | Kỳ Na giáo | F24
+## Khoa học nhận thức về tôn giáo | cognitive science of religion | Giải thích vì sao trí óc người dễ tin điều siêu nhiên | F14
+### Khái niệm | concepts |  | F14
+- Bộ dò tác nhân quá nhạy | hyperactive agency detection | Nghe động liền nghĩ có kẻ | F14
+- Gán tính người | anthropomorphism | Stewart Guthrie | F14
+- Ý niệm hơi trái trực giác | minimally counterintuitive | Lạ vừa đủ nên dễ nhớ | F14
+- Sản phẩm phụ của trí óc | byproduct, spandrel |  | F14,F12
+- Tôn giáo có ích cho sinh tồn | adaptationism |  | F12,F14
+- Tín hiệu tốn kém | costly signaling | Hy sinh để chứng tỏ thật lòng | F14
+- Hai kiểu tính tôn giáo | modes of religiosity | Harvey Whitehouse | F14
+- Lý thuyết nghi lễ nhận thức | Lawson, McCauley |  | F14
+- Kế thừa kép gen và văn hoá | dual inheritance theory |  | F14
+- Sai lệch thần học | theological incorrectness | Jason Slone | F14
+- Nhận thức về nhập hồn | spirit possession cognition | Cohen | F14
+- Lý thuyết nhận thức về ma thuật | Sørensen |  | F14
+- Hội Quốc tế ngành này | IACSR |  | F14
+- Tạp chí Nhận thức và Văn hoá | Journal of Cognition and Culture |  | F14
+## Thần kinh học tôn giáo | neurotheology, neuroscience of religion | Đo não khi cầu nguyện, thiền; kết quả còn tranh cãi, có người coi là giả khoa học | F29
+### Thí nghiệm và giả thuyết | studies |  | F29
+- Mũ Thượng đế | God helmet | Persinger; nhóm Granqvist không lặp lại được | F29
+- Cảm giác có ai bên cạnh | sensed presence |  | F29
+- Vùng định hướng | orientation area | Newberg: ranh giới ta và ngoài ta | F29
+- Điểm Thượng đế trong não | God spot | Beauregard bác bỏ | F29
+- Nghiên cứu nữ tu dòng Kín | Carmelite nuns study | Beauregard, 2006 | F29
+- Nghiên cứu tín hữu Mormon | Ferguson et al. 2018 |  | F29
+- Hội chứng Geschwind | Geschwind syndrome | Động kinh thuỳ thái dương và mộ đạo | F29
+- Quá mộ đạo | hyperreligiosity |  | F29
+- Giả thuyết DMT và tuyến tùng | Strassman | Chỉ là suy đoán | F29
+- Dự án căn phòng ma | Haunt project | Sóng điện từ không gây hiệu ứng | F29
+- Trung tâm Trải nghiệm Tôn giáo | RERC | Alister Hardy lập năm 1969 | F29
+- Lý thuyết sinh học - văn hoá | biocultural theory | Armin Geertz | F29
+## Địa lý tôn giáo | geography of religion | Nghiên cứu nơi chốn và tôn giáo ảnh hưởng nhau | F33
+### Nhánh và khái niệm | subfields |  | F33
+- Địa lý Kinh Thánh | biblical geography | Định vị địa danh trong Kinh Thánh | F33
+- Địa lý giáo hội | ecclesiastical geography | Vẽ sự lan của Kitô giáo | F33
+- Không gian thiêng | sacred space |  | F33
+- Chính trị nơi thiêng | politics of sacred sites | Tranh quyền dùng nơi thiêng | F33
+- Địa lý đa nguyên tôn giáo | religious pluralism |  | F33
+- Địa lý chủ nghĩa bảo thủ cực đoan | fundamentalism |  | F33
+- Nơi tôn giáo không chính thức | unofficial sites | Trường, nhà, truyền thông | F33
+- Quyết định luận môi trường | environmental determinism | Môi trường sinh ra đạo; từng bị lạm dụng | F33
+## Khảo cổ học tôn giáo và nghi lễ | archaeology of religion and ritual | Tìm tín ngưỡng xưa qua mộ, đền, đồ cúng | F36
+### Cách làm | methods |  | F36
+- Khảo cổ thiên văn | archaeoastronomy | Công trình hướng theo sao | F36
+- Khảo cổ Kinh Thánh | biblical archaeology |  | F36
+- Khảo cổ Phật giáo | Buddhist archaeology |  | F36
+- Khảo cổ khu truyền giáo | mission archaeology |  | F36
+- Khảo cổ gia đình | household archaeology | Đạo trong nhà ở | F36
+- Suy từ dân tộc học | ethnographic analogy |  | F36
+- Phân tích mai táng | burial analysis |  | F36
+### Loại chứng cứ | evidence |  | F36
+- Hài cốt và đồ tuỳ táng | burial assemblages |  | F36
+- Đền thờ, công trình | religious buildings |  | F36
+- Cảnh quan thiêng | sacred landscapes |  | F36
+- Đường hát thổ dân Úc | songlines |  | F36
+- Đồ dâng cúng | votive deposits |  | F36
+- Hình tượng tôn giáo | iconography |  | F36
+- Gốm bị đập trong lễ | ritual pottery destruction | Lễ Lửa Mới Aztec | F36
+## Thần thoại học so sánh | comparative mythology | So thần thoại các dân tộc để tìm điểm chung | F25
+### Trường phái | schools |  | F25
+- Thuyết mặt trời | solar theory | Thần thoại là chuyện mặt trời méo đi | F25
+- Ba chức năng Ấn - Âu | tripartite ideology | Georges Dumézil | F25
+- Đối lập nhị phân | binary oppositions | Claude Lévi-Strauss | F25
+- Hình thái truyện cổ | Vladimir Propp | Chuỗi sự kiện cố định | F25
+- Hành trình một anh hùng | monomyth | Joseph Campbell | F25
+- Nguyên mẫu | archetypes | Carl Jung | F25
+- Huyền thoại và nghi lễ | myth and ritual |  | F25
+- Thuyết gốc Babylon | Panbabylonism |  | F25
+- Cây phả hệ thần thoại | mythological phylogenies |  | F25
+- Thuyết thần là người xưa | Euhemerus |  | F12
+- Bệnh so sánh quá đà | parallelomania |  | F25
+### Mô-típ chung | motifs |  | F25
+- Sáng thế | creation myth |  | F25
+- Trứng vũ trụ | cosmic egg |  | F25
+- Nặn người từ đất | creation from clay |  | F25
+- Trộm lửa | theft of fire |  | F25
+- Đại hồng thuỷ | great flood |  | F25
+- Thần chết rồi sống lại | dying god |  | F25
+- Thân thần hoá thế giới | Pangu, Purusha, Ymir | Bàn Cổ, Purusha, Ymir | F25
+- Cây vũ trụ | cosmic tree |  | F25
+- Rốn thế giới | navel of the world | Delphi | F25
+- Thần tối cao rút lui | deus otiosus |  | F25
+- Thần trẻ chống thần già | younger, older gods |  | F25
+- Đánh rồng hỗn mang | Chaoskampf |  | F25
+- Rắn cắn đuôi | Ouroboros |  | F25
+- Âm phủ | underworld |  | F25
+- Tận thế | end of the world | Ragnarök, Kali Yuga | F25
+- Cặp người đầu tiên | primordial couple | Phục Hy và Nữ Oa... | F25
+- Hỗn mang ban đầu | primordial chaos | Hỗn Độn, Ginnungagap | F25
+## Folklore học (văn hoá dân gian) | folklore studies | Nghiên cứu truyện, tục, tín ngưỡng truyền miệng | F26
+### Lý thuyết và phương pháp | methods |  | F26
+- Phương pháp địa lý - lịch sử | Finnish method | Tìm bản gốc từ các dị bản | F26
+- Bảng loại truyện Aarne–Thompson | Aarne–Thompson index |  | F26,F25
+- Bảng mô-típ Thompson | Motif-Index |  | F26,F25
+- Luật tự sửa | Law of Self-Correction | Walter Anderson | F26
+- Chức năng luận của Bascom | functionalism |  | F26
+- Đọc theo phân tâm học | Alan Dundes |  | F26
+- Nghiên cứu trình diễn | performance studies | Richard Bauman | F26
+- Folklore giả | fakelore | Richard Dorson | F26
+- Folklore hoá | folklorism | Hermann Bausinger | F26
+- Folklore ứng dụng | public, applied folklore |  | F26
+- Volkskunde | Volkskunde | Ngành dân gian học Đức | F26
+### Thể loại | genres |  | F26
+- Truyện cổ tích | fairy tale |  | F26
+- Truyện dân gian | folk tale |  | F26
+- Ngụ ngôn | fable |  | F26
+- Tục ngữ | proverb |  | F26
+- Sử thi | epic poem |  | F26
+- Dân ca | folk song |  | F26
+- Tục lệ | custom |  | F26
+- Khóc tang Ireland | keening |  | F26
+### Tổ chức và văn kiện | organizations |  | F26
+- Hội Folklore Anh | Folklore Society | Lập năm 1878 | F26
+- Hội Folklore Mỹ | American Folklore Society | Lập năm 1888 | F26
+- Công ước di sản phi vật thể 2003 | UNESCO |  | F26
+## Nghiên cứu huyền bí học phương Tây | study of Western esotericism | Ngành sử học nghiên cứu Hermes giáo, Kabbalah, hội kín | F16
+### Cách định nghĩa | models |  | F16
+- Sáu đặc điểm của Faivre | Antoine Faivre |  | F16
+- Tri thức bị loại bỏ | rejected knowledge | Hanegraaff | F16
+- Tri thức cao hơn | higher knowledge | von Stuckrad | F16
+- Thế giới còn huyền diệu | enchantment |  | F16
+- Gnosis của Versluis | Arthur Versluis |  | F16
+- Bất khả tri phương pháp | methodological agnosticism |  | F16
+### Dòng được nghiên cứu | currents |  | F16
+- Hermes giáo | Hermeticism |  | F16
+- Ngộ đạo giáo | Gnosticism |  | F16
+- Tân Plato | Neoplatonism |  | F16
+- Thuật mời thần | theurgy |  | F16
+- Kabbalah | Kabbalah |  | F16
+- Kabbalah Kitô giáo | Christian Kabbalah |  | F16
+- Phái Paracelsus | Paracelsianism |  | F16
+- Hoa Hồng Thập Tự | Rosicrucianism |  | F16
+- Hội Tam Điểm | Freemasonry |  | F16
+- Thuyết Mesmer | Mesmerism |  | F16
+- Thông linh học | Spiritualism |  | F16
+- Huyền bí thuật | occultism |  | F16
+- Chủ nghĩa Truyền thống | Traditionalism |  | F16
+- Phái Martin | Martinism |  | F16
+- Hội Thông Thiên Học | Theosophical Society |  | F16
+- Hội Bình Minh Vàng | Golden Dawn |  | F16
+- Thelema | Thelema |  | F16
+- Wicca | Wicca |  | F16
+- Ma thuật hỗn mang | chaos magick |  | F16
+- Thời Đại Mới | New Age |  | F16
+### Hội, tạp chí, ghế giáo sư | institutions |  | F16
+- Hội châu Âu ESSWE | ESSWE |  | F16
+- Hội Bắc Mỹ ASE | ASE |  | F16
+- Tạp chí Aries | Aries |  | F16
+- Ghế giáo sư ở Paris | École pratique des hautes études | Từ năm 1965 | F16
+- Ghế giáo sư ở Amsterdam | History of Hermetic Philosophy | Từ năm 1999 | F16
+- Trung tâm ở Exeter | Exeter | Từ năm 2005 | F16
+- Viện Warburg | Warburg Institute |  | F16
+## Tâm lý học siêu cá nhân | transpersonal psychology | Nghiên cứu trải nghiệm vượt cái tôi; bị phê là thiếu chặt chẽ khoa học | F15
+### Lý thuyết và người lập | theories |  | F15
+- Lực lượng thứ tư | fourth force | Abraham Maslow | F15
+- Stanislav Grof |  | Người cùng sáng lập | F15
+- Anthony Sutich |  | Người lập tạp chí | F15
+- Mô hình phát triển của Wilber | Ken Wilber | Sau gọi là tích hợp | F15
+- Mô hình của Washburn | Michael Washburn |  | F15
+- Vấn đề tôn giáo hoặc tâm linh trong DSM | religious or spiritual problem | Lukoff, Lu đề xuất | F15
+- Phong trào tiềm năng con người | Human Potential Movement |  | F15
+### Phương pháp và nhánh | methods |  | F15
+- Trị liệu siêu cá nhân | transpersonal psychotherapy |  | F15
+- Tâm thần học siêu cá nhân | transpersonal psychiatry |  | F15
+- Nhân học siêu cá nhân | transpersonal anthropology |  | F15
+- Thở toàn hướng | holotropic breathwork | Cách gây biến đổi ý thức | F28
+- Chánh niệm | mindfulness |  | F15
+### Tổ chức và tạp chí | organizations |  | F15
+- Hội Tâm lý học Siêu cá nhân | ATP | Lập năm 1972 | F15
+- Viện Tâm lý học Siêu cá nhân | nay là Sofia University | Lập năm 1975 | F15
+- Viện Esalen | Esalen | Mỹ | F15
+- Viện Tích hợp | Integral Institute | Lập năm 1998 | F15
+- Đại học Naropa | Naropa University | Mỹ | F15
+- Viện CIIS | California Institute of Integral Studies | Mỹ | F15
+- Tạp chí Tâm lý học Siêu cá nhân | Journal of Transpersonal Psychology | Từ năm 1969 | F15
+## Nghiên cứu ý thức và trạng thái biến đổi ý thức | altered states of consciousness | Nghiên cứu mơ, thiền, xuất thần, thôi miên | F28
+### Trạng thái | states |  | F28
+- Mơ | dreaming, REM |  | F28
+- Thôi miên | hypnosis |  | F28
+- Trạng thái thiền | meditative states |  | F28
+- Xuất thần | ecstatic state |  | F28
+- Trạng thái huyền nhiệm | mystic state |  | F28
+- Đỉnh cao cảm nghiệm | peak experience |  | F28
+- Tan biến cái tôi | ego dissolution |  | F28
+- Phân ly | dissociation |  | F28
+- Trạng thái do chất gây ảo giác | psychedelic state | Chỉ ghi tên đề tài nghiên cứu | F28
+### Con đường được nghiên cứu | induction | Chỉ ghi tên, không hướng dẫn | F28
+- Trống sa man | shamanic drumming |  | F28
+- Múa xuất thần | ecstatic dance |  | F28
+- Tĩnh cư trong bóng tối | dark retreat |  | F28
+- Cắt cảm giác | sensory deprivation |  | F28
+- Nhịn ăn, thiếu ngủ | fasting, sleep deprivation | Có hại nếu quá mức | F28
+- Bí lễ Eleusis | Eleusinian Mysteries |  | F28
+- Nghi lễ Dionysus | rites of Dionysus |  | F28
+### Cách phân loại | classifications |  | F28
+- Năm nhóm của Vaitl | Vaitl |  | F28
+- Ba chiều của Dittrich | Dittrich |  | F28
+- Bốn chế độ của Winkelman | Winkelman |  | F28
+- Trạng thái rời rạc của Tart | Charles Tart |  | F28
+- Trục kích thích và thư giãn của Fischer | ergotropic, trophotropic |  | F28
+- Não hỗn độn | entropic brain | Carhart-Harris | F28
+- Định nghĩa của Ludwig | Ludwig 1966 |  | F28
+- Thang tan biến cái tôi | Ego-Dissolution Inventory |  | F28
+## Tử học | thanatology | Nghiên cứu cái chết, tang lễ, đau buồn | F27
+### Nhánh | branches |  | F27
+- Xã hội học về cái chết | sociology of death |  | F27
+- Nhân học về cái chết | cultural anthropology |  | F27
+- Giáo dục về cái chết | death education |  | F27
+- Tham vấn tang chế | grief counseling |  | F27
+- Âm nhạc bên giường người hấp hối | music thanatology |  | F27
+- Chăm sóc giảm nhẹ | palliative care |  | F27
+- Chăm sóc cuối đời | hospice care |  | F27
+- Lão khoa | gerontology |  | F27
+### Lý thuyết | theories |  | F27
+- Năm giai đoạn đau buồn | Kübler-Ross | Bị một số nhà tử học tranh cãi | F27
+- Cái chết đẹp | good death |  | F27
+- Nỗi sợ chết | fear of death |  | F27
+- Chối bỏ cái chết | denial of death |  | F27
+### Tổ chức và tạp chí | organizations |  | F27
+- Hội Giáo dục và Tham vấn về Cái chết | ADEC | Mỹ | F27
+- Tạp chí Death Studies | Death Studies |  | F27
+- Tạp chí Omega | Omega |  | F27
+- Tạp chí Mortality | Mortality |  | F27
+## Dân tộc y học | ethnomedicine | Nghiên cứu cách chữa bệnh truyền thống các dân tộc; không thay điều trị y tế | F34
+### Ngành liên quan | related fields |  | F34
+- Nhân học y tế | medical anthropology |  | F34
+- Thực vật dân tộc học | ethnobotany |  | F34
+- Dược lý dân tộc học | ethnopharmacology |  | F34
+- Dược liệu học | pharmacognosy |  | F34
+- Thực vật trị liệu | phytotherapy |  | F34
+- Dược lý ngược | reverse pharmacology | Từ bài thuốc cũ tìm hoạt chất | F34
+- Phân loại học dân gian | ethnotaxonomy |  | F34
+- Chữa bằng côn trùng | entomotherapy |  | F34
+## Tôn giáo học và nghiên cứu tín ngưỡng ở Việt Nam | religious studies in Vietnam | Ngành nghiên cứu tôn giáo trong nước, có viện và tạp chí riêng | F31,F32
+### Cơ quan và tạp chí | institutions |  | F31,F32
+- Ban Khoa học về tôn giáo |  | Năm 1991 | F32
+- Trung tâm Nghiên cứu Tôn giáo |  |  | F32
+- Viện Nghiên cứu Tôn giáo |  | Thuộc Viện Hàn lâm KHXH Việt Nam | F31
+- Viện Nghiên cứu Tín ngưỡng Tôn giáo |  | Học viện Chính trị Quốc gia Hồ Chí Minh | F31
+- Tạp chí Nghiên cứu Tôn giáo |  | Số 1 ra tháng 9/1999 | F31
+- Tạp chí Công tác tôn giáo |  |  | F31
+### Hướng nghiên cứu | research areas |  | F31,F32
+- Tôn giáo học Mác-xít |  |  | F31
+- Lịch sử tư tưởng về tôn giáo |  |  | F31
+- Đường lối, chính sách tôn giáo |  |  | F31
+- Quan hệ Nhà nước và Giáo hội |  |  | F31
+- Hiện tượng tôn giáo mới (đạo lạ) |  |  | F31,F32
+- Tôn giáo nội sinh Nam Bộ |  |  | F31
+- Nguồn lực tôn giáo |  |  | F31
+- Sinh thái học tôn giáo |  |  | F31
+- Hình thái học lễ hội |  |  | F31
+- Không gian thiêng |  |  | F31
+- Cá thể hoá niềm tin |  |  | F31
+- Phân biệt tín ngưỡng với tôn giáo |  |  | F32
+- Đạo thờ Tổ tiên |  | Tổ nước, tổ làng, tổ họ | F32
+- Đạo Mẫu |  |  | F31
+- Thờ Tam phủ, Tứ phủ |  |  | F32
+- Thành hoàng làng |  |  | F31,F32
+- Thờ thần bản mệnh |  |  | F32
+- Thờ Trời |  |  | F32
+- Mê tín dị đoan, hủ tục |  | Đề tài phân định trong ngành | F32
+### Học giả tiêu biểu | scholars |  | F31,F32
+- Đặng Nghiêm Vạn |  | Coi thờ tổ tiên là đạo dân tộc | F31,F32
+- Đỗ Quang Hưng |  |  | F31
+- Ngô Đức Thịnh |  |  | F31
+- Nguyễn Duy Hinh |  |  | F31
+- Nguyễn Hồng Dương |  | Viện trưởng 2007–2012 | F32
+- Nguyễn Đức Lữ |  |  | F31
+- Nguyễn Quốc Tuấn |  |  | F31
+- Léopold Cadière | L. Cadière | Được dẫn trong công trình ngành | F32
