@@ -6,6 +6,13 @@ const ANH=[
 ['a',/^Thần số học/,'22'],['a',/^Mệnh lý/,'01'],['a',/^Chiêm tinh/,'02'],['a',/^Phong thu/,'05'],['a',/^Xem tướng/,'06'],['a',/^Bói bài/,'04'],['a',/^Giải mộng/,'07'],['a',/bói|sấm/i,'03'],
 ['b',/^(Lên đồng|Then|Gọi hồn|Shaman|Nhập hồn|Thuyết thông linh|Kênh dẫn|Trừ tà)/,'09'],['b',/^Giả kim/,'10'],['b',/^(Thiền|Yoga|Khí công|Nội đan|Thủ ấn|Thần chú|Mạn-đà-la|Kundalini)/,'11'],['b',/^Chữa/,'12'],['b',/^Tantra/,'19'],['b',/^Hiện tượng và trạng thái/,'23'],['b',/thuật|Bùa|bùa|phép|Wicca|Brujer/,'08'],
 ['c',/dân tộc|^Then|^Mo |người (Tày|Thái|Mường|Chăm|Khmer|H|M|D|Ê|Ba|Gia|X|C)|Tây Nguyên|nhóm ngôn ngữ/,'14'],['c',/./,'13'],
+['g',/^(Tử vi|Can chi|Kỳ môn)/,'01'],['g',/^Kinh Dịch/,'03'],['g',/^Phong thu/,'05'],['g',/^(Nhị thập|Chiêm tinh)/,'02'],
+['h',/^(Tarot|Chữ rune)/,'04'],['h',/^(Chiêm tinh|Human Design)/,'02'],['h',/^Bói ngày sinh/,'03'],['h',/^Bói bệnh/,'09'],
+['i',/^Then/,'09'],['i',/^(Phương thuật|Bùa|Vật hộ mệnh)/,'08'],['i',/chữa/i,'12'],['i',/^(Điều tức|Tư thế|Kinh mạch)/,'11'],
+['j',/./,'13'],['k',/./,'14'],['l',/./,'13'],
+['n',/./,'24'],['q',/^(Mê tín|Vật và con số|Mắt quỷ)/,'07'],['q',/./,'25'],['p',/./,'26'],
+['o',/^Quỷ học/,'08'],['o',/^(Kabbalah|Các trạm)/,'19'],['o',/^(Tam Điểm|Hội ma)/,'10'],['o',/./,'18'],
+['r',/^Thực hành tâm linh/,'17'],['r',/^Ma thuật/,'10'],['r',/^(Khái niệm tâm linh|Đề tài)/,'21'],['r',/^(Kinh Thánh học|Thần học)/,'18'],['r',/^Tôn giáo cổ/,'16'],['r',/^(Hệ phái|Do Thái|Hồi giáo|Phật giáo|Ấn Độ giáo)/,'15'],
 ['d',/^(Tân ngoại giáo|Huyền học, New Age|Tôn giáo UFO|Tôn giáo nhại)/,'17'],['d',/^Hệ không theo thần/,'18'],['d',/bản địa|cổ đại|gốc Phi|Shaman|^Ngộ đạo/,'16'],['d',/./,'15'],
 ['e',/^Bí truyền phương Tây/,'10'],['e',/[Tt]hần bí|^Sufi|^Tantra|^Ngộ giáo/,'19'],['e',/./,'18'],
 ['f',/^(Cận tâm lý|Nghiên cứu tiềm năng|Nghiên cứu cận tử|Hồn ma|UFO học|Sinh vật học huyền bí|Hiện tượng lạ)/,'23'],['f',/^Giả |^Giả khoa|^Y học thay thế|^Giả sử|^Việt Nam: các môn|^Triết học về ranh giới/,'20'],['f',/./,'21']
@@ -21,7 +28,7 @@ for(const f of fs.readdirSync(src).filter(f=>/^[a-z]\d?-.*\.txt$/.test(f)).sort(
  for(const l of L){if(/^# /.test(l)){h1=l;continue}const x=l.match(/^(##|###|--?) +(.+)$/);if(!x)continue;const b=B[x[1]];let c=x[2].split('|').map(s=>s.trim());
   if(c.length!==4||!c[0]){bo(l,'sai cột');st.length=Math.min(st.length,b);continue}
   if(loai.has(f+'|'+c[0].toLowerCase())){bo(l,'loại sau khi rà');st.length=Math.min(st.length,b);continue}
-  const n=c[3].split(/[,;\s]+/).filter(k=>ng[k]);
+  c[0]=c[0].replace(/( \(bổ sung\)|, phần bổ sung)$/,'');const n=c[3].split(/[,;\s]+/).filter(k=>ng[k]);
   if(b===1){const r=ANH.find(r=>(r[0]==='*'||r[0]===f[0])&&r[1].test(c[0]));M=r?r[2]:null;if(!M)kq.khong.push(f+': '+c[0]);st=[]}
   let mm=M;if(b===2){const r=ANH3.find(r=>r[0]===f[0]&&r[1].test(c[0]));if(r)mm=r[2]}
   if(!M)continue;if(!n.length&&b>2){bo(l,'thiếu nguồn');st.length=Math.min(st.length,b);continue}

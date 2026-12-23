@@ -12,6 +12,16 @@
 @ A29 | Onmyōdō | https://en.wikipedia.org/wiki/Onmy%C5%8Dd%C5%8D | Wikipedia
 @ A36 | Nine Star Ki | https://en.wikipedia.org/wiki/Nine_Star_Ki | Wikipedia
 @ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ G13 | Twenty-Eight Mansions | https://en.wikipedia.org/wiki/Twenty-Eight_Mansions | Wikipedia
+@ G1 | Hindu astrology | https://en.wikipedia.org/wiki/Hindu_astrology | Wikipedia
+@ G2 | List of Nakshatras | https://en.wikipedia.org/wiki/List_of_Nakshatras | Wikipedia
+@ G3 | Dasha (astrology) | https://en.wikipedia.org/wiki/Dasha_(astrology) | Wikipedia
+@ H11 | Astrological symbols | https://en.wikipedia.org/wiki/Astrological_symbols | Wikipedia
+@ H12 | House (astrology) | https://en.wikipedia.org/wiki/House_(astrology) | Wikipedia
+@ H18 | Hamburg School of Astrology (đọc tên trong kết quả tìm) | https://wikipedia.com/wiki/Uranian_astrology | Wikipedia
+@ H19 | Astrolearn: Bibliography of Reinhold Ebertin and others on cosmobiology (đọc tên trong kết quả tìm) | https://www.astrolearn.com/?p=58703 | tổ chức
+@ H17 | Vikaspedia: Krishnamurti Paddhati (KP) Astrology (đọc tên trong kết quả tìm) | https://en.vikaspedia.in/viewcontent/education/education-best-practices/krishnamurti-paddhati-(kp)-astrology | nhà nước
+@ H13 | Human Design | https://en.wikipedia.org/wiki/Human_Design | Wikipedia
 ## Chiêm tinh học | Astrology | Xem vị trí sao trời để đoán người và việc, có ở nhiều nền văn hoá | A3,A14
 ### Các nền chiêm tinh cổ và theo vùng |  | A3,A14 | A14
 - Chiêm tinh Babylon | Babylonian astrology | điềm trời Lưỡng Hà, gốc của nhiều hệ | A3,A14
@@ -221,3 +231,288 @@
 - Bói theo tên | name classification | xét nguyên âm trong tên | A10
 - Kiểu người theo sao | celestial types |  | A10
 - Bói 12 con vật kiểu Nhật | Dōbutsu uranai | mỗi người ứng một con vật | A1
+## Nhị thập bát tú: từng sao | 二十八宿 | 28 chòm sao cổ, chia bốn phương | G13
+### Thanh Long phương Đông | 青龍 | bảy sao | G13
+- Sao Giác | 角 | con vật ứng: thuồng luồng | G13
+- Sao Cang | 亢 | con vật ứng: rồng | G13
+- Sao Đê | 氐 | con vật ứng: lửng chó | G13
+- Sao Phòng | 房 | con vật ứng: thỏ | G13
+- Sao Tâm | 心 | con vật ứng: cáo | G13
+- Sao Vĩ | 尾 | con vật ứng: hổ | G13
+- Sao Cơ | 箕 | con vật ứng: báo | G13
+### Huyền Vũ phương Bắc | 玄武 | bảy sao | G13
+- Sao Đẩu | 斗 | con vật ứng: giải trãi (thú thần thoại) | G13
+- Sao Ngưu | 牛 | con vật ứng: bò | G13
+- Sao Nữ | 女 | con vật ứng: dơi | G13
+- Sao Hư | 虛 | con vật ứng: chuột | G13
+- Sao Nguy | 危 | con vật ứng: én | G13
+- Sao Thất | 室 | con vật ứng: lợn | G13
+- Sao Bích | 壁 | con vật ứng: dữu (thú thần thoại) | G13
+### Bạch Hổ phương Tây | 白虎 | bảy sao | G13
+- Sao Khuê | 奎 | con vật ứng: sói | G13
+- Sao Lâu | 婁 | con vật ứng: chó | G13
+- Sao Vị | 胃 | con vật ứng: trĩ | G13
+- Sao Mão | 昴 | con vật ứng: gà | G13
+- Sao Tất | 畢 | con vật ứng: quạ | G13
+- Sao Chuỷ | 觜 | con vật ứng: khỉ | G13
+- Sao Sâm | 参 | con vật ứng: vượn | G13
+### Chu Tước phương Nam | 朱雀 | bảy sao | G13
+- Sao Tỉnh | 井 | con vật ứng: bệ ngạn (thú thần thoại) | G13
+- Sao Quỷ | 鬼 | con vật ứng: dê | G13
+- Sao Liễu | 柳 | con vật ứng: hoẵng | G13
+- Sao Tinh | 星 | con vật ứng: ngựa | G13
+- Sao Trương | 張 | con vật ứng: hươu | G13
+- Sao Dực | 翼 | con vật ứng: rắn | G13
+- Sao Chẩn | 軫 | con vật ứng: giun | G13
+### Hoàng Long trung ương | 黃龍 | vùng giữa trời, không đánh số | G13
+## Chiêm tinh Ấn Độ: các đơn vị | Jyotisha | xem mệnh theo sao của Ấn Độ | G1,G2,G3
+### 12 cung hoàng đạo Ấn | Rashi |  | G1
+- Bạch Dương | Mesha |  | G1
+- Kim Ngưu | Vṛṣabha |  | G1
+- Song Tử | Mithuna |  | G1
+- Cự Giải | Karka |  | G1
+- Sư Tử | Siṃha |  | G1
+- Xử Nữ | Kanyā |  | G1
+- Thiên Bình | Tulā |  | G1
+- Bọ Cạp | Vṛścika |  | G1
+- Nhân Mã | Dhanuṣa |  | G1
+- Ma Kết | Makara |  | G1
+- Bảo Bình | Kumbha |  | G1
+- Song Ngư | Mīna |  | G1
+### 9 hành tinh (cửu diệu Ấn) | Navagraha |  | G1
+- Mặt Trời | Surya |  | G1
+- Mặt Trăng | Chandra |  | G1
+- Sao Thuỷ | Budha |  | G1
+- Sao Kim | Shukra |  | G1
+- Sao Hoả | Mangala |  | G1
+- Sao Mộc | Bṛhaspati, Guru |  | G1
+- Sao Thổ | Shani |  | G1
+- La Hầu | Rahu | giao điểm bắc của Mặt Trăng | G1
+- Kế Đô | Ketu | giao điểm nam của Mặt Trăng | G1
+### 27 chòm sao Mặt Trăng | Nakshatra | kèm chủ tinh và thần | G2
+- Ashvini | Ashvini | chủ tinh Ketu, thần Ashvins | G2
+- Bharani | Bharani | chủ tinh Sao Kim, thần Yama | G2
+- Krittika | Krittika | chủ tinh Mặt Trời, thần Agni | G2
+- Rohini | Rohini | chủ tinh Mặt Trăng, thần Brahma | G2
+- Mrigashira | Mrigashira | chủ tinh Sao Hoả, thần Soma | G2
+- Ardra | Ardra | chủ tinh Rahu, thần Rudra | G2
+- Punarvasu | Punarvasu | chủ tinh Sao Mộc, thần Aditi | G2
+- Pushya | Pushya | chủ tinh Sao Thổ, thần Brihaspati | G2
+- Ashlesha | Ashlesha | chủ tinh Sao Thuỷ, thần Naga | G2
+- Magha | Magha | chủ tinh Ketu, thần Pitrs | G2
+- Purva Phalguni | Purva Phalguni | chủ tinh Sao Kim, thần Bhaga | G2
+- Uttara Phalguni | Uttara Phalguni | chủ tinh Mặt Trời, thần Aryaman | G2
+- Hasta | Hasta | chủ tinh Mặt Trăng, thần Savitri | G2
+- Chitra | Chitra | chủ tinh Sao Hoả, thần Tvastar | G2
+- Svati | Svati | chủ tinh Rahu, thần Vayu | G2
+- Vishakha | Vishakha | chủ tinh Sao Mộc, thần Indra và Agni | G2
+- Anuradha | Anuradha | chủ tinh Sao Thổ, thần Mitra | G2
+- Jyeshtha | Jyeshtha | chủ tinh Sao Thuỷ, thần Indra | G2
+- Mula | Mula | chủ tinh Ketu, thần Nirrti | G2
+- Purva Ashadha | Purva Ashadha | chủ tinh Sao Kim, thần Apah | G2
+- Uttara Ashadha | Uttara Ashadha | chủ tinh Mặt Trời, thần Visvedevas | G2
+- Shravana | Shravana | chủ tinh Mặt Trăng, thần Vishnu | G2
+- Dhanishta | Dhanishta | chủ tinh Sao Hoả, thần tám Vasu | G2
+- Shatabhisha | Shatabhisha | chủ tinh Rahu, thần Varuna | G2
+- Purva Bhadrapada | Purva Bhadrapada | chủ tinh Sao Mộc, thần Ajaikapada | G2
+- Uttara Bhadrapada | Uttara Bhadrapada | chủ tinh Sao Thổ, thần Ahirbudhnya | G2
+- Revati | Revati | chủ tinh Sao Thuỷ, thần Pushan | G2
+- Abhijit | Abhijit | chòm thứ 28, thần Vishnu | G2
+### 12 nhà | Bhava | chia theo bốn mục đích đời người | G1
+- Nhà thứ 1 | Bhava 1 | Dharma, bổn phận | G1
+- Nhà thứ 2 | Bhava 2 | Artha, của cải | G1
+- Nhà thứ 3 | Bhava 3 | Kama, vui thú | G1
+- Nhà thứ 4 | Bhava 4 | Moksha, giải thoát | G1
+- Nhà thứ 5 | Bhava 5 | Dharma, bổn phận | G1
+- Nhà thứ 6 | Bhava 6 | Artha, của cải | G1
+- Nhà thứ 7 | Bhava 7 | Kama, vui thú | G1
+- Nhà thứ 8 | Bhava 8 | Moksha, giải thoát | G1
+- Nhà thứ 9 | Bhava 9 | Dharma, bổn phận | G1
+- Nhà thứ 10 | Bhava 10 | Artha, của cải | G1
+- Nhà thứ 11 | Bhava 11 | Kama, vui thú | G1
+- Nhà thứ 12 | Bhava 12 | Moksha, giải thoát | G1
+### Đại vận Ấn Độ | Dasha | các thời kỳ do hành tinh cai quản | G1,G3
+- Vimshottari | Viṁśottarī Daśā | hệ chính, chu kỳ 120 năm | G1,G3
+-- Đại kỳ Ketu | Mahadasha | 7 năm | G3
+-- Đại kỳ Sao Kim | Mahadasha | 20 năm | G3
+-- Đại kỳ Mặt Trời | Mahadasha | 6 năm | G3
+-- Đại kỳ Mặt Trăng | Mahadasha | 10 năm | G3
+-- Đại kỳ Sao Hoả | Mahadasha | 7 năm | G3
+-- Đại kỳ Rahu | Mahadasha | 18 năm | G3
+-- Đại kỳ Sao Mộc | Mahadasha | 16 năm | G3
+-- Đại kỳ Sao Thổ | Mahadasha | 19 năm | G3
+-- Đại kỳ Sao Thuỷ | Mahadasha | 17 năm | G3
+- Ashtottari | Ashtottari |  | G3
+- Udu Dasa | Udu Dasa |  | G3
+- Đại kỳ mạnh | Poorna Dasha | hành tinh mạnh hoặc vượng | G3
+- Đại kỳ yếu | Rikta Dasha | hành tinh không có lực | G3
+- Đại vận theo hành tinh | Graha Daśā |  | G1
+- Đại vận theo cung | Rāśi Daśā |  | G1
+- Kỳ con cấp 4 | Sookshma-antardasa |  | G1
+- Kỳ con cấp 5 | Praana-antardaśā |  | G1
+- Kỳ con cấp 6 | Deha-antardaśā |  | G1
+- Kỳ con cấp 2 | Antar-dasha, Bhukti | phần nhỏ của đại kỳ | G1,G3
+- Kỳ con cấp 3 | Pratyantar-dasha | phần nhỏ của kỳ cấp 2 | G1,G3
+### Nhóm chòm sao tính từ sao lúc sinh | Janma nakshatra |  | G3
+- Janma | Janma |  | G3
+- Sampata | Sampata |  | G3
+- Vipat | Vipat |  | G3
+- Kshema | Kshema |  | G3
+- Pratayari | Pratayari |  | G3
+- Sadhaka | Sadhaka |  | G3
+- Vadha | Vadha |  | G3
+- Mitra | Mitra |  | G3
+- Ati-mitra | Ati-mitra |  | G3
+### Tổ hợp và thuật ngữ khác | Yoga | bổ sung mục chưa có | G1
+- Gandanta | Gandanta |  | G1
+- Ārūḍha Lagna | Ārūḍha Lagna |  | G1
+- Muhurta | Muhurta |  | G1
+- Tithi | Tithi |  | G1
+- Kendra | Kendra |  | G1
+- Trikona | Trikona |  | G1
+- Viśeṣa Dṛṣṭi | Viśeṣa Dṛṣṭi |  | G1
+## Chiêm tinh phương Tây chi tiết | Western astrology | Cung, sao, nhà, điểm và góc chiếu trong lá số | H11,H12
+### Mười hai cung hoàng đạo | Zodiac signs |  | H11
+- Bạch Dương | Aries |  | H11
+- Kim Ngưu | Taurus |  | H11
+- Song Tử | Gemini |  | H11
+- Cự Giải | Cancer |  | H11
+- Sư Tử | Leo |  | H11
+- Xử Nữ | Virgo |  | H11
+- Thiên Bình | Libra |  | H11
+- Bọ Cạp | Scorpio |  | H11
+- Nhân Mã | Sagittarius |  | H11
+- Ma Kết | Capricorn |  | H11
+- Bảo Bình | Aquarius |  | H11
+- Song Ngư | Pisces |  | H11
+- Xà Phu | Ophiuchus | có ký hiệu, ngoài bộ 12 cung | H11
+### Mặt trời, mặt trăng và hành tinh | Planets |  | H11
+- Mặt Trời | Sun |  | H11
+- Mặt Trăng | Moon |  | H11
+- Sao Thuỷ | Mercury |  | H11
+- Sao Kim | Venus |  | H11
+- Trái Đất | Earth |  | H11
+- Sao Hoả | Mars |  | H11
+- Sao Mộc | Jupiter |  | H11
+- Sao Thổ | Saturn |  | H11
+- Sao Thiên Vương | Uranus |  | H11
+- Sao Hải Vương | Neptune |  | H11
+- Sao Diêm Vương | Pluto |  | H11
+### Tiểu hành tinh | Asteroids |  | H11
+- Ceres | Ceres | cũng là hành tinh lùn | H11
+- Pallas | Pallas |  | H11
+- Juno | Juno |  | H11
+- Vesta | Vesta |  | H11
+- Astraea | Astraea |  | H11
+- Hygiea | Hygiea |  | H11
+### Thiên thể nhóm nhân mã | Centaurs |  | H11
+- Chiron | Chiron |  | H11
+- Pholus | Pholus |  | H11
+- Nessus | Nessus |  | H11
+- Chariklo | Chariklo |  | H11
+- Hylonome | Hylonome |  | H11
+- Cyllarus | Cyllarus |  | H11
+### Hành tinh lùn và vật thể xa hơn Hải Vương | Trans-Neptunian objects |  | H11
+- Eris | Eris |  | H11
+- Haumea | Haumea |  | H11
+- Makemake | Makemake |  | H11
+- Gonggong | Gonggong |  | H11
+- Sedna | Sedna |  | H11
+- Quaoar | Quaoar |  | H11
+- Orcus | Orcus |  | H11
+- Salacia | Salacia |  | H11
+- Varda | Varda |  | H11
+- Varuna | Varuna |  | H11
+- Ixion | Ixion |  | H11
+- Typhon | Typhon |  | H11
+- Chaos | Chaos |  | H11
+- Rhadamanthus | Rhadamanthus |  | H11
+- Gǃkúnǁʼhòmdímà | Gǃkúnǁʼhòmdímà |  | H11
+### Các điểm trong lá số | Points, nodes, lots |  | H11
+- Vertex | Vertex |  | H11
+- Đối điểm Vertex | Anti-vertex |  | H11
+- Nút lên của Mặt Trăng | Ascending Node |  | H11
+- Nút xuống của Mặt Trăng | Descending Node |  | H11
+- Trăng Đen Lilith | Black Moon, Lilith | viễn điểm của Mặt Trăng | H11
+- Trăng Đen thật | True Black Moon |  | H11
+- Trăng Trắng Selena | White Moon, Selena |  | H11
+- Trăng Trắng thật Arta | True White Moon, Arta |  | H11
+- Viễn điểm Mặt Trời | Solar apogee |  | H11
+- Điểm May Mắn | Lot of Fortune |  | H11
+### Mười hai nhà | Astrological houses |  | H12
+- Nhà 1 | Vita | bản thân, sức sống | H12
+- Nhà 2 | Lucrum | của cải, giá trị bản thân | H12
+- Nhà 3 | Fratres | giao tiếp, học tập | H12
+- Nhà 4 | Genitor | gia đình, gốc rễ | H12
+- Nhà 5 | Nati | sáng tạo, thể hiện mình | H12
+- Nhà 6 | Valetudo | sức khoẻ, việc hằng ngày | H12
+- Nhà 7 | Uxor | bạn đời, hợp đồng | H12
+- Nhà 8 | Mors | biến đổi, tài sản chung | H12
+- Nhà 9 | Iter | đi xa, học cao | H12
+- Nhà 10 | Regnum | sự nghiệp, danh tiếng | H12
+- Nhà 11 | Benefacta | bạn bè, cộng đồng | H12
+- Nhà 12 | Carcer | ẩn mình, phần khuất | H12
+### Nhóm nhà | House groupings |  | H12
+- Nhà góc | Angular | nhà 1, 4, 7, 10 | H12
+- Nhà kế | Succedent | nhà 2, 5, 8, 11 | H12
+- Nhà tàn | Cadent | nhà 3, 6, 9, 12 | H12
+- Bộ ba nhà Lửa | Fire triplicity | nhà 1, 5, 9 | H12
+- Bộ ba nhà Đất | Earth triplicity | nhà 2, 6, 10 | H12
+- Bộ ba nhà Khí | Air triplicity | nhà 3, 7, 11 | H12
+- Bộ ba nhà Nước | Water triplicity | nhà 4, 8, 12 | H12
+### Các hệ chia nhà | House systems | cách tính ranh giới 12 nhà | H12
+- Trọn cung | Whole Sign |  | H12
+- Nhà đều | Equal house |  | H12
+- Hệ M-House | M-House |  | H12
+- Hệ Porphyry | Porphyry |  | H12
+- Hệ Carter | Carter's Poli-Equatorial |  | H12
+- Hệ Kinh tuyến | Meridian, Axial |  | H12
+- Hệ Morinus | Morinus |  | H12
+- Hệ Regiomontanus | Regiomontanus |  | H12
+- Hệ Alcabitius | Alcabitius |  | H12
+- Hệ Placidus | Placidus |  | H12
+- Hệ Koch | Koch |  | H12
+- Hệ Topocentric | Topocentric, Polich-Page |  | H12
+- Hệ Krusiński | Krusiński |  | H12
+- Hệ hình sin | Sinusoidal |  | H12
+### Góc chiếu ít gặp | Minor aspects |  | H11
+- Góc chia 20 | Vigintile, semidecile |  | H11
+- Góc chia 11 | Undecile |  | H11
+- Góc chia 10 | Decile |  | H11
+- Góc chia 9 | Novile |  | H11
+- Hai phần chín | Binovile |  | H11
+- Bốn phần chín | Quadranovile |  | H11
+- Góc chia 7 | Septile |  | H11
+- Hai phần bảy | Biseptile |  | H11
+- Ba phần bảy | Triseptile |  | H11
+- Ba phần mười | Tredecile |  | H11
+- Góc Centile | Centile, sentagon | ký hiệu của giới chiêm tinh Nga | H11
+- Che khuất | Occultation |  | H11
+### Chiêm tinh Uranian, phái Hamburg | Hamburg School of Astrology | dùng thêm hành tinh giả định | H11,H18
+- Tám hành tinh giả định | Uranian planets |  | H11
+-- Cupido | Cupido |  | H11
+-- Hades | Hades |  | H11
+-- Zeus | Zeus |  | H11
+-- Kronos | Kronos |  | H11
+-- Apollon | Apollon |  | H11
+-- Admetos | Admetos |  | H11
+-- Vulcanus | Vulcanus |  | H11
+-- Poseidon | Poseidon |  | H11
+- Hành tinh giả định khác | Hypothetical planets |  | H11
+-- Proserpina | Proserpina |  | H11
+-- Kora | Kora |  | H11
+-- Transpluto | Transpluto |  | H11
+### Sinh học vũ trụ | Cosmobiology | gắn với tác giả Reinhold Ebertin | H19
+### Phương pháp Krishnamurti | Krishnamurti Paddhati, KP | một hệ chiêm tinh Ấn Độ | H17
+## Human Design | Human Design | Hệ pha chiêm tinh, Kinh Dịch, Kabbalah, Vệ Đà và vật lý | H13
+### Các kiểu năng lượng | Energy types |  | H13
+- Người khởi xướng | Manifestor |  | H13
+- Người tạo năng lượng | Generator |  | H13
+- Người dẫn hướng | Projector |  | H13
+- Người phản chiếu | Reflector |  | H13
+- Người khởi xướng kiêm tạo năng lượng | Manifesting Generator | kiểu lai, có khi tính là kiểu thứ năm | H13
+### Thành phần của lá đồ | Bodygraph |  | H13
+- Lá đồ cơ thể | Bodygraph |  | H13
+- Chín trung tâm năng lượng | Nine centers |  | H13
+- 64 quẻ Kinh Dịch | 64 hexagrams |  | H13
+- Chiến lược theo kiểu | Strategy | mỗi kiểu có một chiến lược | H13

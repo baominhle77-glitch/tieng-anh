@@ -11,6 +11,11 @@
 @ E31 | List of Masonic rites | https://en.wikipedia.org/wiki/List_of_Masonic_rites | Wikipedia
 @ E39 | Theosophy | https://en.wikipedia.org/wiki/Theosophy | Wikipedia
 @ E17 | Stanford Encyclopedia of Philosophy, mục Mysticism | https://plato.stanford.edu/entries/mysticism/ | học thuật
+@ O12 | List of Masonic rites | https://en.wikipedia.org/wiki/List_of_Masonic_rites | Wikipedia
+@ O14 | A∴A∴ | https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4 | Wikipedia
+@ R7 | Western esotericism | https://en.wikipedia.org/wiki/Western_esotericism | Wikipedia
+@ R6 | Outline of spirituality | https://en.wikipedia.org/wiki/Outline_of_spirituality | Wikipedia
+@ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
 ## Giả kim thuật | Alchemy | Biến đổi chất và tìm thuốc trường sinh, vừa vật chất vừa tâm linh | B48
 ### Giả kim Hy Lạp - Ai Cập | Hellenistic alchemy |  | B48
 - Phiến Ngọc Lục Bảo | Emerald Tablet |  | B48
@@ -204,3 +209,96 @@
 - Dòng Chín Góc | Order of Nine Angles | Anh, thập niên 1970 | E7
 ### Ngành nghiên cứu | Academic study |  | E5
 - Nghiên cứu học thuật về bí truyền | Academic study of Western esotericism |  | E5
+## Tam Điểm: các nghi thức còn thiếu | Masonic rites | Mỗi nghi thức là một hệ bậc và lễ riêng | O12
+### Đang hoặc từng dùng | Rites with degrees |  | O12
+- Nghi thức Cổ và Nguyên thuỷ | Ancient and Primitive Rite | 33 bậc, rút gọn từ Memphis | O12
+- Nghi thức Bồ Đào Nha | Portuguese Rite | 3 bậc | O12
+- Nghi thức Brazil | Brazilian Rite | 33 bậc | O12
+- Nghi thức Ireland | Irish Rite | 3 bậc | O12
+- Nghi thức Moor | Moorish Rite | chịu ảnh hưởng Moorish Science | O12
+- Nghi thức Quốc gia Mexico | National Mexican Rite | 9 bậc | O12
+- Nghi thức Scotland Nguyên thuỷ | Primitive Scottish Rite | 33 bậc, lập ở Namur | O12
+- Nghi thức Scotland Chuẩn | Standard Scottish Rite | 3 bậc | O12
+- Nghi thức Pháp Hiện đại Khôi phục | Rite Français Moderne Rétabli | 7 bậc | O12
+- Nghi thức Baldwyn | Rite of Baldwyn | 7 bậc, chỉ có ở Bristol, Anh | O12
+- Nghi thức Thợ xây Salomon | Rite Opératif de Salomon | 9 bậc | O12
+- Nghi lễ Preston-Webb | Preston-Webb Ritual | dùng ở phần lớn bang Mỹ | O12
+- Nghi thức Pennsylvania | Pennsylvania Rite | chỉ có ở Pennsylvania | O12
+- Nghi thức Chiết trung | Eclectic Rite | 3 bậc | O12
+- Nghi thức Pháp Triết học | Philosophical French Rite | 3 bậc | O12
+- Nghi lễ McBride | McBride Ritual | dùng ở thủ đô Washington | O12
+- Nghi thức Haiti | Haitian Rite | 3 bậc | O12
+### Nghi thức xưa, ít tài liệu | Historical and obscure rites |  | O12
+- Nghi thức Cổ Cải cách | Ancient Reformed Rite |  | O12
+- Nghi thức Nữ của Cagliostro | Cagliostro Adoption Rite |  | O12
+- Nghi thức Hiệp sĩ Hai Đại bàng | Rite of the Knights of the Two Eagles |  | O12
+- Nghi thức Amicists | Amicists Rite |  | O12
+- Nghi thức Chương hội Clermont | Rite of the Chapter of Clermont |  | O12
+- Nghi thức Chaldea | Chaldean Rite | 3 bậc | O12
+- Nghi thức Giáo sĩ Tuân thủ Nới lỏng | Clerks of the Relaxed Observance Rite | 10 bậc | O12
+- Nghi thức Huynh đệ Henoch | Rite of Brother Henoch | 4 bậc | O12
+- Nghi thức Ấn Độ | Indian Rite | 3 bậc | O12
+- Nghi thức Thương nhân | Rite of the Negotiates | 3 bậc, theo Pythagoras | O12
+- Nghi thức Hiệp sĩ Thiện nguyện | Rite of the Benevolent Knights |  | O12
+- Huynh đệ Hoa Hồng Thập Tự | Brothers of the Rose-Croix |  | O12
+- Huynh đệ Moravia | Brotherhood of Moravian Brothers | còn gọi Dòng Hạt Cải | O12
+- Hội nghị Templar-Kadosh Anh | English Conclave of Templar-Kadosh Rite |  | O12
+- Nghi thức Scotland Cải cách | Rite of Reformed Scots |  | O12
+- Nghi thức Scotland Cải cách Saint-Martin | Rite of Reformed Scots of Saint-Martin | 7 bậc | O12
+- Nghi thức Kẻ Chọn của Sự Thật | Rite of the Elect of the Truth | 14 bậc | O12
+- Nghi thức Eon | Eons Rite | Tam Điểm kiểu Hoả giáo | O12
+- Nghi thức Hiệp sĩ Sao Bắc Cực | Rite of the Knights of the Polar Star |  | O12
+- Nghi thức Huynh đệ | Rite of the Brothers |  | O12
+- Dòng Palladium | Order of Palladium | nằm trong trò lừa của Taxil | O12
+- Nghi thức Huynh đệ Đen | Rite of the Black Brothers |  | O12
+- Nghi thức Người Ai Cập Hoàn hảo | Rite of the Perfect Egyptian Initiates | 7 bậc, Lyon | O12
+- Nghi thức Hài hoà Vũ trụ | Rite of Universal Harmony |  | O12
+- Nghi thức Đại hội Ba Quả cầu | Rite of the Grand Lodge of the Three Globes | 17 bậc, Berlin | O12
+- Nghi thức Heredom | Heredom Rite | 25 bậc, còn gọi Hoàn thiện | O12
+- Nghi thức Người Vô hình | Rite of the Invisibles |  | O12
+- Hoa Hồng Thập Tự Chỉnh lý | Rose Croix Rectified of Schroeder | 7 bậc | O12
+- Nghi thức Tự do | Rite of Liberty | lập ở Paris | O12
+- Nghi thức Các Thầy được Trang trí | Rite of the Decorated Masters |  | O12
+- Nghi thức Noah Pháp | French Noahides Rite | thời Napoleon | O12
+- Nghi thức Đền Thánh phương Đông | Rite of the Templar Orient |  | O12
+- Nghi thức Đất Palestine | Rite of the Land of Palestine |  | O12
+- Nghi thức Triết học Ba Tư | Persian Philosophical Rite | 7 bậc | O12
+- Nghi thức Vieille Bru | Rite de la Vieille Bru | 9 bậc, Toulouse | O12
+- Nghi thức Môn đệ Hermes | Rite of the Disciples of Hermes |  | O12
+- Nghi thức Huynh đệ Mani | Manichaean Brothers Rite |  | O12
+- Nghi thức Phiếm thần | Pantheists Rite | còn gọi Hội quán Socrates | O12
+- Nghi thức Hiệp sĩ Sự thật Thuần khiết | Rite of the Knights of the Pure Truth |  | O12
+- Nghi thức Người Ăn khô | Xerophagists Rite |  | O12
+- Nghi thức Hoàng đạo Soi sáng | Rite of the Illuminated Zodiac |  | O12
+## Hội ma thuật và hệ cấp bậc | Magical orders and grades | Hội kín có bậc nhập môn từ thấp lên cao | O14
+### Các bậc của A∴A∴ | A∴A∴ grades | hệ của Crowley và Jones, số bậc = số sefirah | O14
+- Người thử việc | Probationer | 0=0, tập và ghi nhật ký một năm | O14
+- Bậc 1=10 | 1°=10□ |  | O14
+- Zelator | Zelator | 2=9, tư thế và hơi thở | O14
+- Bậc 3=8 | 3°=8□ | xong phần rèn trí, học Qabalah | O14
+- Bậc 4=7 | 4°=7□ | xong phần rèn đạo đức | O14
+- Chủ Ngưỡng Cửa | Dominus Liminis | nối dòng thứ nhất và thứ hai | O14
+- Tiểu Thượng nhân | Lesser Adept | 5=6 | O14
+- Đại Thượng nhân | Greater Adept | 6=5 | O14
+- Thượng nhân Miễn trừ | Exempt Adept | 7=4 | O14
+- Hài nhi của Vực thẳm | Babe of the Abyss | giai đoạn nối qua Vực thẳm | O14
+- Thầy của Đền | Magister Templi | 8=3, sefirah Binah | O14
+- Magus | Magus | 9=2, sefirah Chokmah | O14
+- Ipsissimus | Ipsissimus | 10=1, sefirah Kether | O14
+- Dòng thứ nhất | First Order (A∴A∴) | mang tên Golden Dawn | O14
+- Dòng thứ hai | Second Order (A∴A∴) | R.R. et A.C. | O14
+- Dòng thứ ba | Third Order (A∴A∴) | S.S. | O14
+- Vực thẳm | The Abyss | chỗ phải vượt giữa dòng hai và ba | O14
+## Ma thuật và huyền học phương Tây | Western esotericism | Tên có trong bài tổng quan về huyền học phương Tây mà đợt 1 chưa ghi | R7
+### Loại ma thuật | Kinds of magic |  | R7
+- Thuật làm phép lạ | Thaumaturgy |  | R7
+- Ma thuật trắng | White magic |  | R7
+- Ma thuật đen | Black magic |  | R7
+- Ma thuật dùng chất tác động tâm trí | Psychoactive drug magic |  | R7
+- Shaman công nghệ | Techno-shamanism | một dạng shaman mới | R7
+### Khái niệm, hội và ngành nghiên cứu | Concepts, orders, studies |  | R6,R7
+- Egregore | Egregore |  | R7
+- Những Người phụng sự Ánh sáng | Servants of the Light |  | R6
+- Đại hội các tôn giáo dân tộc châu Âu | European Congress of Ethnic Religions |  | R7
+- Nghiên cứu ngoại giáo | Pagan studies | ngành học về các đạo ngoại giáo | R7
+- Sibyl, nữ tiên tri | Sibyls | đứng cùng mục với sấm truyền và bói | R5

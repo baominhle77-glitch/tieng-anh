@@ -1,0 +1,1760 @@
+@ P1 | Religious text | https://en.wikipedia.org/wiki/Religious_text | Wikipedia
+@ P2 | List of religious texts | https://en.wikipedia.org/wiki/List_of_religious_texts | Wikipedia
+@ P11 | Fasting | https://en.wikipedia.org/wiki/Fasting | Wikipedia
+@ P12 | Prayer beads | https://en.wikipedia.org/wiki/Prayer_beads | Wikipedia
+@ P15 | Religious music | https://en.wikipedia.org/wiki/Religious_music | Wikipedia
+@ P13 | Sacred geometry | https://en.wikipedia.org/wiki/Sacred_geometry | Wikipedia
+@ P14 | Ley line | https://en.wikipedia.org/wiki/Ley_line | Wikipedia
+@ P5 | List of multinational festivals and holidays | https://en.wikipedia.org/wiki/List_of_multinational_festivals_and_holidays | Wikipedia
+@ P17 | Rite of passage | https://en.wikipedia.org/wiki/Rite_of_passage | Wikipedia
+@ P9 | Disposal of human corpses | https://en.wikipedia.org/wiki/Disposal_of_human_corpses | Wikipedia
+@ P18 | Sacrifice | https://en.wikipedia.org/wiki/Sacrifice | Wikipedia
+@ P10 | Ritual purification | https://en.wikipedia.org/wiki/Ritual_purification | Wikipedia
+@ P3 | Religious symbol | https://en.wikipedia.org/wiki/Religious_symbol | Wikipedia
+@ P4 | List of occult symbols | https://en.wikipedia.org/wiki/List_of_occult_symbols | Wikipedia
+@ P16 | Vestment | https://en.wikipedia.org/wiki/Vestment | Wikipedia
+@ P7 | Pilgrimage | https://en.wikipedia.org/wiki/Pilgrimage | Wikipedia
+@ P8 | Sacred mountains | https://en.wikipedia.org/wiki/Sacred_mountains | Wikipedia
+@ P6 | List of religious titles and styles | https://en.wikipedia.org/wiki/List_of_religious_titles_and_styles | Wikipedia
+## Kinh sách thiêng | Religious texts | những sách được các tôn giáo coi là thiêng liêng | P1,P2
+### Lưỡng Hà cổ (Sumer) | Sumerian texts |  | P2
+- Thánh ca đền Kesh | Kesh Temple Hymn |  | P2
+- Thánh ca dâng thần Enlil | Hymn to Enlil |  | P2
+- Bài ca cái cuốc | Song of the hoe |  | P2
+- Cuộc tranh luận giữa Đông và Hạ | Debate between Winter and Summer |  | P2
+- Sử thi Gilgamesh | Epic of Gilgamesh |  | P2
+- Sử thi Enmerkar | Epic of Enmerkar |  | P2
+- Sử thi Lugalbanda | Epic of Lugalbanda |  | P2
+- Angim |  |  | P2
+- Enki và trật tự thế giới | Enki and the World Order |  | P2
+- Enlil và Ninlil | Enlil and Ninlil |  | P2
+- Enlil và Namzitara | Enlil and Namzitara |  | P2
+- Inanna và Utu | Inanna and Utu |  | P2
+- Inanna chọn người nông dân | Inanna Prefers the Farmer |  | P2
+- Inanna và Enki | Inanna and Enki |  | P2
+- Inanna nắm quyền trên trời | Inanna Takes Command of Heaven |  | P2
+- Inanna và núi Ebih | Inanna and Ebih |  | P2
+- Inanna và Shukaletuda | Inanna and Shukaletuda |  | P2
+- Inanna và Bilulu | Inanna and Bilulu |  | P2
+- Inanna xuống cõi âm | Inanna's Descent into the Underworld |  | P2
+- Ninurta đi Eridu | Ninurta's Journey to Eridu |  | P2
+### Mandae giáo | Mandaean texts |  | P2
+- Đám cưới của Shishlam Vĩ đại | The Wedding of the Great Shishlam |  | P2
+- Cuộn Parwanaya | Scroll of the Parwanaya |  | P2
+- Cuộn Đại lễ rửa | Scroll of the Great Baptism |  | P2
+- Cuộn Tổ tiên | Scroll of the Ancestors |  | P2
+- Zihrun Raza Kasia |  |  | P2
+- Một nghìn mười hai câu hỏi | The Thousand and Twelve Questions |  | P2
+- Cuộn Vương quyền tối cao | Scroll of Exalted Kingship |  | P2
+- Lễ đội miện của Shishlam Vĩ đại | The Coronation of the Great Shishlam |  | P2
+- Alma Rišaia Rba |  |  | P2
+- Alma Rišaia Zuṭa |  |  | P2
+- Lễ rửa của Hibil Ziwa | The Baptism of Hibil Ziwa |  | P2
+- Cuộn Abatur | Scroll of Abatur |  | P2
+- Dmut Kušṭa |  |  | P2
+- Bí mật của tổ tiên | Secrets of the Ancestors |  | P2
+- Cuộn các dòng sông | Scroll of the Rivers |  | P2
+### Mani giáo | Manichaean texts |  | P2
+- Phúc âm Mani | Gospel of Mani |  | P2
+- Kho báu sự sống | Treasure of Life |  | P2
+- Pragmateia |  |  | P2
+- Sách Người khổng lồ | The Book of Giants |  | P2
+- Thư Nền tảng | Fundamental Epistle |  | P2
+- Thánh vịnh Mani giáo | Manichaean Psalter |  | P2
+- Shabuhragan |  |  | P2
+- Arzhang |  |  | P2
+- Kephalaia |  |  | P2
+### Nho giáo: Ngũ kinh | Five Classics |  | P2
+- Kinh Dịch | I Ching |  | P2
+- Kinh Thư | Book of Documents |  | P2
+- Kinh Thi | Classic of Poetry |  | P2
+- Lễ Ký | Book of Rites |  | P2
+- Xuân Thu | Spring and Autumn Annals |  | P2
+### Nho giáo: Tứ thư | Four Books |  | P2
+- Đại Học | Great Learning |  | P2
+- Trung Dung | Doctrine of the Mean |  | P2
+- Luận Ngữ | Analects |  | P2
+- Mạnh Tử | Mencius |  | P2
+### Nho giáo: các sách khác trong Thập tam kinh | Thirteen Classics |  | P2
+- Chu Lễ | Rites of Zhou |  | P2
+- Nghi Lễ | Etiquette and Ceremonial |  | P2
+- Tả truyện | The Commentary of Zuo |  | P2
+- Công Dương truyện | The Commentary of Gongyang |  | P2
+- Cốc Lương truyện | The Commentary of Guliang |  | P2
+- Hiếu Kinh | Classic of Filial Piety |  | P2
+- Nhĩ Nhã | Erya |  | P2
+### Đạo giáo: Đạo tạng và sách liên quan | Daozang |  | P2
+- Trang Tử | Zhuangzi |  | P2
+- Liệt Tử | Liezi |  | P2
+- Thanh Tĩnh Kinh | Qingjing Jing |  | P2
+- Thái Bình Kinh | Taiping Jing |  | P2
+- Tam Hoàng Kinh | Sanhuangjing |  | P2
+- Hoàng Đế Âm Phù Kinh | Huangdi Yinfujing |  | P2
+- Tây Thăng Kinh | Xishengjing |  | P2
+- Hoá Hồ Kinh | Huahujing |  | P2
+- Bão Phác Tử | Baopuzi |  | P2
+- Các kinh Linh Bảo | Lingbao texts |  | P2
+- Tưởng Nhĩ | Xiang'er |  | P2
+- Toạ Vong Luận | Zuowanglun |  | P2
+- Ngộ Chân Thiên | Wuzhen pian |  | P2
+- Quan Thánh Đế Quân Giác Thế Chân Kinh | Holy Emperor Guan's True Scripture to Awaken the World |  | P2
+- Thái Thượng Cảm Ứng Thiên | Treatise On the Response of the Tao |  | P2
+### Thần đạo và tôn giáo mới gốc Nhật | Shinto texts |  | P2
+- Cổ Sự Ký | Kojiki |  | P2
+- Lục Quốc Sử | Rikkokushi |  | P2
+- Nhật Bản Thư Kỷ | Nihon Shoki |  | P2
+- Tục Nhật Bản Kỷ | Shoku Nihongi |  | P2
+- Phong Thổ Ký | Fudoki |  | P2
+- Cổ Ngữ Thập Di | Kogo Shūi |  | P2
+- Cựu Sự Kỷ | Kujiki |  | P2
+- Ofudesaki |  |  | P2
+- Mikagura-uta |  |  | P2
+- Osashizu |  |  | P2
+- Kinh điển Konkokyo | Konkokyo Kyoten |  | P2
+- Oshirase-Goto Obobe-Chō |  |  | P2
+- Konko Daijin Oboegaki |  |  | P2
+- Gorikai I |  |  | P2
+- Gorikai II |  |  | P2
+- Gorikai III |  |  | P2
+### Shaman giáo Hàn Quốc | Bon-puri |  | P2
+- Samgong bon-puri |  |  | P2
+- Menggam bon-puri |  |  | P2
+- Chogong bon-puri |  |  | P2
+- Munjeon bon-puri |  |  | P2
+- Gunung Bonpuri |  |  | P2
+### Hoả giáo | Zoroastrian texts |  | P2
+- Nyaish | Nyaishes |  | P2
+- Sirozeh |  |  | P2
+- Afringan | Afringans |  | P2
+- Menog-i Khrad |  |  | P2
+- Arda Viraf Namak |  |  | P2
+- Sad-dar |  |  | P2
+- Rivayat | Rivayats |  | P2
+- Zend |  |  | P2
+- Khordeh Avesta |  |  | P2
+### Phật giáo Theravada: Luật tạng | Vinaya Pitaka |  | P2
+- Kinh Phân biệt | Suttavibhaṅga |  | P2
+- Giới bổn | Pāṭimokkha |  | P2
+- Đại phân biệt | Mahāvibhaṅga |  | P2
+- Phân biệt giới Tỳ-kheo-ni | Bhikkhunīvibhaṅga |  | P2
+- Kiền-độ | Khandhaka |  | P2
+- Tập yếu | Parivāra |  | P2
+### Phật giáo Theravada: Kinh tạng | Sutta Pitaka |  | P2
+- Trường Bộ Kinh | Digha Nikaya |  | P2
+-- Kinh Phạm Võng | Brahmajāla Sutta |  | P2
+-- Kinh Sa-môn Quả | Samaññaphala Sutta |  | P2
+-- Kinh Giáo thọ Thi-ca-la-việt | Sigālovāda Sutta |  | P2
+-- Kinh Đại Bát-niết-bàn | Mahāparinibbāṇa Sutta |  | P2
+- Trung Bộ Kinh | Majjhima Nikaya |  | P2
+-- Kinh Quán niệm hơi thở | Ānāpānasati Sutta |  | P2
+-- Kinh Chánh tri kiến | Sammādiṭṭhi Sutta |  | P2
+- Tương Ưng Bộ Kinh | Samyutta Nikaya |  | P2
+-- Kinh Lửa cháy | Ādittapariyāya Sutta |  | P2
+-- Kinh Chuyển Pháp Luân | Dhammacakkappavattana Sutta |  | P2
+-- Kinh Vô ngã tướng | Anattalakkhaṇa Sutta |  | P2
+- Tăng Chi Bộ Kinh | Anguttara Nikaya |  | P2
+-- Kinh Dīghajāṇu | Dīghajāṇu Sutta |  | P2
+- Tiểu Bộ Kinh | Khuddaka Nikaya |  | P2
+-- Kinh Pháp Cú | Dhammapada |  | P2
+-- Phật Tự Thuyết | Udāna |  | P2
+-- Phật Thuyết Như Vậy | Itivuttaka |  | P2
+-- Kinh Tập | Sutta Nipāta |  | P2
+-- Trưởng lão Tăng kệ | Theragatha |  | P2
+-- Trưởng lão Ni kệ | Therīgāthā |  | P2
+### Phật giáo Theravada: Vi Diệu Pháp | Abhidhamma Pitaka |  | P2
+- Pháp Tụ | Dhammasaṅganī |  | P2
+- Phân Tích | Vibhaṅga |  | P2
+- Chất Ngữ | Dhātukathā |  | P2
+- Nhân Chế Định | Puggalapaññatti |  | P2
+- Ngữ Tông | Kathāvatthu |  | P2
+- Song Đối | Yamaka |  | P2
+- Vị Trí | Paṭṭhāna |  | P2
+### Phật giáo Đại thừa Đông Á | East Asian Mahayana |  | P2
+- Bát Thiên Tụng Bát-nhã | Aṣṭasāhasrikā Prajñāpāramitā Sūtra |  | P2
+- Kinh Kim Cương | Diamond Sutra |  | P2
+- Bát-nhã Tâm Kinh | Heart Sutra |  | P2
+- Kinh Thủ Lăng Nghiêm | Shurangama Sutra |  | P2
+- Kinh Vô Lượng Thọ | Infinite Life Sutra |  | P2
+- Kinh A-di-đà | Amitabha Sutra |  | P2
+- Kinh Quán Vô Lượng Thọ | Contemplation Sutra |  | P2
+- Kinh Phạm Võng (Đại thừa) | Brahma's Net Sutra | nói đến các ngày, tháng giữ trai | P11
+### Ấn Độ giáo: Veda và kinh sách chung | Hindu texts |  | P1,P2
+- Rigveda |  |  | P1
+- Bốn bộ Veda | The Four Vedas |  | P1,P2
+-- Samhita | Samhitas |  | P1,P2
+-- Brahmana | Brahmanas |  | P1,P2
+-- Aranyaka | Aranyakas |  | P1,P2
+-- Upanishad (Áo nghĩa thư) | Upanishads |  | P1,P2
+- Itihasa | Itihāsas | nhóm sử thi | P1,P2
+-- Mahabharata | Mahābhārata |  | P1,P2
+-- Chí Tôn Ca | Bhagavad Gita | nằm trong Mahabharata | P1,P2
+-- Ramayana |  |  | P1,P2
+- Tantra | Tantras |  | P1,P2
+- Kinh Sutra | Sutras |  | P1,P2
+- Tán ca Stotra | Stotras |  | P1,P2
+- Ashtavakra Gita |  |  | P1,P2
+- Gherand Samhita |  |  | P1,P2
+- Gita Govinda |  |  | P1,P2
+- Yoga Vasistha |  |  | P1,P2
+### Ấn Độ giáo: sách của các trường phái | Darshana texts |  | P2
+- Samkhya Sutra của Kapila | Samkhya Sutras |  | P2
+- Nyaya Sutra của Gautama | Nyāya Sūtras |  | P2
+- Vaisheshika Sutra của Kanada | Vaisheshika Sutras |  | P2
+### Ấn Độ giáo: Vaishnava (thờ Vishnu) | Vaishnava texts |  | P2
+- Vaikhanasa Samhita | Vaikhanasa Samhitas |  | P2
+- Pancharatra Samhita | Pancharatra Samhitas |  | P2
+- Divya Prabandha |  |  | P2
+- Krishna-karnamrita |  |  | P2
+- Chaitanya Bhagavata |  |  | P2
+- Chaitanya Charitamrita |  |  | P2
+- Prema-bhakti-candrika |  |  | P2
+- Hari-bhakti-vilasa |  |  | P2
+### Ấn Độ giáo: Shaiva, Shakta, Lingayat | Shaiva and Shakta texts |  | P2
+- Các Tantra phái Shakta | Shakta Tantras |  | P2
+- 64 Bhairavagama | 64 Bhairavagamas |  | P2
+- 28 Agama phái Shaiva | 28 Shaiva Agamas |  | P2
+- Shiva Sutra của Vasugupta | Shiva Sutras of Vasugupta |  | P2
+- Vijnana Bhairava Tantra |  |  | P2
+- Pashupata-sutra của Lakulisha | Pashupata-sutra |  | P2
+- Panchartha-bhashya của Kaundinya | Panchartha-bhashya |  | P2
+- Ganakarika |  |  | P2
+- Ratnatika của Bhasarvajna | Ratnatika |  | P2
+- Siddhanta Shikhamani |  |  | P2
+- Văn thơ Vachana | Vachana sahitya |  | P2
+- Mantra Gopya |  |  | P2
+- Shoonya Sampadane |  |  | P2
+- Karana Hasuge |  |  | P2
+- Basava purana |  |  | P2
+### Ấn Độ: thơ các thánh nhân | Sant poetry |  | P2
+- Thơ Kabir | Poems of Kabir |  | P2
+- Thơ Dadu | Poems of Dadu |  | P2
+### Ayyavazhi | Ayyavazhi texts | nhóm tôn giáo ở Nam Ấn | P2
+- Akilattirattu Ammanai |  | gồm 17 phần Akilam | P2
+- Arul Nool |  |  | P2
+### Kỳ Na giáo | Jain texts |  | P2
+- 11 Anga | 11 Angas |  | P2
+- 12 Upanga | 12 Upangas |  | P2
+- 4 Mula-sutra | 4 Mula-sutras |  | P2
+- 6 Cheda-sutra | 6 Cheda-sutras |  | P2
+- 2 Culika-sutra | 2 Culika-sutras |  | P2
+- 10 Prakirnaka | 10 Prakirnakas |  | P2
+- Samaysara |  |  | P2
+- Pravachanasara |  |  | P2
+- Niyamsara |  |  | P2
+- Pancastikayasara |  |  | P2
+- Karmaprabhrita (Satkhandagama) | Satkhandagama |  | P2
+- Kashayaprabhrita |  |  | P2
+- Jina Vijaya |  |  | P2
+- Tattvartha Sutra |  |  | P2
+- GandhaHasti Mahabhashya |  |  | P2
+- Bốn Anuyoga | Four Anuyogas |  | P2
+### Đạo Sikh | Sikh texts |  | P12,P15
+- Guru Granth Sahib |  | thánh thư, được xướng tụng và hát | P12,P15
+### Bábí giáo và Bahá'í | Bábí and Bahá'í texts |  | P2
+- Bayán tiếng Ba Tư | Persian Bayán |  | P2
+- Bayán tiếng Ả Rập | Arabic Bayán |  | P2
+- Kitabul Asma' |  |  | P2
+- Risalat al Raj'a |  |  | P2
+- Panj Sha'n |  |  | P2
+- Dalail Sab'aa |  |  | P2
+- Kitab al Haykal |  |  | P2
+- Qayum al Asma' |  |  | P2
+- Tafsir al basmalah |  |  | P2
+- Kitab al Ruh |  |  | P2
+- Sahifah Qaimyiah |  |  | P2
+- Sahifah Baynal Haramayn |  |  | P2
+- Tafsir Surat al Kawthar |  |  | P2
+- Tafsir Surat al Qadr |  |  | P2
+- Tafsir Surat al Fatiha |  |  | P2
+- Tafsir Surat al A'sr |  |  | P2
+- Tafsir Surat al Baqara |  |  | P2
+- Tafsir Surat al Tawhid |  |  | P2
+- Nubwuah Khassah |  |  | P2
+- Kitab al Fihrist |  |  | P2
+- Risalah Dahabyiah |  |  | P2
+- Trước tác của Subh al Azal | Writings of Subh al Azal |  | P2
+- Thơ Qurrat al Ayn | Divan of Qurrat al Ayn |  | P2
+- Nuqtat al Kaf |  |  | P2
+- Trước tác của Báb | Writings of the Báb |  | P2
+- Trước tác của Bahá'u'lláh | Writings of Bahá'u'lláh |  | P2
+- Trước tác và bài nói của 'Abdu'l-Bahá | Writings and Talks of 'Abdu'l-Bahá |  | P2
+- Trước tác của Shoghi Effendi | Writings of Shoghi Effendi |  | P2
+- Thông điệp của Toà Công lý Quốc tế | Messages of the Universal House of Justice |  | P2
+### Do Thái giáo và Samari giáo | Jewish and Samaritan texts |  | P1,P2
+- Kinh thánh Do Thái (Tanakh) | Tanakh |  | P1,P2
+- Lời kinh Shema | Shema |  | P1
+- Torah của người Samari | Samaritan Torah |  | P1,P2
+- Sách Giô-suê của người Samari | Samaritan Book of Joshua |  | P1,P2
+- Tolidah |  |  | P1,P2
+### Kinh thánh Kitô giáo và các bộ quy điển | Bible canons |  | P1,P2
+- Kinh thánh | Bible |  | P1,P2
+-- Kinh thánh Công giáo | Catholic Bible |  | P1,P2
+-- Kinh thánh Tin Lành | Protestant Bible |  | P1,P2
+-- Nguỵ thư theo Anh giáo | Anglican apocrypha |  | P1,P2
+-- Kinh thánh Chính thống giáo Đông phương | Eastern Orthodox Bible |  | P1,P2
+-- Quy điển Tông truyền Armenia | Armenian Apostolic canon |  | P1,P2
+-- Quy điển Chính thống Tewahedo Ethiopia | Ethiopian Orthodox Tewahedo canon |  | P1,P2
+- Bản Bảy Mươi | Septuagint |  | P1,P2
+- Bản Peshitta | Peshitta |  | P1,P2
+- Bản Vulgata | Latin Vulgate |  | P1,P2
+- Bản chép tay Vaticanus | Codex Vaticanus |  | P1
+- Mười Điều Răn | Ten Commandments |  | P1,P2
+- Các thư Phao-lô | Pauline epistles |  | P1,P2
+### Các sách chỉ một số giáo hội Kitô nhận | Deuterocanonical and other books |  | P2
+- 3 Esdras |  |  | P2
+- 4 Esdras |  |  | P2
+- Lời cầu nguyện của Manasseh | Prayer of Manasseh |  | P2
+- 3 Maccabees |  |  | P2
+- 4 Maccabees |  |  | P2
+- Thánh vịnh 151 | Psalm 151 |  | P2
+- Sách Năm Toàn Xá | Book of Jubilees |  | P2
+- Sách Enoch | Book of Enoch |  | P2
+- 4 Baruch |  |  | P2
+- 1, 2, 3 Meqabyan |  |  | P2
+- Sinodos |  |  | P2
+- Sách Giao ước | Books of the Covenant |  | P2
+- Didascalia |  |  | P2
+- Sách Josippon | Book of Josippon |  | P2
+- Thư Baruch | Letter of Baruch |  | P2
+- Thư gửi tín hữu Laodicea | Epistle to the Laodiceans |  | P2
+### Sách Ngộ giáo và Marcion | Gnostic and Marcionite texts |  | P2
+- Các phúc âm Ngộ giáo | Gnostic gospels |  | P2
+- Phúc âm Judas | Gospel of Judas |  | P2
+- Quy điển Marcion | Marcion's canon |  | P2
+- Phúc âm Marcion | Gospel of Marcion |  | P2
+### Sách của các nhóm Thánh hữu Ngày sau (Mặc Môn) | Latter Day Saint texts |  | P2
+- Sách Mặc Môn | Book of Mormon |  | P2
+- Giáo lý và Giao ước | Doctrine and Covenants |  | P2
+- Trân châu Vô giá | Pearl of Great Price |  | P2
+- Bản dịch Joseph Smith | Joseph Smith Translation |  | P2
+- Lectures on Faith |  |  | P2
+- Book of the Law of the Lord |  |  | P2
+- Mặc khải của James J. Strang | Revelations of James J. Strang |  | P2
+- The Word of the Lord |  |  | P2
+- The Word of the Lord Brought to Mankind by an Angel |  |  | P2
+### Sách phụng vụ Kitô giáo | Liturgical books |  | P2
+- Sách lễ Rôma | Roman Missal |  | P2
+- Sách Tin Mừng | Book of the Gospels |  | P2
+- Sách bài đọc | Lectionary |  | P2
+- Sách bí tích | Sacramentary |  | P2
+- Sách nghi lễ giám mục | Pontifical |  | P2
+- Caeremoniale Episcoporum |  |  | P2
+- Sách nhật tụng | Breviary |  | P2
+- Sách ca tiến cấp | Gradual |  | P2
+- Liber Usualis |  |  | P2
+- Sổ các thánh tử đạo Rôma | Roman Martyrology |  | P2
+- Giáo lý Hội thánh Công giáo | Catechism of the Catholic Church |  | P2
+- Sách Cầu nguyện chung | Book of Common Prayer |  | P2
+- Evangelical Lutheran Hymn-Book |  |  | P2
+- The Lutheran Hymnal |  |  | P2
+- Lutheran Book of Prayer |  |  | P2
+- Lutheran Book of Worship |  |  | P2
+- Lutheran Worship |  |  | P2
+- Evangelical Lutheran Worship |  |  | P2
+- Lutheran Service Book |  |  | P2
+- The Sunday Service of the Methodists |  |  | P2
+- The United Methodist Hymnal |  |  | P2
+- The United Methodist Book of Worship |  |  | P2
+- Book of Discipline |  |  | P2
+- Baptist Hymnal |  |  | P2
+- Handbook of Doctrine |  |  | P2
+### Sách của các phong trào gốc Kitô khác | Other Christian-derived movements |  | P2
+- Nguyên lý Thống nhất | Divine Principle |  | P2
+- Science and Health with Key to the Scriptures |  |  | P2
+- Lessons in Truth |  |  | P2
+- Trước tác của Ellen White | Writings of Ellen White |  | P2
+- Arcana Cœlestia |  |  | P2
+- Ấn phẩm của Nhân chứng Giê-hô-va | Jehovah's Witnesses publications |  | P2
+- Kinh thánh của Bái Thượng Đế Hội | God Worshipping Society Bible |  | P2
+### Hồi giáo: kinh Qur'an và các sách được Hồi giáo nhắc tới | Islamic holy books |  | P1,P2
+- Qur'an |  | thánh thư chính của Hồi giáo | P1,P2
+- Tawrat |  | Torah theo cách gọi Hồi giáo | P1,P2
+- Zabur |  | Thánh vịnh theo cách gọi Hồi giáo | P1,P2
+- Injil |  | Phúc âm theo cách gọi Hồi giáo | P1,P2
+- Các cuộn của Abraham | Scrolls of Abraham |  | P1,P2
+- Sunnah |  |  | P1
+- Hadith |  | lời và việc của Muhammad được chép lại | P1
+### Hồi giáo Sunni: các bộ hadith | Sunni hadith collections |  | P2
+- Muwatta của Imam Malik | Muwatta Imam Malik |  | P2
+- Musnad Ahmad ibn Hanbal |  |  | P2
+- Sunan al-Kubra |  |  | P2
+- Đồng cỏ của người công chính | The Meadows of the Righteous |  | P2
+- Bulugh al-Maram |  |  | P2
+- Musannaf của Abd al-Razzaq | Musannaf of Abd al-Razzaq |  | P2
+- Sunan al-Daraqutni |  |  | P2
+- Sahih Ibn Hibban |  |  | P2
+- Sunan al-Darimi |  |  | P2
+- Musnad al-Shafi'i |  |  | P2
+- Musnad Abu Hanifa |  |  | P2
+- Sahih ibn Khuzaima |  |  | P2
+- Musnad Tayalisi |  |  | P2
+- Musnad al-Bazzar |  |  | P2
+- Musnad Abi Ya'la |  |  | P2
+- Musnad Rahwayh |  |  | P2
+- Musnad ibn Humayd |  |  | P2
+- Musnad al-Firdous |  |  | P2
+- Tahdhib al-Athar |  |  | P2
+- Al-Mu'jam al-Awsat |  |  | P2
+- Al-Mu'jam as-Saghir |  |  | P2
+- Majma al-Zawa'id |  |  | P2
+- Kanz al-Ummal |  |  | P2
+- Shuab ul Iman |  |  | P2
+- Sharh Ma'anir Athar |  |  | P2
+- Sharh Mushkīlil Athar |  |  | P2
+- Silsilah Sahiha |  |  | P2
+- Mishkat al-Masabih |  |  | P2
+- Al-Adab al-Mufrad |  |  | P2
+- Hadith Qudsi | Sahih Hadith Kudsi |  | P2
+- Shama'il Muhammadiyah |  |  | P2
+- At-Targhib wat-Tarhib |  |  | P2
+### Hồi giáo Shia | Shia texts |  | P2
+- Nahj al Balagha |  |  | P2
+- Al Sahiyfa al Sajadiyya |  |  | P2
+- Al Jafr |  |  | P2
+- Kitab al-Kafi |  |  | P2
+- Man La Yahduruhu al-Faqih |  |  | P2
+- Tahdhib al-Ahkam |  |  | P2
+- Al-Istibsar |  |  | P2
+- Bihar al-Anwar |  |  | P2
+- Awalim al-Ulum |  |  | P2
+- Wasa'il al Shia |  |  | P2
+- Kitab al Wafi |  |  | P2
+- Mustadrak al Wasa'il |  |  | P2
+- Safinat al Bihar |  |  | P2
+- Tafsir al-Burhan |  |  | P2
+- Jami' Ahadith al Shia |  |  | P2
+- Min Fiqh Ahlil Bayt |  |  | P2
+- Masānīd Ahlil Bayt |  |  | P2
+- Mafateh al Jinan |  |  | P2
+- Kamel al Ziyarat |  |  | P2
+- Kutub al Masabih |  |  | P2
+- Thamarat al Awād |  |  | P2
+- Kitab Manaqib Āl Abi Talib |  |  | P2
+- Kutub al Maqatil |  |  | P2
+- Kutub al Gharat |  |  | P2
+- Kitab al Khara'ij wal Jara'ih |  |  | P2
+- Kitab Mashariq Anwar al Waqin |  |  | P2
+- Uyūn Akhbar al Rida |  |  | P2
+- Kutub al Ghayba |  |  | P2
+- Kutub al Raja'a |  |  | P2
+- Usul Arba'mi'a |  |  | P2
+- Qurb al Isnad |  |  | P2
+- Tafsir al Imam al Askari |  |  | P2
+- Kitab Sulaym ibn Qays |  |  | P2
+- Kitab al Mahasin |  |  | P2
+- Al Risalah al Dahabyiah |  |  | P2
+- Sahifat al Rida |  |  | P2
+- Mukhtasar Basa'ir al Darajat |  |  | P2
+- Basa'ir al Darajat |  |  | P2
+### Alevi | Alevi texts |  | P2
+- Khutbat al Bayan |  |  | P2
+- Nuqtat al Bayan |  |  | P2
+- Các sách Buyruk | Buyruks |  | P2
+-- Menakib Imam Ja'far Sadiq |  |  | P2
+-- Menakib Sheyh Safi |  |  | P2
+- Makalat |  |  | P2
+-- Maktel Husein |  |  | P2
+-- Haci Bektash Kumru |  |  | P2
+-- Kenzul Mesayieb |  |  | P2
+-- Vilayet Nameh |  |  | P2
+-- Fazilat Nameh |  |  | P2
+-- Javedan Nameh |  |  | P2
+-- Saqi Nameh |  |  | P2
+-- Battal Nameh |  |  | P2
+-- Abu Moslem Nameh |  |  | P2
+-- Divan Hatai |  |  | P2
+-- Divan Sultan Abdal |  |  | P2
+-- Mira'tul Maqasid |  |  | P2
+### Ismaili | Ismaili texts |  | P2
+- Ginan | Ginans |  | P2
+- Dasa Avatara Granth |  |  | P2
+- Nihkalanki Gita |  |  | P2
+- Daim al Islam |  |  | P2
+- Ta'wil al Da'im |  |  | P2
+- Thư của Hội Huynh đệ Thanh khiết | Rasa'il Ikhwan al Safa |  | P2
+- Umm al-Kitab |  |  | P2
+- Kanz al walad |  |  | P2
+- Al Fatrat wal Qiranat |  |  | P2
+- Trước tác của Kirmani | Kirmani writings |  | P2
+- Trước tác của Nasir Khosrow | Nasir Khosrow writings |  | P2
+- Nurun ala Nur |  |  | P2
+### Druze | Druze text |  | P2
+- Thư Minh triết | Rasa'il al-hikmah |  | P2
+### Alawi | Alawite texts |  | P2
+- Kitab al Hidayah al Kubra |  |  | P2
+- Kitab al Majmu |  |  | P2
+- Kitab al Sirat |  |  | P2
+- Kitab al Haft |  |  | P2
+- Kitab al Maratib wal Duraj |  |  | P2
+- Kitab al Ruq'a |  |  | P2
+- Kitab al Lahut |  |  | P2
+- Kitab al Abwab |  |  | P2
+- Kitab al Mahmud wal Mazmum |  |  | P2
+- Kitab Nur al Qulub |  |  | P2
+- Jafr Đỏ | Red Jafr |  | P2
+- Jafr Trắng | White Jafr |  | P2
+- Kitab al Akwar wal Adwar |  |  | P2
+- Kitab al Surah wal Mithal |  |  | P2
+- Kitab al Jawharah al Taliqaniyyah |  |  | P2
+- Fiqh al Dastur |  |  | P2
+- Kitab al Asus |  |  | P2
+- Kitab al Yunan |  |  | P2
+### Ahmadiyya | Ahmadiyya texts |  | P2
+- Rūhānī Khazā'in |  |  | P2
+- Malfūzāt |  |  | P2
+- Tafsīr-e-Kabīr |  |  | P2
+### Phong trào Ahmed al Hassan | Ahmed al Hassan movement |  | P2
+- Mục tiêu của người trí | Goal of the Wise |  | P2
+- Lời của Ahmed al Hassan | Sayings of Imam Ahmed al Hassan |  | P2
+- Kitab al Tawhid |  |  | P2
+- Kitab al Ijl |  |  | P2
+### Rastafari | Rastafarian texts |  | P2
+- Holy Piby |  |  | P2
+- Kebra Nagast |  |  | P2
+- Diễn văn và trước tác của Haile Selassie I | Speeches and writings of Haile Selassie I |  | P2
+- Royal Parchment Scroll of Black Supremacy |  |  | P2
+### Trung Mỹ cổ | Mesoamerican texts |  | P2
+- Popol Vuh |  |  | P2
+- Các sách chép nhóm Borgia | Borgia Group codices |  | P2
+- Sách chép Dresden | Dresden Codex |  | P2
+- Sách chép Madrid | Madrid Codex |  | P2
+- Sách chép Paris | Paris Codex |  | P2
+### Bản địa châu Á | Indigenous Asian texts |  | P2
+- Panaturan |  |  | P2
+- Mundhum |  |  | P2
+### Cao Đài | Caodaist texts |  | P2
+- Thánh Ngôn Hiệp Tuyển |  |  | P2
+### Thelema | Thelemic texts |  | P2
+- Các Thánh thư Thelema | The Holy Books of Thelema |  | P2
+### Phong trào mới khác | Other new religious movements |  | P2
+- Khoa học Tâm trí | The Science of Mind |  | P2
+- Chín Tự do | The Nine Freedoms |  | P2
+- Trước tác của Paul Twitchell | Writings of Paul Twitchell |  | P2
+- Nhà thiết kế thông minh: thông điệp từ những người thiết kế | Intelligent Design: Message from the Designers | sách phái Raël | P2
+- Thiền cảm quan | Sensual Meditation |  | P2
+- Yes to Human Cloning |  |  | P2
+- The Dude De Ching |  |  | P2
+- Duderonomy |  |  | P2
+- The Pulse of Creation Series |  |  | P2
+- The Infinite Concept of Cosmic Creation |  |  | P2
+- Āti mey utaya pūrana veētāntam |  |  | P2
+- Do Thái Khoa học: chữa lành thiêng liêng | Jewish Science: Divine Healing in Judaism |  | P2
+### Adidam | Adidam texts |  | P2
+- Aletheon |  |  | P2
+- The Companions of the True Dawn Horse |  |  | P2
+- The Dawn Horse Testament |  |  | P2
+- Gnosticon |  |  | P2
+- The Heart of the Adi Dam Revelation |  |  | P2
+- Not-Two IS Peace |  |  | P2
+- Pneumaton |  |  | P2
+- Transcendental Realism |  |  | P2
+## Sách về hình học thiêng và địa mạch | Sacred geometry and ley books | các sách hay được nhắc trong hai mảng này | P13,P14
+### Hình học thiêng | Sacred geometry books |  | P13
+- Hình học thiêng: triết lý và thực hành | Sacred Geometry: Philosophy and Practice | Robert Lawlor | P13
+- Hình học thiêng: giải mã | Sacred Geometry: Deciphering the Code | Stephen Skinner | P13
+- Thần học số học | The Theology of Arithmetic | gắn với Iamblichus | P13
+- Kiến trúc thiêng | Sacred Architecture | A.T. Mann | P13
+- Thành phố Khải huyền | City of Revelation | John Michell | P13
+- Hoạ tiết Hồi giáo | Islamic Patterns | Keith Critchlow | P13
+- Trật tự trong không gian | Order in Space | Keith Critchlow | P13
+- Nhà thờ Gothic và hình học thiêng | Gothic Cathedrals and Sacred Geometry | George Lesser | P13
+- Tưởng nhớ Pythagoras | Homage to Pythagoras | Christopher Bamford | P13
+- Phục dựng hình học và biểu tượng Tam Điểm | Restorations of Masonic Geometry and Symbolry | Henry P. H. Bromwell | P13
+- Nhập môn dựng vũ trụ | A Beginner's Guide to Constructing the Universe | Michael S. Schneider | P13
+- Chiều thứ tư | The Fourth Dimension | Rudolf Steiner | P13
+- Nghệ thuật Celt: cách dựng hình | Celtic Art: The Methods of Construction | George Bain | P13
+- Giải bí ẩn Stonehenge | Solving Stonehenge | Anthony Johnson | P13
+### Địa mạch, ley | Ley line books |  | P14
+- Những lối mòn cổ nước Anh | Early British Trackways | Watkins, 1922 | P14
+- Con đường thẳng xưa | The Old Straight Track | Watkins, 1925 | P14
+- Sổ tay người săn ley | The Ley Hunter's Manual | Watkins, 1927 | P14
+- Skyways and Landmarks |  | Wedd, 1961 | P14
+- Cái nhìn đĩa bay | The Flying Saucer Vision | Michell, 1967 | P14
+- Nhìn từ trên Atlantis | The View Over Atlantis | Michell, 1969 | P14
+- Di sản thuỷ ngân | Quicksilver Heritage | Screeton | P14
+- Nước Anh huyền bí | Mysterious Britain | Janet và Colin Bord | P14
+- Xét lại đường ley | Ley Lines in Question | Williamson và Bellamy, sách phản biện | P14
+- Đường kẻ trên cảnh quan | Lines on the Landscape | Devereux và Pennick | P14
+- The New Ley Hunter's Guide |  | Devereux | P14
+## Lễ hội tôn giáo thế giới | Religious festivals | các ngày lễ lớn nhỏ theo từng tôn giáo | P5
+### Kitô giáo | Christian feasts |  | P5
+- Lễ Cắt bì của Chúa | Feast of the Circumcision |  | P5
+- Đêm thứ Mười hai | Twelfth Night | đêm trước Hiển Linh | P5
+- Giáng sinh Armenia | Armenian Christmas |  | P5
+- Giáng sinh Chính thống giáo | Orthodox Christmas | theo lịch Julius | P5
+- Lễ Nến | Candlemas | dâng Chúa Giê-su vào Đền thờ | P5
+- Thứ Ba Béo | Shrove Tuesday | trước Thứ Tư Lễ Tro | P5
+- Thứ Tư Lễ Tro | Ash Wednesday | mở đầu Mùa Chay | P5
+- Mùa Chay | Lent | thời gian ăn chay trước Phục Sinh | P5
+- Tuần Thánh | Holy Week | tuần dẫn tới Phục Sinh | P5
+- Thứ Sáu Tuần Thánh | Good Friday | nhớ Chúa chịu đóng đinh | P5
+- Thứ Bảy Tuần Thánh | Holy Saturday |  | P5
+- Lễ Phục Sinh | Easter | mừng Chúa sống lại | P5
+- Lễ Thánh Patrick | Saint Patrick's Day |  | P5
+- Lễ Thánh David | Saint David's Day | thánh bảo trợ xứ Wales | P5
+- Lễ Thánh Valentine | Saint Valentine's Day |  | P5
+- Lễ Thánh George | Saint George's Day |  | P5
+- Mùa Vọng | Advent | chuẩn bị đón Giáng sinh | P5
+- Lễ Thánh Barbara | Saint Barbara's Day |  | P5
+- Đêm Krampus | Krampusnacht | bạn đồng hành đáng sợ của Thánh Nicholas | P5
+- Lễ Thánh Nicholas | Saint Nicholas Day |  | P5
+- Nikoljdan |  |  | P5
+- Lễ Đức Mẹ Vô nhiễm Nguyên tội | Feast of the Immaculate Conception |  | P5
+- Lễ Thánh Lucia | Saint Lucy's Day |  | P5
+- Las Posadas |  | diễn lại Maria và Giuse tìm chỗ trọ | P5
+- Đêm dài nhất | Longest Night | buổi lễ cho người đang đau buồn | P5
+- Đêm vọng Giáng sinh | Christmas Eve |  | P5
+- Lễ Giáng sinh | Christmas Day | mừng Chúa Giê-su ra đời | P5
+- Mười hai ngày Giáng sinh | Twelve Days of Christmas |  | P5
+- Lễ Thánh Stêphanô | Saint Stephen's Day | vị tử đạo đầu tiên | P5
+- Lễ Thánh Gioan tác giả Tin Mừng | Saint John the Evangelist's Day |  | P5
+- Lễ Các Thánh Anh Hài | Holy Innocents' Day |  | P5
+- Lễ Thánh Sylvester | Saint Sylvester's Day |  | P5
+- Lễ Đức Mẹ hồn xác lên trời | Assumption of Mary |  | P5
+- Lễ Thánh Bartôlômêô | Saint Bartholomew's Day |  | P5
+- Lễ Các Thánh | All Saints' |  | P5
+- Lễ Các Đẳng Linh hồn | All Souls' | cầu cho người đã mất | P5
+- Ngày của người chết | Dia de los muertos | nhớ người thân đã mất, Mexico | P5
+### Do Thái giáo | Jewish holidays |  | P5
+- Purim |  | người Do Thái được cứu ở Ba Tư | P5
+- Lễ Vượt Qua | Pesach | nhớ cuộc ra khỏi Ai Cập | P5
+- Yom HaShoah |  | tưởng niệm nạn nhân Holocaust | P5
+- Lag BaOmer |  |  | P5
+- Shavuot |  | nhớ việc ban Torah | P5
+- Rosh Hashanah |  | năm mới Do Thái | P5
+- Yom Kippur |  | ngày Chuộc tội | P5
+- Sukkot |  | lễ Lều tạm mùa thu | P5
+- Hanukkah |  | lễ ánh sáng, tái cung hiến Đền thờ | P5
+- Yom HaZikaron |  | tưởng niệm lính Israel tử trận | P5
+### Hồi giáo | Islamic holidays |  | P5
+- Tháng Ramadan | Ramadan | nhịn ăn từ rạng đông đến hoàng hôn | P5
+- Eid al-Fitr |  | lễ kết thúc Ramadan | P5
+- Eid al-Adha |  | lễ Hiến tế | P5
+- Năm mới Hồi giáo | Islamic New Year |  | P5
+- Ashura |  | ngày 10 tháng Muharram | P5
+- Mawlid |  | ngày sinh Muhammad | P5
+- Isra và Mi'raj | Isra and Mi'raj | hành trình đêm của Muhammad | P5
+- Đêm giữa tháng Sha'ban | Mid-Sha'ban |  | P5
+- Ngày Arafah | Day of Arafah | thuộc kỳ Hajj | P5
+- Salgirah Khushiali |  | sinh nhật Imam phái Ismaili | P5
+### Ấn Độ giáo | Hindu festivals |  | P5
+- Makar Sankranti |  |  | P5
+- Pongal |  | lễ mùa màng người Tamil | P5
+- Lohri |  | lễ lửa trại mùa đông Punjab | P5
+- Holi |  | lễ hội sắc màu mùa xuân | P5
+-- Dhulendi |  |  | P5
+- Ram Navami |  | ngày sinh thần Rama | P5
+- Hanuman Jayanti |  | ngày sinh thần Hanuman | P5
+- Lễ rước xe Ratha Yatra | Ratha Yatra |  | P5
+- Gangaur |  | thờ nữ thần Gauri | P5
+- Joor-seetal |  | người Maithil | P5
+- Guru Purnima |  | tôn vinh thầy | P5
+- Devshayani Ekadashi |  | thần Vishnu bắt đầu ngủ | P5
+- Raksha Bandhan |  | buộc chỉ tình anh chị em | P5
+- Krishna Janmashtami |  | ngày sinh thần Krishna | P5
+- Onam |  | lễ mùa màng ở Kerala | P5
+- Ganesh Chaturthi |  | ngày sinh thần Ganesha | P5
+- Navratri |  | chín đêm thờ Durga | P5
+- Diwali |  | lễ hội ánh sáng | P5
+- Kartik Purnima |  |  | P5
+- Karthika Deepam |  | lễ đèn của người Tamil | P5
+- Pancha Ganapati |  | năm ngày thờ Ganesha | P5
+- Vaikuntha Ekadashi |  |  | P5
+- Mandala Vratham |  | 48 ngày giữ giới thờ Ayyappan | P5
+- Maha Shivaratri |  | đêm của thần Shiva | P5
+- Sharad Purnima |  |  | P5
+- Lakshmi Puja |  | thờ nữ thần Lakshmi | P5
+- Kali Puja |  | thờ nữ thần Kali | P5
+- Vasant Panchami |  | thờ nữ thần Saraswati | P5
+### Phật giáo | Buddhist festivals |  | P5
+- Đại lễ Vesak | Vesak | mừng Đức Phật ra đời | P5
+- Hanamatsuri |  | Phật đản ở Nhật | P5
+- Ngày Phật thành đạo | Bodhi Day |  | P5
+- Asalha Puja |  | nhớ bài pháp đầu tiên | P5
+- Dhammachakra Pravartan Din |  | nhớ ngày Ambedkar theo đạo Phật | P5
+- Losar |  | năm mới Tây Tạng | P5
+### Ngoại giáo châu Âu cổ và mới | Pagan festivals |  | P5
+- Lupercalia |  | lễ La Mã cuối đông | P5
+- Ngày Tháng Năm | May Day |  | P5
+- Koliada |  | lễ mùa đông Slav | P5
+- Wassailing |  |  | P5
+- Dita e Verës |  | lễ xuân Albania | P5
+- Malanka |  |  | P5
+- Maslenitsa |  | lễ tiễn mùa đông của người Slav | P5
+- Đêm của các Mẹ | Mōdraniht | đông chí của người Saxon | P5
+- Saturnalia |  | lễ mùa đông thờ thần Saturn | P5
+- Sinh nhật Mặt trời Bất bại | Dies Natalis Solis Invicti |  | P5
+### Mandae giáo | Mandaean festivals |  | P5
+- Parwanaya |  | năm ngày thêm trong lịch | P5
+- Dehwa Daimana |  | ngày sinh Gioan Tẩy giả | P5
+- Kanshi u-Zahli |  | đêm giao thừa | P5
+- Dehwa Rabba |  | ngày năm mới | P5
+- Dehwa d-Šišlam Rabba |  | năm mới nhỏ | P5
+- Dehwa Hanina |  |  | P5
+- Ead Fel |  | ngày nhớ người chết | P5
+- Ashoriya |  | nhớ người chết trong lụt Noah | P5
+### Ba Tư, Hoả giáo | Persian and Zoroastrian festivals |  | P5
+- Nowruz |  | năm mới, xuân phân | P5
+- Yalda |  | đêm đông chí | P5
+- Sadeh |  | lễ lửa giữa đông | P5
+- Chahar Shanbeh Suri |  | lễ lửa trước Nowruz | P5
+### Bản địa châu Mỹ | Indigenous American festivals |  | P5
+- Inti Raymi |  | lễ Mặt trời của người Inca | P5
+- We Tripantu |  | năm mới của người Mapuche | P5
+- Soyal |  | lễ mùa đông của người Zuni và Hopi | P5
+### Nhóm mới và nhóm nhại | New and parody religions |  | P5
+- Hexennacht |  | lễ của nhóm Satan giáo hiện đại | P5
+- Ngày Vén màn | Unveiling Day | lễ của nhóm Satan giáo hiện đại | P5
+- Sol Invictus |  | lễ của nhóm Satan giáo hiện đại | P5
+- Chalica |  | nhóm Unitarian Universalist | P5
+- Holiday của Pastafari | Holiday | đạo nhại Mì bay | P5
+- Pastover |  | nhại lễ Vượt Qua | P5
+- Ramendan |  | nhại tháng Ramadan | P5
+## Nghi lễ vòng đời | Rites of passage | nghi lễ đánh dấu các chặng của đời người | P17
+### Ra đời và tuổi thơ | Birth and childhood rites |  | P17
+- Cắt bao quy đầu | Circumcision |  | P17
+- Annaprashana |  | Hindu: ăn thức đặc lần đầu | P17
+- Chudakarana |  | Hindu: cắt tóc lần đầu | P17
+- Shichi-Go-San (lễ 7-5-3) | Shichi-Go-San | lễ mừng trẻ em Nhật | P17
+- Mặc quần lần đầu | Breeching | bé trai thôi mặc váy | P17
+- Trao sách kinh Siddur | Siddur presentation | Do Thái giáo | P17
+- Trao Kinh thánh | Bible presentation | Tin Lành | P17
+- Xưng tội lần đầu | First Confession |  | P17
+- Rước lễ lần đầu | First Communion |  | P17
+### Trưởng thành | Coming-of-age rites |  | P17
+- Bar Mitzvah và Bat Mitzvah | Bar/Bat Mitzvah | trưởng thành trong Do Thái giáo | P17
+- Lễ trưởng thành Unitarian Universalist | Coming of Age |  | P17
+- Cách ly thiếu nữ dậy thì | Seclusion of girls at puberty |  | P17
+- Okuyi |  | Tây Phi | P17
+- Umhlanga |  | lễ của phụ nữ trẻ Zulu | P17
+- Quinceañera |  | mừng tuổi 15 | P17
+- Rạch da tạo sẹo | Scarification |  | P17
+- Nhổ răng nghi lễ | Dental evulsion |  | P17
+- Walkabout |  | chuyến đi của thổ dân Úc | P17
+- Okipa |  | nghi lễ của người Mandan | P17
+- Rumspringa |  | giai đoạn thanh niên của người Amish | P17
+- Philippine debut |  | lễ trưởng thành ở Philippines | P17
+### Nhập đạo, tập tu | Initiation rites |  | P17
+- Amrit Sanchar |  | nhập đạo Sikh | P17
+- Shinbyu |  | tập tu ở Myanmar | P17
+- Poy Sang Long |  | tập tu của người Shan | P17
+- Consecration (Do Thái Cải cách) | Consecration in Reform Judaism |  | P17
+- Nghi thức Endowment ở đền Mặc Môn | Temple Endowment |  | P17
+- Lặn tìm thánh giá | Diving for the Cross | Chính thống giáo | P17
+### Chuỗi nghi lễ trọn đời | Lifelong rites |  | P17
+- Samskara | Sanskara | chuỗi nghi lễ đời người của Hindu | P17
+- Hôn lễ | Wedding |  | P17
+## Tang lễ và cách tiễn đưa người chết | Funerary practices | các cách xử lý thi hài gặp trên thế giới | P9
+### Chôn cất | Burial |  | P9
+- Địa táng | Ground burial |  | P9
+- Chôn trong nghĩa trang | Graveyard burial |  | P9
+- Chôn trong mộ xây | Tomb burial |  | P9
+- Lăng tẩm | Mausoleum | mộ lớn cho người nổi bật | P9
+- Mộ nổi trên mặt đất | Above-ground tombs | nơi nước ngầm cao | P9
+- Hầm mộ nhà thờ | Church crypt |  | P9
+- Nhà để cốt | Ossuary | giữ xương sau khi thịt đã rã | P9
+- Để rã rồi cất cốt | Rot-then-entomb tradition |  | P9
+- Mộ thuyền | Ship burial |  | P9
+- Chôn cất tự nhiên | Natural burial | ít tác động tới đất | P9
+### Hoả táng | Cremation |  | P9
+- Hoả táng | Cremation |  | P9
+- Antyesti |  | tang lễ hoả táng của Hindu | P9
+- Hoả táng kiểu Viking trên thuyền | Viking ship cremation |  | P9
+- Rải tro | Scattering ashes |  | P9
+- Nhà để tro cốt | Columbarium | tro đặt trong hốc tường | P9
+### Thuỷ táng | Water burial |  | P9
+- Thuỷ táng ngoài biển | Burial at sea |  | P9
+- Jal Pravah |  | thả thi hài xuống sông | P9
+### Để lộ thiên | Exposure |  | P9
+- Thiên táng | Sky burial | để cho kền kền | P9
+-- Jhator |  | thiên táng Tây Tạng, bố thí cho chim | P9
+- Tháp Im lặng | Tower of Silence | để thi hài trên tháp cho chim | P9
+- Táng trên cây | Burial tree |  | P9
+### Gìn giữ thi hài | Preservation |  | P9
+- Ướp xác | Mummification | làm khô, lấy nội tạng | P9
+- Ướp bằng hoá chất | Embalming |  | P9
+- Nhựa hoá | Plastination |  | P9
+### Cách mới | Modern methods |  | P9
+- Ủ thành đất | Composting |  | P9
+- Thuỷ phân kiềm | Alkaline hydrolysis |  | P9
+- Táng ngoài không gian | Space burial |  | P9
+- Làm kim cương từ tro | Diamond synthesis |  | P9
+- Hiến xác | Body donation |  | P9
+## Hiến tế và dâng cúng | Sacrifice | dâng lễ vật, con vật cho thần linh, tổ tiên | P18
+### Israel cổ và Do Thái giáo | Korban |  | P18
+- Korban |  | tên chung cho lễ hiến tế | P18
+- Lễ toàn thiêu | Burnt offering | đốt cả con vật | P18
+- Lễ chuộc lỗi | Guilt offering |  | P18
+- Lễ bình an | Peace offering | đốt một phần, phần còn lại cùng ăn | P18
+- Lễ tạ ơn | Korban Todah |  | P18
+- Chiên Vượt Qua | Passover sacrifice |  | P18
+- Dâng không đổ máu | Bloodless offerings | ngũ cốc và rượu | P18
+- Hiến tế ngày lễ của người Samari | Samaritan sacrifice |  | P18
+### Kitô giáo | Christian sacrifice |  | P18
+- Thánh Thể, Thánh Lễ | Eucharist, Mass | hiểu là hy tế không đổ máu | P18
+- Phụng vụ thánh | Divine Liturgy | Kitô giáo Đông phương | P18
+- Hy tế ngợi khen và tạ ơn | Sacrifice of praise and thanksgiving |  | P18
+- Đền tội | Penance |  | P18
+- Tử đạo | Martyrdom |  | P18
+- Kourbánia |  | dân gian Hy Lạp hiến vật dâng các thánh | P18
+### Hồi giáo | Islamic sacrifice |  | P18
+- Qurban |  | hiến tế, cũng là việc từ thiện | P18
+- Dhabiha | Ḏabiḥa | giết mổ theo nghi thức | P18
+- Ném đá cột Jamarat | Jamaraat stoning | nghi thức biểu tượng trong kỳ Hajj | P18
+### Ấn Độ | Indic sacrifice |  | P18
+- Hiến tế của phái Shakta | Shaktism animal sacrifice |  | P18
+### Trung Hoa | Chinese sacrifice |  | P18
+- Hệ thống tế tổ thời Thương, Chu | Ancestor sacrifice system |  | P18
+- Bàn thờ hai tầng | Two-tiered altars | tầng cao đồ chay, tầng thấp đồ mặn | P18
+- Cúng tháng cô hồn | Ghost Festival | dâng nguyên con dê hoặc lợn | P18
+- Thần trư | Shen Zhu | thi lợn nặng nhất | P18
+### Châu Âu cổ | Ancient European sacrifice |  | P18
+- Thusia |  | tên chung của Hy Lạp | P18
+- Lustratio |  | lễ hiến vật để thanh tẩy của La Mã | P18
+- Blót |  | hiến tế của người German, Bắc Âu | P18
+- Żertwa |  | hiến tế của người Slav | P18
+### Nơi khác | Other traditions |  | P18
+- Bò Apis | Apis cult | Ai Cập | P18
+- Ebo |  | dâng cúng, cầu nguyện của Yoruba và Santería | P18
+- Hiến tế trẻ em ở Carthage | Child sacrifice | có ghi chép, có thể bị phóng đại | P18
+### Hiến tế người trong lịch sử | Human sacrifice | chỉ nêu như dữ kiện lịch sử | P18
+- Hiến tế nuôi Mặt trời của người Aztec | Aztec sun sacrifice |  | P18
+- Hiến tế cầu mưa ở Trung Mỹ | Rain sacrifice |  | P18
+- Hiến tế khánh thành Templo Mayor | Templo Mayor dedication |  | P18
+- Tuẫn táng theo vua | Retinue sacrifice |  | P18
+- Hiến tế khi xây đền, cầu | Dedication sacrifice |  | P18
+## Nghi thức thanh tẩy | Ritual purification | làm sạch thân, nơi chốn trước khi vào việc thiêng | P10
+### Do Thái giáo | Jewish purification |  | P10
+- Bể ngâm Mikveh | Mikveh | ngâm toàn thân | P10
+- Niddah |  | thanh tẩy sau kỳ kinh | P10
+- Rửa tay nghi thức | Hand washing |  | P10
+- Tro bò cái đỏ | Red heifer | tẩy uế do chạm tử thi, nay không còn | P10
+### Kitô giáo | Christian purification |  | P10
+- Rửa chân | Washing of Feet | thứ Năm Tuần Thánh | P10
+- Lễ cho phụ nữ sau sinh | Churching of women |  | P10
+- Rửa ở bể cantharus | Cantharus | trước khi vào nhà thờ | P10
+- Rảy nước thánh | Holy water sprinkling |  | P10
+- Linh mục rửa tay | Lavabo | trước Thánh lễ | P10
+- Rửa trước giờ kinh | Canonical-hour washing | Chính thống Cổ Đông phương | P10
+- Thú tội chung | Confession of Sins |  | P10
+### Mandae giáo | Mandaean purification |  | P10
+- Masbuta |  | rửa tội trong dòng nước chảy | P10
+- Misha |  | xức dầu mè | P10
+- Pihta |  | bánh và nước thiêng | P10
+- Rishama |  | rửa mặt, tay chân trước cầu nguyện | P10
+- Tamasha |  | dìm mình ba lần, không cần tư tế | P10
+### Hồi giáo | Islamic purification |  | P10
+- Wudu |  | tiểu tẩy trước cầu nguyện | P10
+- Ghusl |  | đại tẩy toàn thân | P10
+- Tayammum |  | tẩy khô bằng cát, đất sạch | P10
+### Ấn Độ giáo | Hindu purification |  | P10
+- Tắm sông thiêng | Sacred river bathing |  | P10
+- Punyahavachanam |  | rảy nước đã làm phép | P10
+- Abhisheka |  | tắm tượng thần | P10
+- Sutaka | Sūtaka | kiêng cữ sau khi có trẻ sinh | P10
+- Tắm sau khi đến nhà có tang | Post-death bathing |  | P10
+### Phật giáo và Nhật Bản | Buddhist and Japanese purification |  | P10
+- Bồn rửa Tsukubai | Tsukubai | chậu đá rửa tay ở chùa | P10
+### Bản địa châu Mỹ | Indigenous American purification |  | P10
+- Lều xông hơi | Sweat lodge |  | P10
+- Xông khói thảo mộc | Smudging |  | P10
+- Xuống nước | Going to water | người Cherokee | P10
+### Đạo Bahá'í và ma thuật nghi lễ | Bahá'í and ceremonial magic |  | P10
+- Rửa tay mặt Bahá'í | Ritual ablutions |  | P10
+- Tiểu nghi thức Ngũ giác | Lesser Ritual of the Pentagram | hội Golden Dawn | P10
+- Trục xuất kiểu Wicca | Wiccan banishing | trước khi lập vòng tròn | P10
+## Ăn chay, nhịn ăn | Religious fasting | kiêng ăn vì lý do tôn giáo | P11
+### Do Thái giáo | Jewish fasts |  | P11
+- Nhịn ngày Yom Kippur | Yom Kippur fast | khoảng 25 giờ | P11
+- Tisha B'Av |  | khoảng 25 giờ | P11
+- Nhịn Esther | Fast of Esther |  | P11
+- Nhịn Gedalia | Tzom Gedalia |  | P11
+- Ngày 17 tháng Tamuz | Seventeenth of Tamuz |  | P11
+- Ngày 10 tháng Tevet | Tenth of Tevet |  | P11
+- Nhịn của con đầu lòng | Fast of the Firstborn |  | P11
+### Công giáo, Luther | Western Christian fasts |  | P11
+- Kiêng thịt thứ Sáu | Friday abstinence |  | P11
+- Bốn mùa | Ember days |  | P11
+- Ngày cầu mùa | Rogation days |  | P11
+- Giữ chay trước rước lễ | Eucharistic Fast |  | P11
+### Chính thống giáo Đông phương | Eastern Orthodox fasts |  | P11
+- Đại Chay | Great Lent |  | P11
+- Chay thứ Tư và thứ Sáu | Wednesday and Friday fasts |  | P11
+- Chay Giáng sinh | Nativity Fast |  | P11
+- Chay các Tông đồ | Apostles' Fast |  | P11
+- Chay Đức Mẹ an giấc | Dormition Fast |  | P11
+### Tôn giáo khác | Other fasts |  | P11
+- Nhịn Ramadan | Ramadan fast |  | P11
+- Nhịn tháng của Mặc Môn | Monthly fast | bỏ hai bữa, Chủ nhật đầu tháng | P11
+- Sáu ngày trai mỗi tháng | Six monthly fasting days | Phật giáo Đại thừa | P11
+- Ba tháng trai mỗi năm | Three annual fasting months | Phật giáo Đại thừa | P11
+- Mười chín ngày chay Bahá'í | Nineteen Day Fast |  | P11
+## Cầu nguyện | Prayer | các dạng cầu nguyện gặp trong nguồn đã đọc | P2,P12,P15
+### Các dạng có tên | Forms of prayer |  | P12,P15
+- Salah |  | cầu nguyện nghi thức Hồi giáo | P15
+- Dua |  | lời cầu xin Hồi giáo | P2
+- Kinh Lạy Cha | Lord's Prayer |  | P12
+- Kyrie Eleison |  | lời xin thương xót, Ethiopia đếm bằng Mequteria | P12
+- Niệm thần chú Japa | Mantra repetition | đếm bằng chuỗi mala | P12
+- Đọc Alláh-u-Abhá 95 lần | Alláh-u-Abhá | đạo Bahá'í | P12
+- Lạy và đếm bằng chuỗi 27 hạt | Pure Land prostrations | Tịnh độ | P12
+## Hạt chuỗi, dây cầu nguyện | Prayer beads | dây hạt dùng để đếm lời cầu nguyện | P12
+### Kitô giáo | Christian beads |  | P12
+- Dây Kinh Lạy Cha | Pater Noster cord | 150 hoặc 50 hạt | P12
+- Tràng hạt Mân Côi | Rosary beads | 59 hạt | P12
+- Chuỗi hạt ngắn | Chaplet |  | P12
+- Mequteria |  | 41 hạt, Ethiopia | P12
+- Dây nút cầu nguyện | Chotki, Komboskini, Brojanica | 100, 50 hoặc 33 nút | P12
+- Lestovka |  | dây da của Cựu tín đồ Nga | P12
+- Vòng Chúa Kitô | Wreath of Christ | 18 hạt | P12
+- Chuỗi hạt Anh giáo | Anglican prayer beads | 33 hạt | P12
+### Ấn Độ và Phật giáo | Mala |  | P12
+- Chuỗi mala | Japamala | 108 hạt | P12
+- Phật châu Trung Hoa | Fózhū |  | P12
+- Phật châu Nhật | Juzu |  | P12
+- Phật châu Hàn | Yeomju |  | P12
+- Phật châu Tây Tạng | Phreng ba |  | P12
+- Simranee |  | 27 hạt sắt đeo tay, đạo Sikh | P12
+### Hồi giáo, Bahá'í, Do Thái | Other beads |  | P12
+- Misbaha (Tasbih, Subha) | Misbaha | 99 hoặc 33 hạt | P12
+- Chuỗi hạt Bahá'í | Bahá'í prayer beads | 95 hoặc 19 hạt | P12
+- Chuỗi hạt Do Thái | Jewish beads | 19 hạt | P12
+## Biểu tượng tôn giáo | Religious symbols | dấu hiệu đại diện cho một tôn giáo | P3
+### Tôn giáo lớn | Major religions |  | P3
+- Thánh giá | Cross | Kitô giáo | P3
+- Con cá Ichthys | Ichthys | Kitô giáo | P3
+- Sao và trăng lưỡi liềm | Star and crescent | Hồi giáo | P3
+- Thư pháp Hồi giáo | Islamic calligraphy |  | P3
+- Bánh xe Pháp | Wheel of Dharma | Phật giáo | P3
+- Chữ Om | Om | Ấn Độ giáo | P3
+- Sao David | Star of David | Do Thái giáo | P3
+- Chân đèn Menorah | Menorah | Do Thái giáo | P3
+- Huy hiệu Kỳ Na | Jain emblem |  | P3
+- Khanda |  | đạo Sikh | P3
+- Cổng Torii | Torii | Thần đạo | P3
+- Thái Cực đồ | Taijitu | Đạo giáo | P3
+### Tôn giáo nhỏ và mới | Smaller and newer religions |  | P3
+- Sao chín cánh | Nine-pointed star | Bahá'í | P3
+- Sao Druze | Druze star |  | P3
+- Faravahar |  | Hoả giáo | P3
+- Thiên thần Moroni | Angel Moroni | Mặc Môn | P3
+- Em bé với chiên và sư tử | Child with the lamb and lion | Community of Christ | P3
+- Chén lửa | Flaming chalice | Unitarian Universalist | P3
+- Nishaan |  | Ravidassia | P3
+- Cakra Bhuwana | Chakra Bhuwana | tín ngưỡng Java | P3
+- Hyang |  | tín ngưỡng Java | P3
+- Krustu krusts |  | Dievturība, Latvia | P3
+### Tôn giáo cổ và phục hồi | Ancient and revived religions |  | P3
+- Cảnh giết bò | Tauroctony | bí giáo Mithras | P3
+- Búa Mjölnir | Mjölnir | Bắc Âu | P3
+- Vương miện toả tia | Radiant crown | tục thờ hoàng đế La Mã | P3
+- Ba vòng xoáy | Triskelion | đạo Druid | P3
+### Châu Phi | African religions |  | P3
+- Gye Nyame |  | người Akan | P3
+- Yoonir |  | người Serer | P3
+- Mbot |  | người Serer | P3
+- Ndom |  | người Serer | P3
+- Ìṣẹ̀ṣe |  |  | P3
+## Biểu tượng huyền học | Occult symbols | dấu và hình dùng trong huyền học, ma thuật, giả kim | P4
+### Sao và hình học | Stars and geometric signs |  | P4
+- Sao sáu cánh | Hexagram |  | P4
+- Sao bảy cánh | Heptagram |  | P4
+- Sao sáu cánh một nét | Unicursal hexagram | Thelema | P4
+- Tetractys |  | tam giác mười điểm của phái Pythagoras | P4
+- Sriramachakra |  | đồ hình chiêm tinh Tamil | P4
+- Cầu phương hình tròn | Squared circle | dấu của Đá Triết gia | P4
+### Giả kim và mặt trời | Alchemical and solar signs |  | P4
+- Dấu Mặt trời | Solar symbol | mặt trời và vàng | P4
+- Thập tự lưu huỳnh (Leviathan) | Sulfur cross, Leviathan cross |  | P4
+- Thập tự mặt trời | Sun cross |  | P4
+- Bồ nông mổ ngực | Pelican in her Piety | hy sinh | P4
+### Hội kín và nhân vật | Orders and authors |  | P4
+- Mắt Toàn tri | Eye of Providence | Công giáo và Tam Điểm | P4
+- Ấn Hội Thông Thiên học | Seal of the Theosophical Society |  | P4
+- Biểu tượng Hỗn mang | Symbol of Chaos | gốc từ truyện của Michael Moorcock | P4
+- Baphomet |  | hình đầu dê do Eliphas Levi vẽ | P4
+- Dấu ấn Baphomet | Sigil of Baphomet | huy hiệu Giáo hội Satan | P4
+- Dấu Lucifer | Sigil of Lucifer | từ sách Grimorium Verum | P4
+- Ấn Bảy | Septenary Sigil | nhóm Order of Nine Angles, nguồn xếp là tân Quốc xã | P4
+- Mặt trời Đen | Black Sun | nguồn gắn với huyền học Quốc xã, tân Quốc xã | P4
+### Dấu phép và danh thiêng | Seals and holy names |  | P4
+- 72 ấn Goetia | Sigils of Goetia | từ Chìa khoá nhỏ của Solomon | P4
+- Sigillum Dei |  | đồ hình phép châu Âu trung cổ | P4
+- Danh bốn chữ YHWH | Tetragrammaton |  | P4
+- Dấu phép Iceland | Icelandic magical staves |  | P4
+-- Ægishjálmur |  |  | P4
+- Chữ Rune | Runes |  | P4
+- Mũi tên bói | Arrow |  | P4
+### Hình người và vũ trụ | Cosmic figures |  | P4
+- Người Hoàng đạo | Zodiac Man | nối cung với bộ phận cơ thể | P4
+- Vishvarupa |  | hình Vishnu gồm cả vũ trụ | P4
+- Thánh giá ngược | Inverted cross | gốc là Thánh Phêrô | P4
+- I'itoi |  | mê cung của người O'odham | P4
+## Hình học thiêng | Sacred geometry | niềm tin rằng hình và tỉ lệ mang ý nghĩa thiêng | P13
+### Hình và khái niệm | Figures and concepts |  | P13
+- Hình tròn | Circle | dấu của sự hoàn hảo | P13
+- Thập tự La-tinh | Latin Cross | mặt bằng nhà thờ trung cổ | P13
+- Mạn-đà-la | Mandala |  | P13
+-- Mạn-đà-la cát Tây Tạng | Tibetan sand mandala | làm xong thì xoá | P13
+-- Vườn mạn-đà-la | Mandala garden |  | P13
+-- Đường Brahman | Brahman lines | đường định tâm mạn-đà-la | P13
+- Tiểu vũ trụ | Microcosm analogy | ví thân người với vũ trụ | P13
+- Các thiên cầu | Celestial spheres |  | P13
+- Tỉ lệ vàng | Golden mean |  | P13
+- Dãy Fibonacci | Fibonacci number |  | P13
+- Hoa văn tự lặp | Fractal patterns |  | P13
+- Người Vitruvius | Vitruvian Man | hình vẽ của Da Vinci | P13
+- Vastu Shastra |  | khoa kiến trúc Hindu | P13
+-- Sukha Darshan |  | phần đền giống toàn thể | P13
+### Không gian và công trình | Sacred spaces |  | P13
+- Khu đất thiêng | Temenos |  | P13
+- Rừng thiêng | Sacred grove |  | P13
+- Giếng thiêng | Holy well |  | P13
+- Tháp chùa | Pagoda |  | P13
+- Đền Hindu | Hindu temple |  | P13
+- Nhà thờ chính toà trung cổ | Medieval cathedrals |  | P13
+- Tử Cấm Thành | Forbidden City | xếp theo trục giữa | P13
+- Stonehenge |  |  | P13
+### Người có tên tuổi trong mảng này | Notable people |  | P13
+- Johannes Kepler |  | tin vũ trụ có nền hình học | P13
+- Hildegard of Bingen |  | tả hình người trong quả cầu vũ trụ | P13
+- Leon Battista Alberti |  | nhà thờ lý tưởng theo hình học | P13
+- Robert Lawlor |  |  | P13
+- Stephen Skinner |  |  | P13
+- Keith Critchlow |  |  | P13
+## Địa mạch và đường ley | Ley lines and earth mysteries | đường thẳng tưởng tượng nối các di tích, nguồn xếp là giả khảo cổ | P14
+### Các đường và hệ có tên | Named lines |  | P14
+- Đường Piper | Piper's line | từ Skirrid-fawr tới Arthur's Stone | P14
+- Đường ley Coldrum | Coldrum ley | người ngoại giáo mới, vùng Kent | P14
+- Hệ ley Seattle | Seattle ley system |  | P14
+- Ley bốt điện thoại | Telephone box leys | chứng minh rằng thẳng hàng có thể do ngẫu nhiên | P14
+### Ý niệm tương tự ở nơi khác | Parallels in other cultures |  | P14
+- Long mạch | Dragon veins | phong thuỷ Trung Hoa | P14
+- Huaca |  | nơi thiêng Nam Mỹ thời tiền Columbus | P14
+- Đường thánh | Heilige Linien | Đức, thập niên 1920 | P14
+- Orthoteny | Orthotenies | đường bay đĩa bay theo Aimé Michel | P14
+### Khái niệm liên quan | Related concepts |  | P14
+- Dòng điện đất | Telluric current | dòng điện tự nhiên trong vỏ Trái đất | P14
+- Hình vẽ trên đất | Geoglyph |  | P14
+- Hào dài thời đá mới | Cursus |  | P14
+- Địa lý tâm lý | Psychogeography |  | P14
+- Đường ley như đường sức mạnh | Lines of power |  | P14
+### Người và nhóm | People and groups |  | P14
+- Alfred Watkins |  | người nêu ý niệm ley | P14
+- John Michell |  | người phổ biến ley | P14
+- Tony Wedd |  | gắn ley với đĩa bay | P14
+- Paul Devereux |  | lập Dragon Project | P14
+- Philip Heselton |  | lập tạp chí Ley Hunter | P14
+- Straight Track Club |  | nhóm ủng hộ Watkins, 1926 | P14
+- Ley Hunter's Club |  | 1962 | P14
+- Dragon Project |  | đo phóng xạ, siêu âm ở vòng đá, 1977 | P14
+### Địa điểm hay được nhắc | Sites |  | P14
+- Long Man of Wilmington |  | hình người trên đồi phấn, Sussex | P14
+- Arthur's Stone |  | cự thạch, Herefordshire | P14
+- Đồi Silbury | Silbury Hill | gò tiền sử, Wiltshire | P14
+- Coldrum Long Barrow |  | mộ đá mới, Kent | P14
+- West Penwith |  | Cornwall | P14
+## Nhạc thiêng | Religious music | nhạc, lối tụng và nhạc cụ dùng trong tôn giáo | P15
+### Thể loại và lối tụng | Genres and chants |  | P15
+- Tụng kinh Phật giáo | Buddhist chanting |  | P15
+- Sabda-Puja |  | dâng tiếng trống, Sri Lanka | P15
+- Thánh ca | Hymn |  | P15
+- Hát theo người xướng | Lining out |  | P15
+- Phúc âm ca | Gospel |  | P15
+- Spiritual |  |  | P15
+- Nhạc ngợi khen và thờ phượng | Praise and worship |  | P15
+- Bhajan |  | bài ca sùng kính Hindu | P15
+- Pann |  |  | P15
+- Xướng tụng Vệ-đà | Vedic recitation |  | P15
+- Shyama Sangeet |  | ca Bengal dâng nữ thần Kali | P15
+- Sahasranama |  | xướng các danh của thần | P15
+- Nhạc Carnatic | Carnatic music | Nam Ấn | P15
+- Nhạc Hindustan | Hindustani classical music | Bắc Ấn | P15
+- Nhạc Sufi | Sufi music | nghe, xướng và xoay tròn | P15
+- Na'at | Naʽat | thơ ca ngợi Muhammad | P15
+- Klezmer |  | nhạc Do Thái Ashkenaz | P15
+- Nhạc Sephardi | Sephardic music |  | P15
+- Nhạc Mizrahi | Mizrahi music |  | P15
+- Trống Nyabinghi | Nyabinghi drumming | Rastafari | P15
+- Trống Burru | Burru drumming |  | P15
+- Muak |  | nhạc shaman Hàn Quốc | P15
+- Sinawi |  |  | P15
+- Sanjo |  |  | P15
+- Kagura |  | nhạc nghi lễ Thần đạo | P15
+- Shabad kirtan |  | hát thánh thi đạo Sikh | P15
+- Nhạc nghi lễ Đạo giáo | Taoist ceremonial music |  | P15
+- Nhạc Hoả giáo | Zoroastrian music |  | P15
+- Nhạc tân ngoại giáo | Neopagan music |  | P15
+### Nhạc cụ shaman Hàn Quốc | Korean shamanic instruments |  | P15
+- Trống Janggu | Janggu |  | P15
+- Chũm choẹ Bara | Bara |  | P15
+- Kèn Piri | Piri |  | P15
+- Sáo Daegeum | Daegeum |  | P15
+- Đàn Haegeum | Haegeum |  | P15
+- Chiêng nhỏ Kkwaenggwari | Kkwaenggwari |  | P15
+- Trống Buk | Buk |  | P15
+### Nhạc cụ đạo Sikh | Sikh instruments |  | P15
+- Rabab |  |  | P15
+- Dilruba |  |  | P15
+- Sarangi |  |  | P15
+- Esraj |  |  | P15
+- Trống đôi Jori | Jori |  | P15
+- Đàn Taus | Taus | hình con công | P15
+- Harmonium |  |  | P15
+- Tabla |  |  | P15
+### Nhạc cụ vùng Hồi giáo | Islamic instruments |  | P15
+- Kèn Zurna | Zurna |  | P15
+- Gaita |  |  | P15
+- Tù và Buq | Buq |  | P15
+- Kèn Nafir | Nafir |  | P15
+- Trống khung | Frame drum |  | P15
+## Pháp khí | Ritual implements | đồ dùng trong nghi lễ | P15,P16
+### Đạo giáo | Faqi |  | P15
+- Kiếm phép | Magical sword |  | P15
+- Bình nước | Water jar |  | P15
+- Mõ | Muyu |  | P15
+- Đang tử | Dangzi |  | P15
+- Dẫn khánh | Yinqing |  | P15
+### Kitô giáo | Christian implements |  | P16
+- Gậy mục tử | Crosier | giáo sĩ cấp cao cầm | P16
+- Thánh giá cầm tay | Hand cross |  | P16
+- Thánh giá đeo ngực | Pectoral cross |  | P16
+- Ảnh thánh đeo ngực | Panagia |  | P16
+## Y phục tôn giáo | Vestments | áo, mũ, khăn mặc khi làm lễ | P16
+### Kitô giáo phương Tây | Western vestments |  | P16
+- Áo chùng | Cassock |  | P16
+- Dây các phép | Stole | dấu chức thánh | P16
+- Áo alba | Alb |  | P16
+- Áo các phép | Surplice |  | P16
+- Áo choàng cappa | Cope |  | P16
+- Áo rochet | Rochet |  | P16
+- Mũ sọ | Zucchetto |  | P16
+- Mũ mitra | Mitre | mũ lễ của giám mục | P16
+- Khăn tay lễ | Maniple |  | P16
+- Khăn vai | Humeral veil | khi cầm hào quang | P16
+- Mũ vuông | Biretta |  | P16
+- Áo phụ phó tế | Tunicle |  | P16
+- Áo lễ | Chasuble | áo ngoài của linh mục | P16
+- Áo phó tế | Dalmatic |  | P16
+- Khăn cổ amictus | Amice |  | P16
+- Dây thắt lưng | Cincture |  | P16
+- Dây pallium | Pallium | len cừu, cho tổng giám mục | P16
+- Rationale |  |  | P16
+- Găng giáo chủ | Pontifical gloves |  | P16
+- Dép giáo chủ | Pontifical sandals |  | P16
+- Khăn fanon | Fanon | của giáo hoàng | P16
+- Mũ ba tầng | Papal tiara | giáo hoàng dùng trước đây | P16
+- Subcinctorium |  |  | P16
+- Falda |  |  | P16
+- Chimere |  |  | P16
+- Gaiters |  |  | P16
+- Mũ Canterbury | Canterbury cap |  | P16
+- Dải cổ | Bands |  | P16
+- Khăn giảng | Tippet |  | P16
+- Áo Geneva | Geneva gown |  | P16
+- Cổ côn | Clerical collar |  | P16
+- Tu phục | Religious habit |  | P16
+- Y phục ca toà | Choir dress |  | P16
+### Chính thống giáo Đông phương | Byzantine vestments |  | P16
+- Sticharion |  |  | P16
+- Orarion |  | dải vai của phó tế | P16
+- Epitrachelion |  | dây chức linh mục | P16
+- Epimanikia |  | bao cổ tay | P16
+- Zone |  | thắt lưng | P16
+- Phelonion |  | áo ngoài của linh mục | P16
+- Sakkos |  | áo của giám mục | P16
+- Nabedrennik |  |  | P16
+- Epigonation |  |  | P16
+- Omophorion |  | dải vai của giám mục | P16
+- Engolpion |  |  | P16
+- Áo choàng tu sĩ | Mantle |  | P16
+- Kalimavkion |  |  | P16
+- Skufia |  |  | P16
+- Exorasson |  |  | P16
+### Cổ Đông phương và Syria | Oriental vestments |  | P16
+- Varkas |  | cổ áo linh mục Armenia | P16
+- Kutino |  |  | P16
+- Hamnikho |  |  | P16
+- Zenoro |  |  | P16
+- Zende |  |  | P16
+- Phanyo |  |  | P16
+- Masnaphto |  |  | P16
+- Batrashil |  |  | P16
+- Sakro |  |  | P16
+- Uroro |  |  | P16
+### Syro-Malabar | Syro-Malabar vestments |  | P16
+- Koththina |  |  | P16
+- Urara |  |  | P16
+- Zande |  |  | P16
+- Zunara |  |  | P16
+- Soshappa |  |  | P16
+### Mandae giáo | Mandaean dress |  | P10
+- Áo rasta | Rasta |  | P10
+## Hành hương và thánh địa | Pilgrimage | những nơi tín đồ tìm về và các tuyến đường hành hương | P7
+### Kitô giáo | Christian pilgrimage |  | P7
+- Đất Thánh | Holy Land |  | P7
+- Jerusalem |  |  | P7
+- Roma | Rome |  | P7
+- Đường Thánh Giacôbê | Way of St. James | Tây Ban Nha | P7
+- Nhà thờ Santiago de Compostela | Santiago de Compostela Cathedral |  | P7
+- Canterbury |  | mộ Thomas Becket, Anh | P7
+- Via Francigena |  |  | P7
+- Aachen |  | Đức | P7
+- Kornelimünster |  | Đức | P7
+- Maastricht |  | hành hương thánh tích, Hà Lan | P7
+- Các nơi Đức Mẹ hiện ra | Marian apparition sites |  | P7
+- Pardon |  |  | P7
+- Romeria |  | Tây Ban Nha | P7
+- Đại hội Giới trẻ Thế giới | World Youth Day |  | P7
+- Lang thang hành đạo kiểu Nga | Russian wandering |  | P7
+### Do Thái giáo | Jewish pilgrimage |  | P7
+- Ba lễ hành hương | Three Pilgrimage Festivals | Vượt Qua, Shavuot, Sukkot | P7
+- Bức tường Than khóc | Western Wall |  | P7
+- Núi Đền | Temple Mount |  | P7
+- Hebron |  |  | P7
+- Bethlehem |  |  | P7
+- Shiloh |  | Israel cổ | P7
+- Dan |  | Israel cổ | P7
+- Bethel |  | Israel cổ | P7
+- Núi Meron | Mount Meron |  | P7
+- Netivot |  |  | P7
+- Uman |  | Ukraina | P7
+- Silistra |  | Bulgaria | P7
+- Damanhur |  | Ai Cập | P7
+### Hồi giáo | Islamic pilgrimage |  | P7
+- Hajj |  | hành hương tới Mecca | P7
+- Umrah |  |  | P7
+- Medina |  | thánh đường Nhà Tiên tri | P7
+- Lăng Imam Hussein ở Karbala | Karbala | Iraq | P7
+- Arba'in |  | hành hương tới Karbala | P7
+- Lăng Imam Reza ở Mashhad | Mashhad | Iran | P7
+- Grand Magal ở Touba | Grand Magal of Touba | Senegal | P7
+### Bahá'í | Bahá'í pilgrimage |  | P7
+- Nhà Bahá'u'lláh ở Baghdad | House of Bahá'u'lláh |  | P7
+- Nhà Báb ở Shiraz | House of the Báb |  | P7
+- Lăng Bahá'u'lláh | Shrine of Bahá'u'lláh |  | P7
+- Trung tâm Bahá'í Thế giới ở Haifa | Bahá'í World Centre |  | P7
+- Acre |  |  | P7
+- Dinh thự Bahjí | Mansion of Bahjí |  | P7
+### Ấn Độ giáo: lễ và tuyến đường | Hindu routes |  | P7
+- Kumbh Mela |  | Prayagraj, Haridwar, Nashik, Ujjain | P7
+- Char Dham |  | bốn nơi: Puri, Rameswaram, Dwarka, Badrinath | P7
+- Char Dham vùng Himalaya | Himalayan Char Dham | Badrinath, Kedarnath, Gangotri, Yamunotri | P7
+- Kanwar Yatra |  |  | P7
+- Tirtha yatra |  | hành hương tới nơi thiêng | P7
+- Pancha Ishwarams |  | Sri Lanka | P7
+- Đường Murugan ở Sri Lanka | Murugan route |  | P7
+-- Kataragama | Kataragama Temple |  | P7
+-- Nallur | Nallur Kandaswamy Temple |  | P7
+-- Koneswaram | Koneswaram Temple |  | P7
+### Ấn Độ giáo: thành và đền | Hindu holy places |  | P7
+- Varanasi (Kashi) | Varanasi |  | P7
+- Prayagraj |  |  | P7
+- Haridwar |  |  | P7
+- Rishikesh |  |  | P7
+- Mathura |  |  | P7
+- Vrindavan |  |  | P7
+- Pandharpur |  |  | P7
+- Paithan |  |  | P7
+- Kanchipuram |  |  | P7
+- Dwarka |  |  | P7
+- Ayodhya |  |  | P7
+- Puri |  | đền Jagannath | P7
+- Đền Vaishno Devi | Vaishno Devi Temple |  | P7
+- Shirdi |  | Sai Baba | P7
+- Tirumala-Tirupati |  | đền Venkateswara | P7
+- Sabarimala |  | thần Ayyappan | P7
+- Kalighat |  |  | P7
+- Kamakhya |  |  | P7
+- Alandi |  |  | P7
+- Động Batu | Batu Caves | Malaysia | P7
+- Akshardham ở Robbinsville | BAPS Akshardham | Mỹ | P7
+- Meherabad |  | mộ Meher Baba | P7
+### Phật giáo: Ấn Độ và Nepal | Buddhist sites in India and Nepal |  | P7
+- Lâm-tì-ni | Lumbini | Nepal | P7
+- Ca-tì-la-vệ | Kapilavastu |  | P7
+- Bồ-đề Đạo tràng | Bodh Gaya | đền Mahabodhi | P7
+- Lộc Uyển | Sarnath |  | P7
+- Câu-thi-na | Kushinagar |  | P7
+- Xá-vệ | Savatthi |  | P7
+- Hoa Thị | Pataliputta |  | P7
+- Na-lan-đà | Nalanda |  | P7
+- Tì-xá-ly | Vesali |  | P7
+- Sankasia |  |  | P7
+- Kiều-thưởng-di | Kosambi |  | P7
+- Vương Xá | Rajagaha |  | P7
+- Sanchi |  |  | P7
+- Hang Ellora | Ellora Caves |  | P7
+- Hang Ajanta | Ajanta Caves |  | P7
+- Boudhanath |  | Nepal | P7
+- Swayambhunath |  | Nepal | P7
+### Phật giáo: Đông Nam Á và Sri Lanka | Buddhist sites in Southeast Asia |  | P7
+- Wat Phra Kaew |  | Thái Lan | P7
+- Wat Pho |  | Thái Lan | P7
+- Wat Doi Suthep |  | Thái Lan | P7
+- Phra Pathom Chedi |  | Thái Lan | P7
+- Sukhothai |  | Thái Lan | P7
+- Ayutthaya |  | Thái Lan | P7
+- Wat Botum |  | Campuchia | P7
+- Wat Ounalom |  | Campuchia | P7
+- Chùa Bạc | Silver Pagoda | Campuchia | P7
+- Angkor Wat |  | Campuchia | P7
+- Chùa Răng Phật | Temple of the Tooth | Kandy, Sri Lanka | P7
+- Polonnaruwa |  | Sri Lanka | P7
+- Anuradhapura |  | Sri Lanka | P7
+- Pha That Luang |  | Lào | P7
+- Luang Prabang |  | Lào | P7
+- Kek Lok Si |  | Malaysia | P7
+- Chùa Shwedagon | Shwedagon Pagoda | Myanmar | P7
+- Chùa Mahamuni | Mahamuni Buddha Temple | Myanmar | P7
+- Chùa Đá Vàng | Kyaiktiyo Pagoda | Myanmar | P7
+- Bagan |  | Myanmar | P7
+- Đồi Sagaing | Sagaing Hill | Myanmar | P7
+- Đồi Mandalay | Mandalay Hill | Myanmar | P7
+- Borobudur |  | Indonesia | P7
+- Mendut |  | Indonesia | P7
+- Sewu |  | Indonesia | P7
+### Phật giáo: Đông Á và Himalaya | Buddhist sites in East Asia and Himalaya |  | P7
+- Lhasa |  | Tây Tạng | P7
+- Tứ đại danh sơn Phật giáo | Four Sacred Mountains | Trung Quốc | P7
+- Hang Vân Cương | Yungang caves |  | P7
+- Hang Long Môn | Longmen caves |  | P7
+- Phật Quang Sơn | Fo Guang Shan | Đài Loan | P7
+- Pháp Cổ Sơn | Dharma Drum Mountain | Đài Loan | P7
+- Trung Đài Thiền Tự | Chung Tai Shan | Đài Loan | P7
+- Tu viện Bảo Liên | Po Lin Monastery | Hồng Kông | P7
+- 88 chùa Shikoku | Shikoku Pilgrimage | Nhật | P7
+- 100 chùa Quan Âm Nhật | Japan 100 Kannon Pilgrimage |  | P7
+-- Saigoku | Saigoku Kannon Pilgrimage |  | P7
+-- Bandō | Bandō Sanjūsankasho |  | P7
+-- Chichibu | Chichibu 34 Kannon Sanctuary |  | P7
+- 33 chùa Quan Âm vùng Chūgoku | Chūgoku 33 Kannon Pilgrimage |  | P7
+- Đường cổ Kumano | Kumano Kodō |  | P7
+- Paro Taktsang |  | Bhutan | P7
+- Jampa Lhakhang |  | Bhutan | P7
+- Kyichu Lhakhang |  | Bhutan | P7
+- Singye Dzong |  | Bhutan | P7
+### Hoả giáo và Yazidi | Zoroastrian and Yazidi sites |  | P7
+- Yazd |  | Iran | P7
+- Pir-e Sabz |  | Iran | P7
+- Pir-e Naraki |  | Iran | P7
+- Đền lửa Azargoshnasp | Azargoshnasp fire temple | Iran | P7
+- Navsari |  | Ấn Độ | P7
+- Udvada |  | lửa thiêng Iranshah, Ấn Độ | P7
+- Lalish |  | lăng Sheikh Adi, Iraq, đạo Yazidi | P7
+### Đạo Sikh | Sikh sites |  | P7
+- Đền Vàng | Harmandir Sahib | Amritsar | P7
+- Năm toà Takht | Panj Takht |  | P7
+### Tín ngưỡng Ma Tổ | Mazu pilgrimage |  | P7
+- Rước Ma Tổ Bạch Sa Đồn | Baishatun Mazu Pilgrimage | Đài Loan | P7
+- Rước Ma Tổ Đại Giáp | Dajia Mazu Pilgrimage | Đài Loan | P7
+### Cổ đại | Ancient sites |  | P7
+- Đường Thiêng tới Eleusis | Sacred Way | Hy Lạp | P7
+- Đền sấm Dodona | Oracle of Dodona | Hy Lạp | P7
+- Chavín de Huántar |  |  | P7
+## Núi thiêng | Sacred mountains | núi được các dân tộc, tôn giáo coi là thiêng | P8
+### Núi trong thần thoại | Mythical mountains |  | P8
+- Núi Tu-di | Mount Meru | tôn giáo Ấn Độ | P8
+- Núi Mandara | Mount Mandara | Hindu | P8
+- Hara Berezaiti |  | Hoả giáo | P8
+### Việt Nam | Vietnam |  | P8
+- Dãy núi Ba Vì | Ba Vì |  | P8
+- Bảy Núi |  | Phật giáo | P8
+### Trung Quốc và Tây Tạng | China and Tibet |  | P8
+- Thái Sơn | Mount Tai | Đạo giáo | P8
+- Hoa Sơn | Hua Shan | Đạo giáo | P8
+- Hành Sơn (Hồ Nam) | Mount Heng, Hunan | Đạo giáo | P8
+- Hằng Sơn (Sơn Tây) | Mount Heng, Shanxi | Đạo giáo | P8
+- Tung Sơn | Mount Song | Đạo giáo | P8
+- Võ Đang | Wudang Shan | Đạo giáo | P8
+- Long Hổ Sơn | Mount Longhu | Đạo giáo | P8
+- Tề Vân Sơn | Mount Qiyun | Đạo giáo | P8
+- Thanh Thành Sơn | Mount Qingcheng | Đạo giáo | P8
+- Lao Sơn | Mount Lao | Đạo giáo | P8
+- Côn Luân | Kunlun Mountains | Đạo giáo | P8
+- Nga Mi | Emei Shan | Phật giáo | P8
+- Phổ Đà Sơn | Mount Putuo | Phật giáo | P8
+- Ngũ Đài Sơn | Mount Wutai | Phật giáo | P8
+- Cửu Hoa Sơn | Mount Jiuhua | Phật giáo | P8
+- Hoàng Sơn | Huang Shan |  | P8
+- Núi Kailash | Mount Kailash | Hindu, Phật giáo, Kỳ Na giáo, Bön | P8
+- Dakpa Sheri |  |  | P8
+### Nhật Bản | Japan |  | P8
+- Phú Sĩ | Mount Fuji | Thần đạo | P8
+- Cao Dã Sơn | Mount Kōya | Chân Ngôn tông | P8
+- Núi Iwaki | Mount Iwaki | Shintō Tenkōkyo | P8
+- Núi Kami | Mount Kami | Honbushin | P8
+- Núi Kurai | Mount Kurai | Sukyo Mahikari | P8
+- Núi Takakuma | Mount Takakuma | Oomoto | P8
+- Núi Hongū | Mount Hongū | Oomoto | P8
+- Núi Shintō | Mount Shintō | Kurozumikyō | P8
+### Triều Tiên, Hàn Quốc, Mông Cổ, Trung Á | Korea and Inner Asia |  | P8
+- Bạch Đầu | Paektu Mountain |  | P8
+- Gyeryongsan |  |  | P8
+- Jirisan |  |  | P8
+- Odaesan |  |  | P8
+- Taebaeksan |  |  | P8
+- Burkhan Khaldun |  | Mông Cổ | P8
+- Khan Tengri |  |  | P8
+- Núi Sulayman | Sulayman Mountain | Kyrgyzstan | P8
+- Dãy Pamir | Pamir Mountains |  | P8
+### Himalaya và Nam Á | Himalaya and South Asia |  | P8
+- Everest | Mount Everest |  | P8
+- Gangkhar Puensum |  | Bhutan | P8
+- Kanchenjunga |  | Hindu, Phật giáo | P8
+- Nanda Devi |  |  | P8
+- Adi Kailash |  | Hindu | P8
+- Kinnaur Kailash |  | Hindu, Phật giáo | P8
+- Harmukh |  | Hindu | P8
+- Núi Mahadev | Mount Mahadev |  | P8
+- Shrikhand Mahadev |  | Hindu | P8
+- Bandarpunch |  | Hindu | P8
+- Gangotri |  | Hindu | P8
+- Yamunotri |  | Hindu | P8
+- Arunachala |  |  | P8
+- Đồi Govardhan | Govardhan Hill | Hindu | P8
+- Đồi Seshachalam | Seshachalam Hills | Hindu | P8
+- Đồi Tirumala | Tirumala Hills | Hindu | P8
+- Palani |  | Hindu | P8
+- Swamimalai |  | Hindu | P8
+- Tiruttani |  | Hindu | P8
+- Velliangiri |  |  | P8
+- Srisailam |  |  | P8
+- Đồi Chamundi | Chamundi Hills | Hindu | P8
+- Đồi Trikut | Trikut Hill | Hindu | P8
+- Đồi Mansa Devi | Mansa Devi Hill | Hindu | P8
+- Đồi Gabbar | Gabbar Hill | Hindu | P8
+- Đồi Dhosi | Dhosi Hill | Hindu | P8
+- Garbhagiri |  | Hindu | P8
+- Adi Badri |  | Hindu | P8
+- Girnar | Girnar Parvat | Hindu, Kỳ Na giáo | P8
+- Núi Abu | Mount Abu | Hindu, Kỳ Na giáo | P8
+- Đồi Pavagadh | Pavagadh Hill | Hindu, Kỳ Na giáo | P8
+- Shatrunjaya |  | Kỳ Na giáo | P8
+- Shikharji | Parasnath Shikharji | Kỳ Na giáo | P8
+- Đồi Taranga | Taranga Hills | Kỳ Na giáo | P8
+- Đồi Chandranath | Chandranath Hill | Bangladesh | P8
+- Núi Bàn Chân | Adam's Peak | Sri Lanka, nhiều tôn giáo | P8
+- Nanga Parbat |  | Pakistan | P8
+- Tirich Mir | Mount Terich Mir | Pakistan | P8
+- Takht-e-Sulaiman |  | người Pashtun | P8
+### Đông Nam Á | Southeast Asia |  | P8
+- Núi Agung | Mount Agung | Indonesia | P8
+- Núi Bromo | Mount Bromo | Indonesia | P8
+- Núi Merapi | Mount Merapi | Indonesia | P8
+- Núi Rinjani | Mount Rinjani | Indonesia | P8
+- Semeru |  | Indonesia | P8
+- Núi Mutis | Mount Mutis | Indonesia | P8
+- Dãy Cyclops | Cyclops Mountains | Indonesia | P8
+- Núi Kinabalu | Mount Kinabalu | người Kadazan-Dusun, Malaysia | P8
+- Núi Murud | Mount Murud | người Lun Bawang, Malaysia | P8
+- Phnom Kulen |  | Campuchia | P8
+- Núi Banahaw | Mount Banahaw | Philippines | P8
+- Núi Makiling | Mount Makiling | Philippines | P8
+- Núi Arayat | Mount Arayat | Philippines | P8
+- Núi Diwata | Mount Diwata | Philippines | P8
+- Núi Lantoy | Mount Lantoy | Philippines | P8
+- Núi San Cristobal | Mount San Cristobal | Philippines | P8
+### Trung Đông | Middle East |  | P8
+- Núi Sinai | Mount Sinai | Do Thái, Kitô, Hồi giáo | P8
+- Núi Zion | Mount Zion |  | P8
+- Núi Ôliu | Mount of Olives |  | P8
+- Núi Carmel | Mount Carmel |  | P8
+- Núi Tabor | Mount Tabor |  | P8
+- Núi Ararat | Mount Ararat | người Armenia | P8
+- Núi Zaphon | Mount Aqraa |  | P8
+- Núi Ánh sáng | Jabal al-Nour | Hồi giáo | P8
+- Núi Thawr | Jabal Thawr | Hồi giáo | P8
+- Núi Sinjar | Mount Sinjar | người Yazidi | P8
+- Damavand | Mount Damavand | Iran | P8
+- Núi Sahand | Mount Sahand | Iran | P8
+### Châu Âu | Europe |  | P8
+- Olympus | Mount Olympus | thần thoại Hy Lạp | P8
+- Núi Athos | Mount Athos | Kitô giáo | P8
+- Núi Ida ở Crete | Mount Ida, Crete |  | P8
+- Núi Ida ở Tiểu Á | Mount Ida, Anatolia | nữ thần Cybele | P8
+- Othrys | Mount Othrys | thần thoại Hy Lạp | P8
+- Etna | Mount Etna | La Mã | P8
+- Vesuvius | Mount Vesuvius |  | P8
+- Monte Cavo |  | La Mã cổ | P8
+- Croagh Patrick |  | Ireland | P8
+- Montserrat |  | Tây Ban Nha | P8
+- Teide |  | người Guanche | P8
+- Áhkká |  | người Sámi | P8
+- Núi Tomorr | Mount Tomorr | Albania | P8
+- Ceahlău | Ceahlău Massif | Romania | P8
+- Musala |  |  | P8
+- Núi Akhun | Mount Akhun | Nga | P8
+### Châu Phi | Africa |  | P8
+- Núi Kenya | Mount Kenya | người Kikuyu | P8
+- Kilimanjaro | Mount Kilimanjaro | người Chaga | P8
+### Châu Mỹ | Americas |  | P8
+- Black Hills |  | người bản địa Mỹ | P8
+- Bear Butte |  |  | P8
+- Devils Tower |  |  | P8
+- Medicine Mountain |  |  | P8
+- Núi Shasta | Mount Shasta | người Wintu | P8
+- Núi Rainier | Mount Rainier |  | P8
+- Đỉnh Pueblo | Pueblo Peak |  | P8
+- Núi Taylor | Mount Taylor | người Navajo | P8
+- San Francisco Peaks |  | người Navajo | P8
+- Đỉnh Blanca | Blanca Peak | người Navajo | P8
+- Đỉnh Hesperus | Hesperus Peak | người Navajo | P8
+- Machu Picchu và Huayna Picchu | Machu Picchu | người Inca | P8
+- Núi Roraima | Mount Roraima |  | P8
+- Aconcagua |  | Argentina | P8
+- Ojos del Salado | Nevado Ojos del Salado |  | P8
+- Villarrica |  | Chile | P8
+### Châu Đại Dương | Oceania |  | P8
+- Uluru |  | Úc | P8
+- Taranaki | Mount Taranaki | người Māori | P8
+- Mauna Kea và Mauna Loa | Mauna Kea, Mauna Loa | người Hawaii | P8
+## Sông, hồ, nước thiêng | Sacred waters | nơi có nước được coi là thiêng | P7,P10,P13
+### Sông, hồ, giếng có tên trong nguồn | Rivers and lakes |  | P7
+- Sông Hằng | Ganges |  | P7
+- Sông Yamuna | Yamuna |  | P7
+- Hồ Nam-tso | Nam-tso | Tây Tạng | P7
+- Thác, dòng nước dùng cho Misogi | Misogi waterfalls | Thần đạo | P10
+- Giếng thánh | Holy wells |  | P13
+## Chức sắc và người hành đạo | Religious titles | tên gọi người giữ việc đạo ở từng tôn giáo | P6
+### Phật giáo Tây Tạng và Himalaya | Tibetan Buddhist titles |  | P6
+- Đạt-lai Lạt-ma | Dalai Lama |  | P6
+- Ban-thiền Lạt-ma | Panchen Lama |  | P6
+- Gaden Tripa |  | đứng đầu phái Gelug | P6
+- Karmapa |  | đứng đầu dòng Karma Kagyu | P6
+- Shamarpa |  | dòng Karma Kagyu | P6
+- Tai Situpa |  | dòng Karma Kagyu | P6
+- Gyalwang Drukpa |  | đứng đầu dòng Drukpa | P6
+- Je Khenpo |  | đứng đầu tăng đoàn Bhutan | P6
+- Shabdrung |  | Bhutan | P6
+- Lạt-ma | Lama | thầy dạy đạo | P6
+- Rinpoche |  | nghĩa là quý báu | P6
+- Tulku |  | vị được coi là tái sinh | P6
+- Geshe |  | học vị tu sĩ | P6
+- Khenpo |  |  | P6
+- Dorje Lopön |  |  | P6
+- Ani |  | ni cô | P6
+- Gelongma |  | ni đã thọ đại giới | P6
+- Dob-dob |  |  | P6
+- Vajracharya |  | tư tế Phật giáo Newar | P6
+### Phật giáo Nam tông | Theravada titles |  | P6
+- Tỳ-kheo | Bhikkhu |  | P6
+- Tỳ-kheo-ni | Bhikkhuni |  | P6
+- Sa-di | Samanera |  | P6
+- Sa-di-ni | Samaneri |  | P6
+- Thức-xoa-ma-na | Sikkhamānā | ni tập sự | P6
+- Ưu-bà-tắc, Ưu-bà-di | Upāsaka, Upāsikā | cư sĩ nam, nữ | P6
+- Hoà thượng truyền giới | Upajjhaya |  | P6
+- Ajahn |  | thầy, Thái Lan | P6
+- Mae ji |  | nữ tu Thái | P6
+- Sayadaw |  | sư trụ trì, Myanmar | P6
+- Agga Maha Pandita |  | Myanmar | P6
+- Thilashin |  | nữ tu Myanmar | P6
+- Thero |  | trưởng lão | P6
+- Ayya |  | cách gọi ni sư | P6
+- Anagarika |  |  | P6
+### Phật giáo Đông Á | East Asian Buddhist titles |  | P6
+- Hoà thượng (Nhật) | Oshō |  | P6
+- Lão sư | Rōshi | thiền sư cao niên | P6
+- Khai sơn | Kaisan | người lập chùa | P6
+- Điển toạ | Tenzo | người lo bếp ở thiền viện | P6
+- Vân thuỷ | Unsui | tăng đang tu học | P6
+- Thị giả | Jisha |  | P6
+- A-xà-lê | Ajari |  | P6
+- Sunim |  | tăng ni Hàn Quốc | P6
+### Bậc tu chứng Phật giáo | Buddhist attainments |  | P6
+- Bồ-tát | Bodhisattva |  | P6
+- A-la-hán | Arhat |  | P6
+- Bất hoàn | Anāgāmi | quả thứ ba | P6
+- Nhất lai | Sakadagami | quả thứ hai | P6
+- Đại thành tựu giả | Mahasiddha |  | P6
+### Công giáo | Catholic titles |  | P6
+- Giáo hoàng | Pope |  | P6
+- Hồng y | Cardinal |  | P6
+- Thượng phụ | Patriarch |  | P6
+- Tổng giám mục trưởng | Major Archbishop |  | P6
+- Giáo trưởng | Primate |  | P6
+- Tổng giám mục đô thành | Metropolitan Archbishop |  | P6
+- Tổng giám mục | Archbishop |  | P6
+- Giám mục | Bishop |  | P6
+-- Giám mục phó | Coadjutor bishop |  | P6
+-- Giám mục phụ tá | Auxiliary bishop |  | P6
+-- Giám mục hiệu toà | Titular bishop |  | P6
+- Đức ông | Monsignor |  | P6
+- Tổng đại diện | Vicar General |  | P6
+- Đại diện tư pháp | Judicial Vicar |  | P6
+- Đại diện giám mục | Episcopal Vicar |  | P6
+- Quản hạt | Vicar Forane |  | P6
+- Kinh sĩ | Canon |  | P6
+- Linh mục | Priest |  | P6
+-- Linh mục giáo phận | Diocesan priest |  | P6
+-- Linh mục dòng | Religious priest |  | P6
+- Cha xứ | Pastor |  | P6
+- Cha phó | Parochial Vicar |  | P6
+- Tuyên uý | Chaplain |  | P6
+- Phó tế vĩnh viễn | Permanent Deacon |  | P6
+- Phó tế chuyển tiếp | Transitional Deacon |  | P6
+- Phụ phó tế | Subdeacon |  | P6
+- Người đọc sách | Reader |  | P6
+- Chủng sinh | Seminarian |  | P6
+- Viện phụ | Abbot |  | P6
+- Viện mẫu | Abbess |  | P6
+- Bề trên tu viện | Prior |  | P6
+- Nữ bề trên | Prioress |  | P6
+- Bề trên giám tỉnh | Provincial Superior |  | P6
+- Tu huynh | Brother |  | P6
+- Nữ tu | Sister |  | P6
+- Chorbishop |  | Công giáo Đông phương | P6
+### Chính thống giáo | Eastern Orthodox titles |  | P6
+- Thượng phụ Đại kết | Ecumenical Patriarch | Constantinople | P6
+- Giám mục đô thành | Metropolitan |  | P6
+- Tổng linh mục | Archpriest |  | P6
+- Protopriest |  |  | P6
+- Tổng tu viện trưởng | Archimandrite |  | P6
+- Tu sĩ linh mục | Hieromonk |  | P6
+- Trưởng phó tế | Protodeacon |  | P6
+- Tu sĩ phó tế | Hierodeacon |  | P6
+- Tu sĩ Rassophore | Rassophore Monk |  | P6
+- Tu sĩ Stavrophore | Stavrophore Monk |  | P6
+- Tu sĩ đại nguyện | Schemamonk |  | P6
+- Tập sinh | Novice |  | P6
+### Anh giáo, Tin Lành | Anglican and Protestant titles |  | P6
+- Tổng phó tế | Archdeacon |  | P6
+- Trưởng nhà thờ chính toà | Dean |  | P6
+- Mục sư | Pastor |  | P6
+-- Mục sư quản nhiệm | Senior pastor |  | P6
+-- Mục sư phụ tá | Associate pastor |  | P6
+-- Mục sư thanh niên | Youth pastor |  | P6
+- Người giảng đạo | Preacher |  | P6
+- Trưởng lão | Elder |  | P6
+-- Trưởng lão giảng dạy | Teaching Elder |  | P6
+-- Trưởng lão cai quản | Ruling Elder |  | P6
+- Chấp sự | Deacon |  | P6
+- Người lo nhạc nhà thờ | Kantor | Giáo hội Luther | P6
+- Giám mục chủ toạ | Presiding Bishop |  | P6
+### Mặc Môn | Latter-day Saint titles |  | P6
+- Chủ tịch Giáo hội | President of the Church |  | P6
+- Tông đồ | Apostle |  | P6
+- Thầy Bảy Mươi | Seventy |  | P6
+- Giám trợ | LDS Bishop | đứng đầu tiểu giáo khu | P6
+- Tộc trưởng | LDS Patriarch | ban phước lành | P6
+- Thầy tư tế thượng phẩm | LDS High priest |  | P6
+- Chủ tịch giáo khu | Stake President |  | P6
+- Chủ tịch chi nhánh | Branch president |  | P6
+- Chủ tịch phái bộ | Mission president |  | P6
+- Chủ tịch đền thờ | Temple president |  | P6
+- Người truyền giáo | Full-time missionaries |  | P6
+### Do Thái giáo | Jewish titles |  | P6
+- Giáo sĩ Do Thái | Rabbi |  | P6
+-- Đại giáo sĩ | Chief Rabbi |  | P6
+-- Rebbe |  | lãnh đạo Hasid | P6
+-- Posek |  | người phán luật đạo | P6
+-- Rosh yeshiva |  | đứng đầu trường đạo | P6
+-- Av Beit Din |  | đứng đầu toà đạo | P6
+-- Hakham |  |  | P6
+-- Hakham Bashi |  |  | P6
+-- Gaon |  |  | P6
+-- Maggid |  | người giảng | P6
+-- Mashpia |  | người dìu dắt tinh thần | P6
+-- Mashgiach ruchani |  |  | P6
+- Thượng tế | Kohen Gadol |  | P6
+- Tư tế | Kohen | dòng dõi Aaron | P6
+- Người lĩnh xướng | Cantor |  | P6
+- Gabbai |  | lo việc hội đường | P6
+- Người cắt bì | Mohel |  | P6
+- Người bế trẻ lúc cắt bì | Sandek |  | P6
+- Người chép kinh | Sofer |  | P6
+- Người giám sát kosher | Mashgiach |  | P6
+- Người công chính | Tzadik |  | P6
+- Những người công chính ẩn mình | Tzadikim Nistarim |  | P6
+- Talmid Chacham |  | học giả Torah | P6
+- Rebbetzin | Rebbitzen | vợ giáo sĩ | P6
+- Badchen |  | người mua vui đám cưới | P6
+### Hồi giáo | Islamic titles |  | P6
+- Imam |  | người dẫn cầu nguyện, hoặc vị kế thừa theo Shia | P6
+- Mufti |  | người ra phán quyết luật đạo | P6
+- Ayatollah |  | giáo sĩ cấp cao Shia | P6
+- Marja |  | bậc được tín đồ Shia noi theo | P6
+- Seghatoleslam |  |  | P6
+- Mullah |  |  | P6
+- Mawlana | Mawlānā |  | P6
+- Mawlawi |  |  | P6
+- Allamah |  |  | P6
+- Akhoond |  |  | P6
+- Ulama |  | giới học giả luật đạo | P6
+- Muhaddith |  | học giả hadith | P6
+- Sheikh |  |  | P6
+- Sheikh ul-Islam |  |  | P6
+- Mujaddid |  | người canh tân đạo | P6
+- Người canh giữ hai thánh đường | Custodian of the Two Holy Mosques |  | P6
+- Hajji |  | người đã đi Hajj | P6
+- Sayyid |  | dòng dõi Muhammad | P6
+- Sharif |  |  | P6
+- Habib |  |  | P6
+- Thangal |  | Nam Ấn | P6
+- Otin |  | nữ giáo viên đạo ở vùng Turk | P6
+### Sufi | Sufi titles |  | P6
+- Dervish |  |  | P6
+- Qalandar |  | Sufi lang thang | P6
+- Pir |  | người dìu dắt tinh thần | P6
+- Pirani |  | nữ | P6
+- Murshid |  | người dẫn đường | P6
+- Khwaja |  |  | P6
+- Makhdoom |  |  | P6
+- Marabout |  | Tây Phi | P6
+### Ấn Độ giáo | Hindu titles |  | P6
+- Guru |  | thầy dạy đạo | P6
+-- Satguru |  | thầy chân chính | P6
+-- Paramguru |  |  | P6
+-- Jagadguru | Jagad guru | thầy của thế gian | P6
+- Shankaracharya |  | đứng đầu toà phái Advaita | P6
+- Acharya |  |  | P6
+- Mahant |  | đứng đầu tu viện, đền | P6
+- Mahamandaleshwar |  |  | P6
+- Goswami |  |  | P6
+- Swami |  |  | P6
+- Pujari |  | người cúng ở đền | P6
+- Melshanthi |  |  | P6
+- Pandit |  | học giả | P6
+- Mantrik |  | người làm phép bằng thần chú | P6
+- Đạo sư khổ hạnh Sadhu | Sadhu |  | P6
+- Người xuất gia Sannyasa | Sannyasa |  | P6
+- Yogi |  |  | P6
+- Đệ tử | Shishya |  | P6
+- Hiền triết Rishi | Rishi |  | P6
+-- Maharshi |  | đại hiền triết | P6
+-- Rajarshi |  | vua hiền triết | P6
+- Paramahamsa |  |  | P6
+- Sant |  |  | P6
+- Bhagat |  | người sùng kính | P6
+- Devadasi |  | phụ nữ hiến mình cho thần | P6
+- Người giữ lửa | Firekeeper |  | P6
+- Godman |  |  | P6
+- Gymnosophist | Gymnosophists |  | P6
+### Hoả giáo và Serer | Zoroastrian and Serer titles |  | P6
+- Mobad |  | tư tế Hoả giáo | P6
+- Mobedyar |  | phụ tư tế | P6
+- Herbad |  |  | P6
+- Dastur |  | thượng tế Hoả giáo | P6
+- Lamane |  | người Serer | P6
+- Saltigue |  | lớp tư tế Serer | P6
+### Ngoại giáo cổ và mới | Pagan titles |  | P6
+- Druid |  | cấp ba trong hội druid | P6
+-- Ovate |  | cấp hai | P6
+-- Bard |  | cấp một | P6
+-- Đại druid | Archdruid |  | P6
+- Volkhvy |  | tư tế nước Rus thời trước Kitô | P6
+- Zhrets |  | tư tế hiến tế Slav | P6
+- Gothi, Gythia |  | nam, nữ tư tế Heathen | P6
+- Phù thủy | Witch |  | P6
+- Thượng tế nam, nữ Wicca | High Priest, High Priestess |  | P6
+- Người tu một mình | Solitary practitioner |  | P6
+- Hiereus, Hiereia | Hiereus, Hieria | nam, nữ tư tế Hy Lạp | P6
+### Tôn giáo gốc Phi | African diaspora titles |  | P6
+- Santero, Santera |  | tư tế Santería | P6
+- Houngan |  | nam tư tế Vodou Haiti | P6
+- Mambo |  | nữ tư tế Vodou Haiti | P6
+### Raël | Raëlian titles |  | P6
+- Người dẫn đường của những người dẫn đường | Guide of Guides |  | P6
+- Giám mục Raël | Raëlian Bishop |  | P6
+- Tư tế Raël | Raëlian Priest |  | P6

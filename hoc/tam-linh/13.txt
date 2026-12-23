@@ -33,6 +33,37 @@
 @ C49 | Báo Đầu tư: Tổ chức Lễ hội Nghinh Ông - Cần Giờ (tên bài) | https://baodautu.vn/to-chuc-le-hoi-nghinh-ong---can-gio-d87940.html | nhà nước
 @ C2 | Cộng đồng các dân tộc Việt Nam (tài liệu trên SlideShare, vần B đến Cơ) | https://www.slideshare.net/slideshow/cong-dong-cac-dan-toc-viet-nam/61129011 | tổ chức
 @ C30 | Thư viện Phạm Ngọc Thạch: Dân tộc Kháng, La Ha, Lào, Khơ Mú, Xinh Mun | https://thuvienphamngocthach.wordpress.com/2013/01/26/dan-toc-khang/ | tổ chức
+@ J1 | Báo Tin tức (TTXVN): 18 di sản văn hoá phi vật thể của Việt Nam được UNESCO ghi danh | https://baotintuc.vn/18-di-san-van-hoa-phi-vat-the-cua-viet-nam-duoc-unesco-ghi-danh-post1407511.html | nhà nước
+@ J5 | Thương hiệu và Công luận: Thêm 26 di sản văn hoá phi vật thể quốc gia | https://thuonghieucongluan.com.vn/them-26-di-san-van-hoa-phi-vat-the-quoc-gia-a213226.html | tổ chức
+@ J6 | LuatVietnam: Quyết định 1278/QĐ-BVHTTDL năm 2023 | https://luatvietnam.vn/van-hoa/quyet-dinh-1278-q-bvhttdl-2023-danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-253364-d1.html | tổ chức
+@ J16 | VietnamPlus: Di sản quốc gia Lễ Xên đông của người Thái Nghĩa Lộ (tên bài) | https://www.vietnamplus.vn/kham-pha-di-san-phi-vat-the-quoc-gia-le-xen-dong-cua-nguoi-thai-nghia-lo-post971399.vnp | nhà nước
+@ J2 | Decathlon Việt Nam: Các lễ hội ở Việt Nam, tổng hợp 50 sự kiện đặc sắc | https://www.decathlon.vn/blog/cac-le-hoi-o-viet-nam-tong-hop-50-su-kien-dac-sa | tổ chức
+@ J9 | Tạp chí Nghiên cứu Tôn giáo: bài về thờ tổ nghề giấy dó | https://vjol.info.vn/rsr/article/download/126150/103505 | học thuật
+@ J10 | Sapo: Cúng tổ nghề, ngày giỗ tổ các ngành | https://www.sapo.vn/blog/cung-to-nghe | tổ chức
+@ J13 | VietnamPlus (TTXVN): Những nhà nho truyền bá kỹ nghệ dân gian | https://www.vietnamplus.vn/nhung-nha-nho-truyen-ba-ky-nghe-dan-gian-tao-sinh-ke-cho-nhan-dan-post1147865.vnp | nhà nước
+@ J4 | The Smart Local: Ghosts and demons in Vietnamese folklore | https://thesmartlocal.com/vietnam/vietnamese-ghosts-demons/ | tổ chức
+@ J7 | Wikipedia: Ghosts in Vietnamese culture | https://en.wikipedia.org/wiki/Ghost_in_Vietnam | Wikipedia
+@ J11 | The Smart Local: Vietnamese supernatural beliefs | https://thesmartlocal.com/vietnam/vietnamese-supernatural-beliefs/ | tổ chức
+@ J3 | VietnamPlus (TTXVN): 10 điều kiêng kỵ ngày Tết | https://www.vietnamplus.vn/10-dieu-kieng-ky-ngay-tet-de-tranh-tai-hoa-xui-xeo-trong-ca-nam-post1007206.vnp | nhà nước
+@ J12 | FPT Shop: Tháng cô hồn kiêng gì, 30 điều dân gian thường tránh | https://fptshop.com.vn/tin-tuc/for-gamers/thang-co-hon-kieng-gi-213462 | tổ chức
+@ J14 | VnExpress: Kiêng đẻ tháng cô hồn (tên bài) | https://vnexpress.net/kieng-de-thang-co-hon-4644180.html | tổ chức
+@ J15 | VOV: Có nên kiêng mua nhà, mua xe, cưới hỏi vào tháng 7 âm (tên bài) | https://vov.vn/doi-song/co-nen-kieng-mua-nha-mua-xe-cuoi-hoi-vao-thang-7-am-post1323770.vov | nhà nước
+@ J8 | Vietnam Tourism: Đám tang Việt Nam, truyền thống và tục lệ để tang | https://www.vietnamtourism.com/vi/dam-tang-viet-nam-truyen-thong-tuc-le-de-tang-va-nhung-dieu | tổ chức
+@ L1 | Ban Tôn giáo Chính phủ: Tôn giáo và chính sách tôn giáo ở Việt Nam (12/2022) | https://cms.btgcp.gov.vn/upload/documents/25_08_2023/-2023-08-25-18-52-04.pdf | nhà nước
+@ L2 | VietnamPlus (TTXVN): Tự do tôn giáo ở Việt Nam, những con số (18/3/2026) | https://www.vietnamplus.vn/tu-do-ton-giao-o-vietnam-nhung-con-so-khong-biet-doi-lua-post1099635.vnp | nhà nước
+@ L3 | Đạo Cao Đài Tam Kỳ Phổ Độ (PDF trên Thư viện Hoa Sen) | https://thuvienhoasen.org/images/file/mzIomCxq3AgQALhg/dao-cao-dai-tam-ky-pho-do.pdf | tổ chức
+@ L4 | Kim Thanh Sản và cộng sự: Nền tảng vô vi của Pháp môn Cao Đài Chiếu Minh Tam Thanh Vô Vi | https://vjol.info.vn/rsr/article/download/126421/103760 | học thuật
+@ L5 | Wikipedia: Caodaism | https://en.wikipedia.org/wiki/Caodai | Wikipedia
+@ L6 | RFA: Hành trình Đạo Cao Đài từ 1975 (phần 3) | https://www.rfa.org/vietnamese/in_depth/Caodaism_part3_RFA-06202008152600.html | tổ chức
+@ L7 | GCatholic: Catholic Dioceses in Vietnam | https://gcatholic.org/dioceses/country/VN-province.htm | bách khoa
+@ L8 | Wikipedia: Catholicism in Vietnam | https://en.wikipedia.org/wiki/Catholicism_in_Vietnam | Wikipedia
+@ L9 | Wikipedia: Protestantism in Vietnam | https://en.wikipedia.org/wiki/Protestantism_in_Vietnam | Wikipedia
+@ L10 | Nguyễn Xuân Hùng: Mối quan hệ giữa các tổ chức, hệ phái Tin Lành phía Bắc | https://vjol.info.vn/rsr/article/download/85507/72686 | học thuật
+@ L15 | Ngô Quốc Đông (Báo Thanh tra, 9/6/2022): Đặc điểm hiện tượng tôn giáo mới ở Việt Nam | https://thanhtra.com.vn/theo-dong-thoi-cuoc/may-dac-diem-chu-y-trong-cong-tac-quan-ly-ve-hien-tuong-ton-giao-moi-o-viet-nam-198171.html | nhà nước
+@ L11 | Liên Tịnh: Khái quát lịch sử Thiền tông tại Việt Nam | https://tapchinghiencuuphathoc.vn/2pdf/khai-quat-lich-su-hinh-thanh-va-phat-trien-thien-tong-tai-viet-nam | tổ chức
+@ L12 | Thích Giác Nguyên: Cội nguồn truyền thừa tông Lâm Tế và bài kệ Trí Bản - Đột Không | https://thuvienhoasen.org/images/file/zsImYf3-0QgQAJB7/thu-tim-hieu-coi-nguon-truyen-thua-tong-lam-te.pdf | tổ chức
+@ L13 | Chu Văn Tuấn: Một số vấn đề về hiện tượng tôn giáo mới ở Việt Nam hiện nay | https://vjol.info.vn/rsr/article/download/126443/103781 | học thuật
+@ L14 | Lê Tâm Đắc: Hiện tượng tôn giáo mới trong vùng dân tộc thiểu số | https://vjol.info.vn/rsr/article/download/85475/72655 | học thuật
 ## Các tổ chức tôn giáo được công nhận hoặc cấp đăng ký |  | Danh sách theo tài liệu của Ban Tôn giáo Chính phủ, tháng 12/2022 | C1
 ### Phật giáo |  |  | C1
 - Giáo hội Phật giáo Việt Nam |  |  | C1
@@ -194,7 +225,7 @@
 - Đạo Ông Trần |  |  | C5
 - Thiên Tiên Thánh Giáo |  | thờ Mẫu có tổ chức ở Huế | C5
 - Đạo Trần Long Hải |  |  | C25
-## Hiện tượng tôn giáo mới |  | Tên các nhóm được hai bài nghiên cứu khảo sát; ghi lại trung lập, không đánh giá | C3,C4
+## Hiện tượng tôn giáo mới |  | Tên các nhóm được hai bài nghiên cứu khảo sát; ghi lại trung lập, không đánh giá | C3,C4,L13,L14,L15
 ### Nhóm gắn với thờ Chủ tịch Hồ Chí Minh |  | theo C3, C4 | C3,C4
 - Ngọc Phật Hồ Chí Minh |  |  | C3,C4
 - Đạo Luật Ơn Nghĩa và Nhân Nghĩa |  |  | C3,C4
@@ -279,7 +310,7 @@
 - Vô Vi Khoa Học Huyền Bí Phật Pháp |  |  | C3,C4
 - Vô Vi pháp |  | còn gọi Thiền Vô Vi, Pháp lý Vô Vi | C3
 - Pháp Lý Vô Vi Khoa Học Huyền Bí |  | Đỗ Thuần Hậu | C4
-### Nhóm từ nước ngoài vào |  |  | C3,C4
+### Nhóm từ nước ngoài vào |  |  | C3,C4,L13,L15
 - Thanh Hải Vô Thượng Sư |  | Đài Loan | C3,C4
 - Pháp Luân Công |  | Trung Quốc | C3,C4
 - Nhất Quán Đạo |  |  | C3,C4
@@ -287,6 +318,8 @@
 - Giáo phái Moon |  | Hàn Quốc | C3
 - Soka Gakkai |  | Nhật Bản | C3
 - Ngôi đền của nhân dân |  | Mỹ | C3
+- Ômôtô giáo ở Việt Nam | Ōmoto | từ Nhật Bản | L13,L15
+- Tam tổ Thánh hiền |  | từ Đài Loan | L15
 ### Nhóm gốc Tin Lành, Công giáo |  | trong danh sách khảo sát C3, C4 | C3,C4
 - Canh Tân Đặc Sủng |  |  | C4,C19
 - Hội thân hữu Brunô |  | Vĩnh Phúc | C3
@@ -294,6 +327,30 @@
 - Tin Lành Đấng Christ |  |  | C3
 - Tin Lành Lutheran Việt Nam - Hoa Kỳ |  |  | C3
 - Tin Lành ân điển cứu rỗi |  |  | C3
+### Nhóm trong nước |  | theo Chu Văn Tuấn, Lê Tâm Đắc, Ngô Quốc Đông | L13,L14,L15
+- Cửa Thiên Đình |  | Thái Nguyên, 1994 | L13,L15
+- Thiên Triều Nam Quốc |  |  | L13
+- Chân tu Tâm kính |  |  | L14,L15
+- Tiên Phật nhất giáo |  |  | L14,L15
+- Phật nhất giáo |  |  | L15
+- Phật thiện |  |  | L15
+- Phật mẫu địa cầu |  |  | L15
+- Phật trời vua cha hoàng |  |  | L15
+- Vô đạo Phật tổ Như Lai |  |  | L15
+- Nghiệp chướng |  |  | L15
+- Trung thiên vận hội |  |  | L15
+- Khổng Minh thánh hội |  |  | L15
+- Cội nguồn |  |  | L15
+- Quốc tổ Lạc Hồng |  |  | L15
+- Lạc Hồng Âu Cơ |  |  | L14,L15
+- Cô Non |  |  | L15
+- Bà Điền |  |  | L15
+### Nhóm vùng dân tộc thiểu số |  | theo Lê Tâm Đắc | L14
+- Thìn Hùng |  |  | L14
+- Pơ khắp Brâu |  | Gia Lai | L14
+- Cây Thập giá Chúa Giêsu Krits |  | Gia Lai | L14
+- Tin lành Đề ga |  |  | L14
+- Công giáo Đề ga |  |  | L14
 ## Đạo Mẫu, thờ Mẫu Tam phủ, Tứ phủ |  | Thờ các nữ thần cai quản trời, rừng, nước, đất, có hầu đồng | C6,C8,C20
 ### Vua cha và Thánh Mẫu |  |  | C6,C8,C20
 - Vua Cha Thiên Phủ | Ngọc Hoàng Thượng Đế |  | C20
@@ -729,3 +786,447 @@
 - Kiêng giẫm củi đang cháy, thành bếp |  | Tày | C30
 - Sản phụ không đến chỗ thờ tổ tiên |  | Tày | C30
 - Khách không ngồi giường trước bàn thờ |  | Tày | C30
+## Di sản văn hoá phi vật thể được UNESCO ghi danh |  | 18 di sản của Việt Nam theo TTXVN, tính đến 2026 | J1
+### Di sản gắn với thờ cúng, nghi lễ |  |  | J1
+- Hội Gióng ở đền Phù Đổng và đền Sóc |  | tưởng nhớ Thánh Gióng, Hà Nội, ghi danh 2010 | J1
+- Tín ngưỡng thờ cúng Hùng Vương |  | thờ thuỷ tổ Hùng Vương, ghi danh 2012 | J1
+- Thực hành Tín ngưỡng thờ Mẫu Tam phủ |  | thờ Mẫu, có hầu đồng, ghi danh 2016 | J1
+- Nghi lễ và trò chơi kéo co |  | cầu mưa thuận gió hoà, ghi danh 2015 | J1
+- Thực hành Then của người Tày, Nùng, Thái |  | nghi lễ hát Then, ghi danh 2019 | J1
+- Lễ hội Vía Bà Chúa Xứ núi Sam |  | thờ Mẹ Xứ ở An Giang, ghi danh 2024 | J1
+- Mo Mường |  | nghi lễ của thầy Mo Mường, ghi danh 2026 | J1
+- Hát Xoan |  | hát thờ Vua Hùng, Phú Thọ, ghi danh 2011 | J1
+- Nhã nhạc cung đình Huế |  | nhạc phục vụ nghi lễ nhà Nguyễn, ghi danh 2003 | J1
+### Di sản còn lại trong 18 di sản |  | nguồn không nêu gắn với thờ cúng | J1
+- Không gian văn hoá cồng chiêng Tây Nguyên |  | ghi danh 2005 | J1
+- Dân ca quan họ Bắc Ninh |  | ghi danh 2009 | J1
+- Ca trù |  | ghi danh 2009 | J1
+- Đờn ca tài tử Nam Bộ |  | ghi danh 2013 | J1
+- Dân ca Ví, Giặm Nghệ Tĩnh |  | ghi danh 2014 | J1
+- Bài chòi Trung Bộ |  | ghi danh 2017 | J1
+- Xoè Thái |  | ghi danh 2021 | J1
+- Nghề làm gốm của người Chăm |  | ghi danh 2022 | J1
+- Nghề làm tranh dân gian Đông Hồ |  | ghi danh 2025 | J1
+## Di sản phi vật thể quốc gia về lễ hội, tín ngưỡng |  | Phần đọc được trong các quyết định công bố, chưa phải toàn bộ | J5,J6
+### Lễ hội và tín ngưỡng có trong quyết định |  |  | J5,J6
+- Lễ hội làng Keo |  | Gia Lâm, Hà Nội | J5
+- Lễ hội Đình Tường Phiêu |  | Phúc Thọ, Hà Nội | J5
+- Hội thề trung hiếu đền Đồng Cổ |  | phường Bưởi, Hà Nội | J6
+- Lễ hội Đom Lơng Néak Tà |  | của người Khmer, Trà Vinh | J5
+- Lễ hội đua thuyền xã Tịnh Long |  | Quảng Ngãi | J5
+- Lễ hội Văn Thánh Miếu |  | Vĩnh Long | J5
+- Lễ cầu mùa của người Pà Thẻn | Mí Nhung Hơi | Bắc Quang, Hà Giang | J5
+- Lễ hội Cầu ngư làng Cam Lâm |  | Nghi Xuân, Hà Tĩnh | J5
+- Lễ cúng thần rừng của người Mạ | Yang Brê | Đắk Nông | J5
+- Lễ hội cầu mưa của người Thái trắng |  | Mộc Châu, Sơn La | J5
+- Mo Mường ở Đắk Lắk |  |  | J5
+- Lễ Xên đông của người Thái Nghĩa Lộ |  |  | J16
+## Lễ hội tâm linh ba miền |  | Lễ hội có tên, nơi mở và vị được thờ | J2
+### Lễ hội miền Bắc |  |  | J2
+- Lễ hội Gò Đống Đa |  | tưởng niệm vua Quang Trung, Hà Nội | J2
+- Lễ hội Tịch điền Đọi Sơn |  | tưởng nhớ vua Lê Đại Hành | J2
+- Hội Gióng đền Sóc |  | thờ Thánh Gióng, Hà Nội | J2
+- Hội Gióng Phù Đổng |  | thờ Thánh Gióng, Hà Nội | J2
+- Lễ hội Lồng Tồng |  | cầu trời cho mùa màng, miền núi phía Bắc | J2
+- Hội xuân Yên Tử |  | gắn với Phật hoàng Trần Nhân Tông, Quảng Ninh | J2
+- Lễ Khai ấn đền Trần |  | tế trời đất, tổ tiên, các vua Trần | J2
+- Hội Lim |  | hội hát quan họ, Bắc Ninh | J2
+- Lễ hội Đền Bà Chúa Kho |  | Bắc Ninh | J2
+- Lễ tạ đền Bà Chúa Kho |  | Bắc Ninh | J2
+- Lễ hội Hoa Ban |  | gắn với thần rừng, Tây Bắc | J2
+- Giỗ Tổ Hùng Vương ở Đền Hùng |  | thờ 18 đời vua Hùng, Phú Thọ | J2
+- Lễ hội Cố đô Hoa Lư |  | thờ Đinh Tiên Hoàng, Lê Đại Hành, Ninh Bình | J2
+- Lễ hội Phủ Dầy |  | thờ Thánh Mẫu Liễu Hạnh | J2
+- Lễ hội chùa Thầy |  | thờ Từ Đạo Hạnh, Hà Nội | J2,J5
+- Lễ hội đình Trà Cổ |  | thờ thành hoàng, Quảng Ninh | J2
+- Lễ hội đền Lảnh Giang |  | thờ Quan Lớn Đệ Tam và Tiên Dung | J2
+- Lễ hội Xíp Xi |  | cúng tổ tiên, thần giữ trẻ, Tây Bắc | J2
+- Giỗ Đức Thánh Trần ở đền Trần |  | thờ 14 vua Trần và Trần Hưng Đạo | J2
+- Lễ hội đền Kiếp Bạc |  | thờ Trần Hưng Đạo | J2
+- Lễ hội chọi trâu Đồ Sơn |  | Hải Phòng | J2
+- Lễ hội chùa Keo |  | thờ thiền sư Không Lộ | J2
+- Lễ hội chùa Cổ Lễ |  | thờ thiền sư Nguyễn Minh Không | J2
+- Lễ hội đền Nguyễn Công Trứ |  | Ninh Bình, Hưng Yên | J2
+- Tết Nhảy của người Dao |  | cúng Bàn Vương và tổ tiên | J2
+### Lễ hội miền Trung, Tây Nguyên |  |  | J2
+- Lễ hội đền Bà Triệu |  | thờ Triệu Thị Trinh, Thanh Hoá | J2
+- Lễ hội Lam Kinh |  | tưởng nhớ Lê Lợi, Thanh Hoá | J2
+- Lễ hội đền Ông Hoàng Mười |  | Nghệ An | J2
+- Lễ hội Điện Hòn Chén |  | thờ Thiên Y A Na, Huế | J2
+- Lễ hội Ramưwan |  | người Chăm Bàni tưởng nhớ tổ tiên | J2
+- Lễ hội Nghinh Ông Quan Thánh |  | vùng biển Lâm Đồng | J2
+- Lễ hội Dinh Thầy - Thím |  | thờ vợ chồng đạo sĩ, Bình Thuận | J2
+- Lễ hội Đua voi Buôn Đôn |  | tục thuần voi, Đắk Lắk | J2
+### Lễ hội miền Nam |  |  | J2
+- Hội Xuân núi Bà Đen |  | Bà Linh Sơn Thánh Mẫu, Tây Ninh | J2
+- Lễ hội Dinh Cô |  | thờ cô gái mất ngoài biển, Long Hải | J2
+- Lễ hội Nghinh Ông Sông Đốc |  | thờ cá Ông, Cà Mau | J2
+- Lễ hội Nghinh Ông Trà Vinh |  | thờ Đức Ông Nam Hải | J2
+- Hội Yến Diêu Trì Cung |  | thờ Phật Mẫu đạo Cao Đài, Tây Ninh | J2
+- Lễ hội đình thần Nguyễn Trung Trực |  | An Giang | J2
+- Lễ hội Ok Om Bok |  | người Khmer cúng thần mặt trăng | J2
+- Lễ hội Gò Tháp |  | thờ Võ Duy Dương, Nguyễn Tấn Kiều, Đồng Tháp | J2
+### Lễ tiết chung cả nước |  |  | J2
+- Tết Nguyên Đán |  | thờ cúng tổ tiên đầu năm | J2
+- Tết Nguyên Tiêu |  | cầu an đầu năm | J2
+- Lễ Vu Lan |  | nhớ cha mẹ, tổ tiên, cúng cô hồn | J2
+## Tổ nghề Việt Nam |  | Người được dân làng nghề thờ làm tổ | J9,J10,J13
+### Tổ nghề có tên |  |  | J9,J13
+- Thái Luân |  | tổ nghề giấy dó, thờ ở đình An Cốc | J9
+- Cụ tổ nghề giấy người Việt |  | người làng An Cốc, chưa rõ danh tính | J9
+- Lương Như Hộc |  | tổ nghề khắc in mộc bản, làng Thanh Liễu | J13
+- Phạm Đôn Lễ |  | tổ nghề dệt chiếu | J13
+- Trần Lư |  | tổ nghề sơn, thờ ở đình Hà Vĩ | J13
+- Lê Công Hành |  | tổ nghề thêu | J13
+- Nguyễn Thời Trung |  | tổ nghề thuộc da, đóng giày | J13
+- Phùng Khắc Khoan |  | tổ nghề dệt lượt | J13
+- Nguyễn Quang Tán |  | tổ nghề ép dầu | J13
+- Nguyễn Chính |  | tổ nghề dát thiếc | J13
+### Tổ nghề thờ theo phường nghề ở phố cổ Hà Nội |  | nguồn không nêu tên riêng | J9
+- Tổ nghề nhuộm |  |  | J9
+- Tổ nghề kim hoàn |  |  | J9
+- Tổ nghề rèn |  |  | J9
+- Tổ nghề cổ yếm |  |  | J9
+### Lễ và nơi thờ tổ nghề giấy |  |  | J9
+- Lễ thỉnh đức ân sư |  | nhớ ngày tổ rời làng, đình An Cốc | J9
+- Lễ giỗ tổ An Cốc |  | mùng 9 đến 12 tháng 8 âm | J9
+- Lễ cúng vọng tổ nghề Hồ Khẩu |  | 19 tháng 8 âm | J9
+- Lễ giỗ tổ Đông Xã |  | 16 tháng 3 âm | J9
+- Lễ giỗ tổ ở miếu làng Đống Cao |  | 20 tháng 8 âm | J9
+- Lễ mở hàng đầu năm |  | cúng tổ khi bắt đầu làm nghề | J9
+- Lục cúng |  | hương, nến, nước, trà, quả, thực | J9
+### Ngày giỗ tổ theo ngành |  | ngày âm lịch, theo một trang bán hàng | J10
+- Giỗ tổ sân khấu |  | 12 tháng 8 | J10
+- Giỗ tổ nghề may |  | 12 tháng 12 | J10
+- Giỗ tổ nghề y |  | 15 tháng 1 | J10
+- Giỗ tổ nghề làm bánh |  | 18 tháng 5 | J10
+- Giỗ tổ nghề thêu |  | 12 tháng 6 | J10
+- Giỗ tổ nghề buôn bán |  | mùng 10 đến 15 tháng 3 | J10
+- Giỗ tổ nghề mộc |  | 13 tháng 6 và 20 tháng 12 | J10
+- Giỗ tổ nghề làm tóc |  | 16 tháng 3 | J10
+- Giỗ tổ nghề làm móng |  | mùng 3 tháng 10 hoặc 13 tháng 11 | J10
+- Giỗ tổ nghề phun xăm |  | 22 hoặc 16 tháng 3 | J10
+- Giỗ tổ nghề trang điểm |  | 12 tháng 8 | J10
+- Giỗ tổ nghề cơ khí |  | 20 tháng 12 | J10
+- Giỗ tổ cơ khí xây dựng |  | 20 tháng 1 | J10
+- Giỗ tổ nghề sửa xe |  | 12 tháng 12 | J10
+- Giỗ tổ nghề spa |  | 18 tháng 8 hoặc mùng 3 tháng 11 | J10
+## Ma quỷ dân gian Việt Nam |  | Các loại ma, quỷ, hồn có tên trong lời kể dân gian | J4,J7,J11
+### Ma, quỷ có tên |  |  | J4,J11
+- Ông Ba Bị |  | nhân vật doạ trẻ hư, mang bị bắt trẻ | J4
+- Ma da |  | hồn người chết đuối, kéo người xuống nước | J4,J11
+- Ma thần vòng |  | hồn người chết treo cổ | J4
+- Quỷ nhập tràng |  | quỷ nhập vào xác người chết | J4
+- Ma trành |  | người bị ma hổ sai khiến, dụ người khác | J4
+- Ma gà |  | ma giữ nhà, để trong chum, thích ăn gà | J4
+- Ma lai |  | đầu phụ nữ rời thân bay đi | J4
+- Thần trùng |  | bắt hồn người chết khai người thân | J4
+- Ma vú dài |  | ma nữ gặp người đi đêm | J4
+- Ma đói |  | hồn đói hay lấy trộm | J7
+- Ma lon |  | tục gọi ma nhập vào lon rỗng | J11
+- Yêu quái |  | quái vật siêu nhiên | J7
+### Các cách gọi hồn người chết |  |  | J7
+- Hồn |  | phần hồn của con người | J7
+- Vong, vong hồn |  | hồn người đã mất | J7
+- Oan hồn |  | hồn người chết oan | J7
+- Hồn ma, bóng ma |  | hồn hiện ra lờ mờ | J7
+- Linh hồn |  |  | J7
+### Chuyện ma đô thị |  |  | J11
+- Lời nguyền sông Tô Lịch |  | chuyện động vào trận yểm dưới sông | J11
+- Con ma nhà họ Hứa |  | chuyện hồn cô gái ở Sài Gòn | J11
+## Kiêng kỵ ngày Tết |  | Điều dân gian tránh đầu năm, theo TTXVN | J3
+### Mười điều kiêng ngày Tết |  |  | J3
+- Kiêng quét nhà, đổ rác mùng một |  | sợ quét tài lộc ra khỏi nhà | J3
+- Kiêng xông đất khi không hợp tuổi, có tang, có bầu |  | sợ mang vận xui sang nhà khác | J3
+- Kiêng cho lửa, cho nước đầu năm |  | lửa, nước tượng trưng may mắn, tài lộc | J3
+- Kiêng làm vỡ bát đĩa, gương |  | coi là điềm chia ly | J3
+- Kiêng vay mượn tiền đầu năm |  | sợ cả năm túng thiếu | J3
+- Kiêng cãi nhau mùng một |  | sợ bất hoà kéo dài | J3
+- Kiêng mặc toàn đen hoặc trắng |  | hai màu gắn với tang tóc | J3
+- Kiêng nói xui, nói tục |  | sợ mang đen đủi | J3
+- Kiêng cắt tóc, cắt móng |  | sợ cắt mất vận may, sức khoẻ | J3
+- Kiêng ngủ qua đêm nơi khác ba ngày Tết |  | sợ gia đạo xui cả năm | J3
+## Kiêng kỵ tháng cô hồn |  | Điều dân gian tránh trong tháng 7 âm lịch | J12,J14,J15
+### Kiêng trong nếp sống, việc lớn |  |  | J12,J14,J15
+- Kiêng đẻ tháng cô hồn |  |  | J14
+- Kiêng cưới hỏi, mua nhà tháng 7 âm |  |  | J15
+- Kiêng mua xe |  | cho là không thuận lợi | J12,J15
+- Kiêng cắt tóc |  | tóc gắn với sinh khí, vận may | J12
+- Kiêng nhổ lông chân |  | liên quan đến vía | J12
+- Kiêng may quần áo trắng |  | màu trắng gắn với tang lễ | J12
+- Kiêng vay, cho vay đầu tháng |  | lo hao tài | J12
+- Kiêng làm vỡ bát đĩa, ấm chén |  | coi là điềm xấu | J12
+- Kiêng chặt cây lâu năm |  | cây lớn mang ý nghĩa tín ngưỡng | J12
+- Kiêng bơi sông, hồ |  | gắn với chuyện tâm linh vùng nước | J12
+- Kiêng thề thốt, nói thiếu tôn trọng |  |  | J12
+- Kiêng hù doạ người khác |  |  | J12
+- Kiêng ở nhà một mình khi bất an |  | người yếu bóng vía nên tránh | J12
+- Kiêng ra đường giờ chính ngọ |  | khoảng giữa trưa | J12
+### Kiêng ban đêm |  |  | J12
+- Kiêng đi chơi đêm |  |  | J12
+- Kiêng phơi quần áo qua đêm |  | sợ vong linh mượn | J12
+- Kiêng gọi to tên người khác ban đêm |  |  | J12
+- Kiêng quay nhìn phía sau nơi vắng |  |  | J12
+- Kiêng chụp ảnh ban đêm |  |  | J12
+- Kiêng soi gương lâu ban đêm |  |  | J12
+- Kiêng thức quá khuya |  | cho là âm khí mạnh | J12
+- Kiêng mài dao kéo ban đêm |  | dao kéo bị coi có tính sát | J12
+- Kiêng đứng gần bụi tre, cây đa, cây đề ban đêm |  | cho là nơi hồn trú | J12
+### Kiêng về đồ cúng, đồ trong nhà |  |  | J12
+- Kiêng ăn vụng đồ cúng |  |  | J12
+- Kiêng nhặt tiền lẻ gần nơi cúng |  | tiền rải trong lễ cúng | J12
+- Kiêng đốt vàng mã tuỳ tiện |  |  | J12
+- Kiêng cúng đồ mặn |  | hạn chế sát sinh | J12
+- Kiêng cắm đũa đứng giữa bát cơm |  | giống hình thắp hương | J12
+- Kiêng treo chuông gió đầu giường |  | cho là gọi vong linh | J12
+- Kiêng để mũi dép hướng vào giường |  |  | J12
+- Kiêng chụp hình qua gương |  |  | J12
+- Kiêng đứng lâu góc tường tối |  | cho là nơi tụ âm khí | J12
+## Tang lễ người Việt: từng nghi, đồ tang và kiêng kỵ |  | Các bước và tục lệ khi có người mất | J8
+### Các bước tang lễ |  |  | J8
+- Khâm liệm |  | tắm rửa, thay đồ cho người mất | J8
+- Lễ viếng |  | khách thắp hương, chia buồn | J8
+- Chọn ngày giờ, đất chôn theo phong thuỷ |  |  | J8
+- Thầy cúng đọc lễ trước khi đưa tang |  |  | J8
+- Đưa tang |  | đưa linh cữu ra nghĩa trang, đài hoá thân | J8
+- An táng |  | chôn cất | J8
+- Rước vong |  | rước di ảnh, bát hương về nhà | J8
+- Cầu siêu bảy tuần đầu |  | lễ cầu nguyện mỗi tuần | J8
+- Chung thất |  | lễ 49 ngày | J8
+- Tốt khốc |  | lễ 100 ngày, thôi khóc | J8
+- Tang ba năm |  | thực tế để tang 27 tháng | J8
+- Đám giỗ |  | giỗ hằng năm theo ngày âm | J8
+- Tụng kinh, gõ mõ |  | trong tang lễ Phật giáo | J8
+- Thánh lễ cầu cho người mất |  | trong tang lễ Công giáo | J8
+### Đồ tang, vật lễ |  |  | J8
+- Khăn tang |  | cho biết quan hệ với người mất | J8
+- Áo tang trắng |  |  | J8
+- Gậy tre tang |  | gậy tròn cho cha, vuông cho mẹ | J8
+- Nón rơm, thắt lưng dây |  | đồ đưa tang cổ, nay hiếm | J8
+- Khăn vàng, khăn đỏ của đời chắt trở xuống |  | tuỳ vùng miền | J8
+- Băng tang đen |  | dấu hiệu đang để tang | J8
+- Vàng mã |  | đốt gửi cho người mất | J8
+- Bát âm, nhạc hiếu |  | dàn nhạc lễ trong đám tang | J8
+### Kiêng kỵ trong tang ma |  |  | J8
+- Về nhà bằng đường khác |  | sau khi đưa tang | J8
+- Ngừng khóc khi về nhà |  | để hồn không theo về | J8
+- Kiêng cắt ngang đoàn đưa tang |  |  | J8
+- Kiêng giẫm lên mộ |  |  | J8
+- Kiêng quay lưng về bàn thờ |  | coi là thiếu tôn kính | J8
+- Kiêng mời nhà có tang đến lễ hội |  |  | J8
+## Mốc năm các tổ chức tôn giáo được ghi nhận |  | Theo tài liệu nhà nước 12/2022; số liệu Sách trắng năm 2023 vẫn là 16 tôn giáo, 43 tổ chức | L1,L2
+### Mốc theo năm |  | năm tài liệu ghi cạnh tên tổ chức | L1
+- Năm 1992 |  | Ban Đại diện Cộng đồng Hồi giáo TP. Hồ Chí Minh | L1
+- Năm 1995 |  | Cao Đài Tiên Thiên | L1
+- Năm 1996 |  | Cao Đài Minh Chơn đạo, Chiếu Minh Long Châu, Truyền giáo Cao Đài | L1
+- Năm 1997 |  | Cao Đài Tây Ninh, Cao Đài Ban Chỉnh đạo | L1
+- Năm 1998 |  | Cao Đài Bạch Y Liên đoàn Chơn lý | L1
+- Năm 1999 |  | Giáo hội Phật giáo Hoà Hảo | L1
+- Năm 2000 |  | Cao Đài Chơn Lý, Cao Đài Cầu Kho - Tam Quan | L1
+- Năm 2001 |  | Tin Lành Việt Nam (miền Nam) | L1
+- Năm 2004 |  | Hồi giáo Islam An Giang | L1
+- Năm 2007 |  | Truyền giáo Cơ đốc, Tịnh độ Cư sĩ, Sư cả Bàni Ninh Thuận | L1
+- Năm 2008 |  | hai tổ chức Báp-tít, Trưởng lão, Phục lâm, Minh Sư, Minh Lý, Baha'i | L1
+- Năm 2009 |  | Men-nô-nai; Chiếu Minh Tam Thanh Vô Vi được cấp đăng ký | L1
+- Năm 2010 |  | Liên hữu Cơ đốc, Tứ Ân Hiếu Nghĩa, Hồi giáo Tây Ninh; Liên hiệp Bề trên đăng ký | L1
+- Năm 2011 |  | Giáo hội Cao Đài Việt Nam (Bình Đức) | L1
+- Năm 2012 |  | Hồi giáo Ninh Thuận, Bàni Bình Thuận, Bà-la-môn Ninh Thuận và Bình Thuận | L1
+- Năm 2016 |  | Phật giáo Hiếu nghĩa Tà Lơn được cấp đăng ký | L1
+- Năm 2018 |  | Phúc âm Toàn vẹn, Liên hiệp Truyền giáo được cấp đăng ký | L1
+- Năm 2019 |  | Phúc âm Ngũ tuần; Các Thánh hữu Ngày sau được cấp đăng ký | L1
+## Đạo Cao Đài: chi phái, cơ quan, phẩm bậc | Đại Đạo Tam Kỳ Phổ Độ | Chi tiết bên trong đạo Cao Đài, ngoài danh sách hội thánh được công nhận | L3,L4,L5
+### Các chi phái và nhóm |  |  | L3,L4,L5
+- Nhánh vô vi |  |  | L4
+- Nhánh phổ độ |  |  | L4
+- Nhóm phò loan |  |  | L4
+- Cơ Tuyển Độ |  | gắn với Ngô Văn Chiêu | L3
+- Cơ Phổ Độ | Ngoại giáo công truyền |  | L3
+- Nội Giáo Tâm Truyền |  | gắn với Ngô Văn Chiêu | L3
+- Nhóm Cao - Phạm |  | Phạm Công Tắc, Cao Quỳnh Cư, Cao Hoài Sang; Sài Gòn 1925 | L3
+- Minh Chơn Lý |  | Nguyễn Văn Ca và cộng sự | L3,L5
+- Chi Bến Tre |  | tên chi theo Wikipedia | L5
+- Hội Thánh Truyền Giáo Trung Việt |  |  | L5
+- Hội Thánh Ngoại Giáo |  | lập ở Nam Vang năm 1927 | L3
+- Cao Đài Hội Thánh Dương Đông |  | ở Phú Quốc | L3
+- Cao Đài nguyên thuỷ |  | nhóm giữ Tân Luật, Pháp Chánh Truyền, theo RFA | L6
+- Hội Đồng Chưởng Quản |  | lập năm 1979, theo RFA | L6
+- Cơ quan Phổ thông giáo lý Đại Đạo |  |  | L4
+### Đàn cơ và nơi khởi đầu |  |  | L3,L4
+- Đàn Minh Thiện |  | ở Thủ Dầu Một | L4
+- Đàn Hiệp Minh |  | ở Cần Thơ | L4
+- Chiếu Minh Đàn |  | ở Cần Thơ | L3
+- Ngọc Hoàng điện |  | Đa Kao, Sài Gòn | L3
+### Thánh thất, cung động có tên |  |  | L3,L4
+- Toà Thánh Tây Ninh |  | trụ sở chính ở Tây Ninh | L3,L6
+- Thánh thất Gò Kén |  | Tây Ninh, 1926 | L3
+- Thánh thất Cầu Kho |  | Sài Gòn | L3
+- Nam Thành Thánh thất |  | Quận 1, Sài Gòn | L3
+- Thánh thất Cao Đài Dương Đông |  | Phú Quốc | L3
+- Thánh thất Linh Tiêu Cực |  | Dương Tơ, Phú Quốc | L3
+- Thánh thất Kim Biên |  | Nam Vang | L3
+- Thánh thất Cao Đài Garden Grove |  | California, Hoa Kỳ | L3
+- Thánh Đức Tổ đình |  | tổ đình Chiếu Minh Tam Thanh Vô Vi, Cần Thơ | L4
+- Am Châu Thành |  | Cần Thơ, 1932 | L4
+- Trí Huệ Cung |  | thuộc Toà Thánh Tây Ninh | L3
+- Trí Giác Cung |  | thuộc Toà Thánh Tây Ninh | L3
+- Thiên Hỷ Động |  | nơi tu của nữ phái | L3
+- Vạn Pháp Cung |  | còn gọi Nhơn Hoà Động, núi Bà Đen, nam phái | L3
+- Báo Ân Từ |  | thuộc Toà Thánh Tây Ninh | L3
+- Điện thờ Phật Mẫu |  | thuộc Toà Thánh Tây Ninh | L3
+### Cơ cấu tổ chức |  |  | L4,L5
+- Bát Quái Đài |  |  | L5
+- Cửu Trùng Đài |  |  | L5,L6
+- Hiệp Thiên Đài |  |  | L5
+- Phước Thiện | Charitable Body | cơ quan từ thiện, 1938 | L3,L5
+- Phái Phật | Buddhist Branch |  | L5
+- Phái Đạo | Taoist Branch |  | L5
+- Phái Nho | Confucianist Branch |  | L5
+- Hội đồng Nhân sinh | Popular Council | tên dịch từ tiếng Anh | L5
+- Hội đồng Chức sắc | Sacerdotal Council | tên dịch từ tiếng Anh | L5
+- Hội đồng Tối cao | High Council | tên dịch từ tiếng Anh | L5
+- Trấn Đạo |  |  | L5
+- Châu Đạo |  |  | L5
+- Họ Đạo |  |  | L5
+- Hương Đạo |  |  | L5
+- Ấp Đạo |  |  | L5
+- Nhà đàn |  | nơi hành lễ của Chiếu Minh Tam Thanh Vô Vi | L4
+- Ban Hành lễ Trung ương |  | của Chiếu Minh Tam Thanh Vô Vi, 2010 | L4
+- Hội đồng Điều hành Pháp môn |  | của Chiếu Minh Tam Thanh Vô Vi, 2010 | L4
+### Phẩm bậc |  |  | L5
+- Giáo Tông | Pope |  | L5
+- Quyền Giáo Tông |  |  | L5
+- Hộ Pháp |  |  | L5
+- Thượng Phẩm |  |  | L5
+- Thượng Sanh |  |  | L5
+- Khâm Trấn Đạo |  |  | L5
+- Khâm Châu Đạo |  |  | L5
+- Đầu Tộc Đạo |  |  | L5
+- Đầu Họ Đạo |  |  | L5
+- Đầu Phận Đạo |  |  | L5
+- Đầu Hương Đạo |  |  | L5
+- Phó Trị Sự |  |  | L5
+- Thông Sự |  |  | L5
+### Các chức Bảo Quân |  |  | L5
+- Bảo Huyền Linh Quân |  |  | L5
+- Bảo Tinh Quân |  |  | L5
+- Bảo Cô Quân |  |  | L5
+- Bảo Văn Pháp Quân |  |  | L5
+- Bảo Học Quân |  |  | L5
+- Bảo Y Quân |  |  | L5
+- Bảo Vật Quân |  |  | L5
+- Bảo Sĩ Quân |  |  | L5
+- Bảo Sanh Quân |  |  | L5
+- Bảo Nông Quân |  |  | L5
+- Bảo Công Quân |  |  | L5
+- Bảo Thương Quân |  |  | L5
+### Đấng và bậc được tôn kính |  | theo Wikipedia | L5
+- Đức Cao Đài | Cao Đài Tiên Ông Đại Bồ Tát Ma Ha Tát |  | L5
+- Đức Phật Mẫu | Diêu Trì Kim Mẫu |  | L5
+- Lý Bạch |  |  | L5
+- Quan Âm |  |  | L5
+- Quan Vũ |  |  | L5
+- Khương Tử Nha | Jiang Ziya |  | L5
+- Thái Thượng Lão Quân |  |  | L5
+- Trạng Trình |  |  | L5
+- Victor Hugo |  |  | L5
+- Tôn Trung Sơn | Sun Yat-sen |  | L5
+### Kinh sách, luật đạo |  |  | L5
+- Tân Luật |  |  | L5,L6
+- Pháp Chánh Truyền |  |  | L5,L6
+- Kinh Thiên Đạo và Thế Đạo |  |  | L5
+- Con Đường Thiêng Liêng Hằng Sống | Divine Path to Eternal Life |  | L5
+## Công giáo ở Việt Nam: giáo phận và dòng tu |  | 27 giáo phận chia ba giáo tỉnh, cùng các dòng tu lớn | L2,L7,L8
+### Giáo tỉnh Hà Nội |  | 11 giáo phận | L7
+- Tổng giáo phận Hà Nội |  |  | L7
+- Giáo phận Bắc Ninh |  |  | L7
+- Giáo phận Bùi Chu |  |  | L7
+- Giáo phận Hà Tĩnh |  |  | L7
+- Giáo phận Hải Phòng |  |  | L7
+- Giáo phận Hưng Hoá |  |  | L7
+- Giáo phận Lạng Sơn - Cao Bằng |  |  | L7
+- Giáo phận Phát Diệm |  |  | L7
+- Giáo phận Thái Bình |  |  | L7
+- Giáo phận Thanh Hoá |  |  | L7
+- Giáo phận Vinh |  |  | L7
+### Giáo tỉnh Huế |  | 6 giáo phận | L7
+- Tổng giáo phận Huế |  |  | L7
+- Giáo phận Ban Mê Thuột |  |  | L7
+- Giáo phận Đà Nẵng |  |  | L7
+- Giáo phận Kon Tum |  |  | L7
+- Giáo phận Nha Trang |  |  | L7
+- Giáo phận Quy Nhơn |  |  | L7
+### Giáo tỉnh Thành phố Hồ Chí Minh |  | 10 giáo phận | L7
+- Tổng giáo phận Thành phố Hồ Chí Minh |  |  | L7
+- Giáo phận Bà Rịa |  |  | L7
+- Giáo phận Cần Thơ |  |  | L7
+- Giáo phận Đà Lạt |  |  | L7
+- Giáo phận Long Xuyên |  |  | L7
+- Giáo phận Mỹ Tho |  |  | L7
+- Giáo phận Phan Thiết |  |  | L7
+- Giáo phận Phú Cường |  |  | L7
+- Giáo phận Vĩnh Long |  |  | L7
+- Giáo phận Xuân Lộc |  |  | L7
+### Dòng tu, hội truyền giáo và đoàn thể |  | có mặt hoặc từng hoạt động ở Việt Nam | L8
+- Dòng Đa Minh | Dominican Order |  | L8
+- Dòng Phanxicô | Franciscans |  | L8
+- Dòng Chúa Cứu Thế | Redemptorists |  | L8
+- Dòng Âu Tinh chân đất | Discalced Augustinians |  | L8
+- Dòng Anh em Trường Kitô (La San) | Frères des Écoles Chrétiennes |  | L8
+- Hội Thừa sai Paris | Paris Foreign Missions Society |  | L8
+- Thanh Lao Công | Young Christian Workers |  | L8
+- Uỷ ban Đoàn kết Công giáo Việt Nam |  |  | L8
+- Đức Mẹ La Vang | Our Lady of La Vang |  | L8
+## Tin Lành ở Việt Nam: hội truyền giáo và nhóm khác |  | Các tổ chức, nhóm ngoài danh sách được công nhận hoặc đăng ký | L9,L10
+### Hội truyền giáo và giáo hội từ nước ngoài |  | nêu trong lịch sử Tin Lành ở Việt Nam | L9,L10
+- Hội Truyền giáo Phúc âm Liên hiệp | Christian and Missionary Alliance (C.M.A) |  | L9,L10
+- Giáo hội Cải cách Pháp | French Reformed Church |  | L9
+- Giáo hội Anh giáo | Anglican-Episcopalian Church |  | L9
+- Các Hội thánh của Đấng Christ | Churches of Christ |  | L9
+- Hội Truyền giáo WEC | Worldwide Evangelization Crusade |  | L9
+- Hội thánh Tin Lành Hàn Quốc |  | ở phía Bắc, theo Nguyễn Xuân Hùng | L10
+- Nhân chứng Giê-hô-va ở Việt Nam | Jehovah's Witnesses |  | L10,L15
+### Hệ phái, hội thánh trong nước |  |  | L9,L10
+- Hội thánh Truyền giảng Phúc Âm |  | có mặt ở phía Bắc | L10
+- Liên đoàn Truyền giáo Việt Nam |  | có mặt ở phía Bắc | L10
+- Hội thánh Liên hữu Báp-tít |  | có mặt ở phía Bắc | L10
+- Hội thánh Giao Ước Tin Lành Việt Nam | Vietnam Evangelical Covenant Church |  | L9
+- Hội thánh Tin Lành Lời Sự Sống Việt Nam | Word of Life Evangelical Church Vietnam |  | L9
+- Nhóm Đời sống mới | New Life Fellowship |  | L9
+- Phong trào hội thánh tư gia Trần Đình Ái | Tran Dinh Ai house church movement |  | L9
+- Hội Thánh kinh Việt Nam | Vietnamese Bible Society |  | L9
+### Hội thánh địa phương phía Bắc có tên |  |  | L10
+- Hội thánh Tin Lành Hà Nội |  |  | L10
+- Hội thánh Tin Lành Hải Phòng |  |  | L10
+- Hội thánh Hoành Nhị |  |  | L10
+- Hội thánh Thuỷ Nguyên |  |  | L10
+- Hội thánh Thọ An |  |  | L10
+- Hội thánh Thái Bình |  |  | L10
+## Thiền phái và dòng kệ ở Việt Nam |  | Các chi nhỏ của Lâm Tế, Tào Động và bài kệ đặt tên đời | L11,L12
+### Tào Động ở Việt Nam |  | vào Việt Nam thế kỷ 17 | L11,L12
+- Tào Động miền Bắc |  | Thuỷ Nguyệt đại diện; chùa Nhẫm Dương, Hoè Nhai | L11
+- Tào Động của Hưng Liên, Thạch Liêm |  |  | L12
+### Các chi phái Lâm Tế |  |  | L11,L12
+- Lâm Tế Nguyên Thiều |  | truyền ở miền Nam | L11
+- Lâm Tế Đàng Trong |  | Thuận Hoá, Quảng Nam, Bình Định, Bình Thuận | L12
+- Lâm Tế - Trí Bản |  |  | L12
+- Lâm Tế Chánh Tông |  |  | L12
+- Phái Chuyết Công |  | ở miền Bắc, có chi Minh Hành | L12
+- Pháp phái Vĩnh Phúc |  | gắn với chùa Vĩnh Phúc | L12
+- Pháp phái Phúc Long |  | ở Phù Lãng | L12
+- Pháp phái Vĩnh Nghiêm |  | ở Bắc Giang | L12
+- Pháp phái Bồ Đề |  | ở Hà Nội | L12
+- Sơn môn Bổ Đà |  | ở Bắc Giang | L12
+### Bài kệ truyền thừa |  |  | L12
+- Kệ Trí Bản - Đột Không |  | mở đầu "Trí huệ thanh tịnh" | L12
+- Kệ 48 chữ chùa Phổ Đà sau |  | mở đầu "Trạm nhiên pháp giới" | L12
+- Kệ Chuyết Công |  | mở đầu "Sấu trúc trường tùng trích thuỷ hương" | L12
+- Kệ Minh Hành - Tại Tại |  | mở đầu "Minh chân như bảo hải" | L12
+- Kệ Minh Lương - Nguyệt An |  | mở đầu "Mỹ ngọc tàng ngoan thạch" | L12
+- Kệ Chơn Nguyên - Tuệ Đăng |  | mở đầu "Hiển hách phân minh thập nhị thì" | L12
+### Chùa tổ các dòng |  | nêu trong hai bài về Thiền tông | L11,L12
+- Chùa Kiến Sơ |  | dòng Vô Ngôn Thông, Bắc Ninh | L11
+- Chùa Bút Tháp |  |  | L12
+- Chùa Phật Tích |  |  | L12
+- Chùa Long Động |  |  | L12
+- Chùa Quỳnh Lâm |  |  | L12
+- Chùa Linh Sơn Trường Thọ |  | núi Tà Cú | L12

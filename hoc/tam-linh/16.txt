@@ -8,6 +8,8 @@
 @ D17 | Greco-Roman mysteries | https://en.wikipedia.org/wiki/Greco-Roman_mysteries | Wikipedia
 @ D18 | Gnosticism | https://en.wikipedia.org/wiki/Gnosticism | Wikipedia
 @ D20 | Iranian religions | https://en.wikipedia.org/wiki/Iranian_religions | Wikipedia
+@ R2 | Universal Decimal Classification, class 2 Religion | https://vocabularyserver.com/udc/en/index.php?tema=850 | tổ chức
+@ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
 ## Tôn giáo bản địa châu Phi | African traditional religions | Tín ngưỡng tổ tiên và thần linh của từng dân tộc châu Phi | D1
 ### Tây, Đông, Bắc Phi và Sừng châu Phi | non-Bantu peoples |  | D1
 - Tín ngưỡng người Abwoi | Abwoi religion |  | D1
@@ -586,3 +588,13 @@
 - Mani giáo | Manichaeism | từng lan từ La Mã tới Trung Quốc | D18,D20
 ### Dòng gần gũi | Related currents |  | D18
 - Thuyết Hermes | Hermeticism | dựa văn bản gắn tên Hermes | D18
+## Tôn giáo cổ và tôn giáo tự nhiên | Ancient and nature religions | Mục riêng trong bảng Quốc hội Mỹ và UDC | R2,R5
+### Theo dân tộc | By people |  | R2,R5
+- Tôn giáo tiền sử | Prehistoric religions |  | R2
+- Tôn giáo Ấn-Âu | Indo-European, Aryan religion |  | R5
+- Tôn giáo Etrusca | Etruscan religion | xếp cùng Hy Lạp, La Mã | R5
+- Tôn giáo Aram | Aramean religion |  | R5
+- Tôn giáo Sumer | Sumerian religion |  | R5
+- Tôn giáo Moab và Philistine | Moabite, Philistine religion |  | R5
+### Theo đối tượng thờ | By object of worship |  | R5
+- Thờ người | Worship of human beings |  | R5

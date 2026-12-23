@@ -16,6 +16,9 @@
 @ B53 | Tantra | https://en.wikipedia.org/wiki/Tantra | Wikipedia
 @ B39 | Mediumship | https://en.wikipedia.org/wiki/Mediumship | Wikipedia
 @ B40 | New Age | https://en.wikipedia.org/wiki/New_Age | Wikipedia
+@ H15 | Tạp chí Dân tộc học: nghi lễ vòng đời, buộc vía của người Thái (bài 125975) | https://vjol.info.vn/tapchiviendantochoc/article/download/125975/103373/ | học thuật
+@ H16 | Tạp chí Dân tộc học: nghi lễ chăm sóc sức khoẻ của người Tày (bài 126940) | https://vjol.info.vn/tapchiviendantochoc/article/download/126940/104131/ | học thuật
+@ I5 | Then – cái nhìn từ hệ thống tín ngưỡng | https://vjol.info.vn/tapchiviendantochoc/article/download/128895/105736/ | học thuật
 ## Lên đồng và đạo Mẫu | Lên đồng, hầu bóng | Nghi lễ thần thánh nhập vào người hầu, gắn hát văn; Việt Nam | B33,B34,B36
 ### Nghi lễ |  |  | B34
 - Hầu đồng | hầu bóng | thánh nhập, ban lộc, phán | B34
@@ -346,3 +349,60 @@
 - Pishacha | Pisacha |  | B63
 - Div | Div | Ba Tư | B63
 - Arwah | Arwah | hồn người chết | B63
+## Bói bệnh và nghi lễ vía của người Tày, Thái |  | Xem nguyên nhân ốm đau theo tín ngưỡng rồi làm lễ | H15,H16
+### Cách xem của người Thái và người Tày |  |  | H15,H16
+- Xem quẻ qua áo người bệnh |  | thầy bói người Thái tìm nguyên nhân bệnh | H15
+- Bói bệnh của thầy then |  | xem ma nào hại, tổ tiên đòi lễ | H16
+### Lễ của người Thái |  |  | H15
+- Buộc vía cổ tay | ết văn, hằng văn | gọi hồn vía về | H15
+- Buộc vía cho vợ chồng trẻ | văn pó, púc bốông | làm trong đám cưới | H15
+- Làm vía lớn mừng thọ | hằng văn thầu, khoăn luông |  | H15
+- Cúng ông bà bên nội | pang cụm | mo môn chủ trì | H15
+- Cúng vía cho bên ngoại | ết văn, khoăn lùng ta |  | H15
+- Cúng dây hẹn | xên xai hẹn | mo Một chủ trì | H15
+- Cúng giải hạn | xên xai hạn | mo Một chủ trì | H15
+- Thả bè hình nhân thế mạng | lay pè | thả xuống suối | H15
+### Lễ của người Tày |  |  | H16
+- Lễ gọi khoăn về | khoăn | gọi hồn vía đã rời xác | H16
+- Lễ an bjoóc | an bjoóc | cầu an cho thai phụ | H16
+- Lễ báo mè bjoóc | mè bjoóc | tạ bà mụ sau sinh ba ngày | H16
+- Lễ oóc bươn | oóc bươn | trẻ đầy tháng | H16
+- Lễ pủ lường | pủ lường | thêm gạo vào hũ gạo mệnh | H16
+- Yểm chữ lên lưng áo |  | thầy viết chữ trong lễ cúng giải | H16
+## Then, Pụt, Tào, Mo của người Tày, Nùng | Then, Pựt, Tào, Mo | Bốn loại thầy cúng, được kể như anh em một nhà | I5
+### Các loại thầy |  | xếp theo truyện kể anh em | I5
+- Thầy Tào | Tào | người anh cả | I5
+- Thầy Mo | Mo | anh thứ hai | I5
+- Thầy Pụt | Pựt | anh thứ ba | I5
+- Thầy Then | Then | cô em út | I5
+- Hệ Tào - Mo |  | một nhánh thầy cúng | I5
+- Hệ Pụt - Then | Pựt–Then | nhánh thầy cúng còn lại | I5
+### Lễ do thầy làm |  |  | I5
+- Lẩu Then |  | đại lễ xin thăng cấp | I5
+- Cấp sắc Then |  | nâng bậc thầy cúng | I5
+- Then kỳ yên |  | cầu bình an cho gia đình | I5
+- Then giải hạn |  | cầu tránh rủi ro | I5
+- Cúng chuyển mồ mả |  |  | I5
+- Cúng đám tang |  |  | I5
+- Gọi hồn người ốm |  | tìm hồn bị lạc | I5
+- Phá ngục đưa vía |  | cứu vía người ốm | I5
+- Cúng trừ tà ma |  |  | I5
+### Nhạc cụ và đồ hành nghề |  |  | I5
+- Đàn tính |  | làm từ quả bầu | I5
+- Chùm xóc nhạc |  | tượng trưng ngựa cưỡi | I5
+- Quạt |  |  | I5
+- Xích lình |  | dụng cụ bằng gỗ | I5
+- Thanh la |  |  | I5
+- Não bạt |  |  | I5
+- Chũm choẹ |  |  | I5
+- Trống con |  |  | I5
+- Tù và |  |  | I5
+- Sách cúng |  |  | I5
+- Vải đỏ trùm đầu |  |  | I5
+- Mũ có dải vải |  | dải vải chỉ phẩm hàm | I5
+### Thần linh và lực lượng được mời |  |  | I5
+- Ngọc Hoàng Thượng đế |  | cai quản trời | I5
+- Long vương |  | cai quản nước | I5
+- Cuổn Dăm Bồ Tát |  | được cầu xin giúp | I5
+- Dà Cháo |  | trông việc gia đình | I5
+- Binh mã |  | quân lính giúp thầy | I5

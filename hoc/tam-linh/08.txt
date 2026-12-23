@@ -35,6 +35,11 @@
 @ B17 | Yantra tattooing | https://en.wikipedia.org/wiki/Yantra_tattooing | Wikipedia
 @ B18 | Philippine witches | https://en.wikipedia.org/wiki/Philippine_witches | Wikipedia
 @ B19 | Dukun | https://en.wikipedia.org/wiki/Dukun | Wikipedia
+@ I6 | Phương thuật dân gian các dân tộc thiểu số tỉnh Thái Nguyên (báo cáo đề tài, 2019) | https://tnu.edu.vn/upload/2006712/20240907/17174_Bao_cao_Tong_ket_2b70d.pdf | học thuật
+@ I2 | Thai Buddha amulet | https://en.wikipedia.org/wiki/Thai_Buddha_amulet | Wikipedia
+@ I13 | Kuman Thong | https://en.wikipedia.org/wiki/Kuman_Thong | Wikipedia
+@ I7 | Amulet | https://en.wikipedia.org/wiki/Amulet | Wikipedia
+@ O3 | List of demons in the Ars Goetia | https://en.wikipedia.org/wiki/List_of_demons_in_the_Ars_Goetia | Wikipedia
 ## Bùa ngải và pháp thuật Việt Nam | Vietnamese sorcery and charms | Niềm tin dân gian dùng bùa, chú, cây ngải để hộ thân, cầu tài, cầu duyên hoặc ếm; nguồn chủ yếu là báo và blog, chuyện kể chưa kiểm chứng | B20,B26,B27
 ### Hệ phái huyền môn Nam Tông | Nam Tông | nhóm phái miền Nam, truyền miệng | B20
 - Phái Trà Kha | Chà Kha | phái võ bùa thờ rắn thần Naga | B20
@@ -622,3 +627,233 @@
 - Phép Dobu | Dobu sorcery |  | B6
 - Valavala vakalou | Valavala vakalou |  | B6
 - Vật phép maban | Maban | thổ dân Úc | B36
+## Phương thuật dân gian các dân tộc thiểu số | folk magic | Phép và mẹo dân gian được ghi trong đề tài của Đại học Thái Nguyên | I6
+### Người làm phép |  |  | I6
+- Ông sắn sui |  | làm phép đám cưới, người Sán Chỉ | I6
+- Pả mằn da |  | thầy phù phép, người Kháng | I6
+### Tên phép làm hại theo lời kể dân gian |  | chỉ ghi tên | I6
+- Plebưng |  | người Xinh Mul | I6
+- Băng phôn |  | người Xinh Mul | I6
+- Hàn hẻo |  | người Xinh Mul | I6
+- Lắng lượt |  | người Xinh Mul | I6
+- Pót pải |  | người Xinh Mul | I6
+- Mít sẩy |  | người Xinh Mul | I6
+- Hù măn |  | người Kháng | I6
+- Trùng độc |  | người Hrê | I6
+- Bùa ngải Khmer |  | bùa phép được cho là huyền bí | I6
+- Ma lai Mtao | Mtao | người Ê-đê | I6
+### Bùa và vật làm phép |  |  | I6
+- Bùa hộ mệnh |  | mang theo tránh tai ương | I6
+- Ván in bùa trấn trạch |  | in bùa giữ nhà | I6
+- Hình nhân |  |  | I6
+- Kim gài áo |  | tin là chống tà khí | I6
+- Củ tỏi |  |  | I6
+- Con dao |  |  | I6
+- Gậy ông ăn xin |  |  | I6
+- Bát nước úp |  | nhốt ma, người Sán Chỉ | I6
+- Quần treo cột |  | chống bão, Nùng Phàn Slình | I6
+### Bói |  |  | I6
+- Bói gương |  | người Tày | I6
+- Bói trứng |  | người Tày | I6
+- Bói gạo |  | người Tày | I6
+- Bói mưa bằng nước |  | người Nùng | I6
+- Tính ngày con rồng |  | đoán thời tiết | I6
+### Phép cầu mưa, tránh bão, sấm |  |  | I6
+- Thuật tránh bão |  | Tày, Nùng, Mông, Sán Dìu | I6
+- Thuật cầu mưa |  | Tày, Nùng | I6
+- Kéo đuôi rồng |  | gọi mưa, người Mông | I6
+- Chọc giận rồng |  | dùng dê gọi mưa, người Mông | I6
+- Phòng tránh sấm sét |  | Dao, Mông | I6
+### Phép trong đời sống |  | mẹo dân gian; không thay điều trị y tế | I6
+- Đổi tay nuôi |  | đổi duyên chăn nuôi, người Mông | I6
+- Thuật trợ sinh |  | nhiều dân tộc | I6
+- Thuật chữa chàm |  |  | I6
+- Thuật chữa nấc |  |  | I6
+- Úp kiềng khi hóc |  |  | I6
+- Đánh cảm bằng tóc rối |  |  | I6
+- Khêu lẹo mắt |  |  | I6
+- Giã cối đón dâu |  | mô phỏng việc sinh nở | I6
+- Tung bánh bao |  | đánh lừa ma, người Sán Chay | I6
+- Chém bàn thờ |  |  | I6
+- Vía lúa |  | hồn lúa: Dao, Mông, Tày | I6
+- Lúa trai, lúa gái |  | người Dao | I6
+### Trò chơi mang phép thuật |  | người Việt | I6
+- Đồng ếch |  |  | I6
+- Đồng chổi |  |  | I6
+- Bói chén |  |  | I6
+- Thôi miên nâng người |  |  | I6
+## Bùa và vật thờ Thái Lan | Thai amulets | Tượng, bài vị và vật nhỏ mang theo cầu may, cầu che chở | I2,I13
+### Phra khruang | Phra khrueang | tên chung các bùa tượng Phật | I2
+- Bài vị đất nung khấn nguyện | Votive tablets | bắt nguồn từ Ấn Độ | I2
+- Phra Kring | Phra Kring | tượng Phật thiền bằng kim loại | I2
+-- Phra Kring Pawaret | Phra Kring Pawaret | tượng Phật Dược Sư | I2
+- Phra Khun Phaen | Phra Khun Phaen | Phật trong thế thiền định | I2
+- Phra Somdej | Phra Somdej | được gọi là vua các bùa | I2,I7
+-- Phra Somdej Wat Rakhang | Phra Somdej Wat Rakhang | do sư Somdej Toh làm | I2
+- Phra Somdet Jitlada | Phra Somdet Jitlada | vua Bhumibol làm, tặng dân | I2
+- Phra Rod | Phra Rod | vùng Lamphun, chùa Mahawan | I2
+- Phra Nang Phaya | Phra Nang Phaya | vùng Phitsanulok | I2
+- Phra Phong Suphan | Phra Phong Suphan | vùng Suphanburi | I2
+- Phra Sum Kor | Phra Sum Kor | vùng Kamphaeng Phet | I2
+- Jatukham Rammathep | Jatukham Rammathep | hai hoàng tử hộ thần | I2
+- Bộ năm Benja Phakhi | Benja Phakhi | năm bùa hiếm nhất | I2
+### Bùa không có hình Phật |  |  | I2
+- Takrut | Takrut | cuộn lá ghi chú | I2,I7
+- Phrajiat | Phrajiat |  | I2
+- Bùa thảo dược | Herbal charms |  | I2
+- Xu nhà sư | Guru monk coins | xu được sư ban phước | I7
+- Ban Neng | Ban Neng Chin Aathan | bùa liên quan xương người chết | I7
+### Kuman Thong và vật liên quan |  |  | I13
+- Kuman Thong | Kuman Thong | thần đồng thờ trong nhà | I13
+- Kuman Nee | Kuman Nee | linh đồng nữ | I13
+- Búp bê Luk Thep | Luk thep | búp bê tin là có hồn | I13
+- Hong Phrai | Hong Phrai |  | I13
+- Dầu Nam Man Prai | Nam Man Prai |  | I13
+- Sơn Ya Lak | Ya Lak | sơn để dát vàng | I13
+- Saiyasat | Saiyasat | tiếng Thái gọi tà thuật | I13
+### Chất liệu làm bùa |  |  | I2
+- Thạch cao | Plaster |  | I2
+- Kim loại | Metal |  | I2
+- Gỗ | Wood |  | I2
+- Xương | Bone |  | I2
+- Tro | Ash |  | I2
+- Tóc nhà sư | Monk hair |  | I2
+- Đất chùa | Temple dirt |  | I2
+- Phấn hoa | Pollen |  | I2
+- Vải áo cà sa | Holy robe cloth |  | I2
+- Hạt Chanuan | Chanuan bead | hạt kêu lách cách | I2
+- Bột Muan San | Muan Sarn powder |  | I2
+## Vật hộ mệnh các nước | Amulets and talismans | Vật mang theo hoặc treo để cầu che chở, cầu may | I7
+### Ai Cập cổ | Egyptian |  | I7
+- Meket | Meket | tên chung bùa hộ mệnh | I7
+- Ankh | Ankh | biểu tượng sự sống vĩnh cửu | I7
+- Mắt Horus | Eye of Horus |  | I7
+- Bọ hung | Scarab | gắn với thần Khepri | I7
+- Bùa Taweret | Taweret | che chở thai phụ | I7
+- Bùa Bes | Bes | che chở trẻ em | I7
+### La Mã cổ | Roman |  | I7
+- Bulla | Bulla | mặt dây trẻ em | I7
+- Lunula | Lunula | hình trăng lưỡi liềm | I7
+- Crepundia | Crepundia | chuỗi bùa trẻ nhỏ | I7
+- Fascinus | Fascinus | bùa hình dương vật | I7
+- Ô chữ Sator | Sator Square | đọc xuôi ngược như nhau | I7
+- Utere felix | Utere felix | dòng chữ chúc may | I7
+- Hộp Thetford | Thetford box | hộp vàng chứa lưu huỳnh | I7
+### Do Thái | Jewish |  | I7
+- Cuộn bạc | Silver Scroll | khắc lời chúc phúc | I7
+- Dây chuyền Chai | Chai | chữ Do Thái nghĩa sự sống | I7
+- Bàn tay Miriam (Hamsa) | Hamsa, Hand of Miriam | chống mắt xấu; cả Hồi giáo | I7
+- Mezuzah | Mezuzah | hộp kinh cửa; còn tranh luận | I7
+- Tefillin | Tefillin | hộp kinh; còn tranh luận | I7
+### Kitô giáo | Christian |  | I7
+- Áo Đức Bà nâu | Brown Scapular | Công giáo | I7
+- Áo Đức Bà xanh | Green Scapular | Công giáo | I7
+- Áo thánh Micae | Scapular of St. Michael | Công giáo | I7
+- Ảnh thánh Biển Đức | Saint Benedict medal |  | I7
+- Thánh giá | Crucifix |  | I7
+- Thánh giá hoàng đế Conrad II | Imperial cross |  | I7
+- Miếng vải Detente bala | Detente bala | hình Thánh Tâm, Tây Ban Nha | I7
+- Filakto | Filakto | ghim áo, Chính thống Hy Lạp | I7
+- Khăn cầu nguyện | Prayer cloth | phái Ngũ Tuần | I7
+### Hồi giáo và Thổ Nhĩ Kỳ | Islamic, Turkish |  | I7
+- Ta'wiz | Ta'wiz | bùa câu kinh Qur'an | I7
+- Hafiz | Hafiz | mặt dây che chở | I7
+- Himala | Himala | mặt dây bùa | I7
+- Tarsh | Tarsh | giấy in lời cầu | I7
+- Kiếm Zulfiqar | Zulfiqar | biểu tượng kiếm của Ali | I7
+- Áo bùa | Talismanic shirt | áo viết chữ che chở | I7
+- Bùa Bảy người ngủ | Seven Sleepers |  | I7
+- Mắt xanh Nazar | Nazar | chống ghen ghét | I7
+### Châu Á | Asia |  | I7
+- Bùa bỏ túi Nhật | Mamorifuda |  | I7
+- Chày kim cương | Dorje | Phật giáo Tây Tạng | I7
+- Sừng chó rừng | Jackal's horn | Ấn Độ, Nepal, Sri Lanka | I7
+- Agimat (anting-anting) | Agimat, Anting-anting | Philippines | I7
+- Ngọc chuối | Hiyas ng saging | Philippines | I7
+### Châu Phi, châu Mỹ và nơi khác |  |  | I7
+- Dilishi | Dilishi | người Makonde | I7
+- Bùa Winti | Winti amulet | người Suriname gốc Phi | I7
+- Ekeko | Ekeko | thần phúc lộc Bolivia | I7
+- Áo ma | Ghost shirts | người bản địa Bắc Mỹ | I7
+- Gương phép hoàng đạo | Zodiac magical mirror |  | I7
+- Cỏ bốn lá | Four-leaf clover | người Celt | I7
+## Quỷ học: danh sách Ars Goetia | Ars Goetia | Sách phép châu Âu nêu 72 quỷ có tước vị; ở đây chỉ ghi tên | O3
+### Hàng Vua | King |  | O3
+- Bael | Bael | Vua | O3
+- Paimon | Paimon | Vua | O3
+- Beleth | Beleth | Vua | O3
+- Purson | Purson | Vua | O3
+- Asmodeus | Asmodeus | Vua | O3
+- Vine | Vine | Vua kiêm Bá tước | O3
+- Balam | Balam | Vua | O3
+- Zagan | Zagan | Vua kiêm Chủ tịch | O3
+- Belial | Belial | Vua | O3
+### Hàng Công tước | Duke |  | O3
+- Amdusias | Amdusias | Công tước | O3
+- Agares | Agares | Công tước | O3
+- Valefar | Valefar | Công tước | O3
+- Barbatos | Barbatos | Công tước kiêm Bá tước | O3
+- Gusion | Gusion | Công tước | O3
+- Eligos | Eligos | Công tước | O3
+- Zepar | Zepar | Công tước | O3
+- Bathin | Bathin | Công tước | O3
+- Saleos | Saleos | Công tước | O3
+- Aim | Aim | Công tước | O3
+- Buné | Buné | Công tước | O3
+- Berith | Berith | Công tước | O3
+- Astaroth | Astaroth | Công tước | O3
+- Focalor | Focalor | Công tước | O3
+- Vepar | Vepar | Công tước | O3
+- Vual | Vual | Công tước | O3
+- Crocell | Crocell | Công tước | O3
+- Allocer | Allocer | Công tước | O3
+- Murmur | Murmur | Công tước kiêm Bá tước | O3
+- Gemory | Gemory | Công tước | O3
+- Vapula | Vapula | Công tước | O3
+- Flauros | Flauros | Công tước | O3
+- Dantalion | Dantalion | Công tước | O3
+### Hàng Hoàng tử | Prince |  | O3
+- Vassago | Vassago | Hoàng tử | O3
+- Sitri | Sitri | Hoàng tử | O3
+- Ipos | Ipos | Hoàng tử kiêm Bá tước | O3
+- Gaap | Gaap | Hoàng tử kiêm Chủ tịch | O3
+- Stolas | Stolas | Hoàng tử | O3
+- Orobas | Orobas | Hoàng tử | O3
+- Seir | Seir | Hoàng tử | O3
+### Hàng Hầu tước | Marquis |  | O3
+- Gamigin | Gamigin | Hầu tước | O3
+- Aamon | Aamon | Hầu tước | O3
+- Leraje | Leraje | Hầu tước | O3
+- Naberius | Naberius | Hầu tước | O3
+- Ronové | Ronové | Hầu tước kiêm Bá tước | O3
+- Forneus | Forneus | Hầu tước | O3
+- Marchosias | Marchosias | Hầu tước | O3
+- Phenex | Phenex | Hầu tước | O3
+- Sabnock | Sabnock | Hầu tước | O3
+- Shax | Shax | Hầu tước | O3
+- Orias | Orias | Hầu tước | O3
+- Andras | Andras | Hầu tước | O3
+- Andrealphus | Andrealphus | Hầu tước | O3
+- Kimaris | Kimaris | Hầu tước | O3
+- Decarabia | Decarabia | Hầu tước | O3
+### Hàng Bá tước | Earl |  | O3
+- Furfur | Furfur | Bá tước | O3
+- Halphas | Halphas | Bá tước | O3
+- Raum | Raum | Bá tước | O3
+- Bifrons | Bifrons | Bá tước | O3
+- Andromalius | Andromalius | Bá tước | O3
+### Hàng Hiệp sĩ | Knight |  | O3
+- Furcas | Furcas | Hiệp sĩ | O3
+### Hàng Chủ tịch | President |  | O3
+- Marbas | Marbas | Chủ tịch | O3
+- Buer | Buer | Chủ tịch | O3
+- Botis | Botis | Chủ tịch kiêm Bá tước | O3
+- Morax | Morax | Chủ tịch kiêm Bá tước | O3
+- Glasya-Labolas | Glasya-Labolas | Chủ tịch kiêm Bá tước | O3
+- Foras | Foras | Chủ tịch | O3
+- Malphas | Malphas | Chủ tịch | O3
+- Haagenti | Haagenti | Chủ tịch | O3
+- Camio | Camio | Chủ tịch | O3
+- Ose | Ose | Chủ tịch | O3
+- Amy | Amy | Chủ tịch | O3
+- Valac | Valac | Chủ tịch | O3

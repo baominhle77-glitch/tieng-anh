@@ -19,6 +19,9 @@
 @ E30 | Gnosticism | https://en.wikipedia.org/wiki/Gnosticism | Wikipedia
 @ E7 | Magical organization | https://en.wikipedia.org/wiki/Magical_organization | Wikipedia
 @ E32 | Martinism | https://en.wikipedia.org/wiki/Martinism | Wikipedia
+@ O4 | Hermetic Qabalah | https://en.wikipedia.org/wiki/Hermetic_Qabalah | Wikipedia
+@ O5 | Tree of life (Kabbalah) | https://en.wikipedia.org/wiki/Tree_of_life_(Kabbalah) | Wikipedia
+@ O7 | Maqam (Sufism) | https://en.wikipedia.org/wiki/Maqam_(Sufism) | Wikipedia
 ## Tantra | Tantra | Dòng tu bí truyền Ấn Độ và Phật giáo dùng thần chú, đồ hình, thủ ấn | B53
 ### Dòng Ấn Độ giáo |  |  | B53
 - Shaiva Siddhanta | Shaiva Siddhanta |  | B53
@@ -414,3 +417,32 @@
 ### Ngộ giáo mới | Neo-Gnosticism |  | E5
 - Giáo hội Ngộ đạo Công giáo | Ecclesia Gnostica Catholica | gắn với O.T.O. | E7
 - Giáo hội Ngộ đạo Pháp | Gnostic Church | Palingenius, khoảng 1909 | E32
+## Kabbalah: khái niệm bổ sung | Kabbalah concepts | Thần bí Do Thái và nhánh Qabalah phương Tây | O4,O5
+### Trước cây Sự Sống | Preliminary states |  | O4,O5
+- Hư vô | Ain | tầng "không có gì" | O4
+- Vô hạn | Ain Suph | không có giới hạn | O4
+- Ánh sáng vô hạn | Ain Suph Aur | ánh sáng không giới hạn | O4
+### Bổ sung về Cây Sự Sống | Tree of Life |  | O4,O5
+- Netzach, bền bỉ | Netsah | sefirah thứ bảy | O5
+- Hod, uy nghi | Hod | sefirah thứ tám | O5
+- Da'at, tri thức | Da'at | sefirah ẩn, có trong vài sơ đồ | O5
+- 22 đường nối | Tzinnorot | nối các sefirot, ứng 22 chữ Do Thái | O5
+- Sơ đồ cây Kabbalah | Ilanot | tranh vẽ Cây Sự Sống | O5
+- Ba cột của Cây | Three columns | thường ví như ba cây trụ | O5
+- Liber Trigrammaton | Liber Trigrammaton | sách của dòng Thelema | O4
+- Liber 777 | Liber 777 | sách bảng đối chiếu biểu tượng | O4
+## Các trạm và trạng thái Sufi | Maqamat, ahwal | Từng bậc tu của thần bí Hồi giáo | O7
+### Bảy trạm | Maqamat | bậc bền, đạt bằng cố gắng | O7
+- Sám hối | Tawba | hứa không phạm lại | O7
+- Cẩn trọng | Wara' | tránh điều còn nghi ngờ | O7
+- Từ bỏ | Zuhd | bỏ điều cấm và điều không chắc | O7
+- Nghèo khó | Faqr | không ham của cải đời này | O7
+- Kiên nhẫn | Ṣabr | chịu khó vì Thượng Đế | O7
+- Phó thác | Tawakkul | giao mình cho ý Thượng Đế | O7
+- Hài lòng | Riḍā | vui nhận điều Thượng Đế định | O7
+### Ý phụ của từng trạm | Sub-ranks | theo các thầy Sufi | O7
+- Ba hạng cẩn trọng | Ranks of wara' | người thường, người chọn, người rất được chọn | O7
+- Ba điều kiện sám hối | Conditions of tawba | hối tiếc, bỏ ngay, quyết không tái phạm; theo Ibn Arabi | O7
+- Các loại kiên nhẫn | Kinds of ṣabr | như đau đớn, giận dữ, chiến trận; theo al-Ghazali | O7
+- Ba bậc từ bỏ | Ranks of zuhd | bậc cuối là bỏ cả sự từ bỏ | O7
+- Trạng thái, ơn ban thoáng qua | Ḥāl, aḥwāl | đến rồi đi, khác trạm bền vững | O7
