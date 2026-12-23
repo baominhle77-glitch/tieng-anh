@@ -1,0 +1,1402 @@
+@ D3 | List of Christian denominations | https://en.wikipedia.org/wiki/List_of_Christian_denominations | Wikipedia
+@ D2 | List of new religious movements | https://en.wikipedia.org/wiki/List_of_new_religious_movements | Wikipedia
+@ D1 | List of religions and spiritual traditions | https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions | Wikipedia
+@ D22 | Religion in Korea | https://en.wikipedia.org/wiki/Religion_in_Korea | Wikipedia
+@ D24 | World Religions and Spirituality Project, Profiles | https://wrldrels.org/profiles/ | học thuật
+@ D7 | Jewish religious movements | https://en.wikipedia.org/wiki/Jewish_religious_movements | Wikipedia
+@ D4 | Islamic schools and branches | https://en.wikipedia.org/wiki/Islamic_schools_and_branches | Wikipedia
+@ D20 | Iranian religions | https://en.wikipedia.org/wiki/Iranian_religions | Wikipedia
+@ D11 | List of Sufi orders | https://en.wikipedia.org/wiki/List_of_Sufi_orders | Wikipedia
+@ D18 | Gnosticism | https://en.wikipedia.org/wiki/Gnosticism | Wikipedia
+@ D5 | Schools of Buddhism | https://en.wikipedia.org/wiki/Schools_of_Buddhism | Wikipedia
+@ D8 | Shinto sects and schools | https://en.wikipedia.org/wiki/Shinto_sects_and_schools | Wikipedia
+@ D6 | Hindu denominations | https://en.wikipedia.org/wiki/Hindu_denominations | Wikipedia
+@ D13 | Sects of Sikhism | https://en.wikipedia.org/wiki/Sects_of_Sikhism | Wikipedia
+@ D12 | Jain schools and branches | https://en.wikipedia.org/wiki/Jain_schools_and_branches | Wikipedia
+@ D9 | Taoist schools | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
+@ D14 | Chinese salvationist religions | https://en.wikipedia.org/wiki/Chinese_salvationist_religions | Wikipedia
+@ D23 | World religions (EBSCO Research Starters) | https://www.ebsco.com/research-starters/religion-and-philosophy/world-religions | bách khoa
+## Kitô giáo | Christianity | Tôn giáo thờ Chúa Giêsu, có nhiều Hội Thánh khắp thế giới | D3
+### Công giáo Rôma | Catholic Church | hiệp thông với Giáo hoàng | D3
+- Giáo hội Latinh | Latin Church | nhánh nghi lễ phương Tây | D3
+- Dòng Opus Dei | Opus Dei | tổ chức Công giáo lập 1928 | D2
+- Công giáo Thủ cựu | Traditionalist Catholics | giữ lễ nghi cũ | D1
+- Công giáo Ân tứ | Charismatic Catholics | nhấn mạnh ơn Chúa Thánh Thần | D1
+- Công giáo da đen | Black Catholicism |  | D1
+- Chủ nghĩa Gallican | Gallicanism | đề cao quyền giáo hội Pháp | D1
+- Chủ nghĩa Giáo hoàng tối thượng | Ultramontanism | đề cao quyền Giáo hoàng | D1
+- Công giáo Hiện đại chủ nghĩa | Modernist Catholics |  | D1
+- Công giáo Tự do | Liberal Catholicism |  | D1
+### Công giáo Đông phương | Eastern Catholic Churches | giữ nghi lễ Đông, hiệp thông Rôma | D1
+- Công giáo Hy Lạp Albania | Albanian Greek Catholic Church |  | D1
+- Công giáo Hy Lạp Belarus | Belarusian Greek Catholic Church |  | D1
+- Công giáo Hy Lạp Bulgaria | Bulgarian Greek Catholic Church |  | D1
+- Công giáo Byzantine Croatia và Serbia | Byzantine Catholic Church of Croatia and Serbia |  | D1
+- Công giáo Chaldea | Chaldean Catholic Church |  | D1
+- Công giáo Byzantine Hy Lạp | Greek Byzantine Catholic Church |  | D1
+- Công giáo Byzantine Hungary | Hungarian Byzantine Catholic Church |  | D1
+- Công giáo Ý-Albania | Italo-Albanian Catholic Church |  | D1
+- Công giáo Macedonia | Macedonian Catholic Church |  | D1
+- Giáo hội Maronite | Maronite Church |  | D1
+- Công giáo Melkite | Melkite Greek Catholic Church |  | D1
+- Công giáo Hy Lạp Romania | Romanian Greek Catholic Church |  | D1
+- Công giáo Hy Lạp Nga | Russian Greek Catholic Church |  | D1
+- Công giáo Hy Lạp Ruthenia | Ruthenian Greek Catholic Church |  | D1
+- Công giáo Hy Lạp Slovakia | Slovak Greek Catholic Church |  | D1
+- Công giáo Syriac | Syriac Catholic Church |  | D1
+- Công giáo Syro-Malankara | Syro-Malankara Catholic Church |  | D1
+- Công giáo Syro-Malabar | Syro-Malabar Church |  | D1
+- Công giáo Hy Lạp Ukraina | Ukrainian Greek Catholic Church |  | D1
+### Công giáo độc lập | Independent Catholicism | tách khỏi quyền Giáo hoàng | D3
+- Công giáo Cổ (Liên hiệp Utrecht) | Old Catholic Church |  | D3
+- Giáo hội Công giáo Tự do | Liberal Catholic Church |  | D3
+- Giáo hội Công giáo Chúa Kitô | Christ Catholic Church |  | D3
+- Công giáo Palmaria | Palmarian Catholic Church |  | D3
+- Công giáo Quốc gia Ba Lan | Polish National Catholic Church |  | D3
+- Giáo hội Mariavite | Mariavite Church |  | D3
+- Giáo hội Độc lập Philippines | Philippine Independent Church |  | D3
+- Công giáo Mỹ | American Catholic Church |  | D3
+- Hiệp thông Công giáo Đại kết | Ecumenical Catholic Communion |  | D3
+- Công giáo Tự do ở Đức | Free Catholic Church in Germany |  | D3
+- Hội Thánh Piô V | Society of Saint Pius V |  | D3
+- Công giáo Rôma Cổ ở Anh | Old Roman Catholic Church in Great Britain |  | D3
+- Công giáo Antioch ở Mỹ | Antiochian Catholic Church in America |  | D2
+- Tông đồ của Tình yêu Vô tận | Apostles of Infinite Love | nhóm Công giáo tách ra | D2
+### Chính thống giáo Đông phương | Eastern Orthodoxy | các giáo hội tự trị gốc Byzantine | D3
+- Tòa Thượng phụ Constantinople | Ecumenical Patriarchate of Constantinople |  | D3
+- Chính thống Alexandria | Greek Orthodox Church of Alexandria |  | D3
+- Chính thống Antioch | Greek Orthodox Church of Antioch |  | D3
+- Chính thống Jerusalem | Greek Orthodox Church of Jerusalem |  | D3
+- Chính thống Nga | Russian Orthodox Church |  | D3
+- Chính thống Nhật | Japanese Orthodox Church |  | D3
+- Chính thống Trung Quốc | Chinese Orthodox Church |  | D3
+- Chính thống Gruzia | Georgian Orthodox Church |  | D3
+- Chính thống Serbia | Serbian Orthodox Church |  | D3
+- Chính thống Romania | Romanian Orthodox Church |  | D3
+- Chính thống Bulgaria | Bulgarian Orthodox Church |  | D3
+- Chính thống Mỹ | Orthodox Church in America |  | D3
+- Chính thống Albania | Albanian Orthodox Church |  | D1
+- Chính thống Ukraina | Ukrainian Orthodox Church |  | D1
+- Tín đồ Nghi lễ Cũ | Old Believers | giữ nghi lễ Nga trước cải cách | D1
+- Chính thống Đích thực | True Orthodox Church |  | D1
+- Kitô giáo Thiêng liêng Nga | Spiritual Christianity |  | D1
+- Phái Freedomites | Freedomites |  | D2
+### Chính thống giáo Cổ Đông phương | Oriental Orthodoxy | tách sau Công đồng Chalcedon | D3
+- Tông truyền Armenia | Armenian Apostolic Church |  | D3
+- Chính thống Copt | Coptic Orthodox Church | ở Ai Cập | D3
+- Chính thống Syriac | Syriac Orthodox Church of Antioch |  | D3
+- Chính thống Tewahedo Ethiopia | Ethiopian Orthodox Tewahedo Church |  | D3
+- Chính thống Tewahedo Eritrea | Eritrean Orthodox Tewahedo Church |  | D3
+- Chính thống Malankara | Malankara Orthodox Syrian Church | ở Ấn Độ | D3
+### Giáo hội Đông phương (Nestorius) | Church of the East | truyền thống Syriac Đông | D3
+- Giáo hội Assyria Đông phương | Assyrian Church of the East |  | D3
+- Giáo hội Cổ Đông phương | Ancient Church of the East |  | D3
+- Giáo hội Syria Chaldea | Chaldean Syrian Church |  | D3
+### Tiền Tin Lành | Proto-Protestantism | phong trào cải cách trước thế kỷ 16 | D3
+- Phái Arnold | Arnoldists |  | D3
+- Phái Berengar | Berengarians |  | D3
+- Anh em Đời sống Chung | Brethren of the Common Life |  | D3
+- Lòng đạo Hiện đại | Devotio Moderna |  | D3
+- Bạn hữu của Chúa | Friends of God |  | D3
+- Phái Henri | Henricans |  | D3
+- Phái Hus | Hussites |  | D3
+- Phái Lollard | Lollards |  | D3
+- Phái Pataria | Pataria |  | D3
+- Phái Petrobrusian | Petrobrusians |  | D3
+- Phái Piagnoni | Piagnoni |  | D3
+- Phái Strigolniki | Strigolniki |  | D3
+- Phái Vaudois | Waldensians |  | D3
+### Giáo hội Luther | Lutheranism | theo cải cách của Martin Luther | D3
+- Liên đoàn Luther Thế giới | Lutheran World Federation |  | D3
+- Tin Lành Luther ở Mỹ | Evangelical Lutheran Church in America |  | D3
+- Giáo hội Thụy Điển | Church of Sweden |  | D3
+- Giáo hội Na Uy | Church of Norway |  | D3
+- Giáo hội Đan Mạch | Church of Denmark |  | D3
+- Giáo hội Iceland | Church of Iceland |  | D3
+- Giáo hội Luther Úc | Lutheran Church of Australia |  | D3
+- Luther Phần Lan | Evangelical Lutheran Church of Finland |  | D3
+- Luther Estonia | Estonian Evangelical Lutheran Church |  | D3
+- Luther Wisconsin | Wisconsin Evangelical Lutheran Synod |  | D3
+- Luther Canada | Evangelical Lutheran Church in Canada |  | D3
+- Mekane Yesus Ethiopia | Ethiopian Evangelical Church Mekane Yesus |  | D3
+### Cải cách (Calvin) | Reformed Christianity | theo thần học Calvin | D3
+- Trưởng Lão | Presbyterianism | do các trưởng lão điều hành | D1
+- Tự trị Giáo đoàn | Congregational churches | mỗi hội thánh tự quản | D1
+- Cải cách Lục địa | Continental Reformed churches |  | D1
+- Thuyết Amyraut | Amyraldism |  | D1
+- Thuyết Arminius | Arminianism | nhấn mạnh ý chí tự do | D1
+- Siêu Calvin | Hyper-Calvinism |  | D1
+- Tân Calvin (Hà Lan) | Neo-Calvinism |  | D1
+- Calvin Mới | New Calvinism |  | D1
+- Phái Zwingli | Zwinglianism |  | D1
+- Tái thiết Kitô giáo | Christian reconstructionism |  | D1
+- Thanh giáo | Puritans |  | D1
+- Giáo hội Scotland | Church of Scotland |  | D3
+- Trưởng Lão Mỹ (PCUSA) | Presbyterian Church (USA) |  | D3
+- Trưởng Lão tại Mỹ (PCA) | Presbyterian Church in America |  | D3
+- Trưởng Lão Chính thống | Orthodox Presbyterian Church |  | D3
+- Trưởng Lão Cumberland | Cumberland Presbyterian Church |  | D3
+- Trưởng Lão Kinh Thánh | Bible Presbyterian Church |  | D2
+- Trưởng Lão Canada | Presbyterian Church in Canada |  | D3
+- Trưởng Lão Wales | Presbyterian Church of Wales |  | D3
+- Cải cách ở Mỹ | Reformed Church in America |  | D3
+- Cải cách Kitô Bắc Mỹ | Christian Reformed Church in North America |  | D3
+- Hội Thánh Thống nhất của Chúa Kitô | United Church of Christ |  | D3
+- Cải cách Thống nhất Anh | United Reformed Church |  | D3
+- Tin Lành Hà Lan | Protestant Church in the Netherlands |  | D3
+### Anh giáo | Anglicanism | gốc từ Giáo hội Anh | D3
+- Giáo hội Anh | Church of England |  | D3
+- Giám nhiệm Hoa Kỳ | Episcopal Church |  | D3
+- Anh giáo Canada | Anglican Church of Canada |  | D3
+- Anh giáo Úc | Anglican Church of Australia |  | D3
+- Giáo hội Ireland | Church of Ireland |  | D3
+- Giáo hội ở Wales | Church in Wales |  | D3
+- Giám nhiệm Scotland | Scottish Episcopal Church |  | D3
+- Anh giáo Nigeria | Church of Nigeria |  | D3
+- Anh giáo Kenya | Anglican Church of Kenya |  | D3
+- Anh giáo Tanzania | Anglican Church of Tanzania |  | D3
+- Anh giáo Uganda | Church of Uganda |  | D3
+- Anh giáo Nam Phi | Anglican Church of Southern Africa |  | D3
+- Anh giáo Hàn Quốc | Anglican Church of Korea |  | D3
+- Anh giáo Nhật | Anglican Church in Japan |  | D3
+- Anh giáo Mexico | Anglican Church of Mexico |  | D3
+- Anh giáo Công giáo | Anglican Catholic Church | ngoài hiệp thông chung | D3
+- Giám nhiệm Cải cách | Reformed Episcopal Church | ngoài hiệp thông chung | D3
+- Anh giáo Bắc Mỹ | Anglican Church in North America | ngoài hiệp thông chung | D3
+- Giáo hội Tự do Anh | Free Church of England |  | D3
+- Anh giáo Truyền thống | Traditional Anglican Church |  | D3
+- Chính thống Phi châu | African Orthodox Church |  | D3
+- Anh giáo Chính thống | Anglican Orthodox Church |  | D3
+### Tái tẩy (Anabaptist) | Anabaptism | chỉ rửa tội người lớn | D3
+- Amish |  | sống giản dị, ít dùng công nghệ | D3
+- Amish Bảo thủ | Old Order Amish |  | D3
+- Amish Beachy | Beachy Amish |  | D3
+- Mennonite | Mennonites | theo Menno Simons | D3
+- Mennonite Bảo thủ | Old Order Mennonites |  | D3
+- Anh em Mennonite | Mennonite Brethren Churches |  | D3
+- Kleine Gemeinde |  |  | D3
+- Mennonite Holdeman | Church of God in Christ, Mennonite |  | D3
+- Mennonite Cải cách | Reformed Mennonite |  | D3
+- Mennonite Chortitzer | Chortitzer Mennonite Conference |  | D3
+- Hội Anh em | Church of the Brethren |  | D3
+- Anh em Dunkard | Dunkard Brethren |  | D3
+- Anh em Baptist Đức Cổ | Old German Baptist Brethren |  | D3
+- Tu viện Ephrata | Ephrata Cloister |  | D3
+- Bruderhof |  | sống chung của cải | D2
+- Tông truyền Nazarene | Apostolic Christian Church (Nazarean) |  | D2
+- Tông truyền Kitô Mỹ | Apostolic Christian Church of America |  | D2
+### Báp-tít | Baptists | rửa tội bằng dìm nước khi đã tin | D3
+- Báp-tít Nam Hoa Kỳ | Southern Baptist Convention |  | D3
+- Báp-tít Mỹ | American Baptist Churches USA |  | D3
+- Báp-tít Quốc gia Mỹ | National Baptist Convention, USA |  | D3
+- Báp-tít Tiến bộ Quốc gia | Progressive National Baptist Convention |  | D3
+- Liên hiệp Báp-tít Anh | Baptist Union of Great Britain |  | D3
+- Báp-tít Brazil | Brazilian Baptist Convention |  | D3
+- Báp-tít Nigeria | Nigerian Baptist Convention |  | D3
+- Liên minh Báp-tít | Alliance of Baptists |  | D3
+- Báp-tít Độc lập | Independent Baptist |  | D3
+- Báp-tít Kelley | Kelleyites |  | D3
+- Báp-tít Truyền giáo | Missionary Baptist |  | D3
+- Báp-tít Cải cách | Reformed Baptist |  | D3
+- Báp-tít Ly khai | Separate Baptists |  | D3
+- Báp-tít Ngày thứ Bảy | Seventh Day Baptists | giữ ngày Sa-bát | D3
+- Báp-tít Hiệp nhất | United Baptist |  | D3
+### Giám Lý và Thánh khiết | Methodism and Holiness | gốc từ John Wesley | D3
+- Giám Lý Hiệp nhất | United Methodist Church |  | D3
+- Giám Lý Toàn cầu | Global Methodist Church |  | D3
+- Giám Lý Tự do | Free Methodist Church |  | D3
+- Giám Lý Phi châu | African Methodist Episcopal Church |  | D3
+- Giám Lý Phi châu Zion | African Methodist Episcopal Zion Church |  | D3
+- Giám Lý Kitô | Christian Methodist Episcopal Church |  | D3
+- Giám Lý Tự trị | Congregational Methodist Church |  | D3
+- Giám Lý Nguyên thủy | Primitive Methodist Church |  | D3
+- Giám Lý Tin Lành | Evangelical Methodist Church |  | D2
+- Hội Thánh Wesley | Wesleyan Church |  | D3
+- Hội Thánh Nazarene | Church of the Nazarene |  | D3
+- Cứu Thế Quân | The Salvation Army | nổi tiếng làm từ thiện | D3
+- Tình nguyện viên Hoa Kỳ | Volunteers of America |  | D2
+- Đoàn Daniel | Church of Daniel's Band |  | D2
+- Hội Thánh Đức Chúa Trời (Thánh khiết) | Church of God (Holiness) |  | D3
+- Hội Thánh Đức Chúa Trời (Anderson) | Church of God (Anderson, Indiana) |  | D3
+- Hội Thánh Đức Chúa Trời (Guthrie) | Church of God (Guthrie, Oklahoma) |  | D3
+### Sùng đạo cấp tiến | Radical Pietism | nhấn mạnh trải nghiệm cá nhân | D3
+- Hội Amana | Amana Society |  | D3
+- Cộng đoàn Cảm hứng Đích thực | Community of True Inspiration |  | D3
+- Giao ước Tin Lành | Evangelical Covenant Church |  | D3
+- Tin Lành Tự do | Evangelical Free Church |  | D3
+- Hội Đền Thờ | Temple Society |  | D3
+- Hội Thông công Kinh Thánh | Bible Fellowship Church |  | D3
+### Các phái Tin Lành khác | Other Protestants |  | D3
+- Giáo hội Moravia | Moravianism |  | D3
+- Tín hữu Quaker | Quakers | thờ phượng trong thinh lặng | D3
+- Anh em Plymouth | Plymouth Brethren |  | D3
+- Chủ nghĩa Phúc âm | Evangelicalism |  | D1
+- Kitô giáo Bảo thủ cơ yếu | Fundamentalist Christianity |  | D2
+- Phong trào Tuyên xưng | Confessing Movement |  | D1
+- Hội Thánh Moody | Moody Church |  | D2
+- Hội Thánh Brunstad | Brunstad Christian Church |  | D2
+- Hai người một nhóm | Two by Twos | giảng đạo đi từng cặp | D2
+- Hội Thánh địa phương | Local Church movement | gốc Trung Quốc | D2
+- Phong trào Người Giêsu | Jesus Movement | thanh niên Mỹ cuối 1960 | D2
+- Quân đội Giêsu | Jesus Army |  | D2
+- Quiverfull |  | chủ trương sinh nhiều con | D2
+- Hội Thánh trên mạng | Cyberchurches |  | D2
+- Tin Lành Đông phương | Eastern Protestant Christianity |  | D1
+- Hội Thánh da đen | Black church |  | D1
+### Ngũ Tuần | Pentecostalism | nhấn mạnh Thánh Linh, nói tiếng lạ | D2
+- Hội chúng Đức Chúa Trời | Assemblies of God |  | D2
+- Hội Thánh trong Đấng Christ | Church of God in Christ |  | D2
+- Hội Thánh Tông đồ | Apostolic Church |  | D2
+- Phúc âm Bốn mặt | International Church of the Foursquare Gospel |  | D2
+- Hội Thánh Tiên tri | Church of God of Prophecy |  | D2
+- Hội Thánh Núi | Church of God Mountain Assembly |  | D2
+- Hội Thánh cầm rắn | Church of God with Signs Following | nghi lễ có cầm rắn | D2
+- Kinh Thánh Mở | Open Bible Standard Churches |  | D2
+- Ngũ Tuần của Chúa | Pentecostal Church of God |  | D2
+- Hội Thánh Thánh khiết Hiệp nhất | United Holy Church of America |  | D2
+- Nhà Cầu nguyện cho Mọi người | United House of Prayer for All People |  | D2
+- Hội Thánh Báp-têm Lửa | Fire Baptized Holiness Church |  | D2
+- Nhà Thợ Gốm | Potter's House |  | D2
+- Hội Mita | Mita Congregation | ở Puerto Rico | D2
+- Môn đồ Đấng Christ | Followers of Christ |  | D2
+- Yoido Phúc âm Toàn vẹn | Yoido Full Gospel Church | ở Seoul, Hàn Quốc | D22
+- Mưa Cuối mùa | Latter Rain Movement |  | D2
+- Hội Lời Hằng Sống | The Living Word Fellowship |  | D2
+- Maranatha | Maranatha Campus Ministries |  | D2
+- Ngũ Tuần Nhất thể Hiệp nhất | United Pentecostal Church International | chỉ tin một ngôi | D2
+- Hội chúng Chúa Giêsu | Assemblies of the Lord Jesus Christ | dòng Nhất thể | D2
+- Tông đồ Chúa Kitô | Apostolic Church of Christ | dòng Nhất thể | D2
+- Tông đồ Chiến thắng | Apostolic Overcoming Holy Church of God | dòng Nhất thể | D2
+- Đường Kinh Thánh | Bible Way Church | dòng Nhất thể | D2
+- Hội Mục vụ Bethel | Bethel Ministerial Association | dòng Nhất thể | D2
+- Phái Branham | Branhamism | theo William Branham | D2
+### Ân tứ và Tân Ân tứ | Charismatic and neo-charismatic | ơn chữa lành, tiên tri | D2
+- Phong trào Ân tứ | Charismatic Movement |  | D2
+- Phong trào Tân Ân tứ | Neo-charismatic movement |  | D2
+- Vườn Nho | Association of Vineyard Churches |  | D2
+- Phước lành Toronto | Toronto Blessing |  | D2
+- Nhà Cầu nguyện Quốc tế | International House of Prayer |  | D2
+- Hội Thánh Hoàn vũ Nước Chúa | Universal Church of the Kingdom of God | gốc Brazil | D2
+### Hội Thánh do người Phi lập | African initiated churches | Kitô giáo pha văn hóa bản địa | D2
+- Aladura |  | ở Nigeria | D2
+- Hội Thánh Chúa (Aladura) | Church of the Lord (Aladura) |  | D2
+- Hội Thánh Tông đồ Đấng Christ | Christ Apostolic Church |  | D2
+- Hội Thánh Thiên giới | Celestial Church of Christ |  | D2
+- Cherubim và Seraphim | Cherubim and Seraphim |  | D2
+- Giáo hội Phi châu | The African Church |  | D2
+- Hội Thánh Lumpa | Lumpa Church |  | D2
+- Zion Phi châu | African Zionism |  | D1
+- Phục hồi Mười Điều răn | Movement for the Restoration of the Ten Commandments of God | ở Uganda | D2
+### Phục hưng nguyên thủy | Restorationism | muốn trở lại hội thánh ban đầu | D3
+- Phái Stone-Campbell | Stone-Campbell churches |  | D3
+- Hội Thánh của Đấng Christ | Churches of Christ |  | D1
+- Phong trào Crossroads | Crossroads Movement |  | D2
+- Công giáo Tông truyền (Irving) | Catholic Apostolic Church |  | D3
+- Tân Tông đồ | New Apostolic Church |  | D2
+- Christadelphian | Christadelphians | không nhận Ba Ngôi | D3
+- Ánh Sáng Thế Gian | La Luz del Mundo | gốc Mexico | D3
+- Iglesia ni Cristo |  | gốc Philippines | D3
+- Shaker | Shakers | sống độc thân, múa khi thờ | D2
+- Giáo phái Con Đường | The Way International |  | D2
+- Phong trào Danh Thánh | Sacred Name Movement |  | D2
+### Cơ Đốc Phục Lâm | Adventism | chờ Chúa tái lâm | D2
+- Cơ Đốc Phục Lâm An Thất Nhật | Seventh-day Adventist Church | giữ thứ Bảy | D2
+- Phục Lâm Cải cách | Seventh-day Adventist Reform Movement |  | D2
+- Gậy Người Chăn | Shepherd's Rod |  | D2
+- Chi phái Davidian | Branch Davidians |  | D2
+- Adonai-Shomo |  |  | D2
+- Ant Hill Kids |  |  | D2
+- Hội Thánh Hiểu biết Kinh Thánh | Church of Bible Understanding |  | D2
+### Học viên Kinh Thánh | Bible Student movement | gốc từ Charles Taze Russell | D2
+- Nhân Chứng Giê-hô-va | Jehovah's Witnesses | không nhận Ba Ngôi | D2
+- Truyền giáo Tại gia Tín hữu | Laymen's Home Missionary Movement |  | D2
+### Thánh Hữu Ngày Sau (Mặc Môn) | Latter Day Saint movement | do Joseph Smith lập | D2
+- Giáo hội Các Thánh Hữu Ngày Sau của Chúa Giê Su Ky Tô | The Church of Jesus Christ of Latter-day Saints | giáo hội lớn nhất | D2
+- Phái Strang | Strangite Church |  | D2
+- Mặc Môn Chính thống cơ yếu | Fundamentalist LDS Church |  | D2
+- Con cái Sấm sét | Children of Thunder |  | D2
+- Thông công Dân sót | Fellowships of the Remnant |  | D2
+### Nhất vị luận | Unitarianism | không nhận Ba Ngôi | D2
+- Nhất vị Phổ độ | Unitarian Universalism | mở cho mọi niềm tin | D2
+- Nhất vị ngoại giáo | Covenant of Unitarian Universalist Pagans |  | D2
+### Phái Swedenborg | Swedenborgianism | theo thị kiến Emanuel Swedenborg | D2
+- Tổng hội Tân Jerusalem | General Church of the New Jerusalem |  | D2
+### Tư tưởng Mới | New Thought | tin ý nghĩ chi phối đời sống | D2
+- Khoa học Kitô | Christian Science | chữa lành bằng cầu nguyện, theo giáo lý họ | D2
+- Khoa học Thần thánh | Church of Divine Science |  | D2
+- Khoa học Tôn giáo | Religious Science |  | D2
+- Hội Thánh Hợp nhất | Unity Church |  | D2
+- Phái Peale | Pealeism | tư duy tích cực | D2
+- Giáo phái Blackburn | Blackburn Cult |  | D2
+### Israel Anh quốc và Bản sắc Kitô | British Israelism / Christian Identity | cho rằng người Anh là Israel | D2
+- Israel Anh quốc | British Israelism |  | D2
+- Liên đoàn Anglo-Saxon Mỹ | Anglo-Saxon Federation of America |  | D2
+- Bản sắc Kitô | Christian Identity | nhánh mang tư tưởng chủng tộc | D2
+- Hội Thánh Israel | Church of Israel |  | D2
+- Quốc gia Aryan | Aryan Nations | nhóm chủng tộc cực đoan | D2
+- Giao Ước, Gươm và Cánh Tay Chúa | The Covenant, the Sword, and the Arm of the Lord | nhóm vũ trang ở Mỹ | D2
+### Nhóm sống chung và nhóm mới gốc Kitô | Christian new movements |  | D2
+- Cộng đồng Oneida | Oneida Community | sống chung, New York thế kỷ 19 | D2,D24
+- Altruria |  |  | D2
+- Gia đình Quốc tế | Family International | trước gọi Con cái Chúa | D2
+- Đền Thờ Nhân Dân | Peoples Temple | của Jim Jones | D2
+- Mười Hai Chi phái | Twelve Tribes |  | D2
+- Quỹ Kitô Alamo | Alamo Christian Foundation |  | D2
+- Hội Anh em (Jim Roberts) | The Brethren |  | D2
+- Shiloh | Shiloh Youth Revival Centers |  | D2
+- Gia đình Tình yêu | Love Family |  | D2
+- Kitô hữu Lo âu | Concerned Christians |  | D2
+- Kitô hữu Giêsu | Jesus Christians |  | D2
+- Mặt trận Giải phóng Kitô | Christian World Liberation Front |  | D2
+- Kitô giáo Tolstoy | Tolstoyan primitivism | yêu chuộng hòa bình | D2
+- Antoine giáo | Antoinism | ở Bỉ, chữa bằng đức tin | D2
+- Phong trào Chén Thánh | Grail Movement |  | D2
+- Dòng Phái Bầu Trời | Sekta Niebo | ở Ba Lan | D2
+- Hội đoàn Kitô | The Christian Community | liên hệ Nhân trí học | D2
+- Hội Thánh Thống Nhất | Unification Church | Moon Sun-myung lập, Hàn Quốc | D2
+- Thánh điện Hòa bình Thế giới | World Peace and Unification Sanctuary Church | tách từ Thống Nhất | D2
+- Tân Thiên Địa | Shincheonji Church of Jesus | ở Hàn Quốc | D2
+- Hội Thánh của Đức Chúa Trời Hiệp hội Truyền giáo | World Mission Society Church of God | ở Hàn Quốc | D1
+- Tia Chớp Phương Đông | Eastern Lightning | gốc Trung Quốc | D2
+- Phái Hô Hoán | Shouters | gốc Trung Quốc | D2
+- Hành hương Arès | Pilgrims of Arès | ở Pháp | D2
+- Tân Ước Cuối cùng | Last Testamentism |  | D1
+- Daheshism |  |  | D1
+### Hội Kitô pha bản địa | Syncretic Christianity |  | D1
+- Kitô giáo dân gian | Folk Christianity |  | D1
+- Thánh giá Biết nói | Cult of the Talking Cross |  | D1
+- Thái Bình Thiên Quốc (Bái Thượng Đế Hội) | God Worshipping Society | ở Trung Quốc | D1
+- Rizalista |  | tôn José Rizal, Philippines | D1
+- Pulahan |  |  | D1
+- Báp-tít Tâm linh | Spiritual Baptist | ở vùng Caribê | D1
+- Tây học Triều Tiên | Seohak |  | D1
+- Kitô ngoại giáo | Christopaganism |  | D1
+- Kitô giáo huyền bí | Esoteric Christianity |  | D1
+- Thần Chết Thánh | Santa Muerte | tín ngưỡng dân gian Mexico | D2,D24
+- Hội Shaker Da đỏ | Indian Shaker Church |  | D2
+- Hội Thánh Bản địa châu Mỹ | Native American Church | nghi lễ dùng xương rồng peyote | D2
+- Santo Daime |  | ở Brazil | D2
+- União do Vegetal |  | ở Brazil | D2
+- Rātana |  | của người Maori | D1
+- Ringatu |  | của người Maori | D1
+- Pai Mārire | Pai Marire | của người Maori | D1
+- Đền Cha Con (Tân Ước Phổ quát) | Israelite Mission of the New Universal Covenant | ở Peru | D2
+### Kitô giáo sơ kỳ | Early Christianity | các nhóm những thế kỷ đầu | D3
+- Phái Abel | Abelians |  | D3
+- Phái Adam | Adamites |  | D3
+- Agapetae |  |  | D3
+- Alogi |  |  | D3
+- Ebionite | Ebionites | Kitô hữu gốc Do Thái | D3
+- Encratite | Encratites | khổ hạnh | D3
+- Marcion | Marcionism | bỏ Cựu Ước | D3
+- Melitius | Melitians |  | D3
+- Montanus | Montanism |  | D3
+- Nazarene | Nazarenes |  | D3
+- Novatian | Novatianism |  | D3
+- Arius | Arianism | cho Chúa Con là thụ tạo | D3
+- Cộng đoàn Gioan | Johannine Community |  | D1
+- Kitô giáo Do Thái | Jewish Christianity |  | D1
+### Kitô giáo Trung cổ bị coi dị giáo | Medieval dissenting groups | giáo hội thời đó lên án | D3
+- Bogomil | Bogomilism | ở Bulgaria | D3
+- Giáo hội Bosnia | Bosnian Church |  | D3
+- Cathar | Catharism | nhị nguyên, miền Nam Pháp | D3
+- Donatus | Donatism |  | D3
+- Paulician | Paulicianism | ở Armenia | D3
+- Fraticelli |  |  | D3
+- Phái Joachim | Joachimites |  | D3
+- Tondrak | Tondrakians |  | D3
+- Turlupin | Turlupins |  | D3
+- Euchites |  |  | D3
+- Beguine và Beghard | Beguines and Beghards |  | D3
+- Anh em Tự do Tinh thần | Brethren of the Free Spirit |  | D3
+## Do Thái giáo | Judaism | Tôn giáo của người Do Thái, theo Kinh Torah | D7
+### Chính thống | Orthodox Judaism | giữ luật truyền thống | D7
+- Chính thống Hiện đại | Modern Orthodox Judaism |  | D7
+- Haredi (Cực chính thống) | Haredi Judaism |  | D7
+- Tân Chính thống | Neo-Orthodoxy |  | D7
+- Chính thống Mở | Open Orthodoxy |  | D7
+- Phục quốc Tôn giáo | Religious Zionism |  | D7
+- Hardal | Hardalim |  | D7
+- Chính thống Ôn hòa | Centrist Orthodoxy |  | D7
+- Conservadox |  |  | D7
+- Dor Daim |  | gốc Yemen | D7
+- Misnagdim |  | nhóm Litva chống Hasid | D7
+- Haredi Sephardi | Sephardic Haredim |  | D7
+- Edah HaChareidis |  |  | D7
+- Neturei Karta |  | chống phục quốc Israel | D7
+- Phong trào Musar | Musar movement | rèn đạo đức | D7
+- Baal teshuva | Baal teshuva movement | trở lại giữ đạo | D7
+### Hasid | Hasidic Judaism | phục hưng thần bí | D7
+- Chabad |  |  | D7
+- Satmar |  |  | D7
+- Tân Hasid | Neo-Hasidism |  | D7
+- Phong trào Carlebach | Carlebach movement |  | D7
+### Các phái cải cách | Liberal movements |  | D7
+- Cải cách | Reform Judaism |  | D7
+- Bảo thủ (Masorti) | Conservative Judaism |  | D7
+- Tái thiết | Reconstructionist Judaism |  | D7
+- Canh tân Do Thái | Jewish Renewal |  | D7
+- Liên hiệp Truyền thống | Union for Traditional Judaism |  | D7
+- Neolog | Neolog Judaism | ở Hungary | D7
+- Do Thái Nhân văn | Humanistic Judaism | không cần tin thần | D7
+- Khoa học Do Thái | Jewish Science |  | D7
+- Havurah | Havurah movement | nhóm nhỏ cầu nguyện | D7
+- Minyan độc lập | Independent minyan |  | D7
+### Không theo Rabbi | Non-Rabbinic |  | D7
+- Karaite | Karaite Judaism | chỉ theo Kinh Thánh Do Thái | D7
+- Haymanot |  | của người Do Thái Ethiopia | D7
+- Samari giáo | Samaritanism | núi Gerizim là nơi thánh | D7
+### Phái cổ đại | Ancient sects |  | D7
+- Pharisêu | Pharisees |  | D7
+- Sađốc | Sadducees |  | D7
+- Essene | Essenes | sống khổ hạnh | D7
+- Nhiệt thành | Zealots |  | D7
+- Therapeutae |  |  | D1
+- Hillel và Shammai | Houses of Hillel and Shammai |  | D1
+- Nazirite |  |  | D1
+- Hypsistarian | Hypsistarianism |  | D1
+- Magarite | Magarites |  | D1
+- Okbarite | Okbarites |  | D1
+- Yudghanite | Yudghanites |  | D1
+- Do Thái Hy Lạp hóa | Hellenistic Judaism |  | D1
+### Phong trào cứu thế và huyền học | Messianic and mystical |  | D7
+- Sabbatai | Sabbateans | theo Sabbatai Zevi | D7
+- Frank | Frankists | theo Jacob Frank | D7
+- Trung tâm Kabbalah | Kabbalah Centre |  | D2
+- Do Thái cứu thế | Messianic Judaism | tin Giêsu là Đấng cứu thế | D2
+- Người Do Thái cho Giêsu | Jews for Jesus |  | D2
+- Noah giáo | Noahidism | bảy luật cho người ngoài Do Thái | D7
+### Nghi lễ theo cộng đồng | Ethnic rites |  | D7
+- Ashkenazi |  | Trung và Đông Âu | D7
+- Sephardi |  | gốc Tây Ban Nha, Bồ Đào Nha | D7
+- Mizrahi |  | Trung Đông, Bắc Phi | D7
+- Nghi lễ Ý | Italian rite |  | D7
+- Romaniote |  | Hy Lạp thời Byzantine | D7
+- Yemen (Baladi) | Yemenite rite |  | D7
+- Do Thái Kurd | Kurdish Jews |  | D7
+- Beta Israel |  | Ethiopia | D7
+- Bene Israel |  | Ấn Độ | D7
+- Do Thái Igbo | Igbo Jews | Nigeria | D7
+- Karaite Crimea | Crimean Karaites |  | D7
+- Subbotnik | Subbotniks | Nga | D7
+- Abayudaya |  | Uganda | D7
+### Do Thái Da đen | Black Hebrew Israelites |  | D1
+- Người Do Thái Phi châu ở Jerusalem | African Hebrew Israelites of Jerusalem |  | D1
+- Hội Thánh Đức Chúa Trời và Các Thánh | Church of God and Saints of Christ |  | D1
+- Người Giữ Điều răn | Commandment Keepers |  | D1
+- Hội Thánh Israel trong Giêsu | Israelite Church of God in Jesus Christ |  | D1
+- Trường Israel Tri thức Thực hành | Israelite School of Universal Practical Knowledge |  | D1
+- Quốc gia Yahweh | Nation of Yahweh |  | D1
+- Trại One West | One West Camp |  | D1
+- Nhà Israel (Guyana) | House of Israel |  | D2
+## Hồi giáo | Islam | Tôn giáo thờ Allah, theo Kinh Qur'an và Tiên tri Muhammad | D4
+### Sunni – trường luật | Sunni schools of law | cách hiểu luật Hồi giáo | D4
+- Hanafi | Ḥanafī |  | D4
+- Maliki | Mālikī |  | D4
+- Shafi'i | Shāfiʿī |  | D4
+- Hanbali | Ḥanbalī |  | D4
+- Zahiri | Ẓāhirī | theo nghĩa đen | D4
+### Trường thần học | Theology schools |  | D4
+- Athari | Atharī |  | D4
+- Ash'ari | Ashʿarī |  | D4
+- Maturidi | Māturīdī |  | D4
+- Mu'tazila | Muʿtazila | đề cao lý trí | D4
+- Murji'ah | Murjiʾah |  | D4
+- Qadariyya |  | nhấn mạnh ý chí tự do | D4
+- Jabriyya |  | nhấn mạnh tiền định | D4
+- Jahmi | Jahmis |  | D4
+- Batiniyya | Bāṭiniyya | tìm nghĩa ẩn | D4
+### Phong trào Sunni | Sunni movements |  | D4
+- Salafi | Salafism |  | D4
+- Wahhabi | Wahhabism |  | D4
+- Ahl-i Hadith | Ahl-i Ḥadīth |  | D4
+- Barelvi |  |  | D4
+- Deobandi |  |  | D4
+- Hồi giáo Hiện đại | Islamic modernism |  | D4
+- Huynh đệ Hồi giáo | Muslim Brotherhood | phong trào chính trị tôn giáo | D4
+- Jamaat-e-Islami |  |  | D4
+- Hizmet (Gülen) | Gülen movement |  | D4
+- Hồi giáo Tự do | Liberal Islam |  | D4
+- Chỉ theo Qur'an | Quranism |  | D4
+- Hồi giáo không phái | Non-denominational Muslims |  | D4
+### Shia Mười hai Imam | Twelver Shia |  | D4
+- Trường luật Ja'fari | Jaʿfarī |  | D4
+- Phái Usuli | Uṣūlī |  | D4
+- Phái Akhbari | Akhbarī |  | D4
+### Shia Ismaili | Ismāʿīlism |  | D4
+- Nizari | Nizārīs |  | D4
+- Musta'li | Mustaʿlīs |  | D4
+- Hafizi | Ḥāfiẓīs |  | D4
+- Tayyibi | Ṭayyibīs |  | D4
+- Dawudi Bohra | Dawudi Bohras |  | D4
+- Sulaymani Bohra | Sulaymani Bohras |  | D4
+- Alavi Bohra | Alavi Bohras |  | D4
+- Hebtiah Bohra | Hebtiahs Bohras |  | D4
+- Bảy Imam | Sevener Ismāʿīlīs |  | D4
+- Satpanth |  | pha yếu tố Ấn | D1
+### Shia khác | Other Shia |  | D4
+- Zaydi | Zaydīs |  | D4
+- Alawi | Alawites | ở Syria | D4
+- Alevi | Alevis | ở Thổ Nhĩ Kỳ | D4
+- Ghulat |  | các nhóm tôn sùng quá mức | D4
+- Khurram | Khurramites | pha Hoả giáo, thế kỷ 9 | D20
+- Ali-Illahi | Ali-Illahis |  | D4
+- Hòa bình và Ánh sáng Ahmadi | Ahmadi Religion of Peace and Light |  | D2
+### Khariji và Ibadi | Kharijites |  | D4
+- Ibadi | Ibadis |  | D4
+- Sufri | Sufris |  | D4
+- Nukkari | Nukkārī |  | D4
+- Haruri | Ḥarūrīs |  | D4
+- Azariqa | Azāriqa |  | D4
+- Najdat | Najdāt |  | D4
+- Ajarite | Ajarites |  | D4
+### Ahmadiyya |  | lập 1889 ở Ấn Độ | D4
+- Cộng đồng Ahmadiyya | Ahmadiyya Muslim Community |  | D4
+- Ahmadiyya Lahore | Lahore Ahmadiyya Movement |  | D4
+### Phong trào Hồi giáo da đen Mỹ | African-American Islam |  | D4
+- Đền Khoa học Moor | Moorish Science Temple of America |  | D4
+- Quốc gia Hồi giáo | Nation of Islam |  | D4
+- Hội Hồi giáo Mỹ | American Society of Muslims |  | D4
+- Năm Phần Trăm | Five-Percent Nation |  | D4
+- Quốc gia Hồi giáo Hiệp nhất | United Nation of Islam |  | D4
+- Darul Islam |  |  | D4
+- Ansaaru Allah | Ansaaru Allah Community |  | D4
+- Nuwaubian | Nuwaubian Nation |  | D2
+### Nhóm cứu thế và dung hợp | Messianic and syncretic |  | D4
+- Mahdavia |  |  | D4
+- Zikri | Zikris |  | D4
+- Abangan |  | Hồi giáo pha tục Java | D1
+- Wetu Telu |  | ở Lombok, Indonesia | D1
+- Din-i Ilahi |  | do vua Akbar lập | D1
+- Pagal Panthi | Pagal Panthis |  | D1
+- Chrislam |  | pha Kitô và Hồi giáo | D1
+- Fayzrakhman | Faizrakhmanist | ở Nga | D1
+- Gafatar |  | ở Indonesia | D1
+### Sufi – các dòng tu thần bí | Sufi orders | tìm gần Thượng Đế qua tu luyện | D11
+- Qadiriyya |  | gốc Baghdad | D11
+-- Qadiri-Barkati |  | Ấn Độ, Pakistan | D11
+-- Razawiyya | Razawiyyah | Ấn Độ, Pakistan | D11
+-- Qadiri-Mukhtari |  | Tây Phi | D11
+-- Sarwari Qadiri |  |  | D11
+-- Kasnazani |  |  | D11
+-- Qudusiyah |  |  | D11
+- Rifa'i |  | gốc Wasit | D11
+- Badawiyya | Badawiyyah | Bắc Phi | D11
+- Alwaniyya |  | Yemen | D11
+- Suhrawardiyya |  | gốc Baghdad | D11
+-- Makhdumiyya |  | Ấn Độ, Pakistan | D11
+-- Zayniyya |  | Iran | D11
+-- Jalali |  | Nam Á | D11
+-- Ziya'iyya |  | Ấn Độ, Ba Tư | D11
+- Chishtiyya |  | Ajmer, Ấn Độ | D11
+-- Chishti Nizami | Chishtiyya-Nizamiyya |  | D11
+-- Chishti Sabiri | Chishtiyya-Sabiriyya |  | D11
+-- Chishti Khizri | Chishtiyya-Khizriya |  | D11
+- Kubrawiyya |  | Trung Á | D11
+-- Firdawsiyya |  | Đông Ấn, Bangladesh | D11
+-- Ashrafiyya |  | Ấn Độ | D11
+-- Ya'qubiyah |  | Ấn Độ | D11
+-- Hamadhaniyya |  | Khorasan | D11
+-- Noorbakshia |  |  | D11
+- Naqshbandiyya |  | gốc Bukhara | D11
+-- Mujaddidiyya | Naqshbandiyya-Mujaddidiyya |  | D11
+-- Khalidiyya | Naqshbandiyya-Khalidiyya |  | D11
+-- Abul Ulai | Naqshbandiyya-Abul Ulai |  | D11
+-- Saifia |  |  | D11
+-- Haqqaniyya |  |  | D11
+-- İsmailağa |  |  | D11
+-- Süleymancılar |  |  | D11
+-- Khwajagan |  |  | D11
+-- Khufiyya |  |  | D11
+-- Jahriyya |  |  | D11
+- Shadhiliyya |  | gốc Alexandria | D11
+-- Darqawiyya |  | Maroc | D11
+-- Wafa'iyya |  | Syria, Ai Cập | D11
+-- Dasuqiya-Burhaniya |  | Ai Cập | D11
+-- Zarruqiyya |  | Maroc | D11
+-- Arusiyya |  |  | D11
+-- Alawiyya (Bắc Phi) | Alawiyya |  | D11
+-- Isawiyya |  |  | D11
+-- Nasiriyya |  |  | D11
+-- Hansaliyya |  |  | D11
+-- Karzaziyya |  |  | D11
+-- Karkariya |  |  | D11
+-- Hazmiriyya |  |  | D11
+-- Jilala |  |  | D11
+-- Madyaniyya |  |  | D11
+-- Maryamiyya |  |  | D11
+-- Murabitun |  |  | D11
+- Tijaniyya |  | Bắc và Tây Phi | D11
+- Hamallayya |  |  | D11
+- Sanusiyya |  | Libya | D11
+- Khalwatiyya |  | gốc Herat | D11
+-- Gulshani |  |  | D11
+-- Jerrahi |  |  | D11
+-- Nur Ashki Jerrahi |  |  | D11
+-- Nasuhi |  |  | D11
+-- Rahmaniyya |  |  | D11
+-- Sunbuli |  |  | D11
+-- Ussaki |  |  | D11
+-- Sammaniyya |  |  | D11
+-- Jelveti |  |  | D11
+-- Bayramiye |  |  | D11
+-- Zahediyya |  |  | D11
+- Yasawiyya | Yasawiyyah | Trung Á | D11
+- Mevlevi |  | múa xoay, gốc Konya | D11
+- Bektashi |  | Anatolia | D11
+- Hurufiyya |  | huyền nghĩa chữ cái | D11
+- Ba 'Alawiyya |  | Hadhramaut | D11
+- Amoudiyya |  | Hadhramaut | D11
+- Ni'matullahi | Nimatullahi | Iran | D11
+- Safaviyya |  | Iran | D11
+- Mouride | Muridiyya | Tây Phi | D11
+- Layene |  |  | D11
+- Galibi | Galibi Order |  | D11
+- Idrisiyya |  |  | D11
+- Salihiyya |  |  | D11
+- Khatmiyya |  |  | D11
+- Marufi |  |  | D11
+- Madariyya |  |  | D11
+- Maizbhandari | Maizbhandaria |  | D11
+- Malamatiyya |  |  | D11
+- Rishi | Rishi order |  | D11
+- Shattariyya |  |  | D11
+- Uwaisi |  |  | D11
+- Zahabiya |  |  | D11
+- Akbariyya |  |  | D11
+- Azeemiyya |  |  | D11
+- Fultali |  |  | D11
+- Jaririya |  |  | D11
+- Roshani | Roshani movement | theo Pir Roshan | D11,D20
+- Adawiyya |  |  | D11
+- Qalandariyya |  |  | D11
+- Dar-ul-Ehsan |  |  | D11
+### Tân Sufi và Sufi phương Tây | Western Sufism |  | D11
+- Dòng Inayati | Inayati Order |  | D11
+- Sufi Ruhaniat Quốc tế | Sufi Ruhaniat International |  | D11
+- Sufi Tái định hướng | Sufism Reoriented |  | D11
+- Đường Sufi | The Sufi Way |  | D11
+- Trường Beshara (Chisholme) | Chisholme Institute |  | D11
+- Bawa Muhaiyaddeen | Bawa Muhaiyaddeen Fellowship |  | D11
+- Quỹ Idries Shah | The Idries Shah Foundation |  | D11
+- Subud |  | gốc Indonesia | D2,D11
+- Trường Arica | Arica School |  | D2
+- Vũ điệu Hòa bình Hoàn vũ | Dances of Universal Peace |  | D2
+## Tôn giáo gốc Iran và Lưỡng Hà còn tồn tại | Iranian and Mesopotamian living faiths | Các đạo nhỏ ở Trung Đông, nhiều đạo rất cổ | D20
+### Hoả giáo | Zoroastrianism | thờ Ahura Mazda, do Zarathustra lập | D20
+- Zurvan | Zurvanism | coi Thời gian là gốc | D20
+- Mazdak | Mazdakism | chia sẻ của cải, thời Sasan | D20
+- Behafarid | Behafaridians | thế kỷ 8 | D20
+- Mazdaznan |  | nhóm mới lấy cảm hứng Hoả giáo | D2
+- Mazda giáo | Mazdaism |  | D1
+### Các đạo nhóm nhỏ | Minority faiths |  | D20
+- Mandaean | Mandaeism | lễ rửa trong nước sông | D18,D20
+- Yazidi | Yazidism | của người Kurd | D20
+- Yarsan (Ahl-e Haqq) | Yarsanism | thế kỷ 14, tin Bảy Đấng thánh | D20
+- Druze | Druze faith | tin luân hồi | D20
+- Shamsiyah |  |  | D1
+### Bábi và Bahá'í | Bábism and Baháʼí |  | D20
+- Babi | Bábism | lập 1844 ở Ba Tư | D2,D20
+- Azali | Azalism |  | D2
+- Bahá'í | Baháʼí Faith | mọi tôn giáo chung một gốc | D2,D20
+## Phật giáo | Buddhism | Đạo do Đức Phật Thích Ca lập, ở châu Á rồi khắp thế giới | D5
+### Bộ phái sơ kỳ | Early Buddhist schools | các phái ở Ấn Độ thời đầu | D5
+- Thượng tọa bộ | Sthavira Nikāya |  | D5
+- Đại chúng bộ | Mahāsāṃghika |  | D5
+- Thuyết nhất thiết hữu bộ | Sarvāstivāda |  | D5
+- Tỳ-bà-sa bộ | Vaibhāṣika |  | D5
+- Kinh lượng bộ | Sautrāntika |  | D5
+- Căn bản thuyết nhất thiết hữu bộ | Mūlasarvāstivāda |  | D5
+- Độc tử bộ | Pudgalavāda (Vātsīputrīya) |  | D5
+- Phân biệt thuyết bộ | Vibhajyavāda |  | D5
+- Pháp tạng bộ | Dharmaguptaka |  | D5
+- Thuyết xuất thế bộ | Lokottaravāda |  | D5
+- Chế đa sơn bộ | Caitika |  | D5
+- Thuyết giả bộ | Prajñaptivāda |  | D5
+- Kê dận bộ | Kukkuṭika |  | D5
+### Nam tông (Theravada) | Theravāda | Sri Lanka, Myanmar, Thái, Lào, Campuchia | D5
+- Theravada Sri Lanka | Sri Lankan Theravāda |  | D5
+-- Siam Nikaya |  |  | D5
+-- Amarapura–Ramanna | Amarapura–Rāmañña Nikāya |  | D5
+-- Tu rừng Sri Lanka | Sri Lankan Forest Tradition |  | D5
+-- Delduwa |  |  | D5
+-- Kanduboda |  |  | D5
+-- Tapovana |  |  | D5
+-- Waturawila |  |  | D5
+- Theravada Myanmar | Burmese Theravāda |  | D5
+-- Thudhamma | Sudhammā |  | D5
+-- Shwegyin |  |  | D5
+-- Dvara (Dwara) | Dwara Nikaya |  | D1
+-- Mahadvara | Dhammānudhamma Mahādvāra |  | D5
+-- Muladvara | Dhammavinayānuloma Mūladvāra |  | D5
+-- Anaukchaung Dvara | Anaukchaung Dvāra |  | D5
+-- Hngettwin |  |  | D5
+-- Veluvan | Veḷuvan |  | D5
+-- Ganavimut Kudo | Gaṇavimut Kudo |  | D5
+-- Mahayin | Dhammayutti Nikāya Mahāyin |  | D5
+-- Tai Zawti |  |  | D5
+-- Khun (Tham) | Khun/Tham |  | D5
+- Theravada Thái Lan | Thai Theravāda |  | D5
+-- Đại bộ phái | Maha Nikaya |  | D5
+-- Pháp tông phái | Thammayut Nikaya |  | D5
+-- Tu rừng Thái | Thai Forest Tradition |  | D5
+-- Dhammakaya | Dhammakaya Movement |  | D5
+-- Mahasati | Mahasati meditation | thiền theo động tác | D5
+-- Santi Asoke |  |  | D5
+- Theravada Campuchia | Cambodian Theravāda |  | D5
+- Theravada Lào | Laotian Theravāda |  | D5
+- Theravada người Thái Vân Nam | Dai Theravāda |  | D5
+- Theravada Bangladesh | Bangladeshi Theravāda |  | D5
+-- Sangharaj Nikaya |  |  | D1
+-- Mahasthabir Nikaya |  |  | D1
+- Theravada Nepal | Nepalese Theravāda |  | D5
+- Theravada Mật truyền | Tantric Theravada |  | D5
+- Phong trào Vipassana | Vipassana movement | thiền minh sát | D5
+- Hội Thiền Minh sát (Mỹ) | Insight Meditation Society |  | D2
+### Đại thừa Ấn Độ | Indian Mahāyāna |  | D5
+- Trung quán | Mādhyamaka | dạy về tính không | D5
+- Trung quán Tự lập tông | Svatantrika |  | D5
+- Trung quán Cụ duyên tông | Prasangika |  | D5
+- Duy thức (Du-già hành) | Yogācāra | mọi cảnh do thức biến | D5
+- Du-già Trung quán | Yogācāra-Madhyamaka |  | D5
+- Như Lai tạng | Tathāgatagarbha |  | D5
+### Phật giáo Trung Quốc | Chinese Buddhism |  | D5
+- Tịnh độ tông | Jingtu | niệm Phật A Di Đà | D5
+- Luật tông | Lüzong |  | D5
+- Thành thật tông | Chengshi |  | D5
+- Câu-xá tông | Kosa |  | D5
+- Tam luận tông | Sanlun |  | D5
+- Pháp tướng (Duy thức) tông | Weishi (Faxiang) |  | D5
+- Nhiếp luận tông | Shelun |  | D5
+- Niết-bàn tông | Niepan |  | D5
+- Địa luận tông | Dilun |  | D5
+- Thiên Thai tông | Tiantai |  | D5
+- Hoa Nghiêm tông | Huayan |  | D5
+- Tam giai giáo | Sanjiejiao |  | D5
+- Chân ngôn (Mật) tông | Zhenyan |  | D5
+- Tín ngưỡng Quan Âm | Guanyin Buddhism |  | D5
+- Bạch Vân tông | Baiyunzong |  | D1
+- Phật giáo Nhân gian | Humanistic Buddhism | đạo đi vào đời sống | D5
+- Thiền tông | Chan |  | D5
+-- Đông Sơn pháp môn | East Mountain Teaching |  | D5
+-- Ngưu Đầu thiền | Oxhead school |  | D5
+-- Hà Trạch thiền | Heze school |  | D5
+-- Hồng Châu thiền | Hongzhou school |  | D5
+-- Lâm Tế | Linji school |  | D5
+-- Tào Động | Caodong school |  | D5
+-- Quy Ngưỡng | Guiyang school |  | D5
+-- Vân Môn | Yunmen school |  | D5
+-- Pháp Nhãn | Fayan school |  | D5
+### Phật giáo Triều Tiên – Hàn Quốc | Korean Buddhism |  | D5
+- Thông Phật giáo | Tongbulgyo |  | D5
+- Tịnh độ | Jeongto |  | D5
+- Giới luật tông | Gyeyul |  | D5
+- Tam luận | Samnon |  | D5
+- Pháp tướng | Beopsang |  | D5
+- Niết-bàn | Yeolban |  | D5
+- Viên dung | Wonyung |  | D5
+- Thiên Thai | Cheontae |  | D5
+- Hoa Nghiêm | Hwaeom |  | D5
+- Thiền (Seon) | Seon |  | D5
+- Cửu sơn thiền môn | Nine mountain schools |  | D5
+- Tào Khê tông | Jogye Order |  | D5
+- Thái Cổ tông | Taego Order |  | D5
+- Chân Giác tông | Jingak Order |  | D5
+- Viên Phật giáo | Wonbulgyo | lập đầu thế kỷ 20 ở Hàn | D5
+- Pháp Hoa tông | Beophwa Order |  | D22
+- Nguyên Hiểu tông | Wonhyo Order |  | D22
+- Kwan Um | Kwan Um School of Zen |  | D5
+### Phật giáo Nhật Bản | Japanese Buddhism |  | D5
+- Luật tông | Risshū |  | D5
+- Thành thật tông | Jojitsu |  | D5
+- Câu-xá tông | Kusha |  | D5
+- Tam luận tông | Sanron |  | D5
+- Pháp tướng tông | Hossō |  | D5
+- Hoa Nghiêm tông | Kegon |  | D5
+- Thiên Thai tông | Tendai |  | D5
+- Chân ngôn tông | Shingon | Mật tông Nhật | D5
+-- Cao Dã sơn Chân ngôn | Kōyasan Shingon-shū |  | D5
+-- Chân ngôn Luật tông | Shingon Risshu |  | D5
+-- Phái Buzan | Shingon-shu Buzan-ha |  | D5
+-- Phái Chizan | Shingon-shū Chizan-ha |  | D5
+- Thiền Nhật | Zen |  | D5
+-- Lâm Tế | Rinzai |  | D5
+-- Diệu Tâm tự phái | Myōshin-ji |  | D5
+-- Tào Động | Sōtō |  | D5
+-- Hoàng Bá | Ōbaku |  | D5
+-- Phổ Hóa | Fuke-shū |  | D5
+-- Tam Bảo giáo đoàn | Sanbo Kyodan |  | D5
+- Tịnh độ Nhật | Pure Land |  | D5
+- Nhật Liên tông | Nichiren Buddhism | tụng tên kinh Pháp Hoa | D5
+-- Quốc Trụ hội | Kokuchukai |  | D1
+-- Hiển Chánh hội | Kenshōkai |  | D1
+-- Chánh Tín hội | Shōshinkai |  | D1
+-- Nhật Bản Sơn Diệu Pháp tự | Nipponzan-Myōhōji |  | D1
+- Tu nghiệm đạo | Shugendo | tu khổ hạnh trên núi | D5,D8
+### Kim cương thừa, Mật tông | Vajrayāna | dùng thần chú, ấn, quán tưởng | D5
+- Mật tông Ấn Độ | Indian Esoteric Buddhism |  | D5
+- Phật giáo Newar | Newar Buddhism | Nepal | D5
+- Phật giáo Ari | Ari Buddhism | Myanmar xưa | D5
+- Mật tông Indonesia | Indonesian Esoteric Buddhism |  | D5
+- Mật tông Philippines | Philippine Esoteric Buddhism |  | D5
+- A-xà-lê giáo | Azhaliism | người Bạch, Vân Nam | D5
+- Mật tông Trung Quốc | Chinese Esoteric Buddhism |  | D5
+- Mật tông Hàn | Korean milgyo |  | D5
+- Mật tông Nhật | mikkyō |  | D5
+- Phật giáo Mông Cổ | Mongolian Buddhism |  | D5
+- Phật giáo Bhutan | Bhutanese Buddhism |  | D5
+- Mật tông phương Tây | Western Vajrayāna |  | D5
+- Bongthing giáo | Bongthingism |  | D1
+### Phật giáo Tây Tạng | Tibetan Buddhism |  | D5
+- Ninh Mã | Nyingma | phái cổ nhất | D5
+- Cam Đan | Kadam |  | D5
+- Ca Nhĩ Cư | Kagyu |  | D5
+- Tát Ca | Sakya |  | D5
+- Cách Lỗ | Gelug | dòng của Đạt Lai Lạt Ma | D1
+- Giác Nãng | Jonang |  | D5
+- Bố Đông | Bodong |  | D5
+- Phong trào Bất bộ phái | Rimé movement |  | D5
+- Tịnh độ Tây Tạng | Tibetan Pure Land |  | D5
+- Bôn giáo | Bön | đạo có trước, nay pha Phật giáo | D5
+- Aro gTér |  |  | D5
+- Kim Cương Đạo | Diamond Way |  | D5
+- Tân Cam Đan | New Kadampa Tradition |  | D5
+- Shambhala | Shambhala Buddhism |  | D5
+- Vajradhatu |  |  | D2
+- FPMT |  |  | D5
+- Karma Triyana Dharmachakra |  |  | D2
+### Phong trào Phật giáo mới | New Buddhist movements |  | D5
+- Tân thừa (Ambedkar) | Navayana | người Dalit Ấn Độ | D5
+- Phật giáo Dấn thân | Engaged Buddhism |  | D5
+- Phật giáo Hiện đại hóa | Buddhist modernism |  | D5
+- Tam Bảo (Triratna) | Triratna Buddhist Community |  | D5
+- Chân Phật tông | True Buddha School | pha Mật tông và Đạo giáo | D5
+- Quán Âm pháp môn | Guanyin Famen |  | D5
+- Như Lai tông | Rulaizong |  | D5
+- Sáng Giá Học hội | Soka Gakkai | dòng Nhật Liên | D2
+- Lập Chánh Giao Thành hội | Risshō Kōsei Kai |  | D2
+- Linh Hữu hội | Reiyūkai |  | D1
+- Chân Như uyển | Shinnyo-en |  | D5
+- A Hàm tông | Agon Shu |  | D5
+- Giải Thoát hội | Gedatsukai |  | D5
+- Pháp chi Hoa | Ho No Hana |  | D5
+- Aum Shinrikyo |  | gây vụ khí độc Tokyo 1995 | D5
+- Hikari no Wa |  | tách từ Aum | D2
+- Diệu Đạo hội | Myōdōkai Kyōdan |  | D1
+- Buddhayana |  |  | D2
+## Ấn Độ giáo | Hinduism | Hệ tôn giáo lớn nhất Ấn Độ, thờ nhiều dạng thần | D6
+### Vishnu giáo | Vaishnavism | thờ Vishnu, Krishna, Rama | D6
+- Sri Vaishnava | Sri Vaishnavism |  | D6
+-- Vadakalai |  | nhánh Bắc | D6
+-- Tenkalai |  | nhánh Nam | D6
+- Ramanandi | Ramanandi Sampradaya | thờ Rama | D6
+- Brahma Sampradaya |  |  | D6
+-- Haridasa |  |  | D6
+-- Sadh | Sadh Vaishnavism |  | D6
+-- Gaudiya | Gaudiya Vaishnavism | theo Chaitanya, Bengal | D6
+-- Gaudiya Math |  |  | D6
+-- Gaudiya Mission |  |  | D6
+-- Gaudiya Vedanta Samiti |  |  | D6
+-- Hare Krishna (ISKCON) | ISKCON |  | D6
+-- Phục hưng ISKCON | ISKCON Revival Movement |  | D6
+-- Khoa học Bản thể | Science of Identity Foundation |  | D6
+-- Sri Chaitanya Saraswat | Sri Chaitanya Saraswat Math |  | D6
+-- Vaishnava Manipur | Manipuri Vaishnavism |  | D6
+-- Mahanam | Mahanam Sampradaya |  | D6
+- Nimbarka | Nimbarka Sampradaya |  | D6
+- Rudra | Rudra Sampradaya |  | D6
+- Pushtimarg |  | con đường ân sủng | D6
+- Warkari | Warkari Sampradaya | hành hương, Maharashtra | D6
+- Swaminarayan | Swaminarayan Sampradaya |  | D6
+- Balmiki | Balmikism |  | D6
+- Bishnoi | Bishnoi Panth | nổi tiếng bảo vệ thiên nhiên | D6
+- Ekasarana | Ekasarana Dharma | Assam | D6
+- Kapadi | Kapadi Sampradaya |  | D6
+- Mahanubhava | Mahanubhava Panth |  | D6
+- Jagannath | Odia Vaishnavism |  | D6
+- Pranami | Pranami Sampradaya |  | D6
+- Radha Vallabh | Radha Vallabh Sampradaya |  | D6
+- Ramsnehi | Ramsnehi Sampradaya |  | D6
+- Vaishnava Sahajiya | Vaishnava-Sahajiya |  | D6
+- Bhagavata |  |  | D6
+- Pancharatra |  |  | D6
+- Vaikhanasa |  |  | D6
+- Lokhimon |  |  | D6
+### Shiva giáo | Shaivism | thờ Shiva | D6
+- Aghori |  | khổ hạnh nơi bãi thiêu | D6
+- Kalamukha |  |  | D6
+- Kapalika |  | mang bát sọ người | D6
+- Pashupata | Pashupata Shaivism |  | D6
+- Shaiva Kashmir | Kashmir Shaivism |  | D6
+- Trika |  |  | D6
+- Kubjika |  |  | D6
+- Nath |  | dòng du-già sư | D6
+-- Adinath | Adinath Sampradaya |  | D6
+-- Inchegeri | Inchegeri Sampradaya |  | D6
+- Shaiva Siddhanta |  |  | D6
+-- Nandinatha | Nandinatha Sampradaya |  | D6
+-- Meykandar | Meykandar Sampradaya |  | D6
+-- Hội Thánh Saiva Siddhanta | Saiva Siddhanta Church |  | D2
+- Shiva Bất nhị | Shiva Advaita |  | D6
+- Lingayat | Lingayatism | đeo linga nhỏ, Karnataka | D6
+- Veerashaiva |  |  | D6
+- Ayyan giáo | Aaiyyanism |  | D6
+### Shakti giáo | Shaktism | thờ Nữ thần | D6
+- Dòng Kali | Kalikula |  | D6
+- Dòng Sri (Shri Vidya) | Srikula |  | D6
+- Shakti vùng Caribê | Caribbean Shaktism |  | D6
+- Mật giáo Tantra | Tantra |  | D1
+### Smarta | Smartism | thờ năm vị thần ngang nhau | D6
+- Tu viện Sringeri | Sringeri Sharada Peetham |  | D6
+- Tu viện Kanchi | Kanchi Kamakoti Peetham |  | D6
+- Tu viện Puri | Puri Govardhan Math |  | D6
+- Tu viện Dwarka | Dwaraka Sharada Peetham |  | D6
+- Tu viện Jyotir | Jyotir Math |  | D6
+### Các phái khác | Other Hindu traditions |  | D6
+- Ganapatya |  | thờ Ganesha | D6
+- Saura | Sauras | thờ thần Mặt trời | D6
+- Kaumaram |  | thờ thần Kumara | D6
+- Dattatreya | Dattatreya Sampradaya |  | D6
+- Avadhuta | Avadhuta Tradition |  | D6
+- Shrauta (nghi lễ Veda) | Shrauta |  | D6
+- Shrauta Nambudiri | Nambudiri Shrauta | Kerala | D6
+- Ấn giáo dân gian | Folk Hinduism |  | D6
+- Phong trào Bhakti | Bhakti movement | sùng kính thần bằng tình yêu | D6
+- Ấn giáo Bali (Agama Hindu Dharma) | Balinese Hinduism | Indonesia | D6
+- Halumatha |  |  | D1
+### Triết phái | Darshana | sáu phái cổ và các nhánh Vedanta | D6
+- Số luận | Samkhya |  | D6
+- Du-già | Yoga |  | D6
+- Chính lý | Nyaya |  | D6
+- Thắng luận | Vaisheshika |  | D6
+- Di-man-sai | Mimamsa |  | D6
+- Phệ-đàn-đa | Vedanta |  | D6
+-- Bất nhị | Advaita Vedanta |  | D6
+-- Bất nhị có phân biệt | Vishishtadvaita |  | D6
+-- Nhị nguyên | Dvaita Vedanta |  | D6
+-- Dị biệt và bất dị | Bhedabheda |  | D6
+-- Bất nhị thuần túy | Shuddhadvaita |  | D6
+-- Akshar-Purushottam | Akshar-Purushottam Darshan |  | D6
+-- Tái nhận biết | Pratyabhijna |  | D6
+-- Tân Chính lý | Navya Nyaya |  | D6
+### Sant Mat và Radha Soami | Sant Mat | con đường các thánh, thiền ánh sáng và âm thanh | D6
+- Radha Soami |  | Shiv Dayal Singh lập 1861 | D2,D13
+- Radha Soami Beas | Radha Soami Satsang Beas |  | D2
+- Radha Soami Dayalbagh | Radha Soami Satsang Dayalbagh |  | D2
+- Radha Swami Dinod | Radha Swami Satsang, Dinod |  | D1
+- Ruhani Satsang |  |  | D2
+- Khoa học Tâm linh | Science of Spirituality |  | D1
+- Advait Mat |  |  | D6
+- Dera Sacha Sauda |  |  | D1
+- Manavta Mandir |  |  | D1
+- Eckankar |  | Mỹ, du hành linh hồn | D2
+- Elan Vital |  | trước gọi Divine Light Mission | D2
+- Bậc thầy Cổ xưa | Ancient Teachings of the Masters |  | D2
+- Nhận thức Nội tâm | Movement of Spiritual Inner Awareness |  | D2
+### Cải cách và phong trào mới | Hindu reform and new movements |  | D6
+- Brahmo Samaj |  | lập 1828, bỏ thờ tượng | D6
+- Sadharan Brahmo Samaj |  |  | D2
+- Adi Dharm |  |  | D1
+- Arya Samaj |  | trở về Veda, 1875 | D6
+- Prarthana Samaj |  |  | D6
+- Hội Ramakrishna | Ramakrishna Mission |  | D6
+- Hội Vedanta | International Vedanta Society |  | D6
+- Ananda Marga |  |  | D6
+- Ananda | Ananda movement |  | D2
+- Ananda Ashrama |  |  | D6
+- Nghệ thuật Sống | Art of Living Foundation |  | D6
+- Ayyavazhi |  | Nam Ấn | D6
+- Brahma Kumaris |  | do phụ nữ dẫn dắt | D6
+- Chinmaya | Chinmaya Mission |  | D6
+- Datta Yoga |  |  | D6
+- Đời sống Thiêng liêng | Divine Life Society |  | D6
+- Quỹ Hanuman | Hanuman Foundation |  | D6
+- Viện Himalaya | Himalayan Institute |  | D6
+- Isha | Isha Foundation |  | D6
+- Kriya Yoga | Kriya Yoga Centers |  | D6
+- Mahima Dharma |  |  | D6
+- Mẹ Amma | Mata Amritanandamayi Math |  | D6
+- Matua | Matua Mahasangha |  | D6
+- Meivazhi |  |  | D6
+- Narayana Dharma |  |  | D6
+- Nilachala Saraswata | Nilachala Saraswata Sangha |  | D6
+- Oneness | Oneness Movement |  | D6
+- Sahaja Yoga |  |  | D6
+- Sathya Sai Baba | Sathya Sai Baba movement |  | D6
+- Shirdi Sai Baba | Shirdi Sai Baba movement |  | D6
+- Satsang |  |  | D6
+- Trường Triết học và Kinh tế | School of Philosophy and Economic Science |  | D6
+- Tự Chứng (SRF) | Self-Realization Fellowship | do Yogananda lập | D6
+- Ram Chandra | Shri Ram Chandra Mission |  | D6
+- Mẹ Anandamayi | Shree Shree Anandamayee Sangha |  | D6
+- Siddha Yoga |  |  | D6
+- Sivananda | Sivananda Yoga Vedanta Centres |  | D6
+- Đạo tràng Aurobindo | Sri Aurobindo Ashram |  | D6
+- Sri Chinmoy | Sri Chinmoy Centres |  | D6
+- Đạo tràng Ramana | Sri Ramana Ashram |  | D6
+- Swadhyay | Swadhyay Parivar |  | D6
+- Thiền Siêu việt | Transcendental Meditation |  | D6
+- Osho (Rajneesh) | Rajneesh movement |  | D2
+- Meher Baba | Meher Baba followers |  | D2
+- Adidam |  |  | D2
+- Kripalu | Kripalu Center |  | D2
+- Krishnamurti | Krishnamurti Foundations |  | D2
+- Aumism |  | ở Pháp, pha nhiều đạo | D2
+## Kỳ Na giáo | Jainism | Đạo Ấn Độ cổ, đề cao không sát sinh | D12
+### Thiên y phái (khỏa thân) | Digambara | tu sĩ không mặc áo | D12
+- Mula Sangh |  | tăng đoàn gốc cổ | D12
+- Kashtha Sangha |  |  | D12
+- Nanditat Gaccha | Nanditat gachchha |  | D12
+- Terapanth Digambara | Digambara Terapanth | cải cách thế kỷ 17 | D12
+- Bispanthi |  |  | D12
+- Taran Panth |  | không thờ tượng | D12
+- Kanji Panth |  |  | D12
+- Yapaniya |  | đã mất | D12
+### Bạch y phái | Śvetāmbara | tu sĩ mặc áo trắng | D12
+- Thờ tượng | Murtipujaka |  | D12
+-- Tapa Gaccha |  | dòng lớn nhất | D12
+-- Kharatara Gaccha |  |  | D12
+-- Ancala Gaccha |  |  | D12
+-- Parsvacandra Gaccha |  |  | D12
+-- Tristutik Gaccha |  |  | D12
+-- Chaityavasi | Chaityavasis | tu sĩ sống trong đền | D12
+- Không đền thờ | Sthānakavāsī |  | D12
+-- Khambhat | Khambhat Sampraday |  | D12
+-- Dariyapuri | Dariyapuri Sampraday |  | D12
+-- Bavish Tola | Bavish Tola Sampraday |  | D12
+-- Gondal | Gondal Sampraday |  | D12
+-- Limbdi | Limbdi Sampraday |  | D12
+-- Barwala-Botad | Barwala-Batod Sampraday |  | D12
+- Lonka | Lonka sect | thế kỷ 15, bỏ tượng | D12
+- Terapanth Bạch y | Śvetāmbara Terapanth | Acharya Bhikshu lập | D12
+### Phong trào cư sĩ | Lay movements |  | D12
+- Raj Bhakta Marg |  | theo Shrimad Rajchandra | D12
+- Akram Vignan | Akram Vignan Movement | theo Dada Bhagwan | D12
+## Đạo Sikh | Sikhism | Đạo ở Punjab, tin một Thượng Đế, theo các Guru | D13
+### Khalsa và các dòng gần chính thống | Khalsa and orders |  | D13
+- Khalsa |  | tín đồ đã làm lễ nhập | D13
+- Sahajdhari |  | theo dần, chưa nhập Khalsa | D13
+- Nanakpanthi |  | theo Guru Nanak | D13
+- Tat Khalsa |  |  | D13
+- Nihang | Nihangs | dòng chiến binh | D13
+-- Budha Dal |  |  | D13
+-- Tarna Dal |  |  | D13
+-- Bidhi Chand Dal | Bhidi Chand Dal |  | D13
+-- Ranghreta Dal |  |  | D13
+- Damdami Taksal |  | trường dạy kinh | D13
+- Akhand Kirtani Jatha |  | nhóm hát thánh ca | D13
+- Nanaksar | Nanaksari |  | D13
+- Dòng Bhai Daya Singh | Bhai Daya Singh Samparda |  | D13
+- Nishkam Sevak Jatha | Guru Nanak Nishkam Sevak Jatha | phục vụ không vụ lợi | D13
+- 3HO |  | yoga Kundalini, Mỹ | D2,D13,D24
+### Dòng tu sĩ | Ascetic orders |  | D13
+- Udasi |  | theo Sri Chand | D13
+- Nirmala |  |  | D13
+- Sewapanthi |  | phục vụ, bất bạo động | D13
+- Suthrashahi | Suthrashahis |  | D13
+- Jagiasi |  |  | D13
+### Nhóm tách hoặc bị coi ngoài chính thống | Heterodox groups | theo nguồn D13 | D13
+- Namdhari (Kuka) | Namdhari | tin còn Guru sống | D13
+- Nirankari |  |  | D13
+- Sant Nirankari |  |  | D13
+- Mina | Minas |  | D13
+- Ramraiya | Ramraiyas |  | D13
+- Dhirmalia | Dhirmalias |  | D13
+- Hindali | Hindalis |  | D13
+- Gangushahi | Gangushahis |  | D13
+- Sanwal Shahi | Sanwal Shahis |  | D13
+- Satkartaria | Satkartarias |  | D13
+- Bandai | Bandais |  | D13
+- Gulab Raiya | Gulab Raiyas |  | D13
+- Gulabdasia |  |  | D13
+- Sarvaria |  |  | D13
+- Sanatan Sikh | Sanatan Sikhs |  | D13
+- Neeldhari | Neeldharis |  | D13
+- Kala Afghana | Kala Afghana sect |  | D13
+- Bhaniara Dera |  |  | D13
+- Masand | Masands |  | D13
+- Ravidassia |  | nay là đạo riêng | D13
+## Đạo giáo | Taoism | Đạo Trung Quốc thờ Đạo, cầu trường sinh | D9
+### Phái cổ | Early schools |  | D9
+- Ngũ Đấu Mễ đạo | 五斗米道 |  | D9
+- Thiên Sư đạo | 天师道 | Trương Đạo Lăng lập | D9
+- Thái Bình đạo | 太平道 |  | D9
+- Thượng Thanh phái | 上清派 | thiền quán tưởng | D9
+- Mao Sơn tông | 茅山宗 |  | D9
+- Linh Bảo phái | 靈寳派 | nghi lễ cứu độ | D9
+- Lý gia đạo | 李家道 |  | D9
+- Bạch gia đạo | 帛家道 |  | D9
+- Tam Hoàng | 三皇 | dòng bùa và kinh cổ | D9
+- Lâu Quán phái | 樓觀派 |  | D9
+### Chính Nhất | 正一道 | đạo sĩ được lấy vợ, làm lễ | D9
+- Long Hổ tông | 龍虎宗 |  | D9
+- Các Tạo tông | 閣皂宗 |  | D9
+- Huyền giáo | 玄教 |  | D9
+### Lôi pháp và nghi lễ đời Tống | Song ritual schools |  | D9
+- Thiên Tâm | 天心 |  | D9
+- Thần Tiêu | 神霄 |  | D9
+- Thanh Vi | 清微 |  | D9
+- Đông Hoa | 東華 |  | D9
+- Tịnh Minh | 淨明 |  | D9
+- Chân Đại đạo | 真大道 |  | D9
+- Thái Nhất đạo | 太一道 |  | D9
+### Toàn Chân | 全真道 | tu trong đạo quán, luyện nội đan | D9
+- Long Môn phái | 龍門派 |  | D9
+- Ngộ Tiên phái | 遇仙派 |  | D9
+- Nam Vô phái | 南無派 |  | D9
+- Tùy Sơn phái | 隨山派 |  | D9
+- Du Sơn phái | 崳山派 |  | D9
+- Hoa Sơn phái | 華山派 |  | D9
+- Thanh Tịnh phái | 清靜派 |  | D9
+- Kim Sơn phái | 金山派 |  | D9
+- Lao Sơn phái | 嶗山派 |  | D9
+- Thuần Dương phái | 纯阳派 |  | D9
+- Cửu Cung Sơn phái | 九宮山派 |  | D9
+- Lão Hoa Sơn phái | 老華山派 |  | D9
+### Nội đan | 內丹 | luyện khí trong thân | D9
+- Kim Đan phái | 金丹派 |  | D9
+- Nam tông | 南宗 |  | D9
+- Đông phái | 東派 |  | D9
+- Tây phái | 西派 |  | D9
+- Ngũ Liễu phái | 伍柳派 |  | D9
+- Tam Phong phái | 三豐派 | gắn với Trương Tam Phong | D9
+### Phái theo núi và khác | Mountain lineages |  | D9
+- Võ Đang đạo | 武當道 |  | D9
+- Võ Đang bản sơn phái | 武當本山派 |  | D9
+- Côn Luân phái | 崑崙派 |  | D9
+- Nga My Bạch Viên phái | 峨眉白猿派 |  | D9
+## Nho giáo như tôn giáo | Confucianism | Đạo học của Khổng Tử, có phần thờ cúng | D1
+### Các dòng | Schools |  | D1
+- Lễ giáo Nho | Confucian ritual religion |  | D1
+- Kim văn | New Text |  | D1
+- Cổ văn | Old Text |  | D1
+- Hán học | Han Learning |  | D1
+- Tống Nho | Neo-Confucianism |  | D1
+- Tân Nho gia | New Confucianism |  | D1
+- Phong trào Đông Lâm | Donglin movement |  | D1
+- Nho học Lĩnh Nam | Lingnan Confucianism |  | D1
+- Nho giáo Triều Tiên | Korean Confucianism |  | D1,D22
+- Thái Cốc học phái | Taigu school |  | D1
+- Thiên Tổ giáo | Tianzuism |  | D1
+- Khổng giáo hội | 孔教会 |  | D14
+- Nho giáo hội | 儒教会 |  | D14
+## Tôn giáo dân gian và giáo môn cứu thế Trung Hoa | Chinese folk and salvationist religions | Các đạo dân gian Trung Quốc và Đài Loan | D14
+### Tín ngưỡng dân gian | Chinese folk religion | thờ tổ tiên và thần làng | D1
+- Na giáo dân gian | Nuo folk religion | lễ đeo mặt nạ | D1
+### Dòng Bạch Liên và La giáo | White Lotus and Luo | các giáo môn cổ | D14
+- Bạch Liên giáo | 白蓮教 |  | D14
+- Di Lặc giáo | 弥勒教 |  | D14
+- La giáo | 罗教 |  | D14
+- Đại Thừa giáo | 大乘教 |  | D14
+- Kê Túc Sơn Đại Thừa giáo | 鸡足山大乘教 |  | D14
+- Viên Đốn giáo | 圆顿教 |  | D14
+- Hoàng Thiên đạo | 黃天道 |  | D14
+- Hoằng Dương giáo | 弘阳教 |  | D14
+- Hồng Dương giáo | 紅陽教 |  | D14
+- Hỗn Nguyên giáo | 混元教 |  | D14
+- Bát Quái đạo | 八卦道 |  | D14
+- Đăng Hoa giáo | 燈花教 |  | D14
+- Trai giáo | 斋教 | nhóm ăn chay | D14
+- Thanh Liên giáo | 青莲教 |  | D14
+- Mạt Hậu Nhất Trước giáo | 末後一著教 |  | D14
+- Tam Nhất giáo | 三一教 | hợp Nho, Phật, Đạo | D14
+- Thái Thượng hội | 太上会 |  | D14
+- Thái Thượng môn | 太上门 |  | D14
+- Thiên Địa môn | 天地門 |  | D14
+- Cửu Cung đạo | 九宫道 |  | D14
+- Chân Không đạo | 真空道 |  | D14
+### Dòng Tiên Thiên đạo | Xiantiandao |  | D14
+- Tiên Thiên đạo | 先天道 |  | D14
+- Hậu Thiên đạo | 后天道 |  | D14
+- Nhất Quán đạo | 一貫道 |  | D14
+- Đồng Thiện xã | 同善社 |  | D14
+- Quy Nhất đạo | 皈依道 |  | D14
+- Quy Căn đạo | 归根道 |  | D14
+- Viên Minh đạo | 圆明道 |  | D14
+- Dao Trì đạo | 瑤池道 |  | D14
+- Thánh đạo | 圣道 |  | D14
+- Nhất Tâm Thiên đạo Long Hoa hội | 一心天道龙华会 |  | D14
+### Giáo môn thời cận đại | Modern redemptive societies |  | D14
+- Tại Lý giáo | 在理教 | kiêng rượu và thuốc phiện | D14
+- Đạo viện | 道院 |  | D14
+- Đạo đức học xã | 道德学社 |  | D14
+- Vạn quốc đạo đức hội | 万国道德会 |  | D14
+- Cứu Thế giáo | 救世教 |  | D14
+- Ngộ Thiện xã | 悟善社 |  | D14
+- Tẩy Tâm xã | 洗心社 |  | D14
+- Đức giáo hội | 德教会 | ở Đông Nam Á | D14
+- Thiên Đức thánh giáo | 天德圣教 |  | D14
+- Thiên Đế giáo | 天帝教 | ở Đài Loan | D14
+- Nho tông thần giáo | 儒宗神教 | cầu cơ giáng bút | D14
+- Hiên Viên đạo | 轩辕道 |  | D14
+- Huyền Môn Chân tông | 玄门真宗 |  | D14
+- Duy Tâm giáo | 唯心教 |  | D14
+- Duy Tâm Thánh giáo | 唯心聖教 | ở Đài Loan | D14
+- Đại Đồng hội | 大同会 |  | D14
+- Đại Dịch giáo | 大易教 |  | D14
+- Trung Hoa Thánh giáo | 中华圣教 |  | D14
+- Vũ trụ Di Lặc Hoàng giáo | 宇宙弥勒皇教 |  | D14
+### Các đạo nhỏ khác | Minor sects |  | D14
+- Đại Thánh đạo | 大圣道 |  | D14
+- Quỵ Hương đạo | 跪香道 |  | D14
+- Hồng Tam giáo | 红三教 |  | D14
+- Hoàng Cực đạo | 皇极道 |  | D14
+- Hoàng Tiên đạo | 黄仙道 |  | D14
+- Hoa Trai đạo | 华斋道 |  | D14
+- Cựu Căn đạo | 旧根道 |  | D14
+- Lão Quân đạo | 老君道 |  | D14
+- Lão Nhân đạo | 老人道 |  | D14
+- Ly Sơn Lão Mẫu giáo | 骊山老母教 |  | D14
+- Phổ Hóa môn | 普化门 |  | D14
+- Phổ Tế đạo | 普济道 |  | D14
+- Phổ Độ giáo | 普度教 |  | D14
+- Phổ Độ đạo | 普度道 |  | D14
+- Tam Phong đạo | 三峰道 |  | D14
+- Thánh Tiên đạo | 圣仙道 |  | D14
+- Thần Môn đạo | 神门道 |  | D14
+- Tứ Phương đạo | 四方道 |  | D14
+- Thiên Quang đạo | 天光道 |  | D14
+- Thiên Hoa đạo | 天花道 |  | D14
+- Thiên Minh đạo | 天明道 |  | D14
+- Thiên Tiên Miếu đạo | 天仙庙道 |  | D14
+- Vạn Toàn đạo | 万全道 |  | D14
+- Ngọc Hư môn | 玉虚门 |  | D14
+- Trung Phương đạo | 中方道 |  | D14
+- Trung Dung đạo | 中庸道 |  | D14
+- Trung Hiếu Thiên phủ | 忠孝天府 |  | D14
+- Tiêu Dao phái | 逍遥派 |  | D14
+### Hội kín có màu sắc tôn giáo | Sworn societies |  | D14
+- Thiên Địa hội | 天地会 |  | D14
+- Đại Đao hội | 大刀会 |  | D14
+- Tiểu Đao hội | 小刀会 |  | D14
+- Hoàng Sa hội | Yellow Sand Society |  | D1
+### Khí công và nhóm mới | Qigong movements |  | D14
+- Khí công | 气功 | luyện thở và động tác | D14
+- Pháp Luân Công | 法轮功 | lập 1992, bị cấm ở Trung Quốc | D2,D14,D23
+## Thần đạo | Shinto | Đạo bản địa Nhật Bản, thờ các thần kami | D8
+### Thần đạo pha Phật giáo | Buddhist-influenced Shintō |  | D8
+- Lưỡng Bộ Thần đạo | Ryōbu Shintō | gắn Chân ngôn tông | D8
+- Sơn Vương Thần đạo | Sannō Shintō | gắn Thiên Thai tông | D8
+- Tam Luân lưu Thần đạo | Miwa-ryū Shintō |  | D8
+- Ngự Lưu Thần đạo | Goryū Shintō |  | D8
+- Vân Truyền Thần đạo | Unden Shintō |  | D8
+- Pháp Hoa Thần đạo | Hokke Shintō |  | D8
+- Thái Tử lưu Thần đạo | Taishi-ryū Shintō |  | D8
+- Linh Tông Thần đạo | Reisō Shintō |  | D8
+- Canh Thân (Koshin) | Kōshin | thức đêm theo tục Đạo giáo | D8
+### Thần đạo dòng họ | Hereditary lineages |  | D8
+- Bạch Xuyên Thần đạo | Hakke (Shirakawa) Shintō |  | D8
+- Y Thế Thần đạo | Ise (Watarai) Shintō |  | D8
+- Cát Điền Thần đạo | Yoshida Shintō |  | D8
+- Thổ Ngự Môn Thần đạo | Tsuchimikado Shintō | gắn Âm Dương đạo | D8
+- Kỵ Bộ Thần đạo | Inbe Shintō |  | D8
+- Quất gia Thần đạo | Kikke Shintō |  | D8
+- Vật Bộ Thần đạo | Mononobe Shintō |  | D8
+- Đối Mã Thần đạo | Tsushima Shintō |  | D8
+- Ô Truyền Thần đạo | Uden Shintō |  | D8
+- Sơn Ấm Thần đạo | Yamakage Shintō |  | D8
+- Gia truyền Thần đạo | Kaden Shintō |  | D8
+### Thần đạo pha Nho giáo | Confucian Shintō |  | D8
+- Thùy Gia Thần đạo | Suika Shintō |  | D8
+- Lý Đương Tâm Địa Thần đạo | Ritō Shinchi Shintō |  | D8
+- Chính Thân Đinh Thần đạo | Ōgimachi Shintō |  | D8
+- Cát Xuyên Thần đạo | Yoshikawa Shintō |  | D8
+### Mười ba giáo phái Thần đạo | Thirteen Shinto sects | được công nhận trước chiến tranh | D8
+- Hắc Trụ giáo | Kurozumikyō | thờ Mặt trời | D8
+- Kim Quang giáo | Konkōkyō |  | D8
+- Thiên Lý giáo | Tenrikyō | do bà Nakayama Miki lập | D8
+- Phù Tang giáo | Fuso-kyo | tín ngưỡng núi Phú Sĩ | D8
+- Thực Hành giáo | Jikkō kyō | tín ngưỡng núi Phú Sĩ | D8
+- Ngự Nhạc giáo | Ontakekyō | tín ngưỡng núi Ontake | D8
+- Xuất Vân Đại Xã giáo | Izumo Ōyashirokyō |  | D8
+- Khế giáo | Misogikyō | tẩy uế bằng nước | D8
+- Thần Lý giáo | Shinrikyo |  | D8
+- Thần Tập giáo | Shinshūkyō |  | D8
+- Thần đạo Tu Thành phái | Shinto Shusei-ha |  | D8
+- Thần đạo Đại giáo | Shintō Taikyō |  | D8
+- Thần đạo Đại Thành giáo | Shintō Taiseikyō |  | D8
+### Dòng Đại Bản | Ōmoto lineage | các đạo mới từ Oomoto | D8
+- Đại Bản giáo | Ōmoto | lập 1899 | D2,D8
+- Ananai giáo | Ananaikyō |  | D8
+- Bạch Quang Chân Hoành hội | Byakkō Shinkōkai | cầu hòa bình thế giới | D8
+- Sinh Trưởng chi Gia | Seichō no Ie |  | D8
+- Thế giới Cứu Thế giáo | Sekai Kyūseikyō | Okada Mokichi lập | D8
+-- Thần Từ Tú Minh hội | Shinji Shūmeikai |  | D8
+-- Thế giới Chân Quang | Sekai Mahikari Bunmei Kyōdan | ban ánh sáng bằng tay | D8
+-- Sùng giáo Chân Quang | Sūkyō Mahikari |  | D8
+-- Sinh Minh giáo | Seimeikyō |  | D8
+-- Cứu Thế Chủ giáo | Kyūseishukyō |  | D8
+-- Tự Vi Đường | Jieidō |  | D8
+-- Cứu chi Quang | Sukui no Hikari Kyōdan |  | D8
+### Dòng Thiên Lý giáo | Tenrikyō offshoots |  | D8
+- Honmichi |  |  | D8
+- Honbushin |  |  | D8
+- Ōkanmichi |  |  | D8
+- Kami Ichijōkyō |  |  | D8
+### Các đạo mới gốc Thần đạo | Shinto new religions | nhiều nhóm nhỏ thế kỷ 19–20 | D8
+- PL Giáo đoàn | PL Kyōdan |  | D8
+- Thiên Chiếu Hoàng Đại Thần Cung giáo | Tenshō Kōtai Jingūkyō | đạo múa, bà Kitamura Sayo | D8
+- Thiện Lân giáo | Zenrinkyō |  | D8
+- World Mate |  |  | D8
+- Thần Linh giáo | Shinreikyō |  | D8
+- Viên Ứng giáo | Ennōkyō |  | D8
+- Hoàn Sơn giáo | Maruyamakyō |  | D8
+- Liên Môn giáo | Renmonkyō |  | D8
+- Thái Linh Đạo | Taireidō |  | D8
+- Đại Hòa giáo | Yamatokyō |  | D8
+- Thái Hòa giáo đoàn | Taiwa Kyōdan |  | D8
+- Đức Quang giáo | Tokumitsukyō |  | D8
+- Chân chi Đạo | Makoto no Michi |  | D8
+- Thần Minh Ái Tâm hội | Shinmei Aishinkai |  | D8
+- Tu Dưỡng đoàn Phụng Thành hội | Shūyōdan Hōseikai |  | D8
+- Linh Ba chi Quang | Reiha no Hikari Kyōkai |  | D8
+- Tùng Lục Thần đạo Đại Hòa Sơn | Shōroku Shintō Yamatoyama |  | D8
+- Tamamitsu | Tamamitsu Jinja |  | D8
+- Chūshinkai |  |  | D8
+- Daihizenkyō |  |  | D8
+- Hikari Kyōkai |  |  | D8
+- Hizuki no Miya |  |  | D8
+- Izumokyō |  |  | D8
+- Jingūkyō |  |  | D8
+- Kannagarakyō |  |  | D8
+- Kuzuryū Taisha |  |  | D8
+- Mitamakyō |  |  | D8
+- Miyaji Shinsendō |  | pha Đạo giáo | D8
+- Nikkōkyō |  |  | D8
+- Ōmiwakyō |  |  | D8
+- Ōyamanezu no Mikoto | Ōyamanezu no Mikoto Shinji Kyōkai |  | D8
+- Samuhara | Samuhara Jinja |  | D8
+- Sekai Shindōkyō |  |  | D8
+- Shindō Tenkōkyo |  |  | D8
+- Shinreikai | Shinreikai Kyōdan |  | D8
+- Soshindō |  |  | D8
+- Subikari Kōha | Subikari Kōha Sekai Shindan |  | D8
+- Sumerakyō |  |  | D8
+- Ten'onkyo |  |  | D8
+- Tenchikyō |  |  | D8
+- Tengenkyō |  |  | D8
+- Tenjōkyō |  |  | D8
+- Tenkōkyō |  |  | D8
+- Tenshōkyō |  |  | D8
+- Tenshūkyō |  |  | D8
+- Tenshindō | Tenshindō Kyōdan |  | D8
+- Amatsukyō | Kōso Kōtai Jingū Amatsukyō | dựa văn bản Takeuchi | D8
+### Cổ Thần đạo và Lưu Cầu | Koshintō and Ryukyuan |  | D8
+- Koshintō Senpōkyō |  |  | D8
+- Tensenku Monkyō |  | gốc Ryukyu | D8
+- Ijun |  | ở Okinawa | D1
+### Đạo mới Nhật khác | Other Japanese new religions |  | D8
+- Khoa học Hạnh phúc | Happy Science | lập 1986 | D2
+- Tâm học | Shingaku |  | D1
+- Đông Cửu Nhĩ giáo | Higashikuni-kyo |  | D1
+- Đạo hội | Dōkai |  | D1
+- Reiki |  | đặt tay, theo niềm tin của nhóm | D2
+## Tôn giáo Triều Tiên – Hàn Quốc | Korean religions | Đạo bản địa và đạo mới ở bán đảo Triều Tiên | D22
+### Đồng cốt Hàn | Korean shamanism | tín ngưỡng dân gian cổ nhất | D22
+- Mudang |  | nữ đồng làm lễ | D22
+- Thờ Quan Vương | Gwanwang worship |  | D22
+### Đạo mới Hàn Quốc | Korean new religions |  | D22
+- Đông học | Donghak |  | D22
+- Thiên Đạo giáo | Cheondogyo | phát triển từ Đông học | D22
+- Đàn Quân giáo | Dangunism | thờ vua tổ Dangun | D1
+- Tư tưởng Chủ thể | Juche | có nguồn coi như quốc giáo Triều Tiên | D22

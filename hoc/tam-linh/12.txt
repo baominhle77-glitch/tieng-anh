@@ -1,0 +1,110 @@
+@ B54 | Energy medicine | https://en.wikipedia.org/wiki/Energy_medicine | Wikipedia
+@ B58 | An overview of energy healing (Institute of Noetic Sciences) | https://noetic.org/blog/an-overview-of-energy- | tổ chức
+@ B56 | Reiki | https://en.wikipedia.org/wiki/Reiki | Wikipedia
+@ B57 | Reiki traditions (blog) | https://reikihealingtreatment.blogspot.com/p/traditions.html | blog
+@ B40 | New Age | https://en.wikipedia.org/wiki/New_Age | Wikipedia
+@ B55 | List of forms of alternative medicine | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
+@ B59 | What tools are used in sound healing (LoveToKnow) | https://lovetoknow.com/life/astrology/what-tools-are-used-sound-healing | trang tổng hợp
+@ B60 | Chữa bệnh bằng năng lượng ngoài không gian (Báo Công an Nhân dân) | https://cand.vn/phong-su/chua-benh-bang-nang-luong-ngoai-khong-gian-ao-tuong-hay-tro-lua-dao--i638699 | báo ngành nhà nước
+@ B61 | Cận cảnh lớp học siêu nhân (VnExpress) | https://vnexpress.net/can-canh-lop-hoc-sieu-nhan-2183263.html | báo chí
+@ B62 | Nhân Điện Việt Nam, bài về luân xa | https://nhandien.com.vn/luan-xa-p2/ | trang của môn phái
+@ B67 | Faith healing | https://en.wikipedia.org/wiki/Faith_healing | Wikipedia
+## Chữa lành năng lượng | Energy healing | Các phép cho là truyền, cân bằng năng lượng; chưa có bằng chứng khoa học vững, không thay điều trị y tế | B54,B58
+### Reiki | Reiki | đặt tay, gốc Nhật, Mikao Usui | B56,B57
+- Usui Reiki Ryōhō Gakkai | Usui Reiki Ryōhō Gakkai | hội gốc | B57
+- Usui Shiki Ryōhō | Usui Reiki Shiki Ryōhō | dòng Hawayo Takata | B57
+- Jikiden Reiki | Jikiden Reiki | nhà Yamaguchi | B57
+- Gendai Reiki Hō | Gendai Reiki Hō | Hiroshi Doi | B57
+- Kōmyō Reiki Kai | Kōmyō Reiki Kai | Hyakuten Inamoto | B57
+- Reidō Reiki Gakkai | Reidō Reiki Gakkai |  | B57
+- Reiki Usui - Tây Tạng | Usui/Tibetan Reiki |  | B57
+- Bậc 1 | Level 1 | đặt tay | B56
+- Bậc 2 | Level 2 | gửi từ xa | B56
+- Bậc thầy Reiki | Reiki master |  | B56
+### Phép đặt tay hoặc gần thân |  |  | B54,B58
+- Chạm chữa lành | Healing Touch |  | B54,B58
+- Chạm trị liệu | Therapeutic Touch |  | B54,B58
+- Chạm lượng tử | Quantum Touch |  | B58
+- Chữa Prana | Pranic Healing |  | B54,B58
+- Johrei | Johrei | Nhật, ánh sáng từ tay | B54,B58
+- Liệu pháp cực | Polarity therapy |  | B54,B58
+- Zero Balancing | Zero Balancing |  | B54
+- BodyTalk | BodyTalk |  | B58
+- Chữa tái kết nối | Reconnective Healing |  | B58
+- Chữa Vortex | VortexHealing |  | B58
+- Phương pháp Bengston | Bengston Method |  | B58
+- Chữa bí truyền | Esoteric healing |  | B54
+- Bàn tay ánh sáng | Hands of Light |  | B54
+- Chữa từ xa | Distant healing |  | B54
+- Chữa siêu linh | Psychic healing |  | B54
+- Bấm huyệt phản xạ | Reflexology |  | B58
+### Gõ huyệt, tâm lý năng lượng | Energy psychology |  | B54,B58
+- Kỹ thuật tự do cảm xúc | EFT |  | B54,B58
+- Liệu pháp trường ý nghĩ | Thought Field Therapy |  | B58
+- Bấm huyệt Tapas | Tapas Acupressure Technique |  | B54,B58
+### Từ, điện, màu, đá |  |  | B54
+- Chữa bằng pha lê | Crystal healing |  | B54
+- Chữa bằng nam châm | Magnet therapy |  | B54
+- Từ khí động vật | Animal magnetism | Mesmer | B40
+- Cộng hưởng sinh học | Bioresonance therapy |  | B54
+-- MORA | MORA |  | B54
+-- BICOM | BICOM |  | B54
+- Bức xạ học tâm linh | Radionics |  | B54
+- Orgone | Orgone | thuyết Wilhelm Reich | B54
+- Lực Od | Odic force | Reichenbach | B54
+- Chữa bằng màu | Chromotherapy |  | B40,B55
+- Châm màu | Colorpuncture |  | B54
+- Vòng hologram | Hologram bracelet |  | B54
+- Nối đất | Earthing |  | B54
+- Ảnh hào quang Kirlian | Kirlian photography |  | B40
+- Chữa bằng kim loại | Metals healing |  | B40
+### Chữa bằng âm thanh | Sound healing |  | B59
+- Chuông bát Tây Tạng | Singing bowls |  | B59
+- Bát pha lê | Crystal singing bowls |  | B59
+- Kim tự tháp pha lê | Crystal singing pyramids |  | B59
+- Âm thoa | Tuning forks |  | B59
+- Cồng chiêng | Gongs |  | B59
+- Tắm âm thanh | Sound bath |  | B59
+- Chũm chọe Tingsha | Tingshas |  | B59
+- Chuông gió | Chimes |  | B59
+- Didgeridoo | Didgeridoo | kèn thổ dân Úc | B59
+- Ngân giọng | Toning |  | B59
+- Nhịp hai tai | Binaural beats |  | B59
+- Tần số Solfeggio | Solfeggio |  | B59
+### Phép chữa Thời đại mới |  |  | B40
+- Hồi quy tiền kiếp | Past-life regression |  | B40
+- Liệu pháp thiên thần | Angel therapy |  | B40
+- Hình dung ánh sáng trắng | White light visualisation |  | B40
+- Access Consciousness | Access Consciousness | Gary Douglas | B40
+- Trực giác y khoa | Medical intuition |  | B55
+- Hình dung sáng tạo | Creative visualization |  | B55
+- Tự ám thị | Autosuggestion |  | B55
+- Tinh dầu | Aromatherapy |  | B40,B55
+- Y học nhân trí học | Anthroposophical medicine |  | B55
+### Ở Việt Nam |  |  | B60,B61,B62
+- Nhân điện | trường sinh học | dòng thầy Lương Minh Đáng | B62
+-- Lớp 1 đến lớp 4 |  | khai mở và quay luân xa | B62
+-- Các cấp cao |  | cấp 6 tới 20 | B62
+- Cảm xạ | năng lượng cảm xạ | bác sĩ Dư Quang Châu | B60,B61
+-- Con lắc cảm xạ |  |  | B61
+-- Đũa cảm xạ |  |  | B61
+-- Bài nâng khí |  |  | B61
+- Năng lượng sinh học Nguyễn Đình Phư |  |  | B60
+- Năng lượng gốc Trống Đồng |  | Báo Công an Nhân dân dẫn chuyên gia nói có dấu hiệu lừa đảo | B60
+## Chữa lành bằng đức tin | Faith healing | Cầu nguyện, đặt tay, hành hương xin khỏi bệnh; không thay điều trị y tế | B67
+### Kitô giáo |  |  | B67
+- Đặt tay cầu nguyện | Laying on of hands |  | B67
+- Xức dầu bệnh nhân | Anointing of the sick |  | B67
+- Cầu thay | Intercessory prayer |  | B67
+- Khoa học Cơ Đốc | Christian Science |  | B67
+- Chữa lành Ngũ Tuần | Pentecostal healing |  | B67
+- Chữa lành Ân tứ | Charismatic movement |  | B67
+- Chúc phúc tư tế Mặc Môn | Priesthood blessing |  | B67
+- Các cuộc phục hưng chữa lành | Healing revivals |  | B67
+- Lộ Đức | Lourdes | Pháp | B67
+- Fatima | Fatima | Bồ Đào Nha | B67
+### Tôn giáo khác |  |  | B67
+- Pháp môn Tâm Linh Quán Âm | Guan Yin Citta | Lư Quân Hoành | B67
+- Chữa đền Epidaurus | Epidaurus | Hy Lạp cổ | B67
+- Chữa đền Pergamon | Pergamum |  | B67
+- Cầu nguyện khẳng định | Affirmative prayer |  | B55

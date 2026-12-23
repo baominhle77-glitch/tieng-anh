@@ -1,0 +1,223 @@
+@ A3 | List of astrological traditions, types, and systems | https://en.wikipedia.org/wiki/List_of_astrological_traditions,_types,_and_systems | Wikipedia
+@ A14 | Astrology | https://en.wikipedia.org/wiki/Astrology | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+@ A27 | African divination | https://en.wikipedia.org/wiki/African_divination | Wikipedia
+@ A6 | Western astrology | https://en.wikipedia.org/wiki/Western_astrology | Wikipedia
+@ A5 | Hindu astrology | https://en.wikipedia.org/wiki/Hindu_astrology | Wikipedia
+@ A35 | Varga (astrology) | https://en.wikipedia.org/wiki/Varga_(astrology) | Wikipedia
+@ A31 | Chinese astrology | https://en.wikipedia.org/wiki/Chinese_astrology | Wikipedia
+@ A21 | Tibetan astrology | https://en.wikipedia.org/wiki/Tibetan_astrology | Wikipedia
+@ A23 | Burmese zodiac | https://en.wikipedia.org/wiki/Burmese_zodiac | Wikipedia
+@ A38 | Maya calendar | https://en.wikipedia.org/wiki/Maya_calendar | Wikipedia
+@ A29 | Onmyōdō | https://en.wikipedia.org/wiki/Onmy%C5%8Dd%C5%8D | Wikipedia
+@ A36 | Nine Star Ki | https://en.wikipedia.org/wiki/Nine_Star_Ki | Wikipedia
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+## Chiêm tinh học | Astrology | Xem vị trí sao trời để đoán người và việc, có ở nhiều nền văn hoá | A3,A14
+### Các nền chiêm tinh cổ và theo vùng |  | A3,A14 | A14
+- Chiêm tinh Babylon | Babylonian astrology | điềm trời Lưỡng Hà, gốc của nhiều hệ | A3,A14
+- Chiêm tinh Hy Lạp hoá | Hellenistic astrology | Babylon trộn Ai Cập ở Alexandria | A3,A14
+- Chiêm tinh 36 thập độ Ai Cập | Decanic astrology | chia trời thành 36 phần 10 độ | A14
+- Chiêm tinh Hermes | Hermetic astrology | phái thời Hy Lạp hoá | A14
+- Chiêm tinh thông thần | Theurgic astrology | linh hồn thăng lên các sao | A14
+- Chiêm tinh Ba Tư | Persian astrology | pha Babylon, Ấn, Hy Lạp | A3,A14
+-- Hyleg | hyleg | điểm nguồn sống trong lá số | A14
+-- Kadkhodah | kadkhodah | sao chủ thọ mệnh | A14
+-- Jan-bakhtar | jan-bakhtar | sao ban sự sống | A14
+-- Firdaria | firdaria | bảy giai đoạn đời theo sao | A14
+-- Chu kỳ đại hội Mộc Thổ | Great conjunctions | dùng đoán vận triều đại | A14
+- Chiêm tinh Hồi giáo | Islamic astrology, ilm ahkam al-nujum | phát triển thời Abbas | A3,A10,A14
+- Niềm tin sao của người Ả Rập trước Hồi giáo |  | số phận gắn với sao | A14
+- Chiêm tinh Do Thái | Jewish astrology | có Ibn Ezra thời Trung cổ | A3,A14
+- Chiêm tinh Ireland cổ | Early Irish astrology | thế kỷ 7 đến 11 | A3
+- Chiêm tinh Cơ Đốc của William Lilly | Christian Astrology | sách năm 1647 | A3
+- Chiêm tinh Swahili | Falak | sách sao và số ở Kenya | A27
+- Awdunigist của người Amhara | awdunigist | đếm sao kèm số, Ethiopia | A27
+- Con giáp Hàn Quốc | Korean zodiac | cùng 12 con vật Trung Hoa | A14
+- Con giáp Thái Lan | Thai zodiac | năm đổi theo tháng âm hoặc Songkran | A14
+- Kiêng năm Bính Ngọ của Nhật | hinoeuma | tin về người sinh năm ngựa lửa | A14
+### Chiêm tinh phương Tây | Western astrology | theo truyền thống Ptolemy, 12 cung hoàng đạo | A3,A6
+- Chiêm tinh lập lá số | Horoscopic astrology | dựng lá số cho một thời điểm | A3,A6
+- Chiêm tinh cung Mặt Trời | Sun sign astrology | chỉ xem cung theo ngày sinh | A3,A6
+- Chiêm tinh nhiệt đới | Tropical astrology | hoàng đạo tính từ xuân phân | A6
+- Chiêm tinh sao thật | Sidereal astrology | hoàng đạo tính theo nền sao | A6
+- Chiêm tinh nhật tâm | Heliocentric astrology | lấy Mặt Trời làm tâm | A3
+- Phép tính sao đi qua | transits | so sao hiện tại với lá số | A6
+- Phép tiến trình | progressions | đẩy lá số theo thời gian | A6
+- Phép chỉ hướng sơ cấp | primary directions | tính thời điểm bằng cung độ | A6
+- Các điểm Ả Rập | Arabic parts | điểm tính ra bằng công thức | A6
+- Sao nghịch hành | retrograde | sao như đi lùi | A6
+- Phẩm vị của sao | essential dignity | sao mạnh yếu theo cung | A6
+-- Sao tại nhà và sao thất địa | domicile, detriment |  | A6
+-- Sao vượng và sao suy | exaltation, fall |  | A6
+-- Tam phân | triplicity | phẩm vị theo nguyên tố | A6
+-- Giới | terms | phẩm vị theo khoảng độ | A6
+-- Diện | face | phẩm vị theo khoảng 10 độ | A6
+- Mười hai nhà | twelve houses | 12 mảng đời sống | A6
+- Hệ nhà theo góc phần tư | quadrant house systems | chia nhà từ bốn góc lá số | A6
+- Hệ nhà Campanus | Campanus houses | một cách chia nhà | A14
+- Bốn góc lá số | four angles |  | A6
+-- Cung mọc | ascendant |  | A6
+-- Cung lặn | descendant |  | A6
+-- Thiên đỉnh | midheaven |  | A6
+-- Thiên để | imum coeli |  | A6
+- Góc chiếu | aspects | góc giữa các sao | A6
+-- Hợp 0 độ | conjunction |  | A6
+-- Đối đỉnh 180 độ | opposition |  | A6
+-- Tam hợp 120 độ | trine |  | A6
+-- Vuông 90 độ | square |  | A6
+-- Lục hợp 60 độ | sextile |  | A6
+-- Góc 150 độ | quincunx |  | A6
+-- Góc 30 độ | semisextile |  | A6
+-- Góc 45 độ | semisquare |  | A6
+-- Góc 135 độ | sesquiquadrate |  | A6
+-- Góc 72 độ | quintile |  | A6
+-- Góc 144 độ | biquintile |  | A6
+- Trắc nghiệm tính cách theo sao | astrology-based personality tests |  | A6
+- Thời đại chiêm tinh | Astrological age | chu kỳ rất dài theo cung | A14
+### Các nhánh theo mục đích |  | A3,A14 | A6
+- Chiêm tinh ngày sinh | Natal astrology | xem lá số lúc sinh | A3,A14
+- Chiêm tinh chọn thời điểm | Electional astrology | chọn giờ tốt để làm việc | A3,A14
+-- Chiêm tinh khởi sự | Katarchic astrology | dạng cổ của chọn thời điểm | A3
+-- Chiêm tinh nông nghiệp | Agricultural astrology | chọn lúc trồng trọt | A3
+- Chiêm tinh hỏi đáp | Horary astrology | lập lá số lúc đặt câu hỏi | A3,A6
+- Chiêm tinh phán đoán | Judicial astrology | dự báo việc đời | A3,A14
+- Chiêm tinh tự nhiên | Natural astrology | thuỷ triều, cây cỏ, thời tiết | A14
+- Chiêm tinh thế sự | Mundane astrology | chính trị, quốc gia | A3
+- Chiêm tinh lịch sử, chính trị | Political or historical astrology | đoán vận triều đại | A14
+- Chiêm tinh địa điểm | Locational astrology | vị trí trên Trái Đất | A3
+- Chiêm tinh y học | Medical astrology | gắn sao với cơ thể, không phải y khoa | A3,A14
+- Chiêm tinh thời tiết | Astrometeorology | đoán thời tiết bằng sao | A3,A14
+- Chiêm tinh tâm lý | Psychological astrology | dựa trên tư tưởng Jung | A3,A14
+- Chiêm tinh nghiệp | Karmic astrology | xem nghiệp qua nút Mặt Trăng | A14
+### Chiêm tinh Ấn Độ | Jyotisha, Hindu astrology | hoàng đạo sao thật, 27 chòm trăng | A3,A5
+- Hệ Nirayana | Nirayana | hoàng đạo theo sao thật | A5
+- Hệ Sayana | Sāyana | hoàng đạo theo xuân phân | A5
+- Ayanamsa | Ayanāṃśa | độ lệch giữa hai hệ | A5
+- Lá số sinh | Janam Kundali, Jātaka |  | A5
+- Xem sao vận hành | Gochara |  | A5
+- Góc nhìn của sao | Drishti |  | A5
+-- Góc nhìn hành tinh | Graha Dṛṣṭi |  | A5
+-- Góc nhìn cung | Rāśi Dṛṣṭi |  | A5
+- Chín hành tinh | Navagraha |  | A5
+-- Rahu | Rāhu | nút bắc Mặt Trăng | A5
+-- Ketu | Ketu | nút nam Mặt Trăng | A5
+- 27 chòm trăng | Nakṣatra | mỗi chòm 13 độ 20 phút | A5
+- Vận trình | Daśā | các giai đoạn đời do sao cai quản | A5
+-- Vimshottari | Viṁśottarī Daśā | chu kỳ 120 năm | A5
+-- Bhukti | Bhukti, Antar-daśā | vận nhỏ trong vận lớn | A5
+- Thế sao | Yoga | tổ hợp sao có tên | A5
+-- Raja yoga | Rāja yoga | danh vọng, quyền thế | A5
+-- Dhana yoga | Dhana yoga | tiền của | A5
+-- Lakshmi yoga | Lakṣmī yoga | giàu có | A5
+-- Sanyasa yoga | Sanyāsa yoga | xuất gia, từ bỏ | A5
+-- Kala Sarpa yoga | Kāla Sarpa yoga |  | A5
+-- Kala Amrita yoga | Kāla Amṛta yoga |  | A5
+-- Graha Malika yoga | Graha Mālika yoga |  | A5
+-- Amavasya dosha | Amāvasyā Doṣa | hạn trăng non | A5
+- Sao chỉ dấu | Kāraka |  | A5
+-- Atmakaraka | Atmakāraka | sao chỉ dấu quan trọng nhất | A5
+- Chọn giờ lành | Muhūrta |  | A5
+- Lá số chia phần | Varga | chia nhỏ mỗi cung để xem từng việc | A5,A35
+-- D1 Rasi | Rasi | thân thể, việc chung | A35
+-- D2 Hora | Hora | của cải | A35
+-- D3 Drekkana | Drekkana | anh em | A35
+-- D4 Chaturthamsa | Chaturthamsa | nhà đất | A35
+-- D5 Panchamsa | Panchamsa | danh tiếng, theo Jaimini | A35
+-- D6 Shasthamsa | Shasthamsa | sức khoẻ, theo Jaimini | A35
+-- D7 Saptamsa | Saptamsa | con cái | A35
+-- D8 Ashtamsa | Ashtamsa | rắc rối bất ngờ, theo Jaimini | A35
+-- D9 Navamsa | Navamsa | vợ chồng | A35
+-- D10 Dasamsa | Dasamsa | nghề nghiệp | A35
+-- D11 Ekadasamsa | Rudramsa | mất mát, theo Jaimini | A35
+-- D12 Dvadasamsa | Dvadasamsa | cha mẹ | A35
+-- D16 Shodasamsa | Shodasamsa | xe cộ, đi lại | A35
+-- D20 Vimsamsa | Vimsamsa | đời sống tâm linh | A35
+-- D24 Chaturvimsamsa | Chaturvimsamsa | học hành | A35
+-- D27 Saptavimsamsa | Saptavimsamsa | điểm mạnh yếu | A35
+-- D30 Trimsamsa | Trimsamsa | điều xấu | A35
+-- D40 Khavedamsa | Khavedamsa | điều lành dữ | A35
+-- D45 Akshavedamsa | Akshavedamsa | tính nết | A35
+-- D60 Shastiamsa | Shastiamsa | nghiệp đời trước | A35
+- Vedanga Jyotisha | Vedanga Jyotisha | sách lịch pháp cổ | A5
+- Yavanajataka | Yavanajataka | sách lá số tiếng Phạn đầu tiên | A5
+- Brihat Parashara Hora Shastra | Bṛhat Parāśara Horāśāstra | sách tổng hợp lớn | A5
+- Saravali | Sārāvalī | sách khoảng năm 800 | A5
+### Chiêm tinh Trung Hoa | Chinese astrology 占星 | dựa âm dương, ngũ hành, lịch âm dương | A3,A31
+- Mười hai con giáp | Chinese zodiac | 12 con vật theo năm | A31
+- Ngũ hành | wuxing | kim, mộc, thuỷ, hoả, thổ | A31
+-- Tương sinh | sheng cycle |  | A31
+-- Tương khắc | ke cycle |  | A31
+- Năm sao cổ và ngũ hành | classical planets | Kim, Mộc, Thuỷ, Hoả, Thổ | A31
+- Bốn linh thú trên trời |  | Thanh Long, Chu Tước, Bạch Hổ, Huyền Vũ | A31
+- Tinh đồ Đôn Hoàng | Dunhuang Star Chart |  | A31
+- Thần sát | Symbolic stars |  | A31
+### Chiêm tinh Tây Tạng | dkar rtsis | pha chiêm tinh Trung Hoa và Ấn Độ | A21
+- 12 con vật và 5 hành |  | gỗ, lửa, đất, sắt, nước | A21
+- Ngày hợp, ngày kỵ theo con giáp | weekday favourability |  | A21
+- Bói nguyên tố | elemental divination | tranh vẽ trong sách Bạch Lưu Ly | A21
+- Parkha | parkha |  | A21
+- Mewa | mewa |  | A21
+- Bạch Lưu Ly | Vaidurya dKar-po | sách bói sao chính của Tây Tạng | A21
+-- Bói rùa | Turtle Divination |  | A21
+-- Điểm ẩn | Hidden Points |  | A21
+-- Bói đất | Geomantic Aspects |  | A21
+-- Ba mươi bảng tính | Thirty Computational Charts |  | A21
+-- Mười ba bảng | Thirteen Charts |  | A21
+### Chiêm tinh Miến Điện | Baydin | gắn lịch Miến Điện | A23
+- Mahabote | Mahabote | 8 con vật theo thứ ngày sinh | A23
+-- Chủ nhật: chim thần Garuda |  |  | A23
+-- Thứ hai: hổ |  |  | A23
+-- Thứ ba: sư tử |  |  | A23
+-- Thứ tư buổi sáng: voi có ngà |  |  | A23
+-- Thứ tư buổi chiều (Rahu): voi không ngà |  |  | A23
+-- Thứ năm: chuột |  |  | A23
+-- Thứ sáu: chuột lang |  |  | A23
+-- Thứ bảy: rắn thần Naga |  |  | A23
+-- Ketu: linh vật năm phần | pyinsarupa |  | A23
+- Lá số Zata | Zata |  | A23
+- 27 nhà trăng Miến Điện | Nekkhat |  | A23
+- 12 cung Miến Điện | Yathi |  | A23
+- Lễ Chín Vị Thần | Ceremony of the Nine Gods | làm khi có người ốm, dùng tượng hành tinh | A23
+- Thứ ngày sinh của Sri Lanka và Thái Lan |  | giống Miến Điện, con vật khác | A23
+- Biến thể người Shan | Shan tradition | thứ sáu là con bò | A23
+### Lịch bói và chiêm tinh Maya | Maya astrology | xem ngày theo lịch thiêng | A14,A38
+- Lịch thiêng 260 ngày | Tzolkin | 13 số ghép 20 tên ngày, dùng để bói | A38
+-- 20 tên ngày Maya |  | Imix, Ik, Akbal, Kan, Chikchan, Kimi, Manik, Lamat, Muluk, Ok, Chuwen, Eb, Ben, Ix, Men, Kib, Kaban, Etznab, Kawak, Ajaw | A38
+- Lịch 365 ngày | Haab |  | A38
+-- Năm ngày không tên | Wayeb | bị coi là nguy hiểm | A38
+- Vòng lịch 52 năm | Calendar Round |  | A38
+- Sao mang năm | Year Bearers | bốn tên ngày mở đầu năm | A38
+- Chín Chúa Đêm | Lords of the Night | chu kỳ 9 ngày | A38
+- Chu kỳ 819 ngày | 819-day Count |  | A38
+### Âm Dương đạo Nhật Bản | Onmyōdō 陰陽道 | bói, lịch và nghi lễ theo âm dương ngũ hành | A29
+- Âm dương sư | Onmyōji | quan làm bói và nghi lễ | A29
+- Dòng Abe và dòng Kamo | Abe, Kamo | hai nhà nắm nghề ở triều đình | A29
+- Dòng Tsuchimikado | Tsuchimikado |  | A29
+-- Thiên Xã Thổ Ngự Môn Thần đạo | Tensha Tsuchimikado Shinto | dạng hiện đại, lập năm 1954 | A29
+- Tránh hướng xấu | Katatagae | ngủ nhờ nơi khác để đổi hướng | A29
+- Thức thần | Shikigami | linh thể do âm dương sư sai khiến | A29
+- Bói thế đất chọn kinh đô |  |  | A29
+- Chiêm sự lược quyết | Senji Ryakketsu | sách của Abe no Seimei | A29
+- Kim ô ngọc thố tập | Kin'ugyokuto-shū |  | A29
+- Thiên nguyên thuật | Tengenjutsu |  | A29
+### Cửu tinh khí học | Nine Star Ki 九星気学 | xem chín sao theo năm, tháng sinh | A36
+- Bản mệnh tinh | Honmei star 本命星 | số theo năm sinh | A36
+- Nguyệt mệnh tinh | Getsumei star 月命星 | số theo tháng sinh | A36
+- Số năng lượng | Energetic number | số thứ ba, theo một số nguồn | A36
+- Chín sao | stars 1 to 9 |  | A36
+-- Sao 1 thuộc thuỷ |  |  | A36
+-- Sao 2, 5, 8 thuộc thổ |  |  | A36
+-- Sao 3, 4 thuộc mộc |  |  | A36
+-- Sao 6, 7 thuộc kim |  |  | A36
+-- Sao 9 thuộc hoả |  |  | A36
+### Bói ở Nhật ngày nay | Uranai 占い | A10 | A10
+- Bói xương vai hươu | Futomani | nghi lễ Thần đạo | A1,A10
+- Bói cháo gạo | Kayu ura | xem cháo gạo mà đoán | A1
+- Quẻ giấy ở đền chùa Nhật | Omikuji |  | A29
+- Kokkuri | Kokkuri |  | A29
+- Ukehi | Ukehi |  | A29
+- Bói nhóm máu | blood type divination | đoán tính theo nhóm máu | A10
+- Xem tướng Nhật | Ninsou | đoán tính qua nét người | A10
+- Bói theo tên | name classification | xét nguyên âm trong tên | A10
+- Kiểu người theo sao | celestial types |  | A10
+- Bói 12 con vật kiểu Nhật | Dōbutsu uranai | mỗi người ứng một con vật | A1

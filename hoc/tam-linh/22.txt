@@ -1,0 +1,42 @@
+@ A9 | Numerology | https://en.wikipedia.org/wiki/Numerology | Wikipedia
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+## Thần số học | Numerology | Gán ý nghĩa cho con số, tên và ngày sinh | A9
+### Các hệ chữ thành số |  | A9 | A9
+- Thần số học Pythagoras | Pythagorean method | chữ Latin ứng số 1 đến 9 | A9
+- Isopsephy Hy Lạp | isopsephy | cộng số của chữ Hy Lạp | A1,A9
+-- Hệ số Miletus | Milesian system |  | A9
+- Gematria Do Thái | gematria | cộng số của chữ Hebrew | A1,A9
+- Notarikon | notarikon | ghép chữ cái đầu | A1
+- Temurah | temurah |  | A1
+- Số Abjad Ả Rập | Abjad numerals |  | A9
+- Khoa chữ cái Hồi giáo | ilm al-huruf | số của chữ, dùng làm bùa | A10
+- Số chữ Armenia | Armenian numerals |  | A9
+- Thần số Mandae | gmatria | của người Mandae | A9
+-- Sách Hoàng đạo | Book of the Zodiac |  | A9
+- Bảng chữ Latin của Agrippa | Agrippa's mapping | thế kỷ 16 | A9
+- Thần số giả kim | alchemical numerology | Jabir ibn Hayyan | A9
+### Kabbalah tiếng Anh | English Qabalah | các hệ gán số cho chữ Anh | A9
+- English Qaballa | English Qaballa | James Lees, 1976 | A9
+- English Cabala | Whitehead, 1899 |  | A9
+- Suggestive Gematria | Hughes, 1952 |  | A9
+- Kabbalah của Eisen | Eisen's English Cabalah |  | A9
+- Kabbalah của Gray | Gray's Qabalah | gắn Cây Sự Sống | A9
+- Angelic Gematria | Bertiaux, 1989 |  | A9
+- Prime Qabalah | Rankine | dùng số nguyên tố | A9
+- Trigrammaton Qabalah | Gillis, 1996 |  | A9
+### Dạng khác |  | A9 | A9
+- Bói số | arithmancy |  | A1,A9
+- Bói tên | onomancy | xem chữ trong tên | A1,A9
+- Số thiên thần | angel numbers | dãy lặp như 111, 444 | A9
+- Chu kỳ 9 năm | 9-year cycle |  | A9
+- Thần số Kinh Thánh | biblical numerology |  | A9
+-- Số của Con Thú | number of the beast |  | A9
+- Số trong Kinh Qur'an | Qur'anic numerical interpretation |  | A9
+- Số trong thần thoại Bắc Âu | numbers in Norse mythology |  | A9
+- Hình học thiêng | sacred geometry |  | A9
+- Cửu cung tính cách | Enneagram of Personality | chín kiểu người | A9
+- Đoán theo ngày sinh | genethlialogy |  | A1
+- Nhịp sinh học | biorhythmic divination | giả khoa học tính theo ngày sinh | A1
+- Bói bằng toán | mathemancy |  | A1
+- Bói bằng lô-ga | logarithmancy |  | A1

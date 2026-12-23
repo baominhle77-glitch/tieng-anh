@@ -1,0 +1,390 @@
+@ B41 | Meditation | https://en.wikipedia.org/wiki/Meditation | Wikipedia
+@ B50 | Mantra | https://en.wikipedia.org/wiki/Mantra | Wikipedia
+@ B52 | Kundalini | https://en.wikipedia.org/wiki/Kundalini | Wikipedia
+@ B42 | List of yoga schools | https://en.wikipedia.org/wiki/List_of_yoga_schools | Wikipedia
+@ B65 | Lucid dream | https://en.wikipedia.org/wiki/Lucid_dream | Wikipedia
+@ B43 | Qigong | https://en.wikipedia.org/wiki/Qigong | Wikipedia
+@ B45 | Toronto Health Qigong Association, chương trình | https://sites.google.com/view/torontohealthqigongassociation/programs | tổ chức
+@ B44 | A Field Guide to Qigong (HuffPost) | https://www.huffpost.com/entry/qigong-guide_b_851012 | báo chí
+@ B46 | Tai chi | https://en.wikipedia.org/wiki/Tai_chi | Wikipedia
+@ B47 | Neidan | https://en.wikipedia.org/wiki/Neidan | Wikipedia
+@ B16 | Taoist schools | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
+@ B49 | List of mudras (yoga) | https://en.wikipedia.org/wiki/List_of_mudras_(yoga) | Wikipedia
+@ B51 | Mandala | https://en.wikipedia.org/wiki/Mandala | Wikipedia
+## Thiền | Meditation | Rèn chú tâm và nhận biết, có trong hầu hết tôn giáo và bản thế tục | B41
+### Thiền Phật giáo | Buddhist meditation |  | B41
+- Quán hơi thở | Anapanasati |  | B41
+- Thiền chỉ | Samatha |  | B41
+- Thiền quán | Vipassana |  | B41
+- Tứ niệm xứ | Satipatthana |  | B41
+- Rải tâm từ | Mettā |  | B41
+- Các tầng thiền | Jhana |  | B41
+- Quán thân bất tịnh | Body contemplation |  | B41
+- Quán tử thi | Cemetery contemplation |  | B41
+- Tọa thiền | Zazen |  | B41
+- Chỉ quán đả tọa | Shikantaza | dòng Tào Động | B41
+- Tham công án | Kōan |  | B41
+- Thiền hành | Kinhin |  | B41
+- Lao tác thiền | Samu |  | B41
+- Hồi quang phản chiếu | Turning back the radiance |  | B41
+- Vô niệm | Wu nian |  | B41
+- Khán tịnh | Kanxin |  | B41
+- Thủ nhất | Shou-i |  | B41
+- Niệm Phật | Pure Land mindfulness |  | B41
+- Thiền Thiên Thai | Tiantai |  | B41
+- Thiền quán tưởng Tây Tạng | Tibetan visualization |  | B41
+- Thiền Dhammakaya | Dhammakaya | Thái Lan | B50
+- Đại Toàn Thiện | Dzogchen |  | B50
+### Thiền Ấn Độ giáo | Hindu meditation |  | B41
+- Thiền định | Dhyana |  | B41
+- Tự hỏi mình là ai | Self-inquiry |  | B41
+- Thiền siêu việt | Transcendental Meditation |  | B41
+- Thiền Sahaj Marg | Heartfulness, Sahaj Marg |  | B41
+- Thiền Brahma Kumaris | Brahma Kumaris |  | B41
+- Vihangam Yoga | Vihangam Yoga |  | B41
+- Dòng Inchagiri | Inchagiri Sampradaya |  | B41
+- Chinmaya Mission | Chinmaya Mission |  | B41
+- Đại học Nhất thể | Oneness University |  | B41
+- Divine Light Mission | Divine Light Mission |  | B41
+### Thiền Jain và Sikh |  |  | B41
+- Thiền pháp | Dharma dhyana | Jain | B41
+- Thiền thanh tịnh | Shukla dhyana | Jain | B41
+- Quán thân | Pindastha dhyana | Jain | B41
+- Quán chữ | Padastha dhyana | Jain | B41
+- Quán hình | Rupastha dhyana | Jain | B41
+- Quán vô hình | Rupatita dhyana | Jain | B41
+- Tưởng nhớ Danh | Simran | Sikh | B41
+- Xướng Danh | Nām japnā | Sikh | B41
+### Thiền Đạo giáo | Taoist meditation |  | B41
+- Định | Ding | tập trung | B41
+- Quán | Guan | soi xét | B41
+- Tồn tưởng | Cun | hình dung thần | B41
+- Tọa vong | Zuowang | ngồi quên | B41
+### Thiền Do Thái | Jewish meditation |  | B41
+- Tĩnh nguyện một mình | Hitbodedut |  | B41
+- Chiêm nghiệm | Hitbonenut |  | B41
+- Chủ ý khi cầu | Kavanah |  | B41
+- Thiên xa | Merkabah |  | B41
+- Rèn tính Musar | Musar |  | B41
+### Thiền Kitô giáo | Christian meditation |  | B41
+- Đọc kinh thánh cầu nguyện | Lectio divina |  | B41
+- Tĩnh tọa Chính Thống | Hesychasm |  | B41
+- Kinh Chúa Giêsu | Jesus prayer |  | B41
+- Lần hạt Mân Côi | Rosary |  | B41
+- Linh thao I-nhã | Ignatian meditation |  | B41
+- Chiêm niệm | Contemplatio |  | B41
+### Thiền Hồi giáo và Bahá'í |  |  | B41
+- Tụng niệm Danh | Dhikr |  | B41
+- Tĩnh quan Sufi | Muraqabah |  | B41
+- Suy ngẫm | Tafakkur |  | B41
+- Nghiền ngẫm Kinh | Tadabbur |  | B41
+- Xoay tròn Sufi | Sufi whirling |  | B41
+- Tamarkoz | Tamarkoz |  | B41
+- Thiền Bahá'í | Bahá'í meditation |  | B41
+### Thiền hiện đại | modern methods |  | B41
+- Giảm căng thẳng bằng chánh niệm | MBSR |  | B41
+- Thiền Acem | Acem Meditation | Na Uy | B41
+- Thiền chuẩn hóa lâm sàng | Clinically Standardized Meditation |  | B41
+- Đáp ứng thư giãn | Relaxation response |  | B41
+- Quét thân | Body scan |  | B41
+- Hình dung dẫn dắt | Guided imagery |  | B41
+- Tập tự sinh | Autogenic training |  | B41
+- Thiền động Osho | Dynamic meditation |  | B52
+- Thiền rung Kundalini | Kundalini shaking meditation | Osho | B52
+- Thiền Thời đại mới | New Age meditation |  | B41
+## Yoga | Yoga | Hệ rèn thân tâm gốc Ấn Độ; nhánh hiện đại thiên tư thế | B42
+### Các đường yoga cổ điển |  |  | B42
+- Hatha Yoga | Haṭha Yoga | thân và khí | B42
+- Raja Yoga | Rāja Yoga | thiền định | B42
+- Jnana Yoga | Jñāna Yoga | trí tuệ | B42
+- Bhakti Yoga | Bhakti Yoga | sùng kính | B42
+- Laya Yoga | Lāya Yoga | hòa tan tâm | B42
+- Mantra Yoga | Mantra Yoga | tụng chú | B50
+- Yoga tám nhánh | Ashtanga (Patanjali) | theo Kinh Yoga | B52
+### Trường phái hiện đại |  |  | B42
+- Iyengar | Iyengar Yoga |  | B42
+- Ashtanga Vinyasa | Ashtanga Vinyasa | Pattabhi Jois | B42
+- Sivananda | Sivananda Yoga |  | B42
+- Satyananda, trường Bihar | Bihar School of Yoga |  | B42
+- Yoga Tích hợp | Integral Yoga | Sri Aurobindo | B42
+- Viniyoga | Viniyoga |  | B42
+- Yoga Kundalini | Kundalini Yoga | Yogi Bhajan | B42
+- Yoga Kripalu | Kripalu Yoga |  | B52
+- Ananda Yoga | Ananda Yoga | Kriyananda | B42
+- Hội Tự Chứng Ngộ | Self-Realization Fellowship | Yogananda | B42
+- Ananda Marga | Ananda Marga |  | B42
+- Siddha Yoga | Siddha Yoga | Muktananda | B42
+- Sahaja Yoga | Sahaja Yoga | Nirmala Srivastava | B42
+- Shiva Yoga | Shiva Yoga |  | B42
+- Isha Yoga | Isha Yoga | Sadhguru | B42
+- Nghệ thuật Sống | Art of Living | Ravi Shankar | B42
+- Agni Yoga | Agni Yoga | nhà Roerich | B42
+- Bikram | Bikram Yoga | phòng nóng | B42
+- Yin Yoga | Yin Yoga | giữ thế lâu | B42
+- Power Yoga | Power Yoga |  | B42
+- Rocket Yoga | Rocket Yoga |  | B42
+- Jivamukti | Jivamukti Yoga |  | B42
+- Forrest Yoga | Forrest Yoga |  | B42
+- Anusara | Anusara Yoga |  | B42
+- Yoga Cười | Laughter Yoga | Madan Kataria | B42
+- Yoga Zen | Zen Yoga |  | B42
+- Yoga Kemet | Kemetic Yoga | lấy hình Ai Cập | B42
+- Body & Brain | Korean Yoga | Ilchi Lee, Hàn Quốc | B42
+- Shin Shin Tōitsu-dō | Shin Shin Tōitsu-dō | Nhật | B42
+- Viện Yoga | The Yoga Institute | Shri Yogendra | B42
+- Kaivalyadhama | Kaivalyadhama |  | B42
+- Hội Đời Sống Thiêng | Divine Life Society | Sivananda | B42
+- Viện Himalaya | Himalayan Institute | Swami Rama | B42
+### Yoga Tây Tạng |  |  | B42
+- Trul khor | Tsa lung Trul khor | còn gọi Yantra Yoga | B42
+- Kum Nye | Kum Nye |  | B42
+- Yoga giấc mơ | Dream yoga |  | B65
+### Bộ phận thực hành |  |  | B41
+- Tư thế | Asana |  | B41
+- Điều tức | Pranayama |  | B41
+-- Thở luân phiên hai mũi | Nadi Shodhana |  | B52
+-- Thở ống bễ | Bhastrika |  | B52
+-- Thở sáng sọ | Kapalabhati |  | B52
+-- Nín thở | Kumbhaka |  | B52
+- Rút giác quan | Pratyahara |  | B41
+- Tập trung | Dharana |  | B41
+- Nhập định | Samadhi |  | B41
+- Yoga ngủ | Yoga nidra |  | B65
+- Khóa năng lượng | Bandha |  | B52
+-- Khóa gốc | Mula bandha |  | B52
+-- Khóa bụng | Uddiyana bandha |  | B52
+-- Khóa họng | Jalandhara bandha |  | B52
+- Thanh lọc | Dhauti |  | B52
+## Khí công | Qigong | Thở, động tác, ý niệm để dưỡng khí, gốc Trung Hoa; không thay điều trị y tế | B43
+### Dòng khí công |  |  | B43
+- Khí công y học | Medical qigong |  | B43
+- Khí công Đạo gia | Daoist qigong |  | B43
+- Khí công Phật gia | Buddhist qigong |  | B43
+- Khí công Nho gia | Confucian qigong |  | B43
+- Khí công võ thuật | Martial qigong |  | B43
+- Động công | Dong gong |  | B43
+- Tĩnh công | Jing gong |  | B43
+### Bài cổ truyền |  |  | B43,B45
+- Ngũ cầm hí | Wu Qin Xi | bắt chước năm thú | B43,B45
+- Bát đoạn cẩm | Ba Duan Jin | tám động tác | B43,B45
+- Dịch cân kinh | Yi Jin Jing |  | B43,B45
+- Lục tự quyết | Liu Zi Jue | sáu âm thở | B45
+- Trạm trang | Zhan zhuang | đứng tấn | B43
+- Đạo dẫn | Daoyin | co duỗi dẫn khí | B43
+- Hành khí | Xingqi |  | B43
+- Đại Nhạn khí công | Dayan, Wild Goose |  | B43,B44
+### Bộ khí công sức khỏe soạn mới | Health Qigong | dạy trong hệ Health Qigong | B45
+- Thập nhị đoạn cẩm | Shi Er Duan Jin |  | B45
+- Đại vũ | Da Wu |  | B45
+- Đạo dẫn dưỡng sinh 12 pháp | Dao Yin Yang Sheng Gong 12 Fa |  | B45
+- Đạo dẫn thuật Mã Vương Đôi | Ma Wang Dui Dao Yin Shu |  | B45
+- Gậy Thái cực dưỡng sinh | Taiji Yangsheng Zhang |  | B45
+- Minh mục công | Ming Mu Gong |  | B45
+- Bài dưỡng ngũ tạng | Five Organs Cultivation |  | B45
+- Khí vũ | Qi Wu |  | B45
+### Hệ hiện đại có tên |  |  | B44
+- Trí Năng khí công | Zhineng Qigong |  | B44
+- Hạc Tường Trang | Soaring Crane |  | B44
+- Khí công mới Quách Lâm | Guo Lin New Qigong |  | B44
+- Bàn Cổ khí công | Pan Gu Qigong |  | B44
+- Nga Mi 12 trang | Er Mei 12 Posture |  | B44
+- Hoa Sơn 36 cầu công | Hua Shan 36 Spherical |  | B44
+- Thái Âm khí công | Taiyin Qigong | dành cho nữ | B44
+- Khí công miễn dịch | Immune Qigong |  | B44
+- Trường Đan Đạo | Dantao School |  | B44
+- Trung Công | Zhong Gong |  | B43
+- Pháp Luân Công | Falun Gong |  | B43
+### Ngạnh công | hard qigong |  | B43
+- Thiết bố sam | Iron Shirt |  | B43
+- Thiết sa chưởng | Iron Palm |  | B43
+### Võ nội gia | Neijia | võ dùng nội lực | B43
+- Hình ý quyền | Xingyiquan |  | B43
+- Bát quái chưởng | Baguazhang |  | B43
+- Ý quyền | Yiquan |  | B43
+- Thái cực quyền | Tai chi |  | B46
+-- Trần gia | Chen |  | B46
+-- Dương gia | Yang |  | B46
+-- Ngô gia | Wu |  | B46
+-- Vũ gia | Wu (Hao) |  | B46
+-- Tôn gia | Sun |  | B46
+-- Triệu Bảo | Zhaobao |  | B46
+-- Phó gia | Fu |  | B46
+-- Trịnh Mạn Thanh | Cheng Man-ch'ing |  | B46
+-- Bài 24 thức giản hóa | 24-posture form |  | B46
+-- Bài 42 thức thi đấu | 42 Form |  | B46
+-- Thôi thủ | Tuishou | đẩy tay | B46
+-- Triền ty | Silk reeling |  | B46
+-- Kiếm, đao, quạt, côn, thương Thái cực | Taiji weapons |  | B46
+## Nội đan | Neidan | Luyện tinh, khí, thần trong thân theo Đạo giáo | B47
+### Phái |  |  | B16
+- Toàn Chân | Quanzhen |  | B16
+-- Long Môn | Longmen |  | B16
+-- Ngộ Tiên | Yuxian |  | B16
+-- Nam Vô | Nanwu |  | B16
+-- Tùy Sơn | Suishan |  | B16
+-- Du Sơn | Yushan |  | B16
+-- Hoa Sơn | Huashan |  | B16
+-- Thanh Tĩnh | Qingjing |  | B16
+- Nam tông Kim Đan | Nan zong, Jindan pai |  | B16
+- Ngũ Liễu phái | Wu Liu pai |  | B16
+- Đông phái | Dong pai |  | B16
+- Tây phái | Xi pai |  | B16
+- Tam Phong phái | Sanfeng pai |  | B16
+- Võ Đang | Wudang |  | B16
+- Thuần Dương phái | Chunyang pai |  | B16
+- Lao Sơn | Laoshan |  | B16
+- Côn Lôn | Kunlun |  | B16
+- Nga Mi Bạch Viên | Emei Bai Yuan |  | B16
+- Tiên Thiên đạo | Xiantiandao |  | B16
+- Tàng Mật công | Zangmigong |  | B16
+### Khái niệm và phép |  |  | B47
+- Tam bảo tinh khí thần | Sanbao |  | B47
+- Kim đan | Jindan |  | B47
+- Hoàn đan | Huandan |  | B47
+- Đại đan | Dadan |  | B47
+- Âm đan | Yindan |  | B47
+- Dương đan | Yangdan |  | B47
+- Thai tức | Taixi | thở như thai nhi | B47
+- Phục dược | Fuyao | uống thuốc | B47
+- Dưỡng sinh | Yangsheng |  | B47
+- Phòng trung thuật | Taoist sexual practices |  | B47
+- Tu chân đồ | Xiuzhen Tu | bản đồ thân tu luyện | B47
+- Hoàn hư | Returning to emptiness |  | B47
+### Sách |  |  | B47
+- Tham đồng khế | Cantong qi |  | B47
+- Bí quyết Hoa Vàng | Secret of the Golden Flower | Thái Ất Kim Hoa tông chỉ | B47
+- Trung hòa tập | Book of Balance and Harmony |  | B47
+- Vân cấp thất thiêm | Yunji Qiqian |  | B47
+## Thủ ấn | Mudra | Thế tay, thế thân có nghĩa thiêng trong yoga, tantra | B49
+### Ấn tay | Hasta |  | B49
+- Ấn chắp tay | Anjali |  | B49
+- Ấn thiền | Dhyana |  | B49
+- Ấn trí tuệ | Jnana |  | B49
+- Ấn ý thức | Chin |  | B49
+- Ấn thấm ý thức | Chinmaya |  | B49
+- Ấn đầu tiên | Adi |  | B49
+- Ấn gió | Vayu |  | B49
+- Ấn không | Shunya |  | B49
+- Ấn đất | Prithvi |  | B49
+- Ấn nước | Varuna |  | B49
+- Ấn sinh lực | Prana |  | B49
+- Ấn đào thải | Apana |  | B49
+- Ấn Shakti | Shakti |  | B49
+- Ấn Hakini | Hakini |  | B49
+- Ấn Brahma | Poorna, Brahma |  | B49
+- Ấn dạ con | Yoni |  | B49
+- Ấn Bhairava | Bhairav |  | B49
+- Ấn tim | Hridaya |  | B49
+- Ấn Vishnu | Vishnu |  | B49
+- Ấn nút thắt | Granthita |  | B49
+- Ấn đầu lớn | Mahasir |  | B49
+### Ấn đầu và mặt | Mana |  | B49
+- Nhìn giữa mày | Shambhavi |  | B49
+- Nhìn chóp mũi | Nasikagra Drishti |  | B49
+- Cuộn lưỡi | Khechari |  | B49
+- Mỏ quạ | Kaki |  | B49
+- Rắn thở | Bhujangini |  | B49
+- Nhìn hư không | Bhoochari |  | B49
+- Không gian trong | Akashi |  | B49
+- Đóng sáu cửa | Shanmukhi |  | B49
+- Vô tâm | Unmani |  | B49
+### Ấn thân và đáy chậu | Kaya, Adhara |  | B49
+- Thế đảo ngược | Vipareeta Karani |  | B49
+- Ấn Yoga | Yoga Mudra |  | B49
+- Ấn thòng lọng | Pashinee |  | B49
+- Ấn ếch | Manduki |  | B49
+- Ấn bụng ao | Tadagi |  | B49
+- Đại ấn | Maha Mudra |  | B49
+- Ấn ngựa | Ashwini |  | B49
+- Ấn sấm sét | Vajroli, Sahajoli |  | B49
+- Đại phân ấn | Maha Bheda |  | B49
+- Đại xuyên ấn | Maha Vedha |  | B49
+## Thần chú | Mantra | Âm, câu thiêng để tụng trong Ấn giáo, Phật giáo và đạo khác | B50
+### Loại và cách tụng |  |  | B50
+- Chú hạt giống | Bija |  | B50
+- Chú dài | Mala mantra |  | B50
+- Đà-la-ni | Dharani |  | B50
+- Kinh hộ trì | Paritta |  | B50
+- Chú Thái | Katha |  | B50
+- Niệm lặp | Japa |  | B50
+-- Tụng thành tiếng | Vaikhari |  | B50
+-- Tụng thầm | Upamsu |  | B50
+-- Tụng trong tâm | Manasika |  | B50
+-- Viết chú | Likhita japa |  | B50
+- Hát đáp | Kirtan |  | B50
+- Chuỗi 108 hạt | Mala |  | B50
+### Thần chú Ấn Độ giáo |  |  | B50
+- Om |  |  | B50
+- Gayatri | Gayatri Mantra |  | B50
+- Om Namah Shivaya |  |  | B50
+- Thắng tử thần | Mahamrityunjaya |  | B50
+- Hare Krishna | Hare Krishna Maha Mantra |  | B50
+- Om Namo Narayanaya |  |  | B50
+- Om Namo Bhagavate Vasudevaya |  |  | B50
+- Panchadasi | Panchadasi |  | B50
+- So 'ham |  |  | B50
+- Chú hòa bình | Shanti Mantra |  | B50
+### Thần chú Phật giáo |  |  | B50
+- Lục tự đại minh | Om mani padme hum |  | B50
+- Chú Đại Bi | Nilakantha Dharani |  | B50
+- Chú Lăng Nghiêm | Shurangama |  | B50
+- Chú Bát Nhã | Gate gate paragate |  | B50
+- Chú Chuẩn Đề | Cundi Dharani |  | B50
+- Chú Vãng Sanh | Amitabha Sukhavati Dharani |  | B50
+- Chú Dược Sư | Medicine Buddha mantra |  | B50
+- Thập chú | Ten Small Mantras |  | B50
+- Chú Quang Minh | Mantra of Light |  | B50
+- Phật Đảnh Tôn Thắng | Ushnisha Vijaya |  | B50
+- Khổng Tước Minh Vương | Mahamayuri |  | B50
+- Chú Tara xanh | Green Tara |  | B50
+- Chú Kim Cang Tát Đỏa | Vajrasattva |  | B50
+- Chú Văn Thù | Arapacana |  | B50
+- Nam mô Diệu Pháp Liên Hoa Kinh | Namu Myōhō Renge Kyō |  | B50
+- Mười ba chân ngôn Shingon | Thirteen Shingon mantras |  | B50
+- Buddho | Buddho | Thái Lan | B50
+- Samma Araham | Samma Araham | Dhammakaya | B50
+### Thần chú tôn giáo khác |  |  | B50
+- Namokar | Namokar Mantra | Jain | B50
+- Bhaktamara Stotra | Bhaktamara | Jain | B50
+- Mool Mantar | Mool Mantar | Sikh | B50
+- Waheguru | Wahe Guru | Sikh | B50
+- Ahuna Vairya | Ahuna Vairya | Hỏa giáo | B50
+- Ashem Vohu | Ashem Vohu | Hỏa giáo | B50
+- Chú Bôn tám âm | Om Ma Tri Mu Ye Sa Le Du | Bôn giáo | B50
+- Chú Bắc Đẩu | North Star Mantra | Đạo giáo | B50
+- Vô Thái Phật Di Lặc | Wutaifo Mile | Nhất Quán Đạo | B50
+## Mạn-đà-la và yantra | Mandala, yantra | Đồ hình thiêng để quán tưởng, làm lễ | B51
+### Ấn Độ giáo |  |  | B51
+- Sri Yantra | Sri Yantra |  | B51
+- Mạn-đà-la chín hành tinh | Navagraha |  | B51
+- Mạn-đà-la Trika | Trika mandalas |  | B51
+- Goloka Yantra | Goloka Yantra |  | B51
+### Phật giáo |  |  | B51
+- Mạn-đà-la cát | Sand mandala |  | B51
+- Cúng dường mạn-đà-la | Mandala offering |  | B51
+- Thai Tạng giới | Womb Realm |  | B51
+- Kim Cương giới | Diamond Realm |  | B51
+- Mạn-đà-la Thời Luân | Kalachakra |  | B51
+- Ngũ Trí Như Lai | Five Wisdom Buddhas |  | B51
+- Mạn-đà-la Dược Sư | Medicine Buddha |  | B51
+- Mạn-đà-la Vajrayogini | Vajrayogini |  | B51
+- Vũ trụ núi Tu Di | Cosmological mandala |  | B51
+- Gohonzon | Gohonzon | dòng Nhật Liên | B51
+- Đương Ma mạn-đà-la | Taima mandala | Tịnh độ Nhật | B51
+## Kundalini và thân vi tế | Kundalini, subtle body | Thuyết năng lượng nằm ở gốc cột sống, đi qua các luân xa | B52
+### Khái niệm |  |  | B52
+- Luân xa | Chakra |  | B52
+-- Luân xa gốc | Muladhara |  | B52
+-- Luân xa đỉnh đầu | Sahasrara |  | B52
+- Kinh mạch vi tế | Nadi |  | B52
+-- Kênh giữa | Sushumna |  | B52
+-- Kênh trái | Ida |  | B52
+-- Kênh phải | Pingala |  | B52
+- Giọt tinh | Bindu |  | B52
+- Cam lộ | Amrita |  | B52
+### Phép và hiện tượng |  |  | B52
+- Truyền lực từ thầy | Shaktipat |  | B52
+- Động tác kriya | Kriya |  | B52
+- Thức tỉnh Kundalini | Kundalini awakening |  | B52
+- Hội chứng Kundalini | Kundalini syndrome | rối loạn thân tâm khi tập | B52
+- Khủng hoảng tâm linh | Spiritual emergency |  | B52

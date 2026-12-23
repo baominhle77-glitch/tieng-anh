@@ -26,7 +26,7 @@ c.innerHTML='<p class="mut">Đang tải…</p>';nap(d).then(function(g){c.setAtt
 T.trang=function(m,a,b){
 m.innerHTML='<div class="dong"><button class="btn ve" id="ve" type="button">← Quay lại</button><span class="bc"><a href="#">Trang đầu</a> › Tâm linh</span></div><h1>Tâm linh</h1><p class="mut">'+D.length+' môn. Bấm tên môn để mở.</p><input id="tlq" type="search" placeholder="Tìm trong Tâm linh: tử vi, Tarot, hầu đồng…" aria-label="Tìm trong mục Tâm linh" autocomplete="off"><div id="tlk"></div><div id="tld">'+D.map(function(d,i){return '<details class="tl0" data-id="'+d.id+'"><summary>'+(i+1)+'. '+e(d.t)+' <small>'+(d.n?so(d.n)+' mục':'đang bổ sung')+'</small></summary><div class="tlc"></div></details>'}).join('')+'</div><p class="mut nho">Danh mục để biết tên và nguồn, không xác nhận phép nào đúng về mặt khoa học, không thay điều trị y tế.</p>';
 var o=m.querySelector('#tlq'),hen;o.addEventListener('input',function(){clearTimeout(hen);hen=setTimeout(function(){tim(m,o.value)},250)});
-if(a==='tim'&&b){o.value=b;tim(m,b)}else if(a){var x=m.querySelector('.tl0[data-id="'+String(a).replace(/\D/g,'')+'"]');if(x){x.open=true;setTimeout(function(){x.scrollIntoView();window.scrollBy(0,-130)},60)}}};
+if(a==='tim'&&b){o.value=b;tim(m,b)}else if(a){var x=m.querySelector('.tl0[data-id="'+String(a).replace(/\D/g,'')+'"]');if(x){x.open=true;setTimeout(function(){x.scrollIntoView();window.scrollBy(0,-document.querySelector('header').offsetHeight-8)},60)}}};
 var luot=0;
 function tim(m,s){var L=++luot,k=m.querySelector('#tlk'),ds=m.querySelector('#tld'),low=thuong(s).trim(),f=low===bo(low)?bo:thuong;ds.hidden=!!low;if(!low){k.innerHTML='';return}
 var ws=low.split(/\s+/);function co(x){return ws.every(function(w){return x.indexOf(w)>=0})}

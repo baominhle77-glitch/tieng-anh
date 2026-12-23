@@ -1,0 +1,87 @@
+@ A2 | Chinese fortune telling | https://en.wikipedia.org/wiki/Chinese_fortune_telling | Wikipedia
+@ A13 | Northern and Southern Schools of Ziwei Doushu (Viator in Terra) | https://viatorinterra.substack.com/p/northern-and-southern-schools-of | blog chuyên khảo
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+@ A4 | Feng shui | https://en.wikipedia.org/wiki/Feng_shui | Wikipedia
+@ A31 | Chinese astrology | https://en.wikipedia.org/wiki/Chinese_astrology | Wikipedia
+## Mệnh lý và thuật số Á Đông | Chinese fortune telling 算命 | Đoán số mệnh, việc đời bằng ngày giờ sinh, quẻ và con số, gốc Trung Hoa | A2
+### Tử vi đẩu số | 紫微斗數 Zi wei dou shu | xếp sao vào 12 cung theo ngày giờ sinh | A2,A13
+- Nam phái (phái Tam Hợp) | 南派 / 三合派 |  | A13
+- Bắc phái (phái Tứ Hoá) | 北派 / 四化派 | xem bốn phép hoá | A13
+- Phái Phi Tinh | 飛星派 | xem sao bay từ cung này sang cung khác | A13
+-- Dòng Phi Tinh Đài Loan | Chen Hsin lineage | một dòng truyền ở Đài Loan | A13
+- Phái Chiêm Nghiệm | 占驗派 | coi trọng kiểm chứng | A13
+- Phái Trung Châu | 中州派 | dòng Vương Đình Chi tự nhận | A13
+- Thấu phái (Minh Trừng phái) | 透派 / 明成派 | dòng Trương Diệu Văn tự nhận | A13
+- Phép Tứ hoá | 四化 | Lộc, Quyền, Khoa, Kỵ | A13
+-- Hoá Lộc | 化祿 |  | A13
+-- Hoá Quyền | 化權 |  | A13
+-- Hoá Khoa | 化科 |  | A13
+-- Hoá Kỵ | 化忌 |  | A13
+- Cách cục | 格局 | các thế sao hợp thành | A13
+- Ba bàn Thiên, Địa, Nhân | 天地人盤 | lập ba lá số cho một người | A13
+- Thập bát phi tinh | 策天十八飛星 | phép dùng 18 sao | A13
+- Tử vi đẩu số toàn thư | 紫微斗數全書 | sách khoảng năm 1550 | A13
+- Tử vi đẩu số toàn tập | 紫微斗數全集 | sách đời Minh | A13
+- Tử vi đẩu số tiệp lãm | 紫微斗數捷覽 | sách năm 1581 | A13
+- Tử vi đẩu số bản Đạo tạng | 道藏紫微斗數 | bản trong kho sách Đạo giáo | A13
+- Khâm Thiên Giám bí cấp | 欽天監秘笈 | sách do Vương Đình Chi nhắc tới | A13
+### Bát tự (Tứ trụ) | 四柱八字 Ba Zi | tính từ năm, tháng, ngày, giờ sinh | A2
+- Tử Bình | 子平八字 |  | A2
+- Phê mệnh | 批命 |  | A2
+### Bói theo Kinh Dịch | 易經 I Ching | lập quẻ 6 hào rồi luận | A1,A2
+- Bói cỏ thi | yarrow stalks | đếm cọng cỏ thi để lập quẻ | A1,A2,A10
+- Bói đồng xu Kinh Dịch | I Ching coins | tung đồng xu lập quẻ | A1,A10
+- Văn Vương quái | 文王卦 Wen Wang Gua |  | A2
+- Lục hào | 六爻 Liu Yao |  | A2
+- Ngũ hành dịch | 五行易 |  | A2
+- Mai hoa dịch số | 梅花易數 |  | A2
+- Mai hoa tâm dịch | Mei Hua Xin Yi |  | A2
+- Dịch theo ngày giờ | Date and Time Yi Jing | lập quẻ bằng thời điểm | A2
+- Dịch theo hình ảnh | Visual Yi Jing |  | A2
+- Dịch số | Yi Jing Numerology | tính số theo Kinh Dịch | A2
+- Dịch lâm | 易林 |  | A2
+### Thái Ất, Kỳ Môn, Lục Nhâm |  | ba phép thuật số lớn | A2,A4
+- Thái Ất thần số | 太乙神數 |  | A2
+- Kỳ môn độn giáp | 奇門遁甲 |  | A2
+- Đại Lục Nhâm | 大六壬 |  | A2
+- Tiểu Lục Nhâm | Xiao Liu Ren |  | A2
+- Lục nhâm thần khoá | Liu Ren Shen Ke |  | A2
+### Thuật tính số khác |  | A2 | A2
+- Thiết bản thần số | 鐵板神數 | còn gọi thần số bàn sắt | A2
+-- Phép Nam Cực | South Pole calculation |  | A2
+-- Phép Bắc Cực | North Pole calculation |  | A2
+- Hoàng cực kinh thế | 皇極經世 |  | A2
+- Hoàng cực dịch số | 皇極易數 |  | A2
+- Hà Lạc lý số | He Luo Li Shu |  | A2
+- Cửu cung mệnh lý | 九宮命理 |  | A2
+- Cân xương tính số | 稱骨歌 Cheng Gu Ge | cộng cân lượng năm tháng ngày giờ sinh | A2
+- Diễn cầm | 演禽法 |  | A2
+- Tam thế thư | 三世書 |  | A2
+- Tiền định số | 前定數 |  | A2
+- Lưỡng đầu kiềm | 兩頭鉗 |  | A2
+- Thất chính tứ dư | 七政四餘 | xem 7 sao chính và 4 sao phụ | A2
+- Phép Trương Trung | Zhang Zhong method |  | A2
+- Chén âm dương | 陰陽杯 |  | A2
+- Thôi bối đồ | Tui bei tu |  | A2
+- Thiệu Ung và bài ca Bánh nướng | Shaobing Song |  | A2
+### Tên và chữ |  | A2 | A2
+- Tính danh học | 姓名學 |  | A2
+- Đoán chữ (chiết tự) | literomancy | tách, ghép nét chữ để đoán | A1,A2
+- Xem số điện thoại | 手機號碼 | luận số điện thoại di động | A2
+### Chọn ngày giờ (trạch cát) | 擇日 | tìm ngày giờ hợp việc | A4
+- Thông thư (Thông thắng) | Tung Shing | lịch sách ghi ngày tốt xấu | A2
+- Can Chi (lục thập hoa giáp) | 干支 | chu kỳ 60 của 10 can, 12 chi | A31
+- Nhị thập bát tú | 28 xiu | 28 chòm sao | A31
+- Thái Tuế | Tai Sui |  | A31
+- Giờ can chi | shichen | ngày chia 12 giờ đôi | A31
+### Xin quẻ kiểu Hoa |  | A1,A2,A10 | A2
+- Cầu thiêm (lắc xăm) | 求籤 Kau cim | lắc ống thẻ tre, còn gọi chien tung | A1,A2
+- Ném bôi (giao bôi) | Jiaobei, poe | thả hai miếng gỗ hay đá trăng khuyết | A1,A2,A10
+-- Thánh bôi | sacred poe | thần bằng lòng | A10
+-- Tiếu bôi | laughing poe |  | A10
+-- Âm bôi | negative poe |  | A10
+- Phù kê (cầu cơ, giáng bút) | Fuji | thần viết chữ qua que | A2
+- Kiệu nhỏ viết chữ | Kiō-á | ghế thần nhập viết chữ, Đài Loan | A10
+- Jailangkung | Jailangkung |  | A2
+- Bói giáp cốt | oracle bones | đọc vết nứt trên xương, mai rùa đời Thương | A10

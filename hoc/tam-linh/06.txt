@@ -1,0 +1,76 @@
+@ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
+@ A16 | Physiognomy | https://en.wikipedia.org/wiki/Physiognomy | Wikipedia
+@ A2 | Chinese fortune telling | https://en.wikipedia.org/wiki/Chinese_fortune_telling | Wikipedia
+@ A11 | Palmistry | https://en.wikipedia.org/wiki/Palmistry | Wikipedia
+@ A4 | Feng shui | https://en.wikipedia.org/wiki/Feng_shui | Wikipedia
+## Xem tướng | Physiognomy | Đoán tính nết, số phận qua hình dáng thân thể | A1,A16
+### Tướng mặt và thân |  | A16 | A16
+- Diện tướng Trung Hoa | 面相 mianxiang | xem mặt | A2,A16
+-- Thần tướng toàn biên | 神相全編 | sách tướng cổ | A2
+- Tướng học Ấn Độ | Samudrika Shastra | xem dấu trên thân | A11,A16
+-- Xem mặt | Mukh-samudrik |  | A11
+-- Xem sọ | Kapal-samudrik |  | A11
+-- Xem tay | Hast-rekha |  | A11
+- Tướng học Hồi giáo | Firasa | có sách của al-Razi | A16
+- Tướng học Hy Lạp, La Mã | Physiognomonica | trường phái Aristotle, Polemo, Adamantius | A16
+- Tướng học Trung cổ châu Âu | Liber physiognomiae | sách của Michael Scot | A16
+- Tướng học Della Porta | De humana physiognomia | so mặt người với con vật | A16
+- Tướng học Lavater | Lavater | phục hưng tướng học, thế kỷ 18 | A16
+- Tướng học so sánh | Comparative Physiognomy | Redfield, bị chỉ là gắn phân biệt chủng tộc | A16
+- Tâm lý diện tướng | psycho-physiognomy | Carl Huter, Đức | A16
+- Hình thái tâm lý | morphopsychology | Louis Corman, Pháp | A16
+- Nhân học tội phạm | criminal anthropology | Lombroso, thuyết người sinh ra đã là tội phạm | A16
+- Xem cử chỉ đoán tính | pathognomy | Lichtenberg | A16
+- Não tướng học (xem bướu sọ) | phrenology, bumpology | Gall và Spurzheim, giả khoa học | A1,A16
+- Xem đường trán | metoposcopy | các nếp nhăn trán | A1
+- Xem dáng sọ | craniognomy |  | A1
+- Xem khuôn mặt | schematomancy |  | A1
+- Xem tướng toàn thân | anthroposcopy, somatomancy |  | A1
+- Xem mắt | oculomancy |  | A1
+- Xem mống mắt | iridology | đoán thể trạng qua mống mắt, không phải y khoa | A1
+- Xem răng | odontomancy |  | A1
+- Xem môi | labiomancy |  | A1
+- Xem vai | armomancy |  | A1
+- Xem xương ức | sternomancy | các gờ trên xương ngực | A1
+- Xem tóc, lông | pilimancy |  | A1
+### Nốt ruồi và vết da |  | A1 | A1
+- Xem nốt ruồi | meilomancy |  | A1
+- Xem vết chàm, vết da | moleosophy |  | A1
+- Xem đốm da | maculomancy |  | A1
+- Xem cơn ngứa | urticariaomancy |  | A1
+### Xem tay | Palmistry, chiromancy 手相 | A1,A2,A11 | A11
+- Xem hình bàn tay | chirognomy | hệ d'Arpentigny năm 1839 | A1,A11
+- Xem tay Trung Hoa | 手相 |  | A2,A4
+- Xem móng tay | onychomancy |  | A1
+- Xem cử động ngón tay | dactylomancy |  | A1
+- Lối xem tay khoa học hoá | Laws of Scientific Hand Reading | Benham, năm 1900 | A11
+- Phân tích bàn tay phổ quát | Universal Hand Analysis |  | A11
+- Phái chú trọng đường chỉ | line-focused approach | Fincham | A11
+- Các đường chỉ tay chính |  |  | A11
+-- Đường sinh đạo | Life line |  | A11
+-- Đường trí đạo | Head line |  | A11
+-- Đường tâm đạo | Heart line |  | A11
+-- Vành đai Kim tinh | Girdle of Venus |  | A11
+-- Đường mặt trời | Sun line |  | A11
+-- Đường Thuỷ tinh | Mercury line |  | A11
+-- Đường định mệnh | Fate line |  | A11
+- Các gò bàn tay |  |  | A11
+-- Gò Mộc tinh | Jupiter |  | A11
+-- Gò Thổ tinh | Saturn |  | A11
+-- Gò Mặt Trời | Apollo |  | A11
+-- Gò Thuỷ tinh | Mercury |  | A11
+-- Gò Hoả tinh dương | Mars positive |  | A11
+-- Gò Hoả tinh âm | Mars negative |  | A11
+-- Đồng Hoả tinh | Plain of Mars |  | A11
+-- Gò Mặt Trăng | Luna |  | A11
+-- Gò Hải Vương | Neptune |  | A11
+-- Gò Kim tinh | Venus |  | A11
+### Xem chân, chữ viết, dáng, tiếng |  | A1 | A1
+- Xem lòng bàn chân | pedomancy, cartopedy |  | A1
+- Xem chữ viết | graphology |  | A1
+- Xem dáng đi | ambulomancy |  | A1
+- Xem dấu chân | ichnomancy |  | A1
+- Xem tiếng cười | geloscopy |  | A1
+- Xem quần áo | stolisomancy |  | A1
+- Xem giày cũ | scarpomancy |  | A1
+- Xem hào quang | auramancy |  | A1

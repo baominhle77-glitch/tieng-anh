@@ -1,0 +1,339 @@
+@ F1 | Danh sách chủ đề bị xem là giả khoa học | https://en.wikipedia.org/wiki/List_of_topics_characterized_as_pseudoscience | Wikipedia
+@ F3 | Bách khoa triết học Stanford: Khoa học và giả khoa học | https://plato.stanford.edu/entries/pseudo-science/ | học thuật
+@ F22 | Hello Bacsi: Thần số học có đúng không? | https://hellobacsi.com/community/suc-khoe-tinh-than/coi-than-so-hoc-de-biet-tinh-cach-va-van-menh-co-dung-khong-246049/ | tổ chức
+@ F2 | Danh sách các hình thức y học thay thế | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
+@ F9 | Săn ma | https://en.wikipedia.org/wiki/Ghost_hunting | Wikipedia
+@ F38 | VnExpress: Thực hư chuyện dùng que tìm vàng | https://vnexpress.net/thuc-hu-chuyen-dung-que-tim-vang-2085967.html | báo
+@ F30 | Danh sách chẩn đoán bị xem là giả khoa học | https://en.wikipedia.org/wiki/List_of_diagnoses_characterized_as_pseudoscience | Wikipedia
+@ F18 | Tiền Phong: Nhà ngoại cảm cảnh báo ngoại cảm giả | https://tienphong.vn/xa-hoi/637176/Nha-ngoai-cam-canh-bao-ngoai-cam-gia-tpov.html | báo
+@ F19 | Tiền Phong: Ngoại cảm - Chuyện thật hay bịa? | https://tienphong.vn/Thoi-Su/544045/Ngoai-cam---Chuyen-that-hay-bia-tp.html | báo
+@ F20 | VietNamNet: TS Nguyễn Văn Khải nói về ngoại cảm | https://vietnamnet.vn/en/so-called-telepathy-is-absurd-E11275.html | báo
+@ F21 | VOV: Thực hư nước ion kiềm phòng chống ung thư | https://vov.vn/suc-khoe/thuc-hu-nuoc-ion-kiem-phong-chong-ung-thu-854239.vov | báo
+@ F37 | VnExpress: Chữa bệnh bằng nhân điện rởm | https://vnexpress.net/chua-benh-bang-nhan-dien-rom-2023137.html | báo
+@ F39 | Hello Bacsi: Tìm hiểu tính cách qua sinh trắc vân tay | https://hellobacsi.com/nuoi-day-con/cham-soc-be/tim-hieu-tinh-cach-qua-sinh-trac-van-tay | tổ chức
+@ F8 | UFO học | https://en.wikipedia.org/wiki/Ufology | Wikipedia
+## Giả khoa học về đời sống tâm linh và huyền bí | paranormal and esoteric | Các niềm tin và phép bị danh sách Wikipedia (F1) hoặc Bách khoa Stanford (F3) xếp vào nhóm giả khoa học; đây là cách xếp của nguồn, không phải phán xét tôn giáo | F1,F3
+### Bói toán và đoán người | divination | Đoán tính cách, vận mệnh | F1,F3
+- Chiêm tinh học | astrology | Vị trí sao nói lên việc người | F1,F3
+- Xem chỉ tay | palmistry | Đường chỉ tay cho biết tương lai | F1
+- Thần số học | numerology | Con số gắn với sự việc trùng hợp | F1,F22
+- Mật mã kinh sách | scriptural codes | Kinh sách giấu thông điệp bí mật | F1
+- Kim tự tháp học | pyramidology | Mục liên quan trong danh sách | F1
+- Bói Tarot | Tarot divination | Có trong danh sách y học thay thế | F2
+### Liên lạc cõi vô hình | spirit contact | Nói chuyện với linh hồn | F1
+- Truyền tin từ linh thể | channeling | Linh thể nói qua một người | F1
+- Gọi hồn | séance | Nghi thức liên lạc người chết | F1
+- Giọng nói điện tử của hồn ma | electronic voice phenomenon, EVP | Hồn nói qua máy ghi âm | F1
+- Săn ma | ghost hunting | Dùng máy dò nơi có ma | F1,F9
+### Năng lực đặc biệt | psychic powers | Khả năng vượt giác quan | F1
+- Ngoại cảm | extra-sensory perception, ESP | Biết điều ngoài năm giác quan | F1
+- Thấu thị | clairvoyance | Thấy điều ở xa hoặc bị che | F3
+- Tâm lực di vật | psychokinesis | Ý nghĩ tác động vật ở xa | F1
+- Khinh thân | levitation | Tự nâng khỏi mặt đất bằng ý nghĩ | F1
+- Dò mạch bằng que | dowsing | Tìm nước, kim loại không cần máy | F1,F3,F38
+- Mổ tâm linh | psychic surgery | Giả lấy khối u bằng ảo thuật tay | F1
+- Cận tâm lý học | parapsychology | Nghiên cứu ngoại cảm và hồn ma | F1,F3
+- Chụp ảnh Kirlian | Kirlian photography | Bị Bách khoa Stanford nêu làm ví dụ | F3
+### Năng lượng và ý niệm | energy and thought | Năng lượng không đo được | F1
+- Năng lượng tâm linh | energy (esotericism) | Năng lượng máy đo không thấy | F1
+- Khí | qi | Sinh khí phải giữ cân bằng | F1
+- Lực Od | odic force | Sinh lực dùng để giải thích thôi miên | F1
+- Orgone | orgone | Sinh lực phổ quát trong vũ trụ | F1
+- Thuyết sinh lực | vitalism | Sự sống không chỉ là lý và hoá | F1
+- Luật hấp dẫn | law of attraction | Nghĩ gì sẽ gặp điều ấy | F1
+- Thần bí lượng tử | quantum mysticism | Mượn lượng tử biện minh tâm linh | F1
+- Cộng hưởng hình thái | morphic resonance | Tự nhiên có ký ức tập thể | F1
+- Trường xoắn | torsion field | Trường giả định đứng sau ngoại cảm | F1
+- Sóng thời gian số không | Timewave Zero | Công thức số của Terence McKenna | F1
+### Phong trào tôn giáo và tâm linh có luận điểm bị nêu | religious and spiritual beliefs | Chỉ luận điểm khoa học bị nêu, không phải cả tôn giáo | F1,F3
+- Khoa học Cơ Đốc | Christian Science | Tên có chữ khoa học nên bị bàn cãi | F1
+- Tiên tri khoa học trong kinh Koran | Koranic scientific foreknowledge | Kinh đã nói trước khoa học | F1
+- Dianetics | Dianetics | Xoá tâm trí phản ứng để hết bệnh | F1
+- Chương trình thanh lọc và Narconon | Purification Rundown, Narconon | Xông hơi, vitamin để thải ma tuý | F1
+- Thiền Siêu việt | Transcendental Meditation | Thiền thần chú; phần lợi ích sức khoẻ bị bàn | F1
+- Access Consciousness | Access Consciousness | Chạm các thanh năng lượng trên đầu | F1
+### Người ngoài hành tinh và sinh vật lạ | aliens and creatures | Khách lạ, thú lạ | F1
+- UFO học | ufology | Nghiên cứu UFO, tin có khách ngoài hành tinh | F1,F3
+- Phi hành gia cổ đại | ancient astronauts | Người ngoài hành tinh lập văn minh xưa | F1,F3
+- Người thằn lằn | lizard people | Bò sát ngoài hành tinh cai trị người | F1
+- Vòng tròn trên cánh đồng | crop circles | Do UFO hoặc luồng khí tạo ra | F1
+- Sinh vật học huyền bí | cryptozoology | Tìm loài chưa được chứng minh | F1
+- Tam giác Bermuda | Bermuda Triangle | Mất tích do điều bất thường | F1
+## Giả khoa học về nguồn gốc vũ trụ và muôn loài theo kinh thánh | creation science | Đem truyện sáng thế làm khoa học; theo danh sách Wikipedia và Stanford | F1,F3
+### Thuyết sáng tạo | creationism | Các nhánh của sáng tạo luận | F1,F3
+- Khoa học sáng tạo | creation science | Khoa học chứng minh sách Sáng Thế | F1
+- Phân loại theo giống tạo dựng | baraminology | Xếp loài theo giống trong Kinh Thánh | F1
+- Sinh học sáng tạo | creation biology | Sinh học không có đại tiến hoá | F1
+- Vũ trụ học sáng tạo | creationist cosmologies | Vũ trụ chỉ vài nghìn năm tuổi | F1
+- Địa chất hồng thuỷ | flood geology | Đại hồng thuỷ tạo ra địa chất | F1
+- Tìm tàu Nô-ê | searches for Noah's Ark | Nhiều lần báo tìm thấy sai | F1
+- Thiết kế thông minh | intelligent design | Phải có đấng thiết kế | F1,F3
+- Phức tạp không thể giản lược | irreducible complexity | Có hệ quá phức tạp để tiến hoá | F1
+- Phức tạp đặc định | specified complexity | Phức tạp là dấu hiệu thiết kế | F1
+## Giả khoa học về trời đất và vật lý | astronomy, earth science, physics | Các thuyết về vũ trụ, trái đất, năng lượng trong danh sách Wikipedia | F1
+### Vũ trụ và tận thế | astronomy | Các thuyết về trời | F1
+- Tận thế 2012 | 2012 phenomenon | Thảm hoạ ngày 21/12/2012 | F1
+- Va chạm Nibiru | Nibiru cataclysm | Hành tinh lạ sắp đâm trái đất | F1
+- Khuôn mặt trên Sao Hoả | Face on Mars | Khối đá là công trình ngoài hành tinh | F1
+- Thuyết đổ bộ mặt trăng giả | Moon landing conspiracy theories | Các chuyến Apollo bị dàn dựng | F1
+- Trái đất phẳng | modern flat Earth beliefs | Trái đất là đĩa phẳng | F1
+- Thuyết tai biến Velikovsky | Velikovskian catastrophism | Bị Bách khoa Stanford nêu làm ví dụ | F3
+### Trái đất | earth science | Các thuyết về lòng đất, khí hậu | F1
+- Trái đất rỗng | hollow Earth | Lòng đất rỗng, có sự sống | F1
+- Trái đất giãn nở | expanding Earth | Đất phình làm lục địa trôi | F1
+- Hình học cự thạch | megalithic geometry | Người Anh cổ giỏi hình học | F1
+- Phủ nhận biến đổi khí hậu | climate change denial | Bác đồng thuận khoa học khí hậu | F1,F3
+### Vật lý và năng lượng | physics | Máy và thuyết trái định luật | F1
+- Năng lượng miễn phí | free energy | Máy chạy mãi không cần nguồn | F1
+- Xe chạy bằng nước | water-fueled cars | Chạy bằng nước, không nạp năng lượng | F1
+- Viên xăng | gasoline pill | Biến nước thành xăng | F1
+- Nước thần Hồng Thành | Hongcheng Magic Liquid | Chất lỏng biến nước thành nhiên liệu | F1
+- Tự động lực học | autodynamics | Cho rằng thuyết tương đối sai | F1
+- Phủ nhận thuyết tương đối | relativity theory denial | Stanford xếp vào phủ nhận khoa học | F3
+- Tia N | N rays | Bức xạ do thiên kiến mà thấy | F1
+- Nước đa phân | polywater | Dạng nước không tồn tại | F1
+- Nước Penta | Penta Water | Nước xếp cụm năm phân tử có lợi | F1
+- Khối lập phương thời gian | Time Cube | Mỗi ngày là bốn ngày cùng lúc | F1
+- Thuyết Lawson | Lawsonomy | Triết và vật lý của Alfred Lawson | F1
+- Chỉnh âm bằng dây và đá | audiophile tweaks | Dây, đá làm tiếng hay hơn | F1
+- Thuyết âm mưu 5G | 5G conspiracies | 5G gây bệnh và COVID-19 | F1
+- Mũ giấy bạc | tin foil hat | Chặn đọc và điều khiển ý nghĩ | F1
+### Nông nghiệp và sinh học | agriculture, biology | Các thuyết về cây trồng, tiến hoá | F1
+- Nông nghiệp sinh học động lực | biodynamic agriculture | Trồng theo lịch chiêm tinh | F1
+- Thuyết Lysenko | Lysenkoism | Liên Xô bác bỏ di truyền học | F1
+- Hoài nghi thực phẩm biến đổi gen | GMO skepticism | Cho rằng vốn đã nguy hại | F1
+- Vượn dưới nước | aquatic ape hypothesis | Tổ tiên người từng sống dưới nước | F1
+## Y học thay thế bị nêu là giả khoa học | alternative medicine | Các cách chữa theo danh sách Wikipedia; mức bằng chứng từng môn khác nhau; không thay điều trị y tế | F1,F2
+### Khái niệm và niềm tin chung | concepts | Nền của các phép chữa; không thay điều trị y tế | F1
+- Y học thay thế | alternative or fringe medicine | Tên chung của cách chữa ngoài chính thống | F1
+- Y học năng lượng | energy medicine | Thầy truyền năng lượng cho người bệnh | F1
+- Chữa bằng đức tin | faith healing | Cầu nguyện để khỏi bệnh | F1
+- Từ khí động vật | animal magnetism | Lực vô hình của Mesmer | F1
+- Trực giác y khoa | medical intuitive | Dùng trực giác đoán bệnh | F1
+- Giải độc | detoxification | Thải độc tố khỏi cơ thể | F1
+- Ký ức của nước | water memory | Nước nhớ chất từng hoà tan | F1
+- Nhịp sinh học | biorhythm theory | Chu kỳ đoán các mặt đời sống | F1
+- Phủ nhận thuyết vi trùng | germ theory denialism | Vi trùng không gây bệnh | F1
+- Đông lạnh người chờ hồi sinh | cryonics | Giữ xác lạnh mong sống lại | F1
+- Thuyết phá thai gây ung thư vú | abortion–breast cancer hypothesis | Cho rằng phá thai tăng ung thư vú | F1
+- Vắc-xin gây tự kỷ | autism and vaccines | Cho rằng vắc-xin gây tự kỷ | F1
+- Quá tải vắc-xin | vaccine overload | Nhiều mũi làm trẻ yếu đi | F1
+- Chống vắc-xin | anti-vaccination | Stanford xếp vào phủ nhận khoa học | F3
+- Phủ nhận HIV và AIDS | HIV, AIDS denial | Stanford xếp vào phủ nhận khoa học | F3
+- Phủ nhận tác hại thuốc lá | tobacco disease denial | Stanford xếp vào phủ nhận khoa học | F3
+- Tin sai về COVID-19 | COVID-19 misinformation | Nhiều tin sai về đại dịch | F1
+- Tuyên bố Great Barrington | Great Barrington Declaration | Văn bản kêu gọi bảo vệ tập trung | F1
+### Hệ y học cổ truyền | traditional systems | Phần lý thuyết hoặc phép bị danh sách nêu; không thay điều trị y tế | F1,F2
+- Y học cổ truyền Trung Hoa | traditional Chinese medicine | Dựa trên khí và âm dương | F1,F2
+-- Châm cứu | acupuncture | Kim cân bằng dòng khí | F1,F2
+-- Kinh lạc | meridians | Đường khí đi trong người | F1
+-- Tạng phủ | zang-fu | Tạng chứa khí, theo âm dương | F1
+-- Bắt mạch | pulse diagnosis | Mạch cho biết bệnh | F1
+-- Dược liệu | TCM materia medica | Cây thuốc, bộ phận thú | F1
+-- Giác hơi | cupping | Hút da để lưu thông máu | F1
+-- Cạo gió | gua sha, coin rubbing | Cạo da cho nhẹ người | F1,F2
+-- Bấm huyệt | acupressure | Ấn huyệt thay kim | F2
+-- Cứu ngải | moxibustion | Đốt ngải gần huyệt | F2
+-- Thôi nã | tui na | Xoa bóp kiểu Trung Hoa | F2
+-- Thực dưỡng Trung Hoa | Chinese food therapy | Ăn uống theo Đông y | F2
+-- Khí công | qigong | Động tác, hơi thở, thiền | F1
+-- Đạo dẫn | daoyin | Bài tập dẫn khí | F2
+-- Thái cực quyền | tai chi | Quyền chậm dưỡng sinh | F2
+- Ayurveda | Ayurveda | Hệ y học Ấn Độ; có chế phẩm độc | F1,F2
+- Y học cổ truyền Hàn Quốc | traditional Korean medicine |  | F2
+- Y học cổ truyền Nhật Bản | traditional Japanese medicine |  | F2
+- Y học cổ truyền Mông Cổ | traditional Mongolian medicine |  | F2
+- Y học cổ truyền Tây Tạng | traditional Tibetan medicine |  | F2
+- Bảng nhìn mắt Tây Tạng | Tibetan eye chart |  | F2
+### Chữa bằng năng lượng, đá, ánh sáng, nam châm | energy healing | Không thay điều trị y tế | F1,F2
+- Reiki | Reiki | Truyền năng lượng qua lòng bàn tay | F1
+- Chạm chữa lành | therapeutic touch | Đưa tay chỉnh trường năng lượng | F1,F2
+- Chữa bằng đá quý | crystal healing | Đá có sức chữa lành | F1,F2
+- Chữa bằng màu sắc | chromotherapy | Ánh sáng màu cân bằng năng lượng | F1,F2
+- Châm màu | colorpuncture | Nhánh của chữa bằng màu | F2
+- Luân xa | chakra | Các điểm năng lượng trên thân | F2
+- Chữa bằng nam châm | magnet therapy | Nam châm làm khoẻ người | F1,F2
+- Vòng tay sức khoẻ | health bracelets | Vòng tăng khí hoặc sức khoẻ | F1
+- Tiếp đất | earthing therapy | Chạm đất giảm đau | F1
+- Radionics | radionics | Máy bắt bức xạ để chẩn bệnh | F1
+- Vi lượng đồng căn điện | electrohomeopathy | Kết hợp điện và vi lượng đồng căn | F1
+- Ion âm | negative air ionization therapy | Máy tạo ion để chữa bệnh | F1
+### Vi lượng, hoa, nước, chất uống | remedies | Không thay điều trị y tế | F1,F2
+- Vi lượng đồng căn | homeopathy | Thuốc pha cực loãng trị triệu chứng giống | F1,F3
+- Tinh chất hoa Bach | Bach flower remedies | Nước hoa cỏ xoa dịu cảm xúc | F1
+- Nước lục giác | hexagonal water | Nước có cấu trúc đặc biệt | F1
+- Bạc keo | colloidal silver | Uống bạc trị bệnh | F1,F2
+- Uống nước tiểu | urine therapy | Nước tiểu trị bệnh | F1
+- Súc dầu | oil pulling | Ngậm dầu thải độc | F1
+- Nước Jilly | Jilly Juice | Nước lên men trị nhiều bệnh | F1
+- Vitamin liều cao | orthomolecular medicine, megavitamin | Sửa mất cân bằng hoá sinh | F1,F2
+- Than hoạt tính thải độc | activated charcoal cleanse |  | F2
+- Thải kim loại | chelation therapy |  | F2
+- Chữa bằng sản phẩm ong | apitherapy |  | F2
+- Hương liệu pháp | aromatherapy | Dùng mùi tinh dầu | F2
+- Rửa ruột | colon cleansing | Loại độc tố khỏi ruột | F1,F2
+- Nến tai | ear candling | Đốt nến hút ráy tai | F1
+### Ăn uống | diets | Không thay điều trị y tế | F1
+- Chế độ ăn theo mốt | fad diet | Hứa nhiều, ít bằng chứng | F1
+- Ăn toàn thịt | carnivore diet | Cho rằng chỉ ăn thịt là tốt | F1
+- Ăn theo nhóm máu | blood type diet |  | F1
+- Thực dưỡng Ohsawa | macrobiotic lifestyle |  | F2
+### Nắn chỉnh và chạm thân thể | bodywork | Không thay điều trị y tế | F1,F2
+- Nắn cột sống | chiropractic | Nắn sai lệch cột sống để trị bệnh | F1,F2
+- Nắn xương | osteopathic manipulative medicine | Nắn để trị nhiều bệnh | F1
+- Liệu pháp sọ - xương cùng | craniosacral therapy | Chạm đầu điều hoà dịch não | F1,F2
+- Phản xạ học | reflexology | Ấn bàn chân trị toàn thân | F1
+- Châm tai | auriculotherapy | Tai là bản đồ cơ thể | F1,F2
+- Shiatsu | shiatsu | Bấm nắn kiểu Nhật | F1
+- Rolfing | Rolfing | Nắn cơ giải ký ức đau thương | F1
+- Kỹ thuật Alexander | Alexander technique |  | F2
+- Phương pháp Trager | Trager approach |  | F2
+- Giải phóng cân cơ | myofascial release |  | F2
+- Xoa bóp Thái | Thai massage |  | F2
+- Xoa bóp Tantra | Tantra massage |  | F2
+- Bấm huyệt Tapas | Tapas Acupressure Technique |  | F2
+- Dẫn lưu bạch huyết bằng tay | manual lymphatic drainage |  | F2
+- Điểm kích hoạt đau | trigger point |  | F2
+- Tắm khoáng | balneotherapy | Ngâm nước khoáng chữa bệnh | F1
+- Liệu pháp biển | thalassotherapy | Dùng nước biển | F2
+- Asahi | Asahi Health |  | F2
+### Chẩn đoán thay thế | diagnostics | Không thay khám y tế | F1
+- Xem mống mắt | iridology | Mống mắt cho biết nội tạng | F1
+- Thử cơ | applied kinesiology | Đo sức cơ để đoán bệnh | F1,F2
+- Phân tích tóc | hair analysis | Xét tóc tìm bệnh | F1
+- NAET | NAET | Trị dị ứng bằng nhiều phép ghép | F1
+### Trường phái y học phương Tây khác | other systems | Không thay điều trị y tế | F1
+- Thiên nhiên liệu pháp | naturopathy | Sinh lực điều khiển cơ thể | F1
+- Y học nhân trí học | anthroposophic medicine | Hệ y học huyền bí của Steiner | F1,F2
+- Y học chức năng | functional medicine | Chữa gốc rễ, phần lớn chưa chứng minh | F1
+- Tân y học Đức | Germanic New Medicine | Bệnh là chương trình có nghĩa | F1
+- Chữa ung thư thay thế | alternative cancer treatments | Cách chữa chưa được duyệt | F1,F2
+- Phương pháp Bates | Bates method | Căng mắt là gốc tật mắt | F1
+- Quy trình Lightning | Lightning Process | Trị bệnh dựa trên NLP | F1
+- Tập não | Brain Gym | Bài tập giúp học giỏi | F1
+- Phương pháp Tomatis | Tomatis Method | Luyện nghe giúp trẻ tự kỷ | F1
+- Giao tiếp có người đỡ tay | facilitated communication | Người đỡ viết thay người khuyết tật | F1
+- Phương pháp gợi nhắc nhanh | rapid prompting method | Cách giao tiếp tự kỷ đã bị bác | F1
+- Chỉnh sắc cực đoan | looksmaxxing | Cách cực đoan để đẹp trai | F1
+### Phép tâm - thân | mind–body | Có trong danh sách y học thay thế; không thay điều trị y tế | F2
+- Thiền | meditation |  | F2
+- Cầu nguyện khẳng định | affirmative prayer |  | F2
+- Tự ám thị | autosuggestion |  | F2
+- Luyện tự sinh | autogenic training |  | F2
+- Hình dung sáng tạo | creative visualization |  | F2
+- Liệu pháp điện ảnh | cinema therapy |  | F2
+- Liệu pháp với thú vật | animal-assisted therapy |  | F2
+- Cưỡi ngựa trị liệu | therapeutic horseback riding |  | F2
+- Luyện hoà nhập thính giác | auditory integration training |  | F2
+- Võ thuật | martial arts |  | F2
+### Tên bệnh bị xem là không có cơ sở | diagnoses | Theo danh sách Wikipedia; người có triệu chứng vẫn cần đi khám | F1,F30
+- Mệt mỏi tuyến thượng thận | adrenal fatigue | Cho rằng căng thẳng làm kiệt tuyến | F1,F30
+- Quá mẫn nấm men | candida hypersensitivity | Nấm men gây nhiều bệnh | F1,F30
+- Lyme mạn tính | chronic Lyme disease | Nhiễm dai dẳng gây triệu chứng | F1,F30
+- Quá mẫn điện từ | electromagnetic hypersensitivity | Khó chịu vì sóng điện từ | F1,F30
+- Hội chứng rò ruột | leaky gut syndrome | Ruột rò độc tố gây bệnh | F1,F30
+- Morgellons | Morgellons | Tự thấy sợi lạ trong vết loét | F1,F30
+- Hội chứng Wilson nhiệt độ thấp | Wilson's (temperature) syndrome | Thân nhiệt thấp gây nhiều chứng | F1,F30
+- Hội chứng tua-bin gió | wind turbine syndrome | Tua-bin gây bệnh nặng | F1,F30
+- Viêm ruột tự kỷ | autistic enterocolitis | Bệnh ruột do Wakefield nêu | F1,F30
+- Mê sảng kích động | excited delirium | Trạng thái gây chết đột ngột | F30
+- Nhạy cảm đa hoá chất | multiple chemical sensitivity | Khó chịu do lượng hoá chất nhỏ | F30
+- Giun dây | rope worms |  | F30
+- Hội chứng Shoenfeld | Shoenfeld's syndrome | Tá dược gây tự miễn | F30
+- Bán trật đốt sống | vertebral subluxation | Cột sống lệch cản dòng chảy | F30
+- Cuồng loạn nữ | female hysteria | Tên cũ gộp nhiều triệu chứng | F30
+- Hội chứng Stendhal | Stendhal syndrome | Ngất trước tác phẩm đẹp | F30
+- Hội chứng Stockholm | Stockholm syndrome | Con tin gắn bó kẻ bắt giữ | F30
+- Hội chứng xa lánh cha mẹ | parental alienation syndrome | Con ghét do bị xúi | F30
+- Hội chứng thiếu hụt khen thưởng | reward deficiency syndrome | Giải thích các thói nghiện | F30
+- Phiền muộn giới khởi phát nhanh | rapid-onset gender dysphoria | Cho rằng lây qua bạn bè | F30
+- Autogynephilia | autogynephilia | Khái niệm gây tranh cãi về giới | F30
+## Giả khoa học về tâm trí và tính cách | psychology | Các phép đoán người, chữa tâm lý theo danh sách Wikipedia và Stanford | F1,F3
+### Đoán tính cách | personality | Xếp loại con người | F1
+- Tướng sọ học | phrenology | Bướu sọ lộ tính cách | F1
+- Bút tướng học | graphology | Chữ viết lộ tính cách | F1
+- Trắc nghiệm MBTI | Myers–Briggs Type Indicator | Chia người thành 16 kiểu | F1
+- Kiểu não | brain types | 16 kiểu não giống MBTI | F1
+- Kiểu thân hình | somatotype, constitutional psychology | Vóc dáng đoán khí chất | F1
+- Tính cách theo nhóm máu | blood type personality theory |  | F1
+- Đàn ông alpha và beta | alpha and beta male | Gán thứ bậc thú cho nam giới | F1
+### Dò nói dối và điều khiển | detection and influence | Máy đo và lời nói | F1
+- Máy phát hiện nói dối | polygraph | Đo thân thể để dò nói dối | F1
+- Phân tích giọng căng thẳng | voice stress analysis | Giọng lộ nói dối | F1
+- Lập trình ngôn ngữ tư duy | neuro-linguistic programming, NLP | Ngôn ngữ đổi hành vi | F1
+- Thôi miên | hypnosis | Bản chất còn tranh cãi; gồm hồi quy tiền kiếp | F1
+- Hồi quy tiền kiếp | past-life regression | Thôi miên tìm kiếp trước | F1
+- Mã hoá cai nghiện | coding (therapy) | Doạ sợ để cai nghiện | F1,F2
+### Trị liệu bị phê phán | therapies | Không thay điều trị y tế | F1
+- Liệu pháp gắn bó cưỡng ép | attachment therapy | Kiểm soát trẻ kiểu bạo hành | F1,F2
+- Liệu pháp chuyển đổi | conversion therapy | Ép đổi xu hướng tính dục, giới | F1,F2
+- Phân tâm học | psychoanalysis | Stanford nêu trong các ví dụ được bàn | F3
+- Tâm thần phân liệt tiến triển chậm | sluggish schizophrenia | Chẩn đoán dùng giam người bất đồng | F1,F30
+## Giả sử học và giả khoa học xã hội | pseudohistory, racial theories | Các thuyết sai về lịch sử, chủng tộc, ngôn ngữ theo danh sách Wikipedia | F1
+### Lịch sử | history | Viết lại lịch sử | F1
+- Giả khảo cổ | pseudoarchaeology | Dựng quá khứ bằng cách không kiểm chứng | F1
+- Phủ nhận diệt chủng Do Thái | Holocaust denial | Chối bỏ sự kiện có thật | F1,F3
+- Chúa Giê-su là huyền thoại | Christ myth theory | Cho rằng Giê-su chưa từng có thật | F1
+- Niên đại mới Fomenko | new chronology | Sự kiện cổ xảy ra thời Trung cổ | F1
+- Giả thuyết Khazar | Khazar hypothesis | Người Do Thái Ashkenazi gốc Khazar | F1
+- Luận đề sử Thổ | Turkish History Thesis | Người Thổ truyền văn minh khắp nơi | F1
+### Ngôn ngữ và chủng tộc | language, race | Các thuyết gốc ngôn ngữ, hơn kém | F1
+- Thuyết ngôn ngữ Mặt Trời | Sun Language Theory | Mọi tiếng gốc từ tiếng Thổ | F1
+- Thuyết Japhetic | Japhetic theory | Nhiều họ tiếng chung một gốc | F1
+- Phân biệt chủng tộc khoa học | scientific racism | Lấy khoa học biện minh hơn kém | F1
+- Thuyết Aryan | Aryanism | Cho chủng Aryan hơn người | F1
+- Thuyết melanin | melanin theory | Sắc tố chứng tỏ hơn người | F1
+- Drapetomania | drapetomania | Coi nô lệ bỏ trốn là bệnh | F1,F30
+- Tiến hoá đơn tuyến | unilineal evolution | Xã hội tiến theo một đường | F1
+## Việt Nam: các môn bị báo chí hoặc nhà khoa học nêu nghi vấn | Vietnam cases | Chỉ ghi môn có bài báo hoặc trang đã đọc; ghi rõ ai nói | F18,F19,F20,F21,F22,F37,F38
+### Ngoại cảm và tìm mộ | psychics and grave finding | Có người bác, có trung tâm nghiên cứu bênh | F18,F19,F20
+- Ngoại cảm tìm mộ |  | TS Nguyễn Văn Khải nói là vô lý | F18,F20
+- Gọi vong, áp vong nhập |  | TS Khải nói là phi khoa học | F19,F20
+- Dùng máy hiện đại nghe tiếng người chết |  | TS Khải nói là phi khoa học | F20
+- Năng lượng bí ẩn |  | TS Khải nói là vô lý | F20
+- Tóc bốc khói Nam Định |  | TS Khải: hoá chất; Nguyễn Phúc Giác Hải bênh | F20
+- Trung tâm tìm mộ tự xưng ở Nghệ An |  | PGS Bùi Tiến Quý gọi phần lớn là rởm | F19
+### Chữa bệnh và sức khoẻ | health claims | Không thay điều trị y tế | F21,F37
+- Nhân điện |  | Truyền điện từ người; một vụ bị báo gọi là rởm | F37
+- Nước ion kiềm trị ung thư |  | PGS Trần Thượng Quảng: không có bằng chứng | F21
+### Đoán người và dò tìm | reading and detecting | Đang phổ biến ở Việt Nam | F22,F38,F39
+- Thần số học (nhân số học) | numerology | Hello Bacsi xếp vào nguỵ khoa học | F22
+- Sinh trắc vân tay đoán tính cách | dermatoglyphics | Bài quảng bá không dẫn nghiên cứu nào | F39
+-- Vân sóng đơn giản | simple arch |  | F39
+-- Vân cá chép | tented arch |  | F39
+-- Vân nước xuôi | ulnar loop |  | F39
+-- Vân nước ngược | radial loop |  | F39
+-- Vân đồng tâm | concentric whorl |  | F39
+-- Vân xoắn ốc | spiral whorl |  | F39
+-- Vân bầu dục | press whorl |  | F39
+-- Vân xoắn vào trong | imploding whorl |  | F39
+-- Vân xoắn ghép | composite whorl |  | F39
+-- Mắt công |  |  | F39
+-- Vân biến thể | variant |  | F39
+-- Góc ATD | ATD angle | Góc đo trên bàn tay, gán cho sự nhạy bén | F39
+- Que dò, cảm xạ (định vị sinh học) | dowsing | Thử ở Đức: như đoán mò | F38
+-- Que chữ Y |  |  | F38
+-- Que chữ L |  |  | F38
+-- Quả dọi (con lắc) |  |  | F38
+-- Máy định vị sinh học |  |  | F38
+## Triết học về ranh giới khoa học và giả khoa học | demarcation problem | Ngành bàn thế nào là khoa học; chưa có tiêu chuẩn duy nhất được mọi người nhận | F3
+### Người bàn và tiêu chuẩn có tên | theorists | Theo Bách khoa Stanford | F3
+- Nhóm Vienna | Vienna Circle | Thực chứng logic | F3
+- Karl Popper | Karl Popper | Khoa học phải có thể bị bác bỏ | F3
+- Thomas Kuhn | Thomas Kuhn | Khoa học là giải câu đố | F3
+- Imre Lakatos | Imre Lakatos | Xét cả chương trình nghiên cứu | F3
+- Paul Thagard | Paul Thagard |  | F3
+- Robert K. Merton | Robert K. Merton | Chuẩn mực của giới khoa học | F3
+- Mario Bunge | Mario Bunge |  | F3
+- Sven Ove Hansson | Sven Ove Hansson |  | F3
+- Larry Laudan | Larry Laudan |  | F3
+- Paul Feyerabend | Paul Feyerabend |  | F3
+### Khái niệm gần nghĩa | related terms | Các mức gần giả khoa học | F1,F3
+- Khoa học rìa | fringe science | Ngoài dòng chính | F1,F8
+- Tiền khoa học | protoscience |  | F1
+- Khoa học bệnh lý | pathological science | Irving Langmuir bàn tới | F1,F3
+- Khoa học hàng hoá sùng bái | cargo cult science |  | F1
+- Giả triết học | pseudophilosophy |  | F1
+- Chủ nghĩa phủ nhận khoa học | science denialism | Chối điều đã chứng minh | F1,F3
+- Lang băm | quackery |  | F3
+- Giả hoài nghi | pseudoscepticism |  | F3

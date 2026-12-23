@@ -1,0 +1,399 @@
+@ B64 | Out-of-body experience | https://en.wikipedia.org/wiki/Out-of-body_experience | Wikipedia
+@ B65 | Lucid dream | https://en.wikipedia.org/wiki/Lucid_dream | Wikipedia
+@ B66 | Altered state of consciousness | https://en.wikipedia.org/wiki/Altered_state_of_consciousness | Wikipedia
+@ F4 | Cận tâm lý học | https://en.wikipedia.org/wiki/Parapsychology | Wikipedia
+@ F1 | Danh sách chủ đề bị xem là giả khoa học | https://en.wikipedia.org/wiki/List_of_topics_characterized_as_pseudoscience | Wikipedia
+@ F7 | Danh sách khả năng ngoại cảm | https://en.wikipedia.org/wiki/List_of_psychic_abilities | Wikipedia
+@ F6 | Hiện tượng siêu nhiên | https://en.wikipedia.org/wiki/Paranormal | Wikipedia
+@ F9 | Săn ma | https://en.wikipedia.org/wiki/Ghost_hunting | Wikipedia
+@ F35 | Nghiên cứu cận tử | https://en.wikipedia.org/wiki/Near-death_studies | Wikipedia
+@ F17 | VnExpress: Tìm hiểu về khoa học nhân thể | https://vnexpress.net/tim-hieu-ve-khoa-hoc-nhan-the-2062346.html | báo
+@ F18 | Tiền Phong: Nhà ngoại cảm cảnh báo ngoại cảm giả | https://tienphong.vn/xa-hoi/637176/Nha-ngoai-cam-canh-bao-ngoai-cam-gia-tpov.html | báo
+@ F19 | Tiền Phong: Ngoại cảm - Chuyện thật hay bịa? | https://tienphong.vn/Thoi-Su/544045/Ngoai-cam---Chuyen-that-hay-bia-tp.html | báo
+@ F20 | VietNamNet: TS Nguyễn Văn Khải nói về ngoại cảm | https://vietnamnet.vn/en/so-called-telepathy-is-absurd-E11275.html | báo
+@ F8 | UFO học | https://en.wikipedia.org/wiki/Ufology | Wikipedia
+@ F10 | Danh sách sinh vật bí ẩn | https://en.wikipedia.org/wiki/List_of_cryptids | Wikipedia
+@ F12 | Các lý thuyết về tôn giáo | https://en.wikipedia.org/wiki/Theories_about_religion | Wikipedia
+@ F38 | VnExpress: Thực hư chuyện dùng que tìm vàng | https://vnexpress.net/thuc-hu-chuyen-dung-que-tim-vang-2085967.html | báo
+## Hiện tượng và trạng thái ý thức | Altered states | Những trải nghiệm hay được gắn với tâm linh, khoa học cũng nghiên cứu | B64,B65,B66
+### Ngoài thân | Out-of-body |  | B64
+- Trải nghiệm ngoài thân | OBE |  | B64
+- Xuất vía, xuất hồn | Astral projection |  | B64
+- Đi bằng linh hồn | Spirit walking |  | B64
+- Phân thân hai nơi | Bilocation |  | B64
+- Tự thấy mình | Autoscopy |  | B64
+- Bóng đôi | Doppelgänger |  | B64
+- Sợi dây bạc | Silver cord |  | B64
+- Viện Monroe | Monroe Institute |  | B64
+- Ý thức học, phóng xuất học | Conscientiology, projectiology |  | B64
+- Nhìn từ xa | Remote viewing |  | B64
+### Cận tử và nhập định |  |  | B64,B66
+- Trải nghiệm cận tử | NDE |  | B64,B66
+- Thấy lại đời mình | Life review |  | B64
+- Qua đường hầm | Tunnel experience |  | B64
+- Trạng thái thứ tư | Turiya | Ấn Độ | B64
+- Trải nghiệm thần bí | Mystical experience |  | B66
+- Trải nghiệm đỉnh cao | Peak experience |  | B66
+- Tan bản ngã | Ego dissolution |  | B66
+- Xuất thần | Trance |  | B64,B66
+### Giấc mơ |  |  | B65
+- Mơ tỉnh | Lucid dream |  | B65
+-- Kỹ thuật MILD | MILD |  | B65
+-- Kỹ thuật WBTB | Wake back to bed |  | B65
+-- Kỹ thuật SSILD | SSILD |  | B65
+-- Kỹ thuật tự hỏi | Reflexionstechnik |  | B65
+- Mơ tưởng đã tỉnh | False awakening |  | B65
+- Bóng đè | Sleep paralysis |  | B65
+- Ảo ảnh lúc thiu thiu | Hypnagogia |  | B65
+- Ảo ảnh lúc vừa tỉnh | Hypnopompia |  | B65
+- Ấp mộng | Dream incubation |  | B65
+### Cách gây trạng thái |  |  | B66
+- Thở holotropic | Holotropic breathwork |  | B66
+- Nhập thất bóng tối | Dark retreat |  | B66
+- Múa xuất thần | Ecstatic dance |  | B66
+- Tước giác quan | Sensory deprivation |  | B66
+- Thôi miên | Hypnosis |  | B66
+- Nghi lễ Dionysus | Dionysian rites |  | B66
+- Bí lễ Eleusis | Eleusinian Mysteries |  | B66
+## Cận tâm lý học | parapsychology | Ngành nghiên cứu ngoại cảm và việc sau cái chết; giới khoa học chính thống coi là giả khoa học, chưa phép nào được công nhận là có thật | F4,F1
+### Ngoại cảm nhận biết | extrasensory perception, psi-gamma | Biết mà không qua giác quan | F4,F7
+- Thần giao cách cảm | telepathy | Truyền ý nghĩ cho nhau | F4,F7
+- Thấu thị | clairvoyance | Thấy vật, việc bị che | F4
+- Tiên tri, biết trước | precognition | Biết việc chưa xảy ra | F4,F7
+- Linh cảm báo trước | premonition |  | F6
+- Biết quá khứ | retrocognition | Thấy việc đã qua | F7
+- Nhìn từ xa | remote viewing | Tả nơi xa không thấy được | F4,F7
+- Đọc vật bằng tay | psychometry | Chạm vật để biết chuyện | F4,F7
+- Thấy bằng da | dermo-optical perception | Cảm hình, màu qua da | F7
+- Thần giao trong mơ | dream telepathy | Truyền hình ảnh vào giấc mơ | F4
+- Dò tìm bằng que | dowsing | Tìm nước bằng que | F7
+- Lời tiên tri | prophecy | Nói trước việc tương lai | F7
+### Tâm lực tác động vật chất | psychokinesis, psi-kappa | Ý nghĩ làm đổi vật | F4,F7
+- Di chuyển vật | telekinesis | Dời vật không chạm | F7
+- Bẻ thìa | spoon bending | Gắn với Uri Geller | F6
+- Tác động lên sinh vật | DMILS, bio-PK | Ý nghĩ ảnh hưởng cơ thể người khác | F4
+- Tạo lửa bằng ý | pyrokinesis |  | F7
+- Điều khiển nước | hydrokinesis |  | F7
+- Điều khiển gió | aerokinesis |  | F7
+- Gọi thời tiết | atmokinesis |  | F7
+- Điều khiển băng lạnh | cryokinesis |  | F7
+- Điều khiển điện | electrokinesis |  | F7
+- Điều khiển năng lượng từ xa | ergokinesis |  | F7
+- Điều khiển đất đá | geokinesis |  | F7
+- Điều khiển ánh sáng | photokinesis |  | F7
+- Điều khiển bóng tối | umbrakinesis |  | F7
+- Điều khiển cây cỏ | phytokinesis, chlorokinesis |  | F7
+- Điều khiển sinh vật | biokinesis |  | F7
+- In hình bằng ý nghĩ | thoughtography | In ảnh lên phim, bề mặt | F7
+- Khinh thân | levitation | Bay hoặc lơ lửng | F7
+- Dịch chuyển tức thời | teleportation | Đến nơi không qua quãng đường | F4,F7
+- Hiện vật từ hư không | materialization | Tạo vật từ nguồn không rõ | F4,F7
+- Vật tự chuyển tới | apportation |  | F4
+- Giữ người bằng lực tâm linh | psychic hold |  | F7
+- Hoá đá | petrification | Nhìn làm người thành đá | F7
+- Điều khiển tâm trí | mind control |  | F7
+### Rời thân và trạng thái lạ | body and self | Hồn rời xác, thân khác thường | F4,F7
+- Xuất hồn | out-of-body experience | Thấy mình ngoài thân xác | F4
+- Chiếu thể vía | astral projection | Chủ động đưa thể vía đi | F7
+- Một người ở hai nơi | bilocation |  | F7
+- Tàng hình | invisibility |  | F7
+- Tạo ảo ảnh | illusions |  | F7
+- Sống không ăn uống | inedia | Lời kể; rất nguy hiểm nếu thử | F7
+- Nói tiếng lạ chưa học | xenoglossy |  | F7
+- Viết tự động | automatic writing | Tay viết không chủ ý | F7
+- Đồng cốt | mediumship | Nói thay người chết | F4,F7
+- Lời nguyền | curse | Cầu điều xấu cho người khác | F7
+- Được linh thể ghé thăm | witnessing |  | F7
+- Người giữ ký ức linh hồn | memory librarian |  | F7
+- Hào quang | aura | Vầng sáng quanh người | F4,F6
+- Trùng hợp có ý nghĩa | synchronicity |  | F4
+### Thần thông trong tôn giáo | religious powers | Năng lực do thiền theo kinh sách | F7
+- Thắng trí | abhijñā | Trí cao trong Phật giáo | F7
+- Thần thông | iddhi | Phép do thiền, Phật giáo | F7
+- Siddhi | siddhi | Phép do thiền, Ấn giáo | F7
+### Thí nghiệm có tên | experiments | Các phép thử trong lịch sử ngành | F4
+- Thí nghiệm Ganzfeld | Ganzfeld | Bịt giác quan để thử thần giao | F4
+- Ganzfeld tự động | autoganzfeld |  | F4
+- Bài Zener | Zener cards | Bộ bài dùng để thử đoán | F4
+- Thử xúc xắc | dice tests | Đoán, tác động mặt xúc xắc | F4,F6
+- Máy tạo số ngẫu nhiên | RNG experiments | Thử ý nghĩ làm lệch số | F4
+- Thử cảm giác bị nhìn | staring experiments |  | F4
+- Thử Pearce–Pratt | Pearce-Pratt |  | F4
+- Thử Pratt–Woodruff | Pratt-Woodruff |  | F4
+- Thử Warner–Raible | Warner-Raible |  | F4
+- Chuỗi Ownbey–Zirkle | Ownbey-Zirkle |  | F4
+- Thử thần giao xa Turner–Ownbey | Turner-Ownbey |  | F4
+- Thử chị em Creery | Creery sisters |  | F4
+- Thử Smith–Blackburn | Smith-Blackburn |  | F4
+- Thử Soal–Goldney | Soal-Goldney |  | F4
+- Thử Brugmans | Brugmans |  | F4
+- Thử Coover | Coover |  | F4
+- Nhìn từ xa Targ–Puthoff | Targ-Puthoff | Làm ở viện SRI | F4
+- Lặp lại của Marks–Kammann | Marks-Kammann | Kiểm lại nhìn từ xa | F4
+- Giấc mơ và tranh Krippner–Ullman | Krippner-Ullman | Thử ở bệnh viện Maimonides | F4
+- Dự án Stargate | Stargate Project | Mỹ thử nhìn từ xa | F4
+- Dự án Alpha | Project Alpha | Màn lừa để thử nhà nghiên cứu | F4
+- Điều tra ảo giác | Census of Hallucinations |  | F4
+- Hồ sơ luân hồi của Stevenson | Stevenson case studies |  | F4
+- Dự án SOPHIA | SOPHIA Project | Thuộc phòng Veritas | F4
+### Khái niệm kiểm chứng | methods | Vì sao kết quả bị nghi ngờ | F4
+- Rò rỉ giác quan | sensory leakage | Người thử vô tình nhận gợi ý | F4
+- Hiệu ứng người làm thí nghiệm | psi-experimenter effect |  | F4
+- Bài bị cất ngăn kéo | file drawer problem | Kết quả xấu không được đăng | F4
+- Thiên lệch công bố | publication bias |  | F4
+- Phân tích gộp | meta-analysis | Gộp nhiều thí nghiệm | F4
+### Tổ chức và phòng nghiên cứu | organizations | Các nơi có tên | F4
+- Hội Nghiên cứu Tâm linh Anh | Society for Psychical Research, SPR |  | F4,F9
+- Hội Nghiên cứu Tâm linh Mỹ | American Society for Psychical Research |  | F4
+- Hiệp hội Cận tâm lý | Parapsychological Association |  | F4
+- Quỹ Cận tâm lý | Parapsychology Foundation |  | F4
+- Trung tâm Rhine | Rhine Research Center |  | F4
+- Phòng Cận tâm lý Đại học Duke | Duke Parapsychology Laboratory |  | F4
+- Quỹ nghiên cứu bản chất con người | FRNM |  | F4
+- Phòng PEAR Princeton | PEAR |  | F4
+- Viện SRI | Stanford Research Institute |  | F4
+- Viện Khoa học Noetic | Institute of Noetic Sciences |  | F4
+- Khoa Nghiên cứu Tri giác, Virginia | Division of Perceptual Studies | Nghiên cứu cận tử, luân hồi | F4,F35
+- Đơn vị Koestler, Edinburgh | Koestler Parapsychology Unit |  | F4
+- Phòng Veritas, Arizona | Veritas Laboratory |  | F4
+- Phòng McDonnell, Đại học Washington | McDonnell Laboratory |  | F4
+- Phòng thí nghiệm giấc mơ Maimonides | Maimonides dream lab |  | F4
+- Trung tâm Northampton | CSAPP Northampton | Nghiên cứu quá trình tâm lý lạ | F4
+- Viện Nghiên cứu Cận tâm lý Úc | Australian Institute of Parapsychological Research |  | F4
+- Hội Nghiên cứu Tâm điện tử quốc tế | International Association for Psychotronic Research |  | F4
+- Hội Nghiên cứu Kirlian quốc tế | International Kirlian Research Association |  | F4
+- Viện Cận khoa học | Institute of Parascience |  | F4
+- Học viện Tôn giáo và Nghiên cứu Tâm linh | Academy of Religion and Psychical Research |  | F4
+### Tạp chí | journals |  | F4
+- Tạp chí Cận tâm lý | Journal of Parapsychology |  | F4
+- Tạp chí Hội SPR | Journal of the SPR |  | F4
+- Tạp chí Cận tâm lý châu Âu | European Journal of Parapsychology |  | F4
+- Tạp chí Cận tâm lý Úc | Australian Journal of Parapsychology |  | F4
+- Tạp chí Khám phá Khoa học | Journal of Scientific Exploration |  | F4
+- Bách khoa Psi | Psi Encyclopedia |  | F4
+## Nghiên cứu tiềm năng con người ở Việt Nam và Trung Quốc | human potential, human body science | Các nhóm nghiên cứu ngoại cảm; kết quả chưa được khoa học công nhận | F17,F18,F19
+### Việt Nam | Vietnam | Trung tâm và bộ môn có tên | F18,F19,F20
+- Trung tâm Nghiên cứu tiềm năng con người |  | Thuộc Liên hiệp các Hội KHKT Việt Nam | F19,F20
+- Bộ môn Cận tâm lý |  | Bộ môn của Trung tâm trên | F19
+- Phòng Trắc nghiệm |  | Thẩm định người xưng ngoại cảm | F19
+- Viện nghiên cứu và ứng dụng tiềm năng con người |  |  | F18
+- Trung tâm trắc nghiệm tư vấn và bồi dưỡng |  | Thuộc Viện trên | F18
+### Trung Quốc | 人體科學 | Khoa học nhân thể | F17
+- Học hội Khoa học nhân thể |  | Hội nghiên cứu hiện tượng bí ẩn | F17
+- Trường sinh học |  | Giáo sư Đại học Phúc Đán nghiên cứu | F17
+- Nhìn vật trong hộp kín |  |  | F17
+- Đọc chữ từ xa |  |  | F17
+- Truyền cảm hình ảnh, số liệu |  |  | F17
+- Truyền cảm vị giác, khứu giác |  |  | F17
+- Linh cảm trước tai hoạ |  |  | F17
+## Nghiên cứu cận tử và sự sống sau chết | near-death studies | Nghiên cứu lời kể của người suýt chết; cách giải thích còn tranh cãi | F35
+### Hiện tượng | phenomena | Những điều được kể lại | F35
+- Trải nghiệm cận tử | near-death experience | Điều thấy khi gần chết | F35
+- Cận tử cốt lõi | core NDE | Mẫu nhiều chặng của Kenneth Ring | F35
+- Nhìn lại cả đời | life review |  | F35
+- Thị kiến lúc lâm chung | deathbed visions |  | F35
+- Cận tử nơi chiến trận | combat NDE |  | F35
+- Cận tử ở trẻ em | pediatric NDE | Melvin Morse nghiên cứu | F35
+- Tỉnh khi hồi sức tim | CPR-induced consciousness |  | F35
+- Giải thể nhân cách | depersonalization | Thấy mình tách rời khi nguy cấp | F35
+- Ký ức kiếp trước | past lives | Ian Stevenson quan tâm chính | F35
+### Cách giải thích | explanations | Ba hướng lớn | F35
+- Giải thích tâm lý | psychological | Sản phẩm của tâm trí | F35
+- Giải thích sinh lý | physiological | Sản phẩm của não và thân | F35
+- Giải thích siêu việt | transcendental | Coi là bằng chứng cõi khác | F35
+- Trong não và ngoài não | in-brain, out-of-brain | Hai khung của Agrillo | F35
+### Công trình và thang đo | studies and scales |  | F35
+- Nghiên cứu Hà Lan của van Lommel | 2001 | Theo dõi bệnh nhân ngừng tim | F35
+- Dự án AWARE | AWARE | Ý thức khi hồi sức | F35
+- Dự án AWARE II | AWARE II | Công bố năm 2023 | F35
+- Thang cận tử Greyson | NDE Scale | 16 câu hỏi | F35
+- Thang NDE-C | NDE-C | Bản mới 20 câu | F35
+- Chỉ số trải nghiệm cốt lõi | WCEI | Ring đo độ sâu | F35
+- Bảng kê đổi đời | Life Changes Inventory | Đo thay đổi giá trị sống | F35
+### Tổ chức, tạp chí, sách | organizations |  | F35
+- Hội Quốc tế Nghiên cứu Cận tử | IANDS |  | F35
+- Quỹ Nghiên cứu Trải nghiệm Cận tử | NDERF | Jeffrey Long lập | F35
+- Tạp chí Nghiên cứu Cận tử | Journal of Near-Death Studies |  | F35
+- Sự sống sau sự sống | Life After Life | Sách của Raymond Moody | F35
+## Hồn ma và săn ma | ghosts, ghost hunting | Tìm dấu vết hồn ma; Wikipedia xếp săn ma vào giả khoa học | F6,F9
+### Loại hiện tượng | phenomena |  | F4,F6,F9
+- Ma | ghosts | Hồn người chết hiện ra | F6
+- Hiện hình | apparitions | Thấy bóng người chết, người xa | F4
+- Ma quậy | poltergeist | Hồn gây ồn, ném đồ | F6,F9
+- Nhà ma | haunted houses | Nơi bị cho là có ma | F6,F9
+- Nhập hồn | spirit possession |  | F6
+- Quỷ nhập | demonic possession |  | F6,F9
+- Chuyện ma dân gian | ghostlore |  | F6
+- Điểm lạnh | cold spots | Chỗ lạnh bất thường | F9
+- Đốm sáng trong ảnh | orbs | Thường do bụi, hơi ẩm | F9
+- Chất ngoại tiết | ectoplasm | Chất cho là đồng tiết ra | F9
+- Giọng nói điện tử | EVP | Tiếng lạ trong băng ghi | F9
+- Ảnh chụp hồn ma | spirit photography |  | F4,F6,F9
+- Giọng trực tiếp | direct voice mediumship | Tiếng hồn phát quanh đồng | F9
+- Bàn xoay | table-tipping | Bàn nghiêng khi gọi hồn | F4
+### Dụng cụ và cách làm | equipment | Đồ người săn ma hay mang theo | F9
+- Máy đo điện từ | EMF meter |  | F9
+- Camera nhiệt | thermal camera |  | F9
+- Nhiệt kế hồng ngoại | infrared thermometer |  | F9
+- Camera nhìn đêm | night vision |  | F9
+- Máy ghi âm | audio recorder |  | F9
+- Hộp ma | ghost box | Quét sóng radio tìm lời | F9
+- Ovilus | Ovilus | Máy phát ra từ ngữ | F9
+- Bảng cầu cơ | Ouija board |  | F9
+- Lưới laze | laser grid |  | F9
+- Cảm biến chuyển động | motion sensors |  | F9
+- Máy đo hạ âm | infrasound monitor |  | F9
+- Máy đếm Geiger | Geiger counter |  | F9
+- La bàn | compass |  | F9
+- Vật mồi | trigger objects | Đồ chơi để dụ hồn | F9
+- Camera SLS | SLS, Kinect |  | F9
+### Vụ nổi tiếng | cases | Các vụ được kể nhiều; Amityville bị nêu là dàn dựng | F9
+- Nhà xứ Borley | Borley Rectory | Harry Price điều tra | F9
+- Vụ Amityville | Amityville Horror |  | F9
+- Ma quậy Enfield | Enfield Poltergeist |  | F9
+- Vụ nhà Smurl | Smurl haunting |  | F9
+- Vụ nhà Snedeker | Snedeker haunting |  | F9
+- Vụ nhà Perron | Perron family | Nguồn phim The Conjuring | F9
+- Vụ xử Arne Cheyenne Johnson |  | Bị cáo khai quỷ nhập | F9
+### Nhóm săn ma | groups |  | F9
+- Câu lạc bộ Ma Luân Đôn | The Ghost Club |  | F9
+- Phòng thí nghiệm của Harry Price | National Laboratory of Psychical Research | Lập năm 1926 | F9
+- Hội New England của nhà Warren | New England Society for Psychic Research | Lập năm 1952 | F9
+- TAPS | The Atlantic Paranormal Society | Nhóm trong phim Ghost Hunters | F9
+- ASSAP | ASSAP | Hội nghiên cứu ở Anh | F9
+- Du lịch nhà ma | haunted tourism |  | F9
+## UFO học | ufology | Tìm hiểu vật thể bay chưa xác định; bị xếp vào giả khoa học, nhưng có dự án nhà nước điều tra | F8
+### Hiện tượng | phenomena |  | F8
+- Khí cầu bí ẩn | mystery airships | Cuối những năm 1890 | F8
+- Foo fighter | foo fighters | Đốm sáng phi công Thế chiến thấy | F8
+- Tên lửa ma | ghost rockets | Bắc Âu năm 1946 | F8
+- Đĩa bay | flying saucers |  | F8
+- Vụ Kenneth Arnold | 1947 | Mở đầu tên gọi đĩa bay | F8
+- Vụ Roswell | Roswell Incident | Lời kể UFO rơi năm 1947 | F8
+- Người ngoài hành tinh bắt cóc | alien abduction |  | F8,F6
+- Vật cấy | alien implants |  | F8
+- Gia súc bị xẻ | cattle mutilations |  | F8
+- Người xám | Grey alien | Hình mẫu quen thuộc | F8
+- Người xanh nhỏ | little green men |  | F8
+- Tài liệu Majestic 12 | Majestic 12 | Tài liệu mật bị nghi vấn | F8
+### Giả thuyết | hypotheses | UFO là gì | F8
+- Khách ngoài trái đất | extraterrestrial hypothesis |  | F8
+- Tâm lý xã hội | psychosocial hypothesis | Do tâm lý và văn hoá | F8
+- Chiều không gian khác | interdimensional hypothesis |  | F8
+- Người du hành thời gian | time-traveler hypothesis |  | F8
+- Loài ẩn trên trái đất | cryptoterrestrial hypothesis |  | F8
+### Cách phân loại | classification |  | F8
+- Hệ Hynek | Hynek system | Gồm các mức chạm trán gần | F8
+- Hệ Vallée | Vallée system |  | F8
+- Chạm trán gần | close encounters |  | F8
+### Dự án và cơ quan | projects |  | F8
+- Dự án Sign | Project Sign | Mỹ | F8
+- Dự án Blue Book | Project Blue Book | Mỹ | F8
+- Hội đồng Robertson | Robertson Panel | Mỹ | F8
+- Uỷ ban Condon | Condon Committee | Mỹ | F8
+- Văn phòng AARO | All-domain Anomaly Resolution Office | Mỹ | F8
+- Nhóm nghiên cứu UAP của NASA | NASA UAP study team | Mỹ | F8
+- Dự án Galileo | Galileo Project | Avi Loeb dùng kính thiên văn | F8
+- Dự án Magnet | Project Magnet | Canada | F8
+- Dự án Second Storey | Project Second Storey | Canada | F8
+- Nhóm Đĩa bay | Flying Saucer Working Party | Anh | F8
+- Dự án Condign | Project Condign | Anh | F8
+- GEIPAN | GEIPAN | Cơ quan vũ trụ Pháp | F8
+- Chiến dịch Prato | Operation Prato | Brazil | F8
+- Dự án Hessdalen | Project Hessdalen | Ánh sáng lạ ở Na Uy | F8
+- Viện 22 | Institute 22 | Liên Xô | F8
+- Dự án Công khai | Disclosure Project |  | F8
+### Tín ngưỡng UFO | UFO religion |  | F8
+- Tôn giáo UFO | UFO religion | Niềm tin lấy UFO làm gốc | F8
+- Posadism | Posadism | Nhánh Trotskyist tin UFO | F8
+## Sinh vật học huyền bí | cryptozoology | Tìm các loài chỉ có trong lời kể; bị xếp vào giả khoa học | F10,F1
+### Thuỷ quái | aquatic | Sống dưới nước | F10
+- Quái vật hồ Loch Ness | Loch Ness Monster | Scotland | F10
+- Champ | Champ | Hồ Champlain, Bắc Mỹ | F10
+- Ogopogo | Ogopogo | Hồ Okanagan, Canada | F10
+- Igopogo | Igopogo | Hồ Simcoe, Canada | F10
+- Manipogo | Manipogo | Hồ Manitoba, Canada | F10
+- Cadborosaurus | Cadborosaurus | Bờ Thái Bình Dương Bắc Mỹ | F10
+- Mokele-mbembe | Mokele-mbembe | Giống khủng long, Congo | F10
+- Mbielu-mbielu-mbielu |  | Congo | F10
+- Bunyip | Bunyip | Đầm nước Úc | F10
+- Dobhar-chú | Dobhar-chú | Rái cá khổng lồ, Ireland | F10
+- Morgawr | Morgawr | Rắn biển Cornwall | F10
+- Rắn biển | sea serpents | Nhiều vùng biển | F10
+- Rắn biển Gloucester | Gloucester sea serpent | Mỹ | F10
+- Selma | Selma | Hồ Seljord, Na Uy | F10
+- Quái vật Storsjö | Storsjöodjuret | Thuỵ Điển | F10
+- Quỷ hồ Labynkyr | Labynkyr Devil | Nga | F10
+- Người cá | mermaid |  | F10
+- Iemisch | Iemisch | Patagonia | F10
+- Quái vật Montauk | Montauk Monster | Mỹ | F10
+- Cá mập Megalodon còn sống | megalodon |  | F10
+- Khỉ biển Steller | Steller's sea ape | Bắc Thái Bình Dương | F10
+- Rùa Busco | Beast of Busco | Mỹ | F10
+- Người ếch Loveland | Loveland Frog | Mỹ | F10
+- Lươn lông | anguila peluda | Quần đảo Canary | F10
+- Cá mập mặt đất | ground shark | Biển Timor | F10
+### Người rừng, vượn lạ | hominids | Giống người, nhiều lông | F10
+- Chân To | Bigfoot | Mỹ, Canada | F10
+- Người tuyết | Yeti | Himalaya | F10
+- Dã nhân | Yeren | Trung Quốc | F10
+- Yowie | Yowie | Úc | F10
+- Almas | Almas | Châu Á, Kavkaz | F10
+- Chuchunya | Chuchunya | Nga | F10
+- Orang Pendek | Orang Pendek | Sumatra, Indonesia | F10
+- Amomongo | Amomongo | Philippines | F10
+- Người khỉ Bukit Timah | Bukit Timah Monkey Man | Singapore | F10
+- Nittaewo | Nittaewo | Sri Lanka | F10
+- Mapinguari | Mapinguari | Brazil | F10
+- Vượn chồn hôi | skunk ape | Florida, Mỹ | F10
+- Quái vật Fouke | Fouke Monster | Mỹ | F10
+- Quái vật đầm Honey Island | Honey Island Swamp monster | Mỹ | F10
+- Quái vật Chatawa | Chatawa Monster | Mỹ | F10
+- Người khổng lồ Kandahar | Kandahar Giant | Afghanistan | F10
+### Thú lạ trên cạn | land creatures |  | F10
+- Chupacabra | Chupacabra | Hút máu dê, châu Mỹ | F10
+- Sâu tử thần Mông Cổ | Mongolian death worm | Sa mạc Gobi | F10
+- Mèo lớn nước Anh | British big cats |  | F10
+- Hổ Queensland | Queensland Tiger | Úc | F10
+- Hổ Tasmania còn sống | thylacine | Úc | F10
+- Chim Moa còn sống | moa | New Zealand | F10
+- Gấu Nandi | Nandi bear | Đông Phi | F10
+- Kangaroo ma | phantom kangaroo |  | F10
+- Quỷ Dover | Dover Demon | Mỹ | F10
+- Người dê | Goatman | Mỹ | F10
+- Người chó Michigan | Michigan Dogman | Mỹ | F10
+- Người thằn lằn Scape Ore | Lizard Man | Mỹ | F10
+- Kẻ đi đêm Fresno | Fresno nightcrawler | Mỹ | F10
+- Quái vật Grafton | Grafton monster | Mỹ | F10
+- Rắn Katanga | Katanga snake | Congo | F10
+### Sinh vật bay | flying |  | F10
+- Người bướm | Mothman | Tây Virginia, Mỹ | F10
+- Quỷ Jersey | Jersey Devil | Mỹ | F10
+- Kongamato | Kongamato | Giống thằn lằn bay, châu Phi | F10
+- Quái vật Flatwoods | Flatwoods monster | Mỹ | F10
+## Hiện tượng lạ khác và giới kiểm chứng | Forteana, skeptics | Chuyện lạ được sưu tầm và những người kiểm tra | F6
+### Hiện tượng Fort | Forteana | Theo tên Charles Fort | F6
+- Mưa ếch, mưa cá | falls of frogs and fishes |  | F6
+- Người tự bốc cháy | spontaneous combustion |  | F6
+- Sét hòn | ball lightning |  | F6
+- Bánh xe ánh sáng trên biển | giant wheels of light |  | F6
+- Tiếng nổ không rõ nguồn | unexplained noises |  | F6
+- Hiện vật lạc thời | OOPArts |  | F6
+- Atlantis | Atlantis | Văn minh cổ mất tích | F6
+- Trải nghiệm huyền nhiệm | mystical experience |  | F6
+- Số may mắn | lucky numbers |  | F6
+### Cách nghiên cứu | approaches |  | F6
+- Sưu tầm giai thoại | anecdotal approach |  | F6
+- Thí nghiệm | experimental approach |  | F6
+- Quan sát tham dự | participant-observer approach |  | F6
+- Điều tra hoài nghi | skeptical investigation |  | F6
+- Tâm lý học dị thường | anomalistic psychology | Giải thích bằng tâm lý thường | F6
+- Tư duy ma thuật | magical thinking |  | F6,F12
+### Tổ chức kiểm chứng và giải thưởng | skeptics |  | F6
+- Uỷ ban Điều tra Hoài nghi | CSI, trước là CSICOP |  | F6
+- Quỹ James Randi | JREF |  | F6
+- Thử thách một triệu đô | One Million Dollar Challenge | Chưa ai qua vòng loại | F6,F38
+- Nhóm Điều tra Độc lập | IIG |  | F6
+- Đơn vị Tâm lý Dị thường Goldsmiths | APRU |  | F4
+- Tạp chí Người hoài nghi | Skeptical Inquirer |  | F6
+- Tạp chí Fortean Times | Fortean Times |  | F6
