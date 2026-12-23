@@ -20,7 +20,11 @@
 @ V23 | Jahannam | https://en.wikipedia.org/wiki/Jahannam | Wikipedia
 @ V24 | Seven Heavens | https://en.wikipedia.org/wiki/Seven_Heavens | Wikipedia
 @ W4 | List of theological demons | https://en.wikipedia.org/wiki/List_of_theological_demons | Wikipedia
-## Hồn ma và ma quỷ theo văn hoá | Ghosts by culture | Các loại hồn ma, vong linh, quỷ có tên trong truyện kể dân gian từng nước | Q1
+@ X105 | Wikipedia: Ghosts in Malay culture | https://en.wikipedia.org/wiki/Ghosts_in_Malay_culture | Wikipedia
+@ X204 | Thần thoại Malagasy | https://en.wikipedia.org/wiki/Malagasy_mythology | Wikipedia
+@ X207 | Thần thoại Bantu | https://en.wikipedia.org/wiki/Bantu_mythology | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+## Hồn ma và ma quỷ theo văn hoá | Ghosts by culture | Các loại hồn ma, vong linh, quỷ có tên trong truyện kể dân gian từng nước | Q1,X105,X204,X207,X209
 ### Châu Phi | Africa |  | Q1
 - Adze |  | ma hút máu của người Ewe | Q1
 - Amadlozi |  | linh hồn trong tín ngưỡng người Nguni | Q1
@@ -363,6 +367,30 @@
 - Tiền địa ngục | 地狱钞票 | giấy tiền đốt cho người chết | Q3
 - Thả đèn sông | 放河灯 | thả đèn giấy trên nước | Q3
 - Nhảy qua lửa | 跳火堆 | để trừ âm khí | Q3
+### Malaysia (người Mã Lai) | Hantu Melayu | ma và linh thể trong truyện dân gian Mã Lai | X105
+- Bajang | bajang | linh hình cầy hương do người nuôi sai khiến | X105
+- Langsuir | langsuir | ma người mẹ chết khi sinh | X105
+- Pontianak | pontianak | ma nữ hút máu, tấn công đàn ông | X105
+- Penanggal | penanggal | ma nữ đầu và ruột rời khỏi thân | X105
+- Polong | polong | linh nuôi trong lọ, làm từ máu người bị giết | X105
+- Hantu raya | hantu raya | ma mạnh làm việc cho chủ | X105
+- Hantu air | hantu air | ma nước dìm người | X105
+- Hantu galah | hantu galah | ma cao gầy như cây sào | X105
+- Hantu tetek | hantu tetek | ma bà già ngực dài | X105
+- Hantu laut | hantu laut | linh biển giúp người đánh cá | X105
+- Jembalang tanah | jembalang tanah | quỷ đất, gây hại nếu không cúng | X105
+- Orang minyak | orang minyak | người đàn ông bôi dầu bị nguyền rủa, hại phụ nữ | X105
+### Nam Phi: người Zulu | Zulu |  | X207
+- Amazimu | amazimu | quái vật ăn thịt người | X207
+- Umkovu | umkovu | xác chết bị dựng dậy, bị cắt xẻo | X207
+### Madagascar | Malagasy |  | X204
+- Angatra | angatra | ma ám mộ, gây rủi | X204
+- Kinoly | kinoly | người ma mắt đỏ moi ruột | X204
+### Malawi | Malawi |  | X207
+- Ndondocha | ndondocha | xác chết dựng dậy, người Yao | X207
+### Ghana: người Akan | Akan |  | X209
+- Sasabonsam | Sasabonsam | linh rừng nguy hiểm | X209
+- Mmoatia | mmoatia | người rừng nhỏ gắn với thiên nhiên | X209
 ## Yêu quái, tinh linh và ma Nhật Bản | Yōkai, yūrei, obake | Các yêu quái, vong hồn, đồ vật thành tinh có tên trong truyện Nhật | Q4
 ### Hồn ma và vong linh | Yūrei, onryō |  | Q4
 - Aka Manto |  | ma áo choàng, đưa giấy vệ sinh chết người | Q4

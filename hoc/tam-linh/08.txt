@@ -43,6 +43,11 @@
 @ T18 | Palad khik | https://en.wikipedia.org/wiki/Palad_khik | Wikipedia
 @ V15 | Magical tools in Wicca | https://en.wikipedia.org/wiki/Magical_tools_in_Wicca | Wikipedia
 @ V25 | Curse | https://en.wikipedia.org/wiki/Curse | Wikipedia
+@ X202 | Thầy chữa truyền thống Nam châu Phi | https://en.wikipedia.org/wiki/Traditional_healers_of_Southern_Africa | Wikipedia
+@ X206 | Tôn giáo Kongo | https://en.wikipedia.org/wiki/Kongo_religion | Wikipedia
+@ X208 | Tôn giáo Serer | https://en.wikipedia.org/wiki/Serer_religion | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+@ X217 | Vodún Tây Phi | https://en.wikipedia.org/wiki/West_African_Vodún | Wikipedia
 ## Bùa ngải và pháp thuật Việt Nam | Vietnamese sorcery and charms | Niềm tin dân gian dùng bùa, chú, cây ngải để hộ thân, cầu tài, cầu duyên hoặc ếm; nguồn chủ yếu là báo và blog, chuyện kể chưa kiểm chứng | B20,B26,B27
 ### Hệ phái huyền môn Nam Tông | Nam Tông | nhóm phái miền Nam, truyền miệng | B20
 - Phái Trà Kha | Chà Kha | phái võ bùa thờ rắn thần Naga | B20
@@ -615,7 +620,7 @@
 - Thầy chữa Visaya | Mananambal |  | B18
 - Usog | Usog | bị quở | B6
 - Pasma | Pasma | bệnh dân gian | B6
-## Pháp thuật châu Phi và châu Đại Dương | African and Oceanian magic | Niềm tin phù thủy và thầy giải ở châu Phi, đảo Thái Bình Dương | B6
+## Pháp thuật châu Phi và châu Đại Dương | African and Oceanian magic | Niềm tin phù thủy và thầy giải ở châu Phi, đảo Thái Bình Dương | B6,X202,X206,X208,X209,X217
 ### Châu Phi |  |  | B6
 - Phù thủy Azande | Azande witchcraft | sức hại bẩm sinh | B6
 - Tà thuật Azande | Azande sorcery | phép học được | B6
@@ -630,6 +635,61 @@
 - Phép Dobu | Dobu sorcery |  | B6
 - Valavala vakalou | Valavala vakalou |  | B6
 - Vật phép maban | Maban | thổ dân Úc | B36
+### Nam Phi: người Zulu | Zulu |  | X202
+- Sangoma | sangoma, isangoma | thầy bói kiêm chữa, làm việc với tổ tiên | X202
+- Tập sự sangoma | ithwasane | người đang học làm sangoma | X202
+- Ukuthwasa | ukuthwasa | kỳ học nghề, nghĩa là "ra đời lại" | X202
+- Ngoma | ngoma | phép chữa bằng trống và múa | X202
+- Nhà chữa thiêng | indumba | lều chữa nơi tổ tiên ngự | X202
+- Góc thiêng tạm | imsamo | chỗ thiêng nhỏ dựng tạm | X202
+- Cỏ impepho | impepho | cây đốt để mời tổ tiên | X202
+- Phalaza | phalaza | uống nước lá rồi tự nôn để tẩy sạch | X202
+- Futha | futha | xông hơi lá trong chăn | X202
+- Ukugcaba | ukugcaba | xoa bột thuốc vào vết rạch da | X202
+- Mỡ sư tử | lion fat | làm cho trẻ em để có can đảm | X202
+- Thử tìm vật giấu | hidden-object test | chứng tỏ người tập sự "nhìn thấy" | X202
+- Lễ ra nghề ba ngày | ukuthwasa graduation | có tắm sông lúc rạng đông | X202
+### Nam Phi: người Xhosa | Xhosa |  | X202
+- Amagqirha | amagqirha, igqirha | thầy bói chữa được tổ tiên gọi | X202
+- Amaxhwele | amaxhwele | thầy thuốc lá | X202
+- Ubungoma | ubungoma | tiếng gọi làm nghề chữa | X202
+- Amafufunyana | amafufunyana | chứng được tin là bị quỷ nhập | X202
+### Nam Phi: người Venda | Venda |  | X202
+- Mungome | mungome | thầy chữa truyền thống | X202
+### Nam Phi: người Sotho Bắc | Pedi, Northern Sotho |  | X202
+- Ngaka | ngaka | thầy chữa truyền thống | X202
+- Thuốc sinh sản Bapedi | Bapedi reproductive remedies | dùng cây như đậu biếc, cúc kim tiền | X202
+### Lesotho: người Sotho | Basotho |  | X202
+- Selaoli | selaoli | thầy chữa truyền thống | X202
+### Mozambique | Mozambique |  | X202
+- N'anga người Tsonga | n'anga, mungoma | thầy chữa | X202
+- Hồn Ndau | Ndau spirit | hồn nhìn thấu, từ nạn nhân lính Gaza | X202
+### Congo: người Kongo | Kongo |  | X206
+- Nganga | nganga, banganga | thầy chữa giao tiếp với tổ tiên | X206
+- Nganga Nzazi | Nganga Nzazi | thầy gọi sấm sét | X206
+- Kitomi | kitomi | tư tế thờ linh nkita | X206
+- Nkondi | nkondi | vật để giáng đau lên kẻ thù | X206
+- Biteke | biteke | tượng thiêng gõ giả tiếng sấm | X206
+- Bilongo | bilongo | phần thuốc bên trong nkisi | X206
+- Mooyo | mooyo | phần hồn của nkisi, gốc chữ "mojo" | X206
+- Nhà quimpazi | nzo a quimpazi | nhà thờ linh nkita, bị giáo sĩ phá | X206
+### Senegal, Gambia: người Serer | Serer |  | X208
+- Trung tâm CEMETRA | CEMETRA | giữ y học cổ truyền ở Fatick | X208
+### Ghana: người Akan | Akan |  | X209
+- Asuman | asuman | bùa mang sức linh | X209
+- Abayifo | abayifo | phù thủy bị sợ | X209
+- Kiếm hồn akrafena | akrafena | kiếm chống phù thủy | X209
+- Kiếm linh bosomfena | bosomfena | kiếm chống phù thủy | X209
+- Sasa | sasa | sức báo thù nguy hiểm | X209
+### Benin: người Fon | Fon |  | X217
+- Bùa bo | bǒ, gris-gris | vật hộ mệnh, đọc chú mới có hiệu lực | X217
+- Tượng bocio | bǒciɔ | tượng người giữ nhà, đền | X217
+- Chú bogbe | bǒgbé | lời bí mật mở bùa | X217
+- Azě | azě | sức vô hình, có khi gọi là phù thủy | X217
+- Azě trắng | azě wèwé | mặt che chở | X217
+- Azě đen | azě wiwi | mặt phá hại | X217
+- Azětɔ | azětɔ | người xưng dùng sức azě | X217
+- Kɛnnɛsi, Minona | Kɛnnɛsi, Mǐnɔna | các linh lấy sức từ azě | X217
 ## Phương thuật dân gian các dân tộc thiểu số | folk magic | Phép và mẹo dân gian được ghi trong đề tài của Đại học Thái Nguyên | I6
 ### Người làm phép |  |  | I6
 - Ông sắn sui |  | làm phép đám cưới, người Sán Chỉ | I6

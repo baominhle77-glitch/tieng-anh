@@ -11,7 +11,59 @@
 @ R2 | Universal Decimal Classification, class 2 Religion | https://vocabularyserver.com/udc/en/index.php?tema=850 | tổ chức
 @ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
 @ W9 | Glossary of ancient Roman religion | https://en.wikipedia.org/wiki/Glossary_of_ancient_Roman_religion | Wikipedia
-## Tôn giáo bản địa châu Phi | African traditional religions | Tín ngưỡng tổ tiên và thần linh của từng dân tộc châu Phi | D1
+@ X101 | Wikipedia: Ainu religion | https://en.wikipedia.org/wiki/Ainu_religion | Wikipedia
+@ X102 | Wikipedia: Ryukyuan religion | https://en.wikipedia.org/wiki/Ryukyuan_religion | Wikipedia
+@ X106 | Wikipedia: Malaysian folk religion | https://en.wikipedia.org/wiki/Malaysian_folk_religion | Wikipedia
+@ X105 | Wikipedia: Ghosts in Malay culture | https://en.wikipedia.org/wiki/Ghosts_in_Malay_culture | Wikipedia
+@ X107 | Malaysia4U: Indigenous and animist beliefs of Malaysia | https://malaysia4u.com/indigenous-beliefs-guide | tổ chức
+@ X108 | Wikipedia: Bobohizan | https://en.wikipedia.org/wiki/Bobohizan | Wikipedia
+@ X109 | Countries and Their Cultures: Iban, Religion and Expressive Culture | https://www.everyculture.com/East-Southeast-Asia/Iban-Religion-and-Expressive-Culture.html | bách khoa
+@ X110 | Northern Illinois University, SEAsite: East Timor religion | https://seasite.niu.edu/EastTimor/religion.htm | học thuật
+@ X111 | ANU Press: nghiên cứu về đất và linh của người Fataluku, Đông Timor | https://press-files.anu.edu.au/downloads/press/p160561/pdf/Untitled-Extract-Pages.pdf | học thuật
+@ X112 | Wikipedia: Nat (deity) | https://en.wikipedia.org/wiki/Nat_(deity) | Wikipedia
+@ X113 | Wikipedia: Kalash people | https://en.wikipedia.org/wiki/Kalashism | Wikipedia
+@ X114 | Wikipedia: Folklore of the Maldives | https://en.wikipedia.org/wiki/Folklore_of_the_Maldives | Wikipedia
+@ X201 | Tôn giáo truyền thống Zulu | https://en.wikipedia.org/wiki/Zulu_traditional_religion | Wikipedia
+@ X202 | Thầy chữa truyền thống Nam châu Phi | https://en.wikipedia.org/wiki/Traditional_healers_of_Southern_Africa | Wikipedia
+@ X203 | Tôn giáo truyền thống Shona | https://en.wikipedia.org/wiki/Shona_traditional_religion | Wikipedia
+@ X204 | Thần thoại Malagasy | https://en.wikipedia.org/wiki/Malagasy_mythology | Wikipedia
+@ X206 | Tôn giáo Kongo | https://en.wikipedia.org/wiki/Kongo_religion | Wikipedia
+@ X208 | Tôn giáo Serer | https://en.wikipedia.org/wiki/Serer_religion | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+@ X210 | Các tôn giáo truyền thống châu Phi | https://en.wikipedia.org/wiki/Traditional_African_religions | Wikipedia
+@ X211 | Bwiti | https://en.wikipedia.org/wiki/Bwiti | Wikipedia
+@ X212 | Tôn giáo Dogon | https://en.wikipedia.org/wiki/Dogon_religion | Wikipedia
+@ X213 | Tôn giáo Dinka | https://en.wikipedia.org/wiki/Dinka_religion | Wikipedia
+@ X214 | Tôn giáo Nuer | https://en.wikipedia.org/wiki/Nuer_religion | Wikipedia
+@ X215 | Tôn giáo Berber truyền thống | https://en.wikipedia.org/wiki/Traditional_Berber_religion | Wikipedia
+@ X217 | Vodún Tây Phi | https://en.wikipedia.org/wiki/West_African_Vodún | Wikipedia
+@ X218 | Thần thoại Somali | https://en.wikipedia.org/wiki/Somali_mythology | Wikipedia
+@ X302 | Shaman giáo Nam Mỹ – Encyclopedia.com | https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shamanism-south-american-shamanism | bách khoa
+@ X301 | Shipibo – Encyclopedia.com (Từ điển văn hoá thế giới) | https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/shipibo | bách khoa
+@ X303 | Người bản địa tây bắc Amazon – Encyclopedia.com | https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/south-american-indians-indians-northwest-amazon | bách khoa
+@ X304 | Người Yanomami | https://en.wikipedia.org/wiki/Yanomami | Wikipedia
+@ X305 | Người Shuar | https://en.wikipedia.org/wiki/Shuar | Wikipedia
+@ X307 | Người Warao | https://en.wikipedia.org/wiki/Warao_people | Wikipedia
+@ X306 | María Lionza | https://en.wikipedia.org/wiki/Mar%C3%ADa_Lionza | Wikipedia
+@ X308 | Thần thoại Guaraní | https://en.wikipedia.org/wiki/Guarani_mythology | Wikipedia
+@ X311 | Người Miskito | https://en.wikipedia.org/wiki/Miskito_people | Wikipedia
+@ X312 | Người Bribri | https://en.wikipedia.org/wiki/Bribri_people | Wikipedia
+@ X313 | Kuna – Encyclopedia.com | https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kuna | bách khoa
+@ X318 | Tôn giáo Muisca | https://en.wikipedia.org/wiki/Muisca_religion | Wikipedia
+@ X319 | Người Kogi | https://en.wikipedia.org/wiki/Kogi_people | Wikipedia
+@ X320 | Aymara – Encyclopedia.com | https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/aymara | bách khoa
+@ X323 | Tôn giáo Mapuche | https://en.wikipedia.org/wiki/Mapuche_religion | Wikipedia
+@ X324 | Người Selk'nam | https://en.wikipedia.org/wiki/Selk%27nam_people | Wikipedia
+@ X315 | Người Huichol | https://en.wikipedia.org/wiki/Huichol | Wikipedia
+@ X316 | Thầy shaman Mazatec | https://en.wikipedia.org/wiki/Mazatec_shamans | Wikipedia
+@ X317 | Santa Muerte | https://en.wikipedia.org/wiki/Santa_Muerte | Wikipedia
+@ X314 | Maximón | https://en.wikipedia.org/wiki/Maxim%C3%B3n | Wikipedia
+@ X310 | Người Garifuna | https://en.wikipedia.org/wiki/Garifuna_people | Wikipedia
+@ X309 | Đạo Winti | https://en.wikipedia.org/wiki/Winti | Wikipedia
+@ X321 | Obeah | https://en.wikipedia.org/wiki/Obeah | Wikipedia
+@ X322 | Kumina | https://en.wikipedia.org/wiki/Kumina | Wikipedia
+@ X325 | Tôn giáo và thần thoại thổ dân Úc | https://en.wikipedia.org/wiki/Australian_Aboriginal_religion_and_mythology | Wikipedia
+## Tôn giáo bản địa châu Phi | African traditional religions | Tín ngưỡng tổ tiên và thần linh của từng dân tộc châu Phi | D1,X201,X202,X203,X204,X206,X208,X209,X210,X211,X212,X213,X214,X215,X217,X218
 ### Tây, Đông, Bắc Phi và Sừng châu Phi | non-Bantu peoples |  | D1
 - Tín ngưỡng người Abwoi | Abwoi religion |  | D1
 - Tín ngưỡng người Acholi | Acholi religion |  | D1
@@ -134,7 +186,163 @@
 - Mumbo giáo | Mumboism |  | D1
 - Mungiki |  | ở Kenya | D1
 - Ausar Auset | Ausar Auset Society | lấy cảm hứng Ai Cập cổ | D1,D2,D10
-## Tôn giáo gốc Phi ở châu Mỹ | African diaspora religions | Đạo của người gốc Phi, pha Công giáo và tín ngưỡng bản địa | D1
+### Nam Phi: người Zulu | Zulu |  | X201
+- isiNtu | isiNtu | luật cao dạy người Zulu thời đầu | X201
+### Nam Phi: người Xhosa | Xhosa |  | X202
+- Izinyanya | izinyanya | hồn tổ tiên | X202
+### Lesotho: người Sotho | Basotho |  | X202
+- Badimo người Sotho | badimo | hồn tổ tiên | X202
+### Eswatini: người Swazi | Swazi |  | X202
+- Amadloti | amadloti | hồn tổ tiên | X202
+- Abandzawo | abandzawo | hồn ngoại tộc gọi người đi chữa | X202
+### Zimbabwe: người Shona | Shona |  | X203
+- Mbuya Nehanda | Mbuya Nehanda | nhân vật tổ tiên có tên | X203
+- Sekuru Kaguvi | Sekuru Kaguvi | nhân vật tổ tiên có tên | X203
+- Đền Njelele | Njelele | đền thiêng để liên lạc tổ tiên | X203
+- Hang Gulabahwe | Gulabahwe Cave | hang nơi hồn linh ở | X203
+- Hang Silozwana | Silozwana caves | hang nơi hồn linh ở | X203
+- Hồ Diana | Diana's Pool | hồ nơi hồn linh ở | X203
+- Hang Chinhoyi | Chinhoyi Caves | hang nơi hồn linh ở | X203
+- Kupfupira | kupfupira | lễ làm dịu đất thiêng | X203
+- Điều kiêng Zviera | ziviera | điều cấm mang ý đạo đức | X203
+### Madagascar | Malagasy |  | X204
+- Đạo Fomba Gasy | Fomba Gasy | tín ngưỡng truyền thống Madagascar | X204
+- Famadihana | famadihana | bốc xác, thay khăn liệm mỗi 5–10 năm | X204
+- Vải lamba | lamba | vải dệt tay bọc người chết | X204
+- Hasina | hasina | sức sống thiêng huyền bí | X204
+- Fady | fady | hệ kiêng kỵ của cộng đồng | X204
+- Vượn babakoto | babakoto, indri | vượn cáo thiêng, chung tổ với người | X204
+### Congo: người Kongo | Kongo |  | X206
+- Bakulu | bakulu | tổ tiên canh giữ con cháu | X206
+- Linh nước simbi | simbi, bisimbi | dẫn tổ tiên sang cõi linh | X206
+- Linh nkita | nkita | linh thiên nhiên vùng phía đông | X206
+- Linh kiteki | kiteki | linh thiên nhiên vùng phía bắc | X206
+- Rừng thiêng mfinda | mfinda | nối cõi vật chất với cõi linh | X206
+- Lùm cây chibila | chibila | nơi kính linh rừng | X206
+- Ku Nseke | Ku Nseke | cõi người sống, nửa trên vũ trụ | X206
+- Ku Mpemba | Ku Mpémba | cõi tổ tiên, nửa dưới vũ trụ | X206
+- Đường Kalunga | Kalûnga Line | ranh giới nước giữa hai cõi | X206
+- Mbungi | Mbûngi | khoảng trống tròn ban đầu | X206
+- Biểu đồ Dikenga | Yowa, Dikenga | vòng tròn có chữ thập, vòng đời | X206
+- Musoni | Musoni | giai đoạn thụ thai | X206
+- Kala | Kala | giai đoạn sinh, mặt trời mọc | X206
+- Tukula | Tukula | giai đoạn chín chắn | X206
+- Luvemba | Luvemba | giai đoạn chết, vào cõi linh | X206
+- Mwela-ngindu | mwèla-ngindu | hồn và trí đi được hai cõi | X206
+### Senegal, Gambia: người Serer | Serer |  | X208,X210
+- O yaal pangool | o yaal pangool | thầy chủ thờ tổ tiên | X208
+- Ciiɗ | ciiɗ | tin đầu thai, hồn đổi mới | X208
+- Jaaniiw | Jaaniiw | nơi hồn tốt yên nghỉ | X208
+- Tiim | tiim | vật tổ của dòng họ, phải kiêng | X208
+- Jom | Jom | luật danh dự | X208
+- Mbeel | mbeel | luật rộng lượng, hiếu khách | X208
+- Ndut | ndut | lễ trưởng thành con trai | X208
+- Ướp xác người quyền quý | Serer mummification | giữ xác cho đời sau | X208
+- Mộ hình chóp | pyramid tomb | kiểu mộ của người Serer | X208
+- Vòng đá Senegambia | Senegambian stone circles | cụm đá đứng, nơi thờ cổ | X208
+- Ao thiêng Tukar | sacred pond of Tukar | đền của Luguuñ Joof | X208
+- Mũi Sangomar | Point of Sangomar | nơi thiêng của người Serer | X210
+- Giếng Tahompa | Well of Tahompa | nơi tử đạo thế kỷ 19 | X208
+- Bùa juju Serer | juju | đồ tổ tiên đeo để che chở | X208
+### Ghana: người Akan | Akan |  | X209
+- Abosom | abosom | các thần bậc dưới giúp người | X209
+- Atano | Atano | nhóm thần sông do Tano đứng đầu | X209
+- Ewim | Ewim | nhóm thần trời phán xét | X209
+- Abo | Abo | nhóm thần núi, chữa lành | X209
+- Nsamanfo | nsamanfo | tổ tiên được rót rượu kính | X209
+- Bàn thờ yawa | yawa | chậu đồng nơi thần ngự | X209
+- Nhà thờ bosombuw | bosombuw | phòng đặt bàn thờ thần | X209
+- Lễ rước bàn thờ ra sông | shrine procession | mỗi năm đem bàn thờ đi rửa | X209
+- Thứ năm kiêng cày | Asase Yaa Thursday | nông dân kính đất mẹ | X209
+- Đất sét hyirew | hyirew | đất trắng rắc lên bàn thờ | X209
+### Kenya | Kenya |  | X210
+- Đồi Tulwap Kipsigis | Tulwap Kipsigis | nơi thiêng ở Kenya | X210
+### Gabon | Gabon |  | X210,X211
+- Bwiti người Fang | Fang Bwiti | dân Fang theo Bwiti | X211
+- Bwiti người Mitsogo | Mitsogo Bwiti | dân Mitsogo theo Bwiti | X211
+- Bwiti người Punu | Punu Bwiti | dân rừng Punu theo Bwiti | X211
+- Bwiti pha Kitô giáo | syncretic Bwiti sects | có nhánh dùng lịch Kitô | X211
+- Lễ nhập môn Bwiti | Bwiti initiation | nhịn ăn, xông khói, nôn, thấy ảo ảnh | X211
+- Lễ trưởng thành Bwiti | Bwiti rite of passage | nghi lễ dùng rễ iboga | X211
+- Lễ kính tổ tiên Bwiti | ancestor homage | mở theo kỳ | X211
+- Lễ đuổi linh dữ | spirit-expulsion ceremony | xua linh hại người | X211
+- Thầy N'ganga Bwiti | N'ganga | người dẫn lễ, thầy chữa | X211
+- Rễ iboga | Tabernanthe iboga | vỏ rễ gây ảo giác, có rủi ro sức khoẻ | X211
+- Đuốc mupeto | mupeto | đuốc vỏ cây và nhựa | X211
+- Đàn hạc ngombi | ngombi | đàn trong lễ | X211
+- Cung nhạc mongongo | mongongo | nhạc cụ trong lễ | X211
+### Mali: người Dogon | Dogon |  | X212
+- Hogon | Hogon | thầy cả, thủ lĩnh đạo | X212
+- Hội mặt nạ Awa | Awa Society | múa mặt nạ trong lễ dama | X212
+- Yasigine | Yasigine | người nữ duy nhất của hội mặt nạ | X212
+- Lễ dama | dama | đưa hồn sang cõi sau, hết tang | X212
+- Baga bundo | baga bundo | múa hai ngày sau chôn đàn ông | X212
+- Mặt nạ Lớn | imina na | mặt nạ hình rắn đầu tiên | X212
+- Mặt nạ sirige | sirige | mặt nạ gỗ dùng trong tang lễ | X212
+- Mặt nạ bede | bede | bộ bốn mặt nạ | X212
+- Nyama | nyama | sức sống thoát ra khi chết | X212
+- Thợ rèn Jemo và Iru | Jemo, Iru | thợ rèn làm người trung gian | X212
+- Ogotemmêli | Ogotommeli | cụ già kể tín ngưỡng cho Griaule | X212
+### Nam Sudan: người Dinka | Dinka |  | X213
+- Jok, jaak | jok, jaak | hồn tổ tiên, các sức siêu nhiên | X213
+- Vật tổ kuar | kuar | người Dinka nhận là bà con, không thờ | X213
+- Kính rắn hổ lục | Atemyath, Maluang | dâng pho mát rồi thả | X213
+- Hiến bò | ox sacrifice | đọc lời khấn, giáo; chuyển rủi vào con vật | X213
+- Bài hát bò | ox-songs | thánh ca khi hiến tế | X213
+- Tên sao Dinka | Wathal Jook, Cuur | chòm Lạp Hộ, Bọ Cạp theo người Dinka | X213
+### Nam Sudan: người Nuer | Nuer |  | X214
+- Các linh trên không | spirits of the air above | mạnh nhất trong linh bậc dưới | X214
+- Linh giáo của thị tộc | clan-spear spirits | gắn với tên giáo mỗi thị tộc | X214
+- Linh bò | ox spirit | rủa người giết bò không có nghi lễ | X214
+- Hôn nhân với người chết | ghost marriage | người chết vẫn có con nối dòng | X214
+- Rạch mặt gaar | gaar | dấu trưởng thành | X214
+- Nơi của các hồn | place of the ghosts | nơi hồn đến sau khi chết | X214
+### Tunisia | Tunisia |  | X215
+- Núi Boukornine | Jebel Boukornine | trung tâm thờ Baal Hammon | X215
+### Người Berber (Libya) | Libyan Berber |  | X215
+- Tế mặt trời, mặt trăng | sacrifice to sun and moon | cắt tai con vật trước khi tế | X215
+- Thề trên mộ tổ tiên | oath on ancestral tombs | tục người Libya cổ | X215
+- Đền Ghirza | Ghirza | đền thờ Gurzil | X215
+- Xác ướp Uan Muhuggiag | Uan Muhuggiag | di chỉ xác ướp cổ | X215
+- Lễ Athena bên hồ Tritonis | Athena maiden contest | các cô gái đánh nhau bằng đá, gậy | X215
+### Người Berber (Algeria) | Berber |  | X215
+- Lăng Medracen | Medracen | mộ Numidia trước La Mã | X215
+- Lăng hoàng gia Tipaza | Kbour-er-Roumia | mộ vua Mauretania | X215
+- Nghĩa địa đá Roknia | Roknia | khu mộ đá lớn | X215
+- Nghĩa địa Sigus | Sigus | mộ đá, cột đá, vòng đá | X215
+- Mộ gò bazina | bazina | gò mộ kiểu Berber | X215
+- Bôi đất son lên xác | ochre burial | chôn co người, kèm vỏ trứng đà điểu | X215
+### Người Berber (Maroc) | Berber |  | X215
+- Vòng đá Msoura | Msoura | gò mộ có vòng đá, nơi hành hương | X215
+- Kính thánh marabout | maraboutic saints | kính mộ người thánh | X215
+### Benin: người Fon | Fon |  | X217
+- Acɛ | acɛ | sức thần làm vật, linh có hiệu lực | X217
+- Kutomɛ | Kútmómɛ | cõi chết vô hình song song | X217
+- Vodunsi | vodúnsi | "vợ của thần", người đã nhập đạo | X217
+- Hungan người Fon | hùngán | thầy cúng nam | X217
+- Mamisi | mamisi | nữ tư tế Mami Wata | X217
+- Yawotcha | yawotcha | lễ kết hôn với thần | X217
+- Vɔ | vɔ | lễ hiến vật | X217
+- Đền vodunxɔ | vodúnxɔ, hunxɔ | nhà nơi linh ngự | X217
+- Nước lá vodunsin | vodùnsin | nước lá rửa bàn thờ, người | X217
+- Đá sấm | sò kpɛn | đá cần cho bàn thờ Xɛvioso | X217
+- Hội Egungun ở Benin | Egúngún | hội mặt nạ tổ tiên của nam giới | X217
+- Egungun agbanon | agbanon | kiểu quay cuồng, đuổi người | X217
+- Egungun weduto | weduto | kiểu múa khoan thai | X217
+- Hội Oro ở Benin | Oró | hội kín chỉ có nam | X217
+- Đạo Attingali | Attingali | thần gốc bắc Ghana, giữ lễ Hồi giáo | X217
+- Đạo Tron | Tron | thần hạt kola, chống phù thủy | X217
+### Togo, Ghana: người Ewe | Ewe |  | X217
+- Gorovodu | Gorovodu | thờ hồn nô lệ người phương bắc | X217
+- Đạo Tchamba | Tchamba | kính hồn tổ tiên từng bị làm nô lệ | X217
+- Maman Tchamba | Maman Tchamba | các nữ linh Tchamba | X217
+- Vòng tchambagan | tchambagan | vòng kim loại đen, trắng, đỏ | X217
+### Somalia | Somalia |  | X218
+- Wadaad | wadaad | thầy chủ lễ ở đền | X218
+- Đền taallo | taallo | đền cổ làm lễ quan trọng | X218
+- Kính thánh Aw-Barkhadle | Aw-Barkhadle | di tích vị thánh ở Somaliland | X218
+- Tên đất mang chữ Waaq | Ceel Waaq, Caabudwaaq | nghĩa "giếng Thần", "người thờ Thần" | X218
+## Tôn giáo gốc Phi ở châu Mỹ | African diaspora religions | Đạo của người gốc Phi, pha Công giáo và tín ngưỡng bản địa | D1,X309,X321
 ### Vùng Caribê | Caribbean |  | D1
 - Vodou Haiti | Haitian Vodou |  | D1
 - Vodú Cuba | Cuban Vodú |  | D1
@@ -170,6 +378,65 @@
 - Voodoo Louisiana | Louisiana Voodoo |  | D1
 - Hoodoo |  | phép dân gian người Mỹ gốc Phi | D1
 - Tổng giáo phận Phi châu | African Theological Archministry |  | D2
+### Suriname: đạo Winti | Winti | Đạo gốc Phi của người Creole Suriname | X309
+- Anana Kedyaman Kedyanpon | Anana Kedyaman Kedyanpon | đấng tạo hoá, ở xa con người | X309
+- Hồn kra | Kra | phần hồn trong sạch do Anana ban | X309
+- Hồn yorka | Yorka | phần giữ kinh nghiệm sống | X309
+- Cha mẹ linh dyodyo | Dyodyo | linh bảo hộ đứa trẻ | X309
+- Hàng linh đất | Goron Winti | nhóm thần của đất | X309
+- Hàng linh nước | Watra Winti | nhóm thần của nước | X309
+- Hàng linh rừng | Busi Winti | nhóm thần của rừng | X309
+- Hàng linh trời | Tapu Winti | nhóm thần của trời | X309
+- Linh rừng Apuku | Ampuku, Apuku | hay nhập vào người | X309
+- Linh nước Watra Ampuku | Watra Ampuku | dạng ở nước của Apuku | X309
+- Aisa | Aisa | một linh winti có tên | X309
+- Loko | Loko | một linh winti có tên | X309
+- Leba | Leba | một linh winti có tên | X309
+- Fodu | Fodu | một linh winti có tên | X309
+- Luangu | Luangu | một linh winti có tên | X309
+- Grong-Ingi | Grong-Ingi | một linh winti có tên | X309
+- Watra Ingi | Watra Ingi | một linh winti có tên | X309
+- Busi Ingi | Busi Ingi | một linh winti có tên | X309
+- Watra Kromanti | Watra Kromanti | một linh winti có tên | X309
+- Opete | Opete, Tata Ananka Yaw | một linh winti có tên | X309
+- Các linh Kantasi, Adumankama, Sofia-Bada | Kantasi, Adumankama, Sofia-Bada | tên trong danh sách winti | X309
+- Các linh Awese, Aladi, Gisri | Awese, Aladi, Gisri | tên trong danh sách winti | X309
+- Các linh Tando, Gebry, Adjaini | Tando, Gebry, Adjaini | tên trong danh sách winti | X309
+- Thầy lễ Winti | Winti priest | được công nhận chính thức | X309
+- Hôn lễ Winti | Winti marriage | có người chủ hôn được bổ nhiệm | X309
+- Obia của người Maroon | Maroon obia | sức linh theo nghĩa tốt | X321
+- Wisi | Wisi | sức linh theo nghĩa xấu | X321
+### Jamaica | Jamaica | Kumina, Obeah, Myal và Phục hưng Zion | X321,X322
+- Các "quốc tộc" Kumina | Kumina nations | Mondongo, Moyenge, Machunde, Kongo, Igbo, Yoruba | X322
+- Vua và Nữ hoàng Kumina | King, Queen | người đứng đầu một nhóm | X322
+- Nữ hoàng Queenie III | Imogene Kennedy | nữ hoàng Kumina nổi tiếng | X322
+- Người Bongo | Bongo | tên gọi người trong nhà Kumina | X322
+- Lễ chữa lành Kumina | healing ceremonies | có trống, hát, múa, nhập linh | X322
+- Người "bốn mắt" | four-eye men | tên cũ của thầy Obeah | X321
+- Nanny của người Maroon | Nanny of the Maroons | nữ thủ lĩnh kiêm thầy lễ | X321
+- Luật cấm Obeah 1760 | 1760 law | liệt kê đồ vật bị cấm | X321
+- Hồn ma duppy | duppies | linh có thể hại người sống | X321
+### Guyana | Guyana | Obeah pha Ấn Độ giáo | X321
+- Danh xưng Professor, Madame | Professor, Madame | cách gọi thầy Obeah hiện đại | X321
+- Thầy Obeah người Bà-la-môn | Brahmin obeahmen | tư tế Hindu làm Obeah | X321
+- Xem chỉ tay trong Obeah | palm reading | do người Nam Á đưa vào | X321
+- Múa Minje Mama | Minje Mama dance | múa tìm nguồn phép hại, vùng Berbice | X321
+### Trinidad và Tobago | Trinidad and Tobago | Orisha, Obeah và Ấn Độ giáo | X321
+- Wanga man | wanga man | tên địa phương của thầy Obeah | X321
+### Bahamas và Barbados | Bahamas, Barbados | Thầy lá thuốc và Obeah | X321
+- Thầy bụi | bush man, bush doctor | tên gọi người chữa bằng lá | X321
+- Tắm lá | bush baths | tắm nước nóng ngâm lá thuốc | X321
+### Martinique và Guadeloupe | Martinique, Guadeloupe | Phép dân gian Quimbois | X321
+- Quimbois | Quimbois | phép dân gian vùng nói tiếng Pháp | X321
+- Thầy quimboiseur | Quimboiseurs | người làm quimbois | X321
+- Gadé zaffé | gadé zaffés | tên khác của người làm quimbois | X321
+### Phép Obeah chung vùng Caribê | Obeah practices | Nhiều nước cùng có | X321
+- Chai Obeah | obeah bottles | chai giữ nhà, gần chai phù thuỷ | X321
+- Nhẫn và gậy Obeah | obeah ring, obeah stick | đồ vật dùng làm phép | X321
+- Bói chìa khoá và Kinh Thánh | key-in-Bible divination | đọc Thánh vịnh 50 | X321
+- Trộm bóng | shadow theft | điều người ta sợ Obeah làm | X321
+- Màu đỏ chống ma | red colour | để duppy không tới gần | X321
+- Học nghề trong rừng | forest apprenticeship | mẫu truyền thống học làm thầy | X321
 ## Tôn giáo bản địa Bắc Mỹ | Native American religions | Tín ngưỡng của người bản địa Bắc Mỹ, mỗi bộ tộc một khác | D1
 ### Theo dân tộc | By people |  | D1
 - Tín ngưỡng người Achomawi | Achomawi religion |  | D1
@@ -211,7 +478,7 @@
 - Đạo Nhà Dài | Longhouse Religion | lập 1797 | D2
 - Washat (Người Mộng) | Washat Dreamers Religion |  | D1,D2
 - Hội Keetoowah | Keetoowah Society |  | D2
-## Tôn giáo bản địa Trung và Nam Mỹ | Indigenous religions of Latin America | Tín ngưỡng các dân tộc từ Mexico tới Patagonia | D1
+## Tôn giáo bản địa Trung và Nam Mỹ | Indigenous religions of Latin America | Tín ngưỡng các dân tộc từ Mexico tới Patagonia | D1,X302
 ### Trung Mỹ còn thực hành | Mesoamerica, living |  | D1
 - Tín ngưỡng người Cora | Cora religion |  | D1
 - Tín ngưỡng người Huichol | Huichol religion |  | D1
@@ -268,7 +535,384 @@
 - Tín ngưỡng người Wayuu | Wayuu religion |  | D1
 - Tín ngưỡng người Yaruro | Yaruro religion |  | D1
 - Tín ngưỡng người Marajoara | Marajoara religion |  | D1
-## Tôn giáo bản địa châu Úc và châu Đại Dương | Religions of Australia and Oceania | Tín ngưỡng thổ dân Úc và các đảo Thái Bình Dương | D21
+### Người Shipibo (Peru) | Shipibo | Vạn vật có linh, pha Kitô giáo | X301
+- Tinh linh yoshinbo | yoshinbo | linh ngụ trong thú vật và cây cối | X301
+- Cầu thang linh hồn | stairway of spirits | lối nối mặt đất với trời | X301
+- Thầy thuốc cây cỏ | vegetalista | thầy lá thuốc đi vào cõi linh | X301
+- Nước lá ayahuasca của người Shipibo | ayahuasca | thức uống nghi lễ để vào cõi linh | X301
+- Lễ ani shrëati | ani shrëati | tiệc rượu trưởng thành, giải quyết tranh chấp | X301
+- Lễ trưởng thành con gái Shipibo | female initiation | đưa bé gái thành phụ nữ | X301
+- Thổi khói thuốc lá | tobacco blowing | thầy thổi khói lên chỗ đau | X301
+- Hút vật lạ gây bệnh | suction extraction | thầy hút vật lạ khỏi thân người | X301
+- Thầy phù thủy làm thuê | witches | hại người thay kẻ bị xúc phạm | X301
+- Bệnh do yoshinbo | yoshinbo illness | bệnh quy cho tinh linh | X301
+- Hồn còn quanh nhà | lingering spirits | hồn người chết hay về thăm gia đình | X301
+- Đuổi hồn dữ khỏi nhà | spirit expulsion | thầy vegetalista làm lễ xua | X301
+- Chôn dưới nền rồi đốt nhà | house burial | tục tang ma xưa | X301
+- Bỏ đồ người chết | disposal of belongings | đốt hoặc nhấn chìm đồ dùng | X301
+### Người Yanomami (Brazil, Venezuela) | Yanomami | Thầy shaman gọi tinh linh rừng | X303,X304
+- Omama | Omama | đấng tạo hoá trao rừng cho dân | X303
+- Tinh linh xapiripë | Xapiripë | hình linh của muôn vật trong rừng | X303
+- Tinh linh hekura | Hekura | linh chi phối nhiều mặt của thế giới | X304
+- Quái nước Tëpërësiki | Tëpërësiki | cha vợ của Omama | X303
+- Tinh linh yawarioma | Yawarioma | linh quyến rũ, khởi đầu nghề shaman | X303
+- Linh dữ në waripë | Në waripë | linh rừng gây bệnh | X303
+- Mặt trăng hồ máu | Moon | nơi hồn được tái sinh | X303
+- Yai của người Yanomami | Yai | loài vô hình đối nghịch con người | X304
+- Lễ reahu | Reahu | ăn tro xương người chết, tưởng nhớ | X303
+- Cháo chuối trộn tro cốt | ash soup | tục tang của họ hàng | X304
+- Bầu giữ tro | ash gourd | giữ lại cho lễ hằng năm | X304
+- Bọc thi hài bằng lá | leaf-wrapped burial | để trong rừng trước khi thiêu xương | X304
+- Đốt đồ người chết | burning belongings | phòng linh dữ | X304
+- Kiêng gọi tên người chết | name avoidance | không nhắc tên người đã khuất | X304
+- Ngày tưởng nhớ hằng năm | day of remembrance | họp nhau nhớ người thân đã mất | X304
+- Bột yãkõana | Yãkõana | bột vỏ cây Virola dùng khi nhập môn | X303
+- Bột ebene | Ebene | hỗn hợp nghi lễ từ Virola và yopo | X304
+- Lễ nhập môn shaman Yanomami | shaman initiation | thử thách để thấy tinh linh | X303
+- Tiệc mùa gặt | harvest feast | mời các làng láng giềng | X304
+### Người Shuar (Ecuador, Peru) | Shuar | Đi tìm linh ảnh ở thác nước | X305
+- Linh ảnh arútam | arútam | ảnh hiện thoáng qua, được tìm cầu | X305
+- Arútam wakaní | arútam wakaní | sức linh nhận được từ linh ảnh | X305
+- Hồn wakaní | wakaní | hồn tổ tiên hiện ra trong chốc lát | X305
+- Hồn muisak | muisak | hồn của nạn nhân bị giết | X305
+- Người kakáram | kakáram | chiến binh đã giết nhiều người | X305
+- Mũi tên vô hình tsentsak | tsentsak | bị coi là gây chết khó hiểu | X305
+- Thầy uwishin | uwishin | shaman sở hữu tsentsak | X305
+- Nước natem | natem | tên Shuar của ayahuasca | X305
+- Cây maikua | maikua | cây cà độc dược dùng cầu linh ảnh | X305
+- Đầu thu nhỏ tsantsa | tsantsa | đầu người thu nhỏ làm chiến tích | X305
+- Cỏ piripiri | piripiri | cỏ cói dùng trong thuốc dân gian | X305
+- Yêu Iwia | Iwia | quỷ ăn thịt người trong truyền thuyết | X305
+- Hành trình tới thác thiêng | sacred waterfall journey | con trai đi cầu linh ảnh | X305
+### Người Tukano (Colombia, Brazil) | Tukanoan peoples | Tổ tiên theo trăn khổng lồ ngược sông | X303
+- Trăn tổ tiên | Anaconda-ancestor | chở tổ tiên ngược dòng sông | X303
+- Thầy yai | Yai | shaman trị bệnh và bùa hại | X303
+- Thầy kumu | Kumu | người thông thái lo nghi lễ chuyển đời | X303
+- Tiệc bia cashirí | Cashirís | cuộc vui chung của cộng đồng | X303
+- Lễ trao đổi dabukuri | Dabukuris | các nhóm tặng nhau thức ăn, đồ vật | X303
+- Lễ sáo thiêng | sacred flute rites | nối người sống với tổ tiên | X303
+- Shaman jaguar yaví của người Cubeo | Yaví | bậc shaman cao, hoá báo | X302
+- Pariékokü của người Cubeo | Pariékokü | người có quyền lực, tên chung của shaman | X302
+### Người Baniwa và Kuripako | Baniwa, Kuripako | Thần tạo hoá và chủ của bệnh tật | X303
+- Nhiãperikuli | Nhiãperikuli | đấng tạo hoá và biến hoá đầu tiên | X303
+- Kuwai | Kuwai | chủ của bệnh, bẫy hồn người | X303
+- Amaru | Amaru | người nữ đầu tiên trong chuyện Kuwai | X303
+- Dzulíferi | Dzulíferi | chủ của bột pariká và thuốc lá | X303
+- Trật tự tổ tiên walimanai | Walimanai | nếp tổ tiên truyền lại con cháu | X303
+- Các tầng dưới Uapinakuethe | Uapinakuethe | tên chung các tầng cõi dưới | X303
+- Các tầng trên Apakwa Hekwapi | Apakwa Hekwapi | tên chung các tầng cõi trên | X303
+- Linh chim tìm hồn lạc | bird-spirits | giúp shaman tìm hồn | X303
+- Lễ hội pudali | Pudali | múa theo mùa trái chín | X303
+### Người Ye'kuana (Venezuela) | Makiritare, Yecuana | Kho chuyện khai thiên Watunna | X303
+- Truyền thuyết khai thiên Watunna | Watunna | bộ truyện tạo dựng lớn | X303
+- Wanadi | Wanadi | đấng tạo hoá trên trời, tạo ra người | X303
+- Attawanadi | Attawanadi | mặt tinh quái của Wanadi | X303
+- Odosha | Odosha | kẻ ác mang cái chết tới | X303
+- Quái trăn gây đại hồng thuỷ | anaconda-monster | bị giết thì nước lụt dâng | X303
+- Ghế báo của shaman | jaguar benches | ghế chạm hình báo | X302
+### Người Matsigenka (Peru) | Matsigenka | Shaman gắn với thuốc lá | X302
+- Thầy seripigari | seripigari | tên shaman lấy từ chữ thuốc lá | X302
+- Diều đuôi én I'vanki | I'vanki | chim hộ mệnh chính của shaman | X302
+- I'nato | I'nato | mẹ linh của loài diều | X302
+### Các dân tộc Amazon khác | other Amazonian peoples | Shaman hoá báo có nhiều tên gọi | X302,X303
+- Yái của người Siona | Yái | một từ chỉ cả shaman và báo | X302
+- Dyái của người Coreguaje | Dyái | một từ chỉ cả shaman và báo | X302
+- Ikodyai của người Huitoto | Ikodyai | ghép từ báo và hồn | X302
+- Djaika của người Dätuana | Djaika | tên shaman gần chữ báo | X302
+- Thầy yanacona của người Tacana | Yanaconas | shaman Bolivia hoá thành báo | X302
+- Con của Xương, người Maku | Son of the Bone | đấng tạo lại thế giới | X303
+- Nước yagé của người Desana | Yagé | nước dây leo dùng để xuất thần | X302
+- Múa Thánh giá tây bắc Amazon | Dance of the Cross | lễ bản địa hoà với Công giáo | X303
+### Người Warao (Venezuela) | Warao | Dân đồng bằng sông Orinoco | X302,X307
+- Trống lắc hebumatarao | Hebumatarao | lục lạc có lông chim, chứa linh | X302
+- Dòng shaman bahana | Bahana shamanism | lo việc sinh nở | X302
+- Dòng shaman thuốc lá | tobacco shamanism | xuất thần nhờ khói thuốc | X302
+- Shaman hoarotu | Hoarotu | một dòng thầy của người Warao | X307
+- Người thợ săn đầu tiên | primordial hunter | tổ tiên từ trời xuống | X307
+- Múa cầu mưa Warao | rain dances | do thầy shaman múa | X307
+### Venezuela: đạo María Lionza | María Lionza | Đạo dân gian pha bản địa, gốc Phi, Công giáo | X306
+- Nữ thần María Lionza | María Lionza, La Reina, Yara | nữ thần thiên nhiên, tình yêu, hoà bình | X306
+- Ba quyền lực | Tres Potencias | bộ ba linh đứng đầu đạo | X306
+- Guaicaipuro | Guaicaipuro | thủ lĩnh bản địa thế kỷ 16 | X306
+- Negro Felipe | Negro Felipe | chiến binh gốc Phi trong truyền thuyết | X306
+- Negro Primero | Negro Primero | anh hùng da đen được thờ | X306
+- Hàng linh "anh em" | Hermanos | các linh bậc thấp | X306
+- Triều bản địa | Indigenous court | nhóm linh người bản địa | X306
+- Triều châu Phi | African court | nhóm linh gốc Phi | X306
+- Triều Viking | Viking court | nhóm linh Bắc Âu, có Erik Đỏ | X306
+- Triều Giải phóng | Liberator court | nhóm linh thời Simón Bolívar | X306
+- Núi Sorte | Sorte Mountain | trung tâm hành hương ở Yaracuy | X306
+- Hành hương 12 tháng 10 | 12 October pilgrimage | kéo dài khoảng một tuần | X306
+- Múa trên than hồng | Baile de las brasas | nghi lễ truyền thống của đạo | X306
+- Tắm sông thanh tẩy | ritual cleansing | rửa mình ở sông | X306
+- Khói xì gà nghi lễ | cigar smoking | hút trong lễ hằng năm | X306
+- Đồng nhập hồn María Lionza | trance mediums | người cho hồn người chết nhập | X306
+### Người Guaraní (Paraguay, Brazil, Argentina, Bolivia) | Guaraní | Thần sấm Tupã và bảy quái vật | X308
+- Tupã | Tupã | đấng tối cao tạo dựng | X308
+- Arasy | Arasy | nữ thần mặt trăng giúp Tupã | X308
+- Rupave và Sypave | Rupave, Sypave | cha mẹ đầu tiên của loài người | X308
+- Tumé Arandú | Tumé Arandú | người con khôn nhất, nhà tiên tri | X308
+- Marangatú | Marangatú | thủ lĩnh nhân từ, cha của Kerana | X308
+- Japeusá | Japeusá | người con tinh quái, hoá thành cua | X308
+- Porâsý | Porâsý | cô gái hy sinh để diệt Moñái | X308
+- Kerana | Kerana | người đẹp, mẹ của bảy quái vật | X308
+- Tau | Tau | hiện thân của điều ác | X308
+- Angatupyry | Angatupyry | linh của điều lành, đối lại Tau | X308
+- Teju Jagua | Teju Jagua | quái vật cai hang động, trái cây | X308
+- Mbói Tu'ĩ | Mbói Tu'ĩ | thần sông nước và loài thuỷ sinh | X308
+- Moñái | Moñái | thần đồng trống | X308
+- Jasy Jatere | Jasy Jatere | thần cây yerba mate và giấc trưa | X308
+- Kurupi | Kurupi | thần sinh sản | X308
+- Ao Ao | Ao Ao | thần đồi núi | X308
+- Luison | Luison | thần cái chết | X308
+- Pytajovái | Pytajovái | thần chiến tranh | X308
+- Pombero | Pombero | linh nghịch ngợm rất phổ biến | X308
+- Abaangui | Abaangui | thần được coi là tạo mặt trăng | X308
+- Jurupari | Jurupari | thần chỉ đàn ông thờ | X308
+- Bà linh Jande Jari | Jande Jari | linh sông Parapetí ở Bolivia | X308
+- Kho báu Plata Yvyguy | Plata Yvyguy | của chôn thời chiến tranh Paraguay | X308
+- Mala Visión | Mala Visión | người đàn bà trừng phạt kẻ phụ tình | X308
+- Báo trời | celestial jaguars | giết mẹ của cặp song sinh | X308
+- Song sinh Mặt Trời và Mặt Trăng | Sun and Moon twins | được loài báo nuôi | X308
+- Đồi Areguá | Areguá | nơi Tupã xuống trần | X308
+### Người Miskito (Nicaragua, Honduras) | Miskito | Nhiều thần tự nhiên và thầy sukya | X311
+- Lapta | Lapta | thần mặt trời | X311
+- Kati | Kati | thần mặt trăng | X311
+- Slilma | Slilma | thần các vì sao | X311
+- Alwani | Alwani | thần giông sấm | X311
+- Imyula | Imyula | thần tia chớp | X311
+- Dusdawanka | Dusdawanka | thần giữ cây cối | X311
+- Lidawanka | Lidawanka | thần giữ biển, hồ, sông | X311
+- Rayakadawanka | Rayakadawanka | thần giữ muôn loài sống | X311
+- Sinslakadawanka | Sinslakadawanka | thần ban trí khôn | X311
+- Disangdawanka | Disangdawanka | thần sinh sản | X311
+- Rakidawan | Rakidawan | thần chữa lành | X311
+- Lasadawanka | Lasadawanka | thần coi hồn người chết | X311
+- Pruradawanka | Pruradawanka | thần cái chết | X311
+- Linh dữ lasas | Lasas | bị thầy okuli chống lại | X311
+- Người lùn duhindu | Duhindu | giống tí hon hay bắt trẻ con | X311
+- Thầy sukya | Sukya | tìm cách chữa qua giấc mơ | X311
+- Thầy okuli | Okuli | bậc shaman cao nhất | X311
+- Thầy prapit | Prapit | người trực tiếp cảm nhận thần linh | X311
+- Bà pasa yapti | Pasa yapti | shaman cảm nhận thần linh trong thân | X311
+- Lễ giỗ sikro | Sikro | làm một năm sau khi mất | X311
+- Mặt nạ gỗ đám tang | funeral masks | dùng trong lễ tang | X311
+- Thức uống mishla | Mishla | uống trong dịp họp chung | X311
+- Bùa yêu Miskito | magia amorosa | phép dân gian gọi tình | X311
+- Giáo hội Moravia vùng Miskito | Moravian Church | nhánh Tin Lành lớn trong vùng | X311
+### Người Bribri và Cabécar (Costa Rica) | Bribri, Cabécar | Thần Sibú và thầy awá | X312
+- Sibú | Sibú | đấng tối cao tạo vũ trụ | X312
+- Thầy awá | Awá, awapa | chữa bằng cây thuốc và linh | X312
+- Học nghề thầy từ tám tuổi | awapa apprenticeship | trẻ bắt đầu học sớm | X312
+- Người oko | Oko | người duy nhất được chạm thi hài | X312
+- Bậc useköl | Useköl | chức tôn giáo cao nhất Cabécar | X312
+- Vua kền kền | King vulture | nối Sibú với các cõi khác | X312
+- Linh cây, thú, sông | nature spirits | ở tầng thứ hai vũ trụ | X312
+- Linh bệnh | disease spirits | có lúc lên đất gây khổ | X312
+- Cây ca cao là người nữ | cacao tree | Sibú biến người nữ thành cây | X312
+- Lễ ca cao cho bé gái | menarche rite | khi có kinh lần đầu | X312
+- Bài hát chữa bệnh awá | healing songs | thầy nối với linh qua lời hát | X312
+- Bài hát tang của oko | funeral songs | hát khi có người mất | X312
+- Nhà chóp nón vũ trụ | conical house | mô hình vũ trụ bốn tầng | X312
+### Người Guna (Panama, Colombia) | Guna, Kuna | Đạo "Đường của Cha" | X313
+- Đường của Cha | Father's Way | tên chính thức của đạo Guna | X313
+- Cha Lớn Pab Dummat | Pab Dummat | đấng cha trong chuyện khai thiên | X313
+- Mẹ Lớn Nan Dummat | Nan Dummat | đấng mẹ trong chuyện khai thiên | X313
+- Trưởng làng saila | Saklas | vừa lo đạo vừa lo việc làng | X313
+- Người giảng arkar | Arkar | giải nghĩa lời hát của trưởng làng | X313
+- Thầy kantule | Kantules | hát trong lễ dậy thì con gái | X313
+- Thầy thuốc inatuledi | Inatulets | kết hợp lá thuốc và bài hát | X313
+- Thầy thấu thị nele | Neles | người nhìn thấy điều ẩn, chữa bệnh | X313
+- Người hát tang masartulet | Masartulet | hát dẫn đường cho hồn | X313
+- Bài hát Pab ikar | Pab ikar | sử, đạo và việc làng | X313
+- Lễ xỏ mũi ikko inna | Ikko inna | cho bé gái nhỏ | X313
+- Lễ dậy thì inna ngắn | Inna tunsikkalet | kéo dài một, hai ngày | X313
+- Lễ cắt tóc inna dài | Inna suit | từ ba ngày trở lên | X313
+- Cưới trên võng | marrying in the hammock | lễ cưới ngắn truyền thống | X313
+- Nhà hội đạo và việc làng | Congreso | nơi tụ họp nghe hát đạo | X313
+- Nhà mồ có đồ dùng | grave houses | để vật dụng hằng ngày cho hồn | X313
+- Hành trình hồn qua cõi dưới | soul's journey | qua cõi dưới rồi lên trời | X313
+### Người Muisca (Colombia) | Muisca | Tín ngưỡng cổ vùng cao Bogotá | X318
+- Chiminigagua | Chiminigagua | đấng tối cao tạo ánh sáng | X318
+- Nữ thần trăng Chía | Chía | cai mặt trăng và mùa màng | X318
+- Thần mặt trời Sué | Sué | quan trọng cho nghề nông | X318
+- Bachué | Bachué | mẹ loài người từ hồ bước ra | X318
+- Bochica | Bochica | người thầy thiêng dạy dân | X318
+- Huitaca | Huitaca | nữ thần vui chơi, nổi loạn | X318
+- Chibchacum | Chibchacum | thần mưa, sấm và động đất | X318
+- Cuchavira | Cuchavira | thần cầu vồng | X318
+- Chaquén | Chaquén | thần sinh sản, thi đấu, chiến tranh | X318
+- Nencatacoa | Nencatacoa | thần của nghệ nhân và người uống rượu | X318
+- Tư tế jeque | ogques, jeques, xeques | dẫn hành hương và nghi lễ | X318
+- Đền Mặt Trời Suamox | Temple of the Sun | ở Sogamoso ngày nay | X318
+- Đền Mặt Trăng Chía | Temple of the Moon | thờ nữ thần Chía | X318
+- Hồ Guatavita | Lake Guatavita | hồ thiêng dâng lễ | X318
+- Hồ Iguaque | Lake Iguaque | nơi Bachué xuất hiện | X318
+- Hồ Tota | Lake Tota | hồ được thờ | X318
+- Các hồ Siecha | Siecha Lakes | nơi dâng vàng | X318
+- Các hồ Fúquene, Teusacá, Ubaque | Fúquene, Teusacá, Ubaque | hồ thiêng quan trọng | X318
+- Thác Tequendama | Tequendama Falls | gắn với chuyện Bochica | X318
+- Gối đá của Zaque | Cojines del Zaque | nơi hành hương ở Tunja | X318
+- Tượng nhỏ tunjo | Tunjos | hình vàng nhỏ dâng thần | X318
+- Bầu vôi poporo | Poporos | đựng vôi nhai lá coca | X318
+- Hiến tế moxa | moxas | tục xưa hiến thiếu niên được chọn | X318
+- Nhai coca với vôi để đoán việc | coca with cal | dùng trong bói | X318
+- Lễ công khai cuối ở Ubaque | last ceremony of Ubaque | nghi lễ công khai cuối cùng | X318
+### Người Kogi (Colombia) | Kogi | Dân núi Sierra Nevada de Santa Marta | X319
+- Mẹ Lớn Gaulčováng | Gaulčováng | nữ thần sinh ra thế giới | X319
+- Sintána | Sintána | con trai của Mẹ Lớn | X319
+- Cõi tư tưởng Aluna | Aluna | sức nghĩ đứng sau tạo dựng | X319
+- Trứng vũ trụ chín tầng | cosmic egg | mô hình thế giới | X319
+- Hoà thuận yuluka | Yuluka | sống cân bằng, đồng thuận | X319
+- Thầy mamo | Mamos | tư tế được cả bộ tộc kính trọng | X319
+- Học trò kuívi | Kuívi | tập sự sống kiêng khem | X319
+- Trái tim của thế giới | Heart of the World | ngọn núi thiêng họ chăm giữ | X319
+- Núi Gonawindua | Gonawindua | đỉnh Cristóbal Colón | X319
+- Anh cả và em út | Elder and Younger Brothers | người Kogi và người ngoài | X319
+- Hành trình chín ngày của hồn | nine-day journey | trước khi hồn tái sinh | X319
+- Mai táng là về lòng Mẹ | burial rite | dây rốn tượng trưng bị cắt | X319
+- Lễ vật chôn ở tâm vũ trụ | four sacred offerings | mamo chôn ở nhà nghi lễ | X319
+- Nhà lễ nuhue | Nuhue | chỉ đàn ông vào bàn việc | X319
+- Chào nhau bằng lá coca | coca greeting | trao mỗi người một nắm | X319
+- Ban phúc hạt giống | seed blessing | làm trước khi gieo | X319
+### Người Aymara (Bolivia, Peru, Chile) | Aymara | Linh núi hồ pha Công giáo | X320
+- Linh núi, sông, hồ | nature spirits | nơi thiêng được coi như có hồn | X320
+- Thầy yatiri | Yatiri | thầy bói, nối cõi người và cõi linh | X320
+- Thầy laiqa | Laiqa | người làm phép | X320
+- Thầy paqu | Paqu | người làm phép | X320
+- Nghi lễ điều thời tiết | weather rites | mong điều khiển thời tiết | X320
+- Lễ gieo và gặt | agricultural rites | theo mùa vụ | X320
+- Phép tình duyên và sinh nở | courtship and childbirth magic | tục dân gian | X320
+- Lễ các hồn Todos Santos | Todos Santos | nhớ người đã khuất hằng năm | X320
+- Cúng cơm cho hồn nhiều năm | feeding souls | để hồn không giận | X320
+- Lễ mãn tang | end of mourning | chấm dứt thời gian để tang | X320
+- Kết nghĩa cha mẹ đỡ đầu | compadrazgo | lập quan hệ thân tộc qua lễ | X320
+### Người Mapuche (Chile, Argentina) | Mapuche | Thần Ngünechen và thầy machi | X323
+- Ngünechen | Ngünechen | thần chính, được ví như Chúa trời | X323
+- Ông già Chaw Dios | Chaw Dios | mặt nam già của Ngünechen | X323
+- Bà già Ñuke Dios | Ñuke Dios | mặt nữ già của Ngünechen | X323
+- Bốn linh mặt trăng | Meli Küyen | trong hàng thần Mapuche | X323
+- Bốn linh sao | Meli Wangülen | trong hàng thần Mapuche | X323
+- Linh tổ trên trời | Wenu püllüam | tổ tiên ở cõi trên | X323
+- Linh giữ thiên nhiên ngen | Ngen | mỗi linh coi một nơi | X323
+- Linh rừng foki | Foki | linh trung gian gắn với cầu vồng | X323
+- Tiên cá Sumpall | Sumpall | dụ đàn ông ra sông | X323
+- Kỵ sĩ ma Witranalwe | Witranalwe | linh dữ hình kỵ sĩ gầy | X323
+- Añchümalleñ | Añchümalleñ | linh phát sáng hút máu | X323
+- Vợ mộng punkure | Punkure | linh quyến rũ trong mơ | X323
+- Chồng mộng punfüta | Punfüta | linh nam quyến rũ trong mơ | X323
+- Linh dữ wekufe | Wekufe | gây bệnh và chết | X323
+- Linh tổ thầy filew | Filew | tổ của mọi machi | X323
+- Hồn am | Am | hồn còn lại sau khi chết | X323
+- Hồn püllü | Püllü | hồn sống của mọi loài | X323
+- Cõi trên wenu mapu | Wenu mapu | nơi các thần ở | X323
+- Cõi dưới munche mapu | Munche mapu | gắn với cái chết | X323
+- Thầy machi | Machi | người chữa bệnh và bói | X323
+- Người lễ ngenpin | Ngenpin | già làng dẫn lễ ngillatun | X323
+- Thầy phù thuỷ kalku | Kalku | người bị coi là làm hại | X323
+- Phép hại kalkutun | Kalkutun | tên gọi phép hại người | X323
+- Chất độc fuñapue | Fuñapue | bị coi là dùng trong phép hại | X323
+- Người thông lời dungumachife | Dungumachife | dịch lời machi lúc xuất thần | X323
+- Bà meica, yerbatera, huesero | meicas, yerbateras, hueseros | thầy lá thuốc và nắn xương | X323
+- Lễ cầu chung ngillatun | Ngillatun | cả vùng cầu cân bằng | X323
+- Lễ chữa datun | Datun | machi chữa người bệnh | X323
+- Lễ xem bệnh uluntun | Uluntun | cầu khấn và xoa bóp | X323
+- Lễ bói pewuntun | Pewuntun | machi đoán bệnh | X323
+- Lễ nhập nghề machiluwün | Machiluwün | thành machi mới | X323
+- Lễ làm mới sức ngeykurewen | Ngeykurewen | machi làm lại theo kỳ | X323
+- Bệnh gọi nghề machikutran | Machikutran | linh buộc người thành thầy | X323
+- Giấc mơ gọi pewma | Pewma | mơ được chọn làm machi | X323
+- Linh ảnh perimontum | Perimontum | thấy linh hiện ra | X323
+- Xuất thần küymi | Küymi | trạng thái khi làm lễ | X323
+- Trống kultrun | Kultrun | trống nông của machi | X323
+- Cột thang rewe | Rewe | cột thiêng trước nhà machi | X323
+- Vòm hoa llang llang | Llang llang | nối với linh rừng | X323
+- Chạy ngựa vòng awün | Awün | đi vòng theo mặt trời | X323
+### Người Selk'nam (Argentina, Chile) | Selk'nam, Ona | Dân săn bắn Đất Lửa | X324
+- Temáukel | Temáukel | đấng giữ trật tự thế giới | X324
+- Kénos | Kénos | người sắp đặt, tạo thế giới | X324
+- Thầy xon | Xon | người có năng lực như shaman | X324
+- Lễ Hain | Hain | con trai thành đàn ông, người hoá trang thành linh | X324
+### Người Huichol (Mexico) | Huichol, Wixárika | Hươu xanh, ngô, xương rồng peyote, đại bàng | X315
+- Cha Mặt Trời Tayaupá | Tayaupá | sức nóng của vũ trụ | X315
+- Bà Mưa Nacawé | Nacawé | sức nước của vũ trụ | X315
+- Hươu Xanh | Blue Deer | thần chính trong nhóm | X315
+- Nữ thần ngô Kacíwalí | Kacíwalí | ở trên núi | X315
+- Nữ thần bà đỡ Komatéame | Komatéame | coi việc sinh nở | X315
+- Otuanáka | Otuanáka | nữ thần có đàn con tí hon | X315
+- Stuluwiákame | Stuluwiákame | lo ban con cho người | X315
+- Na'alewáemi | Na'alewáemi | ban con cho loài vật | X315
+- Mẹ Bồ Câu | Tatéi Kükurü 'Uimari | mẹ của Mặt Trời | X315
+- Đại bàng hai đầu | Tatéi Wérika | gắn với mặt trời | X315
+- Tatéi Niwetükame | Tatéi Niwetükame | giữ trẻ con, định trai gái | X315
+- Già làng kawiterutsixi | Kawiterutsixi | hội đồng già làng shaman | X315
+- Hành hương Wirikuta | Wirikuta | đi bộ hằng năm tới đất thiêng | X315
+- Núi Cerro Quemado | Cerro Quemado | núi thiêng ở San Luis Potosí | X315
+- Suối thiêng Tatéi Matiniéri | Tatéi Matiniéri | nhà của nữ thần mưa phía đông | X315
+- Cuộc "săn" peyote | peyote hunt | hái xương rồng thiêng cho cả năm | X315
+- Lễ mitote | Mitote | lễ hikuri hằng năm | X315
+- Múa hươu Huichol | deer dances | múa trong nghi lễ | X315
+- Miếu gia đình xiriki | Xiriki | thờ tổ tiên của nhà | X315
+- Tranh sợi nieli'ka | Nieli'ka | bảng sáp ong gắn sợi làm lễ vật | X315
+- Mũi tên cầu nguyện | prayer arrows | gửi lời cầu tới thần | X315
+- Đá pha lê tổ tiên | rock crystals | coi là hồn tổ trở về | X315
+- Chôn cuống rốn dưới cây thùa | umbilical cord burial | tục khi sinh con | X315
+### Người Mazatec (Mexico) | Mazatec | Lễ đêm chữa bệnh ở Oaxaca | X316
+- Thầy chjota chijne | Chjota chijne | người dẫn lễ đêm chữa bệnh | X316
+- Lễ đêm velada | Velada | nghi lễ chữa bệnh ban đêm | X316
+- Chúa Đồi Chicón-Nindo | Chicón-Nindo | thần chủ ngọn đồi | X316
+- "Trẻ thánh" ndi xijtho | Ndi xijtho | tên gọi nấm nghi lễ | X316
+- Lá Ska Pastora | Salvia divinorum | lá cây dùng trong lễ | X316
+- Hạt bìm bìm nghi lễ | Rivea corymbosa, Ipomoea violacea | dùng thay nấm | X316
+- Bói hạt ngô | corn-kernel divination | thả hạt ngô để đoán, có trong sách cổ | X316
+- Bàn thờ lễ đêm | ritual table | bày bản đồ đất thiêng, lễ vật | X316
+- Lời các thánh | language of saints | lối hát thơ của thầy | X316
+- María Sabina | María Sabina | nữ thầy Mazatec nổi tiếng nhất | X316
+### Mexico: Santa Muerte | Santa Muerte | Thờ hình bộ xương nữ; Giáo hội Công giáo lên án | X317
+- Các tên gọi Bà Gầy, Bà Xương | Flaquita, Huesuda | biệt danh thân mật | X317
+- Bà Bóng Tối | Señora de las Sombras | người giữ kẻ làm đêm | X317
+- Doña Sebastiana | Doña Bella Sebastiana | tên gọi khác của bà | X317
+- Nến trắng | white candle | tạ ơn, thanh khiết | X317
+- Nến đỏ | red candle | tình yêu, tình cảm | X317
+- Nến vàng kim | gold candle | tiền bạc, thịnh vượng | X317
+- Nến xanh lá | green candle | công lý, việc pháp luật | X317
+- Nến hổ phách | amber candle | sức khoẻ, cai nghiện | X317
+- Nến đen | black candle | che chở khỏi phép hại | X317
+- Nến xanh dương | blue candle | khôn ngoan, học hành | X317
+- Nến nâu | brown candle | gọi hồn, trí tuệ | X317
+- Nến bảy màu | seven-color candle | gộp bảy sức mạnh | X317
+- Lưỡi hái | scythe | cắt sợi dây đời | X317
+- Quả địa cầu | globe | cái chết trùm mọi nơi | X317
+- Cái cân | scales | công bằng | X317
+- Đồng hồ cát | hourglass | thời gian đời người | X317
+- Con cú | owl | sứ giả, đi trong đêm | X317
+- Miếu Tepito | Tepito shrine | Enriqueta Romero lập năm 2001 | X317
+- Đền Tultitlán | Santuario de la Santísima Muerte | đền lớn ở Cuautepec | X317
+- Kinh Mân Côi hằng tháng | monthly rosary | đọc vào ngày đầu tháng | X317
+- Ngày lễ 1 và 2 tháng 11 | 1–2 November | không có ngày chính thức | X317
+- Lễ 15 tháng 8 | 15 August | một số người mừng ngày này | X317
+- Vua Pascual | Rey Pascual | thánh xương ở Guatemala, Chiapas | X317
+- La Catrina | La Catrina | hình xương phụ nữ, không phải để thờ | X317
+- Jesús Malverde | Jesús Malverde | thánh dân gian đặt cạnh bà | X317
+### Guatemala: Maximón | Maximón, San Simón | Thánh dân gian của người Maya vùng cao | X314
+- Ông Ngoại Lớn | El Gran Abuelo | tên kính của Maximón | X314
+- Ri Laj Mam | Ri Laj Mam | trưởng lão trong truyền thuyết chống Tây Ban Nha | X314
+- San Simón | San Simón | tên dùng ở nước ngoài | X314
+- Tượng ở Santiago Atitlán | Santiago Atitlán | luân phiên ở nhà các gia đình | X314
+- Tượng ở Zunil | Zunil | đeo kính râm | X314
+- Đền San Andrés Itzapa | San Andrés Itzapa | đền lớn thờ ông | X314
+- Rước trong Tuần Thánh | Holy Week procession | tượng được dời chỗ | X314
+- Lễ vật thuốc lá, rượu, tiền | tobacco, moonshine, money | dâng trước tượng | X314
+- Gộp với Judas và thánh Phêrô | Judas Iscariot, Saint Peter | hình tượng pha trộn | X314
+### Người Garifuna (Honduras, Belize, Guatemala) | Garifuna | Dân ven biển Caribê Trung Mỹ | X310
+- Bungiu | Bungiu | Thượng đế trong đạo truyền thống | X310
+- Sunti Gabafu | Sunti Gabafu | đấng toàn năng | X310
+- Thầy buyei | Buyei | đứng đầu mọi nghi lễ | X310
+- Lễ dügü | Dugu | nghi lễ huyền bí phổ biến trong cộng đồng | X310
+- Lễ chugu | Chugu | nghi lễ phổ biến trong cộng đồng | X310
+- Au bun, amürü nu | Au bun, amürü nu | nguyên tắc chăm lo lẫn nhau | X310
+- Múa punta | Punta | điệu múa và nhạc Garifuna | X310
+## Tôn giáo bản địa châu Úc và châu Đại Dương | Religions of Australia and Oceania | Tín ngưỡng thổ dân Úc và các đảo Thái Bình Dương | D21,X325
 ### Thổ dân Úc | Australian Aboriginal religion |  | D21
 - Thời Mộng (Dreaming) | Dreamtime | thời tổ tiên tạo ra đất đai | D21
 - Đường ca | Songlines | đường đi của tổ tiên ghi bằng bài hát | D21
@@ -323,6 +967,11 @@
 - Pomio Kivung |  | Papua New Guinea | D15
 - Đạo Johnson | Johnson cult | Papua New Guinea, 1964 | D15
 - Makasol |  | Papua New Guinea | D2
+### Thổ dân Úc: chuyện kể theo nhóm | Aboriginal Australians | Bổ sung cho danh sách thần đã có | X325
+- Chuyện Tingarri | Tingarri | lộ trình thần thoại và nghi lễ của người Pintupi | X325
+- Chuyện thuyền trưởng Cook | Captain Cook stories | mỗi vùng kể một kiểu về người Âu đến | X325
+- Luật của Cook, vùng Kimberley | Cook's Law | truyện nói Cook áp luật bất công | X325
+- Namorrodor | Namorrodor | tên một truyện ở Arnhem Land | X325
 ## Shaman giáo Siberia, Bắc Cực và Bắc Âu | Siberian and Arctic shamanism | Thầy shaman đánh trống, xuất hồn, nói chuyện với thần linh | D16
 ### Theo dân tộc | By people |  | D16
 - Shaman Nganasan | Nganasan | có thầy bắt chước gấu trắng | D16
@@ -349,7 +998,7 @@
 - Aiyy Tangara | Aiyy Tangara Faith |  | D10
 - Tengir Ordo |  | Kyrgyzstan | D10
 - Vattisen Yaly |  | người Chuvash | D10
-## Tôn giáo bản địa Đông Á | Indigenous religions of East Asia | Đạo của các dân tộc ít người Trung Quốc và Đài Loan | D1
+## Tôn giáo bản địa Đông Á | Indigenous religions of East Asia | Đạo của các dân tộc ít người Trung Quốc và Đài Loan | D1,X101
 ### Tây Nam Trung Quốc | Southwest China |  | D1
 - Tất Ma giáo | Bimoism | của người Di | D1
 - Bản Chủ giáo | Benzhuism | của người Bạch | D1
@@ -366,7 +1015,96 @@
 - Tín ngưỡng người Sakizaya | Sakizaya religion |  | D1
 - Tín ngưỡng người Taivoan | Taivoan religion |  | D1
 - Tín ngưỡng người Tao | Tao religion |  | D1
-## Tôn giáo bản địa Đông Nam Á | Indigenous religions of Southeast Asia | Thờ thần linh, tổ tiên ở lục địa và các đảo (trừ Việt Nam) | D1
+### Người Ainu | Ainu religion | tin mọi vật đều có kamuy, tức thần ghé thăm cõi người | X101
+- Kamuy | kamuy | thần hay linh hồn mang hình vật chất đến cõi người | X101
+- Kotan-kar-kamuy | Kotan-kar-kamuy | thần tạo ra thế giới | X101
+- Kamuy-huci | Kamuy-huci | nữ thần lửa trong bếp | X101
+- Kim-un-kamuy | Kim-un-kamuy | thần gấu và núi | X101
+- Rep-un-kamuy | Rep-un-kamuy | thần biển, nghề cá và loài vật biển | X101
+- Ae-oyna-kamuy | Ae-oyna-kamuy | anh hùng văn hoá dạy nghề, săn, thuốc và nghi lễ | X101
+- Cikap-kamuy | Cikap-kamuy | thần cú và đất đai | X101
+- Apasam Kamuy | Apasam Kamuy | thần ngưỡng cửa | X101
+- Hasinaw-uk-kamuy | Hasinaw-uk-kamuy | thần săn bắn | X101
+- Kanda-koro-kamuy | Kanda-koro-kamuy | thần trời | X101
+- Kina-sut-kamuy | Kina-sut-kamuy | thần rắn | X101
+- Kunnecup-kamuy | Kunnecup-kamuy | thần mặt trăng | X101
+- Tokapcup-kamuy | Tokapcup-kamuy | thần mặt trời | X101
+- Mosir-kara-kamuy | Mosir-kara-kamuy | thần tạo ra đất | X101
+- Nusa-kor-kamuy | Nusa-kor-kamuy | thần của cộng đồng và người đã khuất | X101
+- Pawci-kamuy | Pawci-kamuy | thần gây điên loạn | X101
+- Shiramba Kamuy | Shiramba Kamuy | thần gỗ, ngũ cốc và cây cỏ | X101
+- Wakka-us-kamuy | Wakka-us-kamuy | thần nước ngọt | X101
+- Yushkep Kamuy | Yushkep Kamuy | thần nhện | X101
+- Wen-kamuy | wen-kamuy | kamuy dữ, gắn với tai hoạ | X101
+- Kamuy mosir | kamuy mosir | cõi của thần, nơi đến sau khi chết | X101
+- Ramat | ramat | sức sống thiêng trong mọi vật | X101
+- Iomante | Iomante | lễ tiễn thần về trời bằng việc giết vật tế, nhất là gấu | X101
+- Asir-cep-nomi | asir-cep-nomi | lễ đón mùa cá hồi mới | X101
+- Lễ xua dịch bệnh | epidemic-warding ritual | treo cỏ nặng mùi ở cửa và vườn | X101
+- Imu | imu | động tác gắng sức dẫn tới trạng thái xuất thần, kiểu Sakhalin | X101
+- Shaman kiểu Sakhalin | Sakhalin-type shamanism | có dùng động tác gắng sức imu | X101
+- Shaman kiểu Hokkaido | Hokkaido-type shamanism | không dùng động tác gắng sức | X101
+- Inau | inau | que liễu để lại dăm bào, làm đồ dâng cúng | X101
+- Nusa | nusa | bàn thờ là hàng rào inau gắn sọ gấu | X101
+- Ikupasuy | ikupasuy | que gỗ chạm để rảy rượu cúng | X101
+- Kamuy Puyara | Kamuy Puyara | cửa sổ thiêng trong nhà để dâng lễ | X101
+- Okuriba | okuriba | bệ cao thiêng để đồ cúng tang | X101
+- Kuwa | kuwa | cột gỗ chạm đánh dấu mộ | X101
+- Đốt nhà người chết | burning the dead's residence | tục tang đôi khi thực hiện, kèm lời khóc than | X101
+- Yukar | yukar | sử thi hát kể để giao tiếp với thần | X101
+- Múa kiếm và múa cung | sword dance, bow dance | điệu múa nghi lễ tạ ơn thiên nhiên | X101
+- Các tôn giáo người Ainu theo | Nichiren Shoshu, Shinto, Russian Orthodox | Phật giáo đông nhất; có Thần đạo và Chính Thống giáo Nga | X101
+### Người Ryukyu (Okinawa) | Ryukyuan religion | thờ tổ tiên và thần thiên nhiên, phụ nữ giữ vai trò thầy cúng | X102
+- Utin | Utin | Trời, tổ tiên tối cao phía cha | X102
+- Jiichi | Jiichi | Đất, tổ tiên tối cao phía mẹ | X102
+- Ryūgū | Ryūgū | Biển, nơi sinh ra muôn loài | X102
+- Nirai Kanai | Nirai Kanai | cõi thần ở phía đông biển | X102
+- Tentei-sama | Heavenly Emperor | Thiên đế ra lệnh tạo các đảo | X102
+- Amamikyu | Amamikyu | nữ thần tạo ra các đảo Ryukyu | X102
+- Shinerikyu | Shinerikyu | nam thần đi đôi với Amamikyu | X102
+- Amanchu | Amanchu | người khổng lồ tách trời khỏi đất | X102
+- Hinukan | Hinukan | thần lửa bếp, tượng trưng bằng ba hòn đá | X102
+- Fuuru nu kami | fuuru nu kami | thần nhà vệ sinh | X102
+- Futuchi | futuchi | linh hồn chung của các đời tổ tiên giữa | X102
+- Kang | kang, kan | linh thần, tương đương kami của Nhật | X102
+- Onarigami | onarigami | niềm tin phụ nữ có uy lực tâm linh cao hơn | X102
+- Noro | noro, nuuru | nữ tư tế của cộng đồng | X102
+- Kikoe-ōgimi | kikoe-ōgimi | nữ tư tế tối cao của triều đình Shuri | X102
+- Yuta | yuta | bà đồng nói chuyện với người chết | X102
+- Kaminchu | kaminchu | tên chung của người chuyên việc thần linh | X102
+- Nitchu | nitchu | trưởng họ lâu đời nhất, anh em của noro | X102
+- Ukuri | ukuri | người giữ việc cúng trong gia đình | X102
+- Usagiyaa | usagiyaa | người chuyên cầu khấn, giúp người bị thần gọi | X102
+- Shimuchi | shimuchi | thầy bói xem theo sách và bảng | X102
+- Shiji | shiji | khả năng cảm nhận tổ tiên và thần | X102
+- Kami-daari | kami-daari | bệnh do thần gọi, khởi đầu nghề yuta | X102
+- Kuchiyose | kuchiyose, migusou | yuta nói thay người mới mất | X102
+- Mabui | mabui | phần hồn, có thể rơi mất khi hoảng sợ | X102
+- Mabui-gumi | mabui-gumi | lễ gọi hồn lạc, có ba hòn đá | X102
+- Mabui-wakashi | mabui-wakashi | lễ tách hồn người chết khỏi người sống | X102
+- Suukaa | suukaa | lễ đưa hồn từ nơi chết về nơi nghỉ | X102
+- Uchatou-mintou | uchatou-mintou | lễ phòng mất hồn | X102
+- Izaiho | izaiho | lễ nhập môn nữ tư tế ở Kudaka, 12 năm một lần | X102
+- Ungami | Ungami, Unjami | hội của noro tháng Bảy ở Shioya và Iheya | X102
+- Lễ năm thứ 33 | thirty-third year ceremony | người chết chuyển thành tổ tiên | X102
+- Utaki | utaki | rừng, suối hoặc hang thiêng | X102
+- Sefa-utaki | Sefa-utaki | nơi thiêng chính thức cao nhất của vương quốc | X102
+- Đảo Kudaka | Kudaka Island | hòn đảo thiêng nhất Okinawa | X102
+- Tám đền Ryukyu | Eight Shrines of Ryūkyū | bảy đền Kumano và một đền Hachiman | X102
+- Tamaudun | Tamaudun | lăng mộ hoàng gia | X102
+- Kamekokata | kamekokata | mộ hình mai rùa, được ví như bụng mẹ | X102
+- Hafukokata | hafukokata | mộ hình ngôi nhà nhỏ | X102
+- Kijimunaa | kijimunaa, bunagaya | tinh linh tóc đỏ sống trên cây đa, sợ bạch tuộc | X102
+- Kakaimun | kakaimun | linh thể lạ gây nhập | X102
+- Munnukimun | munnukimun | tên chung của bùa hộ thân | X102
+- Sangwaa | sangwaa, san | cỏ thắt nút tránh ma và ôi thiu | X102
+- Gen | gen | cỏ xoắn treo góc nhà | X102
+- Ishiganto | ishiganto | bia đá khắc chữ chặn tà ở ngã ba | X102
+- Suijigai và shakogai | suijigai, shakogai | vỏ ốc, vỏ sò khổng lồ treo trừ tà | X102
+- Buchidan | buchidan | bàn thờ tổ tiên | X102
+- Suumun | suumun | hộp đựng sách chỉ dẫn bói | X102
+- Kinmanmon | Kinmanmon | thần chính của đạo Ijun | X102
+## Tôn giáo bản địa Đông Nam Á | Indigenous religions of Southeast Asia | Thờ thần linh, tổ tiên ở lục địa và các đảo (trừ Việt Nam) | D1,X106
 ### Lục địa | Mainland |  | D1
 - Nat và dân gian Myanmar | Burmese folk religion | thờ các thần Nat | D1
 - Vật linh Karen | Karen animism |  | D1
@@ -433,7 +1171,187 @@
 - Tín ngưỡng người Tboli | Tboli religion |  | D1
 - Tín ngưỡng người Teduray | Teduray religion |  | D1
 - Tín ngưỡng người Visayas | Visayan religion |  | D1
-## Tôn giáo bản địa Nam Á | Indigenous religions of South Asia | Đạo của các bộ tộc Ấn Độ, Nepal, Bangladesh, Pakistan | D1
+### Malaysia (tín ngưỡng dân gian chung) | Malaysian folk religion | trộn tín ngưỡng Mã Lai, Hoa và bản địa | X106
+- Bomoh | bomoh, pawang, dukun | thầy chữa bệnh và làm lễ của người Mã Lai | X106
+- Jampi | jampi | câu chú bomoh đọc | X106
+- Semangat | semangat | hồn người, to cỡ ngón tay cái | X105
+- Tajul muluk | tajul muluk | phép xem đất dựng nhà | X106
+- Puja pantai | puja laut, puja pantai | lễ cúng linh biển | X105
+- Mandi Safar | Mandi Safar | hội tắm biển rửa bệnh và xui xẻo | X105
+- Main puteri | main puteri | múa chữa bệnh | X105
+- Mak yong | mak yong | kịch múa, từng dùng để chữa bệnh | X105,X106
+- Ulek Mayang | Ulek Mayang | điệu múa chữa bệnh truyền thống | X105
+- Saba | saba | điệu múa chữa bệnh | X105
+- Đám rước chim Petala | Burung Petala | rước lễ cắt bì quý tộc ở Kelantan | X106
+- Gelang bajang | gelang bajang | vòng lụa đen bảo vệ trẻ khỏi bajang | X105
+### Orang Asli (bán đảo Mã Lai) | Orang Asli | các dân tộc gốc bán đảo, phần lớn theo tín ngưỡng vạn vật | X107
+- Karei | Karei, Enku, Engku | thần sấm phạt kẻ hành hạ loài vật | X107
+- Terlaid | terlaid | điều cấm của người Semai và tai hoạ kèm theo | X107
+- Moyang | moyang | linh tổ tiên, tạc thành mặt nạ Mah Meri | X107
+- Bes | bes | linh gây bệnh trong tượng gỗ Jah Hut | X107
+- Halaa' | halaa', halak | thầy chữa bệnh nhận bài hát trong mơ | X107
+- Poyang | poyang | thầy chữa bệnh ở một số nhóm | X107
+- Sewang | sewang, genggulang | đêm hát, gõ nhịp, xuất thần để chữa bệnh | X107
+- Hari Moyang | Hari Moyang | ngày tổ tiên của người Mah Meri | X107
+- Jo'oh | jo'oh | múa mặt nạ tổ tiên Mah Meri | X107
+- Pulau Carey | Pulau Carey | quê và trung tâm tạc tượng Mah Meri | X107
+### Người Kadazan-Dusun, Sabah | Momolianism | tín ngưỡng thờ Kinoingan và hồn lúa | X107,X108
+- Kinoingan | Kinoingan, Kinorohingan | đấng tạo hoá tối cao | X107,X108
+- Suminundu | Suminundu | vợ đấng tạo hoá, sai linh dạy nghi lễ | X107,X108
+- Huminodun | Huminodun | con gái thần hy sinh để loài người có lúa | X107
+- Bambazon | Bambazon, Bambarayon | hồn lúa | X107,X108
+- Ponompuan | Ponompuan | sự hy sinh gắn với gốc nghề bobohizan | X108
+- Bobohizan | bobohizan, bobolian | nữ tư tế, bà đồng của cộng đồng | X108
+- Tantagas | tantagas | tên nữ tư tế của người Dusun Lotud | X108
+- Potiang và Tanga'ah | Potiang, Tanga'ah | hai nhóm bobohizan theo vùng Penampang | X108
+- Rinait | rinait | lời khấn dài bằng thơ | X107,X108
+- Magavau | Magavau | lễ gọi và tạ hồn lúa sau gặt | X107,X108
+- Kaamatan | Kaamatan | lễ mừng lúa mới ở Sabah | X107,X108
+- Unduk Ngadau | Unduk Ngadau | cuộc thi tôn vinh Huminodun | X107
+- Sumazau | sumazau | múa như chim theo nhạc cồng | X107
+- Magang | Magang | lễ xoa dịu linh các đầu lâu | X108
+- Mamanpang | Mamanpang | lời khấn xác nhận luật tục Lotud | X108
+- Sumalud | Sumalud | lễ chữa bệnh Lotud có đọc rinait | X108
+- Hibabou | Hibabou | cõi sau khi chết, như thiên đường | X108
+- Pomogunan Tosundu | Pomogunan Tosundu | thế giới linh thể không thấy | X107
+- Nunuk Ragang | Nunuk Ragang | quê tổ của người Kadazan-Dusun | X107
+### Người Murut, Sabah | Murut | dân tộc bản địa Sabah | X107,X108
+- Aki Kaulung | Aki Kaulung | tổ tiên và thần giữ gìn trong vũ trụ quan Murut | X107
+- Babalian | babalian, balian, mininiow | tên thầy cúng nữ trong tiếng Murut và Paitan | X108
+### Người Iban, Sarawak | Iban religion | nhiều thần, coi điềm chim và hồn lúa rất trọng | X107,X109
+- Petara | petara | các thần đứng giữa người và cõi thiêng | X107
+- Sengalang Burong | Sengalang Burong | thần chim, thần chiến trận và điềm báo | X107,X109
+- Sempulang Gana | Sempulang Gana | thần lúa và ruộng nương | X107
+- Selampandai | Selampandai | thần nặn ra loài người | X107
+- Menjaya | Menjaya | thầy manang đầu tiên, bảo trợ chữa bệnh | X107
+- Panggau Libau | Panggau Libau | cõi xa nơi các thần ở | X109
+- Sebayan | Sebayan | cõi người chết | X107,X109
+- Cầu Lo Âu | Bridge of Anxiety | cây cầu hồn phải qua sang cõi chết | X109
+- Samengat | samengat | hồn giữ sự sống và sức khoẻ | X109
+- Beburong | beburong | phép xem điềm chim | X107
+- Tuai burong | tuai burong | người chuyên xem điềm chim | X109
+- Bảy chim điềm | Ketupong, Beragai, Bejampong, Embuas, Pangkas, Kelabu Papau, Nendak | chim đưa tin của Sengalang Burong | X107
+- Manang | manang | thầy gọi hồn lạc về chữa bệnh | X107,X109
+- Lemambang | lemambang | người hát kể lời thiêng trong lễ lớn | X107,X109
+- Pelian | pelian | lễ chữa bệnh gọi hồn về | X107
+- Miring | miring | lễ dâng cúng thần và linh | X107
+- Piring | piring | mâm đồ cúng | X107
+- Timang và pengap | timang, pengap | bài khấn mời thần dự hội | X107
+- Pengaroh | pengaroh | bùa hộ thân nhận được trong mơ | X107
+- Gawai Antu | Gawai Antu | hội người chết, có thể cách nhiều năm mới làm | X107,X109
+- Sungkup | sungkup | nhà nhỏ cho hồn trong Gawai Antu | X107
+- Ngajat | ngajat | múa chiến binh trong lễ hội | X107
+- Bejalai | bejalai | chuyến đi trưởng thành của trai trẻ | X107
+- Bungai terung | bungai terung | hình xăm đánh dấu chuyến bejalai | X107
+- Ngayau | ngayau | tục săn đầu người xưa | X107
+### Sarawak (các nhóm Dayak khác) | Orang Ulu, Bidayuh | tín ngưỡng của người Kenyah, Kayan, Bidayuh | X107
+- Gawai Dayak | Gawai Dayak | lễ mùa gặt chung, 1–2 tháng Sáu | X107
+- Gawai Sowa | Gawai Sowa | lễ tạ mùa của người Bidayuh | X107
+- Baruk | baruk, panggah | nhà tròn làm lễ và giữ đầu lâu | X107
+- Adat Bungan | Bungan | đạo cải cách, giảm luật điềm và phí lễ | X107
+- Jok Apui | Jok Apui | nhân vật Kenyah gắn với phong trào Bungan | X107
+### Đông Timor | Timor-Leste | đa số Công giáo, vẫn giữ tục thờ tổ tiên và nhà thiêng | X110
+- Lulik | lulik, luli | uy lực thiêng và điều cấm của nơi, vật, người | X110,X111
+- Uma lulik | uma lulik | nhà thiêng giữ vật tổ tiên | X110
+- Công giáo Đông Timor | Roman Catholicism | tôn giáo đa số, do người Bồ Đào Nha đưa tới | X110
+- Tin Lành, Hồi giáo và Ấn-Phật | Protestantism, Islam, Hindu-Buddhism | các nhóm nhỏ, Hồi giáo ở Dili và Baucau | X110
+- Hang đá Đức Mẹ | Mary grottos | miếu ven đường được tin là che chở người đi | X110
+- Rước Đức Mẹ tháng Năm | Mary procession | lễ rước ở Atsabe | X110
+- Thần Trời và Mẹ Đất | Sky God, Mother Earth | hai thần gắn với vật thiêng và truyện kể | X110
+- Chúa Biển | Lord of the Sea | thần gắn với các trận đánh | X110
+- Núi Ramelau | Mount Ramelau | làng của tổ tiên, nơi hồn được đưa về | X110
+- Núi Dar Lau | Dar Lau Mountain | nơi trời và đất từng nối nhau | X110
+- Rai na'in | rai na'in | chủ đất, cả người lẫn linh | X111
+- Be'e na'in | be'e na'in | linh nước | X111
+- Lian na'in | lian na'in | người nói lời nghi lễ, phân xử việc đất | X111
+- Chuỗi tang người Kemak | tau tana mate | nhiều chặng lễ tang nối tiếp | X110
+-- Huku bou | huku bou | chôn lần đầu, có tế vật | X110
+-- Leko-cicir lia | leko-cicir lia | cải táng, rửa xương, tốn kém nhất | X110
+-- Koli nughu | koli nughu | chặng thứ ba của tang lễ | X110
+-- Nele | nele | bài khấn dẫn hồn về làng tổ | X110
+-- Lễ toli | toli rite | lễ biến người chết thành tổ tiên | X110
+- Gase ubu | gase ubu | người giữ việc thiêng của dòng họ Kemak | X110
+- Maet-keon | maet-keon | lễ tang lần hai của người Mambai | X110
+### Người Fataluku, Đông Timor | Fataluku | dân tộc phía đông đảo, thờ linh đất và tổ tiên | X111
+- Tei | tei | cõi linh thiêng mạnh, cũng là điều cấm | X111
+- Mua ocawa | mua ocawa | chủ đất, cả người sống lẫn vô hình | X111
+- Tei ocawa | tei ocawa | linh cai quản thú trong vùng | X111
+- Mua cupenu | mua cupenu | linh đất hoang, phải tế để thuần | X111
+- Aka | aka | sinh vật nửa người nửa rắn | X111
+- Huma'ara | huma'ara | hồn người chết | X111
+- Huma'ara kaparana | huma'ara kaparana | hồn dữ của người chết bất đắc | X111
+- Ulao ucanu | ulao ucanu | hồn người bị giết hoặc tự tử | X111
+- Calu ho papu | calu ho papu | tổ tiên dòng họ | X111
+- Calu arafura | calu arafura | tổ khai lập, đến từ biển | X111
+- Ihutu | ihutu | hồn người sống, hoạt động trong mơ | X111
+- Acaru | acaru | phù thuỷ biến hình | X111
+- Refutu | refutu | gió xoáy báo có linh | X111
+- Minin fai | minin fai | bói trước khi mở nương mới | X111
+- Acakaka | acakaka | bếp thiêng trong nhà | X111
+- Ete uruha'a | ete uruha'a, sikua | cột và tượng gỗ làm bàn tế | X111
+- Ete lari | ete lari | bó rễ cây làm bùa | X111
+- Ia mari tulia | ia mari tulia | bàn thờ dấu chân tổ ở bờ biển | X111
+- Loiasu mataru | loiasu mataru | thuyền đá của tổ tiên | X111
+- Calu lutur | calu lutur | mộ đá lớn | X111
+- Curé | curé | lễ huy động đất chống đe doạ | X111
+- Sau và nololo | sau, nololo | bài hát dẫn hồn người chết về | X111
+- Vetiku, hupia, kori | vetiku, hupia, kori | các loại phép hại | X111
+- Nita tana tei | nita tana tei | hai nhóm tránh nhau khi chưa hoà giải | X111
+### Myanmar (thờ nat) | Nat worship | thờ các linh gọi là nat bên cạnh đạo Phật | X112
+- Thagyamin | Thagyamin | Đế Thích, đứng đầu 37 nat | X112
+- Min Mahagiri | Min Mahagiri | thần núi, trong 37 nat | X112
+- Hnamadawgyi | Hnamadawgyi | nat trong danh sách 37 | X112
+- Shwe Nabay | Shwe Nabay | nat trong danh sách 37 | X112
+- Thonbanhla | Thonbanhla | nat trong danh sách 37 | X112
+- Taungoo Mingaung | Taungoo Mingaung | nat trong danh sách 37 | X112
+- Mintara | Mintara | nat trong danh sách 37 | X112
+- Thandawgan | Thandawgan | nat trong danh sách 37 | X112
+- Shwe Nawrahta | Shwe Nawrahta | nat trong danh sách 37 | X112
+- Aungzwamagyi | Aungzwamagyi | nat trong danh sách 37 | X112
+- Ngazi Shin | Ngazi Shin | nat trong danh sách 37 | X112
+- Aung Pinle Hsinbyushin | Aung Pinle Hsinbyushin | nat trong danh sách 37 | X112
+- Taungmagyi | Taungmagyi | nat trong danh sách 37 | X112
+- Maungminshin | Maungminshin | nat trong danh sách 37 | X112
+- Shindaw | Shindaw | nat trong danh sách 37 | X112
+- Nyaunggyin | Nyaunggyin | nat trong danh sách 37 | X112
+- Tabinshwehti | Tabinshwehti | nat trong danh sách 37 | X112
+- Minye Aungdin | Minye Aungdin | nat trong danh sách 37 | X112
+- Shwe Sitthin | Shwe Sitthin | nat trong danh sách 37 | X112
+- Medaw Shwezaga | Medaw Shwezaga | nat trong danh sách 37 | X112
+- Maung Po Tu | Maung Po Tu | nat gốc Shan | X112
+- Yun Bayin | Yun Bayin | nat gốc Thái | X112
+- Maung Minbyu | Maung Minbyu | nat trong danh sách 37 | X112
+- Mandalay Bodaw | Mandalay Bodaw | nat trong danh sách 37 | X112
+- Shwe Hpyin Naungdaw | Shwe Hpyin Naungdaw | nat trong danh sách 37 | X112
+- Shwe Hpyin Nyidaw | Shwe Hpyin Nyidaw | nat trong danh sách 37 | X112
+- Anh em Chúa Taungbyone | Taungbyone Min Nyinaung | hai anh em gắn với hội Taungbyone | X112
+- Mintha Maungshin | Mintha Maungshin | nat trong danh sách 37 | X112
+- Htibyuhsaung | Htibyuhsaung | nat trong danh sách 37 | X112
+- Htibyuhsaung Medaw | Htibyuhsaung Medaw | nat trong danh sách 37 | X112
+- Pareinma Shin Mingaung | Pareinma Shin Mingaung | nat trong danh sách 37 | X112
+- Min Sithu | Min Sithu | nat trong danh sách 37 | X112
+- Min Kyawzwa | Min Kyawzwa | nat trong danh sách 37 | X112
+- Myaukhpet Shinma | Myaukhpet Shinma | nat trong danh sách 37 | X112
+- Anauk Mibaya | Anauk Mibaya | nat trong danh sách 37 | X112
+- Shingon | Shingon | nat trong danh sách 37 | X112
+- Shingwa | Shingwa | nat trong danh sách 37 | X112
+- Shin Nemi | Shin Nemi | nat trong danh sách 37 | X112
+- Popa Medaw | Popa Medaw | mẹ của anh em Taungbyone | X112
+- Yokkaso | yokkaso | linh cây | X112
+- Nat giữ làng | ywa saung nat | mỗi làng có một vị | X112
+- Nat giữ người | ko saung nat | thần hộ mệnh riêng | X112
+- Nat rừng và nat núi | taw saung nat, taung saung nat | linh giữ rừng, giữ núi | X112
+- Nat sein | nat sein | người được phong thần sau khi chết | X112
+- Nat kadaw | nat kadaw | người đồng múa cho nat nhập | X112
+- Nat pwe | nat pwe | hội cúng nat hằng năm | X112
+- Nat kannah pwe | nat kannah pwe | lễ khu phố thờ cả hệ nat | X112
+- Hội núi Popa | Mount Popa festival | rằm tháng Natdaw, tức tháng Mười Hai | X112
+- Hội Taungbyone | Taungbyone festival | hội nat vào tháng Tám | X112
+- Hội Yadanagu | Yadanagu | hội ở Amarapura cho Popa Medaw | X112
+- Nat kun | nat kun, nat sin | miếu nat của làng | X112
+- Dừa thờ trong nhà | house coconut shrine | quả dừa treo góc nhà, rưới nước thơm | X112
+- Mi hsaing hpa hsaing | mi hsaing hpa hsaing | nat thừa kế từ bên mẹ hoặc bên cha | X112
+## Tôn giáo bản địa Nam Á | Indigenous religions of South Asia | Đạo của các bộ tộc Ấn Độ, Nepal, Bangladesh, Pakistan | D1,X113
 ### Trung và Đông Ấn | Central and East India |  | D1
 - Sarna | Sarnaism | thờ rừng thiêng | D1
 - Sari Dharam |  | của người Santal | D1
@@ -474,6 +1392,51 @@
 - Đạo người Kalash | Kalash religion | Pakistan | D1
 - Đạo người Nuristan | Nuristani religion |  | D6
 - Tín ngưỡng dân gian Punjab | Punjabi folk religion |  | D1
+### Người Kalash, Pakistan | Kalash religion | dân tộc ở Chitral giữ tín ngưỡng nhiều thần | X113
+- Dezau | Dezau | thần tạo hoá | X113
+- Imra | Imra, Yama Rajan | thần tạo hoá, chúa trời | X113
+- Indr | Indr, Varendr | thần giống Indra, gắn cầu vồng và sấm | X113
+- Warén | Warén, In Warin | thần mạnh và nguy hiểm nhất | X113
+- Balumain | Balumain | anh hùng dạy lễ mùa đông | X113
+- Mahandeo | Mahandeo | thần mùa màng và chiến trận | X113
+- Munjem Malék | Munjem Malék | chúa cõi giữa | X113
+- Jeṣṭak | Jeṣṭak | nữ thần gia đình, hôn nhân | X113
+- Dezalik | Dezalik | nữ thần sinh nở và bếp lửa | X113
+- Krumai | Krumai | nữ thần núi Tirich Mir | X113
+- Sorizan | Sorizan | thần giữ đàn vật mùa thu đông | X113
+- Goshidai | Goshidai | thần chăn nuôi, được tạ ở lễ Joshi | X113
+- Sajigor | Sajigor | thần có đền ở Rumbur | X113
+- Jeṣṭan | Jeṣṭan | quỷ hiện hình chó | X113
+- Suchi | Suchi | tiên núi giúp đi săn | X113
+- Varōti | Varōti | bạn đời nam của tiên Suchi | X113
+- Jach | Jach | linh nữ của đất và đồng cỏ | X113
+- Dehar | dehar | thầy shaman | X113
+- Ištikavan | ištikavan | tư tế xưa, chuyên ca tụng thần | X113
+- Chaumos | Chaumos | lễ giữa đông dài hai tuần | X113
+- Chilam Joshi | Chilam Joshi | lễ xuân tháng Năm, mở đầu bằng Ngày Sữa | X113
+- Uchau | Uchau, Uchal | lễ mùa thu | X113
+- Pul | Pul | lễ rằm tháng Chín | X113
+- Biramōr | Biramōr | lễ khao lớn để được tôn vinh | X113
+- Vung đuốc thanh tẩy | fire-brand purification | khua đuốc trên đầu phụ nữ, trẻ em dịp Chaumos | X113
+- Jeṣṭak Han | Jeṣṭak Han | nhà thờ nữ thần Jeṣṭak | X113
+- Bashaleni | bashaleni | nhà riêng khi hành kinh và sinh nở | X113
+- Tsyam | Tsyam | quê tổ trong truyện | X113
+- Tượng gỗ người chết | wooden effigies | đặt ở mộ người giàu hoặc được kính trọng | X113
+- Quan tài để trên mặt đất | above-ground coffins | quan tài gỗ chạm, không chôn | X113
+- Quạ là tổ tiên | ancestral crows | cho quạ ăn bằng tay trái, cả ở mộ | X113
+### Maldives | Folklore of the Maldives | nước Hồi giáo còn truyện linh thể và phép fanditha | X114
+- Fanḍitha | fanḍitha | phép thuật dân gian | X114
+- Fanḍitha veriyaa | fanḍitha veriyaa | thầy phép xoa dịu linh thể | X114
+- Handi | handi | linh nữ dữ hiện thành người đẹp | X114
+- Foolhudhigu Handi | Foolhudhigu Handi | quái quấn dây rốn của chính mình | X114
+- Faru furēta | faru furēta | quái biển ở rạn san hô | X114
+- Rannamaari | Rannamaari | quỷ biển bị một vị thánh Hồi giáo khuất phục | X114
+- Abu al Barakat | Abu al Barakat ul Barbari | thánh cảm hoá vua theo Hồi giáo | X114
+- Koimala | Koimala Siri Mahaabarana | truyện vị vua đầu tiên | X114
+- Gốc cây dừa | coconut tree origin tale | dừa mọc từ sọ người đến ở đầu tiên | X114
+- Bodu Niyami Kalēfanu | Bodu Niyami Kalēfanu | người đi biển đem cá ngừ về | X114
+- Dagas | Dagas | cây ở tận cùng thế giới | X114
+- Truyện ngày tận thế | doom tale | tin quần đảo sẽ chìm dưới biển | X114
 ## Tôn giáo cổ đại Cận Đông | Ancient Near Eastern religions | Các đạo cổ nay không còn theo như xưa | D1
 ### Ai Cập và châu Phi cổ | Egypt and ancient Africa |  | D1
 - Tôn giáo Ai Cập cổ | Egyptian religion |  | D1

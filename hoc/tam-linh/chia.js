@@ -15,6 +15,7 @@ const ANH=[
 ['u',/^Then/,'09'],['u',/^(Tín ngưỡng các dân tộc|Hệ chức sắc và nghi lễ của người Chăm|Thầy pháp và người hành lễ Khmer)/,'14'],['u',/./,'13'],
 ['v',/^(Pháp khí Wicca|Lời nguyền)/,'08'],['v',/^(Múa thiêng|Đồ lễ|Kinh)/,'26'],['v',/^(Các bardo|Các phần hồn|Ba cõi|Thiên đường|Địa ngục|Bảy tầng)/,'25'],['v',/^Mê tín/,'07'],['v',/^(Tôn giáo|Thần thoại|Danh mục|Đạo Bon)/,'24'],
 ['w',/^(Đề mục|Tâm lý học tôn|Thuật ngữ tâm linh)/,'21'],['w',/^Thuật ngữ huyền/,'10'],['w',/^Cận tâm/,'23'],['w',/^Danh sách giả/,'20'],['w',/^Liệu pháp/,'12'],['w',/^Quỷ/,'25'],['w',/^Tôn giáo La Mã/,'16'],['w',/^(Thị kiến|Thần đạo|Do Thái|Hồi giáo|Ấn Độ giáo)/,'15'],
+['x',/^(Shaman|Nhập hồn)/,'09'],['x',/^Bói/,'03'],['x',/^Pháp thuật/,'08'],['x',/^Hồn ma/,'25'],['x',/^Thần linh/,'24'],['x',/^Lễ hội/,'26'],['x',/^Tôn giáo (bản địa|gốc Phi)/,'16'],
 ['m',/^Dòng tu Sufi/,'19'],['m',/^Đạo mới/,'17'],['m',/./,'15'],
 ['n',/./,'24'],['q',/^(Mê tín|Vật và con số|Mắt quỷ)/,'07'],['q',/./,'25'],['p',/./,'26'],
 ['o',/^Quỷ học/,'08'],['o',/^(Kabbalah|Các trạm)/,'19'],['o',/^(Tam Điểm|Hội ma)/,'10'],['o',/./,'18'],

@@ -18,6 +18,11 @@
 @ G11 | List of hexagrams of the I Ching | https://en.wikipedia.org/wiki/List_of_hexagrams_of_the_I_Ching | Wikipedia
 @ H14 | Weton | https://en.wikipedia.org/wiki/Weton | Wikipedia
 @ S1 | Pawukon calendar | https://en.wikipedia.org/wiki/Pawukon_calendar | Wikipedia
+@ X202 | Thầy chữa truyền thống Nam châu Phi | https://en.wikipedia.org/wiki/Traditional_healers_of_Southern_Africa | Wikipedia
+@ X208 | Tôn giáo Serer | https://en.wikipedia.org/wiki/Serer_religion | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+@ X215 | Tôn giáo Berber truyền thống | https://en.wikipedia.org/wiki/Traditional_Berber_religion | Wikipedia
+@ X217 | Vodún Tây Phi | https://en.wikipedia.org/wiki/West_African_Vodún | Wikipedia
 ## Bói toán của người Việt |  | Các lối xem bói, xin quẻ, xem ngày quen thuộc ở Việt Nam | A12,A18,A25
 ### Xin quẻ nơi đền chùa |  | hỏi ý thần thánh bằng thẻ, bằng keo | A25,A32
 - Xin xăm (xin thẻ) |  | lắc ống tre cho rơi một thẻ rồi đổi lấy lời giải | A25,A32
@@ -296,7 +301,7 @@
 - Bói hình fractal | fractomancy |  | A1
 - Bói thành phố lớn | megapolisomancy |  | A1
 - Bói điện | electromancy, galvanoscopy |  | A1
-## Bói toán và lời sấm theo vùng |  | Các hệ bói riêng của từng dân tộc, ngoài Trung Hoa và châu Âu | A10,A27
+## Bói toán và lời sấm theo vùng |  | Các hệ bói riêng của từng dân tộc, ngoài Trung Hoa và châu Âu | A10,A27,X202,X208,X209,X215,X217
 ### Nơi sấm truyền cổ | oracles | A10 | A10
 - Đền sấm Delphi | Delphi | thần Apollo, Hy Lạp | A10
 - Đền sấm Amun ở Siwa | Oracle of Siwa | Ai Cập | A10
@@ -365,6 +370,24 @@
 - Sangoma | sangoma | tên gọi thầy bói ở Nam Phi | A27
 - Inyanga Zulu | izinyanga zokubula | thầy bói qua nhập thần | A27
 - Bói Xhosa | Xhosa divination |  | A27
+### Nam Phi: người Zulu | Zulu |  | X202
+- Ném xương | bone-throwing divination | gieo xương, vỏ ốc, xu; tổ tiên điều khiển | X202
+- Xương linh cẩu | hyena bone | quẻ chỉ kẻ trộm | X202
+- Đọc giấc mơ | dream interpretation | thầy tìm lời tổ tiên trong mơ | X202
+### Ghana: người Akan | Akan |  | X209
+- Hỏi thần Penkye Otu | Penkye Otu divination | dùng viên bi đỏ, đen, trắng | X209
+### Người Berber (Libya) | Libyan Berber |  | X215
+- Ngủ trên mộ để mơ | Nasamones tomb-sleeping | hỏi tổ tiên qua giấc mơ | X215
+- Hỏi mộ ở Awjila | Augilae dream consultation | người Augilae hỏi hồn tổ tiên | X215
+- Lời sấm Siwa | Siwa oracle | đền thần Amon, nay thuộc Ai Cập | X215
+### Benin: người Fon | Fon |  | X217
+- Bói Fá | Fá, Afa | bói hạt cọ, có hội người nhập môn | X217
+- Bokono | bokónó | thầy bói Fá | X217
+- Fákínan | fákínan | hỏi người đã nhập môn Fá | X217
+- Chuỗi bói Fá | divination chain | tám nửa vỏ hạt | X217
+- Khay bói vuông | Fon divination tray | khay của người Fon | X217
+- Bói hạt kola | kola nut divination | thầy đạo Tron dùng | X217
+- Soi gương Mami Wata | mirror gazing | nữ tư tế nhìn gương | X217
 ## Kinh Dịch: từng quẻ | 易經 | sách bói và triết lý cổ, xếp thành 64 quẻ | G5,G11
 ### Bát quái (8 quẻ đơn) | 八卦 |  | G5,G11
 - Quẻ Càn | 乾 | trời, cứng mạnh | G5,G11

@@ -20,6 +20,12 @@
 @ H16 | Tạp chí Dân tộc học: nghi lễ chăm sóc sức khoẻ của người Tày (bài 126940) | https://vjol.info.vn/tapchiviendantochoc/article/download/126940/104131/ | học thuật
 @ I5 | Then – cái nhìn từ hệ thống tín ngưỡng | https://vjol.info.vn/tapchiviendantochoc/article/download/128895/105736/ | học thuật
 @ U22 | Tạp chí Nghiên cứu Tôn giáo: thờ mẹ sinh sản, Then, Pụt | https://vjol.info.vn/rsr/article/download/23852/20392 | học thuật
+@ X103 | Wikipedia: Manchu shamanism | https://en.wikipedia.org/wiki/Manchu_shamanism | Wikipedia
+@ X104 | Wikipedia: Mongolian shamanism | https://en.wikipedia.org/wiki/Mongolian_shamanism | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+@ X216 | Gnawa | https://en.wikipedia.org/wiki/Gnawa | Wikipedia
+@ X219 | Zār | https://en.wikipedia.org/wiki/Zār | Wikipedia
+@ X205 | Tôn giáo người San | https://en.wikipedia.org/wiki/San_religion | Wikipedia
 ## Lên đồng và đạo Mẫu | Lên đồng, hầu bóng | Nghi lễ thần thánh nhập vào người hầu, gắn hát văn; Việt Nam | B33,B34,B36
 ### Nghi lễ |  |  | B34
 - Hầu đồng | hầu bóng | thánh nhập, ban lộc, phán | B34
@@ -127,7 +133,7 @@
 - Cầu hồn |  |  | B35
 - Đồng cốt |  | người cho vong nhập | B35
 - Nhà ngoại cảm |  | người nói nhận tin từ người mất | B35
-## Shaman giáo thế giới | Shamanism | Thầy vào trạng thái xuất thần để đi giữa các cõi, chữa và dẫn hồn | B36,B37
+## Shaman giáo thế giới | Shamanism | Thầy vào trạng thái xuất thần để đi giữa các cõi, chữa và dẫn hồn | B36,B37,X103,X205
 ### Siberia và Bắc Á |  |  | B36,B37
 - Shaman Evenk | Evenki | tộc Tungus | B36,B37
 - Shaman Nganasan | Nganasan |  | B36,B37
@@ -234,7 +240,53 @@
 - Gieo xương | Bone throwing |  | B37
 - Cơn bệnh khai tâm | Initiatory crisis |  | B37
 - Người chữa mang thương tích | Wounded healer |  | B37
-## Nhập hồn trong các văn hóa khác | Spirit possession cults | Các tục cho thần, hồn nhập ngoài shaman và lên đồng | B38
+### Người Mãn Châu | Manchu shamanism | thờ trời và thần thú, có lễ cung đình và lễ dân gian | X103
+- Abka Enduri | Abka Enduri, Abka Han, Abka Ama | thần Trời, nguồn của sự sống | X103
+- Enduri | enduri | các thần làm sống động mọi mặt thiên nhiên | X103
+- Guwan mafa | Guwan mafa | Quan Vũ, vị thần võ được yêu chuộng | X103
+- Niangniang | Niangniang | thờ Nương Nương, rất phổ biến | X103
+- Sách nghi lễ Mãn Châu | Manjusai wecere metere kooli bithe | bộ quy định lễ cúng thời Càn Long, năm 1747 | X103
+- Triều tế | chaoji | lễ cúng lúc bình minh | X103
+- Tịch tế | xiji | lễ cúng lúc hoàng hôn | X103
+- Bối đăng tế | beidingji | lễ cúng nửa đêm trong bóng tối | X103
+- Thần can | šomo, shengan | cột thiêng để nối với Trời | X103
+- Đường tử | tangse, tangzi | đền chung thờ thần, sau chỉ còn của hoàng gia | X103
+- Weceku | weceku | bàn thờ riêng trong nhà | X103
+- Lễ gia tộc | domestic ritual | cúng tổ của dòng họ | X103
+- Lễ hoang dã | primitive or wild ritual | lễ xuất thần với các thần hình thú | X103
+### Người Mông Cổ | Mongolian shamanism, Böö Mörgöl | thờ trời, tổ tiên và thần núi sông | X104
+- Tngri | tngri | các linh thần cao nhất trên trời | X104
+- Qormusta Tengri | Qormusta Tengri | thần đứng đầu | X104
+- Natigai | Natigai | 77 bà mẹ đất | X104
+- Thờ Thành Cát Tư Hãn | cult of Genghis Khan | coi ông là hiện thân của linh Trời | X104
+- Linh chúa tể | Lord-Spirits | hồn thủ lĩnh thị tộc, có thể cầu xin | X104
+- Linh bảo hộ | Protector-Spirits | hồn các thầy shaman lớn | X104
+- Linh canh giữ | Guardian-Spirits | hồn thầy nhỏ, gắn với từng nơi | X104
+- Ba loại linh nhận lời cầu | Jalbaril-un gurban | linh trắng, linh đen và linh dữ | X104
+- Böö | böö | thầy shaman nam | X104
+- Udgan | udgan | thầy shaman nữ | X104
+- Shaman giáo đen | Black shamanism | dòng không theo Phật giáo | X104
+- Shaman giáo trắng | White shamanism | dòng Buryat có khấn thần Phật giáo | X104
+- Ongon | ongon | linh tổ tiên, có thể ngụ trong trống | X104
+- Trống shaman | shaman drum | trống da ngựa, coi như ngựa chở linh | X104
+- Ovoo | ovoo | gò đá làm bàn thờ thần | X104
+- Ulaan Tergel | Ulaan Tergel | lễ lửa ngày hạ chí | X104
+- Lăng Thành Cát Tư Hãn | Mausoleum of Genghis Khan | nơi thờ chính ở Ordos | X104
+- Bạch Sulde | White Sulde | một trong hai linh của Thành Cát Tư Hãn | X104
+- Hắc Sulde | Black Sulde | linh thứ hai của Thành Cát Tư Hãn | X104
+- Dayan Deerh | Dayan Deerh | vị thần quan trọng trong bài khấn | X104
+- Sagaan Ubgen | Sagaan Ubgen | thần được shaman trắng Buryat thờ | X104
+- Burkhan Garbal | Burkhan Garbal | Phật Tổ tiên của shaman trắng Buryat | X104
+- Tiếng nói của thần | language of the gods | lời khấn khó hiểu trong văn bản nghi lễ | X104
+### Người San (Botswana, Namibia, Nam Phi) | San |  | X205
+- Đại vũ xuất thần | great dance, trance dance | múa vòng tròn, vỗ tay, hát | X205
+- Săn linh hộ thân | tutelary spirit hunt | lễ nhập môn thầy shaman | X205
+- Linh dương eland | eland | vật linh hay gặp nhất | X205
+- Mỡ linh dương eland | eland fat | dùng trong lễ trưởng thành | X205
+- Người thú trong tranh đá | therianthropes | hình nửa người nửa thú | X205
+- Tranh đá Drakensberg | uKhahlamba | tranh đạo khoảng 3.000 năm tuổi | X205
+- Tranh đá Cederberg | Cederberg | vẽ linh dương xám | X205
+## Nhập hồn trong các văn hóa khác | Spirit possession cults | Các tục cho thần, hồn nhập ngoài shaman và lên đồng | B38,X209,X216,X219
 ### Châu Phi và Trung Đông |  |  | B38
 - Zār | Zār | Ethiopia, Trung Đông | B38
 - Stambali | Stambali | Tunisia | B38
@@ -251,6 +303,93 @@
 - Bhūtavidyā | Bhūtavidyā | ngành trừ ma của Ayurveda | B38
 - Sami Aduthal | Sami Aduthal | Ấn kiều Caribe | B38
 - Thần nhập trong tantra | Avesa |  | B53
+### Ghana: người Akan | Akan |  | X209
+- Okomfo | okomfo, akomfo | thầy đồng phục vụ một vị thần | X209
+- Si so | si so | linh giáng xuống người | X209
+- Váy odoso | odoso | váy cọ mặc khi thần nhập | X209
+### Maroc: người Gnawa | Gnawa |  | X216
+- Jedba | jedba | lễ nhập hồn, múa xuất thần | X216
+- Lễ chữa Gnawa | Gnawa healing ritual | dùng nhạc và múa | X216
+- Người Ganga | Ganga | nhóm Gnawa ở Haha và Sous | X216
+- Múa kouyou | kouyou | điệu múa của người Ganga | X216
+- Đàn guembri | guembri, sintir, hajhouj | đàn da ba tên gọi | X216
+- Chũm choẹ krakeb | krakeb | nhịp trong lễ | X216
+- Trống tebel | tebel, ganga | trống lớn khi rước | X216
+### Somalia | Somalia |  | X219
+- Saar | saar | tên zār của người Somali | X219
+- Mingis | mingis | một dạng saar | X219
+- Boorane | boorane | một dạng saar | X219
+- Sharax | sharax | một dạng saar | X219
+- Wadaaddoo | wadaaddoo | một dạng saar | X219
+- Numbi | numbi | một dạng saar | X219
+### Ethiopia | Ethiopia |  | X219
+- Zār nhập môn | conversion zār | dạng xuất thần | X219
+- Zār bói | seer zār | người bị nhập nói điều sắp tới | X219
+- Zār chữa theo nhóm | group therapy zār | có thầy bala zar dẫn | X219
+- Bala zar | bala zar | thầy zār | X219
+- Weqabi | weqabi | linh dữ đổi thành linh che chở | X219
+- Adbar | adbar | linh lành bảo hộ | X219
+- Wárobal Máma | Wárobal Máma | vua các linh ở hồ Alobar | X219
+- Sároch | Sároch | 88 linh sứ giả gây hại | X219
+- Buda và Ganyen | Buda, Ganyen | linh khác zār, phải trừ | X219
+- Mười lăm người con giấu của Eva | Eve's hidden children | chuyện gốc của các linh zār | X219
+- Hát trận fukkara | fukkara | lời xướng riêng từng linh | X219
+### Sudan | Sudan |  | X219
+- Zār bori | zār bori | lễ của phụ nữ tự do, bắc Sudan | X219
+- Zār tumbura | zār tumbura | của nhóm con cháu nô lệ | X219
+- Zār nugara | zār nugāra | lễ trống, nhiều nam giới | X219
+- Zār Nyamanyam | zār Nyamānyam | lễ trống gắn với người Azande | X219
+- Zār Sawakiniyya | zār Sawākiniyya | của người Beja, vùng Suakin | X219
+- Zār Sennar | zār Sennar | pha bori và tumbura | X219
+- Shaykha | shaykha | người nữ đứng đầu | X219
+- Sanjak | sanjak | người chỉ huy trống tumbura | X219
+- Kashf al-atar | kashf al-atar | tìm linh qua dấu vết người bệnh | X219
+- Tabyita | tabyita | để vật dưới gối gọi mộng | X219
+- Girding | girding ceremony | lễ thắt đai lập người đứng đầu | X219
+- Khayt | khayt | "sợi", loại linh và bài hát riêng | X219
+- Đàn tanbura | tanbūra | đàn lia sáu dây | X219
+- Đai manjur | manjur | đai móng dê lắc kêu | X219
+- Nhóm linh Darawish | Darawish | linh các thầy Sufi | X219
+- Abdalgadir al-Jaylani (zār) | 'Abdalgadir al-Jaylani | linh dervish, chuyện sinh con | X219
+- Sitti Khudara | Sitti Khudara | "Bà Xanh", con al-Jaylani | X219
+- Lulīya | Lulīya Habishīya | linh nữ Ethiopia lả lơi | X219
+- Banāt Jozay | Banāt Jozay | cặp linh nữ sinh đôi | X219
+- Birono | Birono | vua Ethiopia theo Kitô giáo | X219
+- Sultan al-Habish | Sultan al-Habish | vua Ethiopia, dựa Haile Selassie | X219
+- Wilād Mama | Wilād Mama | quan lớn của mọi linh zār | X219
+- Nhóm linh Khawājāt | Khawājāt | linh người châu Âu | X219
+- Nhóm linh Pashawat | Pashawat | khoảng 300 linh quan Thổ | X219
+- Hakim Pasha | Hakim Pasha | linh thầy thuốc trưởng | X219
+- Basha Korday | Basha Korday | linh có ria, gắn với Korda | X219
+- Gordel | Gordel | linh ứng với tướng Gordon | X219
+- Azraq Banda | Azraq Banda | linh xanh, gắn với người Banda | X219
+- Nuba | Nuba | linh dân tộc dữ dằn | X219
+- Gumuz | Gumuz | linh dân tộc thấp bé | X219
+- Babūrāt | Bābūrāt | linh "tàu thuyền" cổ | X219
+- Bāshawāt | Bāshawāt | linh lính Anh - Ai Cập | X219
+- Bilal (zār) | Bilal | người gọi cầu nguyện đầu tiên | X219
+- Dinkawi | Dinkawi | linh người chăn bò Dinka | X219
+- Farigallah | Farigallah | linh cụ bà người Nuba | X219
+- At-Tumsah | At-Tumsah | linh thầy phép cá sấu | X219
+- Hindiya | Hindiya | linh nữ Ấn Độ | X219
+- Jamama | Jamama | linh nữ Trung Hoa | X219
+- Sitt an-Nisa | Sitt an-Nisa | linh nữ người Canada | X219
+- Salma | Salma | "Con gái dòng sông", linh sông | X219
+### Ai Cập | Egypt |  | X219
+- Lễ Bà Lớn | Grand Lady rites | chuỗi lễ riêng tuổi mãn kinh | X219
+- Zār Afnu | zār 'Afnu | ban nhạc gốc nô lệ, nay không còn | X219
+- Kodya | kodya | người dẫn lễ Bà Lớn | X219
+- Hadra zār | hadra | buổi nhạc hằng tuần làm vui linh | X219
+- Yawra Bey | Yawra Bey | linh công tử bảnh bao | X219
+- Rakousha | Rakousha | linh bé gái, con Yawra | X219
+- Gado | Gado | linh đưa tin gắn với nhà tắm | X219
+- Maryouma | Meram, Maryouma | vợ Gado, bị cho là gây hiếm muộn | X219
+- Sayed El Dair | Sayed El Dair | linh tu viện, giữ lễ Copt | X219
+- El Sultan El Ahmar | El Sultan El Ahmar | vua đỏ, áo choàng đỏ | X219
+- Hakim Basha | Hakim Basha | linh bác sĩ | X219
+- Sitt Safina | Sitt Safina | nàng tiên cá | X219
+- Amir Tadrus | Amir Tadrus | linh người Copt | X219
+- Linh đôi karin | karin | bản sao linh của mỗi người | X219
 ## Thuyết thông linh | Spiritualism, mediumship | Phong trào nói chuyện với người mất, thịnh ở Âu Mỹ từ thế kỷ 19 | B39
 ### Nhánh và tổ chức |  |  | B39
 - Thông linh Anh-Mỹ | Spiritualism |  | B39

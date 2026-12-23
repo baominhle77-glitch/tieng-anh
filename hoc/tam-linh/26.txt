@@ -20,6 +20,10 @@
 @ V16 | Jewish ceremonial art | https://en.wikipedia.org/wiki/Jewish_ceremonial_art | Wikipedia
 @ V17 | List of Jewish prayers and blessings | https://en.wikipedia.org/wiki/List_of_Jewish_prayers_and_blessings | Wikipedia
 @ V18 | Sikh scriptures | https://en.wikipedia.org/wiki/Sikh_scriptures | Wikipedia
+@ X208 | Tôn giáo Serer | https://en.wikipedia.org/wiki/Serer_religion | Wikipedia
+@ X212 | Tôn giáo Dogon | https://en.wikipedia.org/wiki/Dogon_religion | Wikipedia
+@ X216 | Gnawa | https://en.wikipedia.org/wiki/Gnawa | Wikipedia
+@ X217 | Vodún Tây Phi | https://en.wikipedia.org/wiki/West_African_Vodún | Wikipedia
 ## Kinh sách thiêng | Religious texts | những sách được các tôn giáo coi là thiêng liêng | P1,P2
 ### Lưỡng Hà cổ (Sumer) | Sumerian texts |  | P2
 - Thánh ca đền Kesh | Kesh Temple Hymn |  | P2
@@ -580,7 +584,7 @@
 - Xét lại đường ley | Ley Lines in Question | Williamson và Bellamy, sách phản biện | P14
 - Đường kẻ trên cảnh quan | Lines on the Landscape | Devereux và Pennick | P14
 - The New Ley Hunter's Guide |  | Devereux | P14
-## Lễ hội tôn giáo thế giới | Religious festivals | các ngày lễ lớn nhỏ theo từng tôn giáo | P5
+## Lễ hội tôn giáo thế giới | Religious festivals | các ngày lễ lớn nhỏ theo từng tôn giáo | P5,X208,X212,X216,X217
 ### Kitô giáo | Christian feasts |  | P5
 - Lễ Cắt bì của Chúa | Feast of the Circumcision |  | P5
 - Đêm thứ Mười hai | Twelfth Night | đêm trước Hiển Linh | P5
@@ -714,6 +718,31 @@
 - Holiday của Pastafari | Holiday | đạo nhại Mì bay | P5
 - Pastover |  | nhại lễ Vượt Qua | P5
 - Ramendan |  | nhại tháng Ramadan | P5
+### Senegal, Gambia: người Serer | Serer |  | X208
+- Lễ Raan | Raan | cúng cầu mưa ở Tukar | X208
+- Lễ mưa | Serer rain ceremony | saltigue đoán mưa | X208
+- Daqaar mboob | daqaar mboob | lễ cầu mùa kê, lạc | X208
+- Gamo | Gamo | lễ bói cổ | X208
+- Tobaski cổ | Tobaski | lễ săn cổ của người Serer | X208
+- Weri Kor | Weri Kor | mùa lễ trưởng thành con trai | X208
+- Tourou Peithie | Tourou Peithie | lễ Serer, nguồn không giải thích | X208
+- Mbosseh | Mbosseh | lễ Serer, nguồn không giải thích | X208
+### Mali: người Dogon | Dogon |  | X212
+- Lễ Sigi | Sigi | 60 năm một lần, nhớ buổi đầu tiếng nói | X212
+- Lễ Bulo | Bulo | năm mới nhà nông, có hiến tế | X212
+- Lễ Bado | Bado | lễ xuân của bậc cao niên | X212
+- Lễ Bago | Bago | lễ gặt mùa thu | X212
+- Lễ Gogo | Gogo | lễ mùa đông | X212
+- Làng Youga Dogorou | Youga Dogorou | nơi đám rước Sigi bắt đầu và kết thúc | X212
+### Maroc: người Gnawa | Gnawa |  | X216
+- Lễ hội Gnaoua Essaouira | Gnaoua World Music Festival | mỗi năm ở Essaouira | X216
+- Hội Moulay Brahim | Moulay Brahim | quanh ngày sinh Muhammad | X216
+- Hội Tamesloht | Tamesloht | đền Moulay Abdullah bin Tsain | X216
+- Hội Khamlia | Khamlia | tháng 8, làng gần Erg Chebbi | X216
+### Benin: người Fon | Fon |  | X217
+- Ngày Vodún quốc gia | National Vodún Day | 10 tháng 1 hằng năm | X217
+- Ouidah '92 | Ouidah '92 | liên hoan Vodún quốc tế 1993 | X217
+- Lễ Annual Customs | Annual Customs of Dahomey | lễ vua xưa, từng có tế người | X217
 ## Nghi lễ vòng đời | Rites of passage | nghi lễ đánh dấu các chặng của đời người | P17
 ### Ra đời và tuổi thơ | Birth and childhood rites |  | P17
 - Cắt bao quy đầu | Circumcision |  | P17

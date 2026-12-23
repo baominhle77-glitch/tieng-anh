@@ -29,6 +29,20 @@
 @ V8 | List of Yoruba deities | https://en.wikipedia.org/wiki/List_of_Yoruba_deities | Wikipedia
 @ V9 | Lwa | https://en.wikipedia.org/wiki/Lwa | Wikipedia
 @ V10 | Bon | https://en.wikipedia.org/wiki/Bon | Wikipedia
+@ X201 | Tôn giáo truyền thống Zulu | https://en.wikipedia.org/wiki/Zulu_traditional_religion | Wikipedia
+@ X203 | Tôn giáo truyền thống Shona | https://en.wikipedia.org/wiki/Shona_traditional_religion | Wikipedia
+@ X204 | Thần thoại Malagasy | https://en.wikipedia.org/wiki/Malagasy_mythology | Wikipedia
+@ X205 | Tôn giáo người San | https://en.wikipedia.org/wiki/San_religion | Wikipedia
+@ X206 | Tôn giáo Kongo | https://en.wikipedia.org/wiki/Kongo_religion | Wikipedia
+@ X207 | Thần thoại Bantu | https://en.wikipedia.org/wiki/Bantu_mythology | Wikipedia
+@ X208 | Tôn giáo Serer | https://en.wikipedia.org/wiki/Serer_religion | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+@ X212 | Tôn giáo Dogon | https://en.wikipedia.org/wiki/Dogon_religion | Wikipedia
+@ X213 | Tôn giáo Dinka | https://en.wikipedia.org/wiki/Dinka_religion | Wikipedia
+@ X214 | Tôn giáo Nuer | https://en.wikipedia.org/wiki/Nuer_religion | Wikipedia
+@ X215 | Tôn giáo Berber truyền thống | https://en.wikipedia.org/wiki/Traditional_Berber_religion | Wikipedia
+@ X217 | Vodún Tây Phi | https://en.wikipedia.org/wiki/West_African_Vodún | Wikipedia
+@ X218 | Thần thoại Somali | https://en.wikipedia.org/wiki/Somali_mythology | Wikipedia
 ## Các hệ thần thoại theo dân tộc và vùng | Mythologies of the world | Kho chuyện về thần linh, nguồn gốc trời đất của từng dân tộc | N1
 ### Bản địa Bắc Mỹ | North American Indigenous mythologies |  | N1
 - Thần thoại Abenaki | Abenaki mythology |  | N1
@@ -1476,7 +1490,7 @@
 - Boinayel |  | nắng và trời đẹp | N10
 - Márohu |  | mặt trăng và mưa | N10
 - Maketaori Guayaba |  | cõi người chết | N10
-## Thần linh châu Phi và gốc Phi | African and diaspora deities | Các vị thần theo từng dân tộc châu Phi | N9,N17,N18
+## Thần linh châu Phi và gốc Phi | African and diaspora deities | Các vị thần theo từng dân tộc châu Phi | N9,N17,N18,X201,X203,X204,X205,X206,X207,X208,X209,X212,X213,X214,X215,X217,X218
 ### Yoruba | Yoruba orishas | các vị orisha, Tây Phi | N17
 - Oshun |  | nước ngọt và tình yêu | N17
 - Ọya |  | bão và gió | N17
@@ -1572,6 +1586,205 @@
 - Makedeke |  |  | N9
 - Sebiumeker |  |  | N9
 - Kahindo |  |  | N9
+### Nam Phi: người Zulu | Zulu |  | X201,X207
+- Unkulunkulu | Unkulunkulu | đấng tạo hoá trời đất | X201
+- uMvelinqangi | uMvelinqangi | thần trời, sấm và động đất | X201
+- Umkhuluwomkhulu | Umkhuluwomkhulu | "đấng lớn nhất", sinh từ đầm lau | X201
+- uSomandla | uSomandla | tên khác của đấng tối cao | X201
+- Inkosazana | Inkosazana | nữ thần sinh sôi | X201
+- Nomhoyi, Mamlambo | Nomhoyi, Mamlambo | nữ thần sông | X201
+- uNgungi | uNgungi | thần của thợ rèn | X201
+- iNyanga | iNyanga | nữ thần mặt trăng, gắn với thầy chữa | X201
+- Sonzwaphi | Sonzwaphi | thần chữa lành | X201
+- Ukhulukhulwana | Ukhulukhulwana | tổ tiên từ sao xuống, dạy dựng nhà, luật | X201
+- Uncama | Uncama | người anh hùng xuống cõi dưới đất | X207
+### Nam Phi: người Xhosa | Xhosa |  | X207
+- uThixo | uThixo | đấng tối cao | X207
+- Qamata | Qamata | tên khác của đấng tối cao | X207
+### Lesotho: người Sotho | Basotho |  | X207
+- Modimo | Modimo | đấng tối cao, cả người Tswana | X207
+- Chó rừng khôn | jackal | thay thỏ trong truyện ngụ ngôn | X207
+### Mozambique | Mozambique |  | X207
+- Muluku | Muluku | đấng tối cao của người Makua | X207
+### Zimbabwe: người Shona | Shona |  | X203
+- Mwari | Mwari | đấng tối cao | X203
+- Musikavanhu | Musikavanhu | tên khác của Thượng đế | X203
+- Ishe | Ishe | tên khác của Thượng đế | X203
+### Zimbabwe: người Ndebele | Ndebele |  | X203
+- uMdali | uMdali | tên gọi Thượng đế | X203
+- uNkulunkulu của người Ndebele | uNkulunkulu | tên gọi Thượng đế | X203
+### Madagascar | Malagasy |  | X204
+- Zanahary | Zanahary | thần trời tạo hoá, được kính nhất | X204
+- Andrianerinerina | Andrianerinerina | con trai Zanahary, anh hùng nổi loạn | X204
+- Andriamanitra | Andriamanitra | tên người Merina gọi tổ tiên được kính | X204
+- Ratovantany | Ratovantany | thần đất nặn người từ đất sét | X204
+- Andriambahomanana | Andriambahomanana | người đàn ông đầu tiên, thần trăng | X204
+- Kotofetsy và Mahaka | Kotofetsy, Mahaka | cặp thần tinh quái lừa lọc | X204
+- Rapeto | Rapeto | thần đất khổng lồ tạo hình đất | X204
+- Vazimba | Vazimba | cư dân đầu tiên nhỏ bé trong truyện | X204
+- Rafohy | Rafohy | nữ hoàng Vazimba | X204
+- Sử thi Ibonia | Ibonia | chuỗi truyện sử thi cổ | X204
+- Angano | angano | lối kể chuyện truyền miệng | X204
+### Người San (Botswana, Namibia, Nam Phi) | San |  | X205
+- ǀKaggen, thần Bọ ngựa | ǀKágge̥n | bọ ngựa tinh quái, đấng tạo tác | X205
+- ǀHunntuǃattǃatten | ǀHúnntuǃattǃatte̥n | vợ ǀKaggen, con đa man | X205
+- ǃXo | ǃXo | con gái nuôi, con nhím | X205
+- ǀKwammang-a | ǀKwammang-a | kẻ lạ nguy hiểm, chồng ǃXo | X205
+- Ichneumon | Ichneumon | cầy, con của ǃXo | X205
+- ǂKagara và ǃHaunu | ǂKá̦gára, ǃHãunu | hai anh em rể đánh nhau bằng sét | X205
+### Người Khoikhoi (Nam Phi, Namibia) | Khoikhoi |  | X205
+- ǃXu | ǃXu | từ Khoikhoi nghĩa "Chúa tể" | X205
+### Congo: người Kongo | Kongo |  | X206
+- Nzambi Mpungu | Nzambi Ampungu | đấng tạo hoá vũ trụ và linh | X206
+- Nzambici | Nzambici | phần nữ của Nzambi, gắn với đất | X206
+- Kalunga | Kalûnga | tia lửa đầu, sức chuyển động | X206
+- Nzazi | Nzazi | linh sấm, gọi mưa | X206
+- Lusiemo | Lusiemo | linh chớp | X206
+- Ngonda | Ngonde | linh mặt trăng, kinh nguyệt | X206
+- Ntangu | Ntangu | linh thời gian và mặt trời | X206
+- Chicamassichinuinji | Chicamassi-chinuinji | vua biển cả | X206
+- Mpulu Bunzi | Mpulu Bunzi | nữ thần mưa và mùa gặt | X206
+- Mbumba | Mbumba | rắn nước cầu vồng | X206
+- Mbola | Mbola | người hoá linh nước, dạy thuốc | X206
+### Angola | Angola |  | X206
+- Linh kilundu | kilundu | linh của người từng sống, vùng Ndongo | X206
+- Navieza và Cassumba | Navieza, Cassumba | sau khi chết thành linh ngừa bệnh | X206
+### Uganda: người Baganda | Baganda |  | X207
+- Ggulu | Gulu | tên đấng tối cao | X207
+- Walumbe | Walumbe | linh đem hồn người đi | X207
+- Mpobe | Mpobe | anh hùng xuống cõi chết | X207
+### Uganda: người Basoga, Banyoro | Basoga, Banyoro |  | X207
+- Kibumba | Kibumba | đấng tối cao của người Basoga | X207
+- Ruhanga | Ruhanga | đấng tối cao của người Nyoro, Nkole | X207
+### Rwanda | Banyarwanda |  | X207
+- Imana | Imana | đấng tối cao, cả người Burundi | X207
+### Tanzania | Tanzania |  | X207
+- Ruwa | Ruwa | thần tối cao của người Chagga | X207
+- Mwenembago | Mwenembago | chúa rừng của người Zaramo | X207
+- Mungu | Mungu | từ Swahili chỉ Thượng đế | X207
+### Kenya | Kenya |  | X207
+- Ngai | Ngai | thần cao của người Kamba, Kikuyu, Embu | X207
+### Malawi | Malawi |  | X207
+- Mulungu | Mulungu | tên đấng tối cao, người Yao, Chewa | X207
+### Namibia: người Herero, Himba | Herero, Himba |  | X207
+- Mukuru | Mukuru | đấng tối cao | X207
+### Cameroon: các dân Sawa | Sawa |  | X207
+- Jengu | jengu, miengu | linh nước mang may và chữa bệnh | X207
+- Liengu | liengu | tên jengu của người Bakweri | X207
+- Bisima | bisima | tên jengu của người Bakoko | X207
+### Vùng Bantu chung | Bantu |  | X207
+- Thỏ khôn | hare | kẻ tinh khôn trong truyện | X207
+- Linh cẩu gian | hyena | đối thủ lừa dối của thỏ | X207
+- Rùa kiên nhẫn | turtle | con vật khôn, bền chí | X207
+- Tắc kè hoa đưa tin | chameleon | sứ giả chậm, báo người bất tử | X207
+- Thằn lằn đưa tin | lizard | sứ giả nhanh, báo người phải chết | X207
+- Hang nhím | porcupine burrow | lối xuống cõi dưới đất | X207
+- Nyambe | Nyambe | tên thần tối cao, gốc nhiều biến thể | X207
+### Senegal, Gambia: người Serer | Serer |  | X208
+- Roog | Roog, Roog Sene | đấng tạo hoá tối cao | X208
+- Koox | Koox, Kooh | tên Roog trong các tiếng Cangin | X208
+- Pangool | Pangool | hồn tổ tiên, cầu nối với Roog | X208
+- Mendiss | Mindis | nữ thần giữ vùng Fatick, nhánh biển | X208
+- Tiurakh | Tiurakh | thần giàu sang | X208
+- Takhar | Takhar | thần công lý hoặc báo thù | X208
+- Luguuñ Joof | Luguuñ Joof | vị thánh dẫn đường Lamane Jegan Joof | X208
+### Ghana: người Akan | Akan |  | X209
+- Nyame | Nyame | thần tạo hoá, xa con người | X209
+- Odomankoma | Odomankoma | tên khác của đấng tạo hoá | X209
+- Epo | Epo | con Nyame, thần đại dương | X209
+- Bosomtwe | Bosomtwe | con Nyame, thần linh dương của hồ | X209
+- Anansi | Anansi | nhện tinh khôn, thần trí tuệ và truyện | X209
+- Bosompo | Bosompo | nữ thần biển ban sơ | X209
+- Afua Kranka | Afua Kranka | vợ Tano, nữ thần thắng trận | X209
+- Osrane | Osrane | thần trăng trông trẻ chơi | X209
+- Owia | Owia | thần mặt trời xử tranh chấp | X209
+- Esum | Esum | đêm được nhân hoá | X209
+- Kyekye | Kyekye | sao Hôm, vợ Osrane | X209
+- Ayensu | Ayensu | sông ba đầu, anh của Densu | X209
+- Densu | Densu | thần sông, em Ayensu | X209
+- Abena Mansa | Abena Mansa | nữ thần giữ kho báu biển | X209
+- Antoa Nyamaa | Antoa Nyamaa | thần sông, linh báo thù | X209
+- Agya Kweku | Agya Kweku | thần bảo trợ người săn phù thủy | X209
+- Tutu Abo | Tutu Abo | thần chiến tranh Akwamu, thần đá | X209
+- Bosommuru | Bosommuru | thần trăn sinh sôi | X209
+- Okraman | Okraman | thần chó đem lửa cho người | X209
+- Oyene Mma | Oyene Mma | nữ thần mẹ, giúp người hiếm con | X209
+- Amii | Amii | thần chuột ở làng Tanoboase | X209
+### Mali: người Dogon | Dogon |  | X212
+- Amma đấng tạo hoá | Amma | thần trời tối cao không giới tính | X212
+- Nommo | Nommo | linh nước tổ tiên | X212
+- Lebe | Lewe, Lebe | thần đất | X212
+- Andoumboulou | Andoumboulou | người được cho là chế ra mặt nạ | X212
+- Bậc Thầy Lời nói | Master of Speech | tổ thứ bảy, cho tiếng nói, dệt vải | X212
+### Nam Sudan: người Dinka | Dinka |  | X213
+- Nhialic | Nhialic | đấng tạo hoá, trời và mưa | X213
+- Abuk | Abuk | nữ thần vườn tược, phụ nữ; biểu tượng rắn | X213
+- Garang | Garang | người đầu tiên, cũng là tên thần | X213
+- Du Chie | Du Chie | thần tạo dựng cùng Nhialic | X213
+- Ayum | Ayum | nữ thần gió giữ mưa lại | X213
+- Alwet | Alwet | nữ thần mưa | X213
+- Nyanngol | Nyanngol | nữ thần | X213
+- Ayueldit | Ayueldit | nhân vật sai người đi về phía mặt trời lặn | X213
+- Dây nối trời đất | rope of heaven | Nhialic cắt dây, trời đất lìa nhau | X213
+### Nam Sudan: người Nuer | Nuer |  | X214
+- Kwoth | Kwoth | Thượng đế, linh của trời | X214
+- WiW | WiW | linh chiến tranh gắn với sấm | X214
+### Người Berber (Algeria) | Berber |  | X215
+- Bacax | Bacax | thần hang động | X215
+- Gda | Gda | thần hang động | X215
+- Baldir | Baldir | thần sân đập lúa | X215
+- Damio | Damio | thần nông nghiệp | X215
+- Lilleo | Lilleo | thần sạch sẽ | X215
+- Tisianes | Tisianes | thần chữa lành | X215
+- Macurgum | Macvrgvm | thần chiến tranh và rắn | X215
+- Fudina, Vihinam | Fudina, Vihinam | thần sinh nở | X215
+- Settut | Settut | thần phép thuật | X215
+- Cillenus | Cillenus | thần đưa tin | X215
+- Suggan | Suggan | thần núi ở Numidia | X215
+- Varsissima | Varsissima | nữ thần chiến tranh | X215
+- Mathamodis | Mathamodis | nữ tư tế được thờ | X215
+- Ifri | Ifri, Africa | nữ thần hang, sinh sôi, có trên tiền Numidia | X215
+### Người Berber (Maroc) | Berber |  | X215
+- Anzar | Anzar | thần mưa và nước, cả Algeria | X215
+- Tafukt | Tafukt | thần mặt trời | X215
+- Ayyur | Ayyur | thần mặt trăng | X215
+- Atlas | Atlas | Titan gắn với dãy Atlas | X215
+- Antaeus | Anti, Antaeus | vua khổng lồ có mộ trong truyện | X215
+- Avislava | Avislava | thần sinh sôi, có thờ ở Volubilis | X215
+### Người Berber (Libya) | Libyan Berber |  | X215
+- Gurzil | Gurzil | thần chiến tranh hình bò | X215
+- Sinifere | Sinifere | thần chiến tranh | X215
+- Mastiman | Mastiman | thần chiến tranh, sau ví với Mercury | X215
+- Nanna Tala | Nanna Tala | thần sinh sôi của suối thiêng | X215
+- Ammon Libya | Amon, Ammon | thần sấm truyền ở ốc đảo Siwa | X215
+- Triton và Tritonis | Triton, Tritonis | thần hồ và tiên hồ Libya | X215
+### Tunisia | Tunisia |  | X215
+- Bonchor | Bonchor | thần giữ gìn trong chiến tranh | X215
+- Varriccala | Varriccala | thần gắn với Pluto | X215
+- Saturn châu Phi | Saturn | thần La Mã nhận đạo thờ Baal Hammon | X215
+### Benin: người Fon | Fon |  | X217
+- Nana-Buluku | Nana-Buluku | mẹ sáng tạo của Mawu-Lisa | X217
+- Mawu-Lisa | Mawu-Lisa | thần đôi trăng và mặt trời | X217
+- Sakpata | Sakpata | thần đất, bệnh đậu mùa | X217
+- Xɛvioso | Xɛvioso, Hevioso | thần sấm sét, công lý | X217
+- Agbe | Agbe | thần biển | X217
+- Gu | Gû | thần sắt, chiến tranh, kỹ thuật | X217
+- Agê | Agê | thần nông nghiệp và rừng | X217
+- Jo | Jo | thần không khí | X217
+- Legba | Lɛgbà | thần ngã tư, mở lối nói với linh | X217
+- Dan | Dàn | thần rắn của cải | X217
+- Gbadu | Gbădu | vợ thần bói Fá | X217
+- Tohosu | Tohosu | thần của hoàng tộc, hồ và dị tật | X217
+- Mami Wata Tây Phi | Mami Wata | linh nước quyến rũ, đem của cải | X217
+- Mami Dan | Mami Dan | linh mở đường cho Mami Wata | X217
+- Yalodè | Yalódè | bàn thờ trang trí vòng đồng | X217
+### Somalia | Somalia |  | X218
+- Eebbe | Eebbe | đấng toàn năng trước Hồi giáo | X218
+- Waaq của người Somali | Waaq | thần trời, mưa trước Hồi giáo | X218
+- Habbad ina Kamas | Habbad ina Kamas | người khổng lồ tàn ác | X218
+- Biriir ina Barqo | Biriir ina Barqo | người khổng lồ công bằng | X218
+- Nữ hoàng Arrawelo | Arrawelo | mộ được phụ nữ kính | X218
+- Nữ hoàng Kola | Kola | chủ pháo đài ở Abasa | X218
 ## Thần linh bản địa Philippines | Philippine deities | Thờ anito hoặc diwata: tổ tiên, thần linh thiên nhiên | N8,N16
 ### Tagalog | Tagalog deities |  | N16,N17
 - Bathala | Bathala Maykapal | tối cao, tạo dựng | N8,N16
