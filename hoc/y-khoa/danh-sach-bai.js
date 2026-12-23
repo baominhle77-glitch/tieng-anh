@@ -1,0 +1,2 @@
+/* Tự dựng bằng: node hoc/y-khoa/bai/kiem-bai.js --dung */
+window.YK_BAI=[{"mon":"daday","tep":["nguon-hp.js?v=dcda880b","hinh-hp.js?v=0df25d0e","bai-hp.js?v=67f0ed95"],"bai":[{"id":"ykb4","t":"Vi khuẩn Helicobacter pylori: từ một con vi khuẩn tới loét và ung thư, suy luận từng bước","hoi":"Xét nghiệm nói tôi nhiễm vi khuẩn HP: nó làm gì trong bụng tôi, khả năng thành ung thư là bao nhiêu, và có nên diệt không?","nhom":"Vi khuẩn, viêm, loét"}]}];
