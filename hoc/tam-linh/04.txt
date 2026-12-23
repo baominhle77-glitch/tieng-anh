@@ -13,6 +13,7 @@
 @ H8 | Elder Futhark | https://en.wikipedia.org/wiki/Elder_Futhark | Wikipedia
 @ H9 | Younger Futhark | https://en.wikipedia.org/wiki/Younger_Futhark | Wikipedia
 @ H10 | Ogham | https://en.wikipedia.org/wiki/Ogham | Wikipedia
+@ S10 | Psychic Science: Cartomancy Spreads | https://psychicscience.org/spreads | tổ chức
 ## Bói bài | Cartomancy | Rút và đọc lá bài, phổ biến ở châu Âu từ thế kỷ 18 | A1,A7
 ### Bộ bài Tarot | Tarot | 78 lá, gốc bài chơi ở Ý thế kỷ 15 | A7,A8,A28
 - Tarot de Marseille | Tarot de Marseille | mẫu bài cổ của Pháp | A7,A8,A28
@@ -324,3 +325,22 @@
 - Gieo que trên tấm vải có hình | stick-casting | phái tân ngoại giáo, đoán theo cây | H10
 -- Cửa sổ Finn | Finn's Window | hình vẽ trên vải gieo que | H10
 - Que thông đỏ của Dalan | Tochmarc Étaíne | truyện cổ; có phải bói hay không chưa rõ | H10
+## Kiểu trải bài | Cartomancy spreads | cách xếp lá bài khi bói | S10
+### Các kiểu trải |  |  | S10
+- Trải một lá | Single-card | câu trả lời nhanh, chủ đề ngày | S10
+- Trải ba lá | Three-card | quá khứ, hiện tại, tương lai | S10
+- Trải bốn lá, bốn mùa | The Seasons | diễn tiến dự án, quan hệ | S10
+- Trải bảy lá, móng ngựa | Horseshoe | toàn cảnh, trở ngại, hành động | S10
+- Trải mười lá, thập giá Celt | Celtic Cross | đọc sâu một tình huống | S10
+-- Vị trí 1 | Heart of the Matter | cốt lõi vấn đề | S10
+-- Vị trí 2 | Obstacles | trở ngại | S10
+-- Vị trí 3 | Back Story | chuyện phía sau | S10
+-- Vị trí 4 | Passing Away | điều đang qua đi | S10
+-- Vị trí 5 | Ideal or Aspired Situation | điều mong muốn | S10
+-- Vị trí 6 | Coming | điều sắp tới | S10
+-- Vị trí 7 | Current Attitude | thái độ hiện tại | S10
+-- Vị trí 8 | Environment or Other People | hoàn cảnh, người khác | S10
+-- Vị trí 9 | Hopes and Fears | hy vọng và lo sợ | S10
+-- Vị trí 10 | Final Outcome | kết quả cuối | S10
+- Trải mười một lá | Watchword Keys | tự khám phá bản thân | S10
+- Trải mười hai lá, mười hai nhà | Astrological Houses | đọc rộng về đời sống | S10

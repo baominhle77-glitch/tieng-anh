@@ -11,6 +11,10 @@
 @ G10 | Master Sean Chan: Thập thần trong BaZi | https://www.masterseanchan.com/vi/blog/thap-than-trong-bazi-cach-thuc-phan-loai-tinh/ | blog người hành nghề
 @ G7 | Hoàng Hà Mobile: Làm sao để biết mình mệnh gì | https://hoanghamobile.com/tin-tuc/lam-sao-de-biet-minh-menh-gi/ | trang thương mại
 @ G8 | Master Sean Chan: Cách đọc bản đồ Kỳ Môn Độn Giáp | https://www.masterseanchan.com/vi/blog/cach-doc-ban-do-qi-men-dun-jia-huong-dan-tung-buoc-danh-cho-nguoi-moi-bat-dau/ | blog người hành nghề
+@ S6 | Ziwei doushu | https://en.wikipedia.org/wiki/Ziwei_doushu | Wikipedia
+@ S11 | Four Pillars of Destiny | https://en.wikipedia.org/wiki/Four_Pillars_of_Destiny | Wikipedia
+@ S2 | Luật Minh Khuê: Bảng tính sao hạn và cửu diệu năm Bính Ngọ 2026 | https://luatminhkhue.vn/bang-tinh-sao-han-va-cuu-dieu-nam-binh-ngo-2026.aspx | trang thương mại
+@ S5 | Xem Lịch Âm: trang lịch ngày 6 tháng 6 năm 1844 | https://www.xemlicham.com/am-lich/nam/1844/thang/6/ngay/6 | trang lịch
 ## Mệnh lý và thuật số Á Đông | Chinese fortune telling 算命 | Đoán số mệnh, việc đời bằng ngày giờ sinh, quẻ và con số, gốc Trung Hoa | A2
 ### Tử vi đẩu số | 紫微斗數 Zi wei dou shu | xếp sao vào 12 cung theo ngày giờ sinh | A2,A13
 - Nam phái (phái Tam Hợp) | 南派 / 三合派 |  | A13
@@ -357,3 +361,79 @@
 - Nhập khố | 入库 | rơi vào vị trí Kho | G8
 - Sách bổ | 拆补 |  | G8
 - Mao Sơn | 茅山 | tên một cách điều chỉnh bàn | G8
+## Tử vi đẩu số: sao và phái bổ sung | 紫微斗數 | bổ sung sao phụ, trường phái | S6
+### Phụ tinh bổ sung |  |  | S6
+- Tả Phụ | 左輔 | sao phò tá bên trái | S6
+- Hữu Bật | 右弼 | sao phò tá bên phải | S6
+- Hoả Tinh | 火星 | sao Lửa | S6
+- Linh Tinh | 鈴星 | sao Chuông | S6
+### Trường phái tử vi |  |  | S6
+- Phái Phi Tinh tử vi | 飛星派 | phái sao bay | S6
+## Bát tự: tên theo nước và sách | 四柱命理 | xem mệnh theo bốn trụ năm, tháng, ngày, giờ | S11
+### Bát tự ở Hàn Quốc và Nhật Bản |  |  | S11
+- Saju | 사주, 四柱 | tên gọi ở Hàn Quốc | S11
+- Shichū Suimei | 四柱推命 | tên gọi ở Nhật Bản | S11
+### Bốn trụ và khái niệm |  |  | S11
+- Trụ năm | 年柱 |  | S11
+- Trụ tháng | 月柱 |  | S11
+- Trụ ngày | 日柱 |  | S11
+- Trụ giờ | 時柱 |  | S11
+- Nhật chủ | 日主 | can của ngày sinh | S11
+- Đại vận bát tự | 大運 | chu kỳ vận lớn | S11
+- Lưu niên bát tự | 流年 | ảnh hưởng theo năm | S11
+- Thân vượng | 旺 |  | S11
+- Thân nhược | 弱 |  | S11
+- Hai mươi bốn tiết khí | 二十四節氣 | mốc theo Mặt Trời | S11
+### Sách và người lập phép bát tự |  |  | S11
+- Uyên Hải Tử Bình | 淵海子平 | sách | S11
+- Tam Mệnh Thông Hội | 三命通會 | sách | S11
+- Trích Thiên Tuỷ | 滴天髓 | sách | S11
+- Lý Hư Trung | 李虛中 | nhân vật gắn với phép này | S11
+- Từ Tử Bình | 徐子平 | nhân vật gắn với phép Tử Bình | S11
+- Vạn Dân Anh | 萬民英 | nhân vật gắn với phép này | S11
+## Sao hạn hằng năm của người Việt | Cửu diệu | tin rằng mỗi năm mỗi tuổi có một sao, một hạn | S2
+### Chín sao chiếu mệnh |  | nghĩa theo Luật Minh Khuê | S2
+- Sao Thái Dương |  | tài lộc, thăng tiến | S2
+- Sao Thái Âm |  | hỷ sự, tiền bạc | S2
+- Sao Mộc Đức |  | an lành, may mắn | S2
+- Sao La Hầu |  | thị phi, tai nạn | S2
+- Sao Kế Đô |  | buồn phiền, hao tài | S2
+- Sao Thái Bạch |  | hao tiền | S2
+- Sao Vân Hớn |  | nóng nảy, kiện tụng | S2
+- Sao Thổ Tú |  | trở ngại quan hệ, gia đạo bất hoà | S2
+- Sao Thuỷ Diệu |  | tài lộc, đề phòng sông nước | S2
+### Tám hạn niên |  |  | S2
+- Hạn Huỳnh Tuyền |  |  | S2
+- Hạn Toán Tận |  |  | S2
+- Hạn Diêm Vương |  |  | S2
+- Hạn Thiên La |  |  | S2
+- Hạn Địa Võng |  |  | S2
+- Hạn Thiên Tinh |  |  | S2
+- Hạn Ngũ Mộ |  |  | S2
+- Hạn Tam Kheo |  |  | S2
+### Hạn tính theo tuổi khác |  |  | S2
+- Tam Tai |  | có năm phạm thứ hai trong bảng tra | S2
+## Xem ngày giờ theo lịch âm |  | lịch ghi sao, trực, giờ tốt xấu từng ngày | S5
+### Mục xem trên lịch ngày |  |  | S5
+- Trực trong ngày |  | lịch ghi trực của từng ngày | S5
+-- Trực Bế |  | hợp xây tường, chôn cất; kỵ nhậm chức | S5
+- Giờ hoàng đạo |  | các giờ coi là tốt | S5
+- Giờ hắc đạo |  | các giờ coi là xấu | S5
+- Giờ xuất hành Lý Thuần Phong |  | chọn giờ đi theo từng khung | S5
+- Ngày xuất hành Khổng Minh |  | xếp ngày tốt xấu để đi xa | S5
+-- Ngày Không Vong |  | ngày hung theo Khổng Minh | S5
+- Hướng Hỷ Thần |  | hướng thần mừng | S5
+- Hướng Tài Thần |  | hướng thần tài | S5
+- Hướng Hạc Thần |  | hướng coi là xấu | S5
+### Sao tốt trong ngày |  |  | S5
+- Thiên Quý |  | tốt mọi việc | S5
+- Phúc Hậu |  | hợp khai trương, cầu tài | S5
+- Đại Hồng Sa |  | tốt mọi việc | S5
+- Hoàng Ân |  | tốt mọi việc | S5
+### Sao xấu trong ngày |  |  | S5
+- Tiểu Hồng Sa |  | xấu mọi việc | S5
+- Thổ Phủ |  | kỵ xây dựng, động thổ | S5
+- Thụ Tử |  | xấu mọi việc, trừ săn bắn | S5
+- Lục Bất Thành |  | xấu cho xây dựng | S5
+- Câu Trận Hắc Đạo |  | kỵ mai táng | S5
+- Dương Thác |  | kỵ xuất hành, cưới, an táng | S5

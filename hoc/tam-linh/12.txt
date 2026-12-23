@@ -15,6 +15,9 @@
 @ I1 | List of forms of alternative medicine | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
 @ I8 | Breathwork | https://en.wikipedia.org/wiki/Breathwork | Wikipedia
 @ I11 | Crystal Guide A-Z | https://www.crystals.com/blogs/news/crystal-guide-a-z | trang bán đá
+@ T10 | Massage Liability Insurance Group, các loại Reiki | https://www.massageliabilityinsurancegroup.com/?p=167570 | tổ chức
+@ T21 | Breathwork (New Age) | https://en.wikipedia.org/wiki/Breathwork_(New_Age) | Wikipedia
+@ W3 | Cochrane Complementary Medicine: Operational definition, list of therapies | https://cam.cochrane.org/operational-definition-complementary-medicine-list-therapies | tổ chức
 ## Chữa lành năng lượng | Energy healing | Các phép cho là truyền, cân bằng năng lượng; chưa có bằng chứng khoa học vững, không thay điều trị y tế | B54,B58
 ### Reiki | Reiki | đặt tay, gốc Nhật, Mikao Usui | B56,B57
 - Usui Reiki Ryōhō Gakkai | Usui Reiki Ryōhō Gakkai | hội gốc | B57
@@ -213,3 +216,159 @@
 - Tanzanite | Tanzanite |  | I11
 - Trolleite | Trolleite |  | I11
 - Vanadinite | Vanadinite |  | I11
+## Các hệ Reiki | Reiki systems | Đặt tay truyền năng lượng theo niềm tin; không thay điều trị y tế | T10
+- Reiki Usui | Usui Reiki Ryoho | Mikao Usui | T10
+- Reiki hiện đại Gendai | Gendai Reiki Ho |  | T10
+- Reiki pha lê | Crystal Reiki |  | T10
+- Reiki Kundalini | Kundalini Reiki |  | T10
+- Reiki Tummo | Reiki Tummo |  | T10
+- Reiki Seichim | Seichim Reiki |  | T10
+- Reiki Lightarian | Lightarian Reiki |  | T10
+- Reiki Tây Tạng | Tibetan Reiki |  | T10
+- Reiki Cầu vồng | Rainbow Reiki |  | T10
+- Reiki Shamballa | Shamballa Reiki |  | T10
+## Thuật thở Thời đại Mới | Breathwork | Đổi nhịp thở để đổi trạng thái; bằng chứng hạn chế, không thay điều trị y tế | T21
+- Thở tái sinh | Rebirthing-breathwork | Leonard Orr lập, chuyên gia xếp mất uy tín | T21
+- Liệu pháp tiếng thét gốc | Primal therapy | Arthur Janov lập | T21
+- Phương pháp Buteyko | Buteyko method | tập thở, nhắm người hen | T21
+## Liệu pháp thay thế trong danh sách Cochrane | Complementary and alternative therapies, Cochrane list | tên các liệu pháp nhóm Cochrane xếp vào y học bổ sung, thay thế; có tên ở đây không có nghĩa là chữa được bệnh | W3
+### Y học cổ truyền các dân tộc | Traditional medicines |  | W3
+- Y học thổ dân | Aboriginal Medicine |  | W3
+- Y học Tạng Sowa Rigpa | Gso-Ba Rig-Pa |  | W3
+- Y học Hồi giáo | Islamic Medicine |  | W3
+- Jamu | Jamu |  | W3
+- Y học Kampo | Kampo Medicine |  | W3
+- La'au Lapa'au | La'au Lapa'au |  | W3
+- Rongoa | Rongoa |  | W3
+- Gurah | Gurah |  | W3
+- Aiyishu | Aiyishu |  | W3
+- Nắn bó xương | Bone Setting |  | W3
+- Panchakarma | Panchakarma |  | W3
+- Liệu pháp huyệt Marma | Marma Therapy |  | W3
+- Nuad Bo Rarn | Nuad Bo Rarn |  | W3
+- Châm và cứu | Acumoxa |  | W3
+- Y học chiết trung | Eclectic Medicine |  | W3
+- Y học dân gian | Folk Medicine |  | W3
+### Tinh thần, tôn giáo, năng lượng | Spiritual and energy |  | W3
+- Thực hành vạn vật hữu linh | Aniministic Practice |  | W3
+- Thực hành Mật tông Phật giáo | Buddhist Tantric Practice |  | W3
+- Múa xoay Dervish | Dervish Dance |  | W3
+- Liệu pháp bí truyền | Esoteric Therapy |  | W3
+- Chữa bằng đặt tay | Hands-On Healing |  | W3
+- Y học khai tâm | Initiatory Medicine |  | W3
+- Chữa bằng tâm trí | Mental Healing |  | W3
+- Liệu pháp Thời đại Mới | New Age Therapy |  | W3
+- Liệu pháp tiền kiếp | Past Life Therapy |  | W3
+- Y học ngoại cảm | Psychic Medicine |  | W3
+- Chữa lành lượng tử | Quantum Healing |  | W3
+- Liệu pháp tôn giáo | Religious Therapy |  | W3
+- Chữa lành thiêng | Sacred Healing |  | W3
+- Kỹ thuật Radiance | Radiance Technique |  | W3
+- Tái lập khuôn cộng hưởng | Holographic Repatterning |  | W3
+- Thực hành ý định tốt | Positive Intention Practice |  | W3
+- Liệu pháp tinh hoa | Essence Therapy |  | W3
+- Liệu pháp năng lượng | Energy Therapy |  | W3
+- Acutonics | Acutonics |  | W3
+- Liệu pháp sóng âm Cymatic | Cymatic Therapy |  | W3
+- Liệu pháp pha lê | Crystal Therapy |  | W3
+- Vòng đồng đeo tay | Copper Wrist Band |  | W3
+- Gỗ thánh Palo Santo | Palo Santo |  | W3
+- Cây Salvia divinorum | Salvia divinorum |  | W3
+- Maharishi Amrit Kalash | Maharishi Amrit Kalash |  | W3
+- Liệu pháp giấc mơ | Dream Therapy |  | W3
+### Xoa bóp, vận động, tư thế | Bodywork |  | W3
+- Liệu pháp Amma | Amma Therapy |  | W3
+- Anma | Anma |  | W3
+- Kỹ thuật Bowen | Bowen Technique |  | W3
+- Kỹ thuật Cân bằng | Balance Technique |  | W3
+- Kỹ thuật Brown Peterson | Brown Peterson Technique |  | W3
+- Tập khuôn vận động Doman Delacato | Doman Delacato Patterning |  | W3
+- Vuốt Effleurage | Effleurage |  | W3
+- Phương pháp Feldenkrais | Feldenkrais Method |  | W3
+- Treo ngược người | Gravity Inversion |  | W3
+- Hellerwork | Hellerwork |  | W3
+- Jin Shin | Jin Shin |  | W3
+- Liệu pháp bạch huyết | Lymph Therapy |  | W3
+- Kỹ thuật Metamorphic | Metamorphic Technique |  | W3
+- Liệu pháp cơ | Myotherapy |  | W3
+- Napratherapy | Napratherapy |  | W3
+- Liệu pháp thần kinh cơ | Neuromuscular Therapy |  | W3
+- Pilates | Pilates |  | W3
+- Chỉnh lại tư thế | Postural Realignment |  | W3
+- Vận động phản xạ | Reflex Locomotion |  | W3
+- Phương pháp Rosen | Rosen Method |  | W3
+- Rubenfeld Synergy | Rubenfeld Synergy |  | W3
+- Liệu pháp vận động | Movement Therapy |  | W3
+- Kích thích huyệt | Acustimulation |  | W3
+- Liệu pháp sinh động lực | Biodynamic Therapy |  | W3
+### Tâm trí và nghệ thuật | Mind and arts |  | W3
+- Trị liệu mỹ thuật | Art Therapy |  | W3
+- Âm nhạc trị liệu | Music Therapy |  | W3
+- Trị liệu múa | Dance Therapy |  | W3
+- Trị liệu kịch | Drama Therapy |  | W3
+- Trị liệu chơi | Play Therapy |  | W3
+- Trị liệu đọc sách | Bibliotherapy |  | W3
+- Trị liệu hài hước | Humor Therapy |  | W3
+- Trị liệu cười | Laughter Therapy |  | W3
+- Trị liệu làm vườn | Horticultural Therapy |  | W3
+- Phản hồi sinh học | Biofeedback |  | W3
+- Thôi miên trị liệu | Hypnotherapy |  | W3
+- Liệu pháp Morita | Morita Therapy |  | W3
+- Thả lỏng cơ dần dần | Progressive Muscular Relaxation |  | W3
+- Liệu pháp thư giãn | Relaxation Therapy |  | W3
+- Liệu pháp hồi quy | Regression Therapy |  | W3
+- Liệu pháp Reich | Reichian Therapy |  | W3
+- Liệu pháp hạn chế kích thích | Restricted Environmental Stimulation |  | W3
+- Kỹ thuật Rapid Eye | Rapid Eye Technology |  | W3
+- Máy gõ nhịp tương tác | Interactive Metronome |  | W3
+- Y học thân tâm | Mind-Body Medicine |  | W3
+### Nước, bùn, nắng, khí | Natural elements |  | W3
+- Thuỷ trị liệu | Hydrotherapy |  | W3
+- Trị liệu bằng nước khoáng | Medical Hydrology |  | W3
+- Trị liệu bằng bùn | Mud Therapy |  | W3
+- Trị liệu bằng cát | Ammotherapy |  | W3
+- Trị liệu khí hậu | Climatotherapy |  | W3
+- Tắm nắng trị liệu | Heliotherapy |  | W3
+- Liệu pháp ánh sáng | Light Therapy |  | W3
+- Trị liệu theo giờ sinh học | Chronotherapy |  | W3
+- Phép chữa Kneipp | Kneipp Cure |  | W3
+- Xông hơi Phần Lan | Finnish Sauna |  | W3
+- Rửa mũi | Nasal Irrigation |  | W3
+- Liệu pháp ozone | Ozone Therapy |  | W3
+- Tắm yến mạch | Oatmeal Bath |  | W3
+### Chẩn đoán, thuốc và chế độ ăn | Diagnosis, remedies and diets |  | W3
+- Phân tích phản xạ chạm | Contact Reflex Analysis |  | W3
+- Đo điện da | Electrodermal Testing |  | W3
+- Xét nghiệm chức năng sinh học | Biofunctional Diagnostic Testing |  | W3
+- Xem tay Cheirology | Cheirology |  | W3
+- Antineoplastons | Antineoplastons |  | W3
+- Độc tố Coley | Coley's Toxin |  | W3
+- 714-X | 714-X |  | W3
+- Essiac | Essiac |  | W3
+- Flor Essence | Flor Essence |  | W3
+- Liệu pháp Gerson | Gerson Therapy |  | W3
+- Liệu pháp Hoxsey | Hoxsey Therapy |  | W3
+- Liệu pháp tăng miễn dịch | Immunoaugmentative Therapy |  | W3
+- Krebiozen | Krebiozen |  | W3
+- Laetrile | Laetrile |  | W3
+- Liệu pháp Livingston Wheeler | Livingston Wheeler Therapy |  | W3
+- Phương pháp Revici | Revici Method |  | W3
+- Liệu pháp tế bào sống | Live Cell Therapy |  | W3
+- Liệu pháp phủ tạng | Organotherapy |  | W3
+- Homotoxicology | Homotoxicology |  | W3
+- Sinh thái học lâm sàng | Clinical Ecology |  | W3
+- Liệu pháp enzym | Enzyme Therapy |  | W3
+- Liệu pháp thần kinh | Neural Therapy |  | W3
+- Mesotherapy | Mesotherapy |  | W3
+- Prolotherapy | Prolotherapy |  | W3
+- Liệu pháp giun sán | Helminth Therapy |  | W3
+- Trị liệu bằng đỉa | Hirudotherapy |  | W3
+- Trị liệu bằng giòi | Maggot Therapy |  | W3
+- Cấy chỉ | Catgut Implantation |  | W3
+- Khử dị ứng Nambudripad | Nambudripad's Allergy Elimination |  | W3
+- Kỹ thuật Jaffe Mellor | Jaffe Mellor Technique |  | W3
+- Chế độ ăn Graham | Grahamism |  | W3
+- Chế độ ăn Diamond | Diamond Diet |  | W3
+- Chế độ ăn Pritikin | Pritikin Diet |  | W3
+- Nhịn ăn uống nước ép | Juice Fasting |  | W3
+- Chế độ ăn châu Á | Asian Diet |  | W3

@@ -23,6 +23,9 @@
 @ O4 | Hermetic Qabalah | https://en.wikipedia.org/wiki/Hermetic_Qabalah | Wikipedia
 @ O5 | Tree of life (Kabbalah) | https://en.wikipedia.org/wiki/Tree_of_life_(Kabbalah) | Wikipedia
 @ O7 | Maqam (Sufism) | https://en.wikipedia.org/wiki/Maqam_(Sufism) | Wikipedia
+@ T1 | Four Worlds | https://en.wikipedia.org/wiki/Four_Worlds | Wikipedia
+@ T8 | Mysticryst, 22 đường | https://mysticryst.com/blogs/the-mystic-journal/22-paths-hebrew-letters-tarot-astrological-correspondences | tổ chức
+@ T11 | Hal (Sufism) | https://en.wikipedia.org/wiki/Hal_(Sufism) | Wikipedia
 ## Tantra | Tantra | Dòng tu bí truyền Ấn Độ và Phật giáo dùng thần chú, đồ hình, thủ ấn | B53
 ### Dòng Ấn Độ giáo |  |  | B53
 - Shaiva Siddhanta | Shaiva Siddhanta |  | B53
@@ -452,3 +455,54 @@
 - Các loại kiên nhẫn | Kinds of ṣabr | như đau đớn, giận dữ, chiến trận; theo al-Ghazali | O7
 - Ba bậc từ bỏ | Ranks of zuhd | bậc cuối là bỏ cả sự từ bỏ | O7
 - Trạng thái, ơn ban thoáng qua | Ḥāl, aḥwāl | đến rồi đi, khác trạm bền vững | O7
+## Cây Sự Sống: thế giới và đường nối | Tree of Life | Sơ đồ của Kabbalah: các thế giới và 22 đường nối | T1,T8
+### Bốn thế giới và tầng trên | Four Worlds | các tầng từ Chúa xuống vật chất | T1
+- Thế giới Phát xuất | Atziluth |  | T1
+- Thế giới Sáng tạo | Beri'ah |  | T1
+- Thế giới Hình thành | Yetzirah |  | T1
+- Thế giới Hành động | Assiah |  | T1
+- Hành động phần vật chất | Assiah Gashmi |  | T1
+- Hành động phần tâm linh | Assiah Ruchni |  | T1
+- Tầng đứng trước bốn thế giới | Adam Kadmon | Con người nguyên thuỷ | T1
+- Màn ngăn | Parsah |  | T1
+- Thế giới ẩn | Concealed World |  | T1
+- Thế giới lộ | Revealed World |  | T1
+- Hỗn mang | Tohu |  | T1
+- Sửa chữa | Tikun |  | T1
+- Tia sáng | Kav |  | T1
+### Bốn lối đọc kinh ứng với bốn thế giới | Pshat, Remez, Drush, Sod |  | T1
+- Nghĩa đen | Pshat |  | T1
+- Nghĩa ám chỉ | Remez |  | T1
+- Nghĩa giảng | Drush |  | T1
+- Nghĩa bí mật | Sod |  | T1
+### 22 đường và chữ Do Thái | 22 Paths | ghép với bài Tarot và chiêm tinh, theo trang nguồn | T8
+- Đường 11: Aleph א | Aleph א | lá Kẻ Khờ; Khí; nối Keter–Chokmah | T8
+- Đường 12: Beth ב | Beth ב | lá Nhà Ảo Thuật; Sao Thuỷ; nối Keter–Binah | T8
+- Đường 13: Gimel ג | Gimel ג | lá Nữ Tư Tế; Mặt Trăng; nối Keter–Tiphareth | T8
+- Đường 14: Daleth ד | Daleth ד | lá Hoàng Hậu; Sao Kim; nối Chokmah–Binah | T8
+- Đường 15: Heh ה | Heh ה | lá Hoàng Đế; Bạch Dương; nối Chokmah–Tiphareth | T8
+- Đường 16: Vav ו | Vav ו | lá Giáo Hoàng; Kim Ngưu; nối Chokmah–Chesed | T8
+- Đường 17: Zayin ז | Zayin ז | lá Tình Nhân; Song Tử; nối Binah–Tiphareth | T8
+- Đường 18: Cheth ח | Cheth ח | lá Cỗ Xe; Cự Giải; nối Binah–Geburah | T8
+- Đường 19: Teth ט | Teth ט | lá Sức Mạnh; Sư Tử; nối Chesed–Geburah | T8
+- Đường 20: Yod י | Yod י | lá Ẩn Sĩ; Xử Nữ; nối Chesed–Tiphareth | T8
+- Đường 21: Kaph כ | Kaph כ | lá Bánh Xe Số Phận; Sao Mộc | T8
+- Đường 22: Lamed ל | Lamed ל | lá Công Lý; Thiên Bình | T8
+- Đường 23: Mem מ | Mem מ | lá Người Treo; Nước; nối Geburah–Hod | T8
+- Đường 24: Nun נ | Nun נ | lá Cái Chết; Bọ Cạp; nối Tiphareth–Netzach | T8
+- Đường 25: Samekh ס | Samekh ס | lá Tiết Độ; Nhân Mã; nối Tiphareth–Yesod | T8
+- Đường 26: Ayin ע | Ayin ע | lá Ác Quỷ; Ma Kết; nối Tiphareth–Hod | T8
+- Đường 27: Peh פ | Peh פ | lá Toà Tháp; Sao Hoả; nối Netzach–Hod | T8
+- Đường 28: Tzaddi צ | Tzaddi צ | lá Ngôi Sao; Bảo Bình; nối Netzach–Yesod | T8
+- Đường 29: Qoph ק | Qoph ק | lá Mặt Trăng; Song Ngư; nối Netzach–Malkuth | T8
+- Đường 30: Resh ר | Resh ר | lá Mặt Trời; Mặt Trời; nối Hod–Yesod | T8
+- Đường 31: Shin ש | Shin ש | lá Phán Xét; Lửa; nối Hod–Malkuth | T8
+- Đường 32: Tau ת | Tau ת | lá Thế Giới; Sao Thổ; nối Yesod–Malkuth | T8
+## Trạng thái tâm hồn Sufi | Hal | Trạng thái đến với người tu Sufi trên đường tìm Chúa | T11
+- Xuất thần | Wajd |  | T11
+- Tiêu tan | Istilam |  | T11
+- Nở lòng | Bast | vui sướng | T11
+- Thắt lòng | Qabd | buồn nản | T11
+- Say | Sukr | ngây ngất | T11
+- Tỉnh | Ṣahw |  | T11
+- Tan biến | Al-fanâ |  | T11

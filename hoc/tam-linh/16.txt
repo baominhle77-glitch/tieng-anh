@@ -10,6 +10,7 @@
 @ D20 | Iranian religions | https://en.wikipedia.org/wiki/Iranian_religions | Wikipedia
 @ R2 | Universal Decimal Classification, class 2 Religion | https://vocabularyserver.com/udc/en/index.php?tema=850 | tổ chức
 @ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
+@ W9 | Glossary of ancient Roman religion | https://en.wikipedia.org/wiki/Glossary_of_ancient_Roman_religion | Wikipedia
 ## Tôn giáo bản địa châu Phi | African traditional religions | Tín ngưỡng tổ tiên và thần linh của từng dân tộc châu Phi | D1
 ### Tây, Đông, Bắc Phi và Sừng châu Phi | non-Bantu peoples |  | D1
 - Tín ngưỡng người Abwoi | Abwoi religion |  | D1
@@ -598,3 +599,57 @@
 - Tôn giáo Moab và Philistine | Moabite, Philistine religion |  | R5
 ### Theo đối tượng thờ | By object of worship |  | R5
 - Thờ người | Worship of human beings |  | R5
+## Tôn giáo La Mã cổ, từng thuật ngữ | Ancient Roman religion | từ dùng trong việc thờ thần, xem điềm của La Mã cổ; mới đọc phần đầu bảng, tới vần F | W9
+### Xem điềm | Augury |  | W9
+- Thầy chiêm điểu | Augur |  | W9
+- Người đọc điềm chim | Auspex |  | W9
+- Việc làm của thầy chiêm điểu | Augurium |  | W9
+- Điềm xem từ chim bay | Auspicia |  | W9
+- Điềm xin mà có | Auspicia impetrativa |  | W9
+- Điềm tự đến | Auspicia oblativa |  | W9
+- Điềm lớn | Auspicia maiora | của người nắm quyền cao | W9
+- Điềm trong gia đình | Auspicia privata |  | W9
+- Điềm dữ, lời nguyền | Dirae |  | W9
+- Nội tạng vật tế | Exta |  | W9
+- Suy đoán điềm lạ | Coniectura |  | W9
+- Sách và phép đạo Etrusca | Disciplina Etrusca |  | W9
+- Sách sấm Sibyl | Sibylline Books |  | W9
+- Lời thần phán | Fata deum |  | W9
+- Ngừng việc vì điềm hỏng | Diem vitiare |  | W9
+- Tránh điềm xấu | Abominari |  | W9
+### Lễ nghi | Rites |  | W9
+- Làm lễ trùm đầu | Capite velato |  | W9
+- Lối quấn áo Gabinus | Cinctus Gabinus |  | W9
+- Đóng đinh hằng năm vào đền | Clavus annalis |  | W9
+- Phong đất, bàn thờ thành thiêng | Consecratio |  | W9
+- Mời thần bên địch về phe mình | Evocatio |  | W9
+- Giải thiêng | Exauguratio |  | W9
+- Lời định ranh giới thiêng | Effatio |  | W9
+- Lễ gạt tai ương | Averruncare |  | W9
+- Chạm đồ thiêng | Attrectare |  | W9
+- Phép tắc lễ nghi | Caerimonia |  | W9
+- Chiến tranh đúng luật thần | Bellum iustum |  | W9
+- Có đi có lại với thần | Do ut des |  | W9
+- Vật tế chọn riêng | Eximiae |  | W9
+### Nơi thờ và người thờ | Places and persons |  | W9
+- Nhà đặt tượng thần | Aedes |  | W9
+- Đền có tượng thần | Delubrum |  | W9
+- Khu đất thánh | Fanum |  | W9
+- Cây lành | Arbores felices |  | W9
+- Cây gở | Arbores infelices |  | W9
+- Người chết được phong thần | Divus |  | W9
+- Người giúp việc tư tế | Calator |  | W9
+- Người hầu đền | Fanaticus |  | W9
+- Đoàn tư tế | Collegium |  | W9
+### Ngày và luật | Days and law |  | W9
+- Điều luật thần cho phép | Fas |  | W9
+- Lịch ngày được phép | Fasti |  | W9
+- Ngày nghỉ lễ | Feriae |  | W9
+- Ngày thánh | Dies festus |  | W9
+- Ngày kiêng việc công | Dies religiosus |  | W9
+- Ngày tẩy uế trẻ sơ sinh | Dies lustricus |  | W9
+- Ngày hoàng đế lên ngôi | Dies imperii |  | W9
+- Ngày kỷ niệm nhà hoàng đế | Dies Augusti |  | W9
+- Phán quyết của tư tế | Decreta |  | W9
+- Sổ ghi của tư tế | Commentarii |  | W9
+- Trong sạch theo lễ | Castus |  | W9

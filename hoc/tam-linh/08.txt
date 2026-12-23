@@ -40,6 +40,9 @@
 @ I13 | Kuman Thong | https://en.wikipedia.org/wiki/Kuman_Thong | Wikipedia
 @ I7 | Amulet | https://en.wikipedia.org/wiki/Amulet | Wikipedia
 @ O3 | List of demons in the Ars Goetia | https://en.wikipedia.org/wiki/List_of_demons_in_the_Ars_Goetia | Wikipedia
+@ T18 | Palad khik | https://en.wikipedia.org/wiki/Palad_khik | Wikipedia
+@ V15 | Magical tools in Wicca | https://en.wikipedia.org/wiki/Magical_tools_in_Wicca | Wikipedia
+@ V25 | Curse | https://en.wikipedia.org/wiki/Curse | Wikipedia
 ## Bùa ngải và pháp thuật Việt Nam | Vietnamese sorcery and charms | Niềm tin dân gian dùng bùa, chú, cây ngải để hộ thân, cầu tài, cầu duyên hoặc ếm; nguồn chủ yếu là báo và blog, chuyện kể chưa kiểm chứng | B20,B26,B27
 ### Hệ phái huyền môn Nam Tông | Nam Tông | nhóm phái miền Nam, truyền miệng | B20
 - Phái Trà Kha | Chà Kha | phái võ bùa thờ rắn thần Naga | B20
@@ -857,3 +860,53 @@
 - Ose | Ose | Chủ tịch | O3
 - Amy | Amy | Chủ tịch | O3
 - Valac | Valac | Chủ tịch | O3
+## Bùa Thái: palad khik và chú | Palad khik | Bùa hình dương vật, cầu may và che chở | T18
+- Bùa palad khik | ปลัดขิก | gỗ, kim loại, xương, sừng, ngà | T18
+- Chú nạp lực | Kata Bucha |  | T18
+- Chú trái tim | Kata Hua Jai |  | T18
+- Chú Na Ma Pa Ta | Na Ma Pa Ta |  | T18
+- Chú Ja Pa Ga Sa | Ja Pa Ga Sa |  | T18
+## Pháp khí Wicca | Magical tools in Wicca | đồ dùng trong nghi lễ Wicca | V15
+### Các pháp khí | Wiccan tools |  | V15
+- Đĩa sao năm cánh | Pentacle, Paten | đĩa khắc để ban phúc | V15
+- Dao cán đen | Athame | dẫn năng lượng khi vẽ vòng | V15
+- Kiếm | Sword | dùng thay dao athame | V15
+- Đũa phép | Wand | gọi linh thể, gắn với khí hoặc lửa | V15
+- Chén thánh | Chalice | yếu tố nước, biểu tượng Nữ Thần | V15
+- Chổi | Besom | dùng trong lễ cưới và sinh sôi | V15
+- Dao lưỡi cong | Boline | cắt cây thuốc | V15
+- Dao cán trắng | Kirfane | khắc nến và dây | V15
+- Vạc | Cauldron | đốt hương, nhìn nước bói | V15
+- Dây lưng | Cingulum | đo vòng tròn, màu chỉ cấp bậc | V15
+- Roi nghi lễ | Scourge | dùng trong lễ nhập môn | V15
+- Giáo | Spear | của Seax-Wica, tượng trưng Woden | V15
+- Gậy chạc | Stang | gắn với Thần Sừng | V15
+## Lời nguyền | Curse | lời hoặc phép được tin là gây hại, và các lời nguyền nổi tiếng | V25
+### Các kiểu nguyền trong dân gian | Types of curse |  | V25
+- Jinx |  | phép gây rủi trong hoodoo | V25
+- Bị chặn đường | Crossed conditions | hoodoo, cản trở thành công | V25
+- Phép dấu chân | Foot track magic | vật nguyền để người đi qua | V25
+- Phép Hex | Hexing | gốc từ Đức | V25
+### Các lời nguyền nổi tiếng | Famous curses | người tin kể lại, không phải sự thật đã chứng minh | V25
+- Lời nguyền các Pharaoh | Curse of the Pharaohs | cho kẻ xâm phạm lăng mộ | V25
+- Ghế Busby | Busby's stoop chair | kể rằng ai ngồi sẽ chết | V25
+- Viên kim cương Hope | Hope Diamond | kể rằng chủ nhân gặp rủi | V25
+- Nhẫn Andvaranaut |  | nhẫn gây hoạ trong thần thoại Bắc Âu | V25
+- Lời nguyền bọn cướp biên giới | Gavin Dunbar's curse | của một tổng giám mục, năm 1525 | V25
+### Lời nguyền trong Kinh Thánh và Ấn giáo | Biblical and Hindu curses |  | V25
+- Chúa nguyền con rắn | Genesis 3:14 |  | V25
+- Chúa nguyền đất | Genesis 3:17 |  | V25
+- Chúa nguyền Cain | Genesis 4:11 |  | V25
+- Noah nguyền Canaan | Genesis 9:25 |  | V25
+- Joshua nguyền người xây lại Jericho | Joshua 6:26 |  | V25
+- Các lời nguyền sách Lêvi | Leviticus 26 | cho kẻ phạm luật | V25
+- Mười tai hoạ Ai Cập | Ten Plagues of Egypt |  | V25
+- Cây vả bị nguyền | Cursing of the fig tree | Chúa Giêsu nguyền cây không quả | V25
+- Bhrigu nguyền Nahusha | Bhrigu's curse | hiền giả Ấn nguyền một vị vua | V25
+### Lời nguyền trong thể thao | Sports curses |  | V25
+- Lời nguyền Nhà hát Crucible | Crucible curse | bi-a snooker thế giới | V25
+- Lời nguyền con dê | Curse of the Billy Goat | đội Chicago Cubs | V25
+- Lời nguyền Bambino | Curse of the Bambino | đội Boston Red Sox | V25
+- Lời nguyền Krukow | Krukow Kurse | đội Giants | V25
+- Lời nguyền Đại tá | Curse of the Colonel | đội Hanshin Tigers, Nhật | V25
+- Lời nguyền Gillette | Gillette curse | các ngôi sao quảng cáo Gillette | V25

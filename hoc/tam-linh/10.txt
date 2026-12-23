@@ -16,6 +16,13 @@
 @ R7 | Western esotericism | https://en.wikipedia.org/wiki/Western_esotericism | Wikipedia
 @ R6 | Outline of spirituality | https://en.wikipedia.org/wiki/Outline_of_spirituality | Wikipedia
 @ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
+@ T2 | Ordo Templi Orientis | https://en.wikipedia.org/wiki/Ordo_Templi_Orientis | Wikipedia
+@ T3 | Hermetic Order of the Golden Dawn | https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn | Wikipedia
+@ T16 | Egregore | https://en.wikipedia.org/wiki/Egregore | Wikipedia
+@ T5 | Seven rays | https://en.wikipedia.org/wiki/Seven_rays | Wikipedia
+@ T15 | Hermetica | https://en.wikipedia.org/wiki/Hermetica | Wikipedia
+@ T20 | Internet Sacred Text Archive, mục Esoteric | https://sacred-texts.com/eso/ | tổ chức
+@ W1 | List of occult terms | https://en.wikipedia.org/wiki/List_of_occult_terms | Wikipedia
 ## Giả kim thuật | Alchemy | Biến đổi chất và tìm thuốc trường sinh, vừa vật chất vừa tâm linh | B48
 ### Giả kim Hy Lạp - Ai Cập | Hellenistic alchemy |  | B48
 - Phiến Ngọc Lục Bảo | Emerald Tablet |  | B48
@@ -302,3 +309,244 @@
 - Đại hội các tôn giáo dân tộc châu Âu | European Congress of Ethnic Religions |  | R7
 - Nghiên cứu ngoại giáo | Pagan studies | ngành học về các đạo ngoại giáo | R7
 - Sibyl, nữ tiên tri | Sibyls | đứng cùng mục với sấm truyền và bói | R5
+## Bậc của các hội kín | Initiatory degrees | Thang bậc nhập môn trong các hội huyền học phương Tây | T2,T3
+### Bậc Hội Bình Minh Vàng | Golden Dawn grades | cặp số ghi trong ngoặc | T3
+- Bậc Neophyte (0=0) | Neophyte |  | T3
+- Bậc Zelator (1=10) | Zelator |  | T3
+- Bậc Theoricus (2=9) | Theoricus |  | T3
+- Bậc Practicus (3=8) | Practicus |  | T3
+- Bậc Philosophus (4=7) | Philosophus |  | T3
+- Bậc Adeptus Minor (5=6) | Adeptus Minor |  | T3
+- Bậc Adeptus Major (6=5) | Adeptus Major |  | T3
+- Bậc Adeptus Exemptus (7=4) | Adeptus Exemptus |  | T3
+- Bậc Magister Templi (8=3) | Magister Templi |  | T3
+- Bậc Magus (9=2) | Magus |  | T3
+- Bậc Ipsissimus (10=1) | Ipsissimus |  | T3
+### Các đền của Hội Bình Minh Vàng | Golden Dawn temples |  | T3
+- Đền Isis-Urania | Isis-Urania | London | T3
+- Đền Osiris | Osiris | Weston-super-Mare | T3
+- Đền Horus | Horus | Bradford | T3
+- Đền Amen-Ra | Amen-Ra | Edinburgh | T3
+- Đền Ahathoor | Ahathoor | Paris | T3
+- Đền Thoth-Hermes | Thoth-Hermes | Chicago | T3
+- Đền Hermes | Hermes | Bristol | T3
+- Đền Smaragdum Thalasses | Whare Ra | Havelock North, New Zealand | T3
+### Nhóm nối tiếp Hội Bình Minh Vàng | Golden Dawn offshoots |  | T3
+- Hội Tám Người | Society of Eight |  | T3
+- Nhóm Quả Cầu | The Sphere |  | T3
+- Hội Morgan Rothe | Order of the Morgan Rothe |  | T3
+### Bậc của O.T.O. | Ordo Templi Orientis degrees |  | T2
+- Bậc 0: Minerval | Minerval | nhóm Người của Đất | T2
+- Bậc I | Man & Brother, Woman & Sister | nhóm Người của Đất | T2
+- Bậc II: Pháp sư | Magician | nhóm Người của Đất | T2
+- Bậc III: Pháp sư trưởng | Master Magician | nhóm Người của Đất | T2
+- Bậc IV: Pháp sư Hoàn hảo | Perfect Magician | Bạn của Vòm Hoàng gia Enoch | T2
+- Bậc P.I.: Người Nhập môn Hoàn hảo | Perfect Initiate | còn gọi Hoàng thân Jerusalem | T2
+- Hiệp sĩ Đông và Tây | Knight of the East & West |  | T2
+- Bậc V: Hoàng thân Hoa Hồng Thập Tự | Sovereign Prince Rose-Croix | nhóm Người Yêu | T2
+- Bậc V: Hiệp sĩ Đại bàng Đỏ | Knight of the Red Eagle | nhóm Người Yêu | T2
+- Bậc VI: Hiệp sĩ Kadosch | Illustrious Knight (Templar) of the Order of Kadosch | nhóm Người Yêu | T2
+- Bậc VI: Đại Thẩm tra | Grand Inquisitor Commander | nhóm Người Yêu | T2
+- Bậc VI: Hoàng thân Bí mật Hoàng gia | Prince of the Royal Secret | nhóm Người Yêu | T2
+- Bậc VII: Theoreticus | Theoreticus | nhóm Người Yêu | T2
+- Bậc VII: Magus of Light | Magus of Light | kèm chức giám mục Ngộ đạo | T2
+- Bậc VII: Grandmaster of Light | Grandmaster of Light | thanh tra nghi thức và bậc | T2
+- Bậc VIII: Giáo trưởng Hoàn hảo | Perfect Pontiff of the Illuminati |  | T2
+- Bậc VIII: Epopt | Epopt of the Illuminati |  | T2
+- Bậc IX: Thánh điện Ngộ đạo | Initiate of the Sanctuary of the Gnosis |  | T2
+- Bậc X | Rex Summus Sanctissimus |  | T2
+- Bậc XI | Initiate of the Eleventh Degree |  | T2
+- Bậc XII: Người đứng đầu bên ngoài | Outer Head of the Order |  | T2
+### Nhóm bậc, đơn vị và lễ của O.T.O. | O.T.O. bodies |  | T2
+- Nhóm Ẩn sĩ | Hermit triad |  | T2
+- Nhóm Người Yêu | Lover triad |  | T2
+- Nhóm Người của Đất | Man of Earth triad |  | T2
+- Trại | Camp | đơn vị địa phương | T2
+- Ốc đảo | Oasis | đơn vị địa phương | T2
+- Hội quán | Lodge | đơn vị địa phương | T2
+- Hội Hoa Hồng Thập Tự địa phương | Chapter of Rose Croix | đơn vị địa phương | T2
+- Phường | Guild |  | T2
+- Thánh lễ Ngộ đạo | Gnostic Mass (Liber XV) |  | T2
+- Nghi thức Memphis và Mizraim | Rite of Memphis and Mizraim |  | T2
+## Thực thể do ý nghĩ tập thể tạo ra | Egregore, thoughtform | Quan niệm huyền học: ý nghĩ chung của nhóm tạo ra thực thể | T16
+- Egregore | Egregore | thực thể từ ý nghĩ, cảm xúc của nhóm | T16
+- Hình tư tưởng | Thoughtform |  | T16
+- Tâm trí nhóm | Group mind |  | T16
+- Hồn thế giới | Anima mundi |  | T16
+- Các Đấng Canh Giữ | Watchers | trong Sách Enoch | T16
+## Bảy tia | Seven Rays | Thuyết bảy luồng sáng, mỗi tia gắn phẩm tính và một vị Thầy | T5
+- Tia 1: Quyền năng | Power of God | xanh lam, Thầy El Morya | T5
+- Tia 2: Minh triết | Wisdom of God | vàng kim, Thầy Kuthumi | T5
+- Tia 3: Tình thương | Love of God | hồng, Thầy Paul the Venetian | T5
+- Tia 4: Thanh khiết | Purity of God | trắng, Thầy Serapis Bey | T5
+- Tia 5: Chân lý | Truth of God | xanh lục, Thầy Hilarion | T5
+- Tia 6: Bình an | Peace of God | tím vàng đỏ, Nữ Thầy Nada | T5
+- Tia 7: Tự do | Freedom of God | tím, Thầy Saint Germain | T5
+## Văn bản Hermes | Hermetica | Sách cổ gán cho Hermes Trismegistus | T15
+### Nhóm triết lý và tôn giáo | Religio-philosophical Hermetica |  | T15
+- Bộ Hermes | Corpus Hermeticum | tập 17 khảo luận | T15
+- Poimandres | Poimandres | khảo luận đầu của bộ | T15
+- Asclepius | Asclepius |  | T15
+- Con ngươi của vũ trụ | Korē kosmou |  | T15
+- Luận về Tầng tám và Tầng chín | Discourse on the Eighth and Ninth |  | T15
+- Kinh Tạ ơn | Prayer of Thanksgiving |  | T15
+- Định nghĩa của Hermes gửi Asclepius | Definitions of Hermes Trismegistus to Asclepius |  | T15
+- Hermetica Oxford | Oxford Hermetica |  | T15
+- Hermetica Vienna | Vienna Hermetica |  | T15
+- Sách răn linh hồn | Kitāb fi zajr al-nafs |  | T15
+### Nhóm chiêm tinh và bói | Astrological Hermetica |  | T15
+- Salmeschoiniaka | Salmeschoiniaka |  | T15
+- Văn bản Nechepsos-Petosiris | Nechepsos-Petosiris texts |  | T15
+- Sách Hermes tiếng Latinh | Liber Hermetis |  | T15
+- Sách sấm | Brontologion |  | T15
+- Về động đất | Peri seismōn |  | T15
+- Thơ chiêm tinh | Carmen Astrologicum |  | T15
+- Một trăm lời của Hermes | Centiloquium Hermetis |  | T15
+- Que vàng | Qaḍīb al-dhahab |  | T15
+- Bí mật các vì sao | Kitāb Asrār an-nujūm |  | T15
+### Nhóm giả kim, bùa và ma thuật | Technical Hermetica |  | T15
+- Sách thiêng Hermes gửi Asclepius | Holy Book of Hermes to Asclepius |  | T15
+- Mười lăm sao, đá, cây và hình | Fifteen Stars, Stones, Plants and Images |  | T15
+- Isis nói với con trai Horus | Isis the Prophetess to Her Son Horus |  | T15
+- Cyranides | Cyranides |  | T15
+- Thư về điều bí mật | Risālat al-Sirr |  | T15
+- Kho báu của Alexander | Kitāb dhakhīrat al-Iskandar |  | T15
+- Sách giả kim của Hermes | Liber Hermetis de alchemia |  | T15
+- Kitāb al-Isṭamākhīs | Kitāb al-Isṭamākhīs |  | T15
+- Kitāb al-Isṭamāṭīs | Kitāb al-Isṭamāṭīs |  | T15
+- Kitāb al-Usṭuwwaṭās | Kitāb al-Usṭuwwaṭās |  | T15
+- Kitāb al-Madīṭīs | Kitāb al-Madīṭīs |  | T15
+- Kitāb al-Hādīṭūs | Kitāb al-Hādīṭūs |  | T15
+## Sách huyền học cận hiện đại | Esoteric books | Sách có trong kho Sacred Texts; năm ghi là năm bản in ở đó | T20
+- Pymander Thần thánh | The Divine Pymander | Hermes Trismegistus, bản 1650 | T20
+- Trinh nữ của Thế giới | The Virgin of the World | bản 1884 | T20
+- Bảng Isis của Hồng y Bembo | The Isiac Tablet of Cardinal Bembo | W. Wynn Westcott, 1887 | T20
+- Lời sấm Chaldea của Zoroaster | The Chaldæan Oracles of Zoroaster | W. Wynn Westcott, 1895 | T20
+- Đời và học thuyết Jacob Boehme | The Life and Doctrines of Jacob Boehme | Franz Hartmann, 1891 | T20
+- Dấu ấn vạn vật | The Signature of All Things | Jacob Boehme, bản 1912 | T20
+- Lời tự thú của Jacob Boehme | The Confessions of Jacob Boehme | bản 1920 | T20
+- Người lang thang cõi linh hồn | A Wanderer in the Spirit Lands | Franchezzo, 1896 | T20
+- Ý thức vũ trụ | Cosmic Consciousness | Richard Maurice Bucke, 1901 | T20
+- Khoa học về hơi thở | The Science of Breath | Yogi Ramacharaka, 1904 | T20
+- Raja Yoga | Raja Yoga | Yogi Ramacharaka, 1906 | T20
+- Jesus, vị đại nhập môn cuối | Jesus, the Last Great Initiate | Edouard Schuré, 1908 | T20
+- Đám mây trên Thánh điện | The Cloud Upon the Sanctuary | Karl Eckartshausen, bản 1909 | T20
+- Thần trí học | Theosophy | Rudolf Steiner, 1910 | T20
+- Biết các thế giới cao hơn | Knowledge of the Higher Worlds and Its Attainment | Rudolf Steiner, bản 1947 | T20
+- Các con số, sức mạnh huyền bí | Numbers, Their Occult Power and Mystic Virtues | W. Wynn Westcott, 1911 | T20
+- Kybalion | The Kybalion | ký tên Ba Người Nhập Môn, 1912 | T20
+- Triết lý ma thuật tự nhiên | The Philosophy of Natural Magic | Agrippa, bản 1913 | T20
+- Bá tước Gabalis | Comte de Gabalis | Montfaucon de Villars, bản 1913 | T20
+- Kho báu Qabalah cổ | Hidden Treasures of the Ancient Qabalah | Elias Gewurz, 1918 | T20
+- Bí ẩn của Qabalah | Mysteries of the Qabalah | Elias Gewurz, 1922 | T20
+- Khoa học huyền bí ở Ấn Độ | Occult Science in India | Louis Jacolliot, bản 1919 | T20
+- Khí quyển con người | The Human Atmosphere | Walter J. Kilner, bản 1920 | T20
+- Ý thức của nguyên tử | The Consciousness of the Atom | Alice A. Bailey, 1922 | T20
+- Điểm đạo, nhân loại và thái dương | Initiation, Human and Solar | Alice A. Bailey, 1922 | T20
+- Nghịch lý của khoa học tối cao | Paradoxes of the Highest Science | Éliphas Lévi, bản 1922 | T20
+- Tertium Organum | Tertium Organum | P.D. Ouspensky, bản 1922 | T20
+- Giáo huấn bí mật mọi thời đại | The Secret Teachings of All Ages | Manly P. Hall, 1928 | T20
+- Tam vị Minh triết Chí thánh | The Most Holy Trinosophia | ghi tên Bá tước Saint-Germain, bản 1933 | T20
+- Những bí ẩn được vén màn | Unveiled Mysteries | Godfré Ray King, 1934 | T20
+- Giáo lý bí mật | The Secret Doctrine |  | T20
+- Vén màn Isis | Isis Unveiled |  | T20
+- Tiếng gọi của Enoch | The Calls of Enoch |  | T20
+- Sách Oahspe | The Book of Oahspe |  | T20
+- Chìa khoá Tarot bằng hình của Waite | Pictorial Key |  | T20
+- Principia Discordia | Principia Discordia |  | T20
+- Vùng tự trị tạm thời | The Temporary Autonomous Zone | Hakim Bey, 1991 | T20
+- Sách sigil của TOPY | Thee Sigils Book (The Black Book) |  | T20
+- Bộ luật Ma cà rồng | The Vampire Codex | Michelle Belanger | T20
+## Thuật ngữ huyền bí học | Occult terms | tên gọi trong danh sách thuật ngữ huyền bí của Wikipedia mà danh mục chưa có | W1
+### Lối bói và xem điềm | Divination terms |  | W1
+- Arcandam | Arcandam |  | W1
+- Thầy xem ruột vật tế | Haruspex |  | W1
+- Nữ tiên tri German | Seeress (Germanic) |  | W1
+- Đá tiên tri | Seer stone | của Thánh hữu Ngày Sau | W1
+- Tiến trình lá số | Astrological progression |  | W1
+- Hành tinh quá cảnh | Astrological transit |  | W1
+- Giờ hành tinh | Planetary hours |  | W1
+- Đạo thờ sao | Astral religion |  | W1
+- Bảng Mathers | Mathers table |  | W1
+### Giả kim và dụng cụ | Alchemical terms and apparatus |  | W1
+- Alkahest | Alkahest |  | W1
+- Anachitis | Anachitis |  | W1
+- Nước sự sống | Aqua vitae |  | W1
+- Nước cường toan | Aqua regia |  | W1
+- Aqua fortis | Aqua fortis |  | W1
+- Aqua ragia | Aqua ragia |  | W1
+- Tiên đề Maria | Axiom of Maria |  | W1
+- Lò giả kim Athanor | Athanor |  | W1
+- Bình cất Alembic | Alembic |  | W1
+- Bình thăng hoa Aludel | Aludel |  | W1
+- Ambix | Ambix |  | W1
+### Phép và kỹ thuật | Practices |  | W1
+- Ma thuật xám | Gray magic |  | W1
+- Ma thuật chữ Rune | Runic magic |  | W1
+- Pow-wow, phép dân gian | Pow-wow (folk magic) |  | W1
+- Du hành trong mơ | Oneironautics |  | W1
+- Du hành tâm trí | Psychonautics |  | W1
+- Hồn bay | Soul flight |  | W1
+- Obeah và wanga | Obeah and wanga |  | W1
+- Giao ước với quỷ | Deal with the Devil |  | W1
+- Nụ hôn ô nhục | Osculum infame |  | W1
+- Bị vong ám | Obsession (Spiritism) | từ của Thông linh học | W1
+- Simiyya | Simiyya |  | W1
+- Bảng chữ cái Khát vọng | Alphabet of Desire |  | W1
+- Tục thầy phép dân gian | Cunning folk traditions | và phong trào Thánh hữu Ngày Sau | W1
+### Vật và dấu hiệu | Objects and signs |  | W1
+- Dầu Abramelin | Abramelin oil |  | W1
+- Dầu thánh xức | Holy anointing oil |  | W1
+- AGLA | AGLA |  | W1
+- Thần chú một từ | Magic word |  | W1
+- Bùa Tân Ước | New Testament amulet |  | W1
+- Dấu trừ tà | Apotropaic mark |  | W1
+- Đá bùa | Charmstone |  | W1
+- Bàn tay vinh quang | Hand of Glory |  | W1
+- Hình nhân làm phép | Poppet |  | W1
+- Thuốc phép | Potion |  | W1
+- Búp bê Voodoo | Voodoo doll |  | W1
+- Thập tự hoa hồng | Rose Cross |  | W1
+- Bia đá Rune | Runestone |  | W1
+- Tên gọi tránh | Noa-name |  | W1
+- Shem HaMephorash | Shem HaMephorash |  | W1
+- Con vật quyền năng | Power animal |  | W1
+### Khái niệm, cõi và thuyết | Concepts |  | W1
+- Agartha | Agartha |  | W1
+- Vril | Vril |  | W1
+- Numen | Numen |  | W1
+- Hamingja | Hamingja |  | W1
+- Hadit | Hadit |  | W1
+- Nuit | Nuit |  | W1
+- Chân sư thăng thiên | Ascended master |  | W1
+- Các Thủ lĩnh Bí mật | Secret Chiefs |  | W1
+- Vũ trụ học bí truyền | Esoteric cosmology |  | W1
+- Psionics | Psionics |  | W1
+- Năng lượng kim tự tháp | Pyramid power |  | W1
+- Synchromysticism | Synchromysticism |  | W1
+- Cái chết do bùa Voodoo | Voodoo death |  | W1
+- Cơn hoảng loạn Satan giáo | Satanic panic |  | W1
+- Bộ chữ Rune Armanen | Armanen runes |  | W1
+### Hội nhóm và người hành phép | Orders and practitioners |  | W1
+- Argenteum Astrum, hội Sao Bạc | Argenteum Astrum |  | W1
+- Zos Kia Cultus | Zos Kia Cultus |  | W1
+- Phù thuỷ bờ rào | Hedgewitch |  | W1
+### Sinh vật và hồn ma | Beings |  | W1
+- Đại quỷ | Archdemon |  | W1
+- Tiểu quỷ Imp | Imp |  | W1
+- Quỷ Incubus | Incubus |  | W1
+- Quỷ nữ Succubus | Succubus |  | W1
+- Mephistopheles | Mephistopheles |  | W1
+- Bóng người | Shadow person |  | W1
+- Ma cà rồng hút sinh lực | Psychic vampire |  | W1
+- Xác sống | Zombie |  | W1
+- Skin-walker | Skin-walker |  | W1
+- Rougarou | Rougarou |  | W1
+- Ông kẹ Coco | Coco (folklore) |  | W1
+- Gradobranitelj | Gradobranitelj |  | W1
+- Karzełek | Karzełek |  | W1
+- Tinh linh lửa Salamander | Salamander (elemental) |  | W1
+- Tinh linh gió Sylph | Sylph |  | W1
+- Tinh linh nước Undine | Undine |  | W1
+- Tinh linh đất Gnome | Gnome |  | W1
+- Nữ thần chiến trận Valkyrie | Valkyrie |  | W1

@@ -22,6 +22,11 @@
 @ H19 | Astrolearn: Bibliography of Reinhold Ebertin and others on cosmobiology (đọc tên trong kết quả tìm) | https://www.astrolearn.com/?p=58703 | tổ chức
 @ H17 | Vikaspedia: Krishnamurti Paddhati (KP) Astrology (đọc tên trong kết quả tìm) | https://en.vikaspedia.in/viewcontent/education/education-best-practices/krishnamurti-paddhati-(kp)-astrology | nhà nước
 @ H13 | Human Design | https://en.wikipedia.org/wiki/Human_Design | Wikipedia
+@ S3 | Lal Kitab | https://en.wikipedia.org/wiki/Lal_Kitab | Wikipedia
+@ S12 | Celtic astrology | https://en.wikipedia.org/wiki/Celtic_astrology | Wikipedia
+@ S4 | Astrological progression | https://en.wikipedia.org/wiki/Astrological_progression | Wikipedia
+@ S9 | Astrology Weekly: All Time Lord Techniques | https://forum.astrologyweekly.com/threads/all-time-lord-techniques.132214 | diễn đàn
+@ S8 | Satyori: Human Design | https://satyori.com/human-design/ | trang người hành nghề
 ## Chiêm tinh học | Astrology | Xem vị trí sao trời để đoán người và việc, có ở nhiều nền văn hoá | A3,A14
 ### Các nền chiêm tinh cổ và theo vùng |  | A3,A14 | A14
 - Chiêm tinh Babylon | Babylonian astrology | điềm trời Lưỡng Hà, gốc của nhiều hệ | A3,A14
@@ -516,3 +521,100 @@
 - Chín trung tâm năng lượng | Nine centers |  | H13
 - 64 quẻ Kinh Dịch | 64 hexagrams |  | H13
 - Chiến lược theo kiểu | Strategy | mỗi kiểu có một chiến lược | H13
+## Lal Kitab | Lal Kitab | sách chiêm tinh kết hợp xem tay, có cách hoá giải | S3
+### Năm tập Lal Kitab |  |  | S3
+- Lal Kitab Ke Farman | The Edicts of Lal Kitab | 1939, 383 trang | S3
+- Lal Kitab Ke Arman | Ilm Samudrik Kee Lal Kitab Ke Armaan | 1940, 280 trang | S3
+- Gutka | Ilm Samudrik Kee Lal Kitab | phần ba, 1941, 428 trang | S3
+- Lal Kitab Tarmeem Shuda | Lal Kitab Ke Farman | 1942, 384 trang | S3
+- Ilm-e Samudrik ki buniyad par ki Lalkitab |  | 1952, 1173 trang | S3
+### Khái niệm và cách hoá giải | Upaya | theo sách Lal Kitab | S3
+- Roop Chand Joshi | Pandit Roop Chand Joshi | 1898–1982, gắn với bộ sách | S3
+- Sổ nợ đời | duniyavi hisaab kitaab | coi lá số như sổ ghi đời người | S3
+- Thả đồng xu xuống sông |  | làm khi đi qua sông | S3
+- Cho bò ăn cỏ |  |  | S3
+- Cho chó ăn bánh mì |  |  | S3
+- Mời cơm bé gái chưa chồng |  |  | S3
+## Chiêm tinh cây Celtic | Celtic astrology | gắn với Robert Graves và chữ Ogham | S12
+### Thành phần |  |  | S12
+- Bảng chữ cây Celt | Celtic Tree Alphabet |  | S12
+- Lịch Celt | Celtic calendar |  | S12
+## Dự đoán theo thời gian trong chiêm tinh | Time-lord techniques | cách chia đời người hoặc năm theo sao | S4,S9
+### Phép tiến trình | Progressions | đẩy lá số sinh theo thời gian | S4
+- Tiến trình thứ cấp | Secondary progression | một ngày ứng một năm đời | S4
+- Cung Mặt Trời | Solar arc direction | cả lá số dời một độ mỗi năm | S4
+- Tiến trình tam cấp | Tertiary progression | một ngày ứng một tháng trăng | S4
+- Tiến trình tứ cấp | Quaternary, minor progression | một tháng trăng ứng một năm | S4
+- Tiến trình ngược | Converse progression | đẩy lá số lùi từ lúc sinh | S4
+-- Thứ cấp ngược | CSP | một ngày trước sinh ứng một năm | S4
+-- Tam cấp ngược | CTP | một ngày trước sinh ứng một tháng trăng | S4
+-- Tứ cấp ngược | CQP | một tháng trăng trước sinh ứng một năm | S4
+- Cung biểu tượng | Symbolic arc progression | dời hành tinh theo tốc độ tự chọn | S4
+- Tiến trình Sao Mộc | Jupiter progression | một ngày ứng 12 năm | S4
+- Tiến trình Sao Thổ | Saturn progression | một tháng ứng 30 năm | S4
+### Phép chuyển cung | Profections | mỗi kỳ dời một cung | S9
+- Chuyển cung theo năm | Annual profections | mỗi năm một cung | S9
+- Chuyển cung theo tháng | Monthly profections | mỗi tháng một cung | S9
+- Chuyển cung theo ngày | Daily profections | mỗi ngày một cung | S9
+- Chuyển cung theo giờ | Hourly profections | mỗi giờ một cung | S9
+- Chuyển cung theo số | Numerical profections |  | S9
+### Phép chủ tinh thời kỳ | Time lords | sao làm chủ từng giai đoạn | S9
+- Giải phóng hoàng đạo | Zodiacal releasing | chia chương đời từ một điểm lộc | S9
+- Đi vòng qua các giới | Circumambulation through the bounds |  | S9
+- Phép mười năm | Decennials | chu kỳ mười năm theo sao | S9
+- Monomoiria | Monomoiria |  | S9
+- Phép 28 năm của Critodemus | Critodemus | chu kỳ 28 năm | S9
+- Năm của hành tinh | Planetary years | số năm gán cho sao | S9
+- Thời gian mọc của cung | Ascensional times |  | S9
+- Phép 129 năm | 129 years method |  | S9
+- Phép vượng tinh | Exaltation method |  | S9
+- Chia đời theo bộ ba | Triplicity division | đời người chia ba phần | S9
+- Chủ tinh theo giao điểm | Nodal time rulers |  | S9
+- Chín năm Mặt Trăng | Nine years of the Moon |  | S9
+- Chia năm cho các sao | Annual divisions |  | S9
+- Dawr | Dawr | chu kỳ dùng cho việc thế gian | S9
+### Lá số trở lại và mốc trời | Returns |  | S9
+- Lá số Mặt Trời trở lại | Solar return |  | S9
+- Lá số Mặt Trăng trở lại | Lunar return |  | S9
+- Phép chia năm của Junctinus | Junctinus solar revolution |  | S9
+- Lá số Mặt Trời vào Bạch Dương | Aries ingress | xem việc thế gian | S9
+- Hành tinh vào cung mới | Sign ingress |  | S9
+- Năm đại hội tụ | Great conjunction | xem việc thế gian | S9
+- Nhật thực và nguyệt thực | Eclipses |  | S9
+- Chu kỳ Saros | Saros cycle | chuỗi nhật nguyệt thực | S9
+- Trăng mới và trăng tròn | Syzygies |  | S9
+- Hành tinh đứng | Stations | lúc đổi chiều đi | S9
+- Ngày trăng | Lunar days |  | S9
+- Ngày thứ 3, 7, 40 của Mặt Trăng |  |  | S9
+## Human Design: bổ sung | Human Design | tên trung tâm, thẩm quyền và hồ sơ | S8
+### Chín trung tâm | Centers | nghĩa theo Satyori | S8
+- Trung tâm Đầu | Head | áp lực trí óc | S8
+- Trung tâm Ajna | Ajna | nhận thức trí óc | S8
+- Trung tâm Họng | Throat | biểu lộ qua lời nói, hành động | S8
+- Trung tâm G | G, Identity | bản thân, hướng đi, tình yêu | S8
+- Trung tâm Tim | Heart, Ego | ý chí, lời hứa, giá trị bản thân | S8
+- Trung tâm Xương cùng | Sacral | động lực sống | S8
+- Trung tâm Đám rối thái dương | Solar Plexus | cảm xúc | S8
+- Trung tâm Lá lách | Spleen | bản năng | S8
+- Trung tâm Gốc | Root | áp lực và sức đẩy | S8
+### Bảy thẩm quyền | Authorities |  | S8
+- Thẩm quyền Cảm xúc | Emotional |  | S8
+- Thẩm quyền Xương cùng | Sacral |  | S8
+- Thẩm quyền Lá lách | Splenic |  | S8
+- Thẩm quyền Ý chí | Ego |  | S8
+- Thẩm quyền Tự chiếu | Self-Projected |  | S8
+- Thẩm quyền Môi trường | Environmental | của Người dẫn hướng trí óc | S8
+- Thẩm quyền Mặt Trăng | Lunar |  | S8
+### Mười hai hồ sơ | Profiles | ghép hai trong sáu vai | S8
+- Hồ sơ 1/3 | Investigator, Martyr | Người tìm hiểu, người chịu thử thách | S8
+- Hồ sơ 1/4 | Investigator, Opportunist | Người tìm hiểu, người nắm cơ hội | S8
+- Hồ sơ 2/4 | Hermit, Opportunist | Người ẩn dật, người nắm cơ hội | S8
+- Hồ sơ 2/5 | Hermit, Heretic | Người ẩn dật, người dị giáo | S8
+- Hồ sơ 3/5 | Martyr, Heretic | Người chịu thử thách, người dị giáo | S8
+- Hồ sơ 3/6 | Martyr, Role Model | Người chịu thử thách, người làm gương | S8
+- Hồ sơ 4/1 | Opportunist, Investigator | Người nắm cơ hội, người tìm hiểu | S8
+- Hồ sơ 4/6 | Opportunist, Role Model | Người nắm cơ hội, người làm gương | S8
+- Hồ sơ 5/1 | Heretic, Investigator | Người dị giáo, người tìm hiểu | S8
+- Hồ sơ 5/2 | Heretic, Hermit | Người dị giáo, người ẩn dật | S8
+- Hồ sơ 6/2 | Role Model, Hermit | Người làm gương, người ẩn dật | S8
+- Hồ sơ 6/3 | Role Model, Martyr | Người làm gương, người chịu thử thách | S8

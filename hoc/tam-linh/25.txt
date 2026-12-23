@@ -13,6 +13,13 @@
 @ Q11 | Naraka (Buddhism) | https://en.wikipedia.org/wiki/Naraka_(Buddhism) | Wikipedia
 @ Q13 | Buddhist cosmology | https://en.wikipedia.org/wiki/Buddhist_cosmology | Wikipedia
 @ Q10 | Eschatology | https://en.wikipedia.org/wiki/Eschatology | Wikipedia
+@ V19 | Bardo | https://en.wikipedia.org/wiki/Bardo | Wikipedia
+@ V20 | Ancient Egyptian conception of the soul | https://en.wikipedia.org/wiki/Ancient_Egyptian_conception_of_the_soul | Wikipedia
+@ V21 | Divine Comedy | https://en.wikipedia.org/wiki/Divine_Comedy | Wikipedia
+@ V22 | Jannah | https://en.wikipedia.org/wiki/Jannah | Wikipedia
+@ V23 | Jahannam | https://en.wikipedia.org/wiki/Jahannam | Wikipedia
+@ V24 | Seven Heavens | https://en.wikipedia.org/wiki/Seven_Heavens | Wikipedia
+@ W4 | List of theological demons | https://en.wikipedia.org/wiki/List_of_theological_demons | Wikipedia
 ## Hồn ma và ma quỷ theo văn hoá | Ghosts by culture | Các loại hồn ma, vong linh, quỷ có tên trong truyện kể dân gian từng nước | Q1
 ### Châu Phi | Africa |  | Q1
 - Adze |  | ma hút máu của người Ewe | Q1
@@ -1579,3 +1586,280 @@
 - Baldr trở lại | Baldr's rebirth |  | Q10
 ### Ai Cập | Egyptian |  | Q10
 - Atum tan về nước hỗn mang | Atum's dissolution |  | Q10
+## Các bardo Phật giáo Tây Tạng | Bardo | các trạng thái trung gian giữa sống, chết và tái sinh | V19
+### Sáu bardo | Six bardos |  | V19
+- Bardo đời sống | skye gnas bar do | từ thụ thai đến lúc chết | V19
+- Bardo giấc mơ | rmi lam bar do | trạng thái ngủ và mơ | V19
+- Bardo thiền định | bsam gtan bar do | trạng thái thiền sâu | V19
+- Bardo lúc chết | 'chi kha'i bar do | từ lúc hấp hối đến ánh sáng trong | V19
+- Bardo pháp tánh | chos nyid bar do | sau hơi thở cuối, có các linh ảnh | V19
+- Bardo tái sinh | srid pa bar do | thần thức mang thân ý, cho tới tái sinh | V19
+## Các phần hồn Ai Cập cổ | Ancient Egyptian soul | người Ai Cập cổ tin con người gồm nhiều phần | V20
+### Chín phần của con người | Parts of the soul |  | V20
+- Thân xác | Khet | phải giữ gìn để chịu phán xét | V20
+- Thân linh | Sah | đi lại, giao tiếp ở cõi sau | V20
+- Tên | Ren | căn tính, cần để sống sau khi chết | V20
+- Ba (cá tính) | Ba | nét riêng của mỗi người, sống sau cái chết | V20
+- Ka (sinh lực) | Ka | rời khỏi xác thì chết | V20
+- Trái tim | Ib | đem cân khi phán xét | V20
+- Bóng | Shuyet, Shut | giữ một phần của con người | V20
+- Quyền lực, hình thể | Sekhem | sinh lực còn sau phán xét | V20
+- Hồn đã biến hoá | Akh | hồn người chết hợp nhất ở cõi sau | V20
+### Văn bản tang lễ Ai Cập | Egyptian funerary texts |  | V20
+- Văn bản Quan tài | Coffin Texts | các câu chú giúp người chết | V20
+- Sách của Người Chết | Book of the Dead | các câu chú tránh hiểm hoạ cõi sau | V20
+- Sách Hơi thở | Books of Breathing | đặt cùng xác ướp | V20
+- Cuộn giấy Ani | Papyrus of Ani | có cảnh cân trái tim | V20
+## Ba cõi trong Thần khúc của Dante | Divine Comedy | địa ngục, luyện ngục, thiên đàng trong trường ca của Dante | V21
+### Địa ngục của Dante | Inferno | chín vòng | V21
+- Vòng 1: Limbo | Limbo | người ngoại đạo có đức hạnh | V21
+- Tầng trên, ngoài thành Dis | Upper Hell | dâm dục, tham ăn, tham của, giận dữ | V21
+- Vòng 6 | Circle 6 | tà thuyết | V21
+- Vòng 7 | Circle 7 | bạo lực với người khác, với mình, với Chúa | V21
+- Vòng 8 | Circle 8 | lừa dối | V21
+- Vòng 9 | Circle 9 | phản bội | V21
+- Đáy địa ngục | Lucifer | nơi Lucifer ở | V21
+### Luyện ngục của Dante | Purgatorio | ngọn núi bảy bậc | V21
+- Tiền luyện ngục | Ante-Purgatory | người bị vạ tuyệt thông, người ăn năn muộn | V21
+- Bậc kiêu ngạo | Pride | yêu sai hướng | V21
+- Bậc ghen tị | Envy | yêu sai hướng | V21
+- Bậc giận dữ | Wrath | yêu sai hướng | V21
+- Bậc lười biếng | Sloth | yêu quá ít | V21
+- Bậc tham lam | Greed | yêu quá mức | V21
+- Bậc tham ăn | Gluttony | yêu quá mức | V21
+- Bậc dâm dục | Lust | yêu quá mức | V21
+- Đỉnh núi: vườn Địa Đàng | Garden of Eden |  | V21
+### Thiên đàng của Dante | Paradiso | chín tầng trời và Thiên cực | V21
+- Tầng Mặt Trăng | Moon | người không giữ trọn, thiếu can đảm | V21
+- Tầng Sao Thuỷ | Mercury | người tham vọng, thiếu công chính | V21
+- Tầng Sao Kim | Venus | những người yêu, thiếu tiết độ | V21
+- Tầng Mặt Trời | Sun | người khôn ngoan | V21
+- Tầng Sao Hoả | Mars | người can đảm chết vì đạo | V21
+- Tầng Sao Mộc | Jupiter | các vua công chính | V21
+- Tầng Sao Thổ | Saturn | người tiết độ, tu sĩ | V21
+- Tầng Sao Cố định | Fixed stars | tin, cậy, mến | V21
+- Tầng Động lực đầu tiên | Primum Mobile | các thiên thần | V21
+- Thiên cực | Empyrean | bản thể của Chúa | V21
+## Thiên đường Hồi giáo | Jannah | nơi ở vĩnh viễn của người công chính theo Hồi giáo | V22
+### Các tầng, vườn Jannah | Levels of Jannah | tên gọi khác nhau theo cách xếp | V22
+- Firdaws |  | tầng cao nhất, gần ngai Thượng Đế | V22
+- 'Iliyin |  | tên khác của bậc cao nhất | V22
+- Vườn Eden | Jannat 'Adn | nơi ở của Adam và Eva | V22
+- Vườn Hoan lạc | Jannat al-Na'im |  | V22
+- Vườn Nương náu | Jannat al-Ma'wa |  | V22
+- Vườn Vĩnh cửu | Jannat al-Khuld |  | V22
+- Nhà Vĩnh cửu | Dar al-Khuld |  | V22
+- Nhà Bình an | Dar al-Salam |  | V22
+- Nhà Vinh quang | Dar al-Jalal |  | V22
+- Dar al-Jinan |  |  | V22
+### Các cửa Jannah | Gates of Jannah |  | V22
+- Cửa Cầu nguyện | Bab al-Salah | người giữ giờ cầu nguyện | V22
+- Cửa Jihad | Bab al-Jihad | người tham gia jihad | V22
+- Cửa Bố thí | Bab al-Sadaqah | người hay làm phúc | V22
+- Cửa Rayyan | Bab al-Rayyan | người giữ chay | V22
+- Cửa Hành hương | Bab al-Hajj |  | V22
+- Cửa Nén giận | Bab al-Kazimin al-Ghayz | người nén giận và tha thứ | V22
+- Cửa Đức tin | Bab al-Iman |  | V22
+- Cửa Tưởng niệm | Bab al-Dhikr | người siêng tưởng nhớ Allah | V22
+### Sông, suối, cây ở Jannah | Rivers and trees |  | V22
+- Saihan |  | sông Syr Darya | V22
+- Jaihan |  | sông Amu Darya | V22
+- Furat |  | sông Euphrates | V22
+- Nil |  | sông Nile | V22
+- Kawthar |  | nguồn nước trong Kinh Qur'an | V22
+- Kafur |  |  | V22
+- Tasnim |  | nước cho người gần Thượng Đế | V22
+- Salsabil |  | con suối | V22
+- Cây Táo Giới Hạn Cuối | Sidrat al-Muntaha | cây ở cuối tầng trời thứ bảy | V22
+### Những người, linh thể ở Jannah | Inhabitants of Jannah |  | V22
+- Trinh nữ thiên đường | Houris | bạn của người được cứu | V22
+- Thiếu niên hầu | Ghulman | trẻ mãi | V22
+- Ridwan |  | thiên thần canh thiên đường theo vài truyền thống | V22
+- Người tử đạo | Shahid | vào thẳng thiên đường sau khi chết | V22
+## Địa ngục Hồi giáo | Jahannam | nơi trừng phạt theo Hồi giáo | V23
+### Các tầng, tên gọi địa ngục | Levels of Jahannam |  | V23
+- Tầng Jahannam | Jahannam | tên chung, có khi là tầng trên cùng | V23
+- Lửa | al-Nar | tên chung của địa ngục | V23
+- Jahim | al-Jahim | lửa bốc cao | V23
+- Laza |  | ngọn lửa | V23
+- Hutama | al-Hutama | lửa nuốt chửng | V23
+- Sa'ir | al-Sa'ir | ngọn lửa | V23
+- Saqar |  | lửa thiêu | V23
+- Hawiya | al-Hawiya | vực thẳm, cho kẻ đạo đức giả | V23
+- Barrāniyya |  | tầng ngoài, gần như luyện ngục | V23
+- Zamharir | Zamhareer | vùng cực lạnh | V23
+### Nơi chốn và kẻ canh địa ngục | Places and guardians |  | V23
+- Cầu Sirat | As-Sirāt | cầu bắc qua địa ngục | V23
+- Cây Zaqqum | Zaqqum | mọc từ đáy địa ngục | V23
+- Thung lũng Ghayy | Ghayy | người trễ nải cầu nguyện | V23
+- Thung lũng Wayl | Wayl | người bỏ cầu nguyện | V23
+- Sijjin |  | nơi giữ sổ và ngục tối | V23
+- Hố giữa | Qa'r |  | V23
+- Batih |  | thung lũng lưu huỳnh sôi | V23
+- Hayn |  | vùng có rắn khổng lồ | V23
+- Basit |  | ngục của gió | V23
+- Zabaniyya | Zabaniyyah | thiên thần canh ngục | V23
+- Wadi Jahannam |  | hẻm núi ở Afghanistan, "cửa địa ngục" | V23
+- Gehenna | Gei-Hinnom | thung lũng bị nguyền gần Jerusalem | V23
+## Bảy tầng trời | Seven heavens | quan niệm nhiều tầng trời ở nhiều tôn giáo | V24
+### Tầng trời Lưỡng Hà | Mesopotamian heavens | ba vòm, từ thấp lên cao | V24
+- Vòm ngọc thạch anh | Jasper dome | nơi của các vì sao | V24
+- Vòm Saggilmut | Saggilmut | nơi ở của các thần Igigi | V24
+- Vòm Luludānītu | Luludānītu | cao nhất, hiện thân là thần trời An | V24
+### Bảy tầng trời Do Thái | Jewish seven heavens | theo Talmud | V24
+- Vilon |  | tầng thứ nhất | V24
+- Raki'a |  | vòm trời | V24
+- Shehaqim |  | tầng mây | V24
+- Zebul |  | nơi Chúa ngự | V24
+- Ma'on |  | nơi ở | V24
+- Machon |  |  | V24
+- Araboth |  | tầng bảy, có ngai của Chúa | V24
+### Bảy tầng trời Hồi giáo | Islamic seven heavens | tên theo al-Suyuti | V24
+- Raqi'a |  | bằng nước, nơi Adam và Eva | V24
+- Araqlun |  | bằng ngọc trai trắng, nơi Yahya và Isa | V24
+- Qaydum |  | bằng sắt hoặc ngọc trai, nơi Yusuf | V24
+- Ma'una |  | bằng đồng hoặc vàng trắng, nơi Idris | V24
+- Di'a |  | bằng bạc, nơi Aaron | V24
+- Daqua |  | bằng vàng hoặc hồng ngọc, nơi Musa | V24
+- ʿAriba |  | bằng ánh sáng, nơi Ibrahim | V24
+### Bảy cõi trên Ấn Độ giáo | Upper lokas | theo các sách Purana | V24
+- Bhuloka |  | trái đất | V24
+- Bhuvarloka |  |  | V24
+- Svargaloka |  |  | V24
+- Maharloka |  |  | V24
+- Janarloka |  |  | V24
+- Tapaloka |  |  | V24
+- Satyaloka |  |  | V24
+### Tầng trời trong truyền thống khác | Other heavens |  | V24
+- Tầng trời thứ ba | Third heaven | nơi Phaolô được đưa lên trong thị kiến | V24
+- Bảy trời của Ngộ đạo | Gnostic seven heavens | mỗi tầng do một Archon cai quản | V24
+- Trạm thu thuế linh hồn | Maṭarta | giữa Thế giới Ánh sáng và trần gian, đạo Mandae | V24
+## Quỷ và hung thần theo từng truyền thống | Theological demons | tên trong danh sách quỷ, ác thần của các tôn giáo và thần thoại | W4
+### Do Thái | Jewish |  | W4
+- Abezethibou | Abezethibou |  | W4
+- Abyzou | Abyzou |  | W4
+- Agaliarept | Agaliarept |  | W4
+- Agrat bat Mahlat | Agrat bat Mahlat |  | W4
+- Arioch | Arioch | theo thần thoại Kitô giáo | W4
+- Danjal | Danjal |  | W4
+- Eisheth | Eisheth |  | W4
+- Gader'el | Gader'el |  | W4
+- Grigori | Grigori |  | W4
+- Kasadya | Kasadya |  | W4
+- Lilin | Lilin |  | W4
+- Naamah | Naamah |  | W4
+- Onoskelis | Onoskelis |  | W4
+- Rahab | Rahab |  | W4
+- Semyaza | Semyaza |  | W4
+- Yeqon | Yeqon |  | W4
+### Kitô giáo và Trung cổ châu Âu | Christian and medieval |  | W4
+- Beelzebub | Beelzebub |  | W4
+- Belphegor | Belphegor |  | W4
+- Mammon | Mammon |  | W4
+- Adrammelech | Adrammelech |  | W4
+- Alastor | Alastor |  | W4
+- Amaymon | Amaymon |  | W4
+- Ancitif | Ancitif |  | W4
+- Cambion | Cambion |  | W4
+- Corson | Corson |  | W4
+- Demogorgon | Demogorgon |  | W4
+- Leonard | Leonard (demon) |  | W4
+- Lucifuge Rofocale | Lucifuge Rofocale |  | W4
+- Merihem | Merihem |  | W4
+- Pruflas | Pruflas |  | W4
+- Rahovart | Rahovart |  | W4
+- Ribesal | Ribesal |  | W4
+- Rimmon | Rimmon |  | W4
+- Salpsan | Salpsan |  | W4
+- Sargatanas | Sargatanas |  | W4
+- Satanachia | Satanachia |  | W4
+- Surgat | Surgat |  | W4
+- Ukobach | Ukobach |  | W4
+- Thần ô uế | Unclean spirit |  | W4
+- Old Scratch | Old Scratch | dân gian Anh | W4
+- Quỷ nhà in | Printer's devil | dân gian châu Âu | W4
+- Yan-gant-y-tan | Yan-gant-y-tan | Pháp | W4
+- Mèo Killakee | Killakee Cat | Hội Hell Fire Club | W4
+### Hoả giáo và Ba Tư | Zoroastrian and Persian |  | W4
+- Aeshma | Aeshma |  | W4
+- Aka Manah | Aka Manah |  | W4
+- Apaosha | Apaosha |  | W4
+- Azi Dahaka | Azi Dahaka |  | W4
+- Bushyasta | Bushyasta |  | W4
+- Daeva | Daeva |  | W4
+- Div-e Sepid | Div-e Sepid |  | W4
+### Lưỡng Hà và Tây Á cổ | Mesopotamian and Near East |  | W4
+- Alal | Alal | Chaldea | W4
+- Allu | Allu | Akkad | W4
+- Anammelech | Anammelech | Assyria | W4
+- Anti | Anti (Sumerian) | Sumer | W4
+- Asag | Asag | Sumer | W4
+- Asakku | Asakku | Babylon | W4
+- Hanbi | Hanbi | Sumer | W4
+- Lamashtu | Lamashtu |  | W4
+- Pazuzu | Pazuzu | Babylon | W4
+### Mandae giáo | Mandaean |  | W4
+- Anathan | Anathan |  | W4
+- Gadulta | Gadulta |  | W4
+- Gaf | Gaf (Mandaean) |  | W4
+- Giu | Giu |  | W4
+- Hag | Hag (Mandaean) |  | W4
+- Krun | Krun |  | W4
+- Latabi | Latabi |  | W4
+- Mag | Mag (Mandaean) |  | W4
+- Nalai | Nalai |  | W4
+- Niuli | Niuli |  | W4
+- Qin | Qin (Mandaean) |  | W4
+- Ruha | Ruha |  | W4
+- Shdum | Shdum |  | W4
+- Ur | Ur (Mandaean) |  | W4
+### Hồi giáo và Ả Rập | Islamic and Arabian |  | W4
+- Anqa | Anqa |  | W4
+- Hinn | Hinn |  | W4
+- Nar as-samum | Nar as-samum |  | W4
+- Sut | Sut |  | W4
+### Ngộ đạo, Thelema | Gnostic, Thelema |  | W4
+- Abraxas | Abraxas | Ngộ đạo | W4
+- Choronzon | Choronzon | Thelema | W4
+### Ấn Độ | Hindu and Ayyavazhi |  | W4
+- Andhaka | Andhaka |  | W4
+- Arunasura | Arunasura |  | W4
+- Bakasura | Bakasura |  | W4
+- Bali Raj | Bali Raj |  | W4
+- Kabandha | Kabandha |  | W4
+- Kroni | Kroni | Ayyavazhi | W4
+- Kumbhakarna | Kumbhakarna |  | W4
+- Mahishasura | Mahishasura |  | W4
+- Maricha | Maricha |  | W4
+- Narakasura | Narakasura |  | W4
+- Puloman | Puloman |  | W4
+- La sát Rakshasa | Rakshasa |  | W4
+- Ravana | Ravana |  | W4
+### Đông Á và Đông Nam Á | East and Southeast Asian |  | W4
+- Mazoku | Mazoku | Nhật | W4
+- Ngạ quỷ Gaki | Gaki | Nhật | W4
+- Nữ Bạt | Nüba | Trung Quốc | W4
+- Amalanhig | Amalanhig | Philippines | W4
+- Aswang | Aswang | Philippines | W4
+- Manananggal | Manananggal | Philippines | W4
+- Pontianak | Pontianak | Indonesia, Malaysia | W4
+- O Tokata | O Tokata | Indonesia | W4
+### Slav, Albania, Hy Lạp, Thổ, Phần Lan | Slavic, Albanian, Greek, Turkic, Finnish |  | W4
+- Boruta | Boruta | Slav | W4
+- Bukavac | Bukavac | Slav | W4
+- Chort | Chort | Slav | W4
+- Lechies | Lechies | Slav | W4
+- Kukudh | Kukudh | Albania | W4
+- Kulshedra | Kulshedra | Albania | W4
+- Ljubi | Ljubi | Albania | W4
+- Stihi | Stihi | Albania | W4
+- Kallikantzaros | Kallikantzaros | Hy Lạp, Slav | W4
+- Lamia | Lamia | Hy Lạp | W4
+- Al Ana | Al Ana | Thổ | W4
+- Kara İye | Kara İye | Thổ | W4
+- Lempo | Lempo | Phần Lan | W4
+### Châu Mỹ và Canary | Americas and Guanche |  | W4
+- Anaye | Anaye | Navajo | W4
+- Dzoavits | Dzoavits | thổ dân châu Mỹ | W4
+- Gualichu | Gualichu | Mapuche | W4
+- Guayota | Guayota | người Guanche | W4
