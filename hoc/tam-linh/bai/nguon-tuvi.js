@@ -69,7 +69,7 @@ Object.assign(window.NGUON,{
  },
  "tuvi_kotyk": {
   "t": "Kotyk, J. (2017). Buddhist astrology and astral magic in the Tang dynasty, chương 5. Luận án tiến sĩ, Đại học Leiden. Đã đọc: tr. 145–158, bảng 5.1.",
-  "u": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2942699/download"
+  "u": "https://scholarlypublications.universiteitleiden.nl/download/1887/54858/8"
  },
  "tuvi_homola": {
   "t": "Homola, S. (2023). The Art of Fate Calculation: Practicing Divination in Taipei, Beijing, and Kaifeng. Berghahn. Đã đọc: phần mở đầu.",

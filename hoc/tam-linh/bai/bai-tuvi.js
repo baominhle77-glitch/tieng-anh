@@ -1810,7 +1810,7 @@ window.BAI=(window.BAI||[]).concat([
   ],
   [
    "BC",
-   "Phụ tinh. Các sao phụ được rải theo giờ, tháng, can năm hoặc chi năm, mỗi sao một quy tắc đếm. Bảng dưới gồm những sao phụ mà hầu như lời luận nào cũng nhắc. Cột cuối là kết quả cho lá số mẫu để bạn dò theo.",
+   "Phụ tinh, tức sao phụ. Thầy số gọi việc đặt sao vào ô là an sao, và gọi các câu vần dạy cách đặt là khẩu quyết. Các sao phụ được rải theo giờ, tháng, can năm hoặc chi năm, mỗi sao một quy tắc đếm. Bảng dưới gồm những sao phụ mà hầu như lời luận nào cũng nhắc. Cột cuối là kết quả cho lá số mẫu để bạn dò theo.",
    [
     "tuvi_toanthu",
     "tuvi_iztro"
@@ -1983,7 +1983,7 @@ window.BAI=(window.BAI||[]).concat([
   ],
   [
    "BC",
-   "Đại hạn: mỗi cung cai quản mười năm. Tuổi ta tính từ số Cục: Hoả lục cục thì hạn đầu từ 6 tới 15 tuổi. Nam sinh năm dương và nữ sinh năm âm đi xuôi chiều kim đồng hồ; nam năm âm và nữ năm dương đi ngược. iztro và bản 1607 đều cho nhóm đi xuôi khởi từ cung Mệnh. Câu quyết trong Toàn thư lại viết khởi từ cung kế bên Mệnh, tức Phụ mẫu. Đọc sát chữ thì hai cách lệch nhau trọn mười năm đời người.",
+   "Đại hạn: mỗi cung cai quản mười năm. Tuổi ta tính từ số Cục: Hoả lục cục thì hạn đầu từ 6 tới 15 tuổi. Nam sinh năm dương và nữ sinh năm âm đi xuôi chiều kim đồng hồ; nam năm âm và nữ năm dương đi ngược. Năm dương là năm có can Giáp, Bính, Mậu, Canh, Nhâm; năm âm là Ất, Đinh, Kỷ, Tân, Quý. iztro và bản 1607 đều cho nhóm đi xuôi khởi từ cung Mệnh. Câu quyết trong Toàn thư lại viết khởi từ cung kế bên Mệnh, tức Phụ mẫu. Đọc sát chữ thì hai cách lệch nhau trọn mười năm đời người.",
    [
     "tuvi_toanthu",
     "tuvi_daotang",
@@ -2346,7 +2346,7 @@ window.BAI=(window.BAI||[]).concat([
   "chuoi": [
    [
     "GT",
-    "P1 không đỡ được P2. Bộ luật nhất quán chỉ nói rằng nó không tự mâu thuẫn. Luật cờ tướng cũng nhất quán, nhưng quân mã đi hình chữ nhật không cho biết ngựa thật chạy thế nào.",
+    "P1 không đỡ được P2. Bộ luật nhất quán chỉ nói rằng nó không tự mâu thuẫn. Luật cờ tướng cũng nhất quán, nhưng luật cho quân mã đi chéo hai ô không cho biết ngựa thật chạy thế nào.",
     []
    ],
    [
