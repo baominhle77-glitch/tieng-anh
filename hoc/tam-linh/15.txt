@@ -16,6 +16,8 @@
 @ D9 | Taoist schools | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
 @ D14 | Chinese salvationist religions | https://en.wikipedia.org/wiki/Chinese_salvationist_religions | Wikipedia
 @ D23 | World religions (EBSCO Research Starters) | https://www.ebsco.com/research-starters/religion-and-philosophy/world-religions | bách khoa
+@ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
+@ R9 | Glossary of spirituality terms | https://en.wikipedia.org/wiki/Glossary_of_spirituality_terms | Wikipedia
 ## Kitô giáo | Christianity | Tôn giáo thờ Chúa Giêsu, có nhiều Hội Thánh khắp thế giới | D3
 ### Công giáo Rôma | Catholic Church | hiệp thông với Giáo hoàng | D3
 - Giáo hội Latinh | Latin Church | nhánh nghi lễ phương Tây | D3
@@ -409,7 +411,7 @@
 - Euchites |  |  | D3
 - Beguine và Beghard | Beguines and Beghards |  | D3
 - Anh em Tự do Tinh thần | Brethren of the Free Spirit |  | D3
-## Do Thái giáo | Judaism | Tôn giáo của người Do Thái, theo Kinh Torah | D7
+## Do Thái giáo | Judaism | Tôn giáo của người Do Thái, theo Kinh Torah | D7,R5
 ### Chính thống | Orthodox Judaism | giữ luật truyền thống | D7
 - Chính thống Hiện đại | Modern Orthodox Judaism |  | D7
 - Haredi (Cực chính thống) | Haredi Judaism |  | D7
@@ -489,7 +491,16 @@
 - Quốc gia Yahweh | Nation of Yahweh |  | D1
 - Trại One West | One West Camp |  | D1
 - Nhà Israel (Guyana) | House of Israel |  | D2
-## Hồi giáo | Islam | Tôn giáo thờ Allah, theo Kinh Qur'an và Tiên tri Muhammad | D4
+### Sách và giáo lý | Literature and principles |  | R5
+- Văn chương trước Talmud | Pre-Talmudic Jewish literature | ngoài Kinh Thánh | R5
+- Baraita | Baraita | thuộc nhóm sách Talmud | R5
+- Các nguyên lý Do Thái giáo | Principles of Judaism |  | R5
+### Nơi thờ, lễ và tục | Practice |  | R5
+- Hội đường | Synagogues |  | R5
+- Lều tạm và Đền Thờ | The tabernacle, the temple |  | R5
+- Các ngày lễ và ngày ăn chay | Festivals and fasts |  | R5
+- Nghi thức và tục lệ | Rites and customs |  | R5
+## Hồi giáo | Islam | Tôn giáo thờ Allah, theo Kinh Qur'an và Tiên tri Muhammad | D4,R5
 ### Sunni – trường luật | Sunni schools of law | cách hiểu luật Hồi giáo | D4
 - Hanafi | Ḥanafī |  | D4
 - Maliki | Mālikī |  | D4
@@ -682,6 +693,18 @@
 - Subud |  | gốc Indonesia | D2,D11
 - Trường Arica | Arica School |  | D2
 - Vũ điệu Hòa bình Hoàn vũ | Dances of Universal Peace |  | D2
+### Bổn phận và nếp sống | Practice of Islam |  | R5
+- Năm trụ cột | Pillars of Islam | năm bổn phận của tín đồ | R5
+- Jihad | Jihad | nỗ lực vì đạo, tâm linh hoặc quân sự | R5,R9
+- Ngày lễ, tháng chay Hồi giáo | Islamic fasts, feasts, festivals |  | R5
+- Việc từ thiện Hồi giáo | Benevolent work |  | R5
+- Truyền bá Hồi giáo | Missionary work of Islam |  | R5
+- Xã hội học Hồi giáo | Islamic sociology |  | R5
+### Sách và nhóm | Literature and groups |  | R5
+- Tiểu sử Muhammad | Biography of Muhammad |  | R5
+- Truyện tích trong Kinh Qur'an | Koranic and other Islamic legends |  | R5
+- Sách sùng kính Hồi giáo | Islamic devotional literature |  | R5
+- Nurculuk | Nurculuk | xếp trong các nhánh Hồi giáo | R5
 ## Tôn giáo gốc Iran và Lưỡng Hà còn tồn tại | Iranian and Mesopotamian living faiths | Các đạo nhỏ ở Trung Đông, nhiều đạo rất cổ | D20
 ### Hoả giáo | Zoroastrianism | thờ Ahura Mazda, do Zarathustra lập | D20
 - Zurvan | Zurvanism | coi Thời gian là gốc | D20
@@ -699,7 +722,7 @@
 - Babi | Bábism | lập 1844 ở Ba Tư | D2,D20
 - Azali | Azalism |  | D2
 - Bahá'í | Baháʼí Faith | mọi tôn giáo chung một gốc | D2,D20
-## Phật giáo | Buddhism | Đạo do Đức Phật Thích Ca lập, ở châu Á rồi khắp thế giới | D5
+## Phật giáo | Buddhism | Đạo do Đức Phật Thích Ca lập, ở châu Á rồi khắp thế giới | D5,R5
 ### Bộ phái sơ kỳ | Early Buddhist schools | các phái ở Ấn Độ thời đầu | D5
 - Thượng tọa bộ | Sthavira Nikāya |  | D5
 - Đại chúng bộ | Mahāsāṃghika |  | D5
@@ -884,6 +907,24 @@
 - Hikari no Wa |  | tách từ Aum | D2
 - Diệu Đạo hội | Myōdōkai Kyōdan |  | D1
 - Buddhayana |  |  | D2
+### Kinh sách và chư tôn | Canon and pantheon |  | R5
+- Tam Tạng | Tripitaka | kinh điển Phật giáo | R5
+- Chư Phật, chư vị tôn thờ | Buddhist pantheon |  | R5
+- Truyện dân gian Phật giáo | Buddhist folklore |  | R5
+- Truyện linh ứng | Miracle literature |  | R5
+### Nghi lễ và vật dụng | Ceremonies and objects |  | R5
+- Bàn thờ, pháp khí | Altar, liturgical objects |  | R5
+- Pháp phục | Vestments |  | R5
+- Biểu tượng Phật giáo | Buddhist symbols |  | R5
+- Lễ và mùa lễ Phật giáo | Buddhist festivals, days and seasons |  | R5
+- Tụng kinh, kệ | Hymns, chants, recitations |  | R5
+### Nếp tu | Religious life |  | R5
+- Giới cho người tại gia | Precepts for laymen |  | R5
+- Thuyết pháp | Buddhist preaching |  | R5
+- Khổ hạnh, ẩn cư, du phương | Asceticism, hermits, wayfaring life |  | R5
+- Hành hương Phật giáo | Buddhist pilgrims and pilgrimages |  | R5
+### Khảo cứu | Inscriptions |  | R5
+- Văn khắc Phật giáo | Buddhist inscriptions |  | R5
 ## Ấn Độ giáo | Hinduism | Hệ tôn giáo lớn nhất Ấn Độ, thờ nhiều dạng thần | D6
 ### Vishnu giáo | Vaishnavism | thờ Vishnu, Krishna, Rama | D6
 - Sri Vaishnava | Sri Vaishnavism |  | D6
@@ -1400,3 +1441,36 @@
 - Thiên Đạo giáo | Cheondogyo | phát triển từ Đông học | D22
 - Đàn Quân giáo | Dangunism | thờ vua tổ Dangun | D1
 - Tư tưởng Chủ thể | Juche | có nguồn coi như quốc giáo Triều Tiên | D22
+## Hệ phái Kitô giáo còn thiếu | Christian denominations | Tên có đề mục riêng trong bảng Quốc hội Mỹ, đợt 1 chưa ghi | R5
+### Chính thống giáo | Orthodox Eastern Church |  | R5
+- Giáo hội Hy Lạp | Church of Greece |  | R5
+- Giáo hội Síp | Church of Cyprus |  | R5
+- Giáo hội Montenegro | Montenegrin Church |  | R5
+- Chính thống Macedonia | Orthodox Eastern Church, Macedonian |  | R5
+### Công giáo tách ra | Dissenting Catholic sects |  | R5
+- Các nhóm ly giáo Pháp thế kỷ 19 | French schisms of the 19th century |  | R5
+- Công giáo Đức | German Catholics | nhóm tách ngoài Tin Lành | R5
+### Tin Lành | Protestant denominations |  | R5
+- Môn đệ Đấng Christ | Disciples of Christ, Campbellites |  | R5
+- Giáo hội Kitô | Christian Church |  | R5
+- Liên hiệp Kitô | Christian Union |  | R5
+- Phái Dowie, Công giáo Kitô | Dowieism, Christian Catholic Church |  | R5
+- Giáo hội Tin Lành và Cải cách | Evangelical and Reformed Church |  | R5
+- Giáo hội Anh em Tin Lành Hiệp nhất | Evangelical United Brethren Church |  | R5
+- Hội đoàn Tự do Đức | Free Congregations, Freie Gemeinden |  | R5
+- Giáo hội Tin Lành Đức Bắc Mỹ | German Evangelical Protestant Church of North America |  | R5
+- Nghị hội Tin Lành Đức Bắc Mỹ | German Evangelical Synod of North America |  | R5
+- Anh em Vùng Sông | River Brethren, Brethren in Christ |  | R5
+- Anh em Hiệp nhất trong Đấng Christ | United Brethren in Christ |  | R5
+- Giáo hội Hiệp nhất Canada | United Church of Canada |  | R5
+- Giáo hội Tin Lành Hiệp nhất | United Evangelical Church |  | R5
+- Giáo hội Truyền giáo Hiệp nhất | United Missionary Church |  | R5
+- Giáo hội Wallon | Walloon Church |  | R5
+## Ấn Độ giáo và Kỳ Na giáo | Hinduism, Jainism | Kinh sách và thần linh có đề mục riêng trong bảng Quốc hội Mỹ | R5
+### Kinh sách và thần Ấn giáo | Hindu texts and deities |  | R5
+- Kinh Vệ Đà | Vedic texts |  | R5
+- Purana | Purānas |  | R5
+- Kinh Tantra | Tantric texts |  | R5
+- Các thần Ấn giáo | Hindu pantheon |  | R5
+### Kỳ Na giáo | Jainism |  | R5
+- Các vị được thờ của Kỳ Na giáo | Jaina pantheon |  | R5

@@ -5,6 +5,10 @@
 @ D24 | World Religions and Spirituality Project, Profiles | https://wrldrels.org/profiles/ | học thuật
 @ D19 | List of UFO religions | https://en.wikipedia.org/wiki/List_of_UFO_religions | Wikipedia
 @ D23 | World religions (EBSCO Research Starters) | https://www.ebsco.com/research-starters/religion-and-philosophy/world-religions | bách khoa
+@ R3 | Thema VX: Mind, body, spirit | https://ns.editeur.org/thema/en/VX | tổ chức
+@ R10 | BISAC: Mind, Body, Spirit | https://www.bisg.org/mind-body-spirit | tổ chức
+@ R6 | Outline of spirituality | https://en.wikipedia.org/wiki/Outline_of_spirituality | Wikipedia
+@ R9 | Glossary of spirituality terms | https://en.wikipedia.org/wiki/Glossary_of_spirituality_terms | Wikipedia
 ## Tân ngoại giáo | Modern Paganism | Phục dựng hoặc sáng tạo lại đa thần giáo cổ, từ thế kỷ 20 | D10
 ### Wicca |  | đạo phù thủy hiện đại, gốc Anh | D10
 - Wicca Gardner | Gardnerian Wicca |  | D10
@@ -286,3 +290,21 @@
 - Hạt giống Đất | Earthseed | từ truyện Octavia Butler | D1
 - Chín vị Thần | The Nine Divines | từ trò chơi Elder Scrolls | D1
 - Giáo phái Cthulhu | Cthulhu Mythos cults | từ truyện Lovecraft | D1
+## Thực hành tâm linh thời nay | Mind, body, spirit | Các đề tài có trong bảng phân loại sách "thân, tâm, linh" của ngành xuất bản | R3,R10
+### Hiểu mình và chữa lành | Self-discovery and healing |  | R10
+- Thiết kế con người | Human Design |  | R10
+- Làm việc với cái bóng | Shadow work |  | R10
+- Chữa lành tổ tiên | Ancestral healing |  | R10
+- Người thấu cảm và người nhạy cảm cao | Empaths and highly sensitive people |  | R10
+- Trị liệu với thiên nhiên | Nature therapy | gồm cả tiếp đất, nối đất | R10
+### Công cụ và năng lượng | Tools and energies |  | R3,R10
+- Bài oracle | Oracle cards |  | R10
+- Năng lượng mặt trăng | Moon energies |  | R10
+- Năng lượng trái đất | Earth energies |  | R3
+- Vũ trụ học Sufi | Sufi cosmology |  | R6
+- Dùng thảo mộc trong tâm linh và phép thuật | Spiritual herbalism and herbal magic |  | R10
+- Chất dẫn thần | Entheogen | chất được cho là hé lộ thần tính bên trong | R9,R10
+- Tính dục thiêng | Sacred sexuality |  | R10
+### Chuyện bí ẩn | Supernatural and unexplained |  | R3,R10
+- Bí ẩn cổ đại | Ancient mysteries |  | R10
+- Sinh vật thần thoại và truyền thuyết | Mythical and legendary beings |  | R10

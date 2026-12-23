@@ -17,6 +17,12 @@
 @ F34 | Dân tộc y học | https://en.wikipedia.org/wiki/Ethnomedicine | Wikipedia
 @ F31 | Tạp chí Nghiên cứu Tôn giáo (bài về nghiên cứu lý thuyết của Viện) | https://vjol.info.vn/rsr/article/download/85878/73049 | học thuật
 @ F32 | Tạp chí Nghiên cứu Tôn giáo: Tôn giáo học trong công trình của GS Đặng Nghiêm Vạn | https://vjol.info.vn/rsr/article/download/85877/73048 | học thuật
+@ R9 | Glossary of spirituality terms | https://en.wikipedia.org/wiki/Glossary_of_spirituality_terms | Wikipedia
+@ R6 | Outline of spirituality | https://en.wikipedia.org/wiki/Outline_of_spirituality | Wikipedia
+@ R8 | Outline of religion | https://en.wikipedia.org/wiki/Outline_of_religion | Wikipedia
+@ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
+@ R2 | Universal Decimal Classification, class 2 Religion | https://vocabularyserver.com/udc/en/index.php?tema=850 | tổ chức
+@ R4 | Thema QR: Religion and beliefs | https://ns.editeur.org/thema/en/QR | tổ chức
 ## Tôn giáo học | religious studies | Ngành nghiên cứu tôn giáo khách quan, không nhằm truyền đạo; dạy ở đại học nhiều nước | F5
 ### Phân ngành | subfields |  | F5
 - Lịch sử tôn giáo | history of religion | Tôn giáo đổi thay qua thời gian | F5,F12
@@ -482,3 +488,51 @@
 - Nguyễn Đức Lữ |  |  | F31
 - Nguyễn Quốc Tuấn |  |  | F31
 - Léopold Cadière | L. Cadière | Được dẫn trong công trình ngành | F32
+## Khái niệm tâm linh nền tảng | Spirituality terms | Các từ gốc hay gặp trong sách tâm linh | R9
+### Linh hồn, cõi và số phận | Soul, planes, destiny |  | R9
+- Các cõi tồn tại | Planes of existence | cõi tâm linh hoặc cõi vi tế | R6,R9
+- Nghiệp | Karma | nhân quả tạo nên số phận | R9
+- Giải thoát khỏi luân hồi | Moksha |  | R9
+- Niết bàn | Nirvana | dứt tham ái và khổ | R9
+- Tiến hoá tâm linh | Spiritual evolution |  | R9
+- Nội hoá, thần tính hiện thành vũ trụ | Involution |  | R6,R9
+- Thuyết lưu xuất | Emanationism | đấng tối cao phát ra các đấng thấp hơn | R9
+- Epigenesis | Epigenesis | sức sáng tạo đẩy con người phát triển | R9
+- Nasma | Nasma | thân ánh sáng được cho là điều khiển xác | R9
+- Siêu hình học | Metaphysics | triết học về nguyên lý đầu tiên | R9
+- Vô vũ trụ luận | Acosmism |  | R8
+### Việc làm và trải nghiệm | Practices and experiences |  | R9
+- Chúc phúc, ban phước | Blessing | truyền sự thánh thiện, ơn lành | R9
+- Tụng xướng | Chant | nói hoặc hát theo nhịp | R9
+- Nhịn ăn, ăn chay kiêng | Fasting | tự nguyện kiêng ăn, có khi cả uống | R9
+- Thánh ca | Hymn | bài hát ngợi khen, cầu khấn | R9
+- Hành hương | Pilgrimage | đi tới nơi thiêng | R5,R8,R9
+- Phép lạ | Miracle | thần can thiệp, vượt luật tự nhiên | R9
+- Cầu khẩn | Supplication | cầu thần ban điều gì | R9
+- Tôn kính ảnh tượng | Iconolatry | tôn kính ảnh, tượng thánh | R9
+- Thực hành tâm linh | Spiritual practice |  | R6
+- Tâm linh nhưng không theo đạo | Spiritual but not religious, SBNR | cách tự nhận của một số người | R9
+- Hiệp khí đạo | Aikido | võ Nhật đề cao hoà hợp | R9
+### Thầy, dòng âm thanh thiêng | Satguru, Shabd |  | R9
+- Chân sư | Satguru | thầy dẫn tới giải thoát | R9
+- Dòng âm thanh thiêng | Shabd | tinh tuý huyền nhiệm của Thượng Đế | R9
+### Kinh sách | Scriptures |  | R9
+- Kinh Pháp Cú | Dhammapada | 423 câu kệ của Phật giáo | R9
+- Đạo Đức Kinh | Tao Te Ching | sách cổ gắn với Lão Tử | R9
+## Đề tài nghiên cứu tôn giáo | Aspects of religion | Các đề tài chung cho mọi tôn giáo | R2,R4,R8
+### Nhân vật và tổ chức | Persons and organization |  | R2
+- Đấng cứu thế | Messiahs |  | R2
+- Thánh, bồ tát, bậc giác ngộ | Saints, bodhisattvas, enlightened ones |  | R2
+- Đồ thờ | Objects in worship |  | R2
+### Tôn giáo và đời sống | Religion and life |  | R8
+- Chủ nghĩa tự nhiên tôn giáo | Religious naturalism |  | R8
+- Meme trong tôn giáo | Memes in religion |  | R8
+- Đổi đạo | Religious conversion |  | R8
+- Tôn giáo và khuyết tật | Disability and religion |  | R8
+- Tôn giáo và bạo lực | Religious violence |  | R8
+- Cuồng tín | Religious fanaticism |  | R8
+- Tôn giáo trong chính trị | Religion in politics |  | R8
+- Tự do tôn giáo | Freedom of religion |  | R8
+- Tôn giáo và ăn chay | Vegetarianism and religion |  | R8
+- Tôn giáo và của cải | Wealth and religion |  | R8
+- Tôn giáo thiểu số | Minority religion |  | R8

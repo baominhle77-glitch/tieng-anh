@@ -1,6 +1,10 @@
 @ A1 | Methods of divination | https://en.wikipedia.org/wiki/Methods_of_divination | Wikipedia
 @ A30 | Dream interpretation | https://en.wikipedia.org/wiki/Dream_interpretation | Wikipedia
 @ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
+@ Q16 | List of bad luck signs | https://en.wikipedia.org/wiki/List_of_bad_luck_signs | Wikipedia
+@ Q9 | List of superstitions | https://en.wikipedia.org/wiki/List_of_superstitions | Wikipedia
+@ Q15 | List of lucky symbols | https://en.wikipedia.org/wiki/List_of_lucky_symbols | Wikipedia
+@ Q17 | Evil eye | https://en.wikipedia.org/wiki/Evil_eye | Wikipedia
 ## Giải mộng | Dream interpretation, oneiromancy | Tìm ý nghĩa, điềm báo trong giấc mơ | A1,A30
 ### Giải mộng theo nền văn hoá |  | A30 | A30
 - Giải mộng Lưỡng Hà | Mesopotamian | mơ là lời thần | A30
@@ -26,3 +30,148 @@
 - Bói mộng | oneiromancy, brizomancy |  | A1
 - Bói lúc ngủ | hypnomancy, narcomancy |  | A1
 - Nói trong lúc ngủ | meconomancy |  | A1
+## Mê tín, điềm xấu | Bad luck signs | Những dấu hiệu bị coi là xui theo quan niệm dân gian | Q16
+### Con số xui | Unlucky numbers |  | Q16
+- Số 4 | Tetraphobia | Đông Á, đọc gần giống chữ chết | Q16
+- Số 9 | Enneaphobia | Nhật, đọc giống chữ khổ | Q16
+- Số 13 | Triskaidekaphobia |  | Q16
+- Số 17 | Heptadecaphobia | Ý | Q16
+- Số 39 | Curse of 39 | Afghanistan | Q16
+- Số 43 |  | phòng sinh ở Nhật tránh | Q16
+- Thứ Sáu ngày 13 | Friday the 13th |  | Q16
+- Thứ Ba ngày 13 | Tuesday the 13th | Tây Ban Nha, Hy Lạp, Georgia | Q16
+### Việc và vật bị coi là xui | Omens |  | Q16
+- Làm vỡ gương | Breaking a mirror | bảy năm xui | Q16
+- Chim bay từ trái sang phải | Flight of birds |  | Q16
+- Không gửi tiếp thư dây chuyền | Chain letter |  | Q16
+- Tặng đồng hồ | Giving a clock | Trung Hoa, đọc giống tiễn người chết | Q16
+- Móng ngựa quay xuống | Horseshoe pointing down |  | Q16
+- Mở ô trong nhà | Opening an umbrella indoors |  | Q16
+- Nói chữ rat ở đảo Man | Saying rat | gọi tránh là đuôi dài | Q16
+- Cắm đũa đứng trong bát cơm | Upright chopsticks | giống cơm cúng người chết | Q16
+- Gặp quạ, ác là | Ravens, crows, magpies |  | Q16
+- Nói Macbeth trong nhà hát | Scottish Play |  | Q16
+- Để giày lên bàn | Shoes on a table |  | Q16
+- Để mũ lên giường | Hat on a bed |  | Q16
+- Ba người châm một que diêm | Three on a match |  | Q16
+- Làm đổ muối | Spilling salt |  | Q16
+- Giết bọ rùa | Killing a ladybug |  | Q16
+- Đi dưới thang | Walking under a ladder |  | Q16
+- Mèo đen qua đường | Black cat |  | Q16
+- Nhặt đồng xu sấp | Tails-up penny |  | Q16
+- Quên gõ gỗ | Knocking on wood |  | Q16
+### Niềm tin Nam Á | South Asian superstitions |  | Q9
+- Chashme Baddoor |  | câu nói tránh mắt ghen | Q9
+- Chhaupadi |  | tục cách ly phụ nữ có kinh ở Nepal | Q9
+- Hội chứng Dhat | Dhat syndrome |  | Q9
+- Tượng thần uống sữa | Hindu milk miracle | năm 1995 | Q9
+- Sừng chó rừng | Jackal's horn | bùa may | Q9
+- Bánh chapati bí ẩn | Miracle Chapati | năm 1857 | Q9
+- Giờ tốt | Muhurta |  | Q9
+- Nước biển ngọt Mumbai | Mumbai sweet seawater incident | năm 2006 | Q9
+- Chín loại ngọc | Navaratna |  | Q9
+- Nazar battu |  | vật chống mắt quỷ | Q9
+- Hội chứng mang thai chó con | Puppy pregnancy syndrome |  | Q9
+- Đi trên lửa | Fire-walking |  | Q9
+## Vật và con số may mắn | Lucky symbols | Những vật, con vật, con số được tin là đem may mắn ở các nước | Q15
+### Con số | Numbers |  | Q15
+- Số 7 |  | phương Tây, Nhật | Q15
+- Số 8 |  | Trung Hoa, Nhật, nghe giống chữ phát | Q15
+### Con vật | Animals |  | Q15
+- Hải âu lớn | Albatross | thuỷ thủ coi là may | Q15
+- Bọ rùa | Ladybird | Đức, Ý, Ba Lan, Nga, Thổ Nhĩ Kỳ, Brazil, Serbia | Q15
+- Cá | Fish | nhiều nước | Q15
+- Chim bay từ phải sang trái | Flight of birds |  | Q15
+- Lợn | Pig | Trung Hoa, Đức | Q15
+- Chuột bạch | White rat | La Mã | Q15
+- Sarimanok |  | người Maranao | Q15
+- Chim én | Swallow | Hàn Quốc, truyện Heungbu và Nolbu | Q15
+- Mèo tam thể đồi mồi | Tortoiseshell cat |  | Q15
+- Voi trắng | White elephant | Thái, Miến Điện | Q15
+- Aitvaras |  | Litva | Q15
+- Mắt trăn | Pythons' eyes | người Meitei | Q15
+### Cây cỏ | Plants |  | Q15
+- Quả sồi | Acorns | Bắc Âu | Q15
+- Nấm đỏ | Amanita muscaria | Đức | Q15
+- Tre | Bamboo | Trung Hoa | Q15
+- Cỏ bốn lá | Four-leaf clover |  | Q15
+- Cỏ ba lá Ireland | Shamrock |  | Q15
+- Thạch nam trắng | White heather | Scotland | Q15
+- Đậu phộng | Peanut | ăn trước khi phóng tàu ở JPL | Q15
+### Đồ vật và người | Objects and people |  | Q15
+- Bát cát tường | Ashtamangala | tám vật cát tường Ấn, Phật, Kỳ Na | Q15
+- Ngôi sao trên kho thóc | Barnstar | Mỹ | Q15
+- Kẹo cao su Beemans | Beemans gum | phi công Mỹ | Q15
+- Người quét ống khói | Chimney sweep |  | Q15
+- Sừng may mắn Ý | Corno portafortuna |  | Q15
+- Lưới bắt giấc mơ | Dreamcatcher | người Ojibwe | Q15
+- Gặp nhà sư đi qua | A monk passing through |  | Q15
+- Móng ngựa | Horseshoe |  | Q15
+- Ngọc bích | Jade | Trung Hoa | Q15
+- Tranh người Do Thái cầm đồng xu | Jew with a coin | Ba Lan | Q15
+- Lợn chanh | Lemon pig | Mỹ | Q15
+- Chữ Lộc | The lù | thịnh vượng, Trung Hoa | Q15
+- Mèo vẫy tay | Maneki-neko | Nhật | Q15
+- Chân thỏ | Rabbit's foot |  | Q15
+- Xương ước | Wishbone |  | Q15
+- Chữ Vạn | Swastika | Phật, Kỳ Na, Ấn Độ giáo | Q15
+## Mắt quỷ, mắt ghen | Evil eye | Niềm tin rằng cái nhìn ghen tị gây hại, và các cách tránh theo từng nước | Q17
+### Tên gọi ở các nước | Names |  | Q17
+- Al-ayn |  | Hồi giáo | Q17
+- Nazar |  | Thổ Nhĩ Kỳ, Pakistan | Q17
+- Drishti, kannu |  | Tamil Nadu, Kerala | Q17
+- Disti, drusti |  | Andhra Pradesh, Telangana | Q17
+- Buda |  | Ethiopia | Q17
+- Thiat |  | người Wolof | Q17
+- Kako mati |  | Hy Lạp | Q17
+- Syri i keq |  | Albania | Q17
+- Mal de ojo |  | Tây Ban Nha, Mỹ Latinh | Q17
+- Ojear |  | Nam Mỹ | Q17
+- Mau-olhado, olho gordo |  | Brazil | Q17
+- Paha silmä |  | Phần Lan | Q17
+- Maljo, bad eye |  | Trinidad và Tobago | Q17
+- Najar |  | người Ấn ở Trinidad | Q17
+- Lashon hara |  | lưỡi ác, Do Thái | Q17
+### Vật và ký hiệu tránh mắt quỷ | Amulets |  | Q17
+- Mắt thuỷ tinh xanh | Nazar amulet | Thổ Nhĩ Kỳ | Q17
+- Bàn tay Hamsa | Hamsa, Hand of Fatima, Hand of Mary |  | Q17
+- Cornicello |  | sừng xoắn miền nam Ý | Q17
+- Cimaruta |  | bùa miền nam Ý | Q17
+- Fascinus |  | bùa dương vật La Mã | Q17
+- Chuông gió dương vật | Tintinnabulum | La Mã | Q17
+- Mắt Horus | Eye of Horus | Ai Cập | Q17
+- Muska |  | bùa tam giác Thổ Nhĩ Kỳ | Q17
+- Hoạ tiết thảm kilim | Haç, Çengel, Göz | thập, móc, mắt | Q17
+- Đá sấm | Thunder-stone | Albania | Q17
+- Hình nhân giữ nhà | Dordolec, kukull | Albania | Q17
+- Ta'awiz |  | Pakistan | Q17
+- Kitab |  | Ethiopia | Q17
+- Vòng vỏ ốc | Cowrie bracelet | Senegal | Q17
+- Drishti bommai |  | hình quỷ treo nhà, Ấn Độ | Q17
+- Dây ớt, chanh, lá neem | Chili and lemon | Ấn Độ | Q17
+- Chỉ đỏ | Red string | Do Thái | Q17
+- Vòng Azabache | Azabache | Puerto Rico | Q17
+- Hạt jumbie | Jumbie beads | Trinidad | Q17
+- Mắt trên mũi thuyền | Luzzu eye | Malta | Q17
+- Hạt lam ngọc có lỗ | Blue bead | Assyria | Q17
+- Chậu bảy loại cây | Sete ervas | Brazil | Q17
+- Cây cửu lý hương | Rue |  | Q17
+- Cây harmal | Harmal |  | Q17
+- Đầu Medusa | Medusa, Gorgon | Hy Lạp | Q17
+### Cử chỉ, câu nói, nghi thức | Gestures and rites |  | Q17
+- Ngón tay hình sừng | Mano cornuta |  | Q17
+- Nắm tay hình quả sung | Fig sign |  | Q17
+- Masha'Allah |  | câu khen kèm phúc, Ả Rập | Q17
+- Tabarakallah |  | Hồi giáo | Q17
+- Kinehore, b'li ayin hara |  | câu nói Do Thái | Q17
+- Nhổ nước bọt ba lần | Spitting three times |  | Q17
+- Xematiasma |  | lời cầu gỡ mắt quỷ, Hy Lạp | Q17
+- Thử giọt dầu trong nước | Oil drop test | Hy Lạp | Q17
+- Đốt đinh hương | Clove test | Hy Lạp | Q17
+- Kinh Vaskania | Vaskania prayers | Chính Thống giáo | Q17
+- Nghi thức lửa | Zjarri | Albania | Q17
+- Nazar utarna |  | ớt đỏ, Ấn Độ | Q17
+- Lăn trứng | Egg sweep | Mexico | Q17
+- Chạm vào người bị nhìn | Touching | Mỹ Latinh | Q17
+- Cutting maljo |  | cầu nguyện, Trinidad | Q17
+- Jharay |  | Trinidad | Q17

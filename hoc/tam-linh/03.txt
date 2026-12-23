@@ -14,6 +14,9 @@
 @ A27 | African divination | https://en.wikipedia.org/wiki/African_divination | Wikipedia
 @ A37 | Mo (divination) | https://en.wikipedia.org/wiki/Mo_(divination) | Wikipedia
 @ A15 | Geomancy | https://en.wikipedia.org/wiki/Geomancy | Wikipedia
+@ G5 | Nguyễn Hiến Lê: Kinh dịch - Đạo của người quân tử | https://thuvienlamdong.org.vn/Files/Books/53115.pdf | sách, thư viện tỉnh Lâm Đồng
+@ G11 | List of hexagrams of the I Ching | https://en.wikipedia.org/wiki/List_of_hexagrams_of_the_I_Ching | Wikipedia
+@ H14 | Weton | https://en.wikipedia.org/wiki/Weton | Wikipedia
 ## Bói toán của người Việt |  | Các lối xem bói, xin quẻ, xem ngày quen thuộc ở Việt Nam | A12,A18,A25
 ### Xin quẻ nơi đền chùa |  | hỏi ý thần thánh bằng thẻ, bằng keo | A25,A32
 - Xin xăm (xin thẻ) |  | lắc ống tre cho rơi một thẻ rồi đổi lấy lời giải | A25,A32
@@ -361,3 +364,142 @@
 - Sangoma | sangoma | tên gọi thầy bói ở Nam Phi | A27
 - Inyanga Zulu | izinyanga zokubula | thầy bói qua nhập thần | A27
 - Bói Xhosa | Xhosa divination |  | A27
+## Kinh Dịch: từng quẻ | 易經 | sách bói và triết lý cổ, xếp thành 64 quẻ | G5,G11
+### Bát quái (8 quẻ đơn) | 八卦 |  | G5,G11
+- Quẻ Càn | 乾 | trời, cứng mạnh | G5,G11
+- Quẻ Khôn | 坤 | đất, nhu thuận | G5,G11
+- Quẻ Chấn | 震 | sấm, động | G5,G11
+- Quẻ Tốn | 巽 | gió, vào | G5,G11
+- Quẻ Khảm | 坎 | nước, hiểm trở | G5,G11
+- Quẻ Ly | 離 | lửa, sáng | G5,G11
+- Quẻ Cấn | 艮 | núi, yên tĩnh | G5,G11
+- Quẻ Đoài | 兌 | đầm, vui vẻ | G5,G11
+### 64 quẻ kép | 六十四卦 | theo thứ tự Văn Vương | G11
+- Thuần Càn | 乾 | quẻ 1: sáng tạo | G5,G11
+- Thuần Khôn | 坤 | quẻ 2: tiếp nhận | G5,G11
+- Thuỷ Lôi Truân | 屯 | quẻ 3: khó khăn lúc đầu | G5,G11
+- Sơn Thuỷ Mông | 蒙 | quẻ 4: non dại | G5,G11
+- Thuỷ Thiên Nhu | 需 | quẻ 5: chờ đợi | G5,G11
+- Thiên Thuỷ Tụng | 訟 | quẻ 6: tranh chấp | G5,G11
+- Địa Thuỷ Sư | 師 | quẻ 7: quân đội | G5,G11
+- Thuỷ Địa Tỷ | 比 | quẻ 8: gắn bó | G11
+- Phong Thiên Tiểu Súc | 小畜 | quẻ 9: chế ngự nhỏ | G11
+- Thiên Trạch Lý | 履 | quẻ 10: giẫm bước | G11
+- Địa Thiên Thái | 泰 | quẻ 11: yên ổn | G5,G11
+- Thiên Địa Bĩ | 否 | quẻ 12: bế tắc | G5,G11
+- Thiên Hoả Đồng Nhân | 同人 | quẻ 13: chung lòng với người | G11
+- Hoả Thiên Đại Hữu | 大有 | quẻ 14: có nhiều | G5,G11
+- Địa Sơn Khiêm | 謙 | quẻ 15: khiêm nhường | G11
+- Lôi Địa Dự | 豫 | quẻ 16: hứng khởi | G11
+- Trạch Lôi Tuỳ | 隨 | quẻ 17: đi theo | G11
+- Sơn Phong Cổ | 蠱 | quẻ 18: sửa điều hư hỏng | G5,G11
+- Địa Trạch Lâm | 臨 | quẻ 19: đến gần | G5,G11
+- Phong Địa Quan | 觀 | quẻ 20: xem xét | G5,G11
+- Hoả Lôi Phệ Hạp | 噬嗑 | quẻ 21: cắn đứt | G11
+- Sơn Hoả Bí | 賁 | quẻ 22: vẻ đẹp | G11
+- Sơn Địa Bác | 剝 | quẻ 23: bong rã | G5,G11
+- Địa Lôi Phục | 復 | quẻ 24: trở lại | G5,G11
+- Thiên Lôi Vô Vọng | 无妄 | quẻ 25: vô tư, không dối | G11
+- Sơn Thiên Đại Súc | 大畜 | quẻ 26: chế ngự lớn | G5,G11
+- Sơn Lôi Di | 頤 | quẻ 27: khoé miệng | G11
+- Trạch Phong Đại Quá | 大過 | quẻ 28: vượt trội lớn | G11
+- Thuần Khảm | 坎 | quẻ 29: nước sâu | G11
+- Thuần Ly | 離 | quẻ 30: lửa bám | G11
+- Trạch Sơn Hàm | 咸 | quẻ 31: ảnh hưởng, cảm ứng | G11
+- Lôi Phong Hằng | 恆 | quẻ 32: lâu bền | G5,G11
+- Thiên Sơn Độn | 遯 | quẻ 33: rút lui | G5,G11
+- Lôi Thiên Đại Tráng | 大壯 | quẻ 34: sức mạnh lớn | G11
+- Hoả Địa Tấn | 晉 | quẻ 35: tiến lên | G5,G11
+- Địa Hoả Minh Di | 明夷 | quẻ 36: ánh sáng bị che | G5,G11
+- Phong Hoả Gia Nhân | 家人 | quẻ 37: gia đình | G11
+- Hoả Trạch Khuê | 睽 | quẻ 38: đối nghịch | G11
+- Thuỷ Sơn Kiển | 蹇 | quẻ 39: trở ngại | G11
+- Lôi Thuỷ Giải | 解 | quẻ 40: giải thoát | G11
+- Sơn Trạch Tổn | 損 | quẻ 41: giảm bớt | G11
+- Phong Lôi Ích | 益 | quẻ 42: tăng thêm | G11
+- Trạch Thiên Quải | 夬 | quẻ 43: đột phá | G5,G11
+- Thiên Phong Cấu | 姤 | quẻ 44: gặp gỡ | G5,G11
+- Trạch Địa Tuỵ | 萃 | quẻ 45: tụ họp | G11
+- Địa Phong Thăng | 升 | quẻ 46: đi lên | G11
+- Trạch Thuỷ Khốn | 困 | quẻ 47: khốn cùng | G5,G11
+- Thuỷ Phong Tỉnh | 井 | quẻ 48: cái giếng | G11
+- Trạch Hoả Cách | 革 | quẻ 49: thay đổi lớn | G5,G11
+- Hoả Phong Đỉnh | 鼎 | quẻ 50: cái vạc | G11
+- Thuần Chấn | 震 | quẻ 51: sấm động | G11
+- Thuần Cấn | 艮 | quẻ 52: núi đứng yên | G11
+- Phong Sơn Tiệm | 漸 | quẻ 53: phát triển dần | G11
+- Lôi Trạch Quy Muội | 歸妹 | quẻ 54: gái về nhà chồng | G5,G11
+- Lôi Hoả Phong | 豐 | quẻ 55: dồi dào | G11
+- Hoả Sơn Lữ | 旅 | quẻ 56: người đi xa | G11
+- Thuần Tốn | 巽 | quẻ 57: gió nhẹ | G11
+- Thuần Đoài | 兌 | quẻ 58: vui vẻ | G11
+- Phong Thuỷ Hoán | 渙 | quẻ 59: phân tán | G11
+- Thuỷ Trạch Tiết | 節 | quẻ 60: giới hạn | G5,G11
+- Phong Trạch Trung Phu | 中孚 | quẻ 61: thành thật bên trong | G11
+- Lôi Sơn Tiểu Quá | 小過 | quẻ 62: vượt trội nhỏ | G11
+- Thuỷ Hoả Ký Tế | 既濟 | quẻ 63: đã xong | G5,G11
+- Hoả Thuỷ Vị Tế | 未濟 | quẻ 64: chưa xong | G11
+## Bói ngày sinh Java | Weton, Wetonan | Xem số phận, ngày lành theo lịch Java ở Indonesia | H14
+### Tuần chợ năm ngày | Pasaran |  | H14
+- Legi | Legi, Manis | trắng, hướng đông | H14
+- Pahing | Pahing, Pait | đỏ, hướng nam | H14
+- Pon | Pon, Pethak | vàng, hướng tây | H14
+- Wage | Wage, Cemeng | đen, hướng bắc | H14
+- Kliwon | Kliwon, Asih | màu pha, trung tâm | H14
+### Tuần bảy ngày | Saptawara |  | H14
+- Thứ Hai | Senin |  | H14
+- Thứ Ba | Selasa |  | H14
+- Thứ Tư | Rebo |  | H14
+- Thứ Năm | Kemis |  | H14
+- Thứ Sáu | Jemuwah |  | H14
+- Thứ Bảy | Setu |  | H14
+- Chủ Nhật | Minggu, Ahad |  | H14
+### Chu kỳ Wetonan và Pawukon | Wetonan, Pawukon |  | H14
+- Vòng 35 ngày | Wetonan | ghép tuần 5 ngày với tuần 7 ngày | H14
+- Vòng 210 ngày | Pawukon |  | H14
+- Vòng tám năm | Windu | có lễ cúng slametan khi hết vòng | H14
+- Vòng 120 năm | Kurup |  | H14
+### Mười hai mùa | Pranata mangsa | mùa theo mặt trời, dùng đoán tính người | H14
+- Kaso | Kaso | từ 23.6 | H14
+- Karo | Karo | từ 3.8 | H14
+- Katelu | Katelu | từ 26.8 | H14
+- Kapat | Kapat | từ 19.9 | H14
+- Kalima | Kalima | từ 14.10 | H14
+- Kanem | Kanem | từ 11.11 | H14
+- Kapitu | Kapitu | từ 23.12 | H14
+- Kawolu | Kawolu | từ 4.2 | H14
+- Kasanga | Kasanga | từ 2.3 | H14
+- Kasadasa | Kasadasa | từ 27.3 | H14
+- Desta | Desta | từ 20.4 | H14
+- Saddha | Saddha | từ 13.5 | H14
+### Mười hai tháng trăng Java | Wulan |  | H14
+- Tháng 1 Sura | Sura |  | H14
+- Tháng 2 Sapar | Sapar |  | H14
+- Tháng 3 Mulud | Mulud |  | H14
+- Tháng 4 Bakda Mulud | Bakda Mulud |  | H14
+- Tháng 5 Jumadil Awal | Jumadil Awal |  | H14
+- Tháng 6 Jumadil Akir | Jumadil Akir |  | H14
+- Tháng 7 Rejeb | Rejeb |  | H14
+- Tháng 8 Ruwah | Ruwah |  | H14
+- Tháng 9 Pasa | Pasa |  | H14
+- Tháng 10 Sawal | Sawal |  | H14
+- Tháng 11 Sela | Sela |  | H14
+- Tháng 12 Besar | Besar |  | H14
+### Tám năm trong một windu | Tahun |  | H14
+- Năm Alip | Purwana, Alip |  | H14
+- Năm Ehe | Karyana, Ehe |  | H14
+- Năm Jemawal | Anama, Jemawal |  | H14
+- Năm Je | Lalana, Je |  | H14
+- Năm Dal | Ngawanga, Dal |  | H14
+- Năm Be | Pawaka, Be |  | H14
+- Năm Wawu | Wasana, Wawu |  | H14
+- Năm Jimakir | Swasana, Jimakir |  | H14
+### Bốn loại windu | Windu |  | H14
+- Adi | Adi |  | H14
+- Kunthara | Kunthara |  | H14
+- Sengara | Sengara |  | H14
+- Sancaya | Sancaya |  | H14
+### Ngày quý | Dina Mulya |  | H14
+- Mùng một Sura | Satu Sura | năm mới Java | H14
+- Thứ Ba Kliwon | Anggara Kasih |  | H14
+- Thứ Sáu Legi | Dina Purnama, Jumat Legi | đêm đi hành hương | H14

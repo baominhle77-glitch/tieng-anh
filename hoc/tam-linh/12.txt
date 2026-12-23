@@ -9,6 +9,12 @@
 @ B61 | Cận cảnh lớp học siêu nhân (VnExpress) | https://vnexpress.net/can-canh-lop-hoc-sieu-nhan-2183263.html | báo chí
 @ B62 | Nhân Điện Việt Nam, bài về luân xa | https://nhandien.com.vn/luan-xa-p2/ | trang của môn phái
 @ B67 | Faith healing | https://en.wikipedia.org/wiki/Faith_healing | Wikipedia
+@ I14 | Energy healing modalities | https://thalira.com/blogs/news/energy-healing-modalities | blog
+@ I15 | 10 alternative therapies and modalities | https://eshe.in/2023/05/25/10-alternative-therapies-and-modalities-to-help-you-heal-energise-and-grow/ | tạp chí
+@ I12 | Types of Reiki healing | https://reikiona.pages.dev/what/types-of-reiki-healing/ | blog
+@ I1 | List of forms of alternative medicine | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
+@ I8 | Breathwork | https://en.wikipedia.org/wiki/Breathwork | Wikipedia
+@ I11 | Crystal Guide A-Z | https://www.crystals.com/blogs/news/crystal-guide-a-z | trang bán đá
 ## Chữa lành năng lượng | Energy healing | Các phép cho là truyền, cân bằng năng lượng; chưa có bằng chứng khoa học vững, không thay điều trị y tế | B54,B58
 ### Reiki | Reiki | đặt tay, gốc Nhật, Mikao Usui | B56,B57
 - Usui Reiki Ryōhō Gakkai | Usui Reiki Ryōhō Gakkai | hội gốc | B57
@@ -108,3 +114,102 @@
 - Chữa đền Epidaurus | Epidaurus | Hy Lạp cổ | B67
 - Chữa đền Pergamon | Pergamum |  | B67
 - Cầu nguyện khẳng định | Affirmative prayer |  | B55
+## Các phép chữa lành tinh thần đương đại | Energy healing modalities | Các phép được gọi là chữa lành; không thay điều trị y tế | I14,I15
+### Phép bằng tay và năng lượng |  | không thay điều trị y tế | I14
+- Karuna Reiki | Karuna Reiki | một chương trình dạy Reiki | I12
+- Reiki Lửa Thánh | Holy Fire Reiki | hệ do nơi dạy định nghĩa | I12
+- Reiki Thiên thần | Angelic Reiki |  | I12
+- Tâm lý trị liệu Prana | Pranic Psychotherapy | nhánh cảm xúc của chữa Prana | I14
+- Chữa bằng âm thanh | Sound healing | chuông bát và cồng | I14
+### Phép về niềm tin, ký ức, gia đình |  | không thay điều trị y tế | I15
+- Theta Healing | ThetaHealing | Vianna Stibal | I14,I15
+- Gõ huyệt EFT | EFT Tapping | Gary Craig | I14
+- Xếp chòm sao gia đình | Family Constellation | làm nhóm, tìm tổn thương gia đình | I15
+- Chữa lành đứa trẻ bên trong | Inner child healing | nhìn lại ký ức tuổi thơ | I15
+- Đọc luân xa | Chakra reading |  | I15
+### Phép khác trong danh sách y học thay thế |  | không thay điều trị y tế | I1
+- Liệu pháp nước | Aquatherapy |  | I1
+- Mã hoá | Coding therapy |  | I1
+- Can thiệp tâm - thân | Mind–body intervention |  | I1
+### Các kiểu thở | Breathwork | không thay điều trị y tế | I8
+- Thở thời đại mới | New Age breathwork | Stanislav Grof, Leonard Orr | I8
+- Thở có ý thức | Conscious breathing | tên chung | I8
+- Thở vòng tròn | Circular breathing | người thổi kèn sáo dùng | I8
+## Đá dùng trong chữa bằng pha lê | Crystal healing stones | Từng loại đá và ý nghĩa do người bán đá gán; không thay điều trị y tế | I11
+### Họ thạch anh | Quartz | ý nghĩa theo trang bán đá | I11
+- Thạch anh tím | Amethyst | bình an, tâm linh | I11
+- Thạch anh tím vân chữ V | Chevron Amethyst |  | I11
+- Thạch anh tím hồng | Pink Amethyst |  | I11
+- Thạch anh tím Trapiche | Trapiche Amethyst |  | I11
+- Thạch anh vàng | Citrine | thịnh vượng | I11
+- Thạch anh trong | Clear Quartz | khuếch đại ý nguyện | I11
+- Thạch anh hồng | Rose Quartz | tình yêu | I11
+- Thạch anh khói | Smoky Quartz | vững tâm | I11
+- Thạch anh tóc | Rutilated Quartz | lớn lên về tinh thần | I11
+- Thạch anh tourmaline | Tourmalinated Quartz | che chở | I11
+- Thạch anh Lemuria | Lemurian Quartz | thiền | I11
+- Kim cương Herkimer | Herkimer Diamond |  | I11
+- Cụm tinh thể nhỏ | Druzy Crystals |  | I11
+- Đá mắt hổ | Tiger's Eye | tự tin | I11
+- Aventurine xanh | Green Aventurine | may mắn | I11
+### Họ mã não, ngọc bích thạch | Agate, jasper, chalcedony | ý nghĩa theo trang bán đá | I11
+- Mã não | Agate | vững vàng | I11
+- Mã não ren xanh | Blue Lace Agate | nói năng êm hoà | I11
+- Mã não ren vàng | Yellow Lace Agate |  | I11
+- Mã não hoa | Flower Agate |  | I11
+- Mã não nho | Grape Agate |  | I11
+- Mã não rêu | Moss Agate | sinh sôi | I11
+- Mã não Orca | Orca Agate |  | I11
+- Đá huyết | Bloodstone, Heliotrope | can đảm | I11
+- Hồng mã não | Carnelian | can đảm, sáng tạo | I11
+- Ngọc tuỷ | Chalcedony | cân bằng cảm xúc | I11
+- Lục ngọc tuỷ | Chrysoprase | niềm vui | I11
+- Mã não đen | Onyx | tự chủ | I11
+- Bích thạch | Jasper | nâng đỡ | I11
+- Bích thạch đỏ | Red Jasper |  | I11
+- Bích thạch đại dương | Ocean Jasper |  | I11
+- Bích thạch Picasso | Picasso Jasper |  | I11
+### Đá khác | Other stones | ý nghĩa theo trang bán đá | I11
+- Amazonite | Amazonite | giao tiếp | I11
+- Ngọc xanh biển | Aquamarine | can đảm | I11
+- Aragonite | Aragonite |  | I11
+- Azurite | Azurite | trực giác | I11
+- Tourmaline | Tourmaline |  | I11
+- Tourmaline đen | Black Tourmaline | che chở | I11
+- Calcite xanh | Blue Calcite | thư giãn | I11
+- Calcite cam | Orange Calcite |  | I11
+- Calcite coban | Cobaltoan Calcite |  | I11
+- Cacoxenite | Cacoxenite |  | I11
+- Celestite | Celestite | thiên thần | I11
+- Charoite | Charoite | biến đổi | I11
+- Chrysocolla | Chrysocolla | giao tiếp | I11
+- Fluorite | Fluorite | sáng suốt | I11
+- Ngọc hồng lựu | Garnet | sức sống | I11
+- Hematite | Hematite | vững tâm | I11
+- Howlite | Howlite | kiên nhẫn | I11
+- Ngọc bích | Jade | khôn ngoan, hoà hợp | I11
+- Kunzite | Kunzite | tình yêu | I11
+- Kyanite | Kyanite |  | I11
+- Labradorite | Labradorite | biến đổi, trực giác | I11
+- Đá lưu ly | Lapis Lazuli | khôn ngoan, sự thật | I11
+- Larimar | Larimar | nói năng bình tĩnh | I11
+- Lepidolite | Lepidolite |  | I11
+- Khổng tước thạch | Malachite | biến đổi | I11
+- Moldavite | Moldavite |  | I11
+- Đá mặt trăng | Moonstone | trực giác, chu kỳ trăng | I11
+- Đá mặt trời | Sunstone | niềm vui | I11
+- Đá vỏ chai | Obsidian |  | I11
+- Opal | Opal | sáng tạo | I11
+- Phosphosiderite | Phosphosiderite |  | I11
+- Prehnite | Prehnite |  | I11
+- Pyrite | Pyrite | sung túc, ý chí | I11
+- Rhodochrosite | Rhodochrosite |  | I11
+- Rhodonite | Rhodonite | chữa lành cảm xúc | I11
+- Ruby Fuchsite | Ruby Fuchsite |  | I11
+- Selenite | Selenite | tẩy sạch | I11
+- Serpentine | Serpentine | năng lượng kundalini | I11
+- Shungite | Shungite | được bán để chắn sóng điện | I11
+- Sodalite | Sodalite | lý trí, trực giác | I11
+- Tanzanite | Tanzanite |  | I11
+- Trolleite | Trolleite |  | I11
+- Vanadinite | Vanadinite |  | I11

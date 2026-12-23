@@ -1,0 +1,1626 @@
+@ N1 | List of mythologies | https://en.wikipedia.org/wiki/List_of_mythologies | Wikipedia
+@ N2 | List of Greek deities | https://en.wikipedia.org/wiki/List_of_Greek_deities | Wikipedia
+@ N3 | List of Roman deities | https://en.wikipedia.org/wiki/List_of_Roman_deities | Wikipedia
+@ N4 | List of Egyptian deities | https://en.wikipedia.org/wiki/List_of_Egyptian_deities | Wikipedia
+@ N5 | List of Mesopotamian deities | https://en.wikipedia.org/wiki/List_of_Mesopotamian_deities | Wikipedia
+@ N7 | List of Germanic deities | https://en.wikipedia.org/wiki/List_of_Germanic_deities | Wikipedia
+@ N6 | List of Celtic deities | https://en.wikipedia.org/wiki/List_of_Celtic_deities | Wikipedia
+@ N13 | List of Slavic deities | https://en.wikipedia.org/wiki/List_of_Slavic_deities | Wikipedia
+@ N18 | List of fertility deities | https://en.wikipedia.org/wiki/List_of_fertility_deities | Wikipedia
+@ N14 | List of Lithuanian gods and mythological figures | https://en.wikipedia.org/wiki/List_of_Lithuanian_gods_and_mythological_figures | Wikipedia
+@ N17 | List of nature deities | https://en.wikipedia.org/wiki/List_of_nature_deities | Wikipedia
+@ N15 | List of Japanese deities | https://en.wikipedia.org/wiki/List_of_Japanese_deities | Wikipedia
+@ N11 | List of Aztec gods and supernatural beings | https://en.wikipedia.org/wiki/List_of_Aztec_gods_and_supernatural_beings | Wikipedia
+@ N12 | List of Maya gods and supernatural beings | https://en.wikipedia.org/wiki/List_of_Maya_gods_and_supernatural_beings | Wikipedia
+@ N10 | List of Native American deities | https://en.wikipedia.org/wiki/List_of_Native_American_deities | Wikipedia
+@ N9 | List of African deities | https://en.wikipedia.org/wiki/List_of_African_deities | Wikipedia
+@ N8 | List of Philippine mythological figures | https://en.wikipedia.org/wiki/List_of_Philippine_mythological_figures | Wikipedia
+@ N16 | Indigenous Philippine folk religions | https://en.wikipedia.org/wiki/Indigenous_Philippine_folk_religions | Wikipedia
+## Các hệ thần thoại theo dân tộc và vùng | Mythologies of the world | Kho chuyện về thần linh, nguồn gốc trời đất của từng dân tộc | N1
+### Bản địa Bắc Mỹ | North American Indigenous mythologies |  | N1
+- Thần thoại Abenaki | Abenaki mythology |  | N1
+- Thần thoại Assiniboine | Assiniboine mythology |  | N1
+- Thần thoại Blackfoot | Blackfoot mythology |  | N1
+- Thần thoại Choctaw | Choctaw mythology |  | N1
+- Thần thoại Creek | Creek mythology |  | N1
+- Thần thoại Haida | Haida mythology |  | N1
+- Thần thoại Ho-Chunk | Ho-Chunk mythology |  | N1
+- Thần thoại Hopi | Hopi mythology |  | N1
+- Thần thoại Innu | Innu mythology |  | N1
+- Thần thoại Iroquois | Iroquois mythology |  | N1
+- Thần thoại Lakota | Lakota mythology |  | N1
+- Thần thoại Lenape | Lenape mythology |  | N1
+- Thần thoại Kwakwakaʼwakw | Kwakwakaʼwakw mythology |  | N1
+- Thần thoại Muscogee | Muscogee mythology |  | N1
+- Thần thoại Navajo | Navajo mythology |  | N1
+- Thần thoại Nuu-chah-nulth | Nuu-chah-nulth mythology |  | N1
+- Thần thoại Pawnee | Pawnee mythology |  | N1
+- Thần thoại Tsimshian | Tsimshian mythology |  | N1
+- Thần thoại Ute | Ute mythology |  | N1
+- Thần thoại Zuni | Zuni mythology |  | N1
+- Chuyện kể người Ottawa | Ottawa narratives |  | N1
+- Chuyện kể người Salishan | Salishan narratives |  | N1
+### Bản địa vùng California | Californian traditional narratives | chuyện kể truyền thống từng bộ tộc | N1
+- Thần thoại Cahuilla | Cahuilla mythology |  | N1
+- Thần thoại Miwok | Miwok mythology |  | N1
+- Thần thoại Ohlone | Ohlone mythology |  | N1
+- Chuyện kể người Achomawi | Achomawi traditional narratives |  | N1
+- Chuyện kể người Atsugewi | Atsugewi traditional narratives |  | N1
+- Chuyện kể người Cahto | Cahto traditional narratives |  | N1
+- Chuyện kể người Chemehuevi | Chemehuevi traditional narratives |  | N1
+- Chuyện kể người Chimariko | Chimariko traditional narratives |  | N1
+- Chuyện kể người Chumash | Chumash traditional narratives |  | N1
+- Chuyện kể người Cupeño | Cupeño traditional narratives |  | N1
+- Chuyện kể người Eel River Athapaskan | Eel River Athapaskan traditional narratives |  | N1
+- Chuyện kể người Halchidhoma | Halchidhoma traditional narratives |  | N1
+- Chuyện kể người Hupa | Hupa traditional narratives |  | N1
+- Chuyện kể người Karuk | Karuk traditional narratives |  | N1
+- Chuyện kể người Kawaiisu | Kawaiisu traditional narratives |  | N1
+- Chuyện kể người Kitanemuk | Kitanemuk traditional narratives |  | N1
+- Chuyện kể người Kumeyaay | Kumeyaay traditional narratives |  | N1
+- Chuyện kể người Maidu | Maidu traditional narratives |  | N1
+- Chuyện kể người Mattole | Mattole traditional narratives |  | N1
+- Chuyện kể người Modoc | Modoc traditional narratives |  | N1
+- Chuyện kể người Mohave | Mohave traditional narratives |  | N1
+- Chuyện kể người Mono | Mono traditional narratives |  | N1
+- Chuyện kể người Northern Paiute | Northern Paiute traditional narratives |  | N1
+- Chuyện kể người Luiseño | Luiseño traditional narratives |  | N1
+- Chuyện kể người Pomo | Pomo traditional narratives |  | N1
+- Chuyện kể người Salinan | Salinan traditional narratives |  | N1
+- Chuyện kể người Serrano | Serrano traditional narratives |  | N1
+- Chuyện kể người Shasta | Shasta traditional narratives |  | N1
+- Chuyện kể người Tolowa | Tolowa traditional narratives |  | N1
+- Chuyện kể người Tongva | Tongva traditional narratives |  | N1
+- Chuyện kể người Tubatulabal | Tubatulabal traditional narratives |  | N1
+- Chuyện kể người Wappo | Wappo traditional narratives |  | N1
+- Chuyện kể người Washoe | Washoe traditional narratives |  | N1
+- Chuyện kể người Western Shoshone | Western Shoshone traditional narratives |  | N1
+- Chuyện kể người Wintu-Nomlaki | Wintu-Nomlaki traditional narratives |  | N1
+- Chuyện kể người Wiyot | Wiyot traditional narratives |  | N1
+- Chuyện kể người Yana | Yana traditional narratives |  | N1
+- Chuyện kể người Yokuts | Yokuts traditional narratives |  | N1
+- Chuyện kể người Yuki | Yuki traditional narratives |  | N1
+- Chuyện kể người Yurok | Yurok traditional narratives |  | N1
+### Châu Đại Dương | Oceanian mythologies |  | N1
+- Thần thoại Úc | Australian mythology |  | N1
+- Thần thoại Melanesia | Melanesian mythology |  | N1
+- Thần thoại Micronesia | Micronesian mythology |  | N1
+- Chuyện kể Polynesia | Polynesian narrative |  | N1
+### Văn hóa dân gian theo nước và vùng | Folklore by nation and region | chuyện, tục và niềm tin dân gian | N1
+- Dân gian Albania | Albanian folklore |  | N1
+- Dân gian Mỹ | American folklore |  | N1
+- Dân gian Antigua và Barbuda | Antiguan and Barbudan folklore |  | N1
+- Dân gian Úc | Australian folklore |  | N1
+- Dân gian Azerbaijan | Azerbaijani folklore |  | N1
+- Dân gian Anh | British folklore |  | N1
+- Dân gian Canada | Canadian folklore |  | N1
+- Dân gian Caribê | Caribbean folklore |  | N1
+- Dân gian Trung Hoa | Chinese folklore |  | N1
+- Dân gian Colombia | Colombian folklore |  | N1
+- Dân gian Séc | Czech folklore |  | N1
+- Dân gian Đan Mạch | Danish folklore |  | N1
+- Dân gian Esan | Esan folklore |  | N1
+- Dân gian Estonia | Estonian folklore |  | N1
+- Dân gian Finn | Finn folklore |  | N1
+- Dân gian Pháp | French folklore |  | N1
+- Dân gian Đức | German folklore |  | N1
+- Dân gian Hy Lạp | Greek folklore |  | N1
+- Dân gian Honduras | Honduran folklore |  | N1
+- Dân gian Ấn Độ | Indian folklore |  | N1
+- Dân gian Indonesia | Indonesian folklore |  | N1
+- Dân gian Iran | Iranian folklore |  | N1
+- Dân gian Ireland | Irish folklore |  | N1
+- Dân gian Ý | Italian folklore |  | N1
+- Dân gian Nhật | Japanese folklore |  | N1
+- Dân gian Kalenjin | Kalenjin folklore |  | N1
+- Dân gian Hàn | Korean folklore |  | N1
+- Dân gian Kosovo | Kosovar folklore |  | N1
+- Dân gian Lào | Lao folklore |  | N1
+- Dân gian Vùng Đất Thấp | Low Countries folklore |  | N1
+- Dân gian Malaysia | Malaysian folklore |  | N1
+- Dân gian Malta | Maltese folklore |  | N1
+- Dân gian Mexico | Mexican folklore |  | N1
+- Dân gian Bắc Âu | Nordic folklore |  | N1
+- Dân gian Qatar | Qatari folklore |  | N1
+- Dân gian La Mã | Roman folklore |  | N1
+- Dân gian Romania | Romanian folklore |  | N1
+- Dân gian Nga | Russian folklore |  | N1
+- Dân gian Rwanda | Rwandan folklore |  | N1
+- Dân gian El Salvador | Salvadoran folklore |  | N1
+- Dân gian Sarajevo | Sarajevan folklore |  | N1
+- Dân gian Serbia | Serbian folklore |  | N1
+- Dân gian Nam Phi | South African folklore |  | N1
+- Dân gian Tây Ban Nha | Spanish folklore |  | N1
+- Dân gian Thụy Sĩ | Swiss folklore |  | N1
+- Dân gian Thái | Thai folklore |  | N1
+- Dân gian Thổ Nhĩ Kỳ | Turkish folklore |  | N1
+- Dân gian Uganda | Ugandan folklore |  | N1
+- Dân gian Ukraina | Ukrainian folklore |  | N1
+### Khái niệm nghiên cứu thần thoại | Mythology concepts |  | N1
+- Thần thoại khảo cổ | Archaeomythology |  | N1
+- Thần thoại kiến trúc | Architectural mythology |  | N1
+- Thần thoại sáng thế | Creation myths |  | N1
+- Vật thần thoại | Mythological objects |  | N1
+- Anh hùng văn hóa | Culture heroes |  | N1
+- Sử thi dân gian | World folk-epics |  | N1
+- Sinh vật huyền thoại | Legendary creatures |  | N1
+- Thần thoại quốc gia | National myth |  | N1
+- Sáng tác thần thoại | Mythopoeia |  | N1
+## Thần linh Hy Lạp cổ | Greek deities | Các vị thần trong thần thoại và đạo thờ Hy Lạp cổ | N2
+### Các vị thần Olympus và thần lớn | Olympians and major gods |  | N2
+- Zeus |  | vua các vị thần | N2
+- Hera |  | vợ Zeus, hoàng hậu các thần | N2
+- Poseidon |  | thần biển | N2
+- Demeter |  | nữ thần nông nghiệp | N2
+- Athena |  | nữ thần chiến trận, bảo trợ nghề thủ công | N2
+- Apollo |  | thần chữa lành, âm nhạc, tiên tri | N2
+- Artemis |  | nữ thần săn bắn và nơi hoang dã | N2
+- Ares |  | thần chiến tranh | N2
+- Aphrodite |  | nữ thần tình yêu và sắc đẹp | N2
+- Hephaestus |  | thần lửa và nghề kim khí | N2
+- Hermes |  | sứ giả của các thần | N2
+- Dionysus |  | thần rượu nho và cơn say | N2
+- Hestia |  | nữ thần bếp lửa | N2
+- Hades | Plouton | cai quản âm phủ và người chết | N2
+- Persephone |  | nữ hoàng âm phủ | N2
+### Các Titan và họ hàng | Titans | lớp thần đời trước Zeus | N2
+- Cronus |  | Titan út, cai trị trước Zeus | N2
+- Rhea |  | mẹ các thần Olympus | N2
+- Oceanus |  | dòng sông bao quanh trái đất | N2
+- Tethys |  | vợ Oceanus | N2
+- Hyperion |  | cha của Mặt Trời, Mặt Trăng, Bình Minh | N2
+- Theia |  | mẹ của Helios, Selene, Eos | N2
+- Coeus |  | cha của Leto và Asteria | N2
+- Phoebe |  | bà của Apollo và Artemis | N2
+- Crius |  | chồng Eurybia | N2
+- Iapetus |  | cha Prometheus và Atlas | N2
+- Mnemosyne |  | ký ức, mẹ các nàng Muse | N2
+- Themis |  | luật thiêng cổ xưa | N2
+- Atlas |  | vác bầu trời | N2
+- Prometheus |  | tạo loài người, mang lửa tới | N2
+- Epimetheus |  | người nhận Pandora | N2
+- Menoetius |  | con Iapetus, bị Zeus phạt | N2
+- Asteria |  | mẹ của Hecate | N2
+- Metis |  | vợ đầu của Zeus | N2
+- Styx |  | nữ thần sông Styx | N2
+### Các thần nguyên thủy | Primordial deities |  | N2
+- Chaos |  | hữu thể đầu tiên theo Hesiod | N2
+- Gaia |  | nữ thần đất | N2
+- Uranus |  | bầu trời | N2
+- Nyx |  | đêm | N2
+- Erebus |  | bóng tối | N2
+- Eros |  | thần tình yêu | N2
+- Aether |  | ánh sáng tầng trời trên | N2
+- Hemera |  | nữ thần ban ngày | N2
+- Tartarus |  | vực sâu dưới âm phủ | N2
+- Pontus |  | biển cả | N2
+- Chronos |  | thời gian | N2
+### Thần trời, biển, sông núi | Sky, sea and rustic deities |  | N2
+- Helios |  | thần Mặt Trời | N2
+- Selene |  | nữ thần Mặt Trăng | N2
+- Eos |  | nữ thần bình minh | N2
+- Iris |  | sứ giả, cầu vồng | N2
+- Nereus |  | thần biển, cha các Nereid | N2
+- Nereids |  | năm mươi nàng tiên biển | N2
+- Phorcys |  | thần biển đời đầu | N2
+- Thaumas |  | thần biển, cha của Iris | N2
+- Ceto |  | nữ thần biển, mẹ các quái vật | N2
+- Thetis |  | tiên biển, mẹ Achilles | N2
+- Leucothea |  | nữ thần biển, trước là Ino | N2
+- Achelous |  | thần sông Achelous | N2
+- Pan |  | thần của người chăn cừu, dê | N2
+- Muses |  | các nữ thần gợi hứng cho thi sĩ | N2
+- Hecate |  | gắn với hồn ma và phép thuật | N2
+## Thần linh La Mã cổ | Roman deities | Các thần được thờ ở La Mã, có vị rất nhỏ lo một việc riêng | N3
+### Các thần lớn | Major deities |  | N3
+- Jupiter |  | vua các thần, trời và giông bão | N3
+- Juno |  | nữ hoàng các thần, hôn nhân | N3
+- Minerva |  | trí tuệ, chiến trận, thủ công | N3
+- Mars |  | chiến tranh, cha của Romulus | N3
+- Venus |  | tình yêu, sắc đẹp, vườn tược | N3
+- Neptune |  | biển, động đất, ngựa | N3
+- Mercury |  | sứ giả, dẫn linh hồn | N3
+- Apollo |  | thơ, nhạc, lời sấm | N3
+- Diana |  | săn bắn, mặt trăng, sinh nở | N3
+- Vulcan |  | lò rèn và lửa | N3
+- Vesta |  | bếp lửa thiêng | N3
+- Ceres |  | mùa màng | N3
+- Bacchus |  | thần rượu nho | N3
+- Saturn |  | mùa màng, cha Jupiter | N3
+- Janus |  | thần hai mặt, khởi đầu và cửa | N3
+- Quirinus |  | thần chiến trận Sabine, Romulus được phong thần | N3
+- Pluto |  | cai quản người chết | N3
+- Proserpina |  | nữ hoàng người chết, mùa xuân | N3
+- Cupid |  | thần tình yêu | N3
+- Aesculapius |  | y khoa và sức khỏe | N3
+- Sol | Sol Invictus | thần Mặt Trời | N3
+- Luna |  | nữ thần Mặt Trăng | N3
+- Aurora |  | bình minh | N3
+- Bellona |  | nữ thần chiến tranh | N3
+- Cybele | Magna Mater | nữ thần du nhập, Mẹ Lớn | N3
+- Mithras |  | được binh lính sùng bái | N3
+- Fortuna |  | vận may | N3
+- Victoria |  | chiến thắng | N3
+- Caelus |  | thần trời trước Jupiter | N3
+- Terra Mater | Tellus | đất | N3
+### Thần nhà cửa và tổ tiên | Household deities |  | N3
+- Lares |  | thần nhà | N3
+- Penates |  | thần nhà | N3
+- Manes |  | hồn người đã khuất | N3
+- Lemures |  | hồn ma dữ | N3
+- Cardea |  | bản lề cửa | N3
+- Portunus |  | chìa khóa và cửa | N3
+- Terminus |  | ranh giới đất | N3
+- Stata Mater |  | ngăn hỏa hoạn | N3
+- Fornax |  | gắn với lễ lò nướng Fornacalia | N3
+### Thần sinh nở và trẻ nhỏ | Deities of birth and childhood |  | N3
+- Lucina |  | sinh nở | N3
+- Carmenta |  | sinh nở và tiên tri | N3
+- Carmentes |  | hai nữ thần sinh nở | N3
+- Nixi |  | các nữ thần sinh nở | N3
+- Intercidona |  | sinh nở, biểu tượng cái rìu | N3
+- Pilumnus |  | bảo vệ trẻ mới sinh | N3
+- Picumnus |  | sinh sôi và trẻ nhỏ | N3
+- Levana |  | việc nhận con mới sinh | N3
+- Vagitanus |  | mở tiếng khóc đầu đời | N3
+- Rumina |  | mẹ cho con bú | N3
+- Nascio |  | sự ra đời | N3
+- Deverra |  | chổi thanh tẩy, bà đỡ | N3
+- Mena |  | kinh nguyệt và sinh sản | N3
+- Mana Genita |  | trẻ nhỏ chết yểu | N3
+- Postverta |  | sinh nở và quá khứ | N3
+- Juventas |  | tuổi trẻ | N3
+- Bona Dea |  | phụ nữ, sinh sản, chữa lành | N3
+### Thần đồng ruộng, rừng và gia súc | Agricultural and woodland deities |  | N3
+- Faunus |  | đàn gia súc | N3
+- Silvanus |  | rừng cây | N3
+- Flora |  | hoa | N3
+- Pomona |  | cây ăn trái | N3
+- Vertumnus |  | bốn mùa và vườn | N3
+- Pales |  | người chăn và đàn vật | N3
+- Bubona |  | gia súc | N3
+- Mellona |  | ong | N3
+- Consus |  | kho thóc | N3
+- Robigo | Robigus | bệnh của lúa | N3
+- Sterquilinus |  | phân bón | N3
+- Annona |  | nguồn thóc của Rome | N3
+- Dea Dia |  | sinh trưởng | N3
+- Liber |  | rượu nho và tự do | N3
+- Libera |  | nữ thần đi cặp với Liber | N3
+- Lupercus |  | người chăn và sói | N3
+- Inuus |  | sinh sôi của vật nuôi | N3
+- Faustitas |  | bảo vệ vật nuôi | N3
+- Verminus |  | giun bệnh ở gia súc | N3
+- Molae |  | việc xay bột | N3
+- Priapus |  | canh giữ vườn | N3
+- Picus |  | thần chim gõ kiến biết tiên tri | N3
+- Feronia |  | đất hoang và người được giải phóng | N3
+- Vacuna |  | nghỉ ngơi sau mùa gặt | N3
+- Abundantia |  | dồi dào thịnh vượng | N3
+### Thần nước, gió và thời tiết | Water and weather deities |  | N3
+- Fontus | Fons | giếng và suối | N3
+- Juturna |  | suối phun | N3
+- Tiberinus |  | sông Tiber | N3
+- Volturnus |  | thần nước | N3
+- Salacia |  | nước biển, vợ Neptune | N3
+- Venilia |  | nữ thần biển | N3
+- Lympha |  | thần nước ngọt | N3
+- Egeria |  | tiên nước | N3
+- Camenae |  | nước và tiên tri | N3
+- Tempestas |  | giông bão | N3
+- Fulgora |  | tia chớp | N3
+- Summanus |  | sấm ban đêm | N3
+- Venti |  | các thần gió | N3
+- Mefitis |  | hơi độc từ đất | N3
+- Cloacina |  | cống rãnh thành Rome | N3
+### Thần số mệnh, cái chết và âm phủ | Fate, death and underworld |  | N3
+- Parcae |  | ba nữ thần số mệnh | N3
+- Nona |  | kéo sợi chỉ đời | N3
+- Decima |  | đo sợi chỉ đời | N3
+- Morta |  | cắt sợi chỉ đời | N3
+- Dis Pater |  | của cải và âm phủ | N3
+- Di inferi |  | các thần âm phủ | N3
+- Libitina |  | cái chết và tang lễ | N3
+- Mors |  | cái chết | N3
+- Viduus |  | tách hồn khỏi xác | N3
+- Naenia |  | khúc ca than khóc | N3
+- Necessitas |  | định mệnh | N3
+- Dea Tacita |  | nữ thần im lặng của người chết | N3
+- Soranus |  | thần âm phủ | N3
+- Trivia |  | ngã ba đường và phép thuật | N3
+- Somnus |  | giấc ngủ | N3
+- Nox |  | đêm | N3
+- Scotus |  | bóng tối | N3
+- Senectus |  | tuổi già | N3
+### Thần đức tính và khái niệm | Personifications | điều trừu tượng được thờ như thần | N3
+- Aequitas |  | công bằng | N3
+- Aeternitas |  | vĩnh cửu | N3
+- Clementia |  | khoan dung | N3
+- Concordia |  | hòa thuận | N3
+- Discordia |  | bất hòa | N3
+- Disciplina |  | kỷ luật | N3
+- Fama |  | tiếng tăm và lời đồn | N3
+- Felicitas |  | may mắn, thành công | N3
+- Fides |  | trung tín | N3
+- Justitia |  | công lý | N3
+- Libertas |  | tự do | N3
+- Liberalitas |  | rộng rãi | N3
+- Invidia |  | ganh ghét | N3
+- Pax |  | hòa bình | N3
+- Pietas |  | bổn phận | N3
+- Providentia |  | lo xa | N3
+- Pudicitia |  | tiết hạnh | N3
+- Salus |  | an lành của dân | N3
+- Securitas |  | an toàn | N3
+- Spes |  | hy vọng | N3
+- Suadela |  | thuyết phục | N3
+- Veritas |  | sự thật | N3
+- Virtus |  | sức mạnh quân đội | N3
+- Voluptas |  | khoái lạc | N3
+- Roma |  | nhà nước La Mã | N3
+- Cura |  | nỗi lo, nặn ra con người | N3
+### Thần lo việc riêng khác | Other functional deities |  | N3
+- Febris |  | cơn sốt | N3
+- Dea Tertiana, Dea Quartana |  | sốt cách nhật | N3
+- Carna |  | bảo vệ nội tạng | N3
+- Meditrina |  | chữa lành | N3
+- Angerona |  | làm dịu đau buồn | N3
+- Angitia |  | nữ thần rắn | N3
+- Laverna |  | bảo trợ kẻ trộm | N3
+- Fascinus |  | chặn mắt ghen tị | N3
+- Averruncus |  | tránh tai ương | N3
+- Aius Locutius |  | tiếng thần báo giặc Gaul | N3
+- Anna Perenna |  | vòng quay của năm | N3
+- Antevorta |  | tương lai | N3
+- Sancus |  | trung thành và lời thề | N3
+- Dius Fidius |  | lời thề | N3
+- Moneta |  | ký ức | N3
+- Lua |  | nhận vũ khí chiến lợi phẩm | N3
+- Nerio |  | chiến tranh, vợ Mars | N3
+- Vica Pota |  | chiến thắng, tranh tài | N3
+- Talasius |  | hôn nhân | N3
+- Agenoria |  | sự hoạt động | N3
+- Nemesis |  | báo ứng | N3
+- Vediovus | Veiovis | thần đối nghịch Jupiter | N3
+- Virbius |  | thần rừng | N3
+- Epona |  | ngựa, gốc Gaul | N3
+## Thần linh Ai Cập cổ | Egyptian deities | Các thần của Ai Cập thời các Pharaoh | N4
+### Các nam thần chính | Major gods |  | N4
+- Ra |  | thần Mặt Trời hàng đầu, đấng tạo dựng | N4
+- Osiris |  | cái chết và tái sinh, cai quản Duat | N4
+- Horus |  | trời và vương quyền, đầu chim ưng | N4
+- Set |  | sa mạc, bạo lực, thù của Horus | N4
+- Anubis |  | tang lễ, bảo vệ người chết | N4
+- Thoth |  | chữ viết và tri thức | N4
+- Amun |  | tạo dựng, bảo trợ Thebes | N4
+- Ptah |  | tạo dựng, thợ thủ công, Memphis | N4
+- Atum |  | tạo dựng, thần mặt trời | N4
+- Aten |  | đĩa mặt trời thời Akhenaten | N4
+- Geb |  | thần đất | N4
+- Shu |  | gió và không khí | N4
+- Khepri |  | mặt trời buổi sáng, hình bọ hung | N4
+- Khnum |  | đầu cừu, lo nước lũ sông Nile | N4
+- Khonsu |  | thần mặt trăng | N4
+- Sobek |  | thần cá sấu | N4
+- Bes |  | thần lùn bảo vệ trẻ em | N4
+- Min |  | sinh sản | N4
+- Montu |  | chiến tranh và mặt trời | N4
+- Maahes |  | thần sư tử | N4
+- Nefertem |  | hoa sen lúc mặt trời mọc | N4
+- Onuris |  | chiến tranh và săn bắn | N4
+### Các nữ thần chính | Major goddesses |  | N4
+- Isis |  | vợ Osiris, tang lễ và phép thuật | N4
+- Hathor |  | trời, tình yêu, âm nhạc | N4
+- Bastet |  | thần mèo bảo vệ, ở Bubastis | N4
+- Sekhmet |  | sư tử cái, chiến tranh và dịch bệnh | N4
+- Maat |  | sự thật và trật tự vũ trụ | N4
+- Nut |  | bầu trời | N4
+- Nephthys |  | khóc thương Osiris | N4
+- Neith |  | tạo dựng, săn bắn, ở Sais | N4
+- Mut |  | vợ Amun | N4
+- Amunet |  | nữ thần đi cặp với Amun | N4
+- Anuket |  | thác nước biên giới phía nam | N4
+- Heqet |  | thần ếch giúp sinh nở | N4
+- Nekhbet |  | kền kền, Thượng Ai Cập | N4
+- Wadjet |  | rắn hổ mang, Hạ Ai Cập | N4
+- Tefnut |  | hơi ẩm, sư tử cái | N4
+### Các thần nhỏ và linh vật | Minor deities |  | N4
+- Apis |  | bò thiêng ở Memphis | N4
+- Mnevis |  | bò thiêng ở Heliopolis | N4
+- Imhotep |  | thầy thuốc, kiến trúc sư được phong thần | N4
+- Ammit |  | nuốt linh hồn bị kết tội | N4
+- Akhty |  | thần chân trời | N4
+- Abtu |  | thần cá trước thuyền Ra | N4
+- Anet |  | thần cá trước thuyền Ra | N4
+- Babi |  | thần khỉ đầu chó | N4
+- Banebdjedet |  | thần cừu ở Mendes | N4
+- Bata |  | thần bò | N4
+- Dedun |  | thần Nubia về trầm hương | N4
+- Duamutef |  | con của Horus | N4
+- Imsety |  | con của Horus | N4
+- Hapi |  | nước lũ sông Nile | N4
+- Heka |  | phép thuật | N4
+- Hermanubis |  | hợp nhất Hermes và Anubis | N4
+- Hu |  | quyền lực của lời nói | N4
+- Iah |  | thần mặt trăng | N4
+- Kebechet |  | giúp việc ướp xác | N4
+- Mehen |  | rắn canh thuyền của Ra | N4
+- Nehebkau |  | rắn bảo vệ | N4
+- Serket |  | bọ cạp, chữa lành và che chở | N4
+- Sepa |  | con rết, chống rắn cắn | N4
+- Serapis |  | hợp nhất Osiris và Apis | N4
+- Seshat |  | chữ viết và ghi chép | N4
+- Sokar |  | nghĩa địa Memphis | N4
+- Sopdu |  | trời phía đông | N4
+- Tayt |  | dệt vải | N4
+- Tenemu |  | nữ thần tạo dựng | N4
+- Wepwawet |  | chó rừng, chiến trận | N4
+- Meret |  | âm nhạc | N4
+- Meskhenet |  | sinh nở | N4
+- Hatmehit |  | thần cá ở Mendes | N4
+- Mafdet |  | diệt vật nguy hiểm | N4
+- Shed |  | cứu người khỏi hiểm nguy | N4
+- Qetesh |  | gốc Syria-Canaan, tình dục | N4
+- Astarte |  | nữ thần chiến trận gốc Syria | N4
+- Anat |  | chiến tranh và sinh sản, gốc Syria | N4
+- Baal |  | thần bão gốc Syria-Canaan | N4
+- Yam |  | thần biển gốc Syria | N4
+## Thần linh Lưỡng Hà cổ | Mesopotamian deities | Thần của người Sumer, Akkad, Babylon và Assyria | N5
+### Các thần lớn | Major deities |  | N5
+- An | Anu | thần trời tối cao | N5
+- Enlil |  | đứng đầu, gió và bão | N5
+- Enki | Ea | nước ngọt ngầm và trí khôn | N5
+- Marduk |  | thần quốc gia Babylon | N5
+- Ashur |  | thần tối cao của Assyria | N5
+- Inanna | Ishtar | tình yêu và chiến tranh | N5
+- Nanna | Sin | thần mặt trăng | N5
+- Utu | Shamash | mặt trời và công lý | N5
+- Ninhursag |  | thần mẹ, sinh nở | N5
+- Nabu |  | thư lại và chữ viết | N5
+- Ninurta |  | chiến binh, bảo trợ nghề nông | N5
+- Nergal |  | âm phủ, chiến tranh và dịch bệnh | N5
+- Ereshkigal |  | nữ hoàng âm phủ | N5
+- Dumuzid | Tammuz | thần chăn cừu, chồng Inanna | N5
+- Ishkur | Adad | bão và mưa | N5
+- Gula |  | nữ thần chữa lành | N5
+- Bau |  | nữ thần Lagash | N5
+- Nisaba |  | lúa gạo rồi thành chữ viết | N5
+- Nanshe |  | bói toán, người nghèo, Lagash | N5
+- Nanaya |  | tình yêu | N5
+- Ninlil |  | vợ Enlil | N5
+- Ninshubur |  | tể tướng của Inanna | N5
+- Ishtaran |  | quan tòa thần ở Der | N5
+- Ninazu |  | chiến binh, gắn âm phủ | N5
+- Zababa |  | chiến tranh, ở Kish | N5
+### Các hữu thể nguyên thủy | Primordial beings |  | N5
+- Tiamat |  | nước nguyên thủy, mẹ các quái vật | N5
+- Abzu |  | nước ngầm nguyên thủy | N5
+- Nammu |  | nữ thần nguyên thủy, mẹ Enki | N5
+- Anshar |  | cha của Anu | N5
+- Kishar |  | đi cặp với Anshar | N5
+- Alala |  | tổ tiên của Anu | N5
+- Ki |  | trái đất | N5
+- Enmesharra |  | thần nhỏ ở âm phủ | N5
+### Thần lo việc riêng và thần từng thành | Minor and city deities |  | N5
+- Ninkasi |  | bia | N5
+- Gibil |  | lửa | N5
+- Nusku |  | lửa và ánh sáng | N5
+- Aya |  | bình minh, vợ Shamash | N5
+- Antu |  | vợ Anu | N5
+- Sarpanit |  | vợ Marduk | N5
+- Shala |  | mưa, vợ Adad | N5
+- Ningal |  | vợ Nanna | N5
+- Asarluhi |  | phép thuật, nhập vào Marduk | N5
+- Damu |  | chữa lành, con Gula | N5
+- Gunura |  | chữa lành | N5
+- Ezina |  | thóc lúa | N5
+- Lahar |  | cừu | N5
+- Sumugan |  | thú bốn chân | N5
+- Enbilulu |  | tưới tiêu | N5
+- Enkimdu |  | đê và kênh | N5
+- Ennugi |  | mương và kênh | N5
+- Emesh |  | thần nông trong bài thơ Sumer | N5
+- Enten |  | thần chăn nuôi trong bài thơ Sumer | N5
+- Erra |  | dịch bệnh và bạo lực | N5
+- Erragal |  | thần bão | N5
+- Belet-Seri |  | thư lại âm phủ | N5
+- Bitu |  | gác cổng âm phủ | N5
+- Ningishzida |  | thần âm phủ | N5
+- Geshtinanna |  | em gái Dumuzid | N5
+- Bilgames | Gilgamesh | vua Uruk được phong thần | N5
+- Lugalbanda |  | vua Uruk được phong thần | N5
+- Ninsun |  | mẹ Gilgamesh | N5
+- Siduri |  | bà chủ quán trong Gilgamesh | N5
+- Hendursaga |  | gác đêm đường phố | N5
+- Ishum |  | gác đêm, che chở | N5
+- Idlurugu |  | thử tội bằng sông | N5
+- Isimud |  | sứ giả hai mặt của Enki | N5
+- Ilabrat |  | người hầu cận của Anu | N5
+- Kakka |  | sứ của Anu và Anshar | N5
+- Bunene |  | đánh xe cho Utu | N5
+- Kittum |  | sự thật | N5
+- Misharu |  | công lý | N5
+- Mandanu |  | quan tòa thần | N5
+- Kusu |  | nghi lễ thanh tẩy | N5
+- Ningirima |  | thần chú, nước và cá | N5
+- Ninmada |  | người dụ rắn | N5
+- Kanisurra |  | bà chủ các nữ phù thủy | N5
+- Mamu |  | giấc mơ | N5
+- Manzat |  | cầu vồng | N5
+- Martu |  | hiện thân dân du mục | N5
+- Nungal |  | nhà tù | N5
+- Ninegal |  | cung điện | N5
+- Ninmug |  | thợ kim khí | N5
+- Ninigizibara |  | cây đàn hạc được phong thần | N5
+- Ninsianna |  | sao Kim | N5
+- Pabilsag |  | gắn chòm Nhân Mã | N5
+- Lugal-irra và Meslamta-ea |  | đôi thần canh cổng, Song Tử | N5
+- Sirsir |  | người đi biển | N5
+- Shara |  | chiến binh, thành Umma | N5
+- Shullat và Hanish |  | hai thần song đôi hủy diệt | N5
+- Lisin |  | thần mẹ | N5
+- Mami |  | thần mẹ | N5
+- Nintu |  | thần mẹ sinh nở | N5
+- Ninmena |  | sinh nở | N5
+- Aruru |  | cây cỏ, sau nhập Ninhursag | N5
+- Gatumdug |  | thần mẹ của Lagash | N5
+- Ashgi |  | thần chính thành Adab | N5
+- Numushda |  | thần thành Kazallu | N5
+- Ilaba |  | thời Sargon | N5
+- Laguda |  | Vịnh Ba Tư | N5
+- Ningikuga |  | lau sậy và đầm lầy | N5
+- Ninpumuna |  | suối nước mặn | N5
+- Ninhegal |  | dồi dào, ở Sippar | N5
+- Ninkilim |  | gắn với loài cầy | N5
+## Thần linh Bắc Âu và Germanic | Germanic and Norse deities | Thần của người Bắc Âu và các bộ tộc Germanic cổ | N7
+### Nam thần | Gods | hai nhóm chính là Æsir và Vanir | N7
+- Odin |  | đứng đầu nhóm Æsir | N7
+- Thor |  | thần sấm | N7
+- Týr |  | nhóm Æsir, tên gốc ngày thứ Ba | N7
+- Loki |  | kẻ tinh quái | N7
+- Baldr |  | nhóm Æsir | N7
+- Freyr |  | nhóm Vanir | N7
+- Njörðr |  | nhóm Vanir | N7
+- Heimdallr |  | nhóm Æsir | N7
+- Bragi |  | thơ ca | N7
+- Forseti |  | nhóm Æsir | N7
+- Höðr |  | nhóm Æsir | N7
+- Hœnir |  | nhóm Æsir | N7
+- Hermóðr |  | nhóm Æsir | N7
+- Lóðurr |  | chưa rõ thuộc nhóm nào | N7
+- Máni |  | mặt trăng | N7
+- Mímir |  | người ghi nhớ | N7
+- Meili |  | nhóm Æsir | N7
+- Móði và Magni |  | can đảm và sức mạnh | N7
+- Ullr |  | nhóm Æsir | N7
+- Váli |  | nhóm Æsir | N7
+- Viðarr |  | nhóm Æsir | N7
+- Vili |  | nhóm Æsir | N7
+- Vé |  | nhóm Æsir | N7
+- Óðr |  | nhóm Vanir | N7
+- Dagr |  | ban ngày | N7
+- Dellingr |  | rạng đông | N7
+- Byggvir |  | tên nghĩa là lúa mạch | N7
+- Tuisto |  | thần sinh từ đất, theo Germania | N7
+- Mannus |  | tổ tiên loài người | N7
+- Alcis |  | nêu trong sách Germania | N7
+- Saxnōt |  | có trong gia phả hoàng tộc | N7
+### Nữ thần | Goddesses |  | N7
+- Freyja |  | nhóm Vanir | N7
+- Frigg |  | vợ Odin | N7
+- Iðunn |  | vợ Bragi | N7
+- Sif |  | vợ Thor | N7
+- Sigyn |  | vợ Loki | N7
+- Nanna |  | vợ Baldr | N7
+- Norns (Urðr, Verðandi, Skuld) |  | ba nữ thần định số mệnh | N7
+- Sól | Sunna | mặt trời | N7
+- Skaði |  | gốc Jötunn | N7
+- Gerðr |  | gốc Jötunn, vợ Freyr | N7
+- Rán |  | gốc Jötunn, vợ Ægir | N7
+- Rindr |  | gốc Jötunn | N7
+- Eir |  | nhóm Æsir | N7
+- Fulla |  | nhóm Æsir | N7
+- Gefjun |  | tên liên quan việc cho | N7
+- Gersemi |  | nhóm Vanir | N7
+- Hnoss |  | tên nghĩa là kho báu | N7
+- Gná |  | nhóm Æsir | N7
+- Gullveig |  | còn tranh cãi | N7
+- Hlín |  | nhóm Æsir | N7
+- Ilmr |  | tên nghĩa là hương thơm | N7
+- Irpa |  | trong saga Iceland | N7
+- Lofn |  | nhóm Æsir | N7
+- Njörun |  | nhóm Æsir | N7
+- Sága |  | nhóm Æsir | N7
+- Sjöfn |  | tên nghĩa là tình yêu | N7
+- Snotra |  | tên nghĩa là khôn khéo | N7
+- Syn |  | tên nghĩa là từ chối | N7
+- Þrúðr |  | tên nghĩa là sức mạnh | N7
+- Þorgerðr Hölgabrúðr |  | cô dâu của Hölgi | N7
+- Vár |  | nhóm Æsir | N7
+- Vör |  | nhóm Æsir | N7
+- Bil |  | còn tranh cãi | N7
+- Beyla |  | đi cặp với Byggvir | N7
+- Nerthus |  | nêu trong sách Germania | N7
+- Ēostre |  | Bede gắn với lễ Phục Sinh | N7
+- Hretha |  | nêu trong De temporum ratione | N7
+- Baduhenna |  | nữ thần chiến trận, theo Tacitus | N7
+- Tamfana |  | nêu trong sách Germania | N7
+- Hludana |  | có trên bia đá cúng | N7
+- Hariasa |  | có trên bia đá Cologne | N7
+- Sandraudiga |  | bia đá ở Bắc Brabant | N7
+- Vihansa |  | chiến tranh, bia đá ở Bỉ | N7
+- Haeva |  | bia cúng ở Hà Lan | N7
+- Sinthgunt |  | trong thần chú Merseburg | N7
+- Idis |  | trong thần chú Merseburg | N7
+- Zisa |  | có thể họ hàng với Tyr | N7
+### Thần bị xem là hư cấu hoặc nghi vấn | Purported deities | do người đời sau đặt ra hoặc suy từ tên đất | N7
+- Frau Berchta |  | do Grimm đề xuất | N7
+- Holda |  | do Grimm đề xuất | N7
+- Astrild |  | sáng tác thời Baroque | N7
+- Biel |  | suy từ tên đất | N7
+- Jecha |  | suy từ tên đất | N7
+- Lahra |  | suy từ tên đất | N7
+- Reto |  | suy từ tên đất | N7
+- Stuffo |  | suy từ tên đất | N7
+## Thần linh Celtic | Celtic deities | Thần của người Celtic ở Gaul, Anh, Ireland, xứ Wales | N6
+### Gaul và Anh cổ: nam thần | Gaulish and Brittonic gods |  | N6
+- Cernunnos |  | vị thần có sừng hươu | N6
+- Taranis |  | sấm | N6
+- Toutatis |  | che chở bộ tộc | N6
+- Belenus |  | chữa lành | N6
+- Ogmios |  | tài hùng biện | N6
+- Sucellus |  | nông nghiệp và rượu | N6
+- Grannus |  | chữa lành | N6
+- Borvo |  | suối chữa lành | N6
+- Maponos |  | tuổi trẻ | N6
+- Nodens |  | chữa lành, chó, săn bắn | N6
+- Lenus |  | chữa lành | N6
+- Loucetios |  | sấm | N6
+- Camulus |  | được đồng nhất với Mars | N6
+- Caturix |  | chiến tranh, người Helvetii | N6
+- Gobannus |  | thợ rèn | N6
+- Ucuetis |  | thợ rèn ở Alesia | N6
+- Moritasgus |  | chữa lành ở Alesia | N6
+- Cissonius |  | buôn bán | N6
+- Atepomarus |  | ngựa | N6
+- Moccus |  | lợn rừng | N6
+- Matunos |  | gấu | N6
+- Alaunus |  | chữa lành và tiên tri | N6
+- Alus |  | nông nghiệp | N6
+- Cunomaglus |  | thợ săn | N6
+- Vosegus |  | dãy núi Vosges | N6
+- Luxovius |  | nước ở Luxovium | N6
+- Dorminus |  | suối nóng | N6
+- Lero |  | quần đảo Lérins | N6
+- Abandinus |  | thần ở Durovigutum | N6
+- Vinotonus |  | thần ở Lavatrae | N6
+- Viridios |  | thần ở Ancaster | N6
+### Gaul và Anh cổ: nữ thần | Gaulish and Brittonic goddesses |  | N6
+- Epona |  | ngựa và sinh sôi | N6
+- Brigantia |  | người Brigantes | N6
+- Sulis |  | suối chữa lành ở Bath | N6
+- Rosmerta |  | sinh sôi, dồi dào | N6
+- Sirona |  | chữa lành | N6
+- Damona |  | suối khoáng | N6
+- Bormana |  | suối khoáng | N6
+- Bricta |  | suối Luxeuil | N6
+- Divona |  | suối thiêng | N6
+- Coventina |  | giếng và suối | N6
+- Sequana |  | sông Seine | N6
+- Dea Matrona |  | sông Marne | N6
+- Tamesis |  | sông Thames | N6
+- Hafren |  | sông Severn | N6
+- Dea Latis |  | đầm và ao | N6
+- Arduinna |  | rừng Ardennes | N6
+- Abnoba |  | Rừng Đen | N6
+- Arnemetia |  | rừng thiêng | N6
+- Nemetona |  | đông bắc Gaul | N6
+- Artio |  | gấu | N6
+- Andrasta |  | chiến thắng | N6
+- Cathubodua |  | chiến tranh | N6
+- Adsagsona |  | phép thuật | N6
+- Erecura |  | cái chết và sinh sôi | N6
+- Nehalennia |  | biển, vùng Zeeland | N6
+- Ritona |  | người Treveri | N6
+- Suleviae |  | bộ ba thần mẹ | N6
+### Ireland | Irish deities |  | N6
+- Brigit |  | nữ thần của thi sĩ | N6
+- Dian Cecht |  | sức khỏe | N6
+- Airmed |  | chữa lành, cây thuốc | N6
+- Áine |  | mùa hè, của cải, quyền làm chủ | N6
+- Anu |  | có thể là đất và sinh sôi | N6
+- Boann |  | sông Boyne | N6
+- Cailleach |  | tổ mẫu tạo dựng, thời tiết | N6
+- Ériu, Banba, Fódla |  | ba nữ thần bảo hộ Ireland | N6
+- Ethniu |  | mẹ của Lugh | N6
+- Cethlenn |  | vợ Balor | N6
+- Néit |  | chiến tranh | N6
+- Goibniu, Credne, Luchta |  | ba thần nghề thủ công | N6
+- Builg |  | thần của Fir Bholg | N6
+### Xứ Wales | Welsh deities |  | N6
+- Rhiannon |  | ngựa, sinh sôi, tái sinh | N6
+- Arawn |  | vua cõi bên kia Annwn | N6
+- Gofannon |  | thợ rèn | N6
+- Modron |  | liên hệ với Dea Matrona | N6
+## Thần linh Slav cổ | Slavic deities | Thần của các dân tộc Slav xưa | N13
+### Các thần được biết rõ hơn | Better attested deities |  | N13
+- Perun |  | chớp, sấm và chiến tranh | N13
+- Veles |  | âm phủ, bảo trợ thi sĩ | N13
+- Dazhbog |  | mặt trời, dồi dào | N13
+- Svarog |  | thợ rèn hoặc trời | N13
+- Svarozhits |  | lửa, con Svarog | N13
+- Mokosh |  | thần mẹ, kéo sợi, ẩm ướt | N13
+- Stribog |  | gió | N13
+- Khors |  | vai trò chưa rõ | N13
+- Simargl |  | gắn với cây trồng | N13
+- Rod |  | dòng họ | N13
+- Rozhanitsy |  | định số phận trẻ em | N13
+- Dola |  | số phận | N13
+- Mat Zemlya |  | Mẹ Đất | N13
+- Zorya |  | rạng đông | N13
+- Yarilo |  | cây cỏ | N13
+- Morana |  | mùa đông và cái chết | N13
+- Devana |  | rừng, mặt trăng, săn bắn | N13
+- Zhiva |  | gắn với sự sống | N13
+### Thần Slav vùng Polabia và Rügen | Polabian and Rügen deities |  | N13
+- Svetovit |  | thần chính của người Rani | N13
+- Triglav |  | thần ba đầu | N13
+- Radegast |  | thần ở Rethra | N13
+- Yarovit |  | chiến tranh | N13
+- Rugiaevit |  | bảy mặt, chiến tranh | N13
+- Porevit |  | năm đầu | N13
+- Porenut |  | bốn mặt | N13
+- Chernoglav |  | chiến thắng, ria bạc | N13
+- Podaga |  | do Helmold ghi | N13
+- Prone | Prove | luật pháp | N13
+- Pizamar |  | trong saga Knýtlinga | N13
+- Hennil | Bendil | nông nghiệp | N13
+- Kruh |  | có thể liên hệ Khors | N13
+### Thần còn nghi vấn và nhân vật dân gian | Alleged deities and folk figures | nguồn nói chưa chắc có thật | N13
+- Chernobog |  | vận rủi, còn nghi vấn | N13
+- Belobog |  | vận may, còn nghi vấn | N13
+- Lel và Polel |  | cặp song sinh Ba Lan, nghi vấn | N13
+- Nyja |  | cái chết, Ba Lan, nghi vấn | N13
+- Pogoda |  | thời tiết, Ba Lan, nghi vấn | N13
+- Diva |  | chỉ có trong bài giảng | N13
+- Diy |  | có thể là trời hoặc mưa | N13
+- Karna và Zhelya |  | tiếng khóc người chết | N13
+- Korab |  | biển và đánh cá | N13
+- Kresnik |  | anh hùng dân gian | N13
+- Trot |  | em Kresnik | N13
+- Ljutobog |  | giả định | N13
+- Ognyena Maria |  | gắn với tia chớp | N13
+- Pereplut |  | chỉ có trong bài giảng | N13
+- Perperuna và Dodola |  | lễ cầu mưa | N13
+- Zelu |  | đạo cổ của Séc | N13
+- Żywie |  | do Jan Długosz ghi | N13
+- Dzydzilelya |  | tình yêu, hôn nhân, Ba Lan | N18
+## Thần linh Baltic (Litva, Latvia, Phổ cổ) | Baltic deities | Đa thần giáo Baltic cổ, phần lớn ghi theo danh sách Litva | N14
+### Thần trời và thiên thể | Sky and celestial deities |  | N14
+- Dievas |  | thần tối cao | N14
+- Dievas Senelis |  | Dievas hiện hình ông lão lang thang | N14
+- Perkūnas |  | sấm | N14
+- Perkūnaitėlė |  | vợ Perkūnas | N14
+- Saulė |  | nữ thần Mặt Trời | N14
+- Mėnuo |  | Mặt Trăng | N14
+- Aušrinė |  | sao Mai | N14
+- Vakarinė |  | sao Hôm | N14
+- Žvaigždės |  | các ngôi sao | N14
+- Indraja |  | sao Mộc | N14
+- Sėlija |  | sao Thổ | N14
+- Žiezdrė |  | sao Hỏa | N14
+- Vaivora |  | sao Thủy | N14
+- Ašvieniai |  | đôi ngựa thần kéo xe Mặt Trời | N14
+- Teliavelis |  | thợ rèn làm ra mặt trời | N14
+- Brėkšta |  | chạng vạng | N14
+- Praamžius |  | tên gọi khác của Dievas | N14
+- Ukapirmas |  | thần có trước thời gian | N14
+### Bảy chị em định số mệnh | Deivės Valdytojos | bảy nữ thần kéo sợi đời người | N14
+- Verpiančioji |  | kéo sợi đời | N14
+- Metančioji |  | mắc sợi lên khung | N14
+- Audėja |  | dệt đời người | N14
+- Gadintoja |  | phá, gây ốm đau xui rủi | N14
+- Sergėtoja |  | ngăn Gadintoja | N14
+- Nukirpėja |  | cắt tấm vải đời | N14
+- Išskalbėja |  | giặt, dọn hồn sang cõi sau | N14
+### Thần số phận, đất, nước, lửa | Fate, earth, water, fire |  | N14
+- Laima |  | số phận, thai nghén | N14
+- Dalia |  | số phận và dệt vải | N14
+- Žemyna |  | đất đai | N14
+- Žemėpatis |  | vật nuôi | N14
+- Žemininkas |  | đất và nghề nông | N14
+- Gabija |  | lửa bếp thiêng | N14
+- Pelenų Gabija |  | bếp lò | N14
+- Moterų Gabija |  | bánh mì | N14
+- Praurimė |  | lửa thiêng | N14
+- Bangpūtys |  | biển và bão, hai mặt | N14
+- Audros |  | bão | N14
+- Vėjopatis |  | gió | N14
+- Auštaras |  | gió đông bắc, dẫn linh hồn | N14
+- Lietuvonis |  | mưa | N14
+- Blizgulis |  | tuyết | N14
+- Atrimpas |  | biển và nước | N14
+- Gardaitis |  | bảo vệ tàu và thủy thủ | N14
+- Ežerinis |  | hồ | N14
+- Upinis |  | sông | N14
+- Upinė |  | sông và suối | N14
+- Šulininis |  | giếng | N14
+- Neris |  | tiên sông Neris | N14
+- Dugnė |  | tiên sông | N14
+- Jūratė |  | nữ hoàng cung điện hổ phách | N14
+### Thần rừng, mùa màng, vật nuôi | Forest, crop and livestock deities |  | N14
+- Medeina |  | rừng và săn bắn | N14
+- Žvoruna |  | rừng và săn bắn | N14
+- Austėja |  | ong, trong nhà | N14
+- Bubilas |  | mật ong và ong | N14
+- Lazdona |  | quả phỉ | N14
+- Vaižgantas |  | cây lanh | N14
+- Laukosargas |  | lúa | N14
+- Javinė |  | giữ lúa trong kho | N14
+- Krūminė |  | bông lúa | N14
+- Pergrubė |  | mùa xuân và hoa | N14
+- Kupolė |  | cây cỏ và hoa | N14
+- Rasa |  | hoa cỏ mùa hè | N14
+- Žėlius |  | cỏ | N14
+- Kirnis |  | anh đào | N14
+- Kerpyčius và Šilinytis |  | rừng, rêu, địa y | N14
+- Pušaitis |  | sống trong bụi cơm cháy | N14
+- Ganiklis |  | đàn vật và người chăn | N14
+- Sutvaras |  | gia súc | N14
+- Ratainyčia |  | ngựa | N14
+- Kremata |  | lợn | N14
+- Kriukis |  | lợn | N14
+- Valginė |  | bảo vệ vật nuôi | N14
+- Karvaitis Ėraitinis |  | bê và cừu non | N14
+- Gardūnytis |  | cừu mới sinh | N14
+- Baubis |  | thịt và gia súc | N14
+- Šventpaukštinis |  | chim | N14
+- Šneibratas |  | chim và săn bắn | N14
+- Gyvatė |  | rắn đen thiêng | N14
+### Thần việc nhà, xã hội, chiến tranh | Household and social deities |  | N14
+- Milda |  | tình yêu, tỏ tình | N14
+- Gondu |  | đám cưới | N14
+- Pyzius |  | vợ chồng | N14
+- Šeimos dievas |  | thần gia đình | N14
+- Dimstipatis |  | nhà và bếp | N14
+- Jagaubis |  | lửa và lò | N14
+- Viršaitis |  | bảo vệ nhà và vật nuôi | N14
+- Raugo Žemėpatis |  | men và lên men | N14
+- Rūgutis |  | lên men | N14
+- Ragutis |  | bia và rượu mật ong | N14
+- Ragutienė Pati |  | vợ Ragutis | N14
+- Apydėmė |  | đổi chỗ ở | N14
+- Kelių dievas |  | đường đi | N14
+- Užsparinė |  | ranh giới đất | N14
+- Ublanyčia |  | người ăn xin | N14
+- Pilvytė |  | tiền bạc và may mắn | N14
+- Budtė |  | trí khôn | N14
+- Lietuva |  | tự do và niềm vui | N14
+- Kovas |  | chiến tranh | N14
+- Junda |  | chiến tranh | N14
+- Kauriraris |  | chiến tranh và ngựa chiến | N14
+- Tavalas |  | sức lực | N14
+- Santvaras |  | ánh ngày, thi sĩ, thầy thuốc | N14
+- Kruonis |  | thời gian | N14
+- Prigirstytis |  | nghe được lời thì thầm | N14
+- Mėšlų boba |  | rác | N14
+- Krikštas |  | bảo vệ bia mộ | N14
+- Didis Lado |  | lễ hội | N14
+### Cái chết, linh hồn, tinh linh | Death, souls and spirits |  | N14
+- Giltinė |  | cái chết | N14
+- Poklius |  | cái chết và âm phủ | N14
+- Nijolė |  | bà chủ âm phủ | N14
+- Veliuona |  | cái chết | N14
+- Ežiagalis |  | cái chết | N14
+- Patelas |  | thần bay trên không | N14
+- Vėlės |  | hồn người chết | N14
+- Laumė |  | tiên thiên nhiên | N14
+- Aitvaras |  | thần nhà, mang lộc hoặc họa | N14
+- Kaukas |  | tinh linh nhỏ trong nhà | N14
+- Nykštukas |  | người lùn | N14
+- Baubas |  | ma quấy trẻ con | N14
+- Slogutis |  | cơn đau và ác mộng | N14
+- Ragana |  | phù thủy | N14
+- Pinčiukas |  | quỷ nhỏ tinh nghịch | N14
+- Žiburinis |  | ma rừng phát sáng | N14
+- Gaila |  | hành người và vật | N14
+- Budintoja |  | đánh thức người ngủ | N14
+- Mokas |  | tảng đá biết dạy | N14
+- Dausos |  | cõi trời của hồn tốt | N14
+- Zemes māte |  | nữ thần đất | N17,N18
+## Thần linh Etrusca, Armenia và các dân châu Âu khác | Other European deities | Các hệ thần nhỏ hơn ở châu Âu và Kavkaz | N17,N18
+### Etrusca | Etruscan deities | dân tộc cổ ở Ý trước La Mã | N3,N17
+- Fufluns |  | cây cỏ và sự tăng trưởng | N17
+- Februus |  | thanh tẩy, gốc tên tháng Hai | N3
+- Mantus |  | thần người chết | N3
+- Mania |  | vợ Mantus | N3
+- Nortia |  | số mệnh | N3
+### Armenia | Armenian deities |  | N17
+- Ara Đẹp Trai | Ara the Handsome | thần nông, chết rồi sống lại | N17
+- Aralez |  | vật có cánh làm người chết sống lại | N17
+- Areg | Ar | mặt trời | N17
+- Astłik |  | sinh sôi và tình yêu | N17
+- Tsovinar |  | nước và biển | N17
+- Mihr |  | mặt trời và ánh sáng | N17
+- Spandaramet |  | âm phủ và sinh sôi | N17
+- Vishap |  | rồng gắn với nước | N17
+### Albania | Albanian deities |  | N17,N18
+- Zana e Malit |  | rừng, sông, muông thú | N17
+- Prende |  | tình yêu, sắc đẹp, sinh sôi | N18
+### Phần Lan, Estonia và các dân Ural | Uralic peoples' deities |  | N18
+- Äkräs |  | sinh sôi, Phần Lan | N18
+- Rauni |  | sinh sôi, Phần Lan và Estonia | N18
+- Metsik |  | tinh linh sinh sôi, tây Estonia | N18
+- Peko |  | sinh sôi, Karelia và Seto | N18
+- Norovava |  | sinh sôi, người Mordva | N18
+- Šun-Šočõnava |  | sinh sôi và sinh nở, người Mari | N18
+- Mu-Kyldyśin |  | sinh sôi và đất, người Udmurt | N18
+- Zarni-Ań |  | người đàn bà vàng, người Komi | N18
+- Babba | Aranyanya | sinh sôi, Hungary | N18
+- Kalteš-Ekwa |  | sinh sôi, người Ob-Ugria | N18
+- Beiwe |  | sinh sôi và tỉnh táo | N18
+- Rana Niejta |  | mùa xuân và sinh sôi | N18
+### Tinh linh dân gian Anh | English folklore spirits |  | N17
+- Apple Tree Man |  | thần cây táo già nhất vườn | N17
+- Churnmilk Peg |  | canh bụi quả hạch chưa chín | N17
+- Melsh Dick |  | bạn nam của Churnmilk Peg | N17
+## Thần linh Ấn Độ | Hindu deities | Chỉ gồm các thần có trong nguồn về thiên nhiên và sinh sôi | N17,N18
+### Thần thiên nhiên | Nature deities |  | N17
+- Agni |  | lửa | N17
+- Indra |  | mưa, chớp, sấm | N17
+- Varuna |  | biển | N17
+- Vayu |  | gió | N17
+- Prithvi | Bhumi | Mẹ Đất | N17
+- Aranyani |  | rừng và muông thú | N17
+- Yaksha |  | lớp tinh linh thiên nhiên | N17
+- Yakshini |  | yaksha nữ | N17
+### Nữ thần sinh sôi và thịnh vượng | Fertility goddesses |  | N18
+- Lakshmi |  | thịnh vượng, của cải | N18
+- Parvati |  | sinh sôi, sắc đẹp, quyền năng | N18
+- Saraswati |  | tri thức và nghệ thuật | N18
+- Bhavani |  | sinh sôi | N18
+- Lajja Gauri |  | dồi dào | N18
+- Manasa |  | nữ thần rắn | N18
+- Mariamman |  | mưa, đậu mùa | N18
+- Matrikas |  | nhóm 7 đến 16 nữ thần mẹ | N18
+- Rankini |  | che chở, sức mạnh | N18
+- Sinivali |  | sinh nở dễ dàng | N18
+- Yogamaya |  | ảo ảnh và sinh sôi | N18
+## Thần linh Trung Hoa | Chinese deities | Chỉ gồm các thần có trong nguồn về thiên nhiên và sinh sôi | N17,N18
+### Thần thiên nhiên | Nature deities |  | N17
+- Đẩu Mẫu | Dou Mu | mẹ của chòm Bắc Đẩu | N17
+- Thái Tuế | Tai Sui | các sao trong vòng sáu mươi năm | N17
+- Hằng Nga | Chang'e | nữ thần mặt trăng | N17
+- Lôi Công | Lei Gong | sấm | N17
+- Hậu Thổ | Hou Tu | Mẹ Đất | N17
+- Thổ Địa Công | Tu Di Gong | đất từng nơi | N17
+- Cộng Công | Gonggong | thần nước cổ | N17
+- Chúc Dung | Zhurong | thần lửa cổ | N17
+- Hà Bá | Hebo | sông Hoàng Hà | N17
+- Tam Sơn Quốc Vương | San Shan Guo Wang | chúa ba ngọn núi phía nam | N17
+### Nữ thần sinh nở | Childbirth and fertility goddesses |  | N18
+- Chú Sinh Nương Nương | Zhusheng Niangniang (Chū Shèng Niángniáng) | sinh sôi | N18
+- Vân Tiêu Nương Nương | Yúnxiāo Niángniáng | sinh nở | N18
+- Quỳnh Tiêu Nương Nương | Qióngxiāo Niángniáng | sinh nở | N18
+- Bích Tiêu Nương Nương | Bìxiāo Niángniáng | sinh nở | N18
+- Trần Tĩnh Cô | Chén Jìnggū | sinh nở | N18
+## Thần linh Nhật Bản | Japanese deities | Các kami của Thần đạo, và thần Phật giáo Nhật | N15
+### Thần khai thiên lập địa | Kotoamatsukami and Kamiyonanayo | các đời thần đầu tiên | N15
+- Ame no Minakanushi |  | chúa ở giữa trời | N15
+- Takamimusubi |  | sức sinh thành cao cả | N15
+- Kamimusubi |  | sức sinh thành thiêng | N15
+- Umashiashikabihikoji |  | thần mầm lau | N15
+- Ame no Tokotachi |  | trời đứng vững | N15
+- Kuni no Tokotachi |  | thần đơn độc đầu tiên | N15
+- Toyokumono |  | đời thứ hai | N15
+- Uhijini và Suhijini |  | đời thứ ba | N15
+- Tsunugui và Ikugui |  | đời thứ tư | N15
+- Otonoji và Otonobe |  | đời thứ năm | N15
+- Omodaru và Ayakashikone |  | đời thứ sáu | N15
+- Izanagi |  | tạo dựng, đời thứ bảy | N15
+- Izanami |  | nữ thần tạo dựng, cặp Izanagi | N15
+### Các kami chính | Major kami |  | N15
+- Amaterasu-Ōmikami |  | Mặt Trời, tổ tiên hoàng gia | N15
+- Tsukuyomi-no-Mikoto |  | Mặt Trăng | N15
+- Susanoo-no-Mikoto |  | bão | N15
+- Inari Ōkami |  | lúa gạo và sinh sôi | N15
+- Hachiman |  | chiến tranh, che chở Nhật Bản | N15
+- Ame-no-Uzume |  | bình minh và vui chơi | N15
+- Ninigi-no-Mikoto |  | cháu của Amaterasu | N15
+- Ōkuninushi |  | dựng nước, nông nghiệp, y dược | N15
+- Omoikane |  | trí tuệ, bàn mưu | N15
+- Ōmononushi |  | từng bị lẫn với Ōkuninushi | N15
+- Raijin |  | sấm và chớp | N15
+- Fūjin |  | gió | N15
+- Ryūjin |  | biển và rồng | N15
+- Suijin |  | nước | N15
+- Takemikazuchi |  | sấm và kiếm | N15
+- Takeminakata |  | gió, nước, nông nghiệp | N15
+- Toyotama-hime |  | con gái Ryūjin | N15
+- Yatagarasu |  | quạ dẫn đường Jimmu | N15
+- Tenjin |  | học hành, chính là Sugawara no Michizane | N15
+- Toyouke-Ōmikami |  | thức ăn | N15
+- Konohanasakuya-hime |  | núi Phú Sĩ, vợ Ninigi | N15
+- Sarutahiko Ōkami |  | dẫn đường cho Ninigi | N15
+### Kami lo việc riêng | Other kami |  | N15
+- Ajisukitakahikone |  | nông nghiệp và sấm | N15
+- Amatsumara |  | nghề sắt | N15
+- Amatsu-Mikaboshi |  | ngôi sao | N15
+- Amenohoakari |  | mặt trời và nông nghiệp | N15
+- Ame-no-Koyane |  | lo việc thần | N15
+- Ame-no-Tajikarao |  | kéo Amaterasu khỏi hang | N15
+- Ame-no-wakahiko |  | ngũ cốc | N15
+- Ame-no-hohi |  | con thứ hai của Amaterasu | N15
+- Amatsuhikone |  | con thứ ba của Amaterasu | N15
+- Azumi-no-isora |  | bờ biển | N15
+- Dojin |  | đất | N15
+- Futodama |  | bói khi Amaterasu ẩn mình | N15
+- Futsunushi |  | đền Katori | N15
+- Haniyasu |  | đôi thần sinh từ Izanami | N15
+- Hoderi |  | nghề cá | N15
+- Isetsuhiko |  | gió | N15
+- Shinatsuhiko |  | gió | N15
+- Ishikori-dome |  | nghề kim khí | N15
+- Kanayago-kami |  | kim khí | N15
+- Kagu-tsuchi |  | lửa | N15
+- Kōjin |  | lửa và bếp | N15
+- Kawaya no Kami |  | nhà xí | N15
+- Kawa-no-Kami |  | sông | N15
+- Kaya-no-hime |  | cỏ cây, đồng ruộng | N15
+- Kuebiko |  | thần bù nhìn, tri thức | N15
+- Kukunochi |  | tổ của cây | N15
+- Kukurihime |  | đền Shirayama Hime | N15
+- Kuraokami |  | rồng mưa và tuyết | N15
+- Kuzuryū |  | thần nước nhỏ | N15
+- Mizuhanome |  | nước | N15
+- Nakisawame |  | sinh từ nước mắt Izanagi | N15
+- Nesaku |  | ngôi sao | N15
+- Seidai Myōjin |  | thể thao, đá cầu | N15
+- Sukuna-Biko-Na |  | y dược và mưa | N15
+- Sumiyoshi sanjin |  | ba thần biển, đi thuyền | N15
+- Tajimamori |  | bánh kẹo Nhật | N15
+- Tamanoya-no-Mikoto |  | làm ngọc Yasakani | N15
+- Takitsuhiko |  | đem mưa | N15
+- Tamayori-hime |  | mẹ vua Jimmu | N15
+- Ta-no-Kami |  | mùa gặt lúa | N15
+- Tatsuta-hime |  | gió, đem mùa thu | N15
+- Tatsuta-hiko |  | gió | N15
+- Tsugenoinagi |  | băng | N15
+- Ugajin |  | mùa màng | N15
+- Ukanomitama |  | thức ăn, nông nghiệp | N15
+- Ukemochi |  | thức ăn | N15
+- Wakahiru-me |  | mặt trời mọc | N15
+- Wakumusubi |  | nông nghiệp | N15
+- Watatsumi |  | biển | N15
+- Ōyamatsumi |  | núi | N15
+- Omonoimi no Kami |  | núi Chōkai | N15
+- Yakusanoikazuchi |  | các thần sấm từ thân Izanami | N15
+- Ugayafukiaezu |  | cha vị vua đầu tiên | N15
+- Oshirasama |  |  | N15
+- Mishaguji |  |  | N15
+- Dosojin |  |  | N15
+- Binbōgami |  |  | N15
+- Shinigami |  |  | N15
+- Kunado-no-Kami |  |  | N15
+- Zuijin |  |  | N15
+### Bảy vị thần may mắn và thần gốc Ấn | Fortune gods and Buddhist devas |  | N15
+- Ebisu |  | may mắn | N15
+- Daikokuten |  | của cải và nhà cửa | N15
+- Bishamonten |  | chiến binh, giữ kho báu | N15
+- Benzaiten |  | lời nói và âm nhạc | N15
+- Fukurokuju |  | khôn ngoan và sống lâu | N15
+- Hotei |  | hài lòng và no đủ | N15
+- Jurōjin |  | sống lâu | N15
+- Kisshōten | Kichijōten | may mắn, sắc đẹp | N15
+- Dakiniten |  | được đồng nhất với Inari | N15
+- Idaten |  | bảo vệ chùa và sư | N15
+- Kangiten |  | niềm hỷ lạc | N15
+### Phật và Bồ Tát được thờ ở Nhật | Buddhist figures |  | N15
+- A Di Đà | Amida Nyorai | Phật Tịnh độ | N15
+- Dược Sư | Yakushi Nyorai | Phật thuốc | N15
+- Quan Âm | Kannon | Bồ Tát từ bi | N15
+- Địa Tạng | Jizō | che chở trẻ em, lữ khách | N15
+- Bất Động Minh Vương | Fudō Myōō | minh vương giận dữ, hộ trì | N15
+- Ái Nhiễm Minh Vương | Aizen Myō-ō | chuyển hóa ham muốn | N15
+- Đạt Ma | Daruma | người lập Thiền tông theo truyền thuyết | N15
+### Người thật được thờ thành thần | Deified historical people |  | N15
+- Thiên hoàng Jimmu | Emperor Jimmu | đền ở Kashihara | N15
+- Thiên hoàng Minh Trị | Emperor Meiji | đền Meiji | N15
+- Hoàng hậu Shōken | Empress Shōken | đền Meiji | N15
+- Oda Nobunaga |  | đền Kenkun | N15
+- Toyotomi Hideyoshi |  | đền Toyokuni | N15
+- Tokugawa Ieyasu |  | đền Nikkō Tōshō-gū | N15
+- Thái tử Shōtoku | Shōtoku Taishi | nghề xây dựng, sinh nở | N15
+### Ainu | Ainu deities |  | N18
+- Shinda |  | sinh sôi | N18
+## Thần linh Triều Tiên | Korean deities | Thần núi, đất, mùa màng ở bán đảo Triều Tiên | N17
+### Thần thiên nhiên | Nature deities |  | N17
+- Đàn Quân | Dangun | vua thần, thần núi | N17
+- Dokkaebi |  | tinh linh thiên nhiên | N17
+- Lady Saso |  | nữ thần núi | N17
+- Jacheongbi |  | thóc lúa, mùa gặt | N17
+- Jeonggyun Moju |  | nữ thần núi, mẹ vua Suro | N17
+- Jik |  | ngũ cốc | N17
+- Sa |  | đất | N17
+## Thần linh Iran, Canaan, Hittite, Turk | Iranian, Canaanite, Hittite, Turkic deities | Các hệ thần khác ở Tây và Trung Á | N17,N18
+### Iran cổ và Hỏa giáo | Iranian and Zoroastrian deities |  | N17
+- Spenta Armaiti |  | đất | N17
+- Ameretat |  | cây cỏ | N17
+- Haurvatat |  | nước | N17
+- Anahita |  | các dòng nước | N17
+- Tishtrya |  | mưa và chớp | N17
+- Apam Napat |  | nước | N17
+- Ashi |  | sinh sôi và vận may | N18
+### Canaan, Carthage, Semit cổ | Canaanite, Punic, ancient Semitic |  | N18
+- Asherah |  | thần mẹ, cây cối | N18
+- Ashratum |  | vợ Amurru | N18
+- Hadad |  | bão, mùa màng | N18
+- Nikkal |  | trái cây | N18
+- Tanit |  | vợ Baʿal Hammon, ở Carthage | N18
+- Dhat-Badan |  | ốc đảo, Yemen và Sừng châu Phi | N17
+### Hittite và Hurri | Hittite and Hurrian deities |  | N17,N18
+- Sarruma |  | núi | N17
+- Irpitiga |  | chúa đất | N17
+- Shaushka |  | chiến tranh, chữa lành | N18
+- Hutellurra, Irsirra, Tawara |  | các nữ thần đỡ đẻ, nuôi trẻ | N18
+### Các dân Turk | Turkic deities |  | N18
+- Umay |  | sinh sôi, mẹ che chở | N18
+## Thần linh Aztec | Aztec deities | Thần của người Aztec, Mexico xưa | N11
+### Các thần chính | Major deities |  | N11
+- Quetzalcōātl |  | sự sống, ánh sáng, trí khôn, gió | N11
+- Tēzcatlīpōca |  | tạo dựng, bóng đêm | N11
+- Huītzilōpōchtli |  | chiến tranh | N11
+- Tlāloc |  | mưa, chớp và sấm | N11
+- Xīpe Totēc |  | nông nghiệp, thợ kim khí | N11
+- Tonatiuh |  | mặt trời | N11
+- Nanauatzin |  | hiến thân thành mặt trời | N11
+- Tēcciztēcatl |  | mặt trăng | N11
+- Mētztli |  | nữ thần mặt trăng | N11
+- Coyolxāuhqui |  | nữ thần mặt trăng | N11
+- Coatlicue |  | sự sống, cái chết, tái sinh | N11
+- Chālchiuhtlīcuē |  | nước, hồ, sông | N11
+- Tlāltēuctli |  | đất | N11
+- Tonantzin |  | Mẹ của chúng ta | N11
+- Tēteohīnnān |  | Mẹ các thần | N11
+- Toci |  | chữa lành | N11
+- Xiuhtecuhtli |  | lửa và thời gian | N11
+- Huēhuehteōtl |  | tuổi già, cội nguồn | N11
+- Chāntico |  | lửa bếp và núi lửa | N11
+- Ehēcatl |  | gió | N11
+- Mixcōātl |  | săn bắn và bão | N11
+- Xolotl |  | cái chết, em song sinh Quetzalcoatl | N11
+- Tlahuizcalpantecuhtli |  | sao Kim lúc rạng đông | N11
+- Omecihuatl |  | thực chất vạn vật | N11
+- Tōnacātēuctli |  | nuôi sống | N11
+- Tonacacihuatl |  | nuôi sống | N11
+- Citlalicue |  | sao Ngân Hà | N11
+- Citlalatonac |  | sao Ngân Hà | N11
+- Tepēyōllōtl |  | muông thú, hang, động đất | N11
+### Âm phủ và cái chết | Underworld deities |  | N11
+- Mictlantecuhtli |  | chúa âm phủ Mictlan | N11
+- Mictēcacihuātl |  | nữ thần âm phủ Mictlan | N11
+- Acolmiztli |  | dạng khác của Mictlantecuhtli | N11
+- Techlotl |  | âm phủ, gắn với cú | N11
+- Nextepehua |  | tro | N11
+- Miccāpetlācalli |  | mồ mả | N11
+- Īxpoztequeh |  | thần âm phủ | N11
+- Nesoxochi |  | nỗi sợ | N11
+- Tzontēmōc |  | thần âm phủ | N11
+- Chalmēccacihuātl |  | vợ Tzontēmōc | N11
+- Cihuātēteōh |  | hồn phụ nữ chết khi sinh | N11
+- Tzitzimītl |  | các nữ thần gắn với sinh sôi | N11
+- Ītzpāpālōtl |  | cái chết, đứng đầu Tzitzimimeh | N11
+### Ngô, rượu pulque, mùa màng | Maize, pulque and crops |  | N11
+- Cinteotl |  | ngô | N11
+- Iztacuhca-Cinteotl |  | ngô trắng | N11
+- Tlatlauhca-Cinteotl |  | ngô đỏ | N11
+- Cozauhca-Cinteotl |  | ngô vàng | N11
+- Yayauhca-Cinteotl |  | ngô đen | N11
+- Chicōmecōātl |  | nông nghiệp | N11
+- Xīlōnen |  | ngô | N11
+- Chicome Xochitl |  | ngô | N11
+- Mayahuel |  | cây thùa | N11
+- Centzontōtōchtin |  | bốn trăm thần rượu pulque | N11
+- Ōmetōchtli |  | đứng đầu bốn trăm thần pulque | N11
+- Tepoztēcatl |  | anh hùng và thần ở Tepoztlan | N11
+- Tezcatzoncatl |  | trong nhóm thần pulque | N11
+- Huīxtohcihuātl |  | muối | N11
+- Atlacoya |  | hạn hán | N11
+- Xippilli |  | đồng xanh mùa hè | N11
+### Gió, lửa, nước, sao | Wind, fire, water and stars |  | N11
+- Mictlampachecatl |  | gió bắc | N11
+- Cihuatecayotl |  | gió tây | N11
+- Tlalocayotl |  | gió đông | N11
+- Huitztlampaehecatl |  | gió nam | N11
+- Xiuhiztacuhqui |  | lửa trắng | N11
+- Xiuhtlatlauhqui |  | lửa đỏ | N11
+- Xiuhcozauhqui |  | lửa vàng | N11
+- Xiuhxoxoauhqui |  | lửa xanh | N11
+- Chiconahui-Itzcuintli |  | bếp lửa | N11
+- Tlāloqueh |  | các thần mưa và núi | N11
+- Ōpōchtli |  | đánh cá, bẫy chim | N11
+- Atlaua |  | nước, người bắn cung và đánh cá | N11
+- Centzonmīmixcōah |  | bốn trăm sao phương bắc | N11
+- Centzonhuitznāhuah |  | bốn trăm sao phương nam | N11
+- Tiānquiztli |  | chòm Tua Rua (Pleiades) | N11
+- Citlaltlachtli |  | chòm Orion | N11
+- Citlaxoncuilli |  | chòm Gấu Lớn | N11
+- Citlalcolotl |  | chòm Bọ Cạp | N11
+- Citlalmiquiztli |  | chòm Nhân Mã | N11
+- Citlalolli |  | chòm Sư Tử | N11
+- Ayauhteotl |  | sương mù | N11
+### Tình yêu, sinh nở, nghề và trò chơi | Love, birth, crafts and games |  | N11
+- Xochipilli |  | tình yêu, nghệ thuật, ca hát | N11
+- Xōchiquetzal |  | sắc đẹp, tình yêu | N11
+- Tlahzōlteōtl |  | ham muốn, lỗi tình dục | N11
+- Cihuācōātl |  | sinh nở | N11
+- Quilaztli |  | bảo trợ bà đỡ | N11
+- Temazcalteci |  | thai sản | N11
+- Yohualticitl |  | nhà tắm hơi | N11
+- Mācuīlxōchitl |  | cờ bạc và âm nhạc | N11
+- Mācuīltōchtli |  | rượu pulque | N11
+- Mācuīlcōzcacuāuhtli |  | tham ăn | N11
+- Huēhuehcoyōtl |  | lừa lọc và khôn ngoan | N11
+- Omacatl |  | tiệc tùng và niềm vui | N11
+- Yacatecuhtli |  | buôn bán, lữ khách | N11
+- Zacatzontli |  | đường đi, thương nhân | N11
+- Tlacotzontli |  | đường đi, thương nhân | N11
+- Cochimetl |  | thương nhân | N11
+- Nappatecuhtli |  | thợ đan chiếu | N11
+- Coyotlinahual |  | thợ ghép lông chim | N11
+- Chicomexochtli |  | họa sĩ | N11
+- Ilamatecuhtli |  | thợ dệt | N11
+- Tlatauhqui-Tezcatlipoca |  | nghề kim khí | N11
+- Yayauhqui-Tezcatlipoca |  | nghề đá obsidian | N11
+- Ixquitecatl |  | người làm phép | N11
+- Cipactōnal |  | chiêm tinh ban ngày, lịch | N11
+- Oxomoco |  | chiêm tinh ban đêm, lịch | N11
+- Piltzintēuctli |  | thị kiến và chữa lành | N11
+- Tetzauhteotl |  | điềm báo | N11
+- Xoaltecuhtli |  | giấc mơ | N11
+- Amapan và Uappatzin |  | sân bóng thiêng | N11
+- Tozancol |  | chuột đất | N11
+- Telpochtli |  | chiến binh trẻ | N11
+- Payīnal |  | sứ giả Huitzilopochtli | N11
+- Itztlacoliuhqui-Ixquimilli |  | sương giá và công lý | N11
+- Chālchiuhtōtolin |  | bệnh tật và hỗn loạn | N11
+- Malīnalxōchitl |  | phù thủy rắn, bọ cạp | N11
+- Cipactli |  | thần cá sấu | N11
+## Thần linh Maya | Maya deities | Thần của người Maya | N12
+### Các thần chính | Major deities |  | N12
+- Itzamna |  | tạo dựng, tối cao ở Yucatec | N12
+- Kukulkan |  | rắn lông chim, tạo dựng | N12
+- Q'uq'umatz |  | rắn lông chim, tạo dựng | N12
+- Chaac |  | mưa và chớp | N12
+- Ixchel |  | mặt trăng, thuốc, đỡ đẻ | N12
+- Kinich Ahau |  | mặt trời | N12
+- Huracan |  | trời, tạo dựng và hủy diệt | N12
+- Hun Hunahpu |  | cha của Cặp Song Sinh | N12
+- Thần ngô | Maize god | ngô | N12
+- Yum Kaax |  | rừng và săn bắn | N12
+- Ah-Muzen-Cab |  | ong và mật | N12
+- Acan |  | rượu | N12
+- Ah Peku |  | hình xăm | N12
+- Acat |  | trời và gỗ | N12
+- Awilix |  | mặt trăng và đêm | N12
+- Bacab |  | các thần đỡ đất bốn hướng | N12
+- Yopaat |  | mưa và sấm | N12
+- Cakulha |  | sấm | N12
+- Ek Chuaj |  | chiến binh và thương nhân | N12
+- Xamaniqinqu |  | lữ khách, thương nhân | N12
+- Maximón |  | lữ khách, buôn bán, tinh nghịch | N12
+- Voltan |  | tổ tiên huyền thoại ở Chiapas | N12
+- K'awiil | Bolon Dzacab |  | N12
+- Thần L | God L |  | N12
+- Akna |  | làm mẹ, sinh nở | N18
+- Goddess I |  | hôn nhân, sinh sôi | N18
+### Âm phủ Xibalba và nhân vật Popol Vuh | Xibalba and related figures |  | N12
+- Hunahpu |  | một trong Cặp Song Sinh | N12
+- Xbalanque |  | một trong Cặp Song Sinh | N12
+- Hun Came |  | đồng cai trị Xibalba | N12
+- Vucub-Came |  | chúa Xibalba | N12
+- Cuchumaquic |  | chúa Xibalba, cha Xquic | N12
+- Xquic |  | con gái Cuchumaquic | N12
+- Vucub Caquix |  | thần chim | N12
+- Zipacna |  | quỷ núi | N12
+- Cabrakan |  | núi và động đất | N12
+- Chimalmat |  | mẹ của Cabrakan và Zipacna | N12
+- Xmucane và Xpiacoc |  | ông bà tạo dựng | N12
+- Camazotz |  | dơi, đêm và cái chết | N12
+- Cizin | Kisin | động đất và cái chết | N12
+- Cabaguil |  | báo đốm âm phủ | N12
+- Ixtab |  | gắn với cái chết | N12
+- Xtabay |  | trăng khuyết | N12
+- Hapikern |  | rắn thế giới, thù của Kisin | N12
+- Usukan |  | có ác ý | N12
+- Uyitzin |  | có ác ý | N12
+- Yantho |  | có ác ý | N12
+- Rắn Thị Kiến | Vision Serpent | rắn liên hệ Kukulkan | N12
+- Thần khỉ hú | Howler monkey gods | bảo trợ nghệ thuật | N12
+- Wayob |  |  | N12
+- Huay Chivo |  |  | N12
+## Tôn giáo và thần linh Inca, Andes | Inca and Andean deities | Thần của người Inca, vùng núi Andes | N10
+### Các thần Inca | Inca deities |  | N10
+- Viracocha |  | tạo dựng | N10
+- Inti |  | mặt trời | N10
+- Mama Killa |  | mặt trăng, vợ Inti | N10
+- Pachamama |  | Mẹ Đất, sinh sôi | N10
+- Apu |  | thần núi | N10
+- Ch'aska |  | rạng đông và chạng vạng | N10
+- Catequil |  | sấm và chớp | N10
+- Coniraya |  | mặt trăng | N10
+- Cavillace |  | nữ thần đồng trinh | N10
+- Ataguchu |  | góp phần tạo dựng | N10
+- Manco Cápac |  | vị vua đầu tiên ở Cuzco | N10
+- Mama Ocllo |  | thần mẹ | N18
+- Sara Mama |  | thóc lúa | N18
+### Nam Mỹ khác | Other South American |  | N17
+- Ngen |  | tinh linh thiên nhiên, người Mapuche | N17
+- Curupira |  | tinh linh rừng, giữ thiên nhiên | N17
+## Thần linh bản địa Bắc Mỹ và Caribê | Native American deities | Thần và tinh linh theo từng dân tộc | N10
+### Abenaki | Abenaki |  | N10
+- Azeban |  | kẻ tinh quái | N10
+- Gluskab |  | che chở loài người | N10
+- Malsumis |  | ác | N10
+- Pamola |  | chim gây lạnh | N10
+- Tabaldak |  | đấng tạo dựng | N10
+### Blackfoot, Pawnee, Lakota, Sioux | Plains peoples | các dân tộc đồng cỏ | N10
+- Apistotookii |  | tạo dựng, Blackfoot | N10
+- Napi |  | kẻ tinh quái, Blackfoot | N10
+- Tirawa |  | tạo dựng, Pawnee | N10
+- Shakuru |  | mặt trời, Pawnee | N10
+- Pah |  | mặt trăng, Pawnee | N10
+- Whope |  | hòa bình, Lakota | N10
+- Wi |  | mặt trời, Lakota | N10
+- Etu |  | thời gian, Lakota | N10
+- Haokah |  | thằng hề thiêng, Sioux | N10
+- Anpao |  | rạng đông, hai mặt, Sioux | N10
+- Hanhepi Wi |  | mặt trăng, làm mẹ, Lakota | N18
+### Hopi | Hopi | nhiều vị là tinh linh kachina | N10
+- Taiowa |  | mặt trời, tạo dựng | N10
+- Kokyangwuti |  | Bà Nhện, tạo dựng | N10
+- Kokopelli |  | thổi sáo, sinh sôi | N10
+- Muyingwa |  | hạt nảy mầm | N10
+- Aholi |  | một kachina | N10
+- Angwusnasomtaka |  | Mẹ Quạ | N10
+### Navajo | Navajo |  | N10
+- Asdzą́ą́ Nádleehé |  | Người Đàn Bà Đổi Thay | N10
+- Haashchʼééłtiʼí |  | Thần Biết Nói, rạng đông | N10
+- Hashchʼéoghan |  | thần nhà, chiều tối | N10
+- Haashchʼéé Oołtʼohí |  | săn bắn | N10
+- Bikʼeh Hózhǫ́ |  | lời nói | N10
+- Niltsi |  | gió | N10
+- Tó Neinilii |  | mưa | N10
+- Jóhonaaʼéí |  | mặt trời | N10
+- Yoołgai Asdzą́ą́ |  | mặt trăng, Vỏ Trắng | N10
+- Mą’ii |  | Sói Đồng, tinh quái | N10
+- Thần Đen | Black God | tạo sao, thần lửa | N10
+### Iroquois, Seneca, Wyandot | Iroquoian peoples |  | N10
+- Hahgwehdiyu |  | tạo dựng, điều thiện | N10
+- Hahgwehdaetgan |  | điều ác, song sinh | N10
+- Adekagagwaa |  | mùa hè | N10
+- Gohone |  | mùa đông | N10
+- Gaoh |  | gió | N10
+- Gendenwitha |  | thiếu nữ thành Sao Mai | N10
+- Onatha |  | sinh sôi | N10
+- Eagentci |  | nữ thần trời, Seneca | N10
+- Hagones |  | kẻ tinh quái, Seneca | N10
+- Hawenniyo |  | sinh sôi, Seneca | N10
+- Kaakvha |  | mặt trời, Seneca | N10
+- Airesekui |  | tạo dựng, Wyandot | N10
+- Heng |  | bão, Wyandot | N10
+- Iosheka |  | tạo dựng, Wyandot | N10
+- Atahensic |  | hôn nhân, sinh nở, Iroquois | N18
+### Narragansett, Mi'kmaq | Eastern Algonquian peoples |  | N10
+- Cautantowwit |  | tạo dựng | N10
+- Wompanànd |  | thần phương Đông | N10
+- Chekesuwànd |  | thần phương Tây | N10
+- Wunnanaméanit |  | thần phương Bắc | N10
+- Sowwanànd |  | thần phương Nam | N10
+- Wetuomanit |  | thần nhà | N10
+- Squauanit |  | thần phụ nữ | N10
+- Muckquachuckquand |  | thần trẻ em | N10
+- Keesuckquànd |  | mặt trời | N10
+- Nanepaûshat |  | mặt trăng | N10
+- Paumpagussit |  | biển | N10
+- Yotáanit |  | lửa | N10
+- Niskam |  | mặt trời, Mi'kmaq | N10
+### Inuit, Innu và Bắc Cực | Inuit and Innu |  | N10
+- Sedna |  | nữ thần biển, cai quản âm phủ | N10
+- Nerrivik |  | mẹ biển, cho thức ăn | N10
+- Nanook |  | chúa loài gấu | N10
+- Igaluk |  | mặt trăng | N10
+- Pinga |  | săn bắn, thuốc | N10
+- Torngasoak |  | trời | N10
+- Kanipinikassikueu |  | ban tuần lộc, Innu | N10
+- Matshishkapeu |  | tinh linh của người Innu | N10
+- Akna |  | sinh nở | N18
+- Pukkeenegak |  | trẻ em, may quần áo | N18
+- Asintmah |  | đất, người nữ đầu tiên, Athabaska | N17
+### Bờ Tây và California | West coast and California |  | N10
+- Llao |  | âm phủ, Klamath | N10
+- Skell |  | cõi trời, Klamath | N10
+- Kumookumts |  | tạo dựng, Modoc | N10
+- Coyote |  | Sói Đồng tinh quái, Miwok | N10
+- Tahquitz |  | tạo dựng hoặc cái chết, Cahuilla | N10
+- Chinigchinix |  | người Tongva | N10
+- Ta'xet |  | chết dữ, Haida | N10
+- Tia |  | chết êm, Haida | N10
+- Kewkwaxa'we |  | tinh linh quạ, Kwakiutl | N10
+- Amotken |  | tối cao, Salish | N10
+- Dohkwibuhch |  | tạo dựng, Snohomish | N10
+- Red Horn |  | đeo mặt người ở tai, Ho-Chunk | N10
+### Taíno | Taíno | dân bản địa Caribê | N10
+- Yaya |  | tối cao | N10
+- Yayael |  | con của Yaya | N10
+- Atabey |  | thần mẹ, nước ngọt, sinh sôi | N10
+- Yúcahu |  | sinh sôi | N10
+- Guabancex |  | bão tố | N10
+- Juracán |  | hỗn loạn, bão lớn | N10
+- Guatauva |  | sấm và chớp | N10
+- Coatrisquie |  | mưa xối | N10
+- Bayamanaco |  | ông già lửa | N10
+- Boinayel |  | nắng và trời đẹp | N10
+- Márohu |  | mặt trăng và mưa | N10
+- Maketaori Guayaba |  | cõi người chết | N10
+## Thần linh châu Phi và gốc Phi | African and diaspora deities | Các vị thần theo từng dân tộc châu Phi | N9,N17,N18
+### Yoruba | Yoruba orishas | các vị orisha, Tây Phi | N17
+- Oshun |  | nước ngọt và tình yêu | N17
+- Ọya |  | bão và gió | N17
+- Babalú-Ayé |  | đất, bệnh và chữa lành | N17
+- Aja |  | lốc, rừng, cây thuốc | N17
+- Ayé |  | trái đất | N17
+- Erinlẹ |  | thiên nhiên và đất | N17
+- Ọba |  | chung thủy, thời gian trôi | N17
+- Oko |  | nghề nông và săn bắn | N17
+- Ọsanyin |  | rừng, cây thuốc | N17
+- Oshosi |  | rừng và săn bắn | N17
+- Eshu |  |  | N18
+### Akan (Ashanti) | Akan deities |  | N17
+- Asase Yaa |  | nữ thần đất, mẹ người chết | N17
+- Asase Afua |  | đất màu mỡ | N17
+- Bia |  | đất hoang, sông Bia | N17
+- Tano |  | sông và sấm | N17
+### Các dân tộc châu Phi khác | Other African peoples |  | N18
+- Ala |  | sinh sôi, người Igbo | N18
+- Orie |  | sinh sôi, người Ohafia | N18
+- Deng |  | trời, mưa và sinh sôi, người Dinka | N18
+- Nomkhubulwane |  | cầu vồng, mùa màng, người Zulu | N18
+### Vodou Haiti | Haitian loa | các loa | N17,N18
+- Grand Bois |  | cây và thảo dược | N17
+- Loco |  | thầy chữa và cây cỏ | N17
+- L'inglesou |  | vùng hoang, trừng phạt kẻ xúc phạm | N17
+- Ayida Wedo |  | sinh sôi, cầu vồng, rắn | N18
+### Tên thần chưa rõ vai trò trong nguồn | African deities, names only | nguồn chỉ ghi tên | N9
+- Jok Odudu |  |  | N9
+- Owazi |  |  | N9
+- Bunzi |  |  | N9
+- Chicamassichinuinji |  |  | N9
+- Dinganga |  |  | N9
+- Funza |  |  | N9
+- Kalunga |  |  | N9
+- Kimbazi |  |  | N9
+- Kuitikuiti |  |  | N9
+- Lubangala |  |  | N9
+- Lusiemo |  |  | N9
+- Lusunzi |  |  | N9
+- Makanga |  |  | N9
+- Ma Kiela |  |  | N9
+- Mamba Muntu |  |  | N9
+- Mbantilanda |  |  | N9
+- Mbenza |  |  | N9
+- Mboze |  |  | N9
+- Mbumba |  |  | N9
+- Moni-Mambu |  |  | N9
+- Mpulu Bunzi |  |  | N9
+- Ngonda |  |  | N9
+- Ntangu |  |  | N9
+- Na Ngutu |  |  | N9
+- Nzambici |  |  | N9
+- Nzambi Ampungu |  |  | N9
+- Nzazi |  |  | N9
+- Nzumbi |  |  | N9
+- Simbi bia Maza |  |  | N9
+- Abassi |  |  | N9
+- Atai |  |  | N9
+- Baa-Wamnde |  |  | N9
+- Bâgoumâwel |  |  | N9
+- Bocoonde |  |  | N9
+- Buytoorin |  |  | N9
+- Celi |  |  | N9
+- Dandi |  |  | N9
+- Dumunna |  |  | N9
+- Foroforondu |  |  | N9
+- Ga |  |  | N9
+- Gorko-mawɗo |  |  | N9
+- Guéno |  |  | N9
+- Haɓɓana-koel |  |  | N9
+- Hammadi |  |  | N9
+- Kaidara |  |  | N9
+- Kiikala |  |  | N9
+- Koumbasara |  |  | N9
+- Gaunab |  |  | N9
+- Heitsi-eibib |  |  | N9
+- Tsui'goab |  |  | N9
+- Nyasaye |  |  | N9
+- Were Khakaba |  |  | N9
+- Amesemi |  |  | N9
+- Amanete |  |  | N9
+- Apedemak |  |  | N9
+- Arensnuphis |  |  | N9
+- Ariten |  |  | N9
+- Aqedise |  |  | N9
+- Breith |  |  | N9
+- Mash |  |  | N9
+- Merul |  |  | N9
+- Mehit |  |  | N9
+- Menhit |  |  | N9
+- Miket |  |  | N9
+- Makedeke |  |  | N9
+- Sebiumeker |  |  | N9
+- Kahindo |  |  | N9
+## Thần linh bản địa Philippines | Philippine deities | Thờ anito hoặc diwata: tổ tiên, thần linh thiên nhiên | N8,N16
+### Tagalog | Tagalog deities |  | N16,N17
+- Bathala | Bathala Maykapal | tối cao, tạo dựng | N8,N16
+- Anagolay |  | đồ thất lạc | N16
+- Aman Sinaya |  | đại dương | N16
+- Haik |  | biển | N16
+- Amihan |  | gió mùa | N17
+- Dumangan |  | mùa gặt tốt | N17
+- Lakapati | Ikapati | ruộng đất, nông nghiệp | N17
+- Maria Makiling | Dayang Masalanta | núi Makiling | N17
+- Mayari |  | mặt trăng | N17
+- Tala |  | sao Mai, sao Hôm | N17
+- Lakan-bakod |  | mùa màng, hoa trái | N18
+### Các dân tộc vùng Cordillera | Cordilleran peoples | miền núi bắc Luzon | N8,N16
+- Kabunyan |  | tạo dựng, người thầy tối cao | N16
+- Kadaklan |  | tạo mặt trời, trăng, sao, người Itneg | N8
+- Bagatulayan |  | điều khiển việc thế gian, người Itneg | N8
+- Kabuniyan |  | dạy nghề nông, người Itneg | N8
+- Intutungcho |  | tối cao ở trên cao, người Bontoc | N8
+- Lumawig |  | tối cao, anh hùng sử thi, người Bontoc | N8
+- Mabaki |  | nghi lễ kính Kabunyan, người Kalanguya | N8
+### Các dân tộc khác | Other Philippine peoples |  | N8,N16
+- Laon |  | tạo dựng, người Visayas | N16
+- Manama |  | thần cao nhất, người Manuvu | N16
+- Baltog |  | anh hùng sử thi Ibalon, Bicol | N16
+- Handyong |  | anh hùng sử thi Ibalon, Bicol | N16
+- Bantog |  | anh hùng sử thi Ibalon, Bicol | N16
+- Kan-Laon |  | thời gian, núi lửa Kanlaon | N17
+- Apúng Sinukuan |  | núi Arayat, người Kapampangan | N17
+- Dumakulem |  | núi | N17
+- Kayamanan |  | của cải, người Sambal | N8
+- Kainomayan |  | dồi dào, người Sambal | N8
+- Ibabasag |  | phụ nữ mang thai, người Bukidnon | N18
+- Kukarog |  | người khổng lồ hóa đá biển, Bicol | N18
+### Dân tộc còn thờ anito hoặc diwata | Peoples with anito or diwata worship | nguồn chỉ nêu tên dân tộc | N16
+- Thờ anito, diwata của người Ibanag | Ibanag |  | N16
+- Thờ anito, diwata của người Bagobo | Bagobo |  | N16
+- Thờ anito, diwata của người Aklanon | Aklanon |  | N16
+- Thờ anito, diwata của người Hiligaynon | Hiligaynon |  | N16
+- Thờ anito, diwata của người Kapampangan | Kapampangan |  | N16
+- Thờ anito, diwata của người Manuvu | Manuvu |  | N16
+## Thần linh châu Đại Dương và Indonesia | Oceanian deities | Maori, Polynesia, Melanesia và thổ dân Úc | N17,N18
+### Maori và Polynesia | Māori and Polynesian deities |  | N17,N18
+- Ranginui |  | Cha Trời | N17
+- Papatuanuku |  | Mẹ Đất | N17
+- Tāne |  | rừng và chim | N17
+- Ruaumoko |  | núi lửa và mùa | N17
+- Tangaroa |  | biển và tạo dựng, Rarotonga | N18
+- Makemake |  | tạo dựng, đảo Phục Sinh | N18
+### Micronesia và Melanesia | Micronesian and Melanesian deities |  | N17,N18
+- Nei Tituaabine |  | nữ thần cây, Kiribati | N17
+- Gedi |  | sinh sôi, dạy dùng lửa, Fiji | N18
+- Tagroa Siria |  | sinh sôi, Fiji | N18
+- Sido | Soido | sinh sôi, Melanesia | N18
+### Thổ dân Úc | Aboriginal Australian deities |  | N18
+- Birrahgnooloo |  | sinh sôi, người Kamilaroi | N18
+- Dilga |  | sinh sôi, người Karadjeri | N18
+- Julunggul |  | rắn cầu vồng, tái sinh, người Yolngu | N18
+- Anjea |  | tinh linh sinh sôi | N18
+- Kunapipi |  | thần mẹ | N18
+- Ungud |  | rắn gắn với cầu vồng | N18
+- Wollunqua |  | rắn, mưa và sinh sôi | N18
+### Indonesia | Indonesian deities |  | N17
+- Indo' Ongon-Ongon |  | động đất | N17
+- Pong Banggai di Rante |  | đất | N17

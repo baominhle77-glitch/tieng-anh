@@ -11,6 +11,10 @@
 @ B16 | Taoist schools | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
 @ B49 | List of mudras (yoga) | https://en.wikipedia.org/wiki/List_of_mudras_(yoga) | Wikipedia
 @ B51 | Mandala | https://en.wikipedia.org/wiki/Mandala | Wikipedia
+@ I3 | Pranayama | https://en.wikipedia.org/wiki/Pranayama | Wikipedia
+@ I4 | List of asanas | https://en.wikipedia.org/wiki/List_of_asanas | Wikipedia
+@ I9 | Nadi (yoga) | https://en.wikipedia.org/wiki/Nadi_(yoga) | Wikipedia
+@ I10 | Meridian (Chinese medicine) | https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine) | Wikipedia
 ## Thiền | Meditation | Rèn chú tâm và nhận biết, có trong hầu hết tôn giáo và bản thế tục | B41
 ### Thiền Phật giáo | Buddhist meditation |  | B41
 - Quán hơi thở | Anapanasati |  | B41
@@ -388,3 +392,155 @@
 - Thức tỉnh Kundalini | Kundalini awakening |  | B52
 - Hội chứng Kundalini | Kundalini syndrome | rối loạn thân tâm khi tập | B52
 - Khủng hoảng tâm linh | Spiritual emergency |  | B52
+## Điều tức yoga | Pranayama | Các phép tập hơi thở của yoga; không thay điều trị y tế | I3
+### Ba thì của hơi thở |  |  | I3
+- Hít vào | Puraka | bước một | I3
+- Giữ hơi | Kumbhaka | bước hai | I3
+- Thở ra | Rechaka | bước ba | I3
+- Ngưng thở trọn vẹn | Kevala kumbhaka | mức cao nhất | I3
+- Đẩy hơi ra | Pracchardana |  | I3
+- Kìm giữ hơi | Vidharana |  | I3
+### Kiểu thở có tên |  |  | I3
+- Anuloma Viloma | Anuloma Viloma | tên khác của thở luân phiên | I3
+- Hơi thở chiến thắng | Ujjayi | dùng trong Ashtanga | I3
+- Hơi thở mát | Sitali | qua lưỡi cuộn | I3
+- Hơi thở xuyên mặt trời | Surya Bhedana | qua mũi phải | I3
+- Hơi thở ong | Bhramari | kêu vo ve | I3
+- Chín hơi thở thanh lọc | Nine breathings of purification | Tây Tạng, kèm quán tưởng | I3
+### Sách gốc về hơi thở |  |  | I3
+- Kinh Yoga của Patanjali | Yoga Sutras |  | I3
+- Hatha Yoga Pradipika | Hatha Yoga Pradipika | thế kỷ 15 | I3
+- Gheranda Samhita | Gheranda Samhita |  | I3
+- Amritasiddhi | Amṛtasiddhi | sách Phật giáo, ba khoá | I3
+- Gorakshashataka | Gorakṣaśataka |  | I3
+- Kinh Quán niệm hơi thở | Anapanasati Sutta | tiếng Pali | I3
+- Khẩu truyền Vairotsana | Oral Transmission of Vairotsana | Đại Viên Mãn, phái Ninh Mã | I3
+## Tư thế yoga | Asana | Các thế tập có tên trong yoga; không thay điều trị y tế | I4
+### Thế đứng | Standing |  | I4
+- Chó úp mặt | Adho Mukha Shvanasana |  | I4
+- Trăng non | Anjaneyasana |  | I4
+- Nửa vầng trăng | Ardha Chandrasana |  | I4
+- Cái cổng | Parighasana |  | I4
+- Nghiêng góc bên | Parshvakonasana |  | I4
+- Gập sâu bên hông | Parshvottanasana |  | I4
+- Dang chân gập trước | Prasarita Padottanasana |  | I4
+- Chào mặt trời | Surya Namaskar | chuỗi động tác | I4
+- Trái núi | Tadasana |  | I4
+- Tam giác | Trikonasana |  | I4
+- Thế mạnh mẽ | Utkatasana |  | I4
+- Đứng gập người | Uttanasana |  | I4
+- Đứng giữ ngón chân cái | Utthita Hastapadangusthasana |  | I4
+- Chiến binh ngả sau | Viparita Virabhadrasana |  | I4
+- Chiến binh 1 | Virabhadrasana I |  | I4
+- Chiến binh 2 | Virabhadrasana II |  | I4
+- Chiến binh 3 | Virabhadrasana III |  | I4
+### Thế đứng thăng bằng | Standing, balancing |  | I4
+- Durvasa | Durvasasana | tên hiền giả | I4
+- Đại bàng | Garudasana |  | I4
+- Vũ vương Nataraja | Natarajasana |  | I4
+- Đứng xoạc chân | Trivikramasana |  | I4
+- Cái cây | Vrikshasana |  | I4
+### Thế thăng bằng | Balancing |  | I4
+- Cây ngược (trồng chuối tay) | Adho Mukha Vrikshasana |  | I4
+- Tám góc | Astavakrasana |  | I4
+- Con sếu, con quạ | Bakasana, Kakasana |  | I4
+- Ép cánh tay | Bhujapidasana |  | I4
+- Hiền giả Kaundinya | Kaundinyasana |  | I4
+- Con gà trống | Kukkutasana |  | I4
+- Mặt dây đung đưa | Lolasana |  | I4
+- Con công | Mayurasana |  | I4
+- Công xoè lông | Pincha Mayurasana |  | I4
+- Đom đóm | Tittibhasana |  | I4
+- Cái cân | Tulasana |  | I4
+- Hiền giả Vasishta (tấm ván nghiêng) | Vasishtasana |  | I4
+### Thế ngồi | Sitting |  | I4
+- Cung tên | Akarna Dhanurasana |  | I4
+- Góc khép chân | Baddha Konasana, Bhadrasana |  | I4
+- Em bé | Balasana |  | I4
+- Vặn mình Bharadvaja | Bharadvajasana |  | I4
+- Cây gậy | Dandasana |  | I4
+- Thai trong bụng | Garbha Pindasana |  | I4
+- Mặt bò | Gomukhasana |  | I4
+- Người chăn bò Goraksha | Gorakshasana |  | I4
+- Thần khỉ Hanuman | Hanumanasana |  | I4
+- Đầu chạm gối | Janusirsasana |  | I4
+- Con diệc | Kraunchasana |  | I4
+- Con rùa | Kurmasana |  | I4
+- Con ếch ngồi | Mandukasana |  | I4
+- Hiền giả Marichi | Marichyasana |  | I4
+- Chúa loài cá | Matsyendrasana |  | I4
+- Giải thoát | Muktasana |  | I4
+- Con thuyền | Navasana, Naukasana |  | I4
+- Hoa sen | Padmasana |  | I4
+- Ngồi gập trước | Paschimottanasana |  | I4
+- Bồ câu chúa | Rajakapotasana |  | I4
+- Xoạc ngang | Samakonasana |  | I4
+- Thành tựu | Siddhasana | nam | I4
+- Thành tựu cho nữ | Siddha Yoni Asana | nữ | I4
+- Sư tử | Simhasana |  | I4
+- Ngồi thoải mái | Sukhasana |  | I4
+- Điềm lành | Svastikasana |  | I4
+- Ngồi dang chân | Upavishta Konasana |  | I4
+### Thế quỳ | Kneeling |  | I4
+- Con mèo | Bidalasana, Marjariasana |  | I4
+- Bồ câu | Kapotasana |  | I4
+- Lạc đà | Ushtrasana |  | I4
+- Kim cương (sấm sét) | Vajrasana |  | I4
+- Anh hùng | Virasana |  | I4
+### Thế ngồi xổm | Squatting |  | I4
+- Vòng hoa | Malasana |  | I4
+- Thòng lọng | Pashasana |  | I4
+### Thế nằm | Reclining |  | I4
+- Rắn Ananta | Anantasana |  | I4
+- Lạy tám điểm | Ashtanga Namaskara |  | I4
+- Dữ dội | Bhairavasana, Ankushasana |  | I4
+- Con ếch nằm | Bhekasana |  | I4
+- Rắn hổ mang | Bhujangasana |  | I4
+- Tấm ván thấp | Chaturanga Dandasana |  | I4
+- Cánh cung | Dhanurasana |  | I4
+- Vặn bụng | Jathara Parivartanasana |  | I4
+- Cá sấu | Makarasana |  | I4
+- Con cá | Matsyasana |  | I4
+- Châu chấu | Shalabhasana |  | I4
+- Xác chết | Shavasana | nằm thư giãn | I4
+- Nằm giữ ngón chân cái | Supta Padangusthasana |  | I4
+- Chó ngửa mặt | Urdhva Mukha Shvanasana |  | I4
+- Giấc ngủ yoga | Yoganidrasana |  | I4
+### Thế đảo ngược | Inversion |  | I4
+- Cái cày | Halasana |  | I4
+- Ép tai | Karnapidasana |  | I4
+- Đứng bằng vai | Sarvangasana |  | I4
+- Cây cầu tựa vai | Setu Bandha Sarvangasana |  | I4
+- Trồng chuối đầu | Shirshasana |  | I4
+- Cánh cung ngửa (bánh xe) | Urdhva Dhanurasana, Chakrasana |  | I4
+- Cây gậy đảo | Viparita Dandasana |  | I4
+- Gác chân lên tường | Viparita Karani |  | I4
+- Bọ cạp | Vrischikasana |  | I4
+## Kinh mạch và kênh năng lượng | Meridians, nadis, vayus | Đường khí trong quan niệm Trung Hoa và Ấn Độ; không thay điều trị y tế | I9,I10
+### Mười hai kinh chính | 十二正經 | mỗi kinh gắn một hành | I10
+- Kinh Phế | 手太陰肺經 | tay, hành Kim | I10
+- Kinh Đại trường | 手陽明大腸經 | tay, hành Kim | I10
+- Kinh Vị | 足陽明胃經 | chân, hành Thổ | I10
+- Kinh Tỳ | 足太陰脾經 | chân, hành Thổ | I10
+- Kinh Tâm | 手少陰心經 | tay, hành Hoả | I10
+- Kinh Tiểu trường | 手太陽小腸經 | tay, hành Hoả | I10
+- Kinh Bàng quang | 足太陽膀胱經 | chân, hành Thuỷ | I10
+- Kinh Thận | 足少陰腎經 | chân, hành Thuỷ | I10
+- Kinh Tâm bào | 手厥陰心包經 | tay, hành Hoả | I10
+- Kinh Tam tiêu | 手少陽三焦經 | tay, hành Hoả | I10
+- Kinh Đởm | 足少陽膽經 | chân, hành Mộc | I10
+- Kinh Can | 足厥陰肝經 | chân, hành Mộc | I10
+### Tám mạch kỳ kinh | 奇經八脈 |  | I10
+- Mạch Nhâm | 任脈 |  | I10
+- Mạch Đốc | 督脈 |  | I10
+- Mạch Xung | 衝脈 |  | I10
+- Mạch Đới | 帶脈 |  | I10
+- Mạch Âm duy | 陰維脈 |  | I10
+- Mạch Dương duy | 陽維脈 |  | I10
+- Mạch Âm kiểu | 陰蹻脈 |  | I10
+- Mạch Dương kiểu | 陽蹻脈 |  | I10
+### Kênh và gió khí của Ấn Độ | Nadi, vayu |  | I9
+- Kênh trái Sasi | Sasi | tên trong Sat-Cakra-Nirupana | I9
+- Kênh phải Mihira | Mihira | tên trong Sat-Cakra-Nirupana | I9
+- Khí Vyana | Vyana | đi qua các kênh | I9
+- Khí Udana | Udana | đưa lên trên | I9

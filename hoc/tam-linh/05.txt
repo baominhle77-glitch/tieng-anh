@@ -6,6 +6,8 @@
 @ A10 | Divination | https://en.wikipedia.org/wiki/Divination | Wikipedia
 @ A22 | Geomantic figures | https://en.wikipedia.org/wiki/Geomantic_figures | Wikipedia
 @ A17 | Vastu shastra | https://en.wikipedia.org/wiki/Vastu_shastra | Wikipedia
+@ G14 | Luopan | https://en.wikipedia.org/wiki/Luopan | Wikipedia
+@ G15 | Flying Star Feng Shui | https://en.wikipedia.org/wiki/Flying_Star_Feng_Shui | Wikipedia
 ## Phong thuỷ và bói đất | Feng shui, Geomancy | Chọn và sắp đặt nhà, mộ theo thế đất, hướng; bói bằng hình vẽ trên đất | A4,A15
 ### Phong thuỷ Trung Hoa | 風水 | A4 | A4
 - Phái Loan đầu (Hình thế) | 巒頭派, 形法派 | xem thế núi, dòng nước | A4
@@ -87,3 +89,67 @@
 - Truyền thống Rajasthan | Prasadamandana | miền tây | A17
 - Samarangana Sutradhara | Samarangana Sutradhara | sách của Bhoja | A17
 - Brihat Samhita | Brihat Samhita | sách của Varahamihira, thế kỷ 6 | A17
+## Phong thuỷ: các đơn vị | 風水 | sao bay, hướng núi, vòng la bàn | G14,G15
+### Huyền không phi tinh: 9 sao bay | Flying Star | nghĩa khi sao đúng thời | G15
+- Sao số 1 | 坎 | Thuỷ, danh vọng, tài lộc, trí tuệ | G15
+- Sao số 2 | 坤 | Thổ, sinh sản, sức khoẻ, đất đai | G15
+- Sao số 3 | 震 | Mộc, danh tiếng, tham vọng | G15
+- Sao số 4 | 巽 | Mộc, trí tuệ, tình cảm | G15
+- Sao số 5 |  | Thổ, ở giữa, quyền uy | G15
+- Sao số 6 | 乾 | Kim, quyền uy, lãnh đạo | G15
+- Sao số 7 | 兑 | Kim, vui vẻ, tài lộc | G15
+- Sao số 8 | 艮 | Thổ, giàu có, cao quý | G15
+- Sao số 9 | 离 | Hoả, thành công, thăng tiến, hôn nhân | G15
+### 9 vận |  | mỗi vận 20 năm | G15
+- Vận 1 | Period 1 | 1864–1883, hướng Bắc | G15
+- Vận 2 | Period 2 | 1884–1903, hướng Tây Nam | G15
+- Vận 3 | Period 3 | 1904–1923, hướng Đông | G15
+- Vận 4 | Period 4 | 1924–1943, hướng Đông Nam | G15
+- Vận 5 | Period 5 | 1944–1963, trung tâm | G15
+- Vận 6 | Period 6 | 1964–1983, hướng Tây Bắc | G15
+- Vận 7 | Period 7 | 1984–2003, hướng Tây | G15
+- Vận 8 | Period 8 | 2004–2023, hướng Đông Bắc | G15
+- Vận 9 | Period 9 | 2024–2043, hướng Nam | G15
+### 24 sơn hướng | 二十四山 | 24 hướng, mỗi hướng khoảng 15 độ | G14,G15
+- Sơn Bính | 丙 | hướng Nam | G15
+- Sơn Ngọ | 午 | hướng Nam | G15
+- Sơn Đinh | 丁 | hướng Nam | G15
+- Sơn Mùi | 未 | hướng Tây Nam | G15
+- Sơn Khôn | 坤 | hướng Tây Nam | G15
+- Sơn Thân | 申 | hướng Tây Nam | G15
+- Sơn Canh | 庚 | hướng Tây | G15
+- Sơn Dậu | 酉 | hướng Tây | G15
+- Sơn Tân | 辛 | hướng Tây | G15
+- Sơn Tuất | 戌 | hướng Tây Bắc | G15
+- Sơn Càn | 乾 | hướng Tây Bắc | G15
+- Sơn Hợi | 亥 | hướng Tây Bắc | G15
+- Sơn Nhâm | 壬 | hướng Bắc | G15
+- Sơn Tý | 子 | hướng Bắc | G15
+- Sơn Quý | 癸 | hướng Bắc | G15
+- Sơn Sửu | 丑 | hướng Đông Bắc | G15
+- Sơn Cấn | 艮 | hướng Đông Bắc | G15
+- Sơn Dần | 寅 | hướng Đông Bắc | G15
+- Sơn Giáp | 甲 | hướng Đông | G15
+- Sơn Mão | 卯 | hướng Đông | G15
+- Sơn Ất | 乙 | hướng Đông | G15
+- Sơn Thìn | 辰 | hướng Đông Nam | G15
+- Sơn Tốn | 巽 | hướng Đông Nam | G15
+- Sơn Tỵ | 巳 | hướng Đông Nam | G15
+### Các dạng bàn sao bay |  |  | G15
+- Sao gốc | Base Star |  | G15
+- Sao hướng | Facing Star |  | G15
+- Sao toạ | Sitting Star |  | G15
+- Sao bay theo năm và tháng | Annual and monthly stars |  | G15
+- Sao bay theo ngày | Daily Flying Stars |  | G15
+- Sao bay theo giờ | Bi-hourly Flying Stars |  | G15
+- Dương trạch | Yang Zhai | nhà cho người sống | G15
+- Âm trạch | Yin Zhai | nơi cho người khuất | G15
+### La bàn phong thuỷ | Luopan |  | G14
+- La bàn Tam Hợp | San He luopan | ba vòng 24 hướng | G14
+- La bàn họ Tưởng (Dịch bàn) | Jiang pan, Yi pan | có vòng 64 quẻ | G14
+- La bàn tổng hợp | Combined luopan | ba vòng 24 hướng, thêm vòng 64 quẻ | G14
+- Thiên bàn la bàn | Heaven dial | đĩa xoay, tới 40 vòng | G14
+- Địa bàn la bàn | Earth plate | đế gỗ | G14
+- Thiên tâm thập đạo | Heaven Center Cross Line | đường chữ thập đỏ | G14
+- Vòng chính châm | Earth Plate Correct Needle |  | G14
+- Vòng Bát trạch | Eight Mansions ring | có ở một số mẫu | G14
