@@ -4102,7 +4102,7 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Ai viết sách? Mục từ về Thiệu Ung mà tôi đọc nói chỉ có hai tác phẩm chắc chắn của ông, là Hoàng cực kinh thế thư và tập thơ Y Xuyên kích nhưỡng tập. Mai hoa dịch số không có trong đó. Một bài khảo trên mạng nêu thêm rằng Tống sử không ghi sách này, và tên Khang Tiết là tên thụy ban sau khi ông mất. Vì bài đó chưa qua bình duyệt nên tôi chỉ coi là manh mối. Kết hợp lại, gán sách cho Thiệu Ung là chưa có cơ sở.",
+    "Ai viết sách? Mục từ về Thiệu Ung mà tôi đọc nói chỉ có hai tác phẩm chắc chắn của ông, là Hoàng cực kinh thế thư và tập thơ Y Xuyên kích nhưỡng tập. Mai hoa dịch số không có trong đó. Một bài khảo trên mạng nêu thêm rằng Tống sử không ghi sách này, và tên Khang Tiết là tên thụy ban sau khi ông mất. Bài ấy cho rằng sách do người làm nghề bói từ sau thời Minh gom lại. Vì bài đó chưa qua bình duyệt nên tôi chỉ coi là manh mối. Kết hợp lại, gán sách cho Thiệu Ung là chưa có cơ sở.",
     [
      "kinhdich_thieuung",
      "kinhdich_dichson",
@@ -4417,7 +4417,7 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Một nửa kết quả không bao giờ ra. Tám quẻ trên, tám quẻ dưới, sáu hào động cho 384 kết quả. Nhưng quẻ dưới và hào động cùng lấy từ một tổng, nên số của chúng luôn cùng lẻ hoặc cùng chẵn. Tôi cho máy chạy hết 51.840 tổ hợp năm, tháng, ngày, giờ: chỉ 192 kết quả xuất hiện. Một bài phân tích toán học khác về phép này cũng ra đúng số 192 trên 384. Đồng xu thì không bỏ sót như vậy.",
+    "Một nửa kết quả không bao giờ ra. Tám quẻ trên, tám quẻ dưới, sáu hào động cho 384 kết quả. Nhưng quẻ dưới và hào động cùng lấy từ một tổng, nên số của chúng luôn cùng lẻ hoặc cùng chẵn. Tôi cho máy chạy hết 51.840 tổ hợp năm, tháng, ngày, giờ: chỉ 192 kết quả xuất hiện. Một bài phân tích toán học khác về phép này cũng ra đúng số 192 trên 384. Cách đếm vật rồi ghép với giờ cũng chỉ ra 192. Riêng cách của truyện gõ cửa, đếm hai lần rồi mới cộng thêm giờ, thì ra đủ 384. Đồng xu cũng không bỏ sót.",
     [
      "kinhdich_maihoa",
      "kinhdich_toanmai"
