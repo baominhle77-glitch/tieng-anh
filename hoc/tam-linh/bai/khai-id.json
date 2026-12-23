@@ -35,5 +35,14 @@
   "tlc0204",
   "tlc0205",
   "tlc0206"
+ ],
+ "maudong": [
+  "tlb1",
+  "tlb2",
+  "tlb3"
+ ],
+ "goihon": [
+  "tlb13",
+  "tlb14"
  ]
 }
