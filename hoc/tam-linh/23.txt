@@ -15,6 +15,8 @@
 @ F10 | Danh sách sinh vật bí ẩn | https://en.wikipedia.org/wiki/List_of_cryptids | Wikipedia
 @ F12 | Các lý thuyết về tôn giáo | https://en.wikipedia.org/wiki/Theories_about_religion | Wikipedia
 @ F38 | VnExpress: Thực hư chuyện dùng que tìm vàng | https://vnexpress.net/thuc-hu-chuyen-dung-que-tim-vang-2085967.html | báo
+@ W2 | Outline of parapsychology (tên cũ Outline of the occult) | https://en.wikipedia.org/wiki/Outline_of_occult | Wikipedia
+@ W10 | Parapsychology (phần cuối trang) | https://en.wikipedia.org/wiki/Parapsychology | Wikipedia
 ## Hiện tượng và trạng thái ý thức | Altered states | Những trải nghiệm hay được gắn với tâm linh, khoa học cũng nghiên cứu | B64,B65,B66
 ### Ngoài thân | Out-of-body |  | B64
 - Trải nghiệm ngoài thân | OBE |  | B64
@@ -55,7 +57,7 @@
 - Thôi miên | Hypnosis |  | B66
 - Nghi lễ Dionysus | Dionysian rites |  | B66
 - Bí lễ Eleusis | Eleusinian Mysteries |  | B66
-## Cận tâm lý học | parapsychology | Ngành nghiên cứu ngoại cảm và việc sau cái chết; giới khoa học chính thống coi là giả khoa học, chưa phép nào được công nhận là có thật | F4,F1
+## Cận tâm lý học | parapsychology | Ngành nghiên cứu ngoại cảm và việc sau cái chết; giới khoa học chính thống coi là giả khoa học, chưa phép nào được công nhận là có thật | F4,F1,W2,W10
 ### Ngoại cảm nhận biết | extrasensory perception, psi-gamma | Biết mà không qua giác quan | F4,F7
 - Thần giao cách cảm | telepathy | Truyền ý nghĩ cho nhau | F4,F7
 - Thấu thị | clairvoyance | Thấy vật, việc bị che | F4
@@ -171,6 +173,31 @@
 - Tạp chí Cận tâm lý Úc | Australian Journal of Parapsychology |  | F4
 - Tạp chí Khám phá Khoa học | Journal of Scientific Exploration |  | F4
 - Bách khoa Psi | Psi Encyclopedia |  | F4
+### Hiện tượng và khái niệm | Topics |  | W2
+- Trải nghiệm thấy hiện hình | Apparitional experience |  | W2
+- Buổi xem của nhà ngoại cảm | Psychic reading |  | W2
+- Đọc nguội | Cold reading |  | W2
+- Đọc nóng | Hot reading |  | W2
+- Tính xuyên ngưỡng ý thức | Transliminality |  | W2
+- Trải nghiệm vượt cá nhân | Transpersonal experience |  | W2
+- Giấc mơ ứng nghiệm | Veridical dream |  | W2
+- Hiệu ứng Pauli | Pauli effect |  | W2
+- Trường hình thái | Morphic field |  | W2
+- Bí ẩn chưa lời giải | Unexplained mysteries |  | W2
+### Thí nghiệm, sách, tạp chí | Experiments and works |  | W2
+- Dự án Ý thức Toàn cầu | Global Consciousness Project |  | W2
+- Nghiên cứu luân hồi | Reincarnation research |  | W2
+- Mental Radio | Mental Radio |  | W2
+- Tạp chí Nghiên cứu Ý thức | Journal of Consciousness Studies |  | W2
+- Sách Life Before Life | Life Before Life |  | W2
+- Sách Old Souls | Old Souls |  | W2
+- Sách Irreducible Mind | Irreducible Mind |  | W2
+- Sách The Roots of Coincidence | The Roots of Coincidence |  | W2
+- Sách Hai mươi trường hợp gợi ý luân hồi | Twenty Cases Suggestive of Reincarnation |  | W2
+- Sách Extrasensory Perception | Extrasensory Perception (book) |  | W2
+### Bên kiểm chứng, hoài nghi | Skeptical bodies |  | W10
+- Quỹ Giáo dục James Randi | James Randi Educational Foundation |  | W10
+- Uỷ ban Điều tra Huyền bí | Occult Investigative Committee | của Hội Ảo thuật gia Mỹ | W10
 ## Nghiên cứu tiềm năng con người ở Việt Nam và Trung Quốc | human potential, human body science | Các nhóm nghiên cứu ngoại cảm; kết quả chưa được khoa học công nhận | F17,F18,F19
 ### Việt Nam | Vietnam | Trung tâm và bộ môn có tên | F18,F19,F20
 - Trung tâm Nghiên cứu tiềm năng con người |  | Thuộc Liên hiệp các Hội KHKT Việt Nam | F19,F20

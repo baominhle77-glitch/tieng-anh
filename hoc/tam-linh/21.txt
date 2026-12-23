@@ -23,6 +23,11 @@
 @ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
 @ R2 | Universal Decimal Classification, class 2 Religion | https://vocabularyserver.com/udc/en/index.php?tema=850 | tổ chức
 @ R4 | Thema QR: Religion and beliefs | https://ns.editeur.org/thema/en/QR | tổ chức
+@ W16 | List of Dewey Decimal classes | https://en.wikipedia.org/wiki/List_of_Dewey_Decimal_classes | Wikipedia
+@ W17 | UDC Summary, class 2 | https://vocabularyserver.com/udc/en/index.php?tema=850 | tổ chức
+@ W14 | Petite Église | https://en.wikipedia.org/wiki/Petite_%C3%89glise | Wikipedia
+@ W11 | Psychology of religion (phần cuối trang) | https://en.wikipedia.org/wiki/Psychology_of_religion | Wikipedia
+@ W13 | Glossary of spirituality terms (phần cuối trang) | https://en.wikipedia.org/wiki/Glossary_of_spirituality_terms | Wikipedia
 ## Tôn giáo học | religious studies | Ngành nghiên cứu tôn giáo khách quan, không nhằm truyền đạo; dạy ở đại học nhiều nước | F5
 ### Phân ngành | subfields |  | F5
 - Lịch sử tôn giáo | history of religion | Tôn giáo đổi thay qua thời gian | F5,F12
@@ -138,7 +143,7 @@
 - Bỏ đạo | apostasy |  | F23
 - Toàn cầu hoá tôn giáo | globalization |  | F23
 - Không tôn giáo | irreligion |  | F23
-## Tâm lý học tôn giáo | psychology of religion | Nghiên cứu tâm trí khi tin, cầu nguyện, cải đạo | F13
+## Tâm lý học tôn giáo | psychology of religion | Nghiên cứu tâm trí khi tin, cầu nguyện, cải đạo | F13,W11
 ### Lý thuyết và người khởi xướng | theories |  | F13
 - Các loại trải nghiệm tôn giáo | William James | Sách năm 1902 | F13,F5
 - Bốn dấu hiệu huyền nhiệm của James | ineffability, noetic, transiency, passivity |  | F13
@@ -169,6 +174,17 @@
 - RCOPE | RCOPE | Đo cách đối phó | F13
 - Chỉ số trải nghiệm tâm linh | Spiritual Experiences Index |  | F13
 - Thang phát triển đức tin | Faith Development Scale |  | F13
+### Thuyết và thước đo | Theories and scales |  | W11
+- Tâm lý học về nghi lễ | Psychology of ritual |  | W11
+- Thuyết gắn bó áp dụng vào tôn giáo | Attachment theory in religion |  | W11
+- Thang đo đạo bên trong và bên ngoài | Intrinsic-extrinsic religiosity scale |  | W11
+- Các giai đoạn phát triển theo Fowler | Fowlerian stage development |  | W11
+- Thuyết các phương thức hành đạo | Modes theory |  | W11
+- Thuyết biện minh hệ thống | System justification |  | W11
+- Nhu cầu có câu trả lời dứt khoát | Need for closure |  | W11
+- Nghi thức ám ảnh cưỡng chế | Obsessive-compulsive rituals |  | W11
+- Cầu nguyện và sức khoẻ tâm lý | Prayer and psychological health |  | W11
+- Tâm linh cuối đời | Spirituality at end of life |  | W11
 ## Triết học tôn giáo | philosophy of religion | Dùng lý lẽ xét các khái niệm và niềm tin tôn giáo | F24
 ### Quan niệm về thần | concepts of God |  | F24
 - Độc thần | monotheism | Một thần tối cao | F24
@@ -536,3 +552,23 @@
 - Tôn giáo và ăn chay | Vegetarianism and religion |  | R8
 - Tôn giáo và của cải | Wealth and religion |  | R8
 - Tôn giáo thiểu số | Minority religion |  | R8
+## Đề mục thư viện còn thiếu | Library classification headings | những đề mục tôn giáo mà bảng Dewey, UDC có nhưng danh mục chưa ghi | W16,W17
+### Sách đạo và tổ chức đạo | Religious writings and government |  | W16,W17
+- Sách truyền đạo cho cá nhân và gia đình | Evangelistic writings |  | W16
+- Sách tập hợp bài giảng | Texts of sermons |  | W16
+- Giữ đạo trong gia đình Kitô giáo | Christian observances in family life |  | W16
+- Canh tân đời sống tâm linh | Spiritual renewal |  | W16
+- Việc cai quản một tôn giáo | Government of the religion |  | W17
+- Tôn giáo nguyên thuỷ | Primitive religions | cách gọi của bảng UDC | W17
+- Người có đặc sủng, năng lực siêu nhiên | Persons with supernatural powers |  | W17
+- So sánh các tôn giáo | Comparison of religions |  | W17
+- Tuyển người theo đạo, truyền giáo | Recruitment. Missionary activity |  | W17
+### Petite Église, nhóm Công giáo không nhận Hoà ước 1801 | Petite Église | Pháp và Bỉ, tách ra sau Hoà ước 1801 | W14
+- Enfarinés | Enfarinés | vùng Aveyron, nhóm cuối trở lại năm 1911 | W14
+- Petite Église vùng Poitou | Petite Église of Poitou |  | W14
+- Stevenisten | Stevenisten | tên tiếng Hà Lan của phong trào | W14
+## Thuật ngữ tâm linh, phần cuối trang | Spirituality terms, tail | các từ vần S đến Z của bảng thuật ngữ | W13
+### Từ vần S đến Z | S to Z |  | W13
+- Thuế thập phân, dâng một phần mười | Tithe |  | W13
+- Wabi-sabi | Wabi-sabi | nét đẹp dở dang, vô thường của Nhật | W13
+- Âm và dương | Yin and yang | hai lực bù nhau trong mọi vật | W13

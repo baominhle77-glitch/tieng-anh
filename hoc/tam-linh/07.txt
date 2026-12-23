@@ -5,6 +5,9 @@
 @ Q9 | List of superstitions | https://en.wikipedia.org/wiki/List_of_superstitions | Wikipedia
 @ Q15 | List of lucky symbols | https://en.wikipedia.org/wiki/List_of_lucky_symbols | Wikipedia
 @ Q17 | Evil eye | https://en.wikipedia.org/wiki/Evil_eye | Wikipedia
+@ V26 | Theatrical superstitions | https://en.wikipedia.org/wiki/Theatrical_superstitions | Wikipedia
+@ V27 | Sailors' superstitions | https://en.wikipedia.org/wiki/Sailors%27_superstitions | Wikipedia
+@ V28 | Russian traditions and superstitions | https://en.wikipedia.org/wiki/Russian_traditions_and_superstitions | Wikipedia
 ## Giải mộng | Dream interpretation, oneiromancy | Tìm ý nghĩa, điềm báo trong giấc mơ | A1,A30
 ### Giải mộng theo nền văn hoá |  | A30 | A30
 - Giải mộng Lưỡng Hà | Mesopotamian | mơ là lời thần | A30
@@ -175,3 +178,102 @@
 - Chạm vào người bị nhìn | Touching | Mỹ Latinh | Q17
 - Cutting maljo |  | cầu nguyện, Trinidad | Q17
 - Jharay |  | Trinidad | Q17
+## Mê tín sân khấu | Theatrical superstitions | điều kiêng và lời chúc của giới sân khấu | V26
+### Kiêng kỵ ở nhà hát | Theatre taboos |  | V26
+- Kiêng nói tên Macbeth | Macbeth | lỡ nói thì phải làm lễ giải | V26
+- Kiêng chúc may mắn | Good luck | cho là xui | V26
+- Kiêng huýt sáo | Whistling |  | V26
+- Kiêng để giày trên bàn | Shoes on a table |  | V26
+- Đèn ma | Ghost light | để một đèn sáng khi nhà hát vắng | V26
+- Tổng duyệt hỏng là điềm tốt | Bad dress rehearsal |  | V26
+### Lời chúc thay thế | Theatre good-luck phrases |  | V26
+- Gãy chân nhé | Break a leg |  | V26
+- Chookas |  | cách chúc ở Úc | V26
+- Merde |  | giới múa | V26
+- Mucha mierda |  | Tây Ban Nha | V26
+- Toi toi toi |  | giới opera | V26
+- Vào miệng sói | In bocca al lupo | Ý, đáp lại "Crepi il lupo" | V26
+### Chuyện ma nhà hát | Theatre ghosts | lời kể, chưa chứng minh | V26
+- Ma Olive Thomas | Olive Thomas | nhà hát New Amsterdam | V26
+- Ma David Belasco | David Belasco | nhà hát Belasco | V26
+- Ma nhà hát Palace | Palace Theatre ghosts | kể có hơn một trăm hồn ma | V26
+- Ma Clyde Fitch | Clyde Fitch | nhà hát Lyric | V26
+## Mê tín thuỷ thủ | Sailors' superstitions | niềm tin của người đi biển | V27
+### Điềm xấu và kiêng kỵ trên tàu | Bad luck at sea |  | V27
+- Bình minh đỏ | Red sunrise | báo nguy hiểm | V27
+- Người mang xui | Jonah | hành khách bị cho là đem rủi | V27
+- Kiêng ra khơi thứ Sáu | Friday departures |  | V27
+- Kiêng khởi hành ngày Lễ Nến | Candlemas Day |  | V27
+- Kiêng phụ nữ lên tàu | Women aboard |  | V27
+- Kiêng giết hải âu lớn | Killing an albatross |  | V27
+- Kiêng chuối trên thuyền | Bananas aboard |  | V27
+- Chai rượu không vỡ khi hạ thuỷ | Unbroken christening bottle |  | V27
+- Kiêng số 13 | Thirteen | có tàu bỏ boong 13 | V27
+- Kiêng số 17 | Seventeen | xui ở Ý, tàu MSC bỏ boong 17 | V27
+- Kiêng đổi tên tàu | Renaming a ship |  | V27
+- Kiêng huýt sáo trên tàu | Whistling aboard | gọi gió mạnh | V27
+- Kiêng để mèo rơi xuống biển | Cat overboard | gọi bão | V27
+### Điềm tốt và vật hộ thân của thuỷ thủ | Good luck at sea |  | V27
+- Mèo đen trên tàu | Black ship's cat | thuỷ thủ Anh và Ireland | V27
+- Chim cốc | Cormorants | mang hồn thuỷ thủ mất tích, Na Uy | V27
+- Lửa Thánh Elmo | Saint Elmo's fire | thường là điềm lành | V27
+- Bánh chữ thập | Hot cross buns | tránh đắm tàu | V27
+- Chạm cổ áo thuỷ thủ | Touching a sailor's collar |  | V27
+- Màng ối trẻ sơ sinh | Caul | giữ khỏi chết đuối | V27
+- Hình xăm lợn và gà | Pig and hen tattoos | sống sót khi đắm tàu | V27
+- Hình xăm sao Bắc Cực | North Star tattoo | tìm được đường về | V27
+- Hình xăm mỏ neo | Anchor tattoo |  | V27
+- Hình xăm HOLD FAST | HOLD FAST tattoo | khỏi ngã từ cột buồm | V27
+- Lễ vượt xích đạo | Line-crossing ceremony |  | V27
+- Nút thắt bán gió Phần Lan | Finnish wind knots | cởi nút thì có gió | V27
+- Thánh giá thuỷ thủ | Mariner's cross |  | V27
+### Linh thể và thánh của người đi biển | Spirits and patrons of the sea |  | V27
+- Klabautermann |  | yêu tinh giúp việc trên tàu | V27
+- Rương Davy Jones | Davy Jones' Locker | cách nói về chết ở biển | V27
+- Fiddler's Green |  | cõi sau của thuỷ thủ ngoan đạo | V27
+- Thánh Nicholas | Saint Nicholas | dẹp bão bằng lời cầu | V27
+- Thánh Brendan | Saint Brendan | bảo trợ thuỷ thủ | V27
+- Thánh Elmo | Saint Elmo | che chở khỏi bão và sét | V27
+## Mê tín Nga | Russian superstitions | niềm tin dân gian ở Nga | V28
+### Điềm từ cơ thể | Body omens |  | V28
+- Ngứa mũi | Itchy nose | sắp uống rượu | V28
+- Ngứa mắt phải, mắt trái | Itchy eye | phải vui, trái buồn | V28
+- Ngứa môi | Itchy lips | sắp hôn | V28
+- Ngứa tay phải, tay trái | Itchy hand | phải nhận tiền, trái mất tiền | V28
+- Nấc | Hiccups | có người đang nhớ | V28
+- Nóng tai, nóng má | Hot ears | có người nói xấu | V28
+- Lông mi rụng | Fallen eyelash | sắp có quà hoặc điều ước | V28
+- Hắt hơi khi đang nói | Sneezing | người nói nói thật | V28
+- Đoán tai ù | Ringing ear | đoán đúng thì ước | V28
+### Kiêng kỵ và điềm trong nhà | House omens |  | V28
+- Ngồi lặng trước chuyến đi | Sitting before a journey |  | V28
+- Kiêng quay lại lấy đồ quên | Returning home |  | V28
+- Gõ gỗ | Knocking on wood | xua xui | V28
+- Nhổ qua vai | Spitting over the shoulder | xua rủi | V28
+- Gặp người xách xô không | Empty buckets | điềm xấu | V28
+- Kiêng nâng cốc rỗng | Empty glass toast |  | V28
+- Kiêng để chai rỗng trên bàn | Empty bottle |  | V28
+- Rơi nĩa, rơi thìa | Falling fork | khách nữ | V28
+- Rơi dao | Falling knife | khách nam | V28
+- Kiêng ăn bằng dao | Eating from a knife | thành người dữ | V28
+- Đổ muối | Spilled salt | sinh cãi cọ | V28
+- Vỡ cốc | Broken glass | may mắn | V28
+- Kiêng huýt sáo trong nhà | Whistling indoors | mất tiền | V28
+- Mặc áo trái | Inside-out clothing | sắp bị đánh | V28
+- Lá nguyệt quế trong bát canh | Bay leaf | sắp có thư | V28
+- Đứng giữa hai người trùng tên | Same-name wish | điều ước thành | V28
+### Điềm từ con vật và thời tiết | Animal and weather omens |  | V28
+- Mèo rửa mặt | Cat washing | sắp có khách | V28
+- Mèo đen cắt đường | Black cat | xui | V28
+- Thỏ rừng cắt đường | Hare | xui | V28
+- Phân chim rơi trúng | Bird droppings | may mắn, giàu | V28
+- Mưa lúc lên đường | Rain when leaving | điềm lành, sẽ trở lại | V28
+- Mưa ngày cưới | Wedding rain | sẽ giàu có | V28
+### Thế lực ô uế trong niềm tin Nga | Unclean force |  | V28
+- Thần nhà | Domovoi | bị chọc giận thì quấy phá | V28
+- Thần rừng | Leshy |  | V28
+- Thần nước | Vodianoi |  | V28
+- Rusalka |  | dụ đàn ông xuống nước | V28
+- Người chết ô uế | Unclean dead | tự tử, say rượu, trẻ chưa rửa tội | V28
+- Bị yểm | Porcha | do mắt dữ hoặc phép thuật | V28
+- Chứng la hét | Klikushestvo | la, ngã khi gần đồ thánh | V28

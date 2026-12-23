@@ -15,6 +15,10 @@
 @ I4 | List of asanas | https://en.wikipedia.org/wiki/List_of_asanas | Wikipedia
 @ I9 | Nadi (yoga) | https://en.wikipedia.org/wiki/Nadi_(yoga) | Wikipedia
 @ I10 | Meridian (Chinese medicine) | https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine) | Wikipedia
+@ T6 | Subtle body | https://en.wikipedia.org/wiki/Subtle_body | Wikipedia
+@ T9 | Chakra | https://en.wikipedia.org/wiki/Chakra | Wikipedia
+@ T12 | The Vô Vi Path (sách của Lương Sĩ Hằng) | https://www.slideshare.net/slideshow/the-vovi-path/62698278 | tổ chức
+@ T13 | Ghi chép Trung y, bài kinh lạc | https://johnnywang1994.github.io/book/articles/daily/%E4%B8%AD%E9%86%AB/%E5%9F%BA%E7%A4%8E%E7%90%86%E8%AB%96/10%E7%B6%93%E7%B5%A1.html | tổ chức
 ## Thiền | Meditation | Rèn chú tâm và nhận biết, có trong hầu hết tôn giáo và bản thế tục | B41
 ### Thiền Phật giáo | Buddhist meditation |  | B41
 - Quán hơi thở | Anapanasati |  | B41
@@ -544,3 +548,105 @@
 - Kênh phải Mihira | Mihira | tên trong Sat-Cakra-Nirupana | I9
 - Khí Vyana | Vyana | đi qua các kênh | I9
 - Khí Udana | Udana | đưa lên trên | I9
+## Các thân vi tế theo từng truyền thống | Subtle bodies | Quan niệm con người có nhiều lớp thân ngoài thân thịt | T6
+### Năm lớp vỏ | Pancha kosha | Áo nghĩa thư Taittiriya | T6
+- Lớp vỏ thức ăn | Anna-maya |  | T6
+- Lớp vỏ sinh khí | Prana-maya |  | T6
+- Lớp vỏ tâm trí | Mano-maya |  | T6
+- Lớp vỏ thức | Vijnana-maya |  | T6
+- Lớp vỏ hỷ lạc | Ananda-maya |  | T6
+### Ba thân của Vedanta | Sharira |  | T6
+- Thân thô | Physical body |  | T6
+- Thân vi tế | Sukshma sharira |  | T6
+- Thân nhân | Causal body |  | T6
+- Thân tướng | Linga sharira | phương tiện chở ý thức | T6
+### Năm khí vận hành | Vayu |  | T6
+- Khí hít vào | Prana |  | T6
+- Khí thở ra | Udana |  | T6
+- Khí phân phối | Vyana |  | T6
+- Khí tiêu hoá | Samana |  | T6
+- Khí bài tiết | Apana |  | T6
+### Kênh khí | Nadi |  | T6
+- Kênh giữa | Sushumna | Mật giáo Hindu | T6
+- Kênh trái | Ida | Mật giáo Hindu | T6
+- Kênh phải | Pingala | Mật giáo Hindu | T6
+- Kênh giữa (Phật giáo) | Avadhuti |  | T6
+- Kênh trái (Phật giáo) | Lalana |  | T6
+- Kênh phải (Phật giáo) | Rasana |  | T6
+- 72.000 kênh | 72,000 channels | theo Lati Rinbochay, Phật giáo Tây Tạng | T6
+### Thân vi tế Phật giáo Tây Tạng | Tibetan subtle body |  | T6
+- Khí | Lung |  | T6
+- Giọt trắng | White drop |  | T6
+- Giọt đỏ | Red drop |  | T6
+- Thân cực vi tế | Very subtle body | khí nằm trong giọt ở tim | T6
+- Thân do ý tạo | Manomaya-kaya |  | T6
+- Thân bẩm sinh | Nija-deha |  | T6
+- Kênh sáng | 'Od rtsa | Đại Viên Mãn | T6
+### Bốn luân xa Hevajra | Hevajra Tantra chakras |  | T6
+- Luân xa Sáng tạo | Creation | 64 cánh, cơ quan sinh dục | T6
+- Luân xa Bản chất | Essential Nature | 8 cánh, tim | T6
+- Luân xa Thọ hưởng | Enjoyment | 16 cánh, cổ họng | T6
+- Luân xa Đại lạc | Great Bliss | 32 cánh, đỉnh đầu | T6
+### Thân theo Thông thiên học và Heindel | Theosophy, Max Heindel |  | T6
+- Thân sinh lực (ê-te) | Vital body, etheric |  | T6
+- Thân ham muốn (thân cảm dục) | Desire body, astral |  | T6
+- Thân trí | Mental body |  | T6
+### Bốn thân theo Gurdjieff | Gurdjieff, Ouspensky |  | T6
+- Thân vật chất | Physical (planetary) body |  | T6
+- Thân cảm xúc | Emotional (astral) body |  | T6
+- Thân trí tuệ | Mental (spiritual) body |  | T6
+- Thân thần thánh | Divine body |  | T6
+### Thân ánh sáng ở nơi khác | Body of light |  | T6
+- Thân vinh quang | Body of glory | huyền học phương Tây | T6
+- Thân rạng ngời | Augoeides | huyền học phương Tây | T6
+- Thân sao | Astroeides | huyền học phương Tây | T6
+- Thân bất tử | Soma athanaton | Hermes giáo | T6
+- Thân ánh sáng Nurani | Nurani | Alawi, Druze, Ismaili | T6
+- Thân thiêng nhất | Wujud al-aqdas | Sufi | T6
+- Thân chân thật | Jism asli haqiqi | Sufi | T6
+## Luân xa từng cái | Chakras | Các tâm điểm năng lượng theo Yoga; là niềm tin tâm linh, không phải giải phẫu | T9
+### Bảy luân xa | Seven chakras |  | T9
+- Luân xa 1: Gốc | Muladhara | đáy cột sống, đất, 4 cánh | T9
+- Luân xa 2: Xương cùng | Svadhisthana | vùng xương cùng, nước, 6 cánh | T9
+- Luân xa 3: Rốn | Manipura | lửa, 10 cánh | T9
+- Luân xa 4: Tim | Anahata | khí, 12 cánh | T9
+- Luân xa 5: Cổ họng | Vishuddhi | không gian, 16 cánh | T9
+- Luân xa 6: Giữa hai mày | Ajna | 2 cánh lớn | T9
+- Luân xa 7: Đỉnh đầu | Sahasrara | 1000 cánh | T9
+### Bốn luân xa phái Ninh Mã | Nyingma chakras |  | T9
+- Hoá thân | Nirmana | vùng sinh dục | T9
+- Báo thân | Sambhoga | cổ họng | T9
+- Pháp thân | Dharmakaya | tim | T9
+- Đại lạc | Mahasukha | đỉnh đầu | T9
+### Năm luân xa Vô thượng Du-già | Anuttarayoga chakras |  | T9
+- Luân xa đáy | Base | đất | T9
+- Luân xa bụng | Abdomen | nước | T9
+- Luân xa tim | Heart | lửa | T9
+- Luân xa họng | Throat | gió | T9
+- Luân xa đỉnh | Crown | không gian | T9
+## Pháp môn Vô Vi | Vô Vi Esoteric Science | Phép thiền do Lương Sĩ Hằng (ông Tám) truyền dạy | T12
+- Tập trung năng lượng tinh thần | Concentration of spiritual energy |  | T12
+- Thở vòng không nén hơi | Cyclical breathing of non-retention | hơi qua rốn, ngực, đầu | T12
+- Thiền chiêm nghiệm | Meditative contemplation | phần thứ ba | T12
+- Thở bụng | Abdominal breathing exercise |  | T12
+- Niệm Nam Mô A Di Đà Phật | Invocation of NAM MÔ A DI ĐÀ PHẬT |  | T12
+- Sách Con đường Vô Vi | The Vô Vi Path | tập bài giảng 1970 đến 1990 | T12
+## Lạc mạch và phần phụ của kinh mạch | 絡脈 | Mạng nhánh của kinh mạch theo Đông y; không thay điều trị y tế | T13
+### Nhóm phụ của kinh mạch | 經絡附屬 |  | T13
+- Mười lăm lạc mạch | 十五絡脈 |  | T13
+- Mười hai kinh biệt | 十二經別 |  | T13
+- Mười hai kinh cân | 十二經筋 |  | T13
+- Mười hai bì bộ | 十二皮部 |  | T13
+### Huyệt lạc của từng kinh | 絡穴 | mỗi kinh một huyệt lạc | T13
+- Liệt khuyết | 列缺 | kinh Phế | T13
+- Thiên lịch | 偏歷 | kinh Đại trường | T13
+- Phong long | 豐隆 | kinh Vị | T13
+- Công tôn | 公孫 | kinh Tỳ | T13
+- Thông lý | 通里 | kinh Tâm | T13
+- Chi chính | 支正 | kinh Tiểu trường | T13
+- Phi dương | 飛揚 | kinh Bàng quang | T13
+- Đại chung | 大鐘 | kinh Thận | T13
+- Nội quan | 內關 | kinh Tâm bào | T13
+- Ngoại quan | 外關 | kinh Tam tiêu | T13
+- Cưu vĩ | 鳩尾 | mạch Nhâm | T13
+- Trường cường | 長強 | mạch Đốc | T13

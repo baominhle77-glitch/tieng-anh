@@ -19,6 +19,7 @@
 @ H15 | Tạp chí Dân tộc học: nghi lễ vòng đời, buộc vía của người Thái (bài 125975) | https://vjol.info.vn/tapchiviendantochoc/article/download/125975/103373/ | học thuật
 @ H16 | Tạp chí Dân tộc học: nghi lễ chăm sóc sức khoẻ của người Tày (bài 126940) | https://vjol.info.vn/tapchiviendantochoc/article/download/126940/104131/ | học thuật
 @ I5 | Then – cái nhìn từ hệ thống tín ngưỡng | https://vjol.info.vn/tapchiviendantochoc/article/download/128895/105736/ | học thuật
+@ U22 | Tạp chí Nghiên cứu Tôn giáo: thờ mẹ sinh sản, Then, Pụt | https://vjol.info.vn/rsr/article/download/23852/20392 | học thuật
 ## Lên đồng và đạo Mẫu | Lên đồng, hầu bóng | Nghi lễ thần thánh nhập vào người hầu, gắn hát văn; Việt Nam | B33,B34,B36
 ### Nghi lễ |  |  | B34
 - Hầu đồng | hầu bóng | thánh nhập, ban lộc, phán | B34
@@ -406,3 +407,42 @@
 - Cuổn Dăm Bồ Tát |  | được cầu xin giúp | I5
 - Dà Cháo |  | trông việc gia đình | I5
 - Binh mã |  | quân lính giúp thầy | I5
+## Then, Pụt và bói của người Tày, Nùng, Thái |  | Các dòng thầy cúng và mẹ sinh sản | U22
+### Bói và tìm vía |  |  | U22
+- Bói trứng Nàng Sáy | Nàng Sáy | người Tày hỏi nàng qua quả trứng | U22
+- Bói gà của người Việt cổ | Việt vu | có trong sử Hán | U22
+- Gạo vía | Khẩu Khoăn | bát hương có trứng gà, hình nhân | U22
+- Áo vía | Sửa Khoăn | túi thu vía cho gia đình | U22
+- Vía lạc |  | tin là gây ốm, phải gọi về | U22
+- Hành trình lên Mường Trời |  | qua 33 tầng để tìm vía | U22
+- Lễ lên Mẹ Bẩu gọi hồn |  | tìm hồn người ốm | U22
+- Buộc chỉ cổ tay nhận con nuôi |  | thầy nhận người đã khỏi | U22
+- Phép Căm Măn | Căm Măn | dọa ma quỷ | U22
+### Các dòng thầy cúng |  |  | U22
+- Then nam | Dàng |  | U22
+- Then Nùng |  |  | U22
+- Pụt Tày |  |  | U22
+- Pụt Nùng |  |  | U22
+- Tào Tày |  |  | U22
+- Tào Nùng |  |  | U22
+- Bà Siên | Mẻ Siên, Mẻ Siếng | người được tiên nhập | U22
+- Sư công |  | thầy có kinh sách, người Choang | U22
+- Đạo công |  | thầy theo Đạo giáo, người Choang | U22
+### Mẹ sinh sản và tổ nghề cúng |  |  | U22
+- Mẹ Hoa | Mẻ Va, Mẻ Bioóc | bà mẹ sinh nở, giữ bản mệnh | U22
+- Hoa Vương Thánh Mẫu |  | tên tôn xưng của Mẻ Va | U22
+- Mẹ Bẩu | Mẹ Then | tổ tạo ra người, Thái trắng | U22
+- Mẹ Trăng |  | thờ trong hội Nàng Hai | U22
+- Mẹ Molojia | Molojia | nữ thần sáng tạo của người Choang | U22
+- Poloto | Poloto | cha tổ và tổ nghề cúng Choang | U22
+- Ông Trời của người Nùng | Pò Phạ | sai tiên xuống dạy nghề | U22
+- Ham Hác | Ham Hác | tổ nghề từ Trung Quốc | U22
+- Bát hương nhà Then | Hướn Mô, Hướn Sên |  | U22
+- Tổ tiên Thái | Pu đẳm, Da đẳm |  | U22
+- Thần bếp Thái | Pu mỏ khang, Da mỏ nửng | ông cái ninh, bà cái chảo | U22
+- Khu mộ tổ | Pá heo |  | U22
+- Hồn trai gái xấu số | chim ky | hóa chim than thân | U22
+- Lễ tạ cửa Mẻ Va |  | có trong hầu hết đại lễ | U22
+- Lễ giải hạn, nối số, mừng thọ |  | có tục tạ mẹ sinh | U22
+- Tết động sinh dục |  | người Choang cúng động Mẻ Va | U22
+- Lễ thụ giới, xuất sư |  | mổ gà trống trình tổ | U22

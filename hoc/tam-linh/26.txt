@@ -16,6 +16,10 @@
 @ P7 | Pilgrimage | https://en.wikipedia.org/wiki/Pilgrimage | Wikipedia
 @ P8 | Sacred mountains | https://en.wikipedia.org/wiki/Sacred_mountains | Wikipedia
 @ P6 | List of religious titles and styles | https://en.wikipedia.org/wiki/List_of_religious_titles_and_styles | Wikipedia
+@ V14 | Sacred dance | https://en.wikipedia.org/wiki/Sacred_dance | Wikipedia
+@ V16 | Jewish ceremonial art | https://en.wikipedia.org/wiki/Jewish_ceremonial_art | Wikipedia
+@ V17 | List of Jewish prayers and blessings | https://en.wikipedia.org/wiki/List_of_Jewish_prayers_and_blessings | Wikipedia
+@ V18 | Sikh scriptures | https://en.wikipedia.org/wiki/Sikh_scriptures | Wikipedia
 ## Kinh sách thiêng | Religious texts | những sách được các tôn giáo coi là thiêng liêng | P1,P2
 ### Lưỡng Hà cổ (Sumer) | Sumerian texts |  | P2
 - Thánh ca đền Kesh | Kesh Temple Hymn |  | P2
@@ -1758,3 +1762,171 @@
 - Người dẫn đường của những người dẫn đường | Guide of Guides |  | P6
 - Giám mục Raël | Raëlian Bishop |  | P6
 - Tư tế Raël | Raëlian Priest |  | P6
+## Múa thiêng | Sacred dance | điệu múa gắn với thờ cúng ở nhiều tôn giáo | V14
+### Múa thiêng Ấn Độ và Hồi giáo | Sacred dance in India and Islam |  | V14
+- Múa rắn Paampu attam | Serpent dances | để tránh bệnh, Ấn Độ | V14
+- Bharatanatyam |  | múa đền thờ Ấn Độ | V14
+- Kathak |  | múa kể chuyện, Ấn Độ | V14
+- Odissi |  | múa cổ điển gắn với thờ cúng | V14
+- Mohiniattam |  | múa cổ điển gắn với thờ cúng | V14
+- Múa xoay Sufi | Sufi whirling | thiền xoay tròn của dòng Mevlevi | V14
+- Múa vòng Haḍra | Haḍra | múa vòng tròn Hồi giáo | V14
+### Múa thiêng Do Thái và Kitô | Jewish and Christian sacred dance |  | V14
+- Múa của vua Đavít | King David's dance | múa trước Hòm Giao ước | V14
+- Múa của Miriam | Miriam's dance | sau khi vượt Biển Đỏ | V14
+- Múa ngày Simchat Torah | Simchat Torah dancing | múa trong hội đường | V14
+- Múa Hasidic | Hasidic dancing | có từ thế kỷ 18, Đông Âu | V14
+- Múa thờ phượng | Liturgical dance | múa trong thờ phượng Kitô giáo | V14
+- Múa vòng Công vụ Gioan | Acts of John circle dance | thế kỷ 2 | V14
+- Múa đi trên lửa Anastenaria | Anastenaria | lễ ở Hy Lạp và Bulgaria | V14
+### Múa thiêng cổ đại và bản địa | Ancient and indigenous sacred dance |  | V14
+- Múa Ariadne | Ariadne's Dance | trong sử thi Iliad | V14
+- Múa cho Demeter và Persephone |  | Hy Lạp cổ | V14
+- Múa hội Karneia | Karneios festival dance | lễ thần Apollo | V14
+- Múa rước Hittite | Hittite processional dance | ở Yazılıkaya | V14
+- Múa hoá thân Hathor | Hathor impersonation dance | Ai Cập cổ | V14
+- Hula |  | múa tôn vinh nữ thần Pele, Hawaii | V14
+- Múa quanh lợn tế | Kayan pig-circling dance | người Kayan ở Sarawak | V14
+- Múa nhập thần Candomblé | Candomblé possession dance | mời các Orisha, Brazil | V14
+- Múa cột tháng Năm | Maypole dance | dân gian châu Âu | V14
+### Múa thiêng hiện đại | Modern sacred dance |  | V14
+- Các động tác Gurdjieff | Gurdjieff movements | múa để tự quan sát | V14
+- Múa Hoà bình Thế giới | Dances of Universal Peace | hát câu thiêng nhiều tôn giáo | V14
+- Múa vòng Wosien | Wosien circle dance | đưa vào Findhorn, Scotland | V14
+## Đồ lễ Do Thái giáo | Jewish ceremonial art | vật dụng trong nghi lễ Do Thái | V16
+### Đồ lễ ngày Sabbath | Sabbath objects |  | V16
+- Cốc Kiddush | Kiddush cup | đựng rượu thánh hoá ngày Sabbath | V16
+- Chân nến Sabbath | Shabbat candlesticks |  | V16
+- Cốc rửa tay | Netilat yadayim cup | rửa tay theo nghi lễ | V16
+- Thớt và khăn bánh challah | Challah board and cover |  | V16
+- Nến Havdalah | Havdalah candle | nến tiễn ngày Sabbath | V16
+- Hộp hương Havdalah | Havdalah spice box | đựng hương liệu | V16
+### Đồ lễ các ngày hội | Festival objects |  | V16
+- Chân đèn Hanukkah | Hanukkiah, menorah | đèn nhiều nhánh | V16
+- Con quay | Dreidel | chơi dịp Hanukkah | V16
+- Hộp đựng quả etrog | Etrog box |  | V16
+- Lều Sukkah | Sukkah | lều tạm dịp lễ Sukkot | V16
+- Bó lá Lulav | Lulav | dùng dịp Sukkot | V16
+- Sách Haggadah | Haggadah | đọc trong bữa Seder | V16
+- Đĩa Seder | Seder plate | sáu món tượng trưng lễ Vượt Qua | V16
+- Đĩa bánh matzah | Matzot dish | đựng ba tấm bánh không men | V16
+### Đồ cầu nguyện | Prayer objects |  | V16
+- Tua áo tzitzit | Tzitzit |  | V16
+- Hộp kinh tefillin | Tefillin | chứa các đoạn Kinh Thánh | V16
+- Mizrach |  | chỉ hướng cầu nguyện | V16
+- Màn che hòm Torah | Parochet |  | V16
+- Shiviti |  | bản chữ treo để suy niệm | V16
+## Kinh cầu và lời chúc Do Thái | Jewish prayers and blessings | các lời cầu nguyện có tên trong Do Thái giáo | V17
+### Các lời kinh chính | Main prayers |  | V17
+- Shema |  | lời tuyên tín, đọc sáng và tối | V17
+- Amidah | Shemoneh Esreh | kinh đứng, đọc nhiều lần mỗi ngày | V17
+- Nửa Kaddish | Half kaddish | kết thúc từng phần kinh | V17
+- Kaddish đầy đủ | Full kaddish | đọc sau Amidah | V17
+- Kaddish người có tang | Kaddish yatom | đọc mười một tháng | V17
+- Kaddish của giáo sĩ | Kaddish d'rabanan | sau khi học luật truyền khẩu | V17
+- Kaddish lớn | Kaddish hagadol |  | V17
+### Các lời chúc trong Amidah | Amidah blessings |  | V17
+- Tổ phụ | Avot |  | V17
+- Quyền năng | Gevurot |  | V17
+- Thánh danh Chúa | Kedushat Hashem |  | V17
+- Trí hiểu | Daat |  | V17
+- Trở về | Teshuva |  | V17
+- Tha thứ | Selicha |  | V17
+- Cứu chuộc | Geula |  | V17
+- Chữa lành | Refua | cầu sức khoẻ | V17
+- Chúc phúc năm | Birkat Hashanim | cầu hoa màu và mưa | V17
+- Quy tụ người lưu đày | Kibutz Galuyot |  | V17
+- Công lý | Mishpat | cầu có quan toà chính trực | V17
+- Minim |  | lời cầu chống kẻ dị giáo | V17
+- Người công chính | Tzadikim |  | V17
+- Dựng lại Jerusalem | Boneh Yerushalayim |  | V17
+- Vương quyền Đavít | Malchut bet David |  | V17
+- Nghe lời cầu | Shomea tefilla |  | V17
+- Thánh hoá ngày | Kedushat hayom |  | V17
+- Ghi nhớ | Zichronot |  | V17
+- Tiếng tù và | Shofarot |  | V17
+- Phụng sự | Avoda |  | V17
+- Tạ ơn | Modim |  | V17
+- Bình an | Shalom |  | V17
+### Lời chúc trong ngày Sabbath và ngày hội | Sabbath and festival blessings |  | V17
+- Thắp nến Sabbath | Lighting candles |  | V17
+- Kiddush |  | thánh hoá ngày Sabbath với rượu | V17
+- Havdalah |  | tách ngày thánh và ngày thường | V17
+- Nghe tù và | Shofar blessing | dịp năm mới Rosh Hashana | V17
+- Ngồi lều | Sukkah blessing |  | V17
+- Ăn bánh không men | Matzah blessing |  | V17
+- Ăn rau đắng | Maror blessing |  | V17
+- Cầm bó lá | Lulav blessing |  | V17
+- Đọc sách Ester | Megilla blessing | dịp Purim | V17
+- Thắp đèn Hanukkah | Hanukkah candles |  | V17
+- Yaaleh V'Yavo |  | đoạn thêm ngày hội và đầu tháng | V17
+- Al HaNissim |  | tạ ơn phép lạ Hanukkah và Purim | V17
+### Lời chúc khi ăn uống | Food blessings |  | V17
+- Rửa tay | Netilat yadayim | trước khi ăn bánh | V17
+- Bánh mì | Hamotzi |  | V17
+- Món từ ngũ cốc | Mezonot |  | V17
+- Rượu nho | HaGafen |  | V17
+- Trái cây trên cây | HaEtz |  | V17
+- Hoa màu từ đất | HaAdama |  | V17
+- Món khác | Shehakol |  | V17
+- Tạ ơn sau bữa | Birkat Hamazon | sau bữa có bánh mì | V17
+- Ya Comimos |  | kinh sau bữa của người Sephardi | V17
+- Bendigamos |  | bài hát sau bữa của người Sephardi | V17
+### Lời chúc theo dịp | Occasional blessings |  | V17
+- Trải nghiệm mới | Shehecheyanu | việc lần đầu, quả đầu mùa, áo mới | V17
+- Tin lành | Hatov v'hametiv |  | V17
+- Tin dữ | Dayan ha'emet | cũng đọc ở tang lễ | V17
+- Thoát nạn | Hagomel | sau khi qua cơn nguy hiểm | V17
+- Gắn hộp kinh cửa | Mezuzah blessing |  | V17
+- Tắm nước thánh | Mikveh immersion |  | V17
+- Thấy chớp, kỳ quan | Natural wonders |  | V17
+- Nghe sấm | Thunder blessing |  | V17
+- Thấy cầu vồng | Rainbow blessing |  | V17
+- Thấy biển lớn | Large water |  | V17
+- Cây trổ hoa mùa xuân | Blossoming trees |  | V17
+## Kinh sách đạo Sikh | Sikh scriptures | các bộ kinh và bài kinh của đạo Sikh | V18
+### Các bộ kinh | Main scriptures |  | V18
+- Dasam Granth |  | tác phẩm của Guru Gobind Singh | V18
+- Sarbloh Granth |  | tuyển tập của Guru Gobind Singh và các nhà thơ | V18
+- Bản Kartarpuri | Kartarpuri Bir | bản đầu của Guru Arjan, năm 1604 | V18
+- Bản Bhai Banno | Bhai Banno Bir | bản không chính thức, có thêm phần ngoài | V18
+- Bản Lahore | Lahori Bir |  | V18
+- Bản Damdami | Damdami Bir | bản của Guru Gobind Singh | V18
+- Varan Bhai Gurdas |  | 40 chương, chìa khoá hiểu kinh chính | V18
+- Dasam Granth của Nihang | Nihang Dasam Granth | bản 70 chương | V18
+### Bài kinh trong Guru Granth Sahib | Compositions in Guru Granth Sahib |  | V18
+- Mul Mantar |  | lời mở đầu của bộ kinh | V18
+- Japji Sahib |  | bài kinh nền tảng của Guru Nanak | V18
+- So Dar |  |  | V18
+- So Purakh |  | bốn bài ca ngợi đấng thiêng | V18
+- Sohila | Kirtan Sohila | năm bài đọc trước khi ngủ | V18
+- Sukhmani |  | bài kinh về bình an | V18
+- Asa ki Var |  |  | V18
+- Barah Maha |  | bài thơ mười hai tháng | V18
+- Anandu |  | đọc buổi sáng | V18
+- Rahrasi |  | đọc buổi tối | V18
+- Mundavani |  | lời kết của Guru Arjan | V18
+- Ragamala |  | phần cuối gây tranh luận | V18
+### Bài kinh trong Dasam Granth | Compositions in Dasam Granth |  | V18
+- Jaap Sahib |  | về các thuộc tính của Thượng Đế | V18
+- Bichitra Natak |  | tự truyện của Guru Gobind Singh | V18
+- Akal Ustat |  | ca ngợi đấng vượt thời gian | V18
+- Chandi Charitar |  | truyện nữ thần Chandi, hai phần | V18
+- Chandi di Var |  | bài ca nữ thần Durga | V18
+- Gian Prabodh |  | thức tỉnh tri thức | V18
+- Chaubis Avtar |  | hai mươi tư hoá thân của Vishnu | V18
+- Brahm Avtar |  | hoá thân của Brahma | V18
+- Rudar Avtar |  | hoá thân của Shiva | V18
+- Shabad Hazare |  | mười bài shabad | V18
+- Swayyae |  | ba mươi ba khổ thơ | V18
+- Benati Chaupai |  | đọc buổi tối | V18
+- Khalsa Mahima | Khalsa Mehma | ca ngợi cộng đồng Khalsa | V18
+- Shastar Nam Mala | Shaster Nam Mala | danh mục tên vũ khí | V18
+- Triya Charitar |  | truyện về dục vọng và cạm bẫy | V18
+- Zafarnamah |  | thư chiến thắng gửi hoàng đế Aurangzeb | V18
+- Hikayats |  | tập truyện | V18
+### Các loại sách kinh Sikh | Types of Sikh volumes |  | V18
+- Sách kinh nhỏ | Gutka | tuyển các bài kinh ngắn | V18
+- Sundar Gutka |  | sách kinh và thánh ca nghi lễ | V18
+- Sách kinh cỡ vừa | Pothi |  | V18
+- Bản kinh trọn bộ | Bir |  | V18

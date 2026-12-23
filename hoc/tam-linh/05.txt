@@ -8,6 +8,7 @@
 @ A17 | Vastu shastra | https://en.wikipedia.org/wiki/Vastu_shastra | Wikipedia
 @ G14 | Luopan | https://en.wikipedia.org/wiki/Luopan | Wikipedia
 @ G15 | Flying Star Feng Shui | https://en.wikipedia.org/wiki/Flying_Star_Feng_Shui | Wikipedia
+@ S7 | Batdongsan Wiki: Xem cung mệnh | https://wiki.batdongsan.com.vn/wiki/xem-cung-menh-evr-801810 | trang thương mại
 ## Phong thuỷ và bói đất | Feng shui, Geomancy | Chọn và sắp đặt nhà, mộ theo thế đất, hướng; bói bằng hình vẽ trên đất | A4,A15
 ### Phong thuỷ Trung Hoa | 風水 | A4 | A4
 - Phái Loan đầu (Hình thế) | 巒頭派, 形法派 | xem thế núi, dòng nước | A4
@@ -153,3 +154,24 @@
 - Thiên tâm thập đạo | Heaven Center Cross Line | đường chữ thập đỏ | G14
 - Vòng chính châm | Earth Plate Correct Needle |  | G14
 - Vòng Bát trạch | Eight Mansions ring | có ở một số mẫu | G14
+## Phong thuỷ Bát trạch: du niên và cung mệnh | 八宅 | chia hướng nhà hợp, không hợp theo cung mệnh | S7
+### Tám du niên bát trạch |  | bốn cung tốt, bốn cung xấu | S7
+- Sinh Khí |  | cung tốt | S7
+- Thiên Y |  | cung tốt | S7
+- Diên Niên |  | cung tốt | S7
+- Phục Vị |  | cung tốt | S7
+- Tuyệt Mệnh |  | cung xấu | S7
+- Ngũ Quỷ |  | cung xấu | S7
+- Lục Sát |  | cung xấu | S7
+- Hoạ Hại |  | cung xấu | S7
+### Tám cung mệnh |  | mỗi cung ứng một hành, một hướng | S7
+- Đông tứ mệnh |  | hợp Đông, Đông Nam, Bắc, Nam | S7
+-- Mệnh Chấn |  | hành Mộc, hướng Đông | S7
+-- Mệnh Tốn |  | hành Mộc, hướng Đông Nam | S7
+-- Mệnh Khảm |  | hành Thuỷ, hướng Bắc | S7
+-- Mệnh Ly |  | hành Hoả, hướng Nam | S7
+- Tây tứ mệnh |  | hợp Tây, Tây Nam, Tây Bắc, Đông Bắc | S7
+-- Mệnh Càn |  | hành Kim, hướng Tây Bắc | S7
+-- Mệnh Khôn |  | hành Thổ, hướng Tây Nam | S7
+-- Mệnh Cấn |  | hành Thổ, hướng Đông Bắc | S7
+-- Mệnh Đoài |  | hành Kim, hướng Tây | S7

@@ -31,6 +31,11 @@
 @ M11 | Các phái Đạo giáo | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
 @ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
 @ R9 | Glossary of spirituality terms | https://en.wikipedia.org/wiki/Glossary_of_spirituality_terms | Wikipedia
+@ W15 | Visions of Jesus and Mary | https://en.wikipedia.org/wiki/Visions_of_Jesus_and_Mary | Wikipedia
+@ W8 | Glossary of Shinto | https://en.wikipedia.org/wiki/Glossary_of_Shinto | Wikipedia
+@ W7 | Outline of Judaism | https://en.wikipedia.org/wiki/Outline_of_Judaism | Wikipedia
+@ W5 | Outline of Islam | https://en.wikipedia.org/wiki/Outline_of_Islam | Wikipedia
+@ W6 | Outline of Hinduism | https://en.wikipedia.org/wiki/Outline_of_Hinduism | Wikipedia
 ## Kitô giáo | Christianity | Tôn giáo thờ Chúa Giêsu, có nhiều Hội Thánh khắp thế giới | D3
 ### Công giáo Rôma | Catholic Church | hiệp thông với Giáo hoàng | D3
 - Giáo hội Latinh | Latin Church | nhánh nghi lễ phương Tây | D3
@@ -2956,3 +2961,512 @@
 - Các thần Ấn giáo | Hindu pantheon |  | R5
 ### Kỳ Na giáo | Jainism |  | R5
 - Các vị được thờ của Kỳ Na giáo | Jaina pantheon |  | R5
+## Thị kiến Chúa Giêsu và Đức Mẹ | Visions of Jesus and Mary | người kể đã thấy hoặc nghe Chúa Giêsu, Đức Mẹ; danh sách không có nghĩa là Giáo hội đã công nhận | W15
+### Dạng trải nghiệm | Kinds of experience |  | W15
+- Nghe lời trong tâm | Interior locutions |  | W15
+- Dấu thánh trên thân | Stigmata |  | W15
+### Các vụ được kể theo người hoặc nơi | Reported visions |  | W15
+- Thị kiến của Simon Stock | Simon Stock's vision | 1251 | W15
+- Thị kiến của Juliana thành Liège | Juliana of Liège's visions | từ 1208 | W15
+- Phanxicô Assisi ở San Damiano | Francis of Assisi at San Damiano | 1205 | W15
+- Thị kiến của Catarina Siena | Catherine of Siena's vision | 1370 | W15
+- Thị kiến của Julian thành Norwich | Julian of Norwich's visions | 1372 | W15
+- Juan Diego ở đồi Tepeyac | Vision of Juan Diego, Tepeyac | Mexico, 1531 | W15
+- Thị kiến của Têrêsa Ávila | Teresa of Ávila's vision | 1559 | W15
+- Thị kiến của María de Ágreda | María de Ágreda's visions | đầu thế kỷ 17 | W15
+- Benoîte Rencurel ở Laus | Benoîte Rencurel, Laus | Pháp, 1664–1718 | W15
+- Thị kiến của Marguerite Marie Alacoque | Marguerite Marie Alacoque's visions | 1673–1675 | W15
+- Thị kiến của Veronica Giuliani | Veronica Giuliani's visions | 1678–1697 | W15
+- Thị kiến của Anne Catherine Emmerich | Anne Catherine Emmerich's visions |  | W15
+- Thị kiến của Joseph Smith | Joseph Smith's vision | New York, 1820 | W15
+- Thị kiến ở đền Kirtland | Kirtland Temple vision | 1836 | W15
+- Thị kiến của Maria Thánh Phêrô | Mary of Saint Peter's visions | Tours, Pháp, 1843 | W15
+- Thị kiến của Ellen White | Ellen White's visions | Mỹ, 1844 | W15
+- Bernadette ở Lộ Đức | Bernadette Soubirous, Lourdes apparitions | Pháp, 1858 | W15
+- Thị kiến của Marie Martha Chambon | Marie Martha Chambon's visions | Chambéry, Pháp, 1866 | W15
+- Thị kiến của Gemma Galgani | Gemma Galgani's visions | 1899 | W15
+- Thị kiến của Cha Piô | Padre Pio's visions | Ý, từ 1910 | W15
+- Thị kiến của Claire Ferchaud | Claire Ferchaud's visions | Loublande, Pháp, 1916 | W15
+- Đức Mẹ Fátima | Fátima apparitions | Bồ Đào Nha, 1917 | W15
+- Đức Mẹ Nước Mắt | Our Lady of Tears | Campinas, Brazil, thập niên 1930 | W15
+- Thị kiến của Faustina Kowalska | Faustina Kowalska's visions | 1931 | W15
+- Thị kiến của Maria Pierina De Micheli | Maria Pierina De Micheli's visions | Milan, Ý, 1936 | W15
+- Thị kiến của Maria Valtorta | Maria Valtorta's visions | 1944–1947 | W15
+- Vụ Dozulé | Dozulé apparitions | Pháp, 1972–1978 | W15
+- Đức Mẹ Akita | Our Lady of Akita | Nhật Bản, 1973 | W15
+- Vụ Medjugorje | Medjugorje apparitions | sáu trẻ, 1981 | W15
+- Đức Mẹ Kibeho | Kibeho apparitions | Rwanda, 1982 | W15
+- Thông điệp của Vassula Rydén | Vassula Rydén's messages | 1985 | W15
+- Thông điệp của John Leary | John Leary's messages | Mỹ, 1999 | W15
+- Veronica Lueken ở Bayside | Veronica Lueken, Bayside |  | W15
+- Đức Mẹ Surbiton | Our Lady of Surbiton | Anh | W15
+- Thị kiến của Catalina Rivas | Catalina Rivas's visions |  | W15
+- Thị kiến của Consolata Betrone | Consolata Betrone's visions |  | W15
+- Thị kiến của Maria Thánh Tâm Chúa | Mary of the Divine Heart's visions |  | W15
+## Thần đạo Nhật Bản, từng thuật ngữ | Shinto terms | thần, đền, đồ thờ, lễ và cách tu của Thần đạo | W8
+### Thần, hồn và linh | Kami, souls, spirits |  | W8
+- Thiên thần Amatsukami | Amatsukami | các thần ở Takamagahara | W8
+- Thần sinh ra một mình | Hitorigami |  | W8
+- Thần kết duyên | Musubi-no-Kami | thần tạo tác, hôn nhân | W8
+- Thần lò rèn | Kajishin |  | W8
+- Thần bếp | Kamado-gami |  | W8
+- Thần phương vị Konjin | Konjin | từ Âm Dương đạo | W8
+- Quyền hiện | Gongen | Phật hiện thân làm thần | W8
+- Ngưu Đầu Thiên Vương | Gozu-tennō | tên Phật giáo của Susanoo | W8
+- Khách thần | Marebito | khách từ thế giới bên kia | W8
+- Akuru | Akuru | thần dữ trong sử cổ | W8
+- Hồn thần Mitama | Mitama |  | W8
+- Một linh bốn hồn | Ichirei Shikon |  | W8
+- Hồn dữ | Ara-mitama |  | W8
+- Hồn hoà | Nigi-mitama |  | W8
+- Hồn trí | Kushi-mitama |  | W8
+- Hồn phúc | Saki-mitama |  | W8
+- Hồn phách | Konpaku |  | W8
+- Hồn người mới mất | Hakurei |  | W8
+- Hồn người chết | Shinidama |  | W8
+- Anh linh | Eirei | hồn chiến binh tử trận | W8
+- Người chết không ai thờ | Muenbotoke |  | W8
+- Vong không rõ danh tính | Bōrei |  | W8
+- Ác linh | Akuryō |  | W8
+- Tà quỷ | Jaki |  | W8
+- Ayakashi | Ayakashi | tên chung các vật siêu nhiên | W8
+- Quái hiện hình | Bakemono |  | W8
+- Mononoke | Mononoke |  | W8
+- Quả cầu lửa ma | Hi-no-tama |  | W8
+- Nhân Vương giữ cổng chùa | Nio |  | W8
+- La hán | Rakan |  | W8
+- Hotoke | Hotoke | Phật hoặc người đã mất | W8
+- Đám cưới cáo | Kitsune no yomeiri |  | W8
+### Cõi và khái niệm | Realms and concepts |  | W8
+- Cao Thiên Nguyên | Takamagahara | nơi các thần trời ở | W8
+- Cõi giữa của người sống | Ashihara no Nakatsukuni |  | W8
+- Cõi ẩn | Kakuriyo | của thần và người chết | W8
+- Thế giới bên kia | Ano-Yo |  | W8
+- Linh giới | Reikai |  | W8
+- Sông Tam Đồ | Sanzu River | ranh giới sống và chết | W8
+- Luân hồi qua sáu cõi | Rinne |  | W8
+- Hang đá trời | Amano-Iwato | nơi Amaterasu ẩn mình | W8
+- Cầu nổi trên trời | Ama-no-uki-hashi |  | W8
+- Ngọn giáo trời | Ame-no-Nuhoko |  | W8
+- Sự ô uế | Kegare |  | W8
+- Sự thanh sạch | Kiyome |  | W8
+- Lực sinh thành | Musuhi |  | W8
+- Tội với trời | Amatsu tsumi |  | W8
+- Tội dưới đất | Kunitsu tsumi |  | W8
+- Thần phạt | Shinbatsu |  | W8
+- Kết giới | Kekkai |  | W8
+- Đất thiêng | Seichi |  | W8
+- Vùng thiêng của đền | Shiniki |  | W8
+- Núi thiêng | Reizan |  | W8
+- Ba núi thiêng | Sanreizan |  | W8
+- Bảy núi thiêng | Nanareizan |  | W8
+- Ba núi Hakusan | Hakusan |  | W8
+- Quỷ môn | Kimon | hướng đông bắc xấu | W8
+- Giờ hoàng hôn ma quỷ ra | Ōmagatoki |  | W8
+- Lục diệu | Rokuyō | chu kỳ sáu ngày | W8
+- Linh cảm | Reikan |  | W8
+- Thần giấu người | Kamikakushi |  | W8
+- Điều kiêng khi làm lễ | Imi |  | W8
+- Từ kiêng nói | Imikotoba |  | W8
+- A-un, âm mở và đóng | A-un |  | W8
+### Tầng địa ngục | Levels of Jigoku |  | W8
+- Địa ngục dây đen | Kokujō Jigoku | tầng hai | W8
+- Địa ngục thiêu | Shonetsu Jigoku | nguồn ghi tầng ba | W8
+- Địa ngục kêu gào | Kyōkan Jigoku | tầng bốn | W8
+- Địa ngục đại kêu gào | Daikyōkan Jigoku | tầng năm | W8
+- Địa ngục Shugo | Shugo Jigoku | nguồn ghi tầng sáu | W8
+- Địa ngục đại thiêu | Daishonetsu Jigoku | tầng bảy | W8
+- Địa ngục Vô gián | Mugen Jigoku | tầng tám, sâu nhất | W8
+### Phái và chính sách | Schools and policies |  | W8
+- Quốc gia Thần đạo | Kokka Shinto | do nhà nước cổ vũ trước chiến tranh | W8
+- Phục cổ Thần đạo | Fukko shintō |  | W8
+- Đạo Kannagara | Kannagara no Michi | tên Thần đạo trước chiến tranh | W8
+- Bản địa thuỳ tích | Honji suijaku | thần là hiện thân của Phật | W8
+- Phản bản địa thuỳ tích | Han-honji suijaku | Phật bắt nguồn từ thần | W8
+- Thần Phật tập hợp | Shinbutsu shūgō |  | W8
+- Tách Thần đạo khỏi Phật giáo | Shinbutsu bunri |  | W8
+- Giữ thần cách biệt Phật giáo | Shinbutsu kakuri |  | W8
+- Sáp nhập đền đầu thế kỷ 20 | Jinja-gappei |  | W8
+- Hiệp hội Đền Thần đạo | Jinja-honchō |  | W8
+- Thần kỳ quan | Jingikan | cơ quan coi lễ hội | W8
+- Nhóm tín đồ Kō | Kō (lay group) |  | W8
+### Người hành lễ | Practitioners |  | W8
+- Thần quan | Kannushi |  | W8
+- Vu nữ | Miko |  | W8
+- Vu nữ lang thang | Aruki miko |  | W8
+- Vu nữ gọi hồn | Kuchiyose miko |  | W8
+- Người làm trung gian cho thần | Shinbai |  | W8
+- Đồng cốt | Reibai |  | W8
+- Người tu Shugendō | Shugenja |  | W8
+- Tăng binh | Sōhei |  | W8
+- Người đuổi quỷ ở đám tang | Hōsōshi |  | W8
+- Sư coi lễ Phật ở đền | Bettō |  | W8
+### Lễ hội và nghi thức | Festivals and rites |  | W8
+- Lễ hội Aoi | Aoi Matsuri | Kyoto, 15 tháng 5 | W8
+- Lễ hội Gion | Gion Matsuri | Kyoto, tháng 7 | W8
+- Lễ hội Jidai | Jidai Matsuri | Kyoto, 22 tháng 10 | W8
+- Lễ Bon | Bon Matsuri | đón hồn tổ tiên | W8
+- Setsubun | Setsubun | 3 tháng 2 | W8
+- Lễ bé gái | Hinamatsuri | 3 tháng 3 | W8
+- Năm tiết lễ cung đình | Gosekku |  | W8
+- Lễ bảy loại rau | Nanakusa-no-Sekku | 7 tháng 1 | W8
+- Đại thường tế | Daijōsai | mở đầu triều vua | W8
+- Lễ an hồn | Chinkonsei |  | W8
+- Lễ an ủi hồn tử sĩ | Ireisai |  | W8
+- Lễ đón thần | Kamimukae |  | W8
+- Lễ đền đầu năm | Hatsumōde |  | W8
+- Bình minh đầu năm | Hatsuhinode |  | W8
+- Giấc mơ đầu năm | Hatsuyume |  | W8
+- Giã bánh gạo đầu năm | Mochitsuki |  | W8
+- Đưa trẻ mới sinh đi đền | Miyamairi |  | W8
+- Lễ đặt tên đêm thứ bảy | O-Shichiya |  | W8
+- Lễ ăn đầu tiên 100 ngày | O-kuizome |  | W8
+- Lễ thành nhân | Seijin-no-Hi |  | W8
+- Đám cưới Thần đạo | Shinzen-Kekkonshiki |  | W8
+- Đám tang Thần đạo | Shinsōsai |  | W8
+- Lễ động thổ | Jichinsai |  | W8
+- Lễ cất nóc | Jōtō |  | W8
+- Nơi tẩy uế | Haraedo |  | W8
+- Tẩy uế bằng muối | Shubatsu |  | W8
+- Cách vái ở đền | Sanpai sahō |  | W8
+- Trăm lần viếng đền | Hyakudomairi |  | W8
+- Đi viếng 33 hoặc 88 nơi | Junpai |  | W8
+- Hành hương đền chùa | Junrei |  | W8
+- Rước thần sang đền mới | Kanjō |  | W8
+- Phân linh | Bunrei |  | W8
+- Búng dây cung trừ tà | Kigen |  | W8
+- Bói trước việc | Bokusen |  | W8
+- Bị thần, linh nhập | Hyōi |  | W8
+- Thần chú đuổi ác linh | Akuryō Taisan |  | W8
+- Câu "quỷ ra, phúc vào" | Oni-wa-Soto |  | W8
+- Câu nói tránh sét | Kuwabara kuwabara |  | W8
+- Thả búp bê giấy | Nagashi-bina |  | W8
+- Vỗ tay ba nhịp | Sanbon Jime |  | W8
+- Người bị chôn dưới công trình | Hitobashira | hiến tế người | W8
+- Lời nguyền hồn sống Okinawa | Ichijama |  | W8
+### Đền và kiến trúc | Shrines and architecture |  | W8
+- Đền Ise | Ise Shrine |  | W8
+- Chùa trong đền | Jingū-ji |  | W8
+- Đền chi nhánh | Bunsha |  | W8
+- Đền chính | Honsha |  | W8
+- Đền phụ Massha | Massha |  | W8
+- Đền phụ Sessha | Sessha |  | W8
+- Đền phụ Bekkū | Bekkū |  | W8
+- Đền thần giữ đất | Chinjusha |  | W8
+- Miếu nhỏ | Hokora |  | W8
+- Chính điện nơi thần ở | Honden |  | W8
+- Bái điện | Haiden |  | W8
+- Điện dâng lễ | Heiden |  | W8
+- Nhà múa Kagura | Kagura-den |  | W8
+- Nhà nước rửa tay | Chōzuya |  | W8
+- Đường vào đền | Sandō |  | W8
+- Hàng rào đất thiêng | Tamagaki |  | W8
+- Chỗ thiêng tạm Himorogi | Himorogi |  | W8
+- Đá thần giáng | Iwakura |  | W8
+- Cây thần | Shinboku |  | W8
+- Rừng thiêng của đền | Mori |  | W8
+- Kiểu đền Taisha | Taisha-zukuri | kiểu cổ nhất theo nguồn | W8
+- Kiểu đền Kasuga | Kasuga-zukuri |  | W8
+- Kiểu đền Hachiman | Hachiman-zukuri |  | W8
+- Kiểu đền Kibitsu | Kibitsu-zukuri |  | W8
+- Kiểu đền Gongen | Gongen-zukuri |  | W8
+- Đầu mái chĩa | Chigi |  | W8
+- Khúc gỗ ngang nóc mái | Katsuogi |  | W8
+### Đồ thờ, bùa và lễ vật | Objects, charms, offerings |  | W8
+- Thần thể | Shintai | vật đại diện cho thần | W8
+- Gương thần | Shinkyō |  | W8
+- Ngọc Magatama | Magatama |  | W8
+- Bàn thờ thần trong nhà | Kamidana |  | W8
+- Bàn thờ dâng lễ | Saidan |  | W8
+- Bàn thờ tổ tiên | Tamaya |  | W8
+- Bài vị | Ihai |  | W8
+- Kiệu thần | Mikoshi |  | W8
+- Dây thừng thiêng | Shimenawa |  | W8
+- Vòng Shimekazari | Shimekazari |  | W8
+- Giấy gấp zíc zắc | Shide |  | W8
+- Gậy Go-hei | Go-hei |  | W8
+- Gậy tẩy uế Nusa | Nusa |  | W8
+- Đũa tẩy uế | Haraegushi |  | W8
+- Cành Tamagushi | Tamagushi |  | W8
+- Cây Sakaki | Sakaki |  | W8
+- Lời khấn Norito | Norito |  | W8
+- Lời nguyền viết | Noroi |  | W8
+- Bảng gỗ cầu nguyện | Ema |  | W8
+- Giấy dán tên ở đền | Senjafuda |  | W8
+- Dấu son | Shuin |  | W8
+- Sổ xin dấu son | Shuinchō |  | W8
+- Vật lấy may | Engimono |  | W8
+- Vật trừ tà | Mayoke |  | W8
+- Mũi tên phá ma | Hamaya |  | W8
+- Cung phá ma | Hama yumi |  | W8
+- Cung Azusa | Azusa yumi |  | W8
+- Mũi tên hú | Kabura-ya |  | W8
+- Hình nhân giấy | Katashiro |  | W8
+- Búp bê che chở mẹ con | Hōko |  | W8
+- Búp bê trẻ sơ sinh | Amagatsu |  | W8
+- Cành thông đầu năm | Kadomatsu |  | W8
+- Quả cầu Kusudama | Kusudama |  | W8
+- Cào lấy may | Kumade |  | W8
+- Ngói mặt quỷ | Onigawara |  | W8
+- Dấu Kagome | Kagome crest |  | W8
+- Sao năm cánh của Seimei | Seimei Kikyō |  | W8
+- Ngọc như ý | Nyoihōju |  | W8
+- Thuyền báu | Takarabune |  | W8
+- Mặt nạ Okame | Okame |  | W8
+- Áo lông tiên | Hagoromo |  | W8
+- Hộp phép Gehōbako | Gehōbako |  | W8
+- Chùm chuông Kagura | Kagura suzu |  | W8
+- Chuông chùa lớn | Bonshō |  | W8
+- Thức ăn dâng thần | Shinsen |  | W8
+- Tiền cúng | Saisen |  | W8
+- Lễ vật dâng | Hōhei |  | W8
+- Nhã nhạc | Gagaku |  | W8
+- Áo lễ của vu nữ | Chihara |  | W8
+- Áo Kariginu | Kariginu |  | W8
+- Áo lễ Ikan | Ikan |  | W8
+- Mũ Eboshi | Eboshi |  | W8
+- Thẻ Shaku thần quan cầm | Shaku |  | W8
+## Do Thái giáo, khái niệm và lệ | Judaism concepts | tên trong trang tổng quan về Do Thái giáo | W7
+### Vòng đời | Life cycle |  | W7
+- Lễ trưởng thành Bar và Bat Mitzvah | Bar and Bat Mitzvah |  | W7
+- Lễ cắt bì Brit milah | Brit milah |  | W7
+- Lễ chuộc con đầu lòng | Pidyon haben |  | W7
+- Lễ mừng con gái | Zeved habat |  | W7
+- Mai mối Shidduch | Shidduch |  | W7
+- Dìm mình Tevilah | Tevilah |  | W7
+- Người cải đạo Gerim | Gerim |  | W7
+### Khái niệm và luật | Principles and law |  | W7
+- Dân được chọn | Chosen people |  | W7
+- Việc nghĩa Tzedakah | Tzedakah |  | W7
+- Nết kín đáo Tzniut | Tzniut |  | W7
+- Cấm vải pha Shatnez | Shatnez |  | W7
+- Cứu mạng người là trên hết | Pikuach nefesh |  | W7
+- Lời thề nguyện Neder | Neder |  | W7
+- Giữ luật nghiêm hơn | Chumra |  | W7
+- Tội Aveira | Aveira |  | W7
+- Cố ý phạm | Bemeizid |  | W7
+- B'rov am hadrat melech | B'rov am hadrat melech |  | W7
+- Luật từ Torah và luật từ giáo sĩ | D'Oraita and D'Rabbanan |  | W7
+- Điều răn kéo theo điều răn | Mitzvah goreret mitzvah |  | W7
+- Chính và phụ | Ikar v'tafel |  | W7
+- Đang giữ điều này thì miễn điều kia | Osek b'mitzvah patur min hamitzvah |  | W7
+- Điều răn theo giờ giấc | Positive time-bound mitzvot |  | W7
+- Hy sinh thân mình trong luật Do Thái | Self-sacrifice in Jewish law |  | W7
+- Nghe như đáp | Shomea k'oneh |  | W7
+- Toch k'dei dibur | Toch k'dei dibur |  | W7
+- Yad soledet bo | Yad soledet bo |  | W7
+### Sách | Texts |  | W7
+- Thơ phụng vụ Piyyut | Piyyut |  | W7
+- Các nhà chú giải Meforshim | Meforshim |  | W7
+- Aruch ha-Shulchan | Aruch ha-Shulchan |  | W7
+- Likutey Moharan | Likutey Moharan |  | W7
+- Tzavaat HaRivash | Tzavaat HaRivash |  | W7
+- Kedushath Levi | Kedushath Levi |  | W7
+- Sefath Emmeth | Sefath Emmeth |  | W7
+- Shem Mishmuel | Shem Mishmuel |  | W7
+- Halachoth Gedoloth | Halachoth Gedoloth |  | W7
+- She'iltoth | She'iltoth |  | W7
+- Emunoth ve-Deoth | Emunoth ve-Deoth |  | W7
+- Nefesh ha-Chayim | Nefesh ha-Chayim |  | W7
+- Kaf ha-Ḥayim | Kaf ha-Ḥayim |  | W7
+- Yalkut Yosef | Yalkut Yosef |  | W7
+- Ben Ish Hai | Ben Ish Hai |  | W7
+### Phong trào | Movements |  | W7
+- Phái Frank | Frankism |  | W7
+- Do Thái giáo của người da đen | Black Judaism |  | W7
+## Hồi giáo, khái niệm và sự tích | Islam concepts | tên trong trang tổng quan về Hồi giáo | W5
+### Giáo lý và bổn phận | Doctrine and duties |  | W5
+- Bố thí Zakat | Zakat |  | W5
+- Nhịn chay Sawm | Sawm |  | W5
+- Mời gọi vào đạo Dawah | Dawah |  | W5
+- Ihsan | Ihsan |  | W5
+- Shirk | Shirk |  | W5
+- Kufr | Kufr |  | W5
+- Bid'ah | Bid'ah |  | W5
+- Sám hối trong Hồi giáo | Repentance in Islam |  | W5
+- Quan niệm tội trong Hồi giáo | Islamic views on sin |  | W5
+- Itmam al-hujjah | Itmam al-hujjah |  | W5
+- Fi sabilillah | Fi sabilillah |  | W5
+- Wasat | Wasat |  | W5
+- Cách chia thế giới trong Hồi giáo | Divisions of the world in Islam |  | W5
+- Hisbah | Hisbah |  | W5
+- Thờ phượng Ibadah | Ibadah |  | W5
+- Luật ăn uống Hồi giáo | Islamic dietary laws |  | W5
+- Luật chiến tranh Hồi giáo | Islamic military jurisprudence |  | W5
+- Y học của Nhà tiên tri | Prophetic medicine |  | W5
+### Shia | Shia |  | W5
+- Những người trong Áo choàng | Ahl al-Kisa |  | W5
+- Tawassul | Tawassul | Shia | W5
+- Tang lễ tháng Muharram | Mourning of Muharram |  | W5
+- Bốn Bạn đồng hành | The Four Companions |  | W5
+- Sự kiện Ghadir Khumm | Event of Ghadir Khumm |  | W5
+- Thuyết Imamah | Imamah |  | W5
+### Phép lạ, lời thiêng, thế lực | Miracles and unseen forces |  | W5
+- Phép lạ theo Hồi giáo | Islamic view of miracles |  | W5
+- Kinh Quran và phép lạ | Quran and miracles |  | W5
+- Phép lạ của Muhammad | Miracles of Muhammad |  | W5
+- Phước lành Barakah | Barakah |  | W5
+- Hatif | Hatif |  | W5
+- Qareen | Qareen |  | W5
+- Cõi Malakut | Malakut |  | W5
+- Cõi Jabarut | Alam al-Jabarut |  | W5
+- Câu kinh Ngai Vàng | Throne Verse |  | W5
+- Hai chương kinh xin che chở | Al-Mu'awwidhatayn |  | W5
+- Trừ tà trong Hồi giáo | Exorcism in Islam |  | W5
+### Cõi sau và sự tích | Afterlife and legends |  | W5
+- Darda'il | Darda'il |  | W5
+- Nazi'at và Nashitat | Nazi'at and Nashitat |  | W5
+- Munkar và Nakir | Munkar and Nakir |  | W5
+- Giếng Linh hồn | Well of Souls |  | W5
+- Giếng Zamzam | Zamzam Well |  | W5
+- Cờ đen | Black Standard |  | W5
+- Đá Nền | Foundation Stone |  | W5
+- Khidr | Khidr |  | W5
+- Dhul-Qarnayn | Dhul-Qarnayn |  | W5
+- Sự ẩn mình | The Occultation |  | W5
+- Rub el Hizb | Rub el Hizb |  | W5
+- Vườn Hồi giáo | Islamic garden |  | W5
+- Màu xanh lục trong Hồi giáo | Green in Islam |  | W5
+- Tấm phủ Kiswah | Kiswah |  | W5
+- Đi vòng Kaaba | Tawaf |  | W5
+## Ấn Độ giáo, khái niệm và kinh sách | Hinduism concepts and texts | tên trong trang tổng quan về Ấn Độ giáo | W6
+### Thực hành và khái niệm | Practices and concepts |  | W6
+- Dâng lửa Arati | Arati |  | W6
+- Sám hối Prāyaścitta | Prāyaścitta |  | W6
+- Chế độ ăn Sattvic | Sattvic diet |  | W6
+- Dấu trán Tilaka | Tilaka |  | W6
+- Mười hoá thân Dashavatara | Dashavatara |  | W6
+- Pancha-tattva | Pancha-tattva |  | W6
+- Svatantrya | Svatantrya |  | W6
+- Satkaryavada | Satkaryavada |  | W6
+- Abhasavada | Abhasavada |  | W6
+- 36 Tattva | 36 Tattvas |  | W6
+- Pashu | Pashu (Shaivism) |  | W6
+- Pasam | Pasam (Shaivism) |  | W6
+- Pati | Pati (Shaivism) |  | W6
+- Swara yoga | Swara yoga |  | W6
+- Adi Margam | Adi Margam |  | W6
+### Kinh sách | Texts |  | W6
+- Dharma Shastra | Dharma Shastra |  | W6
+- Artha Shastra | Artha Shastra |  | W6
+- Kamasutra | Kamasutra |  | W6
+- Kinh Brahma Sutra | Brahma Sutras |  | W6
+- Kinh Mimamsa | Mimamsa Sutras |  | W6
+- Kinh Pramana | Pramana Sutras |  | W6
+- Shiva Samhita | Shiva Samhita |  | W6
+- Charaka Samhita | Charaka Samhita |  | W6
+- Sushruta Samhita | Sushruta Samhita |  | W6
+- Natya Shastra | Natya Shastra |  | W6
+- Tirumurai | Tirumurai |  | W6
+- Ramcharitmanas | Ramcharitmanas |  | W6
+- Vedantasara | Vedantasara |  | W6
+- Panchatantra | Panchatantra |  | W6
+### 108 Upanishad, từng bản | The 108 Upanishads | danh sách 108 bản theo trang W6 | W6
+- Upanishad Isha | Isha Upanishad |  | W6
+- Upanishad Kena | Kena Upanishad |  | W6
+- Upanishad Katha | Katha Upanishad |  | W6
+- Upanishad Prashna | Prashna Upanishad |  | W6
+- Upanishad Mundaka | Mundaka Upanishad |  | W6
+- Upanishad Mandukya | Mandukya Upanishad |  | W6
+- Upanishad Taittiriya | Taittiriya Upanishad |  | W6
+- Upanishad Aitareya | Aitareya Upanishad |  | W6
+- Upanishad Chandogya | Chandogya Upanishad |  | W6
+- Upanishad Brihadaranyaka | Brihadaranyaka Upanishad |  | W6
+- Upanishad Brahma | Brahma Upanishad |  | W6
+- Upanishad Kaivalya | Kaivalya Upanishad |  | W6
+- Upanishad Jabala | Jabala Upanishad |  | W6
+- Upanishad Shvetashvatara | Shvetashvatara Upanishad |  | W6
+- Upanishad Hamsa | Hamsa Upanishad |  | W6
+- Upanishad Aruneya | Aruneya Upanishad |  | W6
+- Upanishad Garbha | Garbha Upanishad |  | W6
+- Upanishad Narayana | Narayana Upanishad |  | W6
+- Upanishad Paramahamsa | Paramahamsa Upanishad |  | W6
+- Upanishad Amritabindu | Amritabindu Upanishad |  | W6
+- Upanishad Amritanada | Amritanada Upanishad |  | W6
+- Upanishad Atharvashiras | Atharvashiras Upanishad |  | W6
+- Upanishad Atharvashikha | Atharvashikha Upanishad |  | W6
+- Upanishad Maitrayaniya | Maitrayaniya Upanishad |  | W6
+- Upanishad Kaushitaki | Kaushitaki Upanishad |  | W6
+- Upanishad Brihajjabala | Brihajjabala Upanishad |  | W6
+- Upanishad Nrisimha Tapaniya | Nrisimha Tapaniya Upanishad |  | W6
+- Upanishad Kalagni Rudra | Kalagni Rudra Upanishad |  | W6
+- Upanishad Maitreya | Maitreya Upanishad |  | W6
+- Upanishad Subala | Subala Upanishad |  | W6
+- Upanishad Kshurika | Kshurika Upanishad |  | W6
+- Upanishad Mantrika | Mantrika Upanishad |  | W6
+- Upanishad Sarvasara | Sarvasara Upanishad |  | W6
+- Upanishad Niralamba | Niralamba Upanishad |  | W6
+- Upanishad Shukarahasya | Shukarahasya Upanishad |  | W6
+- Upanishad Vajrasuchi | Vajrasuchi Upanishad |  | W6
+- Upanishad Tejobindu | Tejobindu Upanishad |  | W6
+- Upanishad Nadabindu | Nadabindu Upanishad |  | W6
+- Upanishad Dhyanabindu | Dhyanabindu Upanishad |  | W6
+- Upanishad Brahmavidya | Brahmavidya Upanishad |  | W6
+- Upanishad Yogatattva | Yogatattva Upanishad |  | W6
+- Upanishad Atmabodha | Atmabodha Upanishad |  | W6
+- Upanishad Naradaparivrajaka | Naradaparivrajaka Upanishad |  | W6
+- Upanishad Trishikhi-brahmana | Trishikhi-brahmana Upanishad |  | W6
+- Upanishad Sita | Sita Upanishad |  | W6
+- Upanishad Yogachudamani | Yogachudamani Upanishad |  | W6
+- Upanishad Nirvana | Nirvana Upanishad |  | W6
+- Upanishad Mandala-brahmana | Mandala-brahmana Upanishad |  | W6
+- Upanishad Dakshinamurti | Dakshinamurti Upanishad |  | W6
+- Upanishad Sharabha | Sharabha Upanishad |  | W6
+- Upanishad Skanda | Skanda Upanishad |  | W6
+- Upanishad Mahanarayana | Mahanarayana Upanishad |  | W6
+- Upanishad Advayataraka | Advayataraka Upanishad |  | W6
+- Upanishad Rama Rahasya | Rama Rahasya Upanishad |  | W6
+- Upanishad Ramatapaniya | Ramatapaniya Upanishad |  | W6
+- Upanishad Vasudeva | Vasudeva Upanishad |  | W6
+- Upanishad Mudgala | Mudgala Upanishad |  | W6
+- Upanishad Shandilya | Shandilya Upanishad |  | W6
+- Upanishad Paingala | Paingala Upanishad |  | W6
+- Upanishad Bhikshuka | Bhikshuka Upanishad |  | W6
+- Upanishad Maha | Maha Upanishad |  | W6
+- Upanishad Sariraka | Sariraka Upanishad |  | W6
+- Upanishad Yogashikha | Yogashikha Upanishad |  | W6
+- Upanishad Turiyatita | Turiyatita Upanishad |  | W6
+- Upanishad Sannyasa | Sannyasa Upanishad |  | W6
+- Upanishad Paramahamsaparivrajaka | Paramahamsaparivrajaka Upanishad |  | W6
+- Upanishad Akshamalika | Akshamalika Upanishad |  | W6
+- Upanishad Avyakta | Avyakta Upanishad |  | W6
+- Upanishad Ekakshara | Ekakshara Upanishad |  | W6
+- Upanishad Annapurna | Annapurna Upanishad |  | W6
+- Upanishad Surya | Surya Upanishad |  | W6
+- Upanishad Akshi | Akshi Upanishad |  | W6
+- Upanishad Adhyatma | Adhyatma Upanishad |  | W6
+- Upanishad Kundika | Kundika Upanishad |  | W6
+- Upanishad Savitri | Savitri Upanishad |  | W6
+- Upanishad Atma | Atma Upanishad |  | W6
+- Upanishad Pashupatabrahma | Pashupatabrahma Upanishad |  | W6
+- Upanishad Parabrahma | Parabrahma Upanishad |  | W6
+- Upanishad Avadhuta | Avadhuta Upanishad |  | W6
+- Upanishad Tripuratapini | Tripuratapini Upanishad |  | W6
+- Upanishad Devi | Devi Upanishad |  | W6
+- Upanishad Tripura | Tripura Upanishad |  | W6
+- Upanishad Kathashruti | Kathashruti Upanishad |  | W6
+- Upanishad Bhavana | Bhavana Upanishad |  | W6
+- Upanishad Rudrahridaya | Rudrahridaya Upanishad |  | W6
+- Upanishad Yoga-Kundalini | Yoga-Kundalini Upanishad |  | W6
+- Upanishad Bhasma | Bhasma Upanishad |  | W6
+- Upanishad Rudraksha | Rudraksha Upanishad |  | W6
+- Upanishad Ganapati | Ganapati Upanishad |  | W6
+- Upanishad Darshana | Darshana Upanishad |  | W6
+- Upanishad Tarasara | Tarasara Upanishad |  | W6
+- Upanishad Mahavakya | Mahavakya Upanishad |  | W6
+- Upanishad Pancabrahma | Pancabrahma Upanishad |  | W6
+- Upanishad Pranagnihotra | Pranagnihotra Upanishad |  | W6
+- Upanishad Gopala-Tapani | Gopala-Tapani Upanishad |  | W6
+- Upanishad Krishna | Krishna Upanishad |  | W6
+- Upanishad Yajnavalkya | Yajnavalkya Upanishad |  | W6
+- Upanishad Varaha | Varaha Upanishad |  | W6
+- Upanishad Shatyayaniya | Shatyayaniya Upanishad |  | W6
+- Upanishad Hayagriva | Hayagriva Upanishad |  | W6
+- Upanishad Dattatreya | Dattatreya Upanishad |  | W6
+- Upanishad Garuda | Garuda Upanishad |  | W6
+- Upanishad Kali-Santarana | Kali-Santarana Upanishad |  | W6
+- Upanishad Jabali | Jabali Upanishad |  | W6
+- Upanishad Saubhagyalakshmi | Saubhagyalakshmi Upanishad |  | W6
+- Upanishad Sarasvati-rahasya | Sarasvati-rahasya Upanishad |  | W6
+- Upanishad Bahvricha | Bahvricha Upanishad |  | W6
+- Upanishad Muktikā | Muktikā Upanishad |  | W6

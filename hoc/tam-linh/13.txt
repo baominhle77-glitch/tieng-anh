@@ -64,6 +64,22 @@
 @ L12 | Thích Giác Nguyên: Cội nguồn truyền thừa tông Lâm Tế và bài kệ Trí Bản - Đột Không | https://thuvienhoasen.org/images/file/zsImYf3-0QgQAJB7/thu-tim-hieu-coi-nguon-truyen-thua-tong-lam-te.pdf | tổ chức
 @ L13 | Chu Văn Tuấn: Một số vấn đề về hiện tượng tôn giáo mới ở Việt Nam hiện nay | https://vjol.info.vn/rsr/article/download/126443/103781 | học thuật
 @ L14 | Lê Tâm Đắc: Hiện tượng tôn giáo mới trong vùng dân tộc thiểu số | https://vjol.info.vn/rsr/article/download/85475/72655 | học thuật
+@ U16 | Tạp chí Nghiên cứu Tôn giáo: bài về Bửu Sơn Kỳ Hương | https://vjol.info.vn/rsr/article/download/85488/72667 | học thuật
+@ U24 | Tạp chí Phát triển KH&CN, ĐHQG-HCM: các ông đạo Nam Bộ | https://ssh.vnuhcmjournal.com.vn/index.php/ssh/article/download/992/1359 | học thuật
+@ U17 | Phật giáo Khất sĩ (Thư viện Hoa Sen) | https://thuvienhoasen.org/images/file/f-CmKM4u1ggQABxO/phat-giao-khat-si.pdf | tổ chức
+@ U12 | Cổng du lịch Vietnamtourism.com: Đám tang Việt Nam | https://www.vietnamtourism.com/vi/dam-tang-viet-nam-truyen-thong-tuc-le-de-tang-va-nhung-dieu | tổ chức
+@ U13 | Luật Minh Khuê: Lời dẫn chương trình tang lễ | https://luatminhkhue.vn/loi-dan-chuong-trinh-tang-le-va-kich-ban-to-chuc-tang-le.aspx | tổ chức
+@ U14 | Ủy ban Nhà nước về người Việt Nam ở nước ngoài: Lễ tục đám cưới | https://scov.gov.vn/ban-sac-van-hoa/tu-dien-van-hoa/le-tuc-tieu-bieu-cua-dam-cuoi-viet-nam.html | nhà nước
+@ U15 | Hello Bacsi: Vì sao bà đẻ kiêng quét nhà | https://hellobacsi.com/community/suc-khoe-phu-nu/vi-sao-ba-de-kieng-quet-nha-quan-niem-o-cu-kieng-quet-nha-co-dung-khong/ | tổ chức
+@ U25 | VnExpress: Câu hỏi ở chùa Ba Vàng | https://vnexpress.net/cau-hoi-o-chua-ba-vang-3898894.html | tổ chức
+@ U27 | Wikipedia: Ghosts in Vietnamese culture | https://en.wikipedia.org/wiki/Ghost_in_Vietnam | Wikipedia
+@ U26 | RFA: Tổ cải lương là ai và thờ Tổ từ bao giờ | https://www.rfa.org/vietnamese/news/programs/TraditionalMusic/traditional-music-09052014-nm-09052014121539.html | tổ chức
+@ U23 | ĐH KHXH&NV TP.HCM: Mấy nét đặc sắc của tín ngưỡng dân gian Nam Bộ | https://hcmussh.edu.vn/static/document/MaynetdacsaccuaTNDGNB.pdf | học thuật
+@ U29 | HoaTieu: Lễ tạ Thổ công cuối năm (đọc tên bài trong kết quả tìm) | https://hoatieu.vn/tai-lieu/le-ta-tho-cong-cuoi-nam-206131 | tổ chức
+@ U30 | FPT Shop: Văn khấn giao thừa (đọc tên bài trong kết quả tìm) | https://fptshop.com.vn/tin-tuc/for-gamers/van-khan-giao-thua-215504 | tổ chức
+@ U31 | Luật Minh Khuê: Văn khấn Thổ Công, Thần Tài (đọc tên bài trong kết quả tìm) | https://luatminhkhue.vn/van-khan-cung-tho-cong-than-tai-mung-1-va-ngay-ram.aspx | tổ chức
+@ U32 | Báo Mới: Văn khấn thần linh mùng 1 Tết (đọc tên bài trong kết quả tìm) | https://baomoi.com/van-khan-than-linh-ngay-mung-1-tet-nguyen-dan-c48297195.epi | tổ chức
+@ U33 | Báo Đầu tư: Văn khấn gia tiên mùng 1 Tết (đọc tên bài trong kết quả tìm) | https://baodautu.vn/bai-van-khan-cung-gia-tien-ngay-mung-1-tet-d58178.html | tổ chức
 ## Các tổ chức tôn giáo được công nhận hoặc cấp đăng ký |  | Danh sách theo tài liệu của Ban Tôn giáo Chính phủ, tháng 12/2022 | C1
 ### Phật giáo |  |  | C1
 - Giáo hội Phật giáo Việt Nam |  |  | C1
@@ -1230,3 +1246,176 @@
 - Chùa Long Động |  |  | L12
 - Chùa Quỳnh Lâm |  |  | L12
 - Chùa Linh Sơn Trường Thọ |  | núi Tà Cú | L12
+## Các ông đạo và đạo nội sinh Nam Bộ |  | Người lập đạo hoặc được gọi là ông đạo | U16,U24
+### Các ông đạo và người lập đạo |  |  | U16,U24
+- Đạo Dừa | Coconut Religion | Nguyễn Thành Nam, Bến Tre | U24
+- Tô Quang Xuân |  | mất 1842, Cà Mau | U24
+- Hà Minh Nhựt |  | Chợ Mới, An Giang | U24
+- Ông Đạo Kiến |  | Lê Văn Kiến, Chợ Mới | U24
+- Ông Đạo Tưởng |  | Lâm Văn Quốc, Tân Châu, 1939 | U24
+- Tà Pônl | Tà Pônl | Trần Hữu Lễ, Tri Tôn | U24
+- Nguyễn Hội Chân |  | Sài Gòn | U24
+- Phan Xích Long |  | tên thật Phan Phát Sanh | U24
+- Quản cơ Trần Văn Thành |  | thủ lĩnh khởi nghĩa Bảy Thưa | U16,U24
+- Ông Đạo Ngoạn |  | đứng đầu trại ruộng Cần Lố | U16
+- Ông Đạo Sang |  | mở chùa Phước Điền, Tịnh Biên | U16
+- Bùi Văn Thân |  | mở trại ruộng Hưng Thới, Xuân Sơn | U16
+- Ông Đình Tây |  | Bùi Văn Tây, truyền thuyết bắt sấu | U16
+- Ông Tăng Chủ |  | truyền thuyết cứu hổ | U16
+- Ông Thẻ |  | nhân vật truyền thuyết cắm đất | U16
+- Mười hai đại đệ tử | Thập Nhị Hiền Thủ | còn gọi là 12 ông đạo | U16
+### Chi phái Bửu Sơn Kỳ Hương |  |  | U16
+- Chi phái Thường Lạc |  | Đồng Tháp, công nhận năm 2008 | U16
+- Chi phái Tân Châu |  | theo Phạm Thanh Quang, Trần Văn Soái | U16
+- Chi phái Châu Đức |  | theo ông Sư Hai, Bà Rịa - Vũng Tàu | U16
+- Phật giáo Vĩnh Xương |  | gắn với chùa Bửu Sơn Thiền Lâm | U16
+### Chức danh và nghi thức |  |  | U16
+- Ông Gánh |  | chức danh cư sĩ Tứ Ân Hiếu Nghĩa | U16
+- Ông Trò |  | chức danh cư sĩ Tứ Ân Hiếu Nghĩa | U16
+- Thờ Trần điều |  | tấm vải đỏ, biểu tượng thờ chính | U16
+- Cúng bốn thời |  | giờ Mão, Ngọ, Dậu, Tý | U16
+- Cỗ lệ hằng tháng |  | ngày 14 và 29 âm lịch | U16
+- Cúng ngọ chùa Thới Sơn |  | khoảng 11 giờ trưa | U16
+- Cúng hậu chiều |  | sau 5 giờ chiều | U16
+- Vía Phật Thầy Tây An |  | 12 tháng Tám âm lịch | U16
+- Cúng cơm ông Từ Sáu |  | 20 tháng Bảy âm lịch | U16
+- Cúng cơm ông Từ Lão |  | mùng 2 tháng Mười một âm lịch | U16
+- Giỗ Phạm Thanh Quang |  | 18 tháng Tám âm lịch | U16
+- Giỗ Trần Văn Soái |  | 22 tháng Sáu âm lịch | U16
+- Lễ miếu Thần Nông Tân Châu |  | 19 tháng Tư âm lịch | U16
+- Giấy vàng và nước lã |  | dùng trong phép chữa bệnh của Phật Thầy | U16
+- Nước thiêng ban Phật Thầy |  | uống cầu bình an | U16
+## Hệ phái Khất sĩ |  | Phật giáo do tổ sư Minh Đăng Quang lập | U17
+### Các giáo đoàn |  |  | U17
+- Giáo đoàn I |  | tổ sư Minh Đăng Quang, 1944 | U17
+- Giáo đoàn II |  | trưởng lão Giác Tánh, Giác Tịnh | U17
+- Giáo đoàn III |  | trưởng lão Giác An | U17
+- Giáo đoàn IV |  | pháp sư Giác Nhiên | U17
+- Giáo đoàn V |  | trưởng lão Giác Lý | U17
+- Giáo đoàn VI |  | hòa thượng Giác Huệ, 1962 | U17
+- Giáo đoàn Du Tăng |  | trưởng lão Giác Chánh hướng dẫn | U17
+- Giáo đoàn Ni giới Khất sĩ |  | ni trưởng Huỳnh Liên | U17
+- Phân đoàn Ni giới Giáo đoàn III |  |  | U17
+- Giáo hội Tăng già Khất sĩ |  | Giác Nhu, Giác Tường sáng lập | U17
+- Giáo hội Ni giới Khất sĩ Việt Nam |  | trụ sở tịnh xá Ngọc Phương | U17
+### Nơi tu, sách và pháp tu |  |  | U17
+- Tịnh xá Ngọc Phương |  | Gò Vấp | U17
+- Tịnh xá Lộc Uyển |  | quận 6, TP.HCM | U17
+- Bộ Chơn lý |  | sách của Minh Đăng Quang | U17
+- Luật nghi Khất sĩ |  | sách của Minh Đăng Quang | U17
+- Nối truyền Thích Ca chánh pháp |  | phương châm của hệ phái | U17
+- Tứ y pháp trung đạo |  |  | U17
+- Ngọ chay |  | mỗi ngày một bữa chay trưa | U17
+- Khất thực |  | xin ăn nuôi thân | U17
+- Du phương hành đạo |  |  | U17
+- Ba hạng khất sĩ |  | Thanh văn, Duyên giác, Bồ tát | U17
+- Nên tập sống chung tu học |  | lời dạy của hệ phái | U17
+## Tang lễ, cưới hỏi, sinh nở |  | Bước lễ và kiêng kỵ nhỏ | U12,U13,U14,U15
+### Bước trong tang lễ |  |  | U12,U13
+- Cáo phó |  | báo tin để họ hàng đến viếng | U12,U13
+- Tắm rửa, thay đồ cho người mất |  | làm trước khi khâm liệm | U12
+- Lập bàn thờ vong |  | bàn thờ người mới mất | U13
+- Lễ phát tang |  | sau khi đặt linh cữu | U13
+- Ghi sổ tang |  |  | U13
+- Lễ truy điệu |  | đọc điếu văn, mặc niệm | U13
+- Điếu văn |  | bài tiễn biệt người mất | U13
+- Lễ di quan |  | đưa linh cữu đi | U13
+- Hỏa táng |  | thiêu người đã mất | U12,U13
+- Cúng tuần |  | cúng hằng tuần sau tang | U13
+- Phủ quân kỳ |  | cho cựu quân nhân đủ điều kiện | U13
+### Tang phục và tục lệ |  |  | U12
+- Nón rơm, đai chuối |  | trang phục đưa tang xưa | U12
+- Gậy tre tròn |  | dùng khi mất cha | U12
+- Gậy tre vuông |  | dùng khi mất mẹ | U12
+- Khăn vàng, khăn đỏ |  | cho chắt và đời sau | U12
+- Nhạc hiếu |  | nhạc nghi lễ đám tang | U12
+- Vải ghi tên Phật, kinh kệ |  | dùng trong tang lễ Phật giáo | U12
+- Đi đường khác về nhà |  | để hồn không theo về | U12
+- Kiêng mời nhà có tang đi hội |  |  | U12
+### Bước trong cưới hỏi |  |  | U14
+- Lễ ăn hỏi |  |  | U14
+- Lễ dẫn cưới |  |  | U14
+- Lễ xin dâu |  |  | U14
+- Lễ rước dâu |  |  | U14
+- Lễ gia tiên ngày cưới |  | thắp hương bàn thờ tổ tiên | U14
+- Người mắn con trải chiếu |  | trải giường cưới | U14
+- Cơi trầu, chai rượu |  | lễ vật | U14
+- Bánh cốm, bánh xu xê |  | lễ vật | U14
+### Kiêng cữ sau sinh theo dân gian |  | nguồn ghi là quan niệm, không phải y khoa | U15
+- Ở cữ 3 tháng 10 ngày |  |  | U15
+- Bà đẻ kiêng quét nhà |  | sợ đau lưng, còng lưng | U15
+- Bà đẻ kiêng tắm gội |  | khoảng một tháng, sợ cảm lạnh | U15
+- Bà đẻ kiêng cắt móng tay |  |  | U15
+- Bà đẻ kiêng nói nhiều |  |  | U15
+- Bà đẻ kiêng đánh răng |  |  | U15
+## Vong, ma và thỉnh vong |  | Tên gọi hồn ma và các lễ gọi, trừ vong | U25,U27
+### Lễ liên quan đến vong |  | nêu trong vụ chùa Ba Vàng | U25
+- Thỉnh vong | thỉnh oan gia trái chủ |  | U25
+- Giải vong báo oán |  | chùa Ba Vàng từng tổ chức | U25
+- Thỉnh vong qua điện thoại |  | theo lời phật tử kể | U25
+- Trục vong |  | Giáo hội nói không có trong đạo Phật | U25
+- Hiến cúng cho người đã khuất |  | dâng đồ ăn cho người mất | U25
+- Hồi hướng |  | nghi thức kết thúc buổi giảng | U25
+### Tên gọi hồn ma |  |  | U27
+- Hồn ma |  |  | U27
+- Bóng ma |  |  | U27
+- Vong hồn |  |  | U27
+- Đọc chú đuổi ma |  | người chuyên làm lễ đọc | U27
+- Cúng xôi cho ma đói |  | để không quấy phá trước lễ | U27
+## Tổ nghề sân khấu cải lương |  | Thờ tổ và kiêng kỵ của giới cải lương | U26
+### Các vị tổ |  |  | U26
+- Tam Vị Thánh Tổ | Đại Thánh Tổ | ba vị đứng đầu | U26
+-- Vị áo vàng |  | hoàng tử đời Tấn | U26
+-- Hồng Tào Xạc |  | áo đỏ, tướng cướp biển | U26
+-- Quách Di |  | áo xanh, người ăn mày | U26
+- Tiên hiền, hậu hiền của nghề |  | các vị tổ khác | U26
+### Lễ giỗ tổ |  |  | U26
+- Giỗ Tổ cải lương | Cúng Ông | 11 và 12 tháng Tám âm lịch | U26
+- Tắm Tổ |  | thay áo, chít khăn mới cho tượng | U26
+- Hưởng lộc Tổ |  | ăn uống sau lễ | U26
+- Ông Từ, Bà Từ của gánh hát |  | trông coi bàn Tổ | U26
+- Khánh Tổ ráp mộng |  | không dùng đinh | U26
+- Cốt Tổ gỗ vông |  | tượng tiện bằng cây vông | U26
+### Kiêng kỵ hậu trường |  |  | U26
+- Kiêng đi guốc vông |  |  | U26
+- Kiêng mắc võng ở hậu trường |  |  | U26
+- Kiêng mang trái thị qua bàn Tổ |  | thị chín | U26
+- Kiêng mang đồ dơ gần bàn Tổ |  |  | U26
+- Kiêng kim khí dưới lư hương |  |  | U26
+- Kiêng châm thuốc bằng đèn Tổ |  |  | U26
+## Thần và miếu ở Nam Bộ |  | Thần thờ kèm, lễ, nơi thờ có tên | U23
+### Thần và lễ |  |  | U23
+- Ngựa Xích Thố |  | ngựa của Quan Đế | U23
+- Trương Tiên, Vương Linh Quan |  | thờ cùng Quan Đế ở Hà Tiên | U23
+- Lâm Mặc Nương |  | gốc truyền thuyết của Thiên Hậu | U23
+- Thuận Phong Nhĩ, Lý Thiên Nhãn |  | hai thần bị Thiên Hậu thu phục | U23
+- Thạch thần |  | tên trên bài vị Ông Tà | U23
+- Vắt khăn đỏ lên đá Ông Tà |  | cách thờ của người Việt, Hoa | U23
+- Lễ khai ấn miếu Tuệ Thành |  | miếu Thiên Hậu ở TP.HCM | U23
+- Vay tiền Bà, trả cuối năm |  | tục cầu tài với Bà | U23
+- Mời vua phối hưởng |  | trong tế Thành hoàng Nam Bộ | U23
+- Vía Ngũ Hành |  | 19 tháng Ba âm lịch | U23
+### Nơi thờ và hành hương |  |  | U23
+- Miếu Bà Chúa Xứ núi Sam |  | An Giang | U23
+- Điện Bà núi Bà Đen | Linh Sơn Điện | Tây Ninh | U23
+- Miếu Tuệ Thành |  | thờ Thiên Hậu, TP.HCM | U23
+- Chùa Ngọc Hoàng |  | quận 1, TP.HCM | U23
+- Chùa Ông Nghĩa An Hội quán |  | thờ Quan Đế, quận 5 | U23
+- Chùa Ông Quảng Triệu Hội quán |  | thờ Quan Đế, Cần Thơ | U23
+- Chùa Minh Hương |  | miếu Quan Đế, TP.HCM | U23
+- Chùa Năm Ông |  | miếu Quan Đế ở Hà Tiên | U23
+- Miếu Bà Thiên Hậu Thủ Dầu Một |  | Phú Cường, Bình Dương | U23
+- Đình Minh Hương Gia Thạnh |  | xây năm 1797, quận 5 | U23
+- Đình Phong Phú |  | quận 9, TP.HCM | U23
+- Đình Phú Nhuận |  | TP.HCM | U23
+- Đình An Phú |  | quận 12, TP.HCM | U23
+- Thất Sơn |  | vùng núi tu luyện bùa ngải, An Giang | U23
+- Núi Tà Lơn |  | nơi ẩn tu ở Campuchia | U23
+## Văn khấn |  | Bài đọc khi cúng; mới gom được vài loại | U29,U30,U31,U32,U33
+### Các loại văn khấn |  |  | U29,U30,U31,U32,U33
+- Văn khấn giao thừa ngoài trời |  |  | U30
+- Văn khấn giao thừa trong nhà |  |  | U30
+- Văn khấn thần linh mùng 1 Tết |  |  | U32
+- Văn khấn gia tiên mùng 1 Tết |  |  | U33
+- Văn khấn Thổ Công, Thần Tài mùng 1 và rằm |  |  | U31
+- Lễ tạ Thổ công cuối năm |  |  | U29

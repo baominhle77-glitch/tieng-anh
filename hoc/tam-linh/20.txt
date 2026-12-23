@@ -12,6 +12,7 @@
 @ F37 | VnExpress: Chữa bệnh bằng nhân điện rởm | https://vnexpress.net/chua-benh-bang-nhan-dien-rom-2023137.html | báo
 @ F39 | Hello Bacsi: Tìm hiểu tính cách qua sinh trắc vân tay | https://hellobacsi.com/nuoi-day-con/cham-soc-be/tim-hieu-tinh-cach-qua-sinh-trac-van-tay | tổ chức
 @ F8 | UFO học | https://en.wikipedia.org/wiki/Ufology | Wikipedia
+@ W12 | List of topics characterized as pseudoscience (phần cuối trang) | https://en.wikipedia.org/wiki/List_of_topics_characterized_as_pseudoscience | Wikipedia
 ## Giả khoa học về đời sống tâm linh và huyền bí | paranormal and esoteric | Các niềm tin và phép bị danh sách Wikipedia (F1) hoặc Bách khoa Stanford (F3) xếp vào nhóm giả khoa học; đây là cách xếp của nguồn, không phải phán xét tôn giáo | F1,F3
 ### Bói toán và đoán người | divination | Đoán tính cách, vận mệnh | F1,F3
 - Chiêm tinh học | astrology | Vị trí sao nói lên việc người | F1,F3
@@ -337,3 +338,8 @@
 - Chủ nghĩa phủ nhận khoa học | science denialism | Chối điều đã chứng minh | F1,F3
 - Lang băm | quackery |  | F3
 - Giả hoài nghi | pseudoscepticism |  | F3
+## Danh sách giả khoa học, phần cuối trang | Pseudoscience list, tail | mục ở phần cuối danh sách Wikipedia chưa đọc trước đây | W12
+### Niềm tin và sản phẩm | Beliefs and products |  | W12
+- Tin rằng quạt điện gây chết người | Fan death |  | W12
+- Thuốc bí truyền bán rong | Patent medicine | thuốc chưa chứng minh, từng bán rộng | W12
+- "Sự thật thay thế" | Alternative facts | điều đưa ra như sự thật, trái bằng chứng | W12
