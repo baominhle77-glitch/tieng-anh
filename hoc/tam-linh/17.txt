@@ -5,6 +5,9 @@
 @ D24 | World Religions and Spirituality Project, Profiles | https://wrldrels.org/profiles/ | học thuật
 @ D19 | List of UFO religions | https://en.wikipedia.org/wiki/List_of_UFO_religions | Wikipedia
 @ D23 | World religions (EBSCO Research Starters) | https://www.ebsco.com/research-starters/religion-and-philosophy/world-religions | bách khoa
+@ M4 | Đạo mới Nhật Bản | https://en.wikipedia.org/wiki/Japanese_new_religions | Wikipedia
+@ M5 | Các phái Thần đạo | https://en.wikipedia.org/wiki/Shinto_sects_and_schools | Wikipedia
+@ M6 | Đạo mới Hàn Quốc | https://en.wikipedia.org/wiki/Korean_new_religions | Wikipedia
 @ R3 | Thema VX: Mind, body, spirit | https://ns.editeur.org/thema/en/VX | tổ chức
 @ R10 | BISAC: Mind, Body, Spirit | https://www.bisg.org/mind-body-spirit | tổ chức
 @ R6 | Outline of spirituality | https://en.wikipedia.org/wiki/Outline_of_spirituality | Wikipedia
@@ -290,6 +293,85 @@
 - Hạt giống Đất | Earthseed | từ truyện Octavia Butler | D1
 - Chín vị Thần | The Nine Divines | từ trò chơi Elder Scrolls | D1
 - Giáo phái Cthulhu | Cthulhu Mythos cults | từ truyện Lovecraft | D1
+## Đạo mới Nhật Bản và Hàn Quốc | Japanese and Korean new religions | bổ sung, kèm người lập nếu nguồn nêu | M4,M5,M6
+### Đạo Nhật mới có năm lập | Japanese new religions |  | M4
+- Như Lai giáo | Nyorai-kyō | Isson-nyorai Kino, 1802 | M4
+- Bản Môn Phật Lập tông | Honmon Butsuryū-shū | Nagamatsu Nissen, 1857 | M4
+- Hội Nakayama-Shingoshō-shū | Nakayama-Shingoshō-shū | Matsutarō Kihara, 1912 | M4
+- Nenpō Shinkyō | Nenpō-shinkyō | Ogura Reigen, 1925 | M4
+- Kōdō Kyōdan | Kōdō Kyōdan | Shōdō Okano, 1936 | M4
+- Phật Sở Hộ Niệm Hội | Bussho Gonenkai Kyōdan | Kaichi và Tomino Sekiguchi, 1950 | M4
+- Diệu Trí Hội | Myōchikai Kyōdan | Mitsu Miyamoto, 1950 | M4
+- Hội Thân Loan Tịnh độ Chân tông | Jōdo Shinshū Shinran-kai | Kentetsu Takamori, 1958 | M4
+- Hội Ánh sáng Thần (GLA) | God Light Association Sōgō Honbu | Shinji Takahashi, 1969 | M4
+- Viện nghiên cứu ngoại cảm ESP | Extra-Sensory-Perception Kagaku Kenkyūjo | Katao Ishii, 1975 | M4
+- Yamato-no-Miya | Yamato-no-Miya | Tenkei Ajiki, 1981 | M4
+### Đạo Thần đạo mới | Shinto new religions |  | M5
+- Chikakusan Minshukyō Kyōdan | Chikakusan Minshukyō Kyōdan | Nehashi Umetarō | M5
+- Hachidai Ryūō Daishizen Aishinkyōdan | Hachidai Ryūō Daishizen Aishinkyōdan | Ishikawa Sen | M5
+- Hachidai Ryūōjin Hakkō Seidan | Hachidai Ryūōjin Hakkō Seidan | Demura Ryūsei | M5
+- Hachirakukai Kyōdan | Hachirakukai Kyōdan | Ogawa Kōichirō | M5
+- Hi no Oshie | Hi no Oshie | Sakuma Nikkō | M5
+- Ishinkyō | Ishinkyō | Hashiguchi Reizui | M5
+- Izumo Shin'yū Kyōkai | Izumo Shin'yū Kyōkai | Hosoya Seiko | M5
+- Kakushin Shūkyō Nipponkyō | Kakushin Shūkyō Nipponkyō | Chitose Makami | M5
+- Kikueikai Kyōdan | Kikueikai Kyōdan | Hayashi Shikō | M5
+- Kogi Shintō | Kogi Shintō | Kuwabara Yachio | M5
+- Makoto no Michikyō | Makoto no Michikyō | Matsumoto Jōtarō | M5
+- Misogikyō Shinpa | Misogikyō Shinpa | Sakata Yasuhiro | M5
+- Nihon Jingū Honchō | Nihon Jingū Honchō | Nakajima Shūkō | M5
+- Nihon Seidō Kyōdan | Nihon Seidō Kyōdan | Iwasaki Shōō | M5
+- Ōmiwakyō (Sako) | Ōmiwakyō (Sako) | Sako Kan | M5
+- Ōmiwakyō (Kojima) | Ōmiwakyō (Kojima) | Kojima Moriyoshi | M5
+- Đại Bản Quang chi Đạo | Ōmoto Hikari no Michi | Hōkan Meikyō | M5
+- Renshindō Kyōdan | Renshindō Kyōdan | Tanaka Jigohei | M5
+- Seikōkyō | Seikōkyō | Fujita Nobuhiko | M5
+- Seishin Myōjōkai | Seishin Myōjōkai | Fujita Motonari | M5
+- Tứ Đại Đạo | Shidaidō | Nagahashi Yasuhiko | M5
+- Shikō Gakuen | Shikō Gakuen | Kawakami Seizan | M5
+- Chân Lý Thực Hành giáo | Shinri Jikkō no Oshie | Honjō Chiyoko | M5
+- Shinsei Tengan Manaita no Kai | Shinsei Tengan Manaita no Kai | Kurata Chikyū | M5
+- Shintō Shinkyō | Shintō Shinkyō | Unigame Ito | M5
+- Shintō Shinshinkyō | Shintō Shinshinkyō | Adachi Taijūrō | M5
+- Shizensha | Shizensha | Hashimoto Satomi | M5
+- Tenjōkyō Hon'in | Tenjōkyō Hon'in | Kuramoto Ito | M5
+- Tensei Shinbikai | Tensei Shinbikai | Iwanaga Kayoko | M5
+- Tensha Tsuchimikado Shintō Honchō | Tensha Tsuchimikado Shintō Honchō |  | M5
+- Tenshin Seikyō | Tenshin Seikyō | Shimada Seiichi | M5
+- Tenshinkyō Shin'yūden Kyōkai | Tenshinkyō Shin'yūden Kyōkai | Kamiide Fusae | M5
+### Đạo mới Hàn Quốc | Korean new religions |  | M6
+- Gaksedo | Gaksedo | Lee Seon-pyeong, 1915 | M6
+- Gaksedo Cheonji Wonligyo | Gaksedo Cheonji Wonligyo | Lee Seong-jae, 1975 | M6
+- Cam Lộ Pháp Hội | Gamlobeobhoe | Kim Ki-seon, 1925 | M6
+- Khai Thiên Học Hội | Gaecheonhakhoe | Ho-Sang Ahn, Ho-Soo Song, 1963 | M6
+- Khai Thái Đạo Quang tự | Gaetaedogwangsa | Kim Kwang-young, 1936 | M6
+- Canh Định Nho Đạo | Gaengjeong Yudo | Daesung Kang, 1945 | M6
+- Gondogyo | Gondogyo | Jacha Gap Soon, 1956 | M6
+- Quan Thánh giáo | Gwanseonggyo | Ki-Hong Park, Yong-Sik Kim, 1920 | M6
+- Quang Minh Đại Đạo | Gwangmyeongdaedo | Jeong Yo-sun, 1947 | M6
+- Quang Hoa giáo | Gwanghwagyo | Kimchi-in, 1888 | M6
+- Gukjodangungugyo | Gukjodangungugyo | Kim Eok-sun, 1962 | M6
+- Gwiimdo | Gwiimdo | Lee Sang-je, 1956 | M6
+- Geuliseudoguwonseonsinsaengwon | Geuliseudoguwonseonsinsaengwon | Park Yeon-ryong, 1956 | M6
+- Kim Cương Đại Đạo | Geumgangdaedo | Seung-Yeo Lee, 1874 | M6
+- Hội Báp-tít Phúc âm Kitô giáo | Gidokgyobokeumchimnyehoe | Changwa Kwonsin, Yoo Byung-eon, 1962 | M6
+- Tín ngưỡng Nam Triều Tiên | Namjoseonsin-ang | Lee Sang-kyung, 1862 | M6
+- Nam Học | Namhak | Lee Woon-gyu, 1862 | M6
+- Dangunsamyo | Dangunsamyo | cuối thế kỷ 13 | M6
+- Dangunseongjobong-an-yeonhabhoe | Dangunseongjobong-an-yeonhabhoe | Jung So-ah, 1958 | M6
+- Dangunseongjosudowon | Dangunseongjosudowon | Kang Gil-ryong, 1962 | M6
+- Dandanhaghoe | Dandanhaghoe | Lee Yoo-rip, 1966 | M6
+- Danbaekgyo | Danbaekgyo | Kim Pan-rye, 1955 | M6
+- Hwanghwanggyo | Hwanghwanggyo | Yoon-Won Yoon, 1960 | M6
+- Hoằng Ích giáo | Hongyikgyo | Lee Chan-young, 1961 | M6
+- Bạch Bạch giáo | Baekbaekgyo | Wookwanghyun, 1923, đã giải thể | M6
+- Nhất Tâm giáo | Ilshimgyo |  | M6
+- Muryeong Cheondo | Muryeong Cheondo |  | M6
+- Pongnam | The Pongnam |  | M6
+- Todoeokhoe | Todoeokhoe |  | M6
+- Cheongilhoe | Cheongilhoe |  | M6
+- Đàn Quân Thánh Chủ giáo | Dangun Seongjuegyo |  | M6
+- Đại Đạo giáo | Daedogyo |  | M6
 ## Thực hành tâm linh thời nay | Mind, body, spirit | Các đề tài có trong bảng phân loại sách "thân, tâm, linh" của ngành xuất bản | R3,R10
 ### Hiểu mình và chữa lành | Self-discovery and healing |  | R10
 - Thiết kế con người | Human Design |  | R10

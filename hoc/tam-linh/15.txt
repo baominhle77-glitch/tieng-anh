@@ -16,6 +16,19 @@
 @ D9 | Taoist schools | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
 @ D14 | Chinese salvationist religions | https://en.wikipedia.org/wiki/Chinese_salvationist_religions | Wikipedia
 @ D23 | World religions (EBSCO Research Starters) | https://www.ebsco.com/research-starters/religion-and-philosophy/world-religions | bách khoa
+@ M1 | Danh sách các dòng tu Công giáo | https://en.wikipedia.org/wiki/List_of_Catholic_religious_institutes | Wikipedia
+@ M8 | Tổ chức Chính thống giáo Đông phương | https://en.wikipedia.org/wiki/Organization_of_the_Eastern_Orthodox_Church | Wikipedia
+@ M13 | Các giáo hội Công giáo Đông phương | https://en.wikipedia.org/wiki/Eastern_Catholic_Churches | Wikipedia
+@ M14 | Danh sách hội thánh Ngũ Tuần | https://en.wikipedia.org/wiki/List_of_Pentecostal_and_Full_Gospel_Churches | Wikipedia
+@ M15 | Danh sách giáo hội phong trào Thánh Hữu Ngày Sau | https://en.wikipedia.org/wiki/List_of_denominations_in_the_Latter_Day_Saint_movement | Wikipedia
+@ M16 | Danh sách giáo phái Kitô giáo (phần sau) | https://en.wikipedia.org/wiki/List_of_Christian_denominations | Wikipedia
+@ M2 | Danh sách dòng Hasid | https://en.wikipedia.org/wiki/List_of_Hasidic_dynasties_and_groups | Wikipedia
+@ M9 | Phật giáo Nhật Bản | https://en.wikipedia.org/wiki/Buddhism_in_Japan | Wikipedia
+@ M10 | Các bộ phái Phật giáo | https://en.wikipedia.org/wiki/Schools_of_Buddhism | Wikipedia
+@ M17 | Dòng Kagyu | https://en.wikipedia.org/wiki/Kagyu | Wikipedia
+@ M12 | Sampradaya (dòng truyền Ấn giáo) | https://en.wikipedia.org/wiki/Sampradaya | Wikipedia
+@ M7 | Giáo môn cứu thế Trung Hoa | https://en.wikipedia.org/wiki/Chinese_salvationist_religions | Wikipedia
+@ M11 | Các phái Đạo giáo | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
 @ R5 | Library of Congress Classification Outline, Class B (bản PDF lưu ở kho Apache Tika) | https://corpora.tika.apache.org/base/docs/govdocs1/129/129724.pdf | nhà nước
 @ R9 | Glossary of spirituality terms | https://en.wikipedia.org/wiki/Glossary_of_spirituality_terms | Wikipedia
 ## Kitô giáo | Christianity | Tôn giáo thờ Chúa Giêsu, có nhiều Hội Thánh khắp thế giới | D3
@@ -1441,6 +1454,1475 @@
 - Thiên Đạo giáo | Cheondogyo | phát triển từ Đông học | D22
 - Đàn Quân giáo | Dangunism | thờ vua tổ Dangun | D1
 - Tư tưởng Chủ thể | Juche | có nguồn coi như quốc giáo Triều Tiên | D22
+## Dòng tu và tu hội Công giáo | Catholic religious institutes | các dòng, hội có tên trong danh sách nguồn | M1
+### Các dòng và hội khác |  |  | M1
+- Chị em Tôn thờ Máu Chúa Kitô | Adorers of the Blood of Christ |  | M1
+- Hiệp hội Pauline Cooperators | Association of Pauline Cooperators |  | M1
+- Alagad ni Maria | Alagad ni Maria |  | M1
+- Liên minh Hai Trái Tim Chúa Giêsu và Mẹ Maria | Alliance of the Hearts of Jesus and Mary |  | M1
+- Tông đồ Thánh Tâm Chúa Giêsu | Apostles of the Sacred Heart of Jesus |  | M1
+- Dòng Đức Mẹ Lên Trời | Assumptionists |  | M1
+- Đan sĩ Brigittine | Brigittine Monks |  | M1
+- Linh mục Camillô | Camillian Fathers |  | M1
+- Linh mục Canossa | Canossian Fathers |  | M1
+- Dòng Chartreux | Carthusian Order |  | M1
+- Linh mục Giáo lý Kitô | Christian Doctrine Fathers |  | M1
+- Giáo sĩ Dòng Hèn mọn | Clerics Regular Minor |  | M1
+- Giáo sĩ Dòng Thánh Phaolô | Clerics Regular of St. Paul |  | M1
+- Cộng đoàn Bêtania | Community of Betania |  | M1
+- Cộng đoàn Chúa Giêsu | Community of Jesus |  | M1
+- Cộng đoàn Thánh Gioan | Community of St. John |  | M1
+- Đoàn Đức Maria | Company of Mary Our Lady |  | M1
+- Đoàn Đức Mẹ Thánh Thể | Company of Our Lady of the Blessed Sacrament |  | M1
+- Hội dòng Con Đức Mẹ Vô Nhiễm | Congregation of the Sons of the Immaculate Conception |  | M1
+- Hội dòng Disciples Chúa | Congregation of the Disciples of the Lord |  | M1
+- Hội dòng Tĩnh tâm Kitô | Congregation of Christian Retreat |  | M1
+- Hội dòng Christian Workers Thánh Giuse Calasanz | Congregation of Christian Workers of St. Joseph Calasanz |  | M1
+- Dòng Theatine | Theatines |  | M1
+- Hội dòng Chúa Quan Phòng | Congregation of Divine Providence |  | M1
+- Dòng Thánh Giá | Congregation of Holy Cross |  | M1
+- Hội dòng Thánh Gia | Congregation of Holy Family |  | M1
+- Dòng Eudes | Eudists |  | M1
+- Hội dòng Chúa Giêsu | Congregation of Jesus |  | M1
+- Hội dòng Đức Maria Vô Nhiễm Nữ Vương | Congregation of Mary Immaculate Queen |  | M1
+- Hội dòng Mẹ Tình yêu Thiên Chúa | Congregation of Mother of Divine Love |  | M1
+- Hội dòng Notre Dame Montreal | Congregation of Notre Dame of Montreal |  | M1
+- Hội dòng Đức Mẹ Can-vê | Congregation of Our Lady of Calvary |  | M1
+- Hội dòng Đức Mẹ Xót Thương | Congregation of Our Lady of Pity |  | M1
+- Hội dòng Đức Mẹ Sion | Congregation of Our Lady of Sion |  | M1
+- Hội dòng Thánh Têrêsa Lisieux | Congregation of St. Thérèse of Lisieux |  | M1
+- Hội dòng Servants Chúa Giêsu Thánh Ấu | Congregation of Servants of Holy Infancy Jesus |  | M1
+- Hội dòng Sons Đức Maria Vô Nhiễm | Congregation of Sons of Mary Immaculate |  | M1
+- Hội dòng Thánh Gioan | Congregation of St. John |  | M1
+- Hội dòng Thánh Micae Tổng lãnh Thiên thần | Congregation of St. Michael the Archangel |  | M1
+- Hội dòng Truyền Tin | Congregation of the Annunciation |  | M1
+- Hội dòng Thánh Thể | Congregation of the Blessed Sacrament |  | M1
+- Hội dòng Companions Thánh Angela | Congregation of the Companions of St. Angela |  | M1
+- Hội dòng Chúa Thánh Thần | Congregation of the Divine Spirit |  | M1
+- Dòng Chúa Thánh Thần | Congregation of the Holy Spirit |  | M1
+- Hội dòng Rosarians | Congregation of the Rosarians |  | M1
+- Hội dòng Hai Trái Tim Chúa Giêsu và Mẹ Maria | Congregation of the Sacred Hearts of Jesus and Mary |  | M1
+- Thập tự quân Chúa Thánh Thần | Crusade of the Holy Spirit |  | M1
+- Deen Bandhu Samaj | Deen Bandhu Samaj |  | M1
+- Dina Sevana Sabha | Dina Sevana Sabha |  | M1
+- Dòng Đức Mẹ Chuộc kẻ làm tôi Chân không | Discalced Mercedarians |  | M1
+- Môn đệ Chúa Cứu Thế | Disciples of the Divine Saviour |  | M1
+- Môn đệ Chúa Giêsu Kitô | Disciples of the Lord Jesus Christ |  | M1
+- Các cộng đoàn Elim | Elim Communities |  | M1
+- Cộng đoàn Emmanuel | Emmanuel Community |  | M1
+- Linh mục Lòng Thương Xót | Fathers of Mercy |  | M1
+- Thừa sai Thánh Phanxicô Salê | Fransalians |  | M1
+- Huynh đệ đoàn Chúa Giêsu Caritas | Fraternity Jesus Caritas |  | M1
+- Huynh đệ đoàn Carôlô Foucauld | Fraternity of Charles de Foucauld |  | M1
+- Groupe Charles de Foucauld | Groupe Charles de Foucauld |  | M1
+- Trợ tá Núi Mân Côi | Helpers of Mount Rosary |  | M1
+- Sứ giả Tin Mừng | Heralds of the Good News |  | M1
+- Hermanas de la Caridad de Santa Ana | Hermanas de la Caridad de Santa Ana |  | M1
+- Ẩn sĩ Thánh Bruno | Hermits of St. Bruno |  | M1
+- Dòng Thánh Giêrônimô | Hieronymites |  | M1
+- Linh mục Chúa Thánh Thần | Holy Spirit Fathers |  | M1
+- Tu hội Chúa Kitô Vua Linh mục Tối cao | Institute of Christ the King Sovereign Priest |  | M1
+- Tu hội Chúa Chiên Lành | Institute of the Good Shepherd |  | M1
+- Tu hội Chúa Giêsu Linh mục | Institute of Jesus the Priest |  | M1
+- Tu hội Đức Maria Truyền Tin | Institute of Mary of the Annunciation |  | M1
+- Tu hội Đức Mẹ Nhân Từ | Institute of Our Lady of Mercy |  | M1
+- Tu hội Đức Mẹ | Institute of Our Lady |  | M1
+- Tu hội Thánh Gabriel Tổng lãnh Thiên thần | Institute of St. Gabriel the Archangel |  | M1
+- Tu hội Thánh Gia | Institute of the Holy Family |  | M1
+- Tu hội Ngôi Lời Nhập Thể | Institute of the Incarnate Word |  | M1
+- Istituto del Prado | Istituto del Prado |  | M1
+- Đạo binh Chúa Kitô | Legion of Christ |  | M1
+- Cộng đoàn Living Tin Mừng | Living the Gospel Community |  | M1
+- Linh mục Đức Maria Đức Mẹ Vô Nhiễm Nguyên Tội | Marian Fathers of the Immaculate Conception of the Blessed Virgin Mary |  | M1
+- Các cộng đoàn Marianist Lay | Marianist Lay Communities |  | M1
+- Dòng Marianist | Marianists |  | M1
+- Hội Marianite Thánh Giá | Marianites of Holy Cross |  | M1
+- Linh mục Marist | Marist Fathers |  | M1
+- Dòng Đức Mẹ Chuộc kẻ làm tôi | Mercedarians |  | M1
+- Sứ giả Mẹ Maria | Messengers of Mother Mary |  | M1
+- Miles Christi | Miles Christi |  | M1
+- Dòng Quân sự và Cứu tế Thánh Ladarô Giêrusalem | Military and Hospitaller Order of St. Lazarus of Jerusalem |  | M1
+- Đạo binh Đức Mẹ Vô Nhiễm | Militia Immaculatae |  | M1
+- Dòng Anh em Rất hèn mọn | Minims |  | M1
+- Misioneros de Yarumal | Misioneros de Yarumal |  | M1
+- Đan sĩ Bêlem | Monks of Bethlehem |  | M1
+- Các huynh đệ đoàn Đan tu Giêrusalem | Monastic Fraternities of Jerusalem |  | M1
+- Opus Spiritus Sancti | Opus Spiritus Sancti |  | M1
+- Dòng Chúa Kitô Nhân Từ | Order of Merciful Christ |  | M1
+- Dòng Đấng Cứu Thế | Order of Our Most Holy Saviour |  | M1
+- Dòng Thừa tác viên Bệnh nhân | Order of the Ministers of the Sick |  | M1
+- Our Lady's Nurses of the Poor | Our Lady's Nurses of the Poor |  | M1
+- Hội Dây Pallium | Society of the Pallium |  | M1
+- Người thăm viếng Giáo xứ Đức Maria Vô Nhiễm | Parish Visitors of Mary Immaculate |  | M1
+- Dòng Thương Khó | Passionists |  | M1
+- Linh mục Phaolô | Pauline Fathers |  | M1
+- Petites Franciscaines de Marie | Petites Franciscaines de Marie |  | M1
+- Dòng Trường Đạo Piarist | Piarists |  | M1
+- Piccole Figlie di St. Giuseppe | Piccole Figlie di St. Giuseppe |  | M1
+- Môn đệ Đạo đức Thầy Chí Thánh | Pious Disciples of the Divine Master |  | M1
+- Tôi tớ Nghèo Chúa Quan Phòng | Poor Servants of Divine Providence |  | M1
+- Huynh đoàn Linh mục Thánh Phêrô | Priestly Fraternity of St. Peter |  | M1
+- Hội Linh mục Thánh Giá | Priestly Society of the Holy Cross |  | M1
+- Linh mục vì Sự Sống | Priests for Life |  | M1
+- Linh mục Thánh Tâm | Priests of the Sacred Heart |  | M1
+- Putri Karmel | Putri Karmel |  | M1
+- Nữ đan sĩ Dòng Chúa Cứu Thế | Redemptoristines |  | M1
+- Regina Virginum | Regina Virginum |  | M1
+- Regnum Christi Consecrated Men | Regnum Christi Consecrated Men |  | M1
+- Regnum Christi Consecrated Women | Regnum Christi Consecrated Women |  | M1
+- Religieux de Saint Paul de Vincent | Religieux de Saint Paul de Vincent |  | M1
+- Hội dòng Resurrectionist | Resurrectionist Congregation |  | M1
+- Hội Rogationist Trái Tim Chúa Giêsu | Rogationists of the Heart of Jesus |  | M1
+- Tu hội Bác Ái Rosmini | Rosminians |  | M1
+- Hội dòng Thánh Tâm | Sacred Heart Congregation |  | M1
+- Saint Joseph Sevika Samtha | Saint Joseph Sevika Samtha |  | M1
+- Dòng Salêdiêng Don Bosco | Salesians of Don Bosco |  | M1
+- Dòng Salvator | Salvatorians |  | M1
+- Tu hội Tại thế Schoenstatt Fathers | Secular Institute of Schoenstatt Fathers |  | M1
+- Dòng Tại thế Chúa Giêsu, Đức Maria và Thánh Giuse | Secular Order of Jesus, Mary and Joseph |  | M1
+- Tôi tớ Bác Ái | Servants of Charity |  | M1
+- Tôi tớ Chúa Kitô Linh mục | Servants of Christ the Priest |  | M1
+- Tôi tớ Chúa Kitô | Servants of Christ |  | M1
+- Tôi tớ Đức Maria | Servants of Mary |  | M1
+- Tôi tớ Đức Maria, Mẹ Sầu Bi | Servants of Mary, Mother of Sorrow |  | M1
+- Tôi tớ Thánh Thể | Servants of the Blessed Sacrament |  | M1
+- Tôi tớ Chúa Giêsu Hài Đồng | Servants of the Holy Child Jesus |  | M1
+- Tôi tớ Thánh Giá | Servants of the Holy Cross |  | M1
+- Tôi tớ Thánh Gia | Servants of the Holy Family |  | M1
+- Tôi tớ Thánh Tâm Mẹ Maria | Servants of the Holy Heart of Mary |  | M1
+- Tôi tớ Chúa và Đức Trinh Nữ Matará | Servants of the Lord and the Virgin of Matara |  | M1
+- Dòng Tôi tớ Đức Mẹ | Servites |  | M1
+- Hội dòng Đức Mẹ Trung Tín | Congregation of Our Lady of Fidelity |  | M1
+- Hội Chúa Kitô | Society of Christ |  | M1
+- Hội Helpers Đức Maria | Society of Helpers of Mary |  | M1
+- Hội Khristudasis | Society of Khristudasis |  | M1
+- Hội Marian Servants Chúa Giêsu | Society of Marian Servants of Jesus |  | M1
+- Hội Đức Mẹ châu Phi | Society of Our Lady of Africa |  | M1
+- Hội Đức Mẹ Chúa Ba Ngôi | Society of Our Lady of the Most Holy Trinity |  | M1
+- Hội Thánh Edmund | Society of St. Edmund |  | M1
+- Hội Thánh Gioan Vianney | Society of Saint John Vianney |  | M1
+- Hội Thánh Phaolô | Society of St. Paul |  | M1
+- Hội Thánh Vinh Sơn Phaolô | Society of St. Vincent de Paul |  | M1
+- Hội Xuân Bích | Sulpician Fathers |  | M1
+- Hội Thánh Gioan | Society of St. John |  | M1
+- Huynh đoàn Thánh Piô X | Society of St. Pius X |  | M1
+- Hội Đền Tội | Society of the Atonement |  | M1
+- Dòng Ngôi Lời | Society of the Divine Word |  | M1
+- Hội Helpers Các Linh hồn | Society of the Helpers of the Holy Souls |  | M1
+- Hội Chúa Giêsu Hài Đồng | Society of the Holy Child Jesus |  | M1
+- Hội Đức Mẹ Vô Nhiễm | Society of the Immaculata |  | M1
+- Hội Thánh Tâm Chúa Giêsu Hài Đồng | Society of the Sacred Heart of the Infant Jesus |  | M1
+- Dòng Thánh Tâm | Society of the Sacred Heart |  | M1
+- Hiệp hội Đời sống Kitô | Sodality of Christian Life |  | M1
+- Con cái Chúa Quan Phòng | Sons of Divine Providence |  | M1
+- Con cái Đức Maria, Đấng cứu kẻ liệt | Sons of Mary Health of the Sick |  | M1
+- Con cái Tình yêu Thương Xót | Sons of Merciful Love |  | M1
+- Con cái Thánh Gia | Sons of the Holy Family |  | M1
+- Hội Hiệp sĩ Malta | Sovereign Military Order of Malta |  | M1
+- Dòng Thánh Dấu | Stigmatines |  | M1
+- Hội Hiệp sĩ Teuton | Teutonic Knights |  | M1
+- Dòng Ba Tại thế Chúa Ba Ngôi | Third Order Secular of the Most Holy Trinity |  | M1
+- Dòng Chúa Ba Ngôi | Trinitarians |  | M1
+- Dòng Chúa Ba Ngôi Đức Maria | Trinitarians of Mary |  | M1
+- Hiệp hội Thánh Catarina Siena | Union of St. Catherine of Siena |  | M1
+- Giáo sĩ Thánh Viator | Viatorians |  | M1
+- Linh mục Vocationist | Vocationist Fathers |  | M1
+- Công trình Đức Maria Trung Gian | Work of Mary Mediatrix |  | M1
+- Thợ Nước Chúa Kitô | Workers of the Kingdom of Christ |  | M1
+### Các dòng nữ khác |  |  | M1
+- Nữ tu Agnesian | Agnesian Sisters |  | M1
+- Nữ tu Albertine | Albertine Sisters |  | M1
+- Nữ tu Assisi Đức Maria Vô Nhiễm | Assisi Sisters of Mary Immaculate |  | M1
+- Nữ tu Bon Secours | Bon Secours Sisters |  | M1
+- Nữ tu Brigidine | Brigidine Sisters |  | M1
+- Nữ tu Canossa | Canossian Sisters |  | M1
+- Hội dòng Nadarét Sisters | Congregation of Nazareth Sisters |  | M1
+- Hội dòng Samaritan Sisters | Congregation of Samaritan Sisters |  | M1
+- Hội dòng Sisters Trường Kitô | Congregation of the Sisters of Christian Schools |  | M1
+- Hội dòng Sisters Nadarét | Congregation of the Sisters of Nazareth |  | M1
+- Hội dòng Sisters Đức Mẹ Nhân Từ | Congregation of the Sisters of Our Lady of Mercy |  | M1
+- Hội dòng Sisters Thánh Thể | Congregation of the Sisters of the Blessed Sacrament |  | M1
+- Hội dòng Sisters Thánh Thể và Đức Mẹ | Congregation of the Sisters of the Blessed Sacrament and Our Lady |  | M1
+- Hội dòng Sisters Phục Sinh | Congregation of the Sisters of the Resurrection |  | M1
+- Nữ tu Cordi Marian | Cordi Marian Sisters |  | M1
+- Bạn đồng hành Trung thành Chúa Giêsu Sisters | Faithful Companions of Jesus Sisters |  | M1
+- Nữ tu Filippini | Filippini Sisters |  | M1
+- Nữ tu Glenmary | Glenmary Sisters |  | M1
+- Nữ tu Chúa Chiên Lành | Good Shepherd Sisters |  | M1
+- Nữ đan sĩ Áo xám Thánh Tâm | Grey Nuns of the Sacred Heart |  | M1
+- Nữ tu Áo Xám | Grey Nuns |  | M1
+- Nữ tu Áo xám Đức Mẹ Vô Nhiễm Nguyên Tội | Grey Sisters of the Immaculate Conception |  | M1
+- Nữ tu Thánh Gia Spoleto | Holy Family Sisters of Spoleto |  | M1
+- Nữ tu Chúa Thánh Thần Chầu lượt | Holy Spirit Adoration Sisters |  | M1
+- Nữ tu Cứu tế Thánh Tâm Chúa Giêsu | Hospitaller Sisters of the Sacred Heart of Jesus |  | M1
+- Tu hội Schoenstatt Sisters Đức Maria | Institute of the Schoenstatt Sisters of Mary |  | M1
+- Nữ tu Giuse | Josephite Sisters |  | M1
+- Các Bà Bêtania | Ladies of Bethany |  | M1
+- Nữ tu Loreto | Loreto Sisters |  | M1
+- Nữ tu Đức Maria giáo phận Lincoln | Marian Sisters of the Diocese of Lincoln |  | M1
+- Nữ tu Đức Maria Santa Rosa | Marian Sisters of Santa Rosa |  | M1
+- Nữ tu Marianist | Marianist Sisters |  | M1
+- Nữ tu Marist | Marist Sisters |  | M1
+- Nữ tu Truyền giáo Y tế | Medical Mission Sisters |  | M1
+- Nữ tu Mercedaria Thánh Thể | Mercedarian Sisters of the Blessed Sacrament |  | M1
+- Nữ đan sĩ Rất hèn mọn | Minim Nuns |  | M1
+- Nữ tu Truyền giáo Ajmer | Mission Sisters of Ajmer |  | M1
+- Thừa sai Bác Ái Contemplative Sisters | Missionaries of Charity Contemplative Sisters |  | M1
+- Nữ tu Tận hiến Chúa Giêsu Linh mục | Oblate Sisters of Jesus the Priest |  | M1
+- Nữ tu Tận hiến Chúa Quan Phòng | Oblate Sisters of Providence |  | M1
+- Nữ tu Tận hiến Thánh Tâm Chúa Giêsu | Oblate Sisters of the Sacred Heart of Jesus |  | M1
+- Nữ đan sĩ Thương Khó | Passionist Nuns |  | M1
+- Nữ tu Thương Khó | Passionist Sisters |  | M1
+- Nữ tu Nghèo Chúa Quan Phòng | Poor Sisters of Divine Providence |  | M1
+- Nữ tu Nghèo Chúa Giêsu Chịu Đóng Đinh và Mẹ Sầu Bi | Poor Sisters of Jesus Crucified and the Sorrowful Mother |  | M1
+- Nữ tu Nghèo Nadarét | Poor Sisters of Nazareth |  | M1
+- Nữ tu Nghèo Đức Mẹ | Poor Sisters of Our Lady |  | M1
+- Nữ tu Prabhudasi Ajmer | Prabhudasi Sisters of Ajmer |  | M1
+- Nữ tu Dâng Mình | Presentation Sisters |  | M1
+- Nữ tu Dâng Mình Watervliet, New York | Presentation Sisters of Watervliet, New York |  | M1
+- Queen of Apostles Sisters | Queen of Apostles Sisters |  | M1
+- Tu sĩ Giáo dục Kitô | Religious of Christian Education |  | M1
+- Tu sĩ Lòng Trắc ẩn Thiên Chúa | Religious of Divine Compassion |  | M1
+- Tu sĩ Chúa Giêsu và Đức Maria | Religious of Jesus and Mary |  | M1
+- Tu sĩ Đức Maria Vô Nhiễm | Religious of Mary Immaculate |  | M1
+- Tu sĩ Nadarét | Religious of Nazareth |  | M1
+- Tu sĩ Đức Mẹ Lên Trời | Religious of the Assumption |  | M1
+- Tu sĩ Thánh Tâm Mẹ Maria | Religious of the Sacred Heart of Mary |  | M1
+- Tu sĩ Đức Trinh Nữ Maria | Religious of the Virgin Mary |  | M1
+- Nữ tu Thánh Tâm | Sacred Heart Sisters |  | M1
+- Nữ tu Sadhu Sevana | Sadhu Sevana Sisters |  | M1
+- Con Đức Mẹ Phù Hộ | Salesian Sisters |  | M1
+- Nữ tu Satya Seva Catechist | Satya Seva Catechist Sisters |  | M1
+- Nữ tu Giáo dục Chúa Kitô Vua | School Sisters of Christ the King |  | M1
+- Nữ tu Giáo dục Notre Dame | School Sisters of Notre Dame |  | M1
+- Nữ tu Tôi tớ Đức Mẹ | Servite Sisters |  | M1
+- Nữ tu Tôi tớ Ngôi Lời Hằng Hữu Birmingham, Alabama | Sister Servants of the Eternal Word of Birmingham, Alabama |  | M1
+- Nữ tu Chầu Máu Cực Thánh | Sisters Adorers of the Precious Blood |  | M1
+- Nữ tu Chầu Vương Tâm Chúa Giêsu Kitô Linh mục Tối cao | Sisters Adorers of the Royal Heart of Jesus Christ Sovereign Priest |  | M1
+- Nữ tu Hèn mọn Đức Maria Vô Nhiễm | Sisters Minor of Mary Immaculate |  | M1
+- Nữ tu Tôi tớ Đức Maria Vô Nhiễm | Sister Servants of Mary Immaculate |  | M1
+- Nữ tu Tôi tớ Đức Mẹ Sầu Bi | Sisters Servants of Our Lady of Sorrows |  | M1
+- Nữ tu Tôi tớ Người nghèo | Sisters Servants of the Poor |  | M1
+- Nữ tu Cộng đoàn Kitô | Sisters for Christian Community |  | M1
+- Nữ tu Bêlem | Sisters of Bethlehem |  | M1
+- Nữ tu Đồi Can-vê | Sisters of Calvary |  | M1
+- Nữ tu Bác Ái Kitô | Sisters of Christian Charity |  | M1
+- Nữ tu Tin Mừng | Sisters of Good News |  | M1
+- Nữ tu Thánh Giá | Sisters of Holy Cross |  | M1
+- Nữ tu Chúa Giêsu Chịu Đóng Đinh | Sisters of Jesus Crucified |  | M1
+- Nữ tu Chúa Giêsu Niềm Hy vọng | Sisters of Jesus, Our Hope |  | M1
+- Nữ tu Chúa Giêsu | Sisters of Jesus |  | M1
+- Nữ tu La Retraite | Sisters of La Retraite |  | M1
+- Nữ tu Sự Sống | Sisters of Life |  | M1
+- Nữ tu Marie-Auxiliatrice | Sisters of Marie-Auxiliatrice |  | M1
+- Nữ tu Đức Maria Vô Nhiễm | Sisters of Mary Immaculate |  | M1
+- Nữ tu Đức Maria Nữ Vương | Sisters of Mary Queen |  | M1
+- Nữ tu Đức Maria Dâng Mình | Sisters of Mary of the Presentation |  | M1
+- Nữ tu Đức Maria, Mẹ Giáo hội | Sisters of Mary, Mother of the Church |  | M1
+- Nữ tu Phục vụ Truyền giáo | Sisters of Mission Service |  | M1
+- Nữ tu Thánh Thể | Sisters of Most Holy Sacrament |  | M1
+- Nữ tu Notre Dame Namur | Sisters of Notre Dame de Namur |  | M1
+- Nữ tu Notre Dame Coesfeld | Sisters of Notre Dame of Coesfeld |  | M1
+- Nữ tu Đức Mẹ An Ủi | Sisters of Our Lady of Consolation |  | M1
+- Nữ tu Đức Mẹ Fatima | Sisters of Our Lady of Fatima |  | M1
+- Nữ tu Đức Mẹ Nhân Từ | Sisters of Our Lady of Mercy |  | M1
+- Nữ tu Đức Mẹ Sion | Sisters of Our Lady of Sion |  | M1
+- Nữ tu Đức Mẹ Sầu Bi | Sisters of Our Lady of Sorrows |  | M1
+- Nữ tu Đức Mẹ Vườn | Sisters of Our Lady of the Garden |  | M1
+- Nữ tu Đức Mẹ Quan Phòng | Sisters of Our Lady of Providence |  | M1
+- Nữ tu Chúa Quan Phòng Đức Maria- - -Woods | Sisters of Providence of St. Mary-of-the-Woods |  | M1
+- Nữ tu Chúa Quan Phòng Thánh Vinh Sơn Phaolô | Sisters of Providence of St. Vincent de Paul |  | M1
+- Nữ tu Phục vụ Xã hội | Sisters of Social Service |  | M1
+- Nữ tu Chầu lượt Thánh Thể | Sisters of the Adoration of the Blessed Sacrament |  | M1
+- Nữ tu Nhà Tiệc ly | Sisters of the Cenacle |  | M1
+- Nữ tu Chúa Giêsu Hài Đồng Chauffailles | Sisters of the Child Jesus of Chauffailles |  | M1
+- Nữ tu Chúa Giêsu Hài Đồng Le Puy-en-Velay | Sisters of the Child Jesus of Le Puy-en-Velay |  | M1
+- Nữ tu Tĩnh tâm Kitô | Sisters of the Christian Retreat |  | M1
+- Nữ tu Thánh Giá và Khổ Nạn | Sisters of the Cross and Passion |  | M1
+- Nữ tu Thánh Giá Chavanod | Sisters of the Cross of Chavanod |  | M1
+- Nữ tu Người cùng khổ | Sisters of the Destitute |  | M1
+- Nữ tu Lòng Trắc ẩn Thiên Chúa | Sisters of the Divine Compassion |  | M1
+- Nữ tu Chúa Cứu Thế | Sisters of the Divine Savior |  | M1
+- Nữ tu Trái Tim Thánh Thể Chúa Giêsu | Sisters of the Eucharistic Heart of Jesus |  | M1
+- Nữ tu Người Samari Nhân lành | Sisters of the Good Samaritan |  | M1
+- Nữ tu Chúa Chiên Lành Omaha | Sisters of the Good Shepherd of Omaha |  | M1
+- Nữ tu Thiên thần Hộ thủ | Sisters of the Guardian Angel |  | M1
+- Nữ tu Thời thơ ấu thánh Chúa Giêsu và Đức Maria | Sisters of the Holy Childhood of Jesus and Mary |  | M1
+- Nữ tu Thánh Gia | Sisters of the Holy Family |  | M1
+- Nữ tu Thánh Gia Nadarét | Sisters of the Holy Family of Nazareth |  | M1
+- Nữ tu Thánh Gia Villefranche | Sisters of the Holy Family of Villefranche |  | M1
+- Nữ tu Đức Khiêm nhường của Đức Maria | Sisters of the Holy Humility of Mary |  | M1
+- Nữ tu Các Thánh Danh Chúa Giêsu và Đức Maria | Sisters of the Holy Names of Jesus and Mary |  | M1
+- Nữ tu Chúa Thánh Thần và Đức Maria Vô Nhiễm | Sisters of the Holy Spirit and Mary Immaculate |  | M1
+- Nữ tu Chúa Ba Ngôi | Sisters of the Holy Trinity |  | M1
+- Nữ tu Hiệp nhất thánh Hai Thánh Tâm | Sisters of the Holy Union of the Sacred Hearts |  | M1
+- Nữ tu Noi gương Chúa Kitô | Sisters of the Imitation of Christ |  | M1
+- Nữ tu Đức Mẹ Vô Nhiễm Nguyên Tội Castres | Sisters of the Immaculate Conception of Castres |  | M1
+- Nữ tu Ngôi Lời Nhập Thể và Thánh Thể | Sisters of the Incarnate Word and Blessed Sacrament |  | M1
+- Nữ tu Chúa Giêsu Hài Đồng | Sisters of the Infant Jesus |  | M1
+- Nữ tu Lời Hằng Sống | Sisters of the Living Word |  | M1
+- Nữ tu Người nghèo Thánh Catarina Sienna | Sisters of the Poor of St. Catherine of Sienna |  | M1
+- Nữ tu Người nghèo | Sisters of the Poor |  | M1
+- Nữ tu Phạt tạ Thánh Nhan | Sisters of the Reparation of the Holy Face |  | M1
+- Nữ tu Thánh Tâm Chúa Giêsu | Sisters of the Sacred Heart of Jesus |  | M1
+- Nữ tu Đấng Cứu Thế và Đức Trinh Nữ Maria | Sisters of the Savior and the Blessed Virgin Mary |  | M1
+- Nữ tu Hội Tận hiến Thánh Tâm | Sisters of the Society Devoted to the Sacred Heart |  | M1
+- Nữ tu Huynh đoàn Thánh Piô X | Sisters of the Society of St. Pius X |  | M1
+- Nữ tu Tôi tớ Trái Tim Vô Nhiễm Mẹ Maria | Sisters, Servants of the Immaculate Heart of Mary |  | M1
+- Nữ tu Tôi tớ Chúa và Đức Trinh Nữ Matará | Sisters, Servants of the Lord and the Virgin of Matará |  | M1
+- Nữ tu Tôi tớ Thánh Tâm Chúa Giêsu | Sisters, Servants of the Most Sacred Heart of Jesus |  | M1
+- Hội Bethlemite Sisters | Society of Bethlemite Sisters |  | M1
+- Hội Devpriya Sisters | Society of Devpriya Sisters |  | M1
+- Hội Ladies Đức Maria Vô Nhiễm | Society of Ladies of Mary Immaculate |  | M1
+- Hội Nirmaladasi Sisters | Society of Nirmaladasi Sisters |  | M1
+- Nữ đan sĩ Taborite Đức Maria Vô Nhiễm | Taborite Nuns of Mary Immaculate |  | M1
+- Nữ tu Chúa Ba Ngôi Valence | Trinitarian Sisters of Valence |  | M1
+- Nữ tu Venerini | Venerini Sisters |  | M1
+- Nữ tu Victory Noll | Victory Noll Sisters |  | M1
+- Nữ tu Thăm Viếng | Visitation Sisters |  | M1
+- Nữ tu Thăm Viếng Don Bosco | Visitation Sisters of Don Bosco |  | M1
+- Nữ tu Áo Trắng | White Sisters |  | M1
+### Thừa sai và tận hiến |  |  | M1
+- Tông đồ Chúa Giêsu Missionaries | Apostles of Jesus Missionaries |  | M1
+- Hội Truyền giáo Nước ngoài Công giáo Mỹ | Catholic Foreign Mission Society of America |  | M1
+- Thừa sai CICM | CICM Missionaries |  | M1
+- Thừa sai Comboni | Comboni Missionaries |  | M1
+- Hội dòng Missionaries Thánh Gia | Congregation of Missionaries of the Holy Family |  | M1
+- Hội dòng Missionary Servants Chúa Ba Ngôi | Congregation of Missionary Servants of the Most Holy Trinity |  | M1
+- Hội dòng Đức Bà Truyền giáo | Congregation of Our Lady of the Missions |  | M1
+- Hội dòng Oblates Tình yêu Thiên Chúa | Congregation of the Oblates to Divine Love |  | M1
+- Thừa sai Consolata | Consolata Missionaries |  | M1
+- Hội Truyền giáo Nước ngoài Bêlem | Foreign Missions Society of Bethlehem |  | M1
+- Glenmary Home Missioners | Glenmary Home Missioners |  | M1
+- Thừa sai Guadalupan Chúa Thánh Thần | Guadalupan Missionaries of the Holy Spirit |  | M1
+- Thừa sai Idente | Idente Missionaries |  | M1
+- Hội Thừa sai Ấn Độ | Indian Missionary Society |  | M1
+- Tu hội Truyền giáo Nước ngoài | Institute of Foreign Missions |  | M1
+- Tu hội Đức Mẹ Guadalupe Truyền giáo Nước ngoài | Institute of Our Lady of Guadalupe for Foreign Missions |  | M1
+- Tu huynh Malabar Missionary | Malabar Missionary Brothers |  | M1
+- Thừa sai Y tế Đức Maria | Medical Missionaries of Mary |  | M1
+- Thừa sai Mercedaria Berríz | Mercedarian Missionaries of Berríz |  | M1
+- Thừa sai Mill Hill | Mill Hill Missionaries |  | M1
+- Trợ tá Truyền giáo Thánh Tâm | Mission Helpers of the Sacred Heart |  | M1
+- Thừa sai Bác Ái | Missionaries of Charity |  | M1
+- Thừa sai Bác Ái Brothers | Missionaries of Charity Brothers |  | M1
+- Thừa sai Bác Ái Contemplative Fathers và Brothers | Missionaries of Charity Contemplative Fathers and Brothers |  | M1
+- Thừa sai Bác Ái Fathers | Missionaries of Charity Fathers |  | M1
+- Thừa sai Chúa Kitô Giêsu | Missionaries of Christ Jesus |  | M1
+- Thừa sai Tình yêu Thiên Chúa | Missionaries of God's Love |  | M1
+- Thừa sai Chúa Giêsu Linh mục Đời đời | Missionaries of Jesus the Eternal Priest |  | M1
+- Thừa sai La Salette | Missionaries of La Salette |  | M1
+- Thừa sai Mariannhill | Missionaries of Mariannhill |  | M1
+- Thừa sai Đức Maria Vô Nhiễm | Missionaries of Mary Immaculate |  | M1
+- Thừa sai Đức Maria Trung Gian | Missionaries of Mary Mediatrix |  | M1
+- Thừa sai Đức Maria | Missionaries of Mary |  | M1
+- Thừa sai Thánh Giuse | Missionaries of St. Joseph |  | M1
+- Thừa sai Thánh Anphongsô | Missionaries of St. Alphonso de Liguori |  | M1
+- Thừa sai Thánh Thể | Missionaries of the Blessed Sacrament |  | M1
+- Thừa sai Tin Mừng Sự Sống | Missionaries of the Gospel of Life |  | M1
+- Thừa sai Các Thánh Tông đồ | Missionaries of the Holy Apostles |  | M1
+- Thừa sai Chúa Thánh Thần | Missionaries of the Holy Spirit |  | M1
+- Thừa sai Trái Tim Vô Nhiễm Mẹ Maria | Missionaries of the Immaculate Heart of Mary |  | M1
+- Thừa sai Sinh nhật Đức Maria | Missionaries of the Nativity of Mary |  | M1
+- Thừa sai Người nghèo | Missionaries of the Poor |  | M1
+- Thừa sai Thánh Tâm | Missionaries of the Sacred Heart |  | M1
+- Thừa sai Hai Trái Tim Chúa Giêsu và Mẹ Maria | Missionaries of the Sacred Hearts of Jesus and Mary |  | M1
+- Giáo lý viên Thừa sai Chúa Quan Phòng | Missionary Catechists of Divine Providence |  | M1
+- Giáo lý viên Thừa sai Thánh Têrêsa Chúa Giêsu Hài Đồng | Missionary Catechists of St. Therese of the Child Jesus |  | M1
+- Hội dòng Thừa sai Thánh Anrê Tông đồ | Missionary Congregation of Saint Andrew the Apostle |  | M1
+- Hội dòng Thừa sai Thánh Thể | Missionary Congregation of the Blessed Sacrament |  | M1
+- Linh mục Thừa sai Rosa Mystica | Missionary Fathers of Rosa Mystica |  | M1
+- Huynh đệ đoàn Thừa sai Đức Maria | Missionary Fraternity of Mary |  | M1
+- Hội Tận hiến Thừa sai Đức Maria Vô Nhiễm | Missionary Oblates of Mary Immaculate |  | M1
+- Hội Tận hiến Thừa sai Thánh Gia | Missionary Oblates of the Holy Family |  | M1
+- Tôi tớ Thừa sai Chúa Ba Ngôi | Missionary Servants of the Most Blessed Trinity |  | M1
+- Thừa sai Servants Lời Chúa | Missionaries Servants of the Word |  | M1
+- Hội Thừa sai Thánh Tôma Tông đồ | Missionary Society of St. Thomas the Apostle |  | M1
+- Hội Thừa sai Thánh Phaolô | Missionary Society of St. Paul |  | M1
+- Hội Thừa sai Thánh Tâm Chúa Giêsu | Missionary Society of the Sacred Heart of Jesus |  | M1
+- Con cái Thừa sai Thánh Tâm Chúa Giêsu | Missionary Sons of the Sacred Heart of Jesus |  | M1
+- Thừa sai Montfort | Montfort Missionaries |  | M1
+- Tông đồ Tận hiến Hai Trái Tim | Oblate Apostles of the Two Hearts |  | M1
+- Hội Tận hiến Chúa Giêsu Linh mục | Oblates of Jesus the Priest |  | M1
+- Hội Tận hiến Thánh Anphongsô | Oblates of St. Alphonso de Liguori |  | M1
+- Hội Tận hiến Thánh Carôlô | Oblates of St. Charles |  | M1
+- Hội Tận hiến Thánh Phanxicô Salê | Oblates of St. Francis de Sales |  | M1
+- Hội Tận hiến Thánh Giuse | Oblates of St. Joseph |  | M1
+- Hội Tận hiến Thánh Têrêsa Reformed | Oblates of St. Therese Reformed |  | M1
+- Hội Tận hiến Thánh Ambrôsiô và Carôlô | Oblates of Sts. Ambrose and Charles |  | M1
+- Hội Tận hiến Đức Khôn Ngoan | Oblates of Wisdom |  | M1
+- Hội Tận hiến Chúa Ba Ngôi | Oblates of the Blessed Trinity |  | M1
+- Hội Tận hiến Chúa Thánh Thần | Oblates of the Holy Spirit |  | M1
+- Hội Tận hiến Máu Cực Thánh | Oblates of the Precious Blood |  | M1
+- Hội Tận hiến Đức Trinh Nữ Maria | Oblates of the Virgin Mary |  | M1
+- Thừa sai Đức Mẹ Thánh Thể | Our Lady's Missionaries of the Eucharist |  | M1
+- Hội Bồ Đào Nha Truyền giáo Công giáo | Portuguese Society for Catholic Missions |  | M1
+- Hội Thánh Patriciô Truyền giáo Nước ngoài | Saint Patrick's Society for the Foreign Missions |  | M1
+- Thừa sai Salêdiêng Đức Maria Vô Nhiễm | Salesian Missionaries of Mary Immaculate |  | M1
+- Thừa sai Scalabrini | Scalabrinian Missionaries |  | M1
+- Hội Scarboro Foreign Mission | Scarboro Foreign Mission Society |  | M1
+- Hội Truyền giáo châu Phi | Society of African Missions |  | M1
+- Hội Missionaries Thánh Phanxicô Xaviê | Society of the Missionaries of St. Francis Xavier |  | M1
+- Hội Missionary Servants Người nghèo | Society of the Missionary Servants of the Poor |  | M1
+- Hội Oblates Đức Maria at chân Thánh Giá | Society of the Oblates of Mary at the Foot of the Cross |  | M1
+- Société des Missions-Étrangères du Québec | Société des Missions-Étrangères du Québec |  | M1
+- Tu hội Tây Ban Nha Thánh Phanxicô Xaviê Truyền giáo Nước ngoài | Spanish Institute of St. Francis Xavier for Foreign Missions |  | M1
+- Huynh đệ đoàn Verbum Dei Missionary | Verbum Dei Missionary Fraternity |  | M1
+- Thừa sai Xavier | Xaverian Missionaries |  | M1
+- Thừa sai Xavier Yarumal | Xaverian Missionaries of Yarumal |  | M1
+### Gia đình Phan Sinh |  |  | M1
+- Tu sĩ Amigonian | Amigonian Friars |  | M1
+- Nữ tu Bernardin Thánh Phanxicô | Bernardine Sisters of St. Francis |  | M1
+- Anh chị em Sám hối Thánh Phanxicô | Brothers and Sisters of Penance of St. Francis |  | M1
+- Dòng Clara Capuxinô | Capuchin Poor Clares |  | M1
+- Nữ tu Capuxinô Nadarét | Capuchin Sisters of Nazareth |  | M1
+- Nữ tu Claret | Claretian Sisters |  | M1
+- Dòng Claret | Claretians |  | M1
+- Thừa sai Clara Thánh Thể | Clarissan Missionaries of the Blessed Sacrament |  | M1
+- Thừa sai Phan Sinh Clara Thánh Thể | Clarist Franciscan Missionaries of the Most Blessed Sacrament |  | M1
+- Dòng Clara Colette | Colettine Poor Clares |  | M1
+- Hội dòng Franciscans Đức Mẹ Vô Nhiễm Nguyên Tội | Congregation of Franciscans of the Immaculate Conception |  | M1
+- Nữ tử Thánh Phanxicô Assisi | Daughters of St. Francis of Assisi |  | M1
+- Nữ tu Tông đồ Phan Sinh | Franciscan Apostolic Sisters |  | M1
+- Tu huynh Phan Sinh Brooklyn | Franciscan Brothers of Brooklyn |  | M1
+- Tu huynh Phan Sinh Hòa Bình | Franciscan Brothers of Peace |  | M1
+- Tu huynh Phan Sinh Thánh Thể | Franciscan Brothers of the Eucharist |  | M1
+- Tu huynh Phan Sinh Thánh Giá | Franciscan Brothers of the Holy Cross |  | M1
+- Hội dòng Clara Phan Sinh | Franciscan Clarist Congregation |  | M1
+- Bạn đồng hành Phan Sinh Chúa Giêsu và Đức Maria | Franciscan Companions of Jesus and Mary |  | M1
+- Tu sĩ Phan Sinh Đức Mẹ Vô Nhiễm | Franciscan Friars of the Immaculate |  | M1
+- Tu sĩ Phan Sinh Canh tân | Franciscan Friars of the Renewal |  | M1
+- Nữ tỳ Phan Sinh Đức Maria | Franciscan Handmaids of Mary |  | M1
+- Nữ tu Cứu tế Phan Sinh Đức Mẹ Vô Nhiễm Nguyên Tội | Franciscan Hospitaller Sisters of the Immaculate Conception |  | M1
+- Dòng Anh em Rất hèn mọn Phan Sinh Mẹ Maria Hằng Cứu Giúp | Franciscan Minims of the Perpetual Help of Mary |  | M1
+- Nữ tu Thừa sai Phan Sinh Littlehampton | Franciscan Missionary Sisters of Littlehampton |  | M1
+- Thừa sai Phan Sinh Chúa Kitô Vua | Franciscan Missionaries of Christ the King |  | M1
+- Thừa sai Phan Sinh Đức Maria | Franciscan Missionaries of Mary |  | M1
+- Thừa sai Phan Sinh Thánh Giuse | Franciscan Missionaries of St. Joseph |  | M1
+- Thừa sai Phan Sinh Thiên Chức Làm Mẹ Thiên Chúa | Franciscan Missionaries of the Divine Motherhood |  | M1
+- Thừa sai Phan Sinh Ngôi Lời Hằng Hữu | Franciscan Missionaries of the Eternal Word |  | M1
+- Nữ tu Thừa sai Phan Sinh châu Phi | Franciscan Missionary Sisters for Africa |  | M1
+- Nữ tu Thừa sai Phan Sinh Trái Tim Vô Nhiễm Mẹ Maria | Franciscan Missionary Sisters of the Immaculate Heart of Mary |  | M1
+- Nữ tu Thừa sai Phan Sinh Chúa Giêsu Hài Đồng | Franciscan Missionary Sisters of the Infant Jesus |  | M1
+- Nữ tu Franciscan Nardini Thánh Gia | Franciscan Nardini Sisters of the Holy Family |  | M1
+- Tôi tớ Phan Sinh Chúa Giêsu | Franciscan Servants of Jesus |  | M1
+- Tôi tớ Phan Sinh Đức Maria | Franciscan Servants of Mary |  | M1
+- Tôi tớ Phan Sinh Thánh Tâm | Franciscan Servants of the Sacred Heart |  | M1
+- Nữ tu Phan Sinh Allegany | Franciscan Sisters of Allegany |  | M1
+- Nữ tu Phan Sinh Chúa Kitô Vua | Franciscan Sisters of Christ the King |  | M1
+- Nữ tu Phan Sinh Bác Ái Kitô | Franciscan Sisters of Christian Charity |  | M1
+- Nữ tu Phan Sinh Đức Maria Vô Nhiễm | Franciscan Sisters of Mary Immaculate |  | M1
+- Nữ tu Phan Sinh Đức Maria | Franciscan Sisters of Mary |  | M1
+- Nữ tu Phan Sinh Mill Hill | Franciscan Sisters of Mill Hill |  | M1
+- Nữ tu Phan Sinh Sám hối Mẹ Sầu Bi | Franciscan Sisters of Penance of the Sorrowful Mother |  | M1
+- Nữ tu Phan Sinh Chầu Thánh Thể Liên tục | Franciscan Sisters of Perpetual Adoration |  | M1
+- Nữ tu Phan Sinh Siessen | Franciscan Sisters of Siessen |  | M1
+- Nữ tu Phan Sinh Thánh Luy Gonzaga | Franciscan Sisters of St. Aloysius Gonzaga |  | M1
+- Nữ tu Phan Sinh Thánh Clara | Franciscan Sisters of St. Clare |  | M1
+- Nữ tu Phan Sinh Thánh Giuse | Franciscan Sisters of St. Joseph |  | M1
+- Nữ tu Phan Sinh Đức Maria Các Thiên thần | Franciscan Sisters of St. Mary of the Angels |  | M1
+- Nữ tu Phan Sinh Thánh Thể | Franciscan Sisters of the Eucharist |  | M1
+- Nữ tu Phan Sinh Trái Tim Thánh Thể Chúa Giêsu | Franciscan Sisters of the Eucharistic Heart of Jesus |  | M1
+- Nữ tu Phan Sinh Gia đình Đức Maria | Franciscan Sisters of the Family of Mary |  | M1
+- Nữ tu Phan Sinh Đức Mẹ Vô Nhiễm Nguyên Tội | Franciscan Sisters of the Immaculate Conception |  | M1
+- Nữ tu Phan Sinh Thánh Tâm | Franciscan Sisters of the Sacred Heart |  | M1
+- Dòng Phan Sinh Tuân thủ nguyên thủy | Franciscans of Primitive Observance |  | M1
+- Tu sĩ Thánh Phanxicô | Friars of St. Francis |  | M1
+- Tu sĩ Người nghèo đau yếu Los Angeles | Friars of the Sick Poor of Los Angeles |  | M1
+- Nữ tu Y tế Thánh Phanxicô Assisi | Medical Sisters of St. Francis of Assisi |  | M1
+- Dòng Phan Sinh Thừa sai Đức Mẹ Vô Nhiễm Nguyên Tội | Missionary Franciscans of the Immaculate Conception |  | M1
+- Nữ tu Oblate Hospital Franciscan | Oblate Hospital Franciscan Sisters |  | M1
+- Dòng Anh Em Hèn Mọn Capuxinô | Order of Friars Minor Capuchin |  | M1
+- Dòng Anh Em Hèn Mọn Viện tu | Order of Friars Minor Conventual |  | M1
+- Dòng Anh Em Hèn Mọn Tại viện | Order of Friars Minor Regular |  | M1
+- Dòng Anh Em Hèn Mọn | Order of Friars Minor |  | M1
+- Dòng Friars Đức Maria Vô Nhiễm | Order of Friars of Mary Immaculate |  | M1
+- Dòng Thánh Clara | Order of St. Clare |  | M1
+- Tu huynh Nghèo Thánh Phanxicô | Poor Brothers of St. Francis |  | M1
+- Dòng Clara Chầu Thánh Thể Liên tục | Poor Clares of Perpetual Adoration |  | M1
+- Dòng Clara Santa Barbara | Poor Clares of Santa Barbara |  | M1
+- Nữ tu Dòng Ba Phan Sinh Tại viện | Regular Franciscan Tertiary Sisters |  | M1
+- Nữ tu Giáo dục Thánh Phanxicô | School Sisters of St. Francis |  | M1
+- Dòng Phan Sinh Tại thế | Secular Franciscans |  | M1
+- Nữ tu Thánh Phanxicô Rochester, Minnesota | Sisters of St. Francis of Rochester, Minnesota |  | M1
+- Nữ tu Thánh Phanxicô Assisi | Sisters of St. Francis of Assisi |  | M1
+- Nữ tu Thánh Phanxicô Sám hối và Bác Ái Kitô | Sisters of St. Francis of Penance and Christian Charity |  | M1
+- Nữ tu Thánh Phanxicô Tử đạo Thánh Giorgiô | Sisters of St. Francis of the Martyr St. George |  | M1
+- Nữ tu Thánh Giuse Dòng Ba Phan Sinh | Sisters of St. Joseph of the Third Order of St. Francis |  | M1
+- Nữ tu Dòng Ba Thánh Phanxicô | Tertiary Sisters of St. Francis |  | M1
+- Nữ tu Phan Sinh Ursula | Ursuline Franciscan Sisters |  | M1
+### Nữ tu mang tên thánh |  |  | M1
+- Nữ tu Angelic Thánh Phaolô | Angelic Sisters of St. Paul |  | M1
+- Nữ tu Giáo lý viên Thánh Anna | Catechist Sisters of St. Ann |  | M1
+- Hội dòng Missionary Sisters Thánh Carôlô Borromeo | Congregation of the Missionary Sisters of Saint Charles Borromeo |  | M1
+- Hội dòng Sisters Thánh Luy Gonzaga | Congregation of the Sisters of St. Aloysius |  | M1
+- Hội dòng Sisters Thánh Êlisabét | Congregation of the Sisters of St. Elizabeth |  | M1
+- Hội dòng Sisters Thánh Felix Cantalice | Congregation of the Sisters of St. Felix of Cantalice |  | M1
+- Nữ tu Y tế Thánh Giuse | Medical Sisters of St. Joseph |  | M1
+- Nữ tu Thừa sai Thánh Têrêsa Chúa Giêsu Hài Đồng | Missionary Sisters of St. Therese of Infant Jesus |  | M1
+- Nữ tu Tận hiến Thánh Phanxicô Salê | Oblate Sisters of St. Francis de Sales |  | M1
+- Nữ tu Nghèo Thánh Giuse | Poor Sisters of St. Joseph |  | M1
+- Nữ tu Thánh Agnes | Sisters of St. Agnes |  | M1
+- Nữ tu Thánh Anna | Sisters of Saint Anne |  | M1
+- Nữ tu Thánh Casimir | Sisters of St. Casimir |  | M1
+- Nữ tu Thánh Chretienne | Sisters of St. Chretienne |  | M1
+- Nữ tu Thánh Dorothy | Sisters of St. Dorothy |  | M1
+- Nữ tu Thánh Êlisabét | Sisters of St. Elizabeth |  | M1
+- Nữ tu Thánh Giuse Chambéry | Sisters of St. Joseph of Chambéry |  | M1
+- Nữ tu Thánh Luy | Sisters of St. Louis |  | M1
+- Nữ tu Thánh Matta | Sisters of St. Martha |  | M1
+- Nữ tu Thánh Rita | Sisters of St. Rita |  | M1
+- Nữ tu Thánh Têrêsa Chúa Giêsu Hài Đồng | Sisters of St. Therese of the Child Jesus |  | M1
+- Nữ tu Thánh Agatha | Sisters of St. Agatha |  | M1
+- Nữ tu Thánh Anna Chúa Quan Phòng | Sisters of St. Ann of Providence |  | M1
+- Nữ tu Thánh Anna Tiruchirapalli | Sisters of St. Anne of Tiruchirapalli |  | M1
+- Nữ tu Thánh Anna, Bangalore | Sisters of St. Anne, Bangalore |  | M1
+- Nữ tu Thánh Brigid | Sisters of St. Brigid |  | M1
+- Nữ tu Thánh Jeanne d'Arc | Sisters of St. Joan of Arc |  | M1
+- Nữ tu Thánh Gioan Tẩy Giả và Đức Maria Nữ Vương | Sisters of St. John the Baptist and Mary the Queen |  | M1
+- Nữ tu Thánh Gioan Tẩy Giả | Sisters of St. John the Baptist |  | M1
+- Nữ tu Thánh Giuse Thánh Marc | Sisters of St. Joseph of St. Marc |  | M1
+- Nữ tu Thánh Giuse Cluny | Sisters of St. Joseph of Cluny |  | M1
+- Nữ tu Thánh Giuse Lyons | Sisters of St. Joseph of Lyons |  | M1
+- Nữ tu Thánh Giuse Hòa Bình | Sisters of St. Joseph of Peace |  | M1
+- Nữ tu Thánh Giuse Springfield | Sisters of St. Joseph of Springfield |  | M1
+- Nữ tu Thánh Giuse Tarbes | Sisters of St. Joseph of Tarbes |  | M1
+- Nữ tu Thánh Giuse Hiện Ra | Sisters of St. Joseph of the Apparition |  | M1
+- Nữ tu Thánh Giuse Thánh Tâm | Sisters of St. Joseph of the Sacred Heart |  | M1
+- Nữ tu Thánh Giuse Thợ | Sisters of St. Joseph the Worker |  | M1
+- Nữ tu Thánh Giuse | Sisters of St. Joseph |  | M1
+- Nữ tu Thánh Maria Magdelena Postel | Sisters of St. Maria Magdelena Postel |  | M1
+- Nữ tu Đức Maria Namur | Sisters of St. Mary of Namur |  | M1
+- Nữ tu Đức Maria Oregon | Sisters of St. Mary of Oregon |  | M1
+- Nữ tu Thánh Phaolô Dòng Ba Tại viện | Sisters of St. Paul Third Order Regular |  | M1
+- Nữ tu Thánh Phêrô Claver | Sisters of St. Peter Claver |  | M1
+- Hội Sisters Thánh Anna | Society of the Sisters of St. Ann |  | M1
+### Các hội Nữ tử |  |  | M1
+- Nữ tử Bác Ái Máu Cực Thánh | Daughters of Charity of the Most Precious Blood |  | M1
+- Nữ tử Bác Ái Thánh Tâm Chúa Giêsu | Daughters of Charity of the Sacred Heart of Jesus |  | M1
+- Nữ tử Đức Ái Thiên Chúa | Daughters of Divine Charity |  | M1
+- Nữ tử Tình yêu Thiên Chúa | Daughters of Divine Love |  | M1
+- Nữ tử Chúa Quan Phòng | Daughters of Divine Providence |  | M1
+- Nữ tử Lòng nhiệt thành | Daughters of Divine Zeal |  | M1
+- Nữ tử Chúa Giêsu | Daughters of Jesus |  | M1
+- Nữ tử Đức Maria Vô Nhiễm | Daughters of Mary Immaculate |  | M1
+- Nữ tử Đức Maria và Thánh Giuse | Daughters of Mary and Joseph |  | M1
+- Nữ tử Đức Maria Đức Mẹ Vô Nhiễm Nguyên Tội | Daughters of Mary of the Immaculate Conception |  | M1
+- Nữ tử Đức Maria, Mẹ Tình yêu Chữa lành | Daughters of Mary, Mother of Healing Love |  | M1
+- Nữ tử Đức Maria | Daughters of Mary |  | M1
+- Nữ tử Nadarét | Daughters of Nazareth |  | M1
+- Nữ tử Đức Mẹ Trắc ẩn | Daughters of Our Lady of Compassion |  | M1
+- Nữ tử Đức Mẹ Nhân Từ | Daughters of Our Lady of Mercy |  | M1
+- Nữ tử Đức Mẹ Vườn | Daughters of Our Lady of the Garden |  | M1
+- Nữ tử Đức Mẹ Thánh Tâm | Daughters of Our Lady of the Sacred Heart |  | M1
+- Nữ tử Đức Maria dâng mình trong Đền Thờ | Daughters of Presentation of Mary in the Temple |  | M1
+- Nữ tử Đức Maria Chúa Quan Phòng | Daughters of Saint Mary of Providence |  | M1
+- Nữ tử Thánh Anna | Daughters of St. Ann |  | M1
+- Nữ tử Thánh Anna Calcutta | Daughters of St. Anne of Calcutta |  | M1
+- Nữ tử Thánh Anna Ranchi | Daughters of St. Anne of Ranchi |  | M1
+- Nữ tử Thánh Camillô | Daughters of St. Camillus |  | M1
+- Nữ tử Thánh Phanxicô Salê | Daughters of St. Francis de Sales |  | M1
+- Nữ tử Thánh Giuse | Daughters of St. Joseph |  | M1
+- Nữ tử Đức Maria Leuca | Daughters of St. Mary of Leuca |  | M1
+- Nữ tử Thánh Phaolô | Daughters of St. Paul |  | M1
+- Nữ tử Thánh Tôma | Daughters of St. Thomas |  | M1
+- Nữ tử Đức Khôn Ngoan | Daughters of Wisdom |  | M1
+- Nữ tử Giáo hội | Daughters of the Church |  | M1
+- Nữ tử Thánh Giá Liege | Daughters of the Cross of Liege |  | M1
+- Nữ tử Thánh Giá | Daughters of the Cross |  | M1
+- Nữ tử Trái Tim Mẹ Maria | Daughters of the Heart of Mary |  | M1
+- Nữ tử Chúa Thánh Thần | Daughters of the Holy Spirit |  | M1
+- Nữ tử Trái Tim Vô Nhiễm Mẹ Maria | Daughters of the Immaculate Heart of Mary |  | M1
+- Nữ tử Nguyện đường | Daughters of the Oratory |  | M1
+- Nữ tử Thánh Tâm Chúa Giêsu | Daughters of the Sacred Heart of Jesus |  | M1
+- Nữ tử Thánh Tâm | Daughters of the Sacred Heart |  | M1
+- Nữ tử Nhiệt thành Thánh Tâm Chúa Giêsu | Fervent Daughters of the Sacred Heart of Jesus |  | M1
+- Tu hội Daughters Đức Maria, Sisters Trường Đạo | Institute of the Daughters of Mary, Sisters of the Pious Schools |  | M1
+- Hội Daughters Đức Maria Vô Nhiễm | Society of Daughters of Mary Immaculate |  | M1
+### Các dòng tu huynh |  |  | M1
+- Tu huynh Albertine | Albertine Brothers |  | M1
+- Tu huynh Alexian | Alexian Brothers |  | M1
+- Tu huynh Bethlehemite | Bethlehemite Brothers |  | M1
+- Tu huynh Trợ thế Thánh Gioan Thiên Chúa | Brothers Hospitallers of St. John of God |  | M1
+- Tu huynh Bác Ái | Brothers of Charity |  | M1
+- Tu huynh Giáo dục Kitô | Brothers of Christian Instruction |  | M1
+- Tu huynh Giáo dục Kitô Thánh Gabriel | Brothers of Christian Instruction of St. Gabriel |  | M1
+- Tu huynh Chúa Quan Phòng | Brothers of Divine Providence |  | M1
+- Tu huynh Lòng Thương Xót Đức Mẹ Hằng Cứu Giúp | Brothers of Mercy of Our Lady of Perpetual Help |  | M1
+- Tu huynh Đức Mẹ, Mẹ Thương Xót | Brothers of Our Lady Mother of Mercy |  | M1
+- Tu huynh Đức Mẹ Mân Côi | Brothers of Our Lady of the Holy Rosary |  | M1
+- Tu huynh Thánh Carôlô Lwanga | Brothers of St. Charles Lwanga |  | M1
+- Tu huynh Đức Mẹ Lên Trời | Brothers of the Assumption |  | M1
+- Tu huynh Thánh Gia Belley | Brothers of the Holy Family of Belley |  | M1
+- Tu huynh Thánh Ấu | Brothers of the Holy Infancy |  | M1
+- Tu huynh Đức Mẹ Vô Nhiễm Nguyên Tội Maastricht | Brothers of the Immaculate Conception of Maastricht |  | M1
+- Tu huynh Thánh Tâm | Brothers of the Sacred Heart |  | M1
+- Dòng Sư huynh Kitô | Congregation of Christian Brothers |  | M1
+- Hội dòng Brothers Thánh Thể | Congregation of the Brothers of the Blessed Sacrament |  | M1
+- Dòng La San | De La Salle Brothers |  | M1
+- Tu hội Brothers Giáo dục Kitô Ploermel | Institute of Brothers of Christian Instruction of Ploermel |  | M1
+- Tu huynh Marist | Marist Brothers |  | M1
+- Linh mục và Tu huynh Maryknoll | Maryknoll Fathers and Brothers |  | M1
+- Tu huynh Patrician | Patrician Brothers |  | M1
+- Tu huynh Dâng Mình Đức Maria | Presentation Brothers of Mary |  | M1
+- Tu huynh Dâng Mình | Presentation Brothers |  | M1
+- Tu huynh Xavier | Xaverian Brothers |  | M1
+### Gia đình Biển Đức |  |  | M1
+- Hội dòng Biển Đức Mỹ – Cassino | American-Cassinese Benedictine Congregation |  | M1
+- Hội dòng Biển Đức Áo | Austrian Benedictine Congregation |  | M1
+- Hội dòng Biển Đức Bayern | Bavarian Benedictine Congregation |  | M1
+- Hội Tận hiến Biển Đức Thánh Scholastica | Benedictine Oblates of St. Scholastica |  | M1
+- Nữ tu Biển Đức Chúa Quan Phòng | Benedictine Sisters of Divine Providence |  | M1
+- Nữ tu Biển Đức Đức Mẹ Ân sủng và Trắc ẩn | Benedictine Sisters of Our Lady of Grace and Compassion |  | M1
+- Nữ tu Biển Đức Chầu Thánh Thể Liên tục | Benedictine Sisters of Perpetual Adoration |  | M1
+- Nữ tu Biển Đức Thánh Lioba | Benedictine Sisters of St. Lioba |  | M1
+- Dòng Biển Đức Đức Maria Nữ Vương Các Tông đồ | Benedictines of Mary, Queen of Apostles |  | M1
+- Hội dòng Beuronese | Beuronese Congregation |  | M1
+- Hội dòng Biển Đức Brazil | Brazilian Benedictine Congregation |  | M1
+- Ẩn sĩ Camaldolese Hội Monte Corona | Camaldolese Hermits of the Congregation of Monte Corona |  | M1
+- Dòng Camaldoli | Camaldolese |  | M1
+- Hội dòng Biển Đức Anh | English Benedictine Congregation |  | M1
+- Dòng Olivet | Olivetans |  | M1
+- Hội Tận hiến Thánh Biển Đức | Oblates of St. Benedict |  | M1
+- Dòng Biển Đức | Order of St. Benedict |  | M1
+- Hội dòng Ottilien | Ottilien Congregation |  | M1
+- Hội Linh mục Thánh Giuse Benedicto Cottolengo | Priestly Society of St. Joseph Benedict Cottolengo |  | M1
+- Nữ tu Thánh Biển Đức Đức Mẹ Ban Ơn | Sisters of St. Benedict of Our Lady of Grace |  | M1
+- Hội dòng Biển Đức Slav | Slav Benedictine Congregation |  | M1
+- Hội dòng Solesmes | Solesmes Congregation |  | M1
+- Hội dòng Subiaco Cassinese | Subiaco Cassinese Congregation |  | M1
+- Hội dòng Biển Đức Thụy Sĩ | Swiss Benedictine Congregation |  | M1
+- Hội dòng Biển Đức Thụy Sĩ – Mỹ | Swiss-American Benedictine Congregation |  | M1
+- Hội dòng Sylvestrine | Sylvestrine Congregation |  | M1
+- Dòng Vallumbrosan | Vallumbrosan Order |  | M1
+### Nữ tu Bác Ái |  |  | M1
+- Hội dòng Sisters Bác Ái | Congregation of the Sisters of Charity |  | M1
+- Nữ tu Religious Bác Ái | Religious Sisters of Charity |  | M1
+- Nữ tu Bác Ái Úc | Sisters of Charity of Australia |  | M1
+- Nữ tu Bác Ái Cincinnati | Sisters of Charity of Cincinnati |  | M1
+- Nữ tu Bác Ái Chúa Giêsu và Đức Maria | Sisters of Charity of Jesus and Mary |  | M1
+- Nữ tu Bác Ái Leavenworth | Sisters of Charity of Leavenworth |  | M1
+- Nữ tu Bác Ái Nadarét | Sisters of Charity of Nazareth |  | M1
+- Nữ tu Bác Ái Nevers | Sisters of Charity of Nevers |  | M1
+- Nữ tu Bác Ái New York | Sisters of Charity of New York |  | M1
+- Nữ tu Bác Ái Ottawa | Sisters of Charity of Ottawa |  | M1
+- Nữ tu Bác Ái Đức Mẹ, Mẹ Giáo hội | Sisters of Charity of Our Lady Mother of the Church |  | M1
+- Nữ tu Bác Ái Đức Mẹ Evron | Sisters of Charity of Our Lady of Evron |  | M1
+- Nữ tu Bác Ái Đức Mẹ Nhân Từ | Sisters of Charity of Our Lady of Mercy |  | M1
+- Nữ tu Bác Ái Chúa Quan Phòng | Sisters of Charity of Providence |  | M1
+- Nữ tu Bác Ái Quebec | Sisters of Charity of Quebec |  | M1
+- Nữ tu Bác Ái Thánh Êlisabét | Sisters of Charity of St. Elizabeth |  | M1
+- Nữ tu Bác Ái Halifax | Sisters of Charity of Halifax |  | M1
+- Nữ tu Bác Ái Seton Hill | Sisters of Charity of Seton Hill |  | M1
+- Nữ tu Bác Ái Thánh Anna | Sisters of Charity of St. Ann |  | M1
+- Nữ tu Bác Ái Thánh Hyacinthe | Sisters of Charity of St. Hyacinthe |  | M1
+- Nữ tu Bác Ái Thánh Joan Antida | Sisters of Charity of St. Joan Antida |  | M1
+- Nữ tu Bác Ái Thánh Gioan Thiên Chúa | Sisters of Charity of St. John of God |  | M1
+- Nữ tu Bác Ái Thánh Phaolô | Sisters of Charity of St. Paul |  | M1
+- Nữ tu Bác Ái Đức Trinh Nữ Maria | Sisters of Charity of the Blessed Virgin Mary |  | M1
+- Nữ tu Bác Ái Đức Mẹ Vô Nhiễm Nguyên Tội | Sisters of Charity of the Immaculate Conception |  | M1
+- Nữ tu Bác Ái Ngôi Lời Nhập Thể Houston | Sisters of Charity of the Incarnate Word of Houston |  | M1
+- Nữ tu Bác Ái Ngôi Lời Nhập Thể San Antonio | Sisters of Charity of the Incarnate Word of San Antonio |  | M1
+### Gia đình Augustinô và kinh sĩ |  |  | M1
+- Nữ tu Thừa sai Augustinô | Augustinian Missionary Sisters |  | M1
+- Nữ tu Augustinô Tôi tớ Chúa Giêsu và Đức Maria | Augustinian Sisters, Servants of Jesus and Mary |  | M1
+- Hội dòng Áo Canons Regular | Austrian Congregation of Canons Regular |  | M1
+- Nữ Kinh sĩ Thánh Augustinô | Canonesses Regular of St. Augustine |  | M1
+- Nữ Kinh sĩ Mộ Thánh | Canonesses Regular of the Holy Sepulchre |  | M1
+- Nữ Kinh sĩ Thánh Augustinô Lòng Thương Xót Chúa Giêsu | Canonesses of St. Augustine of the Mercy of Jesus |  | M1
+- Kinh sĩ Dòng Thánh Gioan Cantius | Canons Regular of St. John Cantius |  | M1
+- Kinh sĩ Dòng Thánh Victor | Canons Regular of St. Victor |  | M1
+- Kinh sĩ Dòng Hội Cứu tế Đại Thánh Bernard | Canons Regular of the Hospitalary Congregation of Great St. Bernard |  | M1
+- Kinh sĩ Dòng Đức Mẹ Vô Nhiễm Nguyên Tội | Canons Regular of the Immaculate Conception |  | M1
+- Kinh sĩ Dòng Latêranô | Canons Regular of the Lateran |  | M1
+- Kinh sĩ Dòng Giêrusalem mới | Canons Regular of the New Jerusalem |  | M1
+- Dòng Thánh Giá Crosier | Crosiers |  | M1
+- Kinh sĩ Dòng Hội Thụy Sĩ Saint-Maurice d'Agaune | Canons Regular of the Swiss Congregation of Saint-Maurice of Agaune |  | M1
+- Hội dòng Windesheim | Congregation of Windesheim |  | M1
+- Hội dòng Clerics Regular Thánh Augustinô | Congregation of the Clerics Regular of Saint Augustine |  | M1
+- Ẩn sĩ Thánh Augustinô | Hermits of St. Augustine |  | M1
+- Dòng Augustinian Recollects | Order of Augustinian Recollects |  | M1
+- Dòng Canons Regular Thánh Giá | Order of Canons Regular of the Holy Cross |  | M1
+- Dòng Augustinô | Order of St. Augustine |  | M1
+- Dòng Prémontré | Premonstratensians |  | M1
+- Nữ tu Bác Ái Thánh Augustinô | Sisters of Charity of St. Augustine |  | M1
+- Hội Thánh Augustinô | Society of St. Augustine |  | M1
+### Gia đình Cát Minh |  |  | M1
+- Dòng Cát Minh Chân không Lebanon | Discalced Carmelites of Lebanon |  | M1
+- Nữ tử Cát Minh Thánh Tâm Chúa Giêsu | Carmelite Daughters of the Divine Heart of Jesus |  | M1
+- Nữ tu Cát Minh Thánh Têrêsa | Carmelite Sisters of St. Teresa |  | M1
+- Nữ tu Cát Minh Người già và đau yếu | Carmelite Sisters for the Aged and Infirm |  | M1
+- Nữ tu Cát Minh Bác Ái | Carmelite Sisters of Charity |  | M1
+- Nữ tu Cát Minh Chúa Giêsu, Đức Maria, Thánh Giuse | Carmelite Sisters of Jesus, Mary, Joseph |  | M1
+- Nữ tu Cát Minh Thánh Tâm Chúa Giêsu, Miri | Carmelite Sisters of the Sacred Heart of Jesus, Miri |  | M1
+- Nữ tu Cát Minh Thánh Tâm Chúa Giêsu | Carmelite Sisters of the Divine Heart of Jesus |  | M1
+- Nữ tu Cát Minh Trái Tim Vô Nhiễm Mẹ Maria, Kuching | Carmelite Sisters of the Immaculate Heart of Mary, Kuching |  | M1
+- Nữ tu Cát Minh Thánh Tâm Chúa Los Angeles | Carmelite Sisters of the Most Sacred Heart of Los Angeles |  | M1
+- Nữ tu Cát Minh Hai Thánh Tâm | Carmelite Sisters of the Sacred Hearts |  | M1
+- Nữ tu Cát Minh Đức Mẹ Núi Cát Minh và Thánh Têrêsa Chúa Giêsu Hài Đồng, Kota Kinabalu | Carmelite Sisters of Our Lady of Mount Carmel and St. Thérèse of the Child Jesus, Kota Kinabalu |  | M1
+- Dòng Cát Minh Đức Maria Vô Nhiễm | Carmelites of Mary Immaculate |  | M1
+- Dòng Cát Minh Thánh Êlia | Carmelites of St. Elijah |  | M1
+- Dòng Cát Minh | Carmelites |  | M1
+- Hội dòng Carmelite Religious | Congregation of Carmelite Religious |  | M1
+- Hội dòng Mẹ Cát Minh | Congregation of the Mother of Carmel |  | M1
+- Dòng Cát Minh Chân không | Discalced Carmelites |  | M1
+- Ẩn sĩ Đức Trinh Nữ Maria Núi Cát Minh | Hermits of the Most Blessed Virgin Mary of Mount Carmel |  | M1
+- Đan sĩ Đức Trinh Nữ Maria Núi Cát Minh | Monks of the Most Blessed Virgin Mary of Mount Carmel |  | M1
+- Dòng Discalced Carmelites Secular | Order of Discalced Carmelites Secular |  | M1
+- Nữ tu Cát Minh Tông đồ | Sisters of the Apostolic Carmel |  | M1
+- Virgo Flos Carmeli | Virgo Flos Carmeli |  | M1
+### Gia đình Đa Minh |  |  | M1
+- Nữ tu Adrian Dominican | Adrian Dominican Sisters |  | M1
+- Thừa sai Đa Minh việc tông đồ người khiếm thính | Dominican Missionaries for the Deaf Apostolate |  | M1
+- Nữ tu Thừa sai Đa Minh Thánh Êlisabét | Dominican Missionary Sisters of St. Elizabeth |  | M1
+- Nữ đan sĩ Đa Minh Mân Côi Vĩnh cửu | Dominican Nuns of the Perpetual Rosary |  | M1
+- Nữ tu Đa Minh Blauvelt | Dominican Sisters of Blauvelt |  | M1
+- Nữ tu Đa Minh Grand Rapids | Dominican Sisters of Grand Rapids |  | M1
+- Nữ tu Đa Minh Hawthorne | Dominican Sisters of Hawthorne |  | M1
+- Nữ tu Đa Minh Hy Vọng | Dominican Sisters of Hope |  | M1
+- Nữ tu Đa Minh Đức Maria, Mẹ Thánh Thể | Dominican Sisters of Mary, Mother of the Eucharist |  | M1
+- Nữ tu Đa Minh Hòa Bình | Dominican Sisters of Peace |  | M1
+- Nữ tu Đa Minh San Rafael | Dominican Sisters of San Rafael |  | M1
+- Nữ tu Đa Minh Sparkill | Dominican Sisters of Sparkill |  | M1
+- Nữ tu Đa Minh Thánh Xêxilia | Dominican Sisters of St. Cecilia |  | M1
+- Nữ tu Đa Minh Truyền Tin Đức Trinh Nữ | Dominican Sisters of the Annunciation of the Blessed Virgin |  | M1
+- Nữ tu Đa Minh Đức Mẹ Vô Nhiễm Nguyên Tội | Dominican Sisters of the Immaculate Conception |  | M1
+- Nữ tu Đa Minh Thánh Danh | Dominican Sisters of the Most Holy Name |  | M1
+- Nữ tu Đa Minh Nữ Vương Mân Côi | Dominican Sisters of the Queen of the Rosary |  | M1
+- Nữ tu Maryknoll Thánh Đa Minh | Maryknoll Sisters of St. Dominic |  | M1
+- Nữ tu Racine Dominican | Racine Dominican Sisters |  | M1
+- Nữ tu Sinsinawa Dominican | Sinsinawa Dominican Sisters |  | M1
+- Dòng Ba Đa Minh | Third Order of Saint Dominic |  | M1
+### Tiểu đệ, tiểu muội |  |  | M1
+- Tiểu đệ Chúa Giêsu | Little Brothers of Jesus |  | M1
+- Tu huynh Nhỏ Nadarét | Little Brothers of Nazareth |  | M1
+- Tu huynh Nhỏ Chúa Chiên Lành | Little Brothers of the Good Shepherd |  | M1
+- Tu huynh Nhỏ Tin Mừng | Little Brothers of the Gospel |  | M1
+- Nữ tử Nhỏ Thánh Phanxicô Xaviê | Little Daughters of St. Francis Xavier |  | M1
+- Hội dòng Bông Hoa Nhỏ | Little Flower Congregation |  | M1
+- Tôi tớ Nhỏ Đức Maria Vô Nhiễm | Little Servants of Mary Immaculate |  | M1
+- Tôi tớ Nhỏ Thánh Tâm Chúa Giêsu Người nghèo đau yếu | Little Servants of the Sacred Heart of Jesus for the Sick Poor |  | M1
+- Nữ tu Nhỏ Chúa Kitô | Little Sisters of Christ |  | M1
+- Tiểu muội Chúa Giêsu | Little Sisters of Jesus |  | M1
+- Nữ tu Nhỏ Người già bị bỏ rơi | Little Sisters of the Abandoned Elderly |  | M1
+- Nữ tu Nhỏ Đức Mẹ Lên Trời | Little Sisters of the Assumption |  | M1
+- Nữ tu Nhỏ Tin Mừng | Little Sisters of the Gospel |  | M1
+- Nữ tu Nhỏ Nhập Thể | Little Sisters of the Incarnation |  | M1
+- Nữ tu Nhỏ Mẹ Sầu Bi | Little Sisters of the Mother of Sorrows |  | M1
+- Tiểu muội Người nghèo | Little Sisters of the Poor |  | M1
+- Nữ tử Nhỏ Thánh Giuse | Little Daughters of St. Joseph |  | M1
+- Thừa sai Bông Hoa Nhỏ | Missionaries of the Little Flower |  | M1
+- Nữ tu Thợ nhỏ Hai Thánh Tâm | Sisters Little Workers of the Sacred Hearts |  | M1
+- Nữ tu Đoàn nhỏ Đức Maria | Sisters of the Little Company of Mary |  | M1
+- Nữ tu Bông Hoa Nhỏ Bêtania | Sisters of the Little Flower of Bethany |  | M1
+### Nữ tu thừa sai |  |  | M1
+- Nữ tu Thừa sai Marist | Marist Missionary Sisters |  | M1
+- Nữ tu Thừa sai La Salette | Missionary Sisters of La Salette |  | M1
+- Nữ tu Thừa sai Tôi tớ Chúa Thánh Thần | Missionary Sisters, Servants of the Holy Spirit |  | M1
+- Nữ tu Thừa sai Nhập Thể | Missionary Sisters of Incarnation |  | M1
+- Nữ tu Thừa sai Đức Maria Phù Hộ Các Giáo hữu | Missionary Sisters of Mary Help of Christians |  | M1
+- Nữ tu Thừa sai Đức Maria Vô Nhiễm | Missionary Sisters of Mary Immaculate |  | M1
+- Nữ tu Thừa sai Phục vụ | Missionary Sisters of Service |  | M1
+- Nữ tu Thừa sai Đức Mẹ Lên Trời | Missionary Sisters of the Assumption |  | M1
+- Nữ tu Thừa sai Thánh Thể | Missionary Sisters of the Blessed Sacrament |  | M1
+- Nữ tu Thừa sai Mân Côi | Missionary Sisters of the Holy Rosary |  | M1
+- Nữ tu Thừa sai Đức Mẹ Vô Nhiễm | Missionary Sisters of the Immaculate |  | M1
+- Nữ tu Thừa sai Đức Mẹ Vô Nhiễm Nguyên Tội | Missionary Sisters of the Immaculate Conception |  | M1
+- Nữ tu Thừa sai Trái Tim Vô Nhiễm Mẹ Maria | Missionary Sisters of the Immaculate Heart of Mary |  | M1
+- Nữ tu Thừa sai Bàn tiệc Chúa | Missionary Sisters of the Lord's Table |  | M1
+- Nữ tu Thừa sai Nữ Vương Các Tông đồ | Missionary Sisters of the Queen of the Apostles |  | M1
+- Nữ tu Thừa sai Thánh Tâm | Missionary Sisters of the Sacred Heart |  | M1
+- Nữ tu Thừa sai Hội Đức Maria | Missionary Sisters of the Society of Mary |  | M1
+- Nữ tu Thừa sai Scalabrini | Scalabrinian Missionary Sisters |  | M1
+- Nữ tu Seva Missionary Đức Maria | Seva Missionary Sisters of Mary |  | M1
+- Nữ tu Snehagiri Missionary | Snehagiri Missionary Sisters |  | M1
+- Nữ tu Thừa sai Xavier Đức Maria | Xaverian Missionary Sisters of Mary |  | M1
+### Nữ tu Lòng Thương Xót |  |  | M1
+- Hội dòng Sisters Lòng Thương Xót | Congregation of the Sisters of Mercy |  | M1
+- Liên hiệp Sisters Lòng Thương Xót | Federation of the Sisters of Mercy |  | M1
+- Nữ tu Cứu tế Lòng Thương Xót | Hospitaller Sisters of Mercy |  | M1
+- Nữ tu Religious Lòng Thương Xót Alma, Michigan | Religious Sisters of Mercy of Alma, Michigan |  | M1
+- Nữ tu Lòng Thương Xót Newfoundland | Sisters of Mercy of Newfoundland |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Alexandria | Sisters of Mercy of St. Borromeo of Alexandria |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Cairo | Sisters of Mercy of St. Borromeo of Cairo |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Emmau | Sisters of Mercy of St. Borromeo of Emmaus |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Haifa | Sisters of Mercy of St. Borromeo of Haifa |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Giêrusalem | Sisters of Mercy of St. Borromeo of Jerusalem |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Maastricht | Sisters of Mercy of St. Borromeo of Maastricht |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Nancy | Sisters of Mercy of St. Borromeo of Nancy |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Prague | Sisters of Mercy of St. Borromeo of Prague |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Trebnitz | Sisters of Mercy of St. Borromeo of Trebnitz |  | M1
+- Nữ tu Lòng Thương Xót Thánh Borromeo Trier | Sisters of Mercy of St. Borromeo of Trier |  | M1
+- Nữ tu Lòng Thương Xót Verona | Sisters of Mercy of Verona |  | M1
+- Nữ tu Lòng Thương Xót châu Mỹ | Sisters of Mercy of the Americas |  | M1
+- Nữ tu Lòng Thương Xót Thánh Giá | Sisters of Mercy of the Holy Cross |  | M1
+- Nữ tu Lòng Thương Xót Liên hiệp | Sisters of Mercy of the Union |  | M1
+- Nữ tu Lòng Thương Xót | Sisters of Mercy |  | M1
+### Gia đình Xitô |  |  | M1
+- Hội dòng Xitô Áo | Austrian Cistercian Congregation |  | M1
+- Dòng Xitô Bernardin Esquermes | Bernardine Cistercians of Esquermes |  | M1
+- Hội dòng Xitô Brazil | Brazilian Cistercian Congregation |  | M1
+- Hội dòng Xitô Casamari | Casamari Cistercian Congregation |  | M1
+- Hội dòng Xitô Castilia | Castilian Cistercian Congregation |  | M1
+- Hội dòng Xitô Đức Maria Trung Gian | Cistercian Congregation of Mary Mediatrix |  | M1
+- Hội dòng Xitô Đức Maria Nữ Vương Thế giới | Cistercian Congregation of Mary, Queen of the World |  | M1
+- Hội dòng Xitô Thánh Bernađô Ý | Cistercian Congregation of St. Bernard in Italy |  | M1
+- Hội dòng Xitô Vương quốc Aragon | Cistercian Congregation of the Crown of Aragon |  | M1
+- Hội dòng Xitô Thánh Gia | Cistercian Congregation of the Holy Family |  | M1
+- Hội dòng Xitô Đức Mẹ Vô Nhiễm Nguyên Tội | Cistercian Congregation of the Immaculate Conception |  | M1
+- Hội dòng Xitô Trái Tim Vô Nhiễm Mẹ Maria | Cistercian Congregation of the Immaculate Heart of Mary |  | M1
+- Dòng Xitô Thánh Giá | Cistercian Order of the Holy Cross |  | M1
+- Dòng Xitô Tuân thủ Chung | Cistercians of the Common Observance |  | M1
+- Dòng Xitô | Cistercian Order |  | M1
+- Hội dòng Xitô Mehrerau | Mehrerau Cistercian Congregation |  | M1
+- Nữ đan sĩ Xitô Nhặt phép | Trappist Nuns |  | M1
+- Dòng Xitô Nhặt phép | Trappists |  | M1
+- Hội dòng Xitô Zirc | Zirc Cistercian Congregation |  | M1
+### Dòng Mến Thánh Giá |  |  | M1
+- Dòng Mến Thánh Giá Bắc Hà | Lovers of the Holy Cross of Bac Ha |  | M1
+- Dòng Mến Thánh Giá Bình Cang Nha Trang | Lovers of the Holy Cross of Binh Cang Nha Trang |  | M1
+- Dòng Mến Thánh Giá Cái Mơn | Lovers of the Holy Cross of Cai Mon |  | M1
+- Dòng Mến Thánh Giá Hướng Phương | Lovers of the Holy Cross of Huong-Phuong |  | M1
+- Dòng Mến Thánh Giá Nha Trang | Lovers of the Holy Cross of Nha Trang |  | M1
+- Dòng Mến Thánh Giá Phát Diệm | Lovers of the Holy Cross of Phát Diệm |  | M1
+- Dòng Mến Thánh Giá Thanh Hóa | Lovers of the Holy Cross of Thanh Hoa |  | M1
+- Dòng Mến Thánh Giá Phan Thiết | Lovers of the Holy Cross of Phan Thien |  | M1
+- Dòng Mến Thánh Giá Tân Việt | Lovers of the Holy Cross of Tan Viet |  | M1
+- Dòng Mến Thánh Giá Thủ Thiêm | Lovers of the Holy Cross of Thu Thiem |  | M1
+- Dòng Mến Thánh Giá Gò Vấp | Lovers of the Holy Cross of Go Vap |  | M1
+- Dòng Mến Thánh Giá Los Angeles | Lovers of the Holy Cross of Los Angeles |  | M1
+### Dòng thuộc các giáo hội Đông phương |  |  | M1
+- Dòng Antonian Thánh Ormizda người Chaldea | Antonian Order of Saint Ormizda of the Chaldeans |  | M1
+- Dòng Antonin Maronite | Antonin Maronite Order |  | M1
+- Nữ tu Armenia Đức Mẹ Vô Nhiễm Nguyên Tội | Armenian Sisters of the Immaculate Conception |  | M1
+- Dòng Basilian Chouerite Thánh Gioan Tẩy Giả | Basilian Chouerite Order of Saint John the Baptist |  | M1
+- Hội dòng Monks Studitas Ukraina | Congregation of Monks Studitas of Ukraine |  | M1
+- Hội dòng Thánh Basiliô | Congregation of St. Basil |  | M1
+- Hội dòng Lebanese Maronite Missionaries | Congregation of the Lebanese Maronite Missionaries |  | M1
+- Institut du Clergé Patriarcal de Bzommar | Institut du Clergé Patriarcal de Bzommar |  | M1
+- Dòng Mekhitar | Mekhitarists |  | M1
+- Dòng Lebanese Maronite | Order of Lebanese Maronite |  | M1
+- Dòng Thánh Basiliô Cả | Order of Saint Basil the Great |  | M1
+### Các hội Nữ tỳ |  |  | M1
+- Nữ tỳ Bác Ái | Handmaids of Charity |  | M1
+- Nữ tỳ Chúa Kitô Linh mục | Handmaids of Christ the Priest |  | M1
+- Nữ tỳ Chúa Kitô | Handmaids of Christ |  | M1
+- Nữ tỳ Thánh Thể và Bác Ái | Handmaids of the Blessed Sacrament and of Charity |  | M1
+- Nữ tỳ Chúa Giêsu Hài Đồng | Handmaids of the Holy Child Jesus |  | M1
+- Nữ tỳ Máu Cực Thánh | Handmaids of the Precious Blood |  | M1
+- Nữ tỳ Thánh Tâm Chúa Giêsu, Đức Maria và Thánh Giuse | Handmaids of the Sacred Heart of Jesus, Mary and Joseph |  | M1
+- Nữ tỳ Thánh Tâm Chúa Giêsu | Handmaids of the Sacred Heart of Jesus |  | M1
+- Nữ tỳ Nghèo Chúa Giêsu Kitô | Poor Handmaids of Jesus Christ |  | M1
+### Gia đình Ursula |  |  | M1
+- Nữ tu Ursula | Ursuline Sisters |  | M1
+- Nữ tu Ursula Bruno | Ursuline Sisters of Bruno |  | M1
+- Nữ tu Ursula Prelate | Ursuline Sisters of Prelate |  | M1
+- Nữ tu Ursula Somasca | Ursuline Sisters of Somasca |  | M1
+- Nữ tu Ursula Tildonk | Ursuline Sisters of Tildonk |  | M1
+- Nữ tu Ursula Đức Trinh Nữ Maria | Ursuline Sisters of the Blessed Virgin Mary |  | M1
+- Dòng Ursula Chúa Giêsu | Ursulines of Jesus |  | M1
+- Dòng Ursula Đức Maria Vô Nhiễm | Ursulines of Mary Immaculate |  | M1
+- Nữ đan sĩ Ursula | Ursuline Nuns |  | M1
+## Kitô giáo Đông phương | Eastern Christianity | giáo hội tự trị, giáo hội hiệp thông Rôma | M8,M13
+### Chính thống Đông phương: tự trị và bán tự trị | Autonomous Orthodox churches |  | M8
+- Giáo hội Chính thống Estonia | Orthodox Church of Estonia | thuộc Constantinople | M8
+- Giáo hội Chính thống Phần Lan | Orthodox Church of Finland | thuộc Constantinople | M8
+- Cộng đoàn đan tu Núi Athos | Monastic community of Mount Athos | thuộc Constantinople | M8
+- Tổng giáo phận Chính thống Hy Lạp tại Ý và Malta | Greek Orthodox Archdiocese of Italy and Malta | thuộc Constantinople | M8
+- Giáo hội Chính thống Hàn Quốc | Korean Orthodox Church | thuộc Constantinople | M8
+- Giáo hạt Chính thống Philippines | Exarchate of the Philippines | thuộc Constantinople | M8
+- Giáo hạt Chính thống Litva | Exarchate of Lithuania | thuộc Constantinople | M8
+- Giáo phận Chính thống Carpat – Nga tại Mỹ | American Carpatho-Russian Orthodox Diocese | thuộc Constantinople | M8
+- Giáo hội Chính thống Ukraina tại Canada | Ukrainian Orthodox Church of Canada | thuộc Constantinople | M8
+- Giáo hội Chính thống Ukraina tại Mỹ | Ukrainian Orthodox Church of the USA | thuộc Constantinople | M8
+- Tổng giáo phận Antiokhia tại Bắc Mỹ | Antiochian Orthodox Christian Archdiocese of North America | thuộc Antiokhia | M8
+- Tổng giáo phận Antiokhia tại São Paulo và Brazil | Antiochian Orthodox Archdiocese of São Paulo and All Brazil | thuộc Antiokhia | M8
+- Giáo hội Chính thống Belarus | Belarusian Orthodox Church | thuộc Moskva | M8
+- Giáo tỉnh Chișinău và toàn Moldova | Metropolis of Chișinău and All Moldova | thuộc Moskva | M8
+- Giáo hội Chính thống Nhật Bản | Orthodox Church in Japan | thuộc Moskva | M8
+- Tổng giáo phận các nhà thờ Chính thống Nga ở Tây Âu | Archdiocese of Russian Orthodox churches in Western Europe | thuộc Moskva | M8
+- Giáo phận Hàn Quốc của Giáo hội Nga | Diocese of Korea (Russian Orthodox Church) | thuộc Moskva | M8
+- Giáo tỉnh Bessarabia | Metropolis of Bessarabia | thuộc Romania | M8
+- Giáo tỉnh Romania tại châu Mỹ | Romanian Orthodox Metropolis of the Americas | thuộc Romania | M8
+- Giáo tỉnh Romania tại Tây và Nam Âu | Romanian Orthodox Metropolis of Western and Southern Europe | thuộc Romania | M8
+### Chính thống chưa được các giáo hội chính công nhận | Unrecognized Orthodox churches |  | M8
+- Giáo hội Chính thống Abkhazia | Abkhazian Orthodox Church |  | M8
+- Giáo tỉnh Thánh Abkhazia | Holy Metropolis of Abkhazia |  | M8
+- Giáo hội Công giáo Chính thống Mỹ | American Orthodox Catholic Church |  | M8
+- Giáo hội Chính thống Độc lập Belarus | Belarusian Autocephalous Orthodox Church |  | M8
+- Giáo hội Chính thống Độc lập Kosovo | Autocephalous Orthodox Church of Kosovo |  | M8
+- Giáo hội Chính thống Montenegro | Montenegrin Orthodox Church |  | M8
+- Giáo hội Chính thống Thổ Nhĩ Kỳ | Turkish Orthodox Church |  | M8
+- Giáo hội Chính thống Độc lập Ukraina theo giáo luật | Ukrainian Autocephalous Orthodox Church Canonical |  | M8
+- Giáo hội Chính thống Ukraina – Tòa Thượng phụ Kyiv | Ukrainian Orthodox Church – Kyiv Patriarchate |  | M8
+- Phái Filaret tách năm 2019 | Ukrainian Orthodox Church – Kyiv Patriarchate (2019) |  | M8
+- Những người theo lịch cũ | Old Calendarists | ở Romania, Bulgaria, Hy Lạp, Síp | M8
+- Giáo hội Hầm mộ ở Liên Xô | Catacomb Church | thuộc nhóm Chính thống Chân chính | M8
+- Giáo hội Chính thống Tin Lành | Evangelical Orthodox Church | nhóm pha trộn, theo nguồn | M8
+- Giáo hội Chính thống – Công giáo tại Mỹ | Orthodox-Catholic Church of America | nhóm pha trộn, theo nguồn | M8
+- Giáo hội Công giáo Chính thống Lusitania | Lusitanian Catholic Orthodox Church | nhóm pha trộn, theo nguồn | M8
+- Giáo hội Chính thống Celt | Celtic Orthodox Church | nhóm pha trộn, theo nguồn | M8
+- Giáo hội Chính thống xứ Gaule | Orthodox Church of the Gauls | nhóm pha trộn, theo nguồn | M8
+### Giáo hội Công giáo Đông phương: tòa chính | Eastern Catholic sees |  | M13
+- Công giáo Copt | Coptic Catholic Church | tòa thượng phụ, Cairo | M13
+- Công giáo Eritrea | Eritrean Catholic Church | Asmara | M13
+- Công giáo Ethiopia | Ethiopian Catholic Church | Addis Ababa | M13
+- Công giáo Armenia | Armenian Catholic Church | tòa thượng phụ, Beirut | M13
+- Công giáo Hy Lạp Albania | Albanian Greek Catholic Church | miền nam Albania | M13
+- Công giáo Hy Lạp Belarus | Belarusian Greek Catholic Church |  | M13
+- Công giáo Hy Lạp Bulgaria | Bulgarian Greek Catholic Church | Sofia | M13
+- Công giáo Hy Lạp Croatia và Serbia | Greek Catholic Church in Croatia and Serbia |  | M13
+- Công giáo Byzantine Hy Lạp | Greek Byzantine Catholic Church |  | M13
+- Công giáo Hy Lạp Hungary | Hungarian Greek Catholic Church | Debrecen | M13
+- Công giáo Ý – Albania | Italo-Albanian Catholic Church |  | M13
+- Công giáo Hy Lạp Macedonia | Macedonian Greek Catholic Church | Strumica | M13
+- Công giáo Hy Lạp Melkite | Melkite Greek Catholic Church | tòa thượng phụ, Damascus | M13
+- Công giáo Hy Lạp Romania | Romanian Greek Catholic Church | Blaj | M13
+- Công giáo Hy Lạp Nga | Russian Greek Catholic Church |  | M13
+- Công giáo Hy Lạp Ruthenia | Ruthenian Greek Catholic Church | Pittsburgh, Mỹ | M13
+- Công giáo Hy Lạp Slovakia | Slovak Greek Catholic Church | Prešov | M13
+- Công giáo Hy Lạp Ukraina | Ukrainian Greek Catholic Church | Kyiv | M13
+- Công giáo Chaldea | Chaldean Catholic Church | tòa thượng phụ, Baghdad | M13
+- Công giáo Syro-Malabar | Syro-Malabar Church | Kochi, Ấn Độ | M13
+- Công giáo Maronite | Antiochene Syriac Maronite Church | tòa thượng phụ, Bkerké, Liban | M13
+- Công giáo Syria | Syriac Catholic Church | tòa thượng phụ, Damascus | M13
+- Công giáo Syro-Malankara | Syro-Malankara Catholic Church | Kerala, Ấn Độ | M13
+## Hệ phái Tin Lành và Thánh Hữu Ngày Sau | Protestant and Latter Day Saint denominations | tên từng giáo hội, liên hiệp hội thánh | M14,M15,M16
+### Hội thánh Ngũ Tuần và Phúc Âm Toàn Vẹn | Pentecostal and Full Gospel churches |  | M14
+- Hội Thánh Tứ Diện | Foursquare Church |  | M14
+- Hội Thánh của Đức Chúa Trời (Cleveland) | Church of God (Cleveland, Tennessee) | Cleveland, Tennessee | M14
+- Hội Thánh Ngũ Tuần | Church of Pentecost |  | M14
+- Hội chúng Kitô Brazil | Christian Congregation of Brazil | Brazil | M14
+- Hội Truyền giáo Ngũ Tuần | The Pentecostal Mission |  | M14
+- Hội Thánh Ngũ Tuần Thánh Khiết Quốc tế | International Pentecostal Holiness Church |  | M14
+- Sứ mệnh Đức tin Sứ Đồ Nam Phi | Apostolic Faith Mission of South Africa | Nam Phi | M14
+- Hội Thánh Chúa Giêsu là Chúa | Jesus Is Lord Church Worldwide |  | M14
+- Hội Thánh Ngũ Tuần Ấn Độ của Đức Chúa Trời | Indian Pentecostal Church of God | Ấn Độ | M14
+- Hội Thánh Ngũ Tuần Chúa là Tình yêu | God is Love Pentecostal Church |  | M14
+- Mạng lưới Thông công | The Fellowship Network |  | M14
+- Các Hội Thánh Phúc Âm Toàn Vẹn Manna | Manna Full Gospel Churches |  | M14
+- Thông công Quốc tế các Hội chúng Kitô | International Fellowship of Christian Assemblies |  | M14
+- Các Hội Thánh Kinh Thánh Mở | Open Bible Churches |  | M14
+- Sứ mệnh Phúc Âm Được Cứu Chuộc | The Redeemed Evangelical Mission |  | M14
+- Thông công Elim | Elim Fellowship |  | M14
+- Hội Thánh Ngũ Tuần Elim | Elim Pentecostal Church |  | M14
+- Hội Thánh Địa phương Ngũ Tuần Hợp nhất Quốc tế | Unified Pentecostal Local Church International Inc. |  | M14
+- Thông công Kitô Sứ Đồ Thế giới | Apostolic World Christian Fellowship |  | M14
+- Chiến dịch Phép lạ Chúa Giêsu | Jesus Miracle Crusade |  | M14
+- Các Hội chúng Ngũ Tuần Thế giới | Pentecostal Assemblies of the World |  | M14
+- Các Hội Thánh Ngũ Tuần của Đấng Christ | Pentecostal Churches of Christ |  | M14
+- Các Hội chúng Ngũ Tuần của Chúa Giêsu Kitô | Pentecostal Assemblies of Jesus Christ |  | M14
+- Hội Thánh Sứ Đồ của Chúa Giêsu Kitô | Apostolic Church of Jesus Christ |  | M14
+- Hội Thánh của Chúa Giêsu Kitô chúng ta | Church of Our Lord Jesus Christ |  | M14
+### Anabaptist và Anh Em (Brethren) |  |  | M16
+- Rosedale Network of Churches | Rosedale Network of Churches |  | M16
+- Swiss Mennonite Conference | Swiss Mennonite Conference |  | M16
+- US Conference of Mennonite Brethren Churches | US Conference of Mennonite Brethren Churches |  | M16
+- The Brethren Church | The Brethren Church |  | M16
+- Conservative Grace Brethren Churches, International | Conservative Grace Brethren Churches, International |  | M16
+- Fellowship of Grace Brethren Churches | Fellowship of Grace Brethren Churches |  | M16
+- Old Brethren | Old Brethren |  | M16
+- Old Brethren German Baptist | Old Brethren German Baptist |  | M16
+- Old German Baptist Brethren, New Conference | Old German Baptist Brethren, New Conference |  | M16
+### Báp-tít |  |  | M16
+- All-Ukrainian Union of Churches of Evangelical Christian Baptists | All-Ukrainian Union of Churches of Evangelical Christian Baptists |  | M16
+- American Baptist Association | American Baptist Association |  | M16
+- Association of Baptist Churches in Ireland | Association of Baptist Churches in Ireland |  | M16
+- Association of Reformed Baptist Churches of America | Association of Reformed Baptist Churches of America |  | M16
+- Association of Regular Baptist Churches | Association of Regular Baptist Churches |  | M16
+- Baptist Bible Fellowship International | Baptist Bible Fellowship International |  | M16
+- Baptist Church of Christ | Baptist Church of Christ |  | M16
+- Baptist Conference of the Philippines | Baptist Conference of the Philippines |  | M16
+- Baptist Convention of Ontario and Quebec | Baptist Convention of Ontario and Quebec |  | M16
+- Baptist Convention of Western Cuba | Baptist Convention of Western Cuba |  | M16
+- Baptist Evangelical Christian Union of Italy | Baptist Evangelical Christian Union of Italy |  | M16
+- Baptist General Conference of Canada | Baptist General Conference of Canada |  | M16
+- Baptist General Conference (Sweden) | Baptist General Conference (Sweden) |  | M16
+- Baptist General Convention of Texas | Baptist General Convention of Texas |  | M16
+- Baptist Missionary Association of America | Baptist Missionary Association of America |  | M16
+- Baptist Union of Australia | Baptist Union of Australia |  | M16
+- Baptist Union of New Zealand | Baptist Union of New Zealand |  | M16
+- Baptist Union of Scotland | Baptist Union of Scotland |  | M16
+- Baptist Union of Western Canada | Baptist Union of Western Canada |  | M16
+- Canadian Baptist Ministries | Canadian Baptist Ministries |  | M16
+- Canadian Convention of Southern Baptists | Canadian Convention of Southern Baptists |  | M16
+- Central Baptist Association | Central Baptist Association |  | M16
+- Central Canada Baptist Conference | Central Canada Baptist Conference |  | M16
+- Christian Baptist Church of God | Christian Baptist Church of God |  | M16
+- Christian Unity Baptist Association | Christian Unity Baptist Association |  | M16
+- Conservative Baptist Association | Conservative Baptist Association |  | M16
+- Conservative Baptist Association of America | Conservative Baptist Association of America |  | M16
+- Continental Baptist Churches | Continental Baptist Churches |  | M16
+- Convención Nacional Bautista de Mexico | Convención Nacional Bautista de Mexico |  | M16
+- Convention of Atlantic Baptist Churches | Convention of Atlantic Baptist Churches |  | M16
+- Convention of Baptist Churches of Northern Circars | Convention of Baptist Churches of Northern Circars |  | M16
+- Cooperative Baptist Fellowship | Cooperative Baptist Fellowship |  | M16
+- Council of Baptist Churches in Northeast India | Council of Baptist Churches in Northeast India |  | M16
+- European Baptist Federation | European Baptist Federation |  | M16
+- Evangelical Baptist Church of Korea | Evangelical Baptist Church of Korea |  | M16
+- Evangelical Baptist Mission of South Haiti | Evangelical Baptist Mission of South Haiti |  | M16
+- Fellowship of Evangelical Baptist Churches in Canada | Fellowship of Evangelical Baptist Churches in Canada |  | M16
+- Full Gospel Baptist Church Fellowship | Full Gospel Baptist Church Fellowship |  | M16
+- Fundamental Baptist Fellowship of America | Fundamental Baptist Fellowship of America |  | M16
+- General Association of Baptists | General Association of Baptists |  | M16
+- General Association of General Baptists | General Association of General Baptists |  | M16
+- General Association of Regular Baptist Churches | General Association of Regular Baptist Churches |  | M16
+- General Conference of the Evangelical Baptist Church, Inc. | General Conference of the Evangelical Baptist Church, Inc. |  | M16
+- General Six-Principle Baptists | General Six-Principle Baptists |  | M16
+- International Baptist Convention | International Baptist Convention |  | M16
+- Landmark Baptist Church | Landmark Baptist Church |  | M16
+- Liberty Baptist Fellowship | Liberty Baptist Fellowship |  | M16
+- Lott Carey Foreign Mission Convention | Lott Carey Foreign Mission Convention |  | M16
+- Manipur Baptist Convention | Manipur Baptist Convention |  | M16
+- Myanmar Baptist Convention | Myanmar Baptist Convention |  | M16
+- Nagaland Baptist Church Council | Nagaland Baptist Church Council |  | M16
+- National Association of Free Will Baptists | National Association of Free Will Baptists |  | M16
+- National Baptist Convention, Brazil | National Baptist Convention, Brazil |  | M16
+- National Baptist Convention of America | National Baptist Convention of America |  | M16
+- National Baptist Evangelical Life and Soul Saving Assembly of the U.S.A. | National Baptist Evangelical Life and Soul Saving Assembly of the U.S.A. |  | M16
+- National Missionary Baptist Convention of America | National Missionary Baptist Convention of America |  | M16
+- National Primitive Baptist Convention of the U.S.A. | National Primitive Baptist Convention of the U.S.A. |  | M16
+- Nazareth Baptist Church | Nazareth Baptist Church |  | M16
+- New England Evangelical Baptist Fellowship | New England Evangelical Baptist Fellowship |  | M16
+- New Independent Fundamentalist Baptist | New Independent Fundamentalist Baptist |  | M16
+- North American Baptist Conference | North American Baptist Conference |  | M16
+- North Bank Baptist Christian Association | North Bank Baptist Christian Association |  | M16
+- Norwegian Baptist Union | Norwegian Baptist Union |  | M16
+- Old Baptist Union | Old Baptist Union |  | M16
+- Russian Union of Evangelical Christians-Baptists | Russian Union of Evangelical Christians-Baptists |  | M16
+- Samavesam of Telugu Baptist Churches | Samavesam of Telugu Baptist Churches |  | M16
+- Separate Baptists in Christ | Separate Baptists in Christ |  | M16
+- Southeast Conservative Baptist | Southeast Conservative Baptist |  | M16
+- Southern Baptists of Texas | Southern Baptists of Texas |  | M16
+- Two-Seed-in-the-Spirit Predestinarian Baptists | Two-Seed-in-the-Spirit Predestinarian Baptists |  | M16
+- Union d'Églises baptistes françaises au Canada | Union d'Églises baptistes françaises au Canada |  | M16
+- Union of Christian Baptist Churches in Serbia | Union of Christian Baptist Churches in Serbia |  | M16
+- United American Free Will Baptist Church | United American Free Will Baptist Church |  | M16
+- United American Free Will Baptist Conference | United American Free Will Baptist Conference |  | M16
+- United Baptist Convention of the Atlantic Provinces | United Baptist Convention of the Atlantic Provinces |  | M16
+- Westboro Baptist Church | Westboro Baptist Church |  | M16
+- World Baptist Fellowship | World Baptist Fellowship |  | M16
+- Bapticostalism | Bapticostalism |  | M16
+- General Baptist | General Baptist |  | M16
+- Holiness Baptists | Holiness Baptists |  | M16
+- Progressive Baptist | Progressive Baptist |  | M16
+### Giám Lý và Thánh Khiết |  |  | M16
+- Allegheny Wesleyan Methodist Connection | Allegheny Wesleyan Methodist Connection |  | M16
+- Bible Methodist Connection of Churches | Bible Methodist Connection of Churches |  | M16
+- British Methodist Episcopal Church | British Methodist Episcopal Church |  | M16
+- Christ's Sanctified Holy Church | Christ's Sanctified Holy Church |  | M16
+- Church of Christ (Holiness) U.S.A. | Church of Christ (Holiness) U.S.A. |  | M16
+- Church of God by Faith | Church of God by Faith |  | M16
+- Evangelical Church of the Dominican Republic | Evangelical Church of the Dominican Republic |  | M16
+- Evangelical Methodist Church of America | Evangelical Methodist Church of America |  | M16
+- Fellowship of Fundamental Bible Churches | Fellowship of Fundamental Bible Churches |  | M16
+- First Congregational Methodist Church | First Congregational Methodist Church |  | M16
+- Fundamental Methodist Conference | Fundamental Methodist Conference |  | M16
+- Holiness Methodist Church | Holiness Methodist Church |  | M16
+- Methodist Church in Brazil | Methodist Church in Brazil |  | M16
+- Methodist Church in India | Methodist Church in India |  | M16
+- Methodist Church of Fiji and Rotuma | Methodist Church of Fiji and Rotuma |  | M16
+- Methodist Church of Great Britain | Methodist Church of Great Britain |  | M16
+- Methodist Church of Malaysia | Methodist Church of Malaysia |  | M16
+- Methodist Church of New Zealand | Methodist Church of New Zealand |  | M16
+- Methodist Church of Southern Africa | Methodist Church of Southern Africa |  | M16
+- Southern Methodist Church | Southern Methodist Church |  | M16
+- Wesleyan Methodist Church (Brazil) | Wesleyan Methodist Church (Brazil) |  | M16
+- Albright Brethren | Albright Brethren |  | M16
+- Churches of the Evening Light | Churches of the Evening Light |  | M16
+- Church of God (Restoration) | Church of God (Restoration) |  | M16
+### Thánh Hữu Ngày Sau: nhóm tách khi Joseph Smith còn sống |  |  | M15
+- Pure Church of Christ | Pure Church of Christ | Wycam Clark, 1831 | M15
+- Independent Church | Independent Church | Hoton, 1832 | M15
+- Church of Christ (Booth) | Church of Christ (Booth) | Ezra Booth, 1836 | M15
+- Church of Christ (Parrish) | Church of Christ (Parrish) | Warren Parrish, 1837 | M15
+- Alston Church | Alston Church | Isaac Russell, 1839 | M15
+- Church of Christ (Chubby) | Church of Christ (Chubby) | William Chubby, cuối thập niên 1830 | M15
+- Church of Jesus Christ, the Bride, the Lamb's Wife | Church of Jesus Christ, the Bride, the Lamb's Wife | George M. Hinkle, 1840 | M15
+- Church of Christ (Page) | Church of Christ (Page) | Hiram Page, 1842 | M15
+- True Church of Jesus Christ of Latter Day Saints | True Church of Jesus Christ of Latter Day Saints | William Law, 1844 | M15
+### Thánh Hữu Ngày Sau: nhánh Mặc Môn cơ yếu (fundamentalist) |  |  | M15
+- Council of Friends | Council of Friends | Lorin C. Woolley, thập niên 1920 | M15
+- Latter Day Church of Christ | Latter Day Church of Christ | Elden Kingston, 1935 | M15
+- El Reino de Dios en su Plenitud | El Reino de Dios en su Plenitud | Margarito Bautista, 1947 | M15
+- Apostolic United Brethren | Apostolic United Brethren | Rulon C. Allred, 1954 | M15
+- Fundamentalist Church of Jesus Christ of Latter-Day Saints | Fundamentalist Church of Jesus Christ of Latter-Day Saints | Leroy S. Johnson, 1954 | M15
+- Church of the Firstborn of the Fulness of Times | Church of the Firstborn of the Fulness of Times | Joel F. LeBaron, 1955 | M15
+- Church of the Firstborn | Church of the Firstborn | Ross Wesley LeBaron, 1955 | M15
+- Church of Jesus Christ in Solemn Assembly | Church of Jesus Christ in Solemn Assembly | Alex Joseph, 1974 | M15
+- Church of the First Born Lamb of God | Church of the First Born Lamb of God | Ervil LeBaron, 1972 | M15
+- Church of the New Covenant in Christ | Church of the New Covenant in Christ | John W. Bryant, 1975 | M15
+- Righteous Branch of the Church of Jesus Christ of Latter-day Saints | Righteous Branch of the Church of Jesus Christ of Latter-day Saints | Gerald Peterson, 1978 | M15
+- Sons Ahman Israel | Sons Ahman Israel | David Israel, 1981 | M15
+- School of the Prophets | School of the Prophets | Robert C. Crossfield, 1982 | M15
+- Centennial Park | Centennial Park | Marion Hammon và Alma Timpson, 1984 | M15
+- The Church of Jesus Christ of Latter-day Saints and the Kingdom of God | The Church of Jesus Christ of Latter-day Saints and the Kingdom of God | Frank Naylor và Ivan Neilsen, 1990 | M15
+- True and Living Church of Jesus Christ of Saints of the Last Days | True and Living Church of Jesus Christ of Saints of the Last Days | James D. Harmston, 1994 | M15
+- The Church of the Firstborn and the General Assembly of Heaven | The Church of the Firstborn and the General Assembly of Heaven | Terrill R. Dalton, 2001 | M15
+- Church of Jesus Christ (Original Doctrine) Inc. | Church of Jesus Christ (Original Doctrine) Inc. | Winston Blackmore, 2002 | M15
+- Church of Jesus Christ in Zion | Church of Jesus Christ in Zion | John Eyre, 2004 | M15
+### Thánh Hữu Ngày Sau: nhánh tự do hoặc duy lý |  |  | M15
+- The Church of Zion | The Church of Zion | William S. Godbe, 1868 | M15
+- United Order Family of Christ | United Order Family of Christ | David-Edward Desmond, 1966 | M15
+- Restoration Church of Jesus Christ | Restoration Church of Jesus Christ | Antonio A. Feliz, 1985 | M15
+### Thánh Hữu Ngày Sau: nhóm lập truyền thống mới |  |  | M15
+- Church of the Potter Christ | Church of the Potter Christ | Arnold Potter, 1857 | M15
+- Church of the Firstborn (Morrisite) | Church of the Firstborn (Morrisite) | Joseph Morris, 1861 | M15
+- Church of Jesus Christ of Latter Day Saints (Gibsonite) | Church of Jesus Christ of Latter Day Saints (Gibsonite) | Walter M. Gibson, 1861 | M15
+- Kingdom of Heaven | Kingdom of Heaven | William W. Davies, 1866 | M15
+- Church of Jesus Christ of Saints of the Most High | Church of Jesus Christ of Saints of the Most High | John R. Eardley, 1882 | M15
+- Order of Enoch | Order of Enoch | James Brighouse, 1884 | M15
+- Third Convention | Third Convention | Abel Páez, 1936 | M15
+- House of Aaron | House of Aaron | Maurice L. Glendenning, 1943 | M15
+- Zion's Order, Inc. | Zion's Order, Inc. | Merl Kilgore, 1951 | M15
+- Perfected Church of Jesus Christ of Immaculate Latter-day Saints | Perfected Church of Jesus Christ of Immaculate Latter-day Saints | William C. Conway, 1955 | M15
+- Church of Jesus Christ (Bullaite) | Church of Jesus Christ (Bullaite) | Art Bulla, 1983 | M15
+- The Restored Branch of Jesus Christ | The Restored Branch of Jesus Christ | Matthew P. Gill, 2007 | M15
+### Thánh Hữu Ngày Sau: dòng Joseph Smith III |  |  | M15
+- Community of Christ | Community of Christ | Joseph Smith III, 1860 | M15
+- Church of the Christian Brotherhood | Church of the Christian Brotherhood | R. C. Evans, 1918 | M15
+- Church of Jesus Christ Restored | Church of Jesus Christ Restored | Stanley King, thập niên 1960 | M15
+- Church of Jesus Christ (Toneyite) | Church of Jesus Christ (Toneyite) | Forrest Toney, 1980 | M15
+- Restoration Branches | Restoration Branches | các lãnh đạo địa phương, thập niên 1980 | M15
+- Church of Jesus Christ Restored 1830 | Church of Jesus Christ Restored 1830 | Nolan W. Glauner, giữa thập niên 1980 | M15
+- Church of Christ (Clark) | Church of Christ (Clark) | David B. Clark, 1985 | M15
+- Church of Jesus Christ (Zion's Branch) | Church of Jesus Christ (Zion's Branch) | John và Robert Cato, 1986 | M15
+- Lundgren Group | Lundgren Group | Jeffrey Lundgren, 1988 | M15
+- Restoration Church of Jesus Christ of Latter Day Saints | Restoration Church of Jesus Christ of Latter Day Saints | nhiều nhóm RLDS, 1991 | M15
+- Remnant Church of Jesus Christ of Latter Day Saints | Remnant Church of Jesus Christ of Latter Day Saints | Frederick N. Larsen, 2000 | M15
+### Thánh Hữu Ngày Sau: dòng Temple Lot (Granville Hedrick) |  |  | M15
+- Church of Christ (Temple Lot) | Church of Christ (Temple Lot) | Granville Hedrick, 1863 | M15
+- Church of Christ (Fettingite) | Church of Christ (Fettingite) | Otto Fetting, 1929 | M15
+- Church of Christ at Halley's Bluff | Church of Christ at Halley's Bluff | Thomas B. Nerren và E. E. Long, 1932 | M15
+- Church of Christ (Restored) | Church of Christ (Restored) | A.C. DeWolf, khoảng 1937 | M15
+- Church of Christ with the Elijah Message | Church of Christ with the Elijah Message | Otto Fetting và William Draves, 1943 | M15
+- Church of Christ (Hancock) | Church of Christ (Hancock) | Pauline Hancock, 1946 | M15
+- Church of Christ (Leighton-Floyd / Burt) | Church of Christ (Leighton-Floyd / Burt) | Howard Leighton-Floyd và H. H. Burt, 1965 | M15
+- Church of Israel | Church of Israel | Dan Gayman, 1972 | M15
+- The Church of Christ With the Elijah Message, The Assured Way of the Lord, Inc. | The Church of Christ With the Elijah Message, The Assured Way of the Lord, Inc. | Leonard Draves, 2004 | M15
+### Thánh Hữu Ngày Sau: dòng Rigdon và Bickerton |  |  | M15
+- Church of Jesus Christ of the Children of Zion | Church of Jesus Christ of the Children of Zion | Sidney Rigdon, 1844 | M15
+- The Church of Jesus Christ (Bickertonite) | The Church of Jesus Christ (Bickertonite) | William Bickerton, 1862 | M15
+- Reorganized Church of Jesus Christ (Bickertonite) | Reorganized Church of Jesus Christ (Bickertonite) | một nửa nhóm Mười hai Sứ đồ Bickerton, 1907 | M15
+- Primitive Church of Jesus Christ (Bickertonite) | Primitive Church of Jesus Christ (Bickertonite) | James Caldwell, 1914 | M15
+### Thánh Hữu Ngày Sau: dòng Cutler |  |  | M15
+- Church of Jesus Christ (Cutlerite) | Church of Jesus Christ (Cutlerite) | Alpheus Cutler, 1853 | M15
+- True Church of Jesus Christ (Cutlerite) | True Church of Jesus Christ (Cutlerite) | Clyde Fletcher, 1953 | M15
+- Restored Church of Jesus Christ | Restored Church of Jesus Christ | Eugene O. Walton, 1980 | M15
+### Thánh Hữu Ngày Sau: dòng Strang |  |  | M15
+- Church of Jesus Christ of Latter Day Saints (Strangite) | Church of Jesus Christ of Latter Day Saints (Strangite) | James J. Strang, 1844 | M15
+- Church of Christ (Aaron Smith) | Church of Christ (Aaron Smith) | Aaron Smith, 1846 | M15
+- Church of the Messiah | Church of the Messiah | George J. Adams, 1861 | M15
+- Holy Church of Jesus Christ | Holy Church of Jesus Christ | Alexandre R. Caffiaux, 1964 | M15
+- Church of Jesus Christ (Drewite) | Church of Jesus Christ (Drewite) | Theron Drew, 1965 | M15
+- True Church of Jesus Christ Restored | True Church of Jesus Christ Restored | David Roberts, 1974 | M15
+### Thánh Hữu Ngày Sau: các nhánh khác sau 1844 |  |  | M15
+- Church of Christ (Wightite) | Church of Christ (Wightite) | Lyman Wight, 1844 | M15
+- Church of Christ (Whitmerite) | Church of Christ (Whitmerite) | William E. McLellin và David Whitmer, 1847 và 1871 | M15
+- Church of Christ (Brewsterite) | Church of Christ (Brewsterite) | James C. Brewster và Hazen Aldrich, 1848 | M15
+- The Bride, the Lamb's Wife | The Bride, the Lamb's Wife | Jacob Syfritt, 1848 | M15
+- Congregation of Jehovah's Presbytery of Zion | Congregation of Jehovah's Presbytery of Zion | Charles B. Thompson, 1848 | M15
+- Church of Jesus Christ of Latter Day Saints (Gladdenite) | Church of Jesus Christ of Latter Day Saints (Gladdenite) | Gladden Bishop, 1851 | M15
+- Pentecostal Church of Jesus Christ of Latter-day Saints | Pentecostal Church of Jesus Christ of Latter-day Saints | Mike Bethel, 1994 | M15
+- Apostolic Divine Church of Ghana | Apostolic Divine Church of Ghana | Ghana, 1976 | M15
+- Remnant movement | Remnant movement | theo lời dạy Denver C. Snuffer Jr., thập niên 2010 | M15
+- Church of Jesus Christ in Christian Fellowship | Church of Jesus Christ in Christian Fellowship | David Ferriman, 2015 | M15
+- Independent Latter Day Saint congregations in Nigeria | Independent Latter Day Saint congregations in Nigeria | Anie D. Obot, khoảng 1953 | M15
+- Independent Latter Day Saint congregations in Ghana | Independent Latter Day Saint congregations in Ghana | Joseph W. B. Johnson, 1964 | M15
+## Triều đại Hasid | Hasidic dynasties | các dòng Do Thái Hasid gọi theo thị trấn gốc | M2
+### Các dòng Hasid theo nơi gốc | Hasidic dynasties and groups |  | M2
+- Dòng Alesk | Alesk | Olesko, Ukraine | M2
+- Dòng Amdur | Amdur | Indura, Belarus | M2
+- Dòng Anipoli | Anipoli | Annopol, Ukraine | M2
+- Dòng Apta / Zinkov / Mezhbizh | Apta / Zinkov / Mezhbizh | Opatów, Ba Lan | M2
+- Dòng Akerman | Akerman | Bilhorod-Dnistrovskyi, Ukraine | M2
+- Dòng Beitsh | Beitsh | Biecz, Ba Lan | M2
+- Dòng Bender | Bender | Moldova | M2
+- Dòng Berditchev | Berditchev | Berdychiv, Ukraine | M2
+- Dòng Bergsass | Bergsass | Beregszász, nay ở Ukraine | M2
+- Dòng Bertch | Bertch | Bircza, Ba Lan | M2
+- Dòng Białystok | Białystok | Ba Lan | M2
+- Dòng Bialobrzeg | Bialobrzeg | Białobrzegi, Ba Lan | M2
+- Dòng Bluzhev | Bluzhev | Błażowa, Ba Lan | M2
+- Dòng Bikovsk | Bikovsk | Bukowsko | M2
+- Dòng Bohush | Bohush | Buhuși, Romania | M2
+- Dòng Bonia | Bonia |  | M2
+- Dòng Botoshan | Botoshan | Botoșani, Romania | M2
+- Dòng Brod | Brod | Brody, Ukraine | M2
+- Dòng Brezahn | Brezahn | Berezhany, Ukraine | M2
+- Dòng Brizdovitz | Brizdovitz | Berezdivtsi, Ukraine | M2
+- Dòng Bucharest | Bucharest | Romania | M2
+- Dòng Burshtin | Burshtin | Burshtyn, Ukraine | M2
+- Dòng Chabad-Avrutsh | Chabad-Avrutsh | Ovruch, Ukraine | M2
+- Dòng Chabad-Bobroisk | Chabad-Bobroisk | Bobrujsk, Belarus | M2
+- Dòng Chabad-Kapust | Chabad-Kapust |  | M2
+- Dòng Chabad-Liadi | Chabad-Liadi |  | M2
+- Dòng Chabad-Nezhin | Chabad-Nezhin |  | M2
+- Dòng Chabad-Strashelye | Chabad-Strashelye |  | M2
+- Dòng Chernovitz | Chernovitz | Chernivtsi, Ukraine | M2
+- Dòng Campevas | Campevas | São Paulo, Brazil | M2
+- Dòng Czortkow | Czortkow | Chortkiv, Ukraine | M2
+- Dòng Chust | Chust | Khust, Ukraine | M2
+- Dòng Cleveland | Cleveland |  | M2
+- Dòng Cracow | Cracow | Kraków, Ba Lan | M2
+- Dòng Deish | Deish | Dés, nay ở Romania | M2
+- Dòng Deyzh | Deyzh | Dés, nay ở Romania | M2
+- Dòng Dinov | Dinov | Dynów, Ba Lan | M2
+- Dòng Dombrova | Dombrova | Dąbrowa Tarnowska, Ba Lan | M2
+- Dòng Drubitsh | Drubitsh | Drohobych, Ukraine | M2
+- Dòng Dzirka | Dzirka | Györke, nay ở Slovakia | M2
+- Dòng Dzikov | Dzikov | Tarnobrzeg, Ba Lan | M2
+- Dòng Erlau | Erlau | Eger, Hungary | M2
+- Dòng Etched | Etched | Nagyecsed, Hungary | M2
+- Dòng Hornsteipel | Hornsteipel | Hornostaypil, Ukraine | M2
+- Dòng Huvniv | Huvniv | Hivniv, Ukraine | M2
+- Dòng Husiatyn | Husiatyn | Ukraine | M2
+- Dòng Kaliv | Kaliv | Nagykálló, Hungary | M2
+- Dòng Kaminke | Kaminke | Kamianka, Ukraine | M2
+- Dòng Kaminetz | Kaminetz |  | M2
+- Dòng Kunskvola | Kunskvola | Końskowola, Ba Lan | M2
+- Dòng Kashau | Kashau | Kassa, Hungary | M2
+- Dòng Kerestir | Kerestir | Bodrogkeresztúr, Hungary | M2
+- Dòng Khentshin | Khentshin | Chęciny, Ba Lan | M2
+- Dòng Kretshnif | Kretshnif | Crăciunești, Romania | M2
+- Dòng Kielce | Kielce | Ba Lan | M2
+- Dòng Koidanov | Koidanov | Koidanava, Belarus | M2
+- Dòng Kolbasov | Kolbasov | Végaszó, Hungary | M2
+- Dòng Komarno | Komarno | Ukraine | M2
+- Dòng Kopyczynitz | Kopyczynitz | Kopychyntsi, Ukraine | M2
+- Dòng Korets | Korets | Ukraine | M2
+- Dòng Koson | Koson | Mezőkaszony, Hungary | M2
+- Dòng Kosov | Kosov | Kosiv, Ukraine | M2
+- Dòng Kotsk | Kotsk | Kock, Ba Lan | M2
+- Dòng Kozlov | Kozlov |  | M2
+- Dòng Kozhnitz | Kozhnitz | Kozienice, Ba Lan | M2
+- Dòng Krasna | Krasna |  | M2
+- Dòng Krula | Krula | Nagykároly, Hungary | M2
+- Dòng Kshanov | Kshanov | Chrzanów, Ba Lan | M2
+- Dòng Kuzmir | Kuzmir | Kazimierz Dolny, Ba Lan | M2
+- Dòng Łańcut | Łańcut | Ba Lan | M2
+- Dòng Lashkovitz | Lashkovitz | Ulashkivtsi, Ukraine | M2
+- Dòng Lelov | Lelov | Lelów, Ba Lan | M2
+- Dòng Lechovitch | Lechovitch | Lyakhavichy, Belarus | M2
+- Dòng Linitz | Linitz |  | M2
+- Dòng Liske | Liske | Olaszliszka, Hungary | M2
+- Dòng Lizhensk | Lizhensk | Leżajsk, Ba Lan | M2
+- Dòng Leva | Leva | Leova, Moldova | M2
+- Dòng Liozna | Liozna | Belarus | M2
+- Dòng Lublin | Lublin | Ba Lan | M2
+- Dòng Lutsk | Lutsk | Ukraine | M2
+- Dòng Margareten | Margareten | Margitta, nay ở Romania | M2
+- Dòng Mattersdorf | Mattersdorf | Mattersburg, Áo | M2
+- Dòng Mezhbizh | Mezhbizh | Medzhybizh, Ukraine | M2
+- Dòng Mishkoltz | Mishkoltz | Miskolc, Hungary | M2
+- Dòng Mogelnitz | Mogelnitz | Mogielnica, Ba Lan | M2
+- Dòng Manestrishtze | Manestrishtze | Monastyryshche, Ukraine | M2
+- Dòng Narol | Narol | Ba Lan | M2
+- Dòng Neshchiz | Neshchiz | Nesukhoyezhe, Ukraine | M2
+- Dòng Pabianice | Pabianice | Ba Lan | M2
+- Dòng Pashkan | Pashkan | Pașcani, Romania | M2
+- Dòng Piasetzne | Piasetzne | Piaseczno, Ba Lan | M2
+- Dòng Pietrokov | Pietrokov | Piotrków Trybunalski, Ba Lan | M2
+- Dòng Pilts | Pilts | Pilica, Ba Lan | M2
+- Dòng Pilzno | Pilzno | Ba Lan | M2
+- Dòng Pintchiv | Pintchiv | Pińczów, Ba Lan | M2
+- Dòng Pittsburgh | Pittsburgh | Pennsylvania, Mỹ | M2
+- Dòng Porisov | Porisov | Parysów, Ba Lan | M2
+- Dòng Premishlan | Premishlan | Peremyshliany, Ukraine | M2
+- Dòng Pshemishl | Pshemishl | Przemyśl, Ba Lan | M2
+- Dòng Pshevorsk | Pshevorsk | Przeworsk, Ba Lan | M2
+- Dòng Radomsk | Radomsk | Radomsko, Ba Lan | M2
+- Dòng Radoshitz | Radoshitz | Radoszyce, Ba Lan | M2
+- Dòng Radowitz | Radowitz | Rădăuți, Romania | M2
+- Dòng Radvil | Radvil | Radyvyliv, Ukraine | M2
+- Dòng Radzymin | Radzymin | Ba Lan | M2
+- Dòng Ratzfert | Ratzfert | Újfehértó, Hungary | M2
+- Dòng Ribatitch | Ribatitch | Rybotycze, Ba Lan | M2
+- Dòng Rimenov | Rimenov | Rymanów, Ba Lan | M2
+- Dòng Ropshitz | Ropshitz | Ropczyce, Ba Lan | M2
+- Dòng Ruzhin | Ruzhin | Ruzhyn, Ukraine | M2
+- Dòng Rzeszów | Rzeszów | Ba Lan | M2
+- Dòng Sambur | Sambur | Sambir, Ukraine | M2
+- Dòng Shinov | Shinov |  | M2
+- Dòng Sasregen | Sasregen | Szászrégen, nay ở Romania | M2
+- Dòng Sassov | Sassov | Sasiv, Ukraine | M2
+- Dòng Savran | Savran | Ukraine | M2
+- Dòng Seret | Seret | Siret, Romania | M2
+- Dòng Shedlitz | Shedlitz | Siedlce, Ba Lan | M2
+- Dòng Shotz | Shotz | Suceava, Romania | M2
+- Dòng Shidlovtza | Shidlovtza | Szydłowiec, Ba Lan | M2
+- Dòng Shineva | Shineva | Sieniawa, Ba Lan | M2
+- Dòng Shpikov | Shpikov | Shpykiv, Ukraine | M2
+- Dòng Shtefanesht | Shtefanesht | Ștefănești, Romania | M2
+- Dòng Siget | Siget | Máramarossziget, nay ở Romania | M2
+- Dòng Sochatchov | Sochatchov | Sochaczew, Ba Lan | M2
+- Dòng Sokolov | Sokolov | Sokołów Podlaski, Ba Lan | M2
+- Dòng Stanislov | Stanislov | Stanyslaviv, Ukraine | M2
+- Dòng Stepan | Stepan | Ukraine | M2
+- Dòng Stitshin | Stitshin | Szczucin, Ba Lan | M2
+- Dòng Stretin | Stretin | Stratin, Ukraine | M2
+- Dòng Strikov | Strikov | Stryków, Ba Lan | M2
+- Dòng Strizhov | Strizhov | Strzyżów, Ba Lan | M2
+- Dòng Stropkov | Stropkov | Sztropkó, nay ở Slovakia | M2
+- Dòng Sudilkov | Sudilkov | Sudylkiv, Ukraine | M2
+- Dòng Sulitza | Sulitza | Sulița, Romania | M2
+- Dòng Tetsh | Tetsh | Técső, nay ở Ukraine | M2
+- Dòng Temeshvar | Temeshvar | Temesvár, nay ở Romania | M2
+- Dòng Tolna | Tolna | Talne, Ukraine | M2
+- Dòng Toldos Tzvi | Toldos Tzvi | nhánh của Spinka | M2
+- Dòng Trisk | Trisk | Turiisk, Ukraine | M2
+- Dòng Thullnner | Thullnner | Mosonmagyaróvár, Hungary | M2
+- Dòng Tseshenov | Tseshenov | Cieszanów, Ba Lan | M2
+- Dòng Tshakova | Tshakova | Szczakowa, Ba Lan | M2
+- Dòng Teplick | Teplick |  | M2
+- Dòng Zablitov | Zablitov | Zabolotiv, Ukraine | M2
+- Dòng Zbarz | Zbarz | Zbarazh, Ukraine | M2
+- Dòng Zenta | Zenta | nay ở Serbia | M2
+- Dòng Zhmigrod | Zhmigrod | Nowy Żmigród, Ba Lan | M2
+- Dòng Zhitomir | Zhitomir | Zhytomyr, Ukraine | M2
+- Dòng Zidichov | Zidichov | Zhydachiv, Ukraine | M2
+- Dòng Zinkov | Zinkov |  | M2
+- Dòng Zlatipol | Zlatipol | Zlatopol, Ukraine | M2
+- Dòng Zlotchov | Zlotchov | Zolochiv, Ukraine | M2
+- Dòng Zolozitz | Zolozitz | Zaliztsi, Ukraine | M2
+- Dòng Zychlin | Zychlin |  | M2
+- Dòng Belz | Belz | Belz, nay ở Ukraine | M2
+- Dòng Bobov | Bobov | Bobowa, nay ở Ba Lan | M2
+- Dòng Bobov-45 | Bobov-45 | nhánh của Bobov | M2
+- Dòng Chabad Lubavitch | Chabad Lubavitch | Lyubavichi | M2
+- Dòng Ger | Ger | Góra Kalwaria, nay ở Ba Lan | M2
+- Dòng Karlin-Stolin | Karlin-Stolin | Karlin, Belarus | M2
+- Dòng Sanz-Klausenburg | Sanz-Klausenburg | Cluj-Napoca, Romania và Sanz, Ba Lan | M2
+- Dòng Skver | Skver | Skvira, nay ở Ukraine | M2
+- Dòng Vizhnitz | Vizhnitz | Vyzhnytsia, nay ở Ukraine | M2
+- Dòng Aleksander | Aleksander | Aleksandrów Łódzki, Ba Lan | M2
+- Dòng Amshinov | Amshinov | Mszczonów, Ba Lan | M2
+- Dòng Ashlag | Ashlag | Warszawa, Ba Lan | M2
+- Dòng Biala | Biala | Biała Podlaska, Ba Lan | M2
+- Dòng Boston | Boston | Boston | M2
+- Dòng Boyan | Boyan | Boiany, nay ở Ukraine | M2
+- Dòng Chernobyl | Chernobyl | Chernobyl, Ukraine | M2
+- Dòng Dushinsky | Dushinsky | Jerusalem | M2
+- Dòng Machnovka | Machnovka | Machnovka, Ukraine | M2
+- Dòng Melitz | Melitz | Mielec, Ba Lan | M2
+- Dòng Modzitz | Modzitz | Dęblin, Ba Lan | M2
+- Dòng Munkacz | Munkacz | Munkács, nay ở Ukraine | M2
+- Dòng Nadvorna | Nadvorna | Nadvirna, Ukraine | M2
+- Dòng Nikolsburg-Monsey | Nikolsburg-Monsey | Nikolsburg, Moravia | M2
+- Dòng Novominsk | Novominsk | Mińsk Mazowiecki, Ba Lan | M2
+- Dòng Pinsk-Karlin | Pinsk-Karlin | Karlin, Belarus | M2
+- Dòng Pupa | Pupa | Pápa, Hungary | M2
+- Dòng Rachmastrivka | Rachmastrivka | Ukraine | M2
+- Dòng Izhbitza-Radzin | Izhbitza-Radzin | Izbica và Radzyń Podlaski, Ba Lan | M2
+- Dòng Rebar | Rebar | Jerusalem | M2
+- Dòng Sadigura | Sadigura | Sadagóra, nay ở Ukraine | M2
+- Dòng Slonim | Slonim | Belarus | M2
+- Dòng Shomer Emunim | Shomer Emunim | Jerusalem | M2
+- Dòng Toldos Aharon | Toldos Aharon | Jerusalem | M2
+- Dòng Toldos Avrohom Yitzchok | Toldos Avrohom Yitzchok | Jerusalem | M2
+- Dòng Skolye | Skolye | Skole, Ukraine | M2
+- Dòng Skulen | Skulen | Sculeni, nay ở Moldova | M2
+- Dòng Spinka | Spinka | Szaplonca, nay ở Romania | M2
+- Dòng Tosh | Tosh | Nyírtass, Hungary | M2
+- Dòng Zvhil | Zvhil | Zvyahel, Ukraine | M2
+- Dòng Malachim | Malachim | Brooklyn, New York | M2
+- Dòng Peshischa | Peshischa | Przysucha, Ba Lan | M2
+- Dòng Rybnitza | Rybnitza | Rîbnița, Moldova | M2
+## Phật giáo: phái và dòng truyền | Buddhist lineages | bổ sung theo nước | M9,M10,M17
+### Các nhánh Kagyu của Tây Tạng | Kagyu lineages |  | M17
+- Dòng Karma Kagyu | Karma Kagyu | Düsum Khyenpa lập; đứng đầu là Karmapa | M17
+- Dòng Drikung Kagyu | Drikung Kagyu | Jigten Sumgön lập, tu viện Drigung | M17
+- Dòng Drukpa Kagyu | Drukpa Kagyu | Tsangpa Gyare lập, tu viện Ralung | M17
+- Dòng Taklung Kagyu | Taklung Kagyu | Taklung Thangpa Tashi Pal lập, tu viện Taklung | M17
+- Dòng Shangpa Kagyu | Shangpa Kagyu | Khedrub Khyungpo Naljor lập | M17
+- Dòng Dagpo Kagyu | Dagpo Kagyu | dòng của Gampopa, tu viện Daklha Gampo | M17
+- Dòng Surmang Kagyu | Surmang Kagyu | Trungmase lập, tu viện Surmang | M17
+- Dòng Nédo Kagyu | Nédo Kagyu | Karma Chagme lập | M17
+- Dòng Gyaltön Kagyu | Gyaltön Kagyu |  | M17
+- Dòng Barom Kagyu | Barom Kagyu | Barompa Darma Wangchuk lập | M17
+- Dòng Tshalpa Kagyu | Tshalpa Kagyu | Zhang Yudrakpa Tsöndru Drakpa lập | M17
+- Dòng Phagmo Drupa Kagyu | Phagmo Drupa Kagyu | Phagmo Drupa Dorje Gyalpo lập, tu viện Dentsa Thel | M17
+- Dòng Lingre Kagyu | Lingre Kagyu | Lingre Pema Dorje lập | M17
+- Dòng Shuksep Kagyu | Shuksep Kagyu | Gyergom Chenpo Zhönnu Drakpa lập | M17
+- Dòng Trophu Kagyu | Trophu Kagyu | Gyeltsa Rinchen Gön và Künden Repa lập | M17
+- Dòng Yazang Kagyu | Yazang Kagyu | Sharawa Kalden Yeshe Sengge lập | M17
+- Dòng Yelpa Kagyu | Yelpa Kagyu | Druptop Yéshé Tsekpa lập | M17
+- Dòng Ngok (Marpa Kagyu) | Ngok (Marpa Kagyu) | Ngok Choku Dorje lập | M17
+- Dòng Tshurton | Tshurton | Tshurton Wangi Dorje lập, sau nhập vào Shalu | M17
+### Phật giáo Nhật: nhóm cư sĩ và hội phục hưng | Japanese Buddhist societies |  | M9
+- Thánh Đức tông Pháp Long tự | Hōryūji Shōtoku denomination |  | M9
+- Bản Môn Pháp Hoa tông | Honmon Hokkeshu |  | M9
+- Liên minh Nhất Hướng | Ikkō Ikki | liên minh Tịnh Độ | M9
+- Liên minh Pháp Hoa | Hokke-ikki | liên minh Nhật Liên | M9
+- Hội Keii-kai | Keii-kai |  | M9
+- Hội Shin Bukkyōto Dōshikai | Shin Bukkyōto Dōshikai | Sakaino Kōyō, Takashima Beihō | M9
+- Nhóm Kōkōdō | Kōkōdō | Kiyozawa Manshi, chủ nghĩa tinh thần | M9
+- Hội Jūzen-kai | Jūzen-kai | Shaku Unshō lập | M9
+- Hội Myōwakai | Myōwakai |  | M9
+### Phật giáo: phái nhỏ theo nước | Minor Buddhist orders |  | M10
+- Phái Kanduboda | Kanduboda (Swejin Nikaya) | Sri Lanka | M10
+- Phái Tapovana | Tapovana (Kalyanavamsa) | Sri Lanka | M10
+- Phái Dhammānudhamma Mahādvāra | Dhammānudhamma Mahādvāra Nikāya Sect | Miến Điện | M10
+- Phái Dhammavinayānuloma Mūladvāra | Dhammavinayānuloma Mūladvāra Nikāya Sect | Miến Điện | M10
+- Phái Hngettwin | Catubhummika Mahāsatipaṭṭhana Hngettwin Sect | Miến Điện | M10
+- Phái Veḷuvan | Veḷuvan Nikāya Sect | Miến Điện | M10
+- Thiền Tông Tây Tạng | Tibetan Chan |  | M10
+## Dòng truyền Ấn giáo | Sampradaya | dòng thầy trò, tu viện | M12
+### Dòng truyền Ấn giáo và nhánh | Hindu sampradayas |  | M12
+- Trung tâm Melukote | Melukote | thuộc Sri Sampradaya | M12
+- Trung tâm Srirangam | Srirangam | thuộc Sri Sampradaya | M12
+- Tu viện Vanamamalai | Vanamamalai | thuộc Sri Sampradaya | M12
+- Trung tâm Tirukkurungudi | Tirukkurungudi | thuộc Sri Sampradaya | M12
+- Tu viện Ahobila | Ahobila | thuộc Sri Sampradaya | M12
+- Tu viện Parakala | Parakala | thuộc Sri Sampradaya | M12
+- Tu viện Sri Krishna | Sri Krishna Matha | thuộc dòng Madhva | M12
+- Kathia Baba ka Sthaan | Kathia Baba ka Sthaan | thuộc dòng Kumara | M12
+- Nimbarkacharya Peeth | Nimbarkacharya Peeth | thuộc dòng Kumara | M12
+- Ukhra Mahanta Asthal | Ukhra Mahanta Asthal | thuộc dòng Kumara | M12
+- Howrah Nimbarka Ashram | Howrah Nimbarka Ashram | thuộc dòng Kumara | M12
+- Tatiya Sthan Vrindavan | Tatiya Sthan | thuộc dòng Kumara | M12
+- Jagannath Ballava Math | Jagannath Ballava Math | thuộc dòng Rudra | M12
+- Satua Baba Ashram | Satua Baba Ashram | thuộc dòng Rudra | M12
+- Dòng Haridasi | Haridasi tradition |  | M12
+- Dòng Samartha | Samartha Sampradaya |  | M12
+- Dòng Ragasya | Ragasya Sampradaya |  | M12
+- Dòng Trayambaka | Trayambaka Sampradaya |  | M12
+- Govardhana Pitham | Govardhana Pitham | tu viện phía Đông, Padmapada | M12
+- Sringeri Sharada Pitham | Sringeri Sharada Pitham | tu viện phía Nam, Sureshvara | M12
+- Dvaraka Pitham | Dvaraka Pitham | tu viện phía Tây, Hastamalakacharya | M12
+- Jyotirmatha Pitham | Jyotirmatha Pitham | tu viện phía Bắc, Totakacharya | M12
+- Naduvil Madhom | Naduvil Madhom |  | M12
+- Thekke Madhom | Thekke Madhom |  | M12
+- Idayil Madhom | Idayil Madhom |  | M12
+- Vadakke Madhom | Vadakke Madhom |  | M12
+- Dòng Dashanami | Dashanami Sampradaya | Adi Shankara | M12
+- Tu sĩ Tridandi Shiva giáo | Saiva Tridandi sannyasins |  | M12
+- Dadu Panth | Dadu Panth | Dadu Dayal | M12
+- Dòng Sathya Sai | Sathya Sai sampradaya |  | M12
+## Phái Đạo giáo và giáo môn Trung Hoa | Taoist schools and Chinese sects | bổ sung | M7,M11
+### Giáo môn cứu thế Trung Hoa | Chinese salvationist religions |  | M7
+- Hoằng Dương, Hỗn Nguyên | Hongyang | còn gọi Hunyuan | M7
+- Hoàng Thiên Đạo, Huyền Cổ | Huangtiandao | còn gọi Xuangu | M7
+- Đại Thừa giáo núi Kê Túc | Dacheng teaching of Mount Jizu | Trương Bảo Thái lập, Vân Nam | M7
+- Quy Y Đạo, Đạo Viện | Guiyidao | còn gọi Daoyuan | M7
+- Cứu Thế giáo, Ngộ Thiện Xã | Jiushi | còn gọi Wushanshe | M7
+- Tử Thân Quốc | Zishen Nation | Lý Quảng Xương, Chiết Giang | M7
+- Changshandao | Changshandao |  | M7
+- Di Lặc Hoàng giáo vũ trụ | Church of Maitreya the King of the Universe |  | M7
+- Dongyue Hui | Dongyue Hui |  | M7
+- Gengshen Hui | Gengshen Hui |  | M7
+- Qixingism | Qixingism |  | M7
+- Qiugongdao | Qiugongdao |  | M7
+- Nhân Học Hảo Đạo | Renxuehaodao |  | M7
+- Suibiandao | Suibiandao |  | M7
+- Wugong Hui | Wugong Hui |  | M7
+- Yinjiezhi Hui | Yinjiezhi Hui |  | M7
+- Yuanshuai Hui | Yuanshuai Hui |  | M7
+- Zhongjiao Daoyi Hui | Zhongjiao Daoyi Hui |  | M7
+- Zhutian Hui | Zhutian Hui |  | M7
+### Đạo giáo: dòng phái còn thiếu | Taoist lineages |  | M11
+- Lâu Quán Đạo | Louguan Dao |  | M11
+- Tây phái nội đan | Xi pai |  | M11
 ## Hệ phái Kitô giáo còn thiếu | Christian denominations | Tên có đề mục riêng trong bảng Quốc hội Mỹ, đợt 1 chưa ghi | R5
 ### Chính thống giáo | Orthodox Eastern Church |  | R5
 - Giáo hội Hy Lạp | Church of Greece |  | R5

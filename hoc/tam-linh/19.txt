@@ -19,6 +19,7 @@
 @ E30 | Gnosticism | https://en.wikipedia.org/wiki/Gnosticism | Wikipedia
 @ E7 | Magical organization | https://en.wikipedia.org/wiki/Magical_organization | Wikipedia
 @ E32 | Martinism | https://en.wikipedia.org/wiki/Martinism | Wikipedia
+@ M3 | Danh sách dòng Sufi | https://en.wikipedia.org/wiki/List_of_Sufi_orders | Wikipedia
 @ O4 | Hermetic Qabalah | https://en.wikipedia.org/wiki/Hermetic_Qabalah | Wikipedia
 @ O5 | Tree of life (Kabbalah) | https://en.wikipedia.org/wiki/Tree_of_life_(Kabbalah) | Wikipedia
 @ O7 | Maqam (Sufism) | https://en.wikipedia.org/wiki/Maqam_(Sufism) | Wikipedia
@@ -417,6 +418,11 @@
 ### Ngộ giáo mới | Neo-Gnosticism |  | E5
 - Giáo hội Ngộ đạo Công giáo | Ecclesia Gnostica Catholica | gắn với O.T.O. | E7
 - Giáo hội Ngộ đạo Pháp | Gnostic Church | Palingenius, khoảng 1909 | E32
+## Dòng tu Sufi | Sufi orders | tariqa và nhánh, bổ sung | M3
+### Dòng Sufi còn thiếu | Sufi orders |  | M3
+- Hahiya | Hahiya | Yahya b. Abd al-Aziz al-Hahi | M3
+- Jilvatiyya | Jilvatiyya | Aziz Mahmud Hudayi | M3
+- Haqqani Anjuman | Haqqani Anjuman |  | M3
 ## Kabbalah: khái niệm bổ sung | Kabbalah concepts | Thần bí Do Thái và nhánh Qabalah phương Tây | O4,O5
 ### Trước cây Sự Sống | Preliminary states |  | O4,O5
 - Hư vô | Ain | tầng "không có gì" | O4
