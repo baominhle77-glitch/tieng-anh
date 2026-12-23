@@ -3218,9 +3218,10 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Bước 7: cân sức theo tháng và ngày. Tháng hỏi cho vạch cùng hành mạnh nhất, gọi là vượng; vạch được tháng sinh thì mạnh vừa, gọi là tướng; các vạch khác yếu, gọi là hưu tù. Ngày hỏi cũng sinh, khắc hoặc xung từng vạch. Xung nghĩa là đối diện nhau trên vòng mười hai chi, như Tý với Ngọ. Vạch bị tháng xung gọi là nguyệt phá, coi như hỏng.",
+    "Bước 7: cân sức theo tháng và ngày. Tháng hỏi cho vạch cùng hành mạnh nhất, gọi là vượng; vạch được tháng sinh thì mạnh vừa, gọi là tướng; các vạch khác yếu, gọi là hưu tù. Ngày hỏi cũng sinh, khắc hoặc xung từng vạch. Xung nghĩa là đối diện nhau trên vòng mười hai chi, như Tý với Ngọ. Vạch bị tháng xung gọi là nguyệt phá, coi như hỏng. Lưu ý: tháng địa chi có hai cách tính. Một cách theo tháng âm lịch, một cách đổi tháng ở ngày tiết khí, ví dụ tháng Dần bắt đầu từ Lập xuân, khoảng ngày 4 tháng 2. Mấy ngày giáp ranh có thể rơi vào hai tháng khác nhau, nên phải chốt một cách trước khi gieo.",
     [
-     "kinhdich_tangsan"
+     "kinhdich_tangsan",
+     "kinhdich_canchi"
     ],
     {
      bang: {
@@ -3307,14 +3308,14 @@ window.BAI=(window.BAI||[]).concat([
    {
     t: "Dựng và đọc một quẻ lục hào",
     can: "Ba đồng xu, giấy kẻ sáu dòng, lịch có can chi ngày và tháng, các bảng trong bài",
-    nho: "Mười bước đầu ai làm cũng phải ra như nhau; chỉ bước đọc mới có chỗ cho người đoán.",
+    nho: "Từ bước tra cung tới bước dựng quẻ biến, ai làm cũng phải ra như nhau; chọn dụng thần và đọc quẻ mới có chỗ cho người đoán.",
     antoan: "Không dùng quẻ để quyết định dùng thuốc, bỏ điều trị hay vay tiền. Không hứa với người khác rằng việc sẽ ứng vào ngày nào.",
     buoc: [
      {
       t: "Viết câu hỏi hẹp, có hạn chót. Viết luôn cách nhận ra đúng hay sai. Ví dụ: “Khách có trả nợ trước ngày 30 không?”"
      },
      {
-      t: "Ghi can chi của tháng và ngày hỏi lấy từ lịch. Tra tuần để biết hai chi bị không.",
+      t: "Ghi can chi của tháng và ngày hỏi lấy từ lịch, ghi rõ lịch ấy đổi tháng theo âm lịch hay theo tiết khí. Tra tuần để biết hai chi bị không.",
       svg: H.b9_khong,
       n: [
        "kinhdich_tangsan"
