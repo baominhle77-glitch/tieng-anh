@@ -9,6 +9,6 @@ lam:svg(252,c(170,22,'Trong cơn co giật do sốt',{a:'middle',b:1,s:14})
  +cot(142,'#fdecea','#b3261e','KHÔNG LÀM',['Không giữ chặt trẻ, không cố ngăn cơn','Không nhét gì vào miệng trẻ','Không cởi trần, không chườm nước lạnh','Không để trẻ ở một mình'])),
 goi:svg(262,c(170,22,'Khi nào gọi cấp cứu (theo NHS)',{a:'middle',b:1,s:14})
  +cot(34,'#fdecea','#b3261e','GỌI CẤP CỨU NGAY',['Cơn kéo dài trên 5 phút','Cơn đầu tiên của trẻ','Co giật chỉ một bên người','Lơ mơ hơn bình thường quá 1 giờ sau cơn','Hai cơn trở lên trong 24 giờ'])
- +cot(176,'#f3f3f3','#555','Ở VIỆT NAM',['Số cấp cứu là 115 (kiến thức chung, không lấy từ nguồn)','Nguồn Anh dùng số 999; bài này không đổi mốc'])),
+ +cot(176,'#f3f3f3','#555','Ở VIỆT NAM',['Số cấp cứu là 115','Quá 5 phút là gọi, không chờ thêm'])),
 };
 })();
