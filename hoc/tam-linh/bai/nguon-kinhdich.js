@@ -55,6 +55,10 @@ Object.assign(window.NGUON,{
   "t": "Russell Cottrell. Concerning Chu Hsi’s Rules of Interpretation. Trang trích và bàn các quy tắc trong bản dịch Dịch học khải mông của Adler (2002). Đã đọc (qua bản máy trích): toàn trang.",
   "u": "https://russellcottrell.com/VirtualYarrowStalks/ChuHsiRules.htm"
  },
+ "kinhdich_tinhly": {
+  "t": "Dịch học khải mông của Chu Hy, nguyên văn chữ Hán chép trong Ngự toản Tính lý tinh nghĩa (御纂性理精義), quyển 4, bản Tứ khố toàn thư trên Wikisource. Đã đọc: đoạn bảy quy tắc theo số hào động và lời chú của Hồ Phương Bình.",
+  "u": "https://zh.wikisource.org/wiki/%E5%BE%A1%E7%BA%82%E6%80%A7%E7%90%86%E7%B2%BE%E7%BE%A9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704"
+ },
  "kinhdich_ntu": {
   "t": "Bài giảng “Kinh Dịch: nhận thức cơ bản” (易經的基本認識), kho học liệu Đại học Quốc lập Đài Loan, 2014. Không ghi tên tác giả. Đã đọc: bảng quẻ và mục cách đọc hào biến của Chu Hy.",
   "u": "https://kan.ntu.edu.tw/wordpress/wp-content/uploads/2014/02/8.doc"

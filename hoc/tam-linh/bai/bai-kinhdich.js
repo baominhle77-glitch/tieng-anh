@@ -1307,7 +1307,7 @@ window.BAI=(window.BAI||[]).concat([
    [
     "Chọn lời nào để đọc",
     13,
-    "Số hào động quyết định đọc lời nào; riêng ba hào động thì sách để lại hai cách."
+    "Số hào động quyết định đọc lời nào; ba hào động là trường hợp khó nhất, phải xem hào 1."
    ],
    [
     "Ứng dụng và giới hạn",
@@ -1483,7 +1483,7 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Bao nhiêu hào động là thường. Ở cả hai cách, khả năng một hào động là 1/4. Vì vậy trung bình một quẻ có 1,5 hào động. Khoảng 82 phần trăm số quẻ có ít nhất một hào động, còn sáu hào cùng động thì khoảng 4.096 quẻ mới gặp một lần. Gặp hai hào động không có gì lạ, nên đừng coi đó là điềm mạnh. Một mô phỏng bằng đồng xu của nhóm khác cũng thấy số quẻ có một đến ba hào động chiếm khoảng 78 phần trăm.",
+    "Bao nhiêu hào động là thường. Ở cả hai cách, khả năng một hào động là 1/4. Vì vậy trung bình một quẻ có 1,5 hào động. Khoảng 82 phần trăm số quẻ có ít nhất một hào động, còn sáu hào cùng động thì khoảng 4.096 quẻ mới gặp một lần. Gặp hai hào động không có gì lạ, nên đừng coi đó là điềm mạnh. Một mô phỏng bằng đồng xu của nhóm khác cũng thấy số quẻ có một đến ba hào động chiếm gần 80 phần trăm; tính tay ra 78,5.",
     [
      "kinhdich_robin",
      "kinhdich_zheng2"
@@ -1524,7 +1524,7 @@ window.BAI=(window.BAI||[]).concat([
         "坤",
         "Khôn",
         "Khôn",
-        "Lợi cho sự bền bỉ của ngựa cái; đi trước thì lạc, theo sau thì gặp chủ; yên giữ thì tốt"
+        "Thông lớn; lợi cho sự bền bỉ của ngựa cái; đi trước thì lạc, theo sau thì gặp chủ; yên giữ thì tốt"
        ],
        [
         "3",
@@ -1548,7 +1548,7 @@ window.BAI=(window.BAI||[]).concat([
         "需",
         "Khảm",
         "Càn",
-        "Có lòng tin, sáng sủa, giữ chính thì tốt; lợi qua sông lớn"
+        "Có lòng tin, sáng sủa, thông suốt, giữ chính thì tốt; lợi qua sông lớn"
        ],
        [
         "6",
@@ -1556,7 +1556,7 @@ window.BAI=(window.BAI||[]).concat([
         "訟",
         "Càn",
         "Khảm",
-        "Có lòng tin mà bị nghẽn; dừng giữa chừng thì tốt, theo đến cùng thì xấu"
+        "Có lòng tin mà bị nghẽn; dừng giữa chừng thì tốt, theo đến cùng thì xấu; lợi gặp người lớn, không lợi qua sông lớn"
        ],
        [
         "7",
@@ -1868,7 +1868,7 @@ window.BAI=(window.BAI||[]).concat([
         "萃",
         "Đoài",
         "Khôn",
-        "Tụ họp: vua đến miếu; lợi gặp người lớn; lễ vật lớn thì tốt"
+        "Tụ họp: thông; vua đến miếu; lợi gặp người lớn; lễ vật lớn thì tốt"
        ],
        [
         "46",
@@ -1948,7 +1948,7 @@ window.BAI=(window.BAI||[]).concat([
         "豐",
         "Chấn",
         "Ly",
-        "Thịnh lớn: vua đạt tới; đừng lo, nên như mặt trời giữa trưa"
+        "Thịnh lớn: thông; vua đạt tới; đừng lo, nên như mặt trời giữa trưa"
        ],
        [
         "56",
@@ -2039,7 +2039,7 @@ window.BAI=(window.BAI||[]).concat([
     "Bảy quy tắc chọn lời của Chu Hy. Gieo xong thường có vài hào động, vậy nên đọc lời nào? Trong Dịch học khải mông, Chu Hy chia theo số hào động từ 0 đến 6. Quy tắc này được dùng rộng rãi, nhưng nó là đề xuất của một học giả thế kỷ 12, không nằm trong phần kinh.",
     [
      "kinhdich_cottrell",
-     "kinhdich_ntu"
+     "kinhdich_tinhly"
     ],
     {
      bang: {
@@ -2068,7 +2068,7 @@ window.BAI=(window.BAI||[]).concat([
        [
         "3",
         "Lời quẻ của quẻ chính và của quẻ biến",
-        "Hai bản ghi khác nhau, xem đoạn sau"
+        "Hào 1 có động: quẻ chính. Hào 1 không động: quẻ biến"
        ],
        [
         "4",
@@ -2091,8 +2091,9 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Chỗ các bản không khớp. Khi có ba hào động, bản dịch Dịch học khải mông mà Cottrell dẫn nói rằng nếu hào 1 có động thì quẻ chính làm chủ, còn không thì quẻ biến làm chủ. Bài giảng ở Đại học Quốc lập Đài Loan lại tóm là luôn lấy quẻ chính làm chủ. Cùng một lần gieo có thể cho hai lời khác nhau. Vì vậy hãy chốt quy tắc trước khi gieo, không chọn sau khi thấy lời. Trường hợp hai hào động thì các bản khớp nhau, như quẻ Chu Hy tự gieo trong hình.",
+    "Ba hào động: chỗ hay bị chép thiếu. Khi có ba hào động, Chu Hy bảo đọc lời quẻ của cả hai quẻ. Ông viết thêm: mười quẻ đầu lấy quẻ chính làm chủ, mười quẻ sau lấy quẻ biến làm chủ. Chọn 3 hào trong 6 hào có đúng 20 cách, xếp theo bảng của ông thì mười cách đầu đều có hào 1 động, mười cách sau thì hào 1 đứng yên. Vì vậy chỉ cần nhìn hào 1. Một bài giảng trên kho học liệu Đại học Quốc lập Đài Loan bỏ mất vế này, chỉ ghi luôn lấy quẻ chính làm chủ. Gặp bản tóm như thế thì tra lại nguyên văn. Trường hợp hai hào động đơn giản hơn, như quẻ Chu Hy tự gieo trong hình.",
     [
+     "kinhdich_tinhly",
      "kinhdich_cottrell",
      "kinhdich_ntu",
      "kinhdich_adler"
@@ -2171,10 +2172,10 @@ window.BAI=(window.BAI||[]).concat([
        t: "Có ba hào động nên đọc lời hai quẻ. Ký Tế nói đầu tốt, cuối loạn. Chấn nói sấm đến thì sợ, rồi cười nói, không rơi đồ tế."
       },
       {
-       t: "Hào 1 không động. Theo bản Khải mông thì Chấn làm chính; theo bản tóm kia thì Ký Tế làm chính. Bạn phải chọn quy tắc từ trước khi tung."
+       t: "Hào 1 không động. Theo Chu Hy thì quẻ biến làm chính, tức là Chấn. Ký Tế đọc kèm làm nền."
       }
      ],
-     ket: "Quẻ chính Ký Tế, quẻ biến Chấn. Hai quy tắc cho hai giọng khác hẳn: một bên nhắc coi chừng đoạn cuối, một bên trấn an.",
+     ket: "Quẻ chính Ký Tế, quẻ biến Chấn. Hào 1 đứng yên nên Chấn là lời chính: sợ rồi sẽ yên. Ký Tế nhắc thêm: coi chừng đoạn cuối.",
      n: [
       "kinhdich_tangsan",
       "kinhdich_kinhvan",
@@ -2284,7 +2285,7 @@ window.BAI=(window.BAI||[]).concat([
     ],
     [
      "GT",
-     "Quy tắc chọn lời cũng là một mắt xích mềm. Ba hào động có hai cách đọc, lời hào lại nhiều nghĩa. Mỗi chỗ mềm cho người đọc thêm một lần chọn, nên lời “đúng” cuối cùng dễ do người đọc nặn ra.",
+     "Quy tắc chọn lời cũng là một mắt xích mềm. Có bản tóm chép thiếu quy tắc ba hào động nên cho lời chính khác, lời hào lại nhiều nghĩa. Mỗi chỗ mềm cho người đọc thêm một lần chọn, nên lời “đúng” cuối cùng dễ do người đọc nặn ra.",
      [
       "kinhdich_cottrell",
       "kinhdich_ntu"
@@ -2393,10 +2394,10 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Khi ba hào động, hai bản tóm quy tắc Chu Hy không cùng một ý.",
+    "Khi ba hào động, Chu Hy cho đọc cả hai quẻ: hào 1 có động thì quẻ chính là chính, hào 1 không động thì quẻ biến là chính.",
     [
      "kinhdich_cottrell",
-     "kinhdich_ntu"
+     "kinhdich_tinhly"
     ]
    ]
   ],
