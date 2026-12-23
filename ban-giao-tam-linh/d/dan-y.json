@@ -1,0 +1,2711 @@
+[
+ {
+  "k": "ranhgioi",
+  "nn": "20",
+  "nhom": "Nền tảng: khoa học, niềm tin và cách kiểm",
+  "dm": "F: Triết học về ranh giới",
+  "bai": [
+   {
+    "id": "tld1",
+    "t": "Khoa học và giả khoa học khác nhau ở đâu",
+    "y": "Popper, Kuhn, Lakatos, Thagard, Hansson, Mahner; vì sao không có một tiêu chuẩn; bộ câu hỏi chấm; làm trọn 1 ca (chiêm tinh theo Thagard); phân biệt khoa học, phi khoa học, giả khoa học, khoa học sai, tôn giáo"
+   },
+   {
+    "id": "tld2",
+    "t": "Phân tích logic một niềm tin từng bước",
+    "y": "BÀI NỀN CẢ MỤC: tách câu khẳng định, tiền đề ẩn, dạng suy luận (diễn dịch, quy nạp, giải thích tốt nhất), hợp lệ và đúng, câu kiểm được và không kiểm được, gánh nặng chứng minh, Bayes; bản 8 bước; làm trọn 3 ca (bói đúng, cầu được ước thấy, tôn giáo)"
+   },
+   {
+    "id": "tld3",
+    "t": "Tự kiểm một lời khẳng định bằng thử mù",
+    "y": "giả thuyết viết trước, ngẫu nhiên hoá, mù đơn mù đôi, số lần, phân phối nhị thức, bảng ngưỡng tính bằng code; lịch sử thử mù (Franklin 1784 và từ khí động vật); quy trình an toàn làm ở nhà"
+   }
+  ]
+ },
+ {
+  "k": "ranhgioi2",
+  "nn": "20",
+  "nhom": "Nền tảng: khoa học, niềm tin và cách kiểm",
+  "dm": "F: Triết học về ranh giới",
+  "bai": [
+   {
+    "id": "tld4",
+    "t": "Vì sao người thông minh vẫn tin: các lỗi suy luận quanh chuyện tâm linh",
+    "y": "Barnum, xác nhận, hậu nghiệm, hồi quy về trung bình, sống sót, trùng hợp và luật số lớn, tương quan ảo, thấy hình trong nhiễu; mỗi lỗi có nghiên cứu, cách nhận ra, cách chặn"
+   },
+   {
+    "id": "tld5",
+    "t": "Đọc một nghiên cứu về chuyện lạ",
+    "y": "cỡ mẫu, p, khoảng tin cậy, chọn báo kết quả, phân tích tổng hợp, đăng ký trước, tạp chí săn mồi; quy trình 10 câu; làm trọn 1 bài báo thật"
+   }
+  ]
+ },
+ {
+  "k": "cantamly",
+  "nn": "23",
+  "nhom": "Cận tâm lý học",
+  "dm": "F: Cận tâm lý học",
+  "bai": [
+   {
+    "id": "tld6",
+    "t": "Lịch sử ngành: từ hội nghiên cứu tâm linh 1882 đến phòng thí nghiệm Rhine",
+    "y": "SPR, William James, Rhine Duke 1934, Parapsychological Association vào AAAS 1969; các nhánh ESP, PK, sống sau chết; thuật ngữ"
+   },
+   {
+    "id": "tld7",
+    "t": "Thần giao cách cảm và thẻ Zener: cách thử, cách tính",
+    "y": "quy trình thẻ, xác suất 1/5, số liệu Rhine, rò rỉ giác quan, Soal gian lận; thực hành thử với 100 lượt, tính bằng code"
+   },
+   {
+    "id": "tld8",
+    "t": "Ganzfeld: thí nghiệm mạnh nhất của ngành và cuộc tranh luận 50 năm",
+    "y": "quy trình, 25%, Honorton Hyman, Bem Honorton 1994, Milton Wiseman 1999, Storm 2010, đăng ký trước mới đây"
+   }
+  ]
+ },
+ {
+  "k": "cantamly2",
+  "nn": "23",
+  "nhom": "Cận tâm lý học",
+  "dm": "F: Cận tâm lý học",
+  "bai": [
+   {
+    "id": "tld9",
+    "t": "Linh cảm tương lai: Bem 2011 và khủng hoảng lặp lại",
+    "y": "9 thí nghiệm, Wagenmakers, Ritchie 2012, Galak 2012, Transparent Psi Project (Kekecs 2023), bài học"
+   },
+   {
+    "id": "tld10",
+    "t": "Tâm lực: ý nghĩ có làm đổi vật chất không",
+    "y": "thìa cong và ảo thuật, Randi Project Alpha, PEAR và máy ngẫu nhiên, Bösch 2006 phân tích tổng hợp, máy ở ba phòng thí nghiệm lặp lại 2000"
+   }
+  ]
+ },
+ {
+  "k": "cantamly3",
+  "nn": "23",
+  "nhom": "Cận tâm lý học",
+  "dm": "F: Cận tâm lý học",
+  "bai": [
+   {
+    "id": "tld11",
+    "t": "Nhìn từ xa và chương trình Stargate",
+    "y": "SRI, CIA, báo cáo AIR 1995 Utts và Hyman, tài liệu CIA; cách thử có người chấm mù"
+   },
+   {
+    "id": "tld12",
+    "t": "Thần thông trong kinh sách và trong phòng thí nghiệm",
+    "y": "iddhi, siddhi trong kinh Phật và Yoga Sutra; điều kinh nói, điều đã kiểm; giải thưởng 1 triệu đô JREF"
+   }
+  ]
+ },
+ {
+  "k": "tiemnang",
+  "nn": "23",
+  "nhom": "Tiềm năng con người ở Việt Nam và Trung Quốc",
+  "dm": "F: Nghiên cứu tiềm năng con người",
+  "bai": [
+   {
+    "id": "tld13",
+    "t": "Khoa học nhân thể Trung Quốc: từ đọc chữ bằng tai 1979 đến khi thoái trào",
+    "y": "Đường Vũ, Tiền Học Sâm, khí công sốt, thử nghiệm và phản bác, Vu Quang Viễn"
+   },
+   {
+    "id": "tld14",
+    "t": "Nghiên cứu ngoại cảm và tiềm năng con người ở Việt Nam",
+    "y": "các trung tâm có thật, UIA, tuyên bố, phản biện, văn bản nhà nước, kết quả kiểm"
+   }
+  ]
+ },
+ {
+  "k": "cantu",
+  "nn": "23",
+  "nhom": "Cận tử và sự sống sau chết",
+  "dm": "F: Nghiên cứu cận tử",
+  "bai": [
+   {
+    "id": "tld15",
+    "t": "Trải nghiệm cận tử là gì và thang Greyson chấm thế nào",
+    "y": "Moody 1975, 16 câu thang Greyson, ngưỡng 7, tỉ lệ; chấm trọn một lời kể"
+   },
+   {
+    "id": "tld16",
+    "t": "Các nghiên cứu trong bệnh viện: van Lommel, AWARE, AWARE II",
+    "y": "cỡ mẫu, thiết kế, hình trên kệ cao, kết quả, hạn chế"
+   },
+   {
+    "id": "tld17",
+    "t": "Vì sao thấy đường hầm và ánh sáng: các cách giải thích từ não và từ người tin hồn",
+    "y": "thiếu oxy, thuỳ thái dương, REM, DMT chuột, sóng gamma lúc chết (Borjigin 2013, 2023), luận điểm nhị nguyên, chỗ mỗi bên mạnh yếu"
+   }
+  ]
+ },
+ {
+  "k": "cantu2",
+  "nn": "23",
+  "nhom": "Cận tử và sự sống sau chết",
+  "dm": "F: Nghiên cứu cận tử",
+  "bai": [
+   {
+    "id": "tld18",
+    "t": "Xuất hồn và bóng đè: cảm giác rời thân do đâu",
+    "y": "Blanke 2002 kích thích góc gyrus, ảo giác thân người Ehrsson 2007, bóng đè tỉ lệ, an toàn"
+   },
+   {
+    "id": "tld19",
+    "t": "Trẻ nhớ kiếp trước: hồ sơ Stevenson và Tucker",
+    "y": "số ca, cách ghi, điểm mạnh, phản bác, ca Việt Nam nếu có nguồn học thuật hoặc báo chính thống"
+   }
+  ]
+ },
+ {
+  "k": "giakhoavn",
+  "nn": "20",
+  "nhom": "Giả khoa học tâm linh ở Việt Nam",
+  "dm": "F: Việt Nam: các môn bị nêu nghi vấn",
+  "bai": [
+   {
+    "id": "tld20",
+    "t": "Ngoại cảm tìm mộ: từ niềm an ủi tới vụ án cậu Thuỷ",
+    "y": "số liệt sĩ chưa tìm được, giám định ADN, vụ Nguyễn Thanh Thuý (báo, toà), quy định nhà nước, cơ chế ám thị và đọc nguội, đường tìm chính thống từng bước"
+   },
+   {
+    "id": "tld21",
+    "t": "Sinh trắc vân tay: đọc tính cách trẻ từ dấu tay",
+    "y": "lời quảng cáo, dermatoglyphics thật là gì, thiếu bằng chứng, bài học bản đồ não, cách kiểm"
+   },
+   {
+    "id": "tld22",
+    "t": "Thần số học dưới con mắt kiểm chứng",
+    "y": "tính một con số (code), nghiên cứu kiểm, Barnum, làm thử mù trên chính mình; nói rõ cách tính chi tiết thuộc môn Thần số học"
+   }
+  ]
+ },
+ {
+  "k": "giakhoavn2",
+  "nn": "20",
+  "nhom": "Giả khoa học tâm linh ở Việt Nam",
+  "dm": "F: Việt Nam: các môn bị nêu nghi vấn",
+  "bai": [
+   {
+    "id": "tld23",
+    "t": "Cảm xạ, con lắc, nhân điện và trường sinh học",
+    "y": "ở Việt Nam ai dạy, ideomotor, thử GWUP/Munich, xử phạt có nguồn"
+   },
+   {
+    "id": "tld24",
+    "t": "Nước ion kiềm, thực dưỡng Ohsawa, thải độc: các lời hứa chữa bệnh",
+    "y": "bằng chứng, Bộ Y tế, ca bệnh có nguồn, đọc nhãn quảng cáo"
+   },
+   {
+    "id": "tld25",
+    "t": "Khoá học chữa lành, luật hấp dẫn, năng lượng gốc: nhận diện và tự vệ",
+    "y": "nghiên cứu về hình dung tích cực (Oettingen), dấu hiệu lừa, luật Việt Nam: Bộ luật hình sự điều 320, 174, Nghị định 38/2021; mẫu bảng kiểm trước khi đóng tiền"
+   }
+  ]
+ },
+ {
+  "k": "luanchung",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "F: Triết học tôn giáo",
+  "bai": [
+   {
+    "id": "tld26",
+    "t": "Bản đồ các luận chứng: chứng minh Thượng đế nghĩa là gì",
+    "y": "tiền nghiệm, hậu nghiệm, tích luỹ xác suất, đức tin và lý trí"
+   },
+   {
+    "id": "tld27",
+    "t": "Luận chứng vũ trụ luận: vì sao có thứ gì đó thay vì không có gì",
+    "y": "Aquinas ngũ đạo (đọc Summa I q2 a3), Kalam (Ghazali, Craig), Leibniz; dựng tiền đề, phản bác Hume, Kant, Russell, vật lý Big Bang"
+   },
+   {
+    "id": "tld28",
+    "t": "Luận chứng bản thể luận: từ khái niệm tới tồn tại",
+    "y": "Anselm Proslogion 2, Gaunilo hòn đảo, Kant, Plantinga logic tình thái S5, Gödel"
+   }
+  ]
+ },
+ {
+  "k": "luanchung2",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "F: Triết học tôn giáo",
+  "bai": [
+   {
+    "id": "tld29",
+    "t": "Luận chứng thiết kế và tinh chỉnh vũ trụ",
+    "y": "Paley, Hume, Darwin, hằng số, đa vũ trụ, nguyên lý vị nhân, xác suất Bayes"
+   },
+   {
+    "id": "tld30",
+    "t": "Luận chứng đạo đức và luận chứng từ trải nghiệm tôn giáo",
+    "y": "Kant, Euthyphro, Alston, Swinburne nguyên tắc tin cậy, đa dạng tôn giáo"
+   },
+   {
+    "id": "tld31",
+    "t": "Vấn đề cái ác: nếu có Thượng đế tốt lành thì vì sao có đau khổ",
+    "y": "Epicurus Hume, Mackie logic, Plantinga tự do, Rowe chứng cứ, Hick rèn hồn, kinh Job"
+   }
+  ]
+ },
+ {
+  "k": "luanchung3",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "F: Triết học tôn giáo",
+  "bai": [
+   {
+    "id": "tld32",
+    "t": "Phép lạ, ván cược Pascal và quyền được tin",
+    "y": "Hume, Bayes, Pascal ma trận quyết định tính code, Clifford và James, Plantinga niềm tin cơ bản, ấm trà Russell"
+   },
+   {
+    "id": "tld33",
+    "t": "Linh hồn, tái sinh và nhiều đạo một sự thật",
+    "y": "luận chứng bất tử (Phaedo), nhân thân, Hick đa nguyên, độc tôn, bao gồm"
+   }
+  ]
+ },
+ {
+  "k": "laptruong",
+  "nn": "18",
+  "nhom": "Các lập trường về thần",
+  "dm": "E: Các lập trường về thần",
+  "bai": [
+   {
+    "id": "tld34",
+    "t": "Một thần, nhiều thần, thần tối thượng giữa nhiều thần",
+    "y": "đơn thần, đa thần, henotheism, monolatry; ví dụ Việt Nam: Trời, tín ngưỡng dân gian"
+   },
+   {
+    "id": "tld35",
+    "t": "Thần ở ngoài, ở trong hay chính là thế giới",
+    "y": "hữu thần, thần luận (deism), phiếm thần, phiếm tại thần, Spinoza, Brahman, Đạo"
+   }
+  ]
+ },
+ {
+  "k": "laptruong2",
+  "nn": "18",
+  "nhom": "Các lập trường về thần",
+  "dm": "E: Các lập trường về thần",
+  "bai": [
+   {
+    "id": "tld36",
+    "t": "Không tin và không biết: vô thần, bất khả tri, và chuyện \"không theo đạo\" ở Việt Nam",
+    "y": "định nghĩa, Huxley, số liệu Tổng điều tra 2019, Pew; phân biệt không tôn giáo và vô thần"
+   },
+   {
+    "id": "tld37",
+    "t": "Các thuộc tính của Thượng đế và những nghịch lý",
+    "y": "toàn năng (tảng đá), toàn tri và tự do, đơn giản, vĩnh hằng; dựng nghịch lý từng bước"
+   }
+  ]
+ },
+ {
+  "k": "kitogiao",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "E: Thần học Kitô giáo",
+  "bai": [
+   {
+    "id": "tld38",
+    "t": "Thần học là gì và làm thần học thế nào",
+    "y": "các ngành, Kinh Thánh, truyền thống, lý trí, kinh nghiệm; quaestio của Aquinas từng bước"
+   },
+   {
+    "id": "tld39",
+    "t": "Ba Ngôi: một Thiên Chúa, ba ngôi vị",
+    "y": "Nicaea 325, 381, Kinh Tin Kính, homoousios, Arius; bài toán logic và các lời giải"
+   },
+   {
+    "id": "tld40",
+    "t": "Đức Kitô là Thiên Chúa và là người: tranh luận Kitô học",
+    "y": "Chalcedon 451, Nestorius, nhất tính; hệ quả tới Chính Thống Đông phương"
+   }
+  ]
+ },
+ {
+  "k": "kitogiao2",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "E: Thần học Kitô giáo",
+  "bai": [
+   {
+    "id": "tld41",
+    "t": "Vì sao cần được cứu: tội nguyên tổ và các thuyết chuộc tội",
+    "y": "Augustine, Anselm Cur Deus Homo, Abelard, thay thế hình phạt, Christus Victor"
+   },
+   {
+    "id": "tld42",
+    "t": "Ân sủng và tự do: Augustine, Pelagius, Calvin, Arminius",
+    "y": "TULIP, Dordrecht, công chính hoá, Tuyên bố chung 1999"
+   },
+   {
+    "id": "tld43",
+    "t": "Đọc Kinh Thánh như nhà nghiên cứu: chú giải và phê bình",
+    "y": "phê bình văn bản, nguồn (JEDP, Q), thể loại, biên soạn; bài tập đối chiếu ba Tin Mừng nhất lãm"
+   }
+  ]
+ },
+ {
+  "k": "kitogiao3",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "E: Thần học Kitô giáo",
+  "bai": [
+   {
+    "id": "tld44",
+    "t": "Công giáo, Chính Thống, Tin Lành khác nhau ở đâu",
+    "y": "1054, 1517, bí tích, uy quyền, Đức Maria; bảng so"
+   },
+   {
+    "id": "tld45",
+    "t": "Từ Aquinas tới Barth và thần học giải phóng: các trường phái",
+    "y": "kinh viện, Cải cách, tự do, tân chính thống, giải phóng, nữ quyền, châu Á (Minjung, C. S. Song), hậu hiện đại"
+   },
+   {
+    "id": "tld46",
+    "t": "Các thuyết bị bác thời xưa",
+    "y": "Arius, Docetism, Marcion, Pelagius, Donatus...; vì sao bị bác, ai quyết định"
+   }
+  ]
+ },
+ {
+  "k": "kitogiao4",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "E: Thần học Kitô giáo",
+  "bai": [
+   {
+    "id": "tld47",
+    "t": "Thần học Kitô giáo ở Việt Nam",
+    "y": "Alexandre de Rhodes Phép giảng tám ngày 1651, tranh luận lễ nghi thờ tổ tiên, Plane compertum est 1939, 1964-1965, hội nhập văn hoá, Tin Lành"
+   },
+   {
+    "id": "tld48",
+    "t": "Chuyện sau cùng: thiên đàng, hoả ngục, luyện ngục, tận thế",
+    "y": "cánh chung học, tiền/hậu/vô thiên niên, Khải Huyền thể loại khải huyền, các lần đoán tận thế sai"
+   }
+  ]
+ },
+ {
+  "k": "phathoc",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "E: Phật học",
+  "bai": [
+   {
+    "id": "tld49",
+    "t": "Bản đồ Phật học: kinh, luật, luận và các bộ phái",
+    "y": "Tam tạng, kết tập, 18 bộ phái, ba thừa, ngôn ngữ kinh"
+   },
+   {
+    "id": "tld50",
+    "t": "Tứ diệu đế và Bát chánh đạo đọc từ kinh gốc",
+    "y": "SN 56.11, từng bước lập luận kiểu y khoa, thực hành quan sát"
+   },
+   {
+    "id": "tld51",
+    "t": "Duyên khởi và vô ngã: lập luận từng bước",
+    "y": "12 nhân duyên, SN 22.59, cỗ xe Milinda; phản bác và trả lời"
+   }
+  ]
+ },
+ {
+  "k": "phathoc2",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "E: Phật học",
+  "bai": [
+   {
+    "id": "tld52",
+    "t": "Nghiệp và tái sinh: Phật giáo nói gì, tranh luận gì",
+    "y": "AN 6.63, MN 135, logic, kiểm chứng được gì, hiểu sai nghiệp ở Việt Nam"
+   },
+   {
+    "id": "tld53",
+    "t": "A-tỳ-đàm: phân tích tâm thành từng mảnh",
+    "y": "tâm, tâm sở, danh sách, lộ trình tâm, liên hệ thiền"
+   },
+   {
+    "id": "tld54",
+    "t": "Trung quán: Long Thọ và tính không",
+    "y": "tứ cú, vận động, nhị đế, Trung luận 24; phản bác tự mâu thuẫn"
+   }
+  ]
+ },
+ {
+  "k": "phathoc3",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "E: Phật học",
+  "bai": [
+   {
+    "id": "tld55",
+    "t": "Duy thức: tám thức và ba tự tính",
+    "y": "Vô Trước, Thế Thân, Nhị thập tụng, Huyền Trang, Thành duy thức"
+   },
+   {
+    "id": "tld56",
+    "t": "Nhân minh: môn logic của Phật giáo",
+    "y": "Trần Na, Pháp Xứng, ba chi, ba tướng, bánh xe lý do; bài tập kiểm luận"
+   },
+   {
+    "id": "tld57",
+    "t": "Như Lai tạng và các kinh lớn Đại thừa",
+    "y": "Bát nhã, Pháp Hoa, Hoa Nghiêm, Duy Ma, Lăng Già; niên đại, nguồn gốc, dụ ngôn"
+   }
+  ]
+ },
+ {
+  "k": "phathoc4",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "E: Phật học",
+  "bai": [
+   {
+    "id": "tld58",
+    "t": "Thiền tông và công án",
+    "y": "Bồ-đề-đạt-ma, Huệ Năng Đàn kinh và Đôn Hoàng, công án, mặc chiếu; lịch sử và truyền thuyết"
+   },
+   {
+    "id": "tld59",
+    "t": "Tịnh độ: niệm Phật và tha lực",
+    "y": "Vô Lượng Thọ, A Di Đà, 48 nguyện, Thiện Đạo, Pháp Nhiên, Thân Loan; thực hành niệm; Việt Nam"
+   },
+   {
+    "id": "tld60",
+    "t": "Phật giáo Nam truyền và thiền minh sát",
+    "y": "Thanh tịnh đạo, bảy giai đoạn thanh tịnh, Satipatthana, Mahasi, rủi ro thiền; Nam tông Khmer"
+   }
+  ]
+ },
+ {
+  "k": "phathoc5",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "E: Phật học",
+  "bai": [
+   {
+    "id": "tld61",
+    "t": "Phật giáo Việt Nam: Khương Tăng Hội tới Trúc Lâm và phong trào chấn hưng",
+    "y": "Thiền uyển tập anh, Tì-ni-đa-lưu-chi, Vô Ngôn Thông, Trúc Lâm Trần Nhân Tông, Lâm Tế Liễu Quán, chấn hưng, GHPGVN 1981, khất sĩ"
+   },
+   {
+    "id": "tld62",
+    "t": "Phật giáo Tạng, Nhật, Hàn: các tông và chỗ khác nhau",
+    "y": "Ninh-mã, Ca-nhĩ-cư, Tát-ca, Cách-lỗ, Thiên Thai, Chân Ngôn, Nhật Liên, Tào Động, Tào Khê"
+   },
+   {
+    "id": "tld63",
+    "t": "Phật giáo hiện đại: nhập thế, chánh niệm và thế tục",
+    "y": "Ambedkar, Thích Nhất Hạnh, MBSR Kabat-Zinn, bằng chứng phân tích tổng hợp, phê phán"
+   }
+  ]
+ },
+ {
+  "k": "hoigiao",
+  "nn": "18",
+  "nhom": "Thần học và khoa học Hồi giáo",
+  "dm": "E: Thần học và các khoa học Hồi giáo",
+  "bai": [
+   {
+    "id": "tld64",
+    "t": "Tín điều Hồi giáo và cách lập luận của Kalam",
+    "y": "sáu đức tin, Mu'tazila, Ash'ari, Maturidi, tự do và tiền định, Quran tạo ra hay không"
+   },
+   {
+    "id": "tld65",
+    "t": "Sunni, Shia và các nhánh",
+    "y": "lịch sử 632, 680, Mười hai Imam, Ismaili, Ibadi, Salafi; Chăm Bani và Chăm Islam Việt Nam"
+   }
+  ]
+ },
+ {
+  "k": "hoigiao2",
+  "nn": "18",
+  "nhom": "Thần học và khoa học Hồi giáo",
+  "dm": "E: Thần học và các khoa học Hồi giáo",
+  "bai": [
+   {
+    "id": "tld66",
+    "t": "Luật Hồi giáo hình thành thế nào: Fiqh và nguyên lý luật",
+    "y": "bốn nguồn, bốn trường phái, qiyas làm trọn ví dụ rượu, ijtihad; phân biệt sharia và luật nước"
+   },
+   {
+    "id": "tld67",
+    "t": "Kiểm lời truyền: khoa học Hadith và chú giải Quran",
+    "y": "isnad, matn, bậc sahih; vẽ một chuỗi; phê bình Goldziher, Schacht, Motzki; tafsir"
+   }
+  ]
+ },
+ {
+  "k": "dothai",
+  "nn": "18",
+  "nhom": "Thần học và học vấn Do Thái giáo",
+  "dm": "E: Thần học và học vấn Do Thái giáo",
+  "bai": [
+   {
+    "id": "tld68",
+    "t": "Torah, Talmud và cách học của các rabbi",
+    "y": "Tanakh, Mishnah, Gemara, trang Talmud, chavruta, Midrash; đọc một trang mẫu (Sefaria)"
+   },
+   {
+    "id": "tld69",
+    "t": "Halakha: lập luận từ câu kinh tới luật sống",
+    "y": "13 quy tắc của Rabbi Ishmael, kal va-chomer làm trọn, kosher"
+   },
+   {
+    "id": "tld70",
+    "t": "Tư tưởng Do Thái: Maimonides tới sau Holocaust",
+    "y": "13 nguyên lý, thần học phủ định, Spinoza, Buber, Heschel, Chính thống, Cải cách, Bảo thủ"
+   }
+  ]
+ },
+ {
+  "k": "angiao",
+  "nn": "18",
+  "nhom": "Triết học và thần học Ấn giáo",
+  "dm": "E: Triết học và thần học Ấn giáo",
+  "bai": [
+   {
+    "id": "tld71",
+    "t": "Sáu hệ tư tưởng Ấn Độ và hai nhóm ngoài Veda",
+    "y": "Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa, Vedanta, Charvaka; pramana"
+   },
+   {
+    "id": "tld72",
+    "t": "Nyaya: suy luận năm phần của Ấn Độ",
+    "y": "khói và lửa, vyapti, ngụy lý hetvabhasa, luận chứng Ishvara của Udayana; bài tập"
+   },
+   {
+    "id": "tld73",
+    "t": "Vedanta: linh hồn và Brahman là một hay hai",
+    "y": "Shankara, Ramanuja, Madhva, Upanishad tat tvam asi; bảng"
+   }
+  ]
+ },
+ {
+  "k": "angiao2",
+  "nn": "18",
+  "nhom": "Triết học và thần học Ấn giáo",
+  "dm": "E: Triết học và thần học Ấn giáo",
+  "bai": [
+   {
+    "id": "tld74",
+    "t": "Các dòng thờ Shiva, Vishnu và Nữ thần",
+    "y": "Shaiva Siddhanta, Kashmir Shaiva, Alvar, Chaitanya; Chăm Balamon, Mỹ Sơn"
+   },
+   {
+    "id": "tld75",
+    "t": "Các con đường tu và khái niệm nghiệp, luân hồi, giải thoát",
+    "y": "karma, bhakti, jnana, raja; Bhagavad Gita; logic"
+   }
+  ]
+ },
+ {
+  "k": "daogiao",
+  "nn": "18",
+  "nhom": "Đạo giáo học",
+  "dm": "E: Đạo giáo học",
+  "bai": [
+   {
+    "id": "tld76",
+    "t": "Đạo giáo hình thành thế nào: từ Thiên Sư tới Đạo tạng",
+    "y": "Trương Đạo Lăng 142, Thượng Thanh, Linh Bảo, Đạo tạng, phân biệt Đạo gia"
+   },
+   {
+    "id": "tld77",
+    "t": "Toàn Chân và nội đan: luyện tinh khí thần nghĩa là gì",
+    "y": "Vương Trùng Dương, ẩn dụ giả kim, Chung Lữ; mô tả, rủi ro, không dạy nín thở; ngoại đan chết vì thuỷ ngân"
+   },
+   {
+    "id": "tld78",
+    "t": "Phù lục, Chính Nhất và Đạo giáo ở Việt Nam",
+    "y": "tam giáo đồng nguyên, đạo quán, thầy pháp, Trấn Vũ, Bạch Mã, tam giáo đồng nguyên; liên hệ"
+   }
+  ]
+ },
+ {
+  "k": "thandao",
+  "nn": "18",
+  "nhom": "Thần đạo học",
+  "dm": "E: Thần đạo học",
+  "bai": [
+   {
+    "id": "tld79",
+    "t": "Kami là gì: thần đạo và cách người Nhật giải nghĩa thần",
+    "y": "Kojiki, Motoori Norinaga định nghĩa kami, thần Phật dung hợp, honji suijaku"
+   },
+   {
+    "id": "tld80",
+    "t": "Các phái Thần đạo, thần đạo nhà nước và tân tôn giáo",
+    "y": "Yoshida, Ise, Kokugaku, State Shinto, 13 phái, Tenrikyo, Oomoto; cách viếng đền từng bước"
+   }
+  ]
+ },
+ {
+  "k": "jaina",
+  "nn": "18",
+  "nhom": "Triết học Jaina giáo",
+  "dm": "E: Triết học Jaina giáo",
+  "bai": [
+   {
+    "id": "tld81",
+    "t": "Bảy cách nói đúng: logic nhiều mặt của đạo Jain",
+    "y": "anekantavada, syadvada 7 vị ngữ làm trọn, naya, tranh luận mâu thuẫn, người mù sờ voi"
+   },
+   {
+    "id": "tld82",
+    "t": "Bất hại, nghiệp như vật chất và các hệ phái Jain",
+    "y": "ahimsa, 5 giới, karma vật chất, Digambara, Svetambara; sallekhana chỉ nhắc lịch sử, không mô tả cách"
+   }
+  ]
+ },
+ {
+  "k": "sikh",
+  "nn": "18",
+  "nhom": "Thần học Sikh",
+  "dm": "E: Thần học Sikh",
+  "bai": [
+   {
+    "id": "tld83",
+    "t": "Đạo Sikh tin gì và tổ chức ra sao",
+    "y": "Ik Onkar, Mul Mantar đọc từng chữ, Guru Granth Sahib, ba trụ, Khalsa 5K, langar, các nhánh"
+   }
+  ]
+ },
+ {
+  "k": "hoagiao",
+  "nn": "18",
+  "nhom": "Thần học Hoả giáo",
+  "dm": "E: Thần học Hoả giáo",
+  "bai": [
+   {
+    "id": "tld84",
+    "t": "Zoroaster và cuộc chiến giữa thiện và ác",
+    "y": "Gatha, Avesta, niên đại tranh cãi, Ahura Mazda, tự do chọn, giải bài toán cái ác"
+   },
+   {
+    "id": "tld85",
+    "t": "Hoả giáo ảnh hưởng tới các đạo khác tới đâu và các trường phái",
+    "y": "Zurvan, Mazdak, Parsi; ảnh hưởng tới Do Thái, Kitô: chứng cứ và tranh luận"
+   }
+  ]
+ },
+ {
+  "k": "thanbisosanh",
+  "nn": "19",
+  "nhom": "Thần bí học so sánh",
+  "dm": "E: Thần bí học so sánh",
+  "bai": [
+   {
+    "id": "tld86",
+    "t": "Trải nghiệm thần bí là gì: bốn dấu hiệu của William James",
+    "y": "James 1902, Stace hướng nội hướng ngoại, thang MEQ30 và Hood; chấm một đoạn văn"
+   },
+   {
+    "id": "tld87",
+    "t": "Mọi đạo gặp cùng một thứ hay khác nhau",
+    "y": "vĩnh hằng luận Huxley, kiến tạo Katz, Forman, lập luận hai bên, bí giáo Hy Lạp"
+   }
+  ]
+ },
+ {
+  "k": "thanbikito",
+  "nn": "19",
+  "nhom": "Thần bí Kitô giáo",
+  "dm": "E: Thần bí Kitô giáo",
+  "bai": [
+   {
+    "id": "tld88",
+    "t": "Ba chặng đường: thanh tẩy, soi sáng, kết hợp",
+    "y": "Pseudo-Dionysius, Gioan Thánh Giá, Têrêsa Avila lâu đài 7 phòng"
+   },
+   {
+    "id": "tld89",
+    "t": "Các cách cầu nguyện: đọc kinh chậm, chiêm niệm, Kinh Chúa Giêsu",
+    "y": "Lectio Divina 4 bước Guigo II, Inhã, Philokalia, hesychasm, Palamas; thực hành từng bước"
+   },
+   {
+    "id": "tld90",
+    "t": "Eckhart, các nữ thần bí và phong trào",
+    "y": "Hildegard, Julian, Eckhart xét xử 1329, Quaker, Pentecostal"
+   }
+  ]
+ },
+ {
+  "k": "kabbalah",
+  "nn": "19",
+  "nhom": "Kabbalah, thần bí Do Thái",
+  "dm": "E: Thần bí Do Thái",
+  "bai": [
+   {
+    "id": "tld91",
+    "t": "Kabbalah từ đâu ra: Merkavah, Zohar, Luria",
+    "y": "Scholem, Moses de León, Safed, Sefer Yetzirah"
+   },
+   {
+    "id": "tld92",
+    "t": "Cây Sự Sống: mười Sefirot đọc từng ô",
+    "y": "bảng 10, đường nối, tikkun, tzimtzum, shevirat; vẽ sơ đồ"
+   }
+  ]
+ },
+ {
+  "k": "kabbalah2",
+  "nn": "19",
+  "nhom": "Kabbalah, thần bí Do Thái",
+  "dm": "E: Thần bí Do Thái",
+  "bai": [
+   {
+    "id": "tld93",
+    "t": "Gematria: tính số của chữ và kiểm bằng logic",
+    "y": "bảng chữ, tính code vài từ, Mật mã Kinh Thánh, McKay 1999 bác, xác suất trùng"
+   },
+   {
+    "id": "tld94",
+    "t": "Hasidism và Kabbalah ngoài Do Thái",
+    "y": "Baal Shem Tov, Kabbalah Kitô giáo, Hermetic Qabalah, Kabbalah Centre"
+   }
+  ]
+ },
+ {
+  "k": "sufi",
+  "nn": "19",
+  "nhom": "Sufi, thần bí Hồi giáo",
+  "dm": "E: Sufi",
+  "bai": [
+   {
+    "id": "tld95",
+    "t": "Con đường Sufi: trạm và trạng thái",
+    "y": "maqam, hal, fana, baqa, Hallaj, Ghazali; bảng"
+   },
+   {
+    "id": "tld96",
+    "t": "Dhikr, thơ Rumi và điệu xoay Mevlevi",
+    "y": "phép tu, sama, đọc một đoạn thơ (bản dịch hết bản quyền), chứng cứ về sức khoẻ"
+   },
+   {
+    "id": "tld97",
+    "t": "Các dòng Sufi lớn và Sufi phương Tây",
+    "y": "Qadiri, Naqshbandi, Chishti, Shadhili, Bektashi; silsila; Inayat Khan; tranh cãi Salafi"
+   }
+  ]
+ },
+ {
+  "k": "tantra",
+  "nn": "19",
+  "nhom": "Tantra và Mật giáo",
+  "dm": "E: Tantra, Mật giáo Ấn Độ",
+  "bai": [
+   {
+    "id": "tld98",
+    "t": "Tantra là gì và không phải là gì",
+    "y": "niên đại, Shaiva Tantra, hiểu lầm phương Tây, Urban, định nghĩa"
+   },
+   {
+    "id": "tld99",
+    "t": "Mật giáo Phật giáo: mandala, chân ngôn, quán tưởng",
+    "y": "bốn bộ, mandala đọc từng lớp, quán đảnh cần thầy, Chân Ngôn; Việt Nam"
+   },
+   {
+    "id": "tle1",
+    "t": "Luân xa và thân vi tế: từ kinh Ấn tới biểu đồ bảy màu",
+    "y": "Sat-cakra-nirupana 1577, Woodroffe 1919, bảy màu có từ thế kỷ 20, đối chiếu giải phẫu"
+   }
+  ]
+ },
+ {
+  "k": "thanbidong",
+  "nn": "19",
+  "nhom": "Thần bí Phật giáo và Đạo gia",
+  "dm": "E: Thần bí Phật giáo và Đạo gia",
+  "bai": [
+   {
+    "id": "tle2",
+    "t": "Định, tuệ và giác ngộ nói về cái gì",
+    "y": "bốn tầng thiền jhana theo kinh, nibbana, nghiên cứu não người thiền lâu năm, rủi ro"
+   },
+   {
+    "id": "tle3",
+    "t": "Tâm trai, toạ vong: Trang Tử và con đường hoà với Đạo",
+    "y": "đọc văn bản, Nội nghiệp, so sánh"
+   }
+  ]
+ },
+ {
+  "k": "ngogiao",
+  "nn": "19",
+  "nhom": "Ngộ giáo và các đạo nhị nguyên",
+  "dm": "E: Ngộ giáo",
+  "bai": [
+   {
+    "id": "tle4",
+    "t": "Ngộ giáo: thế giới này do ai làm ra",
+    "y": "Nag Hammadi 1945, Demiurge, Pleroma, Valentinus, Sethian; sơ đồ huyền thoại Apocryphon of John"
+   },
+   {
+    "id": "tle5",
+    "t": "Mani, Cathar và Ngộ giáo mới",
+    "y": "Mani giáo tới Trung Hoa (Thảo Am), Bogomil, Cathar, thập tự chinh 1209, tranh luận khái niệm Ngộ giáo (Williams, King), Mandaean"
+   }
+  ]
+ },
+ {
+  "k": "bitruyen",
+  "nn": "19",
+  "nhom": "Bí truyền phương Tây",
+  "dm": "E: Bí truyền phương Tây",
+  "bai": [
+   {
+    "id": "tle6",
+    "t": "Bí truyền phương Tây là gì: bản đồ 2000 năm",
+    "y": "Faivre 4 đặc điểm, Hanegraaff tri thức bị bác, dòng chính; đọc như sử"
+   },
+   {
+    "id": "tle7",
+    "t": "Hermes và Phục Hưng: Corpus Hermeticum, Ficino, Agrippa",
+    "y": "Casaubon 1614, Emerald Tablet, tương ứng trên dưới, phân tích logic tương ứng"
+   },
+   {
+    "id": "tle8",
+    "t": "Hoa Hồng Thập Tự: ba bản tuyên ngôn và một hội có thật không",
+    "y": "Fama 1614, Confessio, Chymical Wedding, Andreae, AMORC"
+   }
+  ]
+ },
+ {
+  "k": "bitruyen2",
+  "nn": "19",
+  "nhom": "Bí truyền phương Tây",
+  "dm": "E: Bí truyền phương Tây",
+  "bai": [
+   {
+    "id": "tle9",
+    "t": "Tam Điểm: biểu tượng, bậc và thuyết âm mưu",
+    "y": "1717, ba bậc, vụ Taxil, cấm của Công giáo, Tam Điểm ở Đông Dương"
+   },
+   {
+    "id": "tle10",
+    "t": "Thông Thiên Học: Blavatsky và dấu vết ở Việt Nam",
+    "y": "1875, bảy cõi, báo cáo Hodgson 1885, Krishnamurti, Hội Thông Thiên Học Việt Nam, ảnh hưởng New Age và Cao Đài (có nguồn mới viết)"
+   }
+  ]
+ },
+ {
+  "k": "bitruyen3",
+  "nn": "19",
+  "nhom": "Bí truyền phương Tây",
+  "dm": "E: Bí truyền phương Tây",
+  "bai": [
+   {
+    "id": "tle11",
+    "t": "Steiner, Gurdjieff và Martin giáo",
+    "y": "nhân trí học, Waldorf, biodynamic kiểm chứng, Đường thứ tư, Saint-Martin"
+   },
+   {
+    "id": "tle12",
+    "t": "Golden Dawn, Thelema và các hội ma thuật nghi lễ",
+    "y": "1888, bản mã giả, bậc, Crowley; Satan giáo chỉ kể lịch sử; nối bài hỗn mang hm12"
+   }
+  ]
+ },
+ {
+  "k": "gkhtamlinh",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm linh và huyền bí",
+  "dm": "F: Giả khoa học về đời sống tâm linh và huyền bí",
+  "bai": [
+   {
+    "id": "tle13",
+    "t": "Chiêm tinh qua các phép thử",
+    "y": "Carlson 1985, Dean, Forer, Gauquelin; tự thử mù lá số"
+   },
+   {
+    "id": "tle14",
+    "t": "Bảng cầu cơ, con lắc, đũa dò: tay tự động mà không biết",
+    "y": "Faraday 1853, Carpenter ideomotor, Andersen 2018, thí nghiệm che mắt an toàn; không cổ vũ gọi hồn"
+   },
+   {
+    "id": "tle15",
+    "t": "Hào quang, ảnh Kirlian và năng lượng con người",
+    "y": "Kirlian vật lý, thử của Rosa 1998 (Emily), aura photography"
+   }
+  ]
+ },
+ {
+  "k": "gkhtamlinh2",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm linh và huyền bí",
+  "dm": "F: Giả khoa học về đời sống tâm linh và huyền bí",
+  "bai": [
+   {
+    "id": "tle16",
+    "t": "Lượng tử, tần số, rung động: mượn chữ khoa học thế nào",
+    "y": "khái niệm vật lý thật, chỗ mượn sai, Emoto nước, Radin, Schumann, 432 Hz"
+   },
+   {
+    "id": "tle17",
+    "t": "Luật hấp dẫn và ý nghĩ tạo ra thực tại",
+    "y": "New Thought lịch sử, The Secret, Oettingen, WOOP làm từng bước"
+   }
+  ]
+ },
+ {
+  "k": "sangtao",
+  "nn": "20",
+  "nhom": "Sáng tạo luận và truyện sáng thế",
+  "dm": "F: Giả khoa học về nguồn gốc",
+  "bai": [
+   {
+    "id": "tle18",
+    "t": "Sáng tạo luận và tiến hoá: các lập trường",
+    "y": "trái đất trẻ, già, thiết kế thông minh, tiến hoá hữu thần, Dover 2005, thái độ các giáo hội"
+   },
+   {
+    "id": "tle19",
+    "t": "Đọc bằng chứng: tuổi Trái Đất, hoá thạch, trận lụt lớn",
+    "y": "định tuổi phóng xạ tính code, Behe tiên mao, Noah và Gilgamesh"
+   }
+  ]
+ },
+ {
+  "k": "troidat",
+  "nn": "20",
+  "nhom": "Giả khoa học về trời đất và vật lý",
+  "dm": "F: Giả khoa học về trời đất và vật lý",
+  "bai": [
+   {
+    "id": "tle20",
+    "t": "Trái đất phẳng, trái đất rỗng: tự đo bằng gậy và bóng nắng",
+    "y": "Eratosthenes tính code, thí nghiệm Bedford Level, các chứng cứ"
+   },
+   {
+    "id": "tle21",
+    "t": "Tận thế, Nibiru và lịch Maya: vì sao lời đoán sai vẫn có người theo",
+    "y": "Festinger, 2012, NASA, các lần đoán"
+   }
+  ]
+ },
+ {
+  "k": "troidat2",
+  "nn": "20",
+  "nhom": "Giả khoa học về trời đất và vật lý",
+  "dm": "F: Giả khoa học về trời đất và vật lý",
+  "bai": [
+   {
+    "id": "tle22",
+    "t": "Trăng tròn có làm người ta điên không",
+    "y": "Rotton Kelly 1985, giấc ngủ Cajochen 2013, tương quan ảo, thực hành phân tích dữ liệu"
+   },
+   {
+    "id": "tle23",
+    "t": "Máy chạy mãi, năng lượng tự do và chạy xe bằng nước",
+    "y": "hai định luật nhiệt động, tính cân bằng năng lượng, ca Việt Nam có nguồn"
+   }
+  ]
+ },
+ {
+  "k": "yhocthaythe",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "F: Y học thay thế bị nêu là giả khoa học",
+  "bai": [
+   {
+    "id": "tle24",
+    "t": "Làm sao biết một cách chữa có hiệu quả",
+    "y": "tự khỏi, hồi quy, giả dược, RCT, Cochrane, GRADE; tử vong khi chỉ dùng thay thế (Johnson 2018); làm trọn đọc 1 tổng quan"
+   },
+   {
+    "id": "tle25",
+    "t": "Vi lượng đồng căn: pha loãng tới khi không còn gì",
+    "y": "Hahnemann, tính 30C code, Shang 2005, NHMRC 2015"
+   },
+   {
+    "id": "tle26",
+    "t": "Châm cứu và kinh lạc: phần nào đứng vững",
+    "y": "lý thuyết, kim giả, Vickers 2018, GERAC, chỉ định, an toàn; Việt Nam"
+   }
+  ]
+ },
+ {
+  "k": "yhocthaythe2",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "F: Y học thay thế bị nêu là giả khoa học",
+  "bai": [
+   {
+    "id": "tle27",
+    "t": "Đông y: âm dương, ngũ hành, tạng phủ nhìn từ lịch sử và bằng chứng",
+    "y": "Nội kinh, Tuệ Tĩnh, Hải Thượng Lãn Ông, artemisinin Đồ U U, thuốc nam trộn, axit aristolochic; Luật khám chữa bệnh"
+   },
+   {
+    "id": "tle28",
+    "t": "Ayurveda, y học Tạng và các hệ cổ truyền",
+    "y": "ba dosha, kim loại nặng Saper 2008, WHO"
+   },
+   {
+    "id": "tle29",
+    "t": "Reiki, nhân điện, chạm chữa lành",
+    "y": "nguồn gốc Usui, RCT, Cochrane, nghi thức quan tâm có tác dụng gì"
+   }
+  ]
+ },
+ {
+  "k": "yhocthaythe3",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "F: Y học thay thế bị nêu là giả khoa học",
+  "bai": [
+   {
+    "id": "tle30",
+    "t": "Nắn xương, chiropractic, bấm huyệt bàn chân",
+    "y": "Palmer, bằng chứng đau lưng, tai biến động mạch đốt sống, bản đồ bàn chân"
+   },
+   {
+    "id": "tle31",
+    "t": "Thải độc, nhịn ăn, chế độ ăn thần kỳ",
+    "y": "gan thận làm gì, cà phê thụt nguy hiểm, detox review Klein 2015; không dạy nhịn ăn; ca Việt Nam"
+   },
+   {
+    "id": "tle32",
+    "t": "Đá, nam châm, màu, hoa Bach, tinh dầu, nhang ngải",
+    "y": "bằng chứng từng thứ, French crystal study, ngộ độc tinh dầu trẻ em"
+   }
+  ]
+ },
+ {
+  "k": "yhocthaythe4",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "F: Y học thay thế bị nêu là giả khoa học",
+  "bai": [
+   {
+    "id": "tle33",
+    "t": "Soi mống mắt, đo năng lượng và máy lượng tử chẩn đoán",
+    "y": "iridology Ernst 2000, EAV, quantum resonance; ca Việt Nam bị phạt"
+   },
+   {
+    "id": "tle34",
+    "t": "Bệnh không có trong sách y: mệt tuyến thượng thận, nhiễm nấm toàn thân",
+    "y": "danh sách, vì sao triệu chứng thật mà nhãn sai, đi khám thế nào"
+   }
+  ]
+ },
+ {
+  "k": "tamtri",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm trí và tính cách",
+  "dm": "F: Giả khoa học về tâm trí và tính cách",
+  "bai": [
+   {
+    "id": "tle35",
+    "t": "Tướng sọ, chữ viết, nhóm máu và MBTI: đoán tính cách",
+    "y": "Gall, Parker Jones 2018, graphology Neter 1989, nhóm máu Nawata 2014, MBTI"
+   },
+   {
+    "id": "tle36",
+    "t": "Máy phát hiện nói dối, thông điệp ngầm và đọc vị",
+    "y": "NAS 2003, Vicary 1957, Bond DePaulo 54%"
+   },
+   {
+    "id": "tle37",
+    "t": "Các trị liệu bị phê phán: hồi quy tiền kiếp, giao tiếp có người đỡ, ký ức chôn vùi",
+    "y": "FC, rebirthing chết người, bằng chứng; dẫn at11"
+   }
+  ]
+ },
+ {
+  "k": "giasu",
+  "nn": "20",
+  "nhom": "Giả sử học",
+  "dm": "F: Giả sử học và giả khoa học xã hội",
+  "bai": [
+   {
+    "id": "tle38",
+    "t": "Atlantis, người ngoài hành tinh cổ đại và cách làm sử giả",
+    "y": "Plato Timaeus, Däniken, Nazca, kiểm; phương pháp sử"
+   },
+   {
+    "id": "tle39",
+    "t": "Thuyết chủng tộc và ngôn ngữ giả",
+    "y": "Morton Gould, phrenology, Aryan, hậu quả; di truyền hiện đại"
+   },
+   {
+    "id": "tle40",
+    "t": "Sử giả về người Việt: chữ khoa đẩu, Kinh Dịch của người Việt, các bộ ngọc phả",
+    "y": "ca cụ thể, luận điểm, phản biện học thuật; tôn trọng"
+   }
+  ]
+ },
+ {
+  "k": "honma",
+  "nn": "23",
+  "nhom": "Hồn ma và săn ma",
+  "dm": "F: Hồn ma và săn ma",
+  "bai": [
+   {
+    "id": "tle41",
+    "t": "Vì sao người ta thấy ma: từ bóng đè tới hạ âm và khí độc",
+    "y": "Tandy 1998, CO 1921, French 2009 Haunt project, gợi ý, tang chế, tỉ lệ tin"
+   },
+   {
+    "id": "tle42",
+    "t": "Dụng cụ săn ma và cách kiểm từng thứ",
+    "y": "EMF, EVP, orb, nhiệt; giải thích; quy trình điều tra tỉnh táo an toàn"
+   },
+   {
+    "id": "tle43",
+    "t": "Các vụ nổi tiếng và ma Việt Nam",
+    "y": "Amityville, Enfield, Borley, Fox sisters; Heonik Kwon Ghosts of War in Vietnam, chuyện ma gia đình"
+   }
+  ]
+ },
+ {
+  "k": "ufo",
+  "nn": "23",
+  "nhom": "UFO học",
+  "dm": "F: UFO học",
+  "bai": [
+   {
+    "id": "tle44",
+    "t": "UFO từ 1947 tới báo cáo của Mỹ",
+    "y": "Arnold, Roswell, Blue Book 12.618/701, AARO 2024, NASA 2023"
+   },
+   {
+    "id": "tle45",
+    "t": "Hynek phân loại và cách điều tra một vật lạ trên trời",
+    "y": "CE1-3, sao Kim, bóng thám không, Starlink; làm trọn quy trình"
+   },
+   {
+    "id": "tle46",
+    "t": "Người bị bắt cóc và tôn giáo UFO",
+    "y": "Clancy, bóng đè, Raelian, Heaven's Gate chỉ nêu, Fermi"
+   }
+  ]
+ },
+ {
+  "k": "sinhvat",
+  "nn": "23",
+  "nhom": "Sinh vật học huyền bí",
+  "dm": "F: Sinh vật học huyền bí",
+  "bai": [
+   {
+    "id": "tle47",
+    "t": "Loch Ness, Bigfoot, Yeti: vì sao chưa tìm ra",
+    "y": "ảnh bác sĩ phẫu thuật, eDNA 2018 Gemmell, Sykes 2014, xác suất quần thể"
+   },
+   {
+    "id": "tle48",
+    "t": "Người rừng, ma trơi và thuỷ quái Việt Nam",
+    "y": "người rừng Tây Nguyên, sao la 1992 phát hiện thật, thuồng luồng, phân loại chứng cứ"
+   }
+  ]
+ },
+ {
+  "k": "fort",
+  "nn": "23",
+  "nhom": "Chuyện lạ và giới kiểm chứng",
+  "dm": "F: Hiện tượng lạ khác và giới kiểm chứng",
+  "bai": [
+   {
+    "id": "tle49",
+    "t": "Charles Fort, mưa cá, vòng tròn lúa và tam giác Bermuda",
+    "y": "từng ca, cách giải"
+   },
+   {
+    "id": "tle50",
+    "t": "Giới kiểm chứng làm việc ra sao",
+    "y": "CSICOP, Randi, giải thưởng, Nickell; phê bình; giao thức công bằng"
+   }
+  ]
+ },
+ {
+  "k": "tongiaohoc",
+  "nn": "21",
+  "nhom": "Tôn giáo học",
+  "dm": "F: Tôn giáo học",
+  "bai": [
+   {
+    "id": "tle51",
+    "t": "Nghiên cứu tôn giáo mà không truyền đạo: ngành này làm gì",
+    "y": "Müller, định nghĩa tôn giáo, Smart 7 chiều, emic etic; áp vào một lễ hội Việt"
+   },
+   {
+    "id": "tle52",
+    "t": "Cái thiêng: Otto, Eliade và phê phán",
+    "y": "numinous, hierophany, Jonathan Z. Smith, Asad"
+   }
+  ]
+ },
+ {
+  "k": "nhanhoc",
+  "nn": "21",
+  "nhom": "Nhân học tôn giáo",
+  "dm": "F: Nhân học tôn giáo",
+  "bai": [
+   {
+    "id": "tle53",
+    "t": "Từ Tylor tới Geertz: các cách giải thích tín ngưỡng",
+    "y": "hồn linh, Frazer, Durkheim, Malinowski, Evans-Pritchard, Geertz"
+   },
+   {
+    "id": "tle54",
+    "t": "Nghi lễ đổi đời: Van Gennep và Turner",
+    "y": "ba pha, liminality, communitas; phân tích đám cưới, tang, hầu đồng"
+   },
+   {
+    "id": "tle55",
+    "t": "Điền dã một ngôi đền: cách quan sát và ghi chép",
+    "y": "đạo đức, sổ tay, phỏng vấn; mẫu ghi"
+   }
+  ]
+ },
+ {
+  "k": "xahoihoc",
+  "nn": "21",
+  "nhom": "Xã hội học tôn giáo",
+  "dm": "F: Xã hội học tôn giáo",
+  "bai": [
+   {
+    "id": "tle56",
+    "t": "Tôn giáo gắn kết hay chia rẽ xã hội: Durkheim, Weber, Marx và sau đó",
+    "y": "thế tục hoá, thị trường tôn giáo, dẫn xh19"
+   },
+   {
+    "id": "tle57",
+    "t": "Giáo hội, giáo phái, đạo mới và giáo phái độc hại; đo mộ đạo thế nào",
+    "y": "church-sect, phân loại, dấu hiệu kiểm soát, WVS, Pew; Việt Nam"
+   }
+  ]
+ },
+ {
+  "k": "tamlytongiao",
+  "nn": "21",
+  "nhom": "Tâm lý học tôn giáo",
+  "dm": "F: Tâm lý học tôn giáo",
+  "bai": [
+   {
+    "id": "tle58",
+    "t": "Vì sao người ta tin, cầu nguyện, đổi đạo",
+    "y": "James, Allport động cơ trong ngoài thang, Pargament ứng phó, gắn bó; cầu nguyện chữa bệnh STEP 2006; dẫn link Jung, tl"
+   }
+  ]
+ },
+ {
+  "k": "nhanthuc",
+  "nn": "21",
+  "nhom": "Khoa học nhận thức về tôn giáo",
+  "dm": "F: Khoa học nhận thức về tôn giáo",
+  "bai": [
+   {
+    "id": "tle59",
+    "t": "Bộ óc dễ tin thần linh: phát hiện tác nhân và ý niệm hơi trái lẽ",
+    "y": "Guthrie, Barrett HADD, Boyer MCI, trí nhớ; phê phán lặp lại"
+   },
+   {
+    "id": "tle60",
+    "t": "Thần giám sát, nghi lễ tốn kém và hợp tác",
+    "y": "Norenzayan, Whitehouse Nature rút, credible displays, Xygalatas"
+   }
+  ]
+ },
+ {
+  "k": "thankinh",
+  "nn": "21",
+  "nhom": "Thần kinh học tôn giáo",
+  "dm": "F: Thần kinh học tôn giáo",
+  "bai": [
+   {
+    "id": "tle61",
+    "t": "Não khi cầu nguyện và thiền",
+    "y": "Newberg, Beauregard, mũ Persinger và Granqvist 2005, suy luận ngược"
+   },
+   {
+    "id": "tle62",
+    "t": "Trong não có thần không: đo được gì, không kết luận được gì",
+    "y": "động kinh thuỳ thái dương, tổn thương não Ferguson 2022, logic mức độ mô tả"
+   }
+  ]
+ },
+ {
+  "k": "diali",
+  "nn": "21",
+  "nhom": "Địa lý tôn giáo",
+  "dm": "F: Địa lý tôn giáo",
+  "bai": [
+   {
+    "id": "tle63",
+    "t": "Đất thiêng và đường hành hương",
+    "y": "Kong, hành hương, bản đồ tôn giáo, núi Bà Đen, Yên Tử, Chùa Hương; tự vẽ bản đồ thiêng"
+   }
+  ]
+ },
+ {
+  "k": "khaoco",
+  "nn": "21",
+  "nhom": "Khảo cổ học tôn giáo và nghi lễ",
+  "dm": "F: Khảo cổ học tôn giáo",
+  "bai": [
+   {
+    "id": "tle64",
+    "t": "Đọc tín ngưỡng từ mộ và đồ cúng",
+    "y": "Göbekli Tepe, Shanidar tranh cãi hoa, Renfrew tiêu chí nghi lễ"
+   },
+   {
+    "id": "tle65",
+    "t": "Khảo cổ tín ngưỡng Việt Nam: trống đồng, Óc Eo, Mỹ Sơn, Hoàng thành",
+    "y": "đọc mặt trống Ngọc Lũ từng vành, chứng cứ và suy đoán"
+   }
+  ]
+ },
+ {
+  "k": "thanthoai",
+  "nn": "21",
+  "nhom": "Thần thoại học so sánh",
+  "dm": "F: Thần thoại học so sánh",
+  "bai": [
+   {
+    "id": "tle66",
+    "t": "So sánh thần thoại: các trường phái",
+    "y": "Müller, Dumézil, Lévi-Strauss, Campbell, Witzel, phylogenetics"
+   },
+   {
+    "id": "tle67",
+    "t": "Trận lụt lớn, cây vũ trụ, người anh hùng: mô-típ khắp thế giới",
+    "y": "bảng, di truyền hay trùng hợp, Sơn Tinh Thuỷ Tinh, Quả bầu"
+   },
+   {
+    "id": "tle68",
+    "t": "Lạc Long Quân và Âu Cơ đọc bằng phương pháp",
+    "y": "Lĩnh Nam chích quái, Kelley 2012 phản biện, tầng văn bản"
+   }
+  ]
+ },
+ {
+  "k": "folklore",
+  "nn": "21",
+  "nhom": "Folklore học",
+  "dm": "F: Folklore học",
+  "bai": [
+   {
+    "id": "tle69",
+    "t": "Truyện kể dân gian truyền đi thế nào: ATU và mô-típ",
+    "y": "ATU 510A Tấm Cám, Propp 31 chức năng làm trọn, cây phả hệ Tehrani"
+   },
+   {
+    "id": "tle70",
+    "t": "Truyền thuyết đô thị và chuyện ma mạng xã hội",
+    "y": "Brunvand, creepypasta, kiểm tin; UNESCO di sản thờ Mẫu 2016"
+   }
+  ]
+ },
+ {
+  "k": "ngcuuhuyenbi",
+  "nn": "21",
+  "nhom": "Nghiên cứu huyền bí học phương Tây",
+  "dm": "F: Nghiên cứu huyền bí học",
+  "bai": [
+   {
+    "id": "tle71",
+    "t": "Học về huyền bí mà không theo huyền bí",
+    "y": "Yates, Faivre, Hanegraaff, von Stuckrad, Asprem, ghế Amsterdam 1999, ESSWE; phương pháp đọc bản thảo"
+   }
+  ]
+ },
+ {
+  "k": "sieucanhan",
+  "nn": "21",
+  "nhom": "Tâm lý học siêu cá nhân",
+  "dm": "F: Tâm lý học siêu cá nhân",
+  "bai": [
+   {
+    "id": "tle72",
+    "t": "Tâm lý học về điều vượt cái tôi",
+    "y": "Maslow, Grof, Wilber, khủng hoảng tâm linh, DSM-IV V62.89, phê phán; holotropic breathwork rủi ro không dạy"
+   }
+  ]
+ },
+ {
+  "k": "ythuc",
+  "nn": "21",
+  "nhom": "Nghiên cứu ý thức",
+  "dm": "F: Nghiên cứu ý thức và trạng thái biến đổi",
+  "bai": [
+   {
+    "id": "tle73",
+    "t": "Các trạng thái ý thức: mơ, mơ tỉnh, xuất thần, thiền",
+    "y": "thang ASC, mơ tỉnh LaBerge, Konkoly 2021; nhật ký mơ từng bước"
+   },
+   {
+    "id": "tle74",
+    "t": "Ý thức là gì: các thuyết và chỗ tâm linh chen vào",
+    "y": "IIT, GNW, Cogitate 2025, vấn đề khó, panpsychism; dẫn tr14"
+   }
+  ]
+ },
+ {
+  "k": "tuhoc",
+  "nn": "21",
+  "nhom": "Tử học",
+  "dm": "F: Tử học",
+  "bai": [
+   {
+    "id": "tle75",
+    "t": "Đau buồn: năm giai đoạn đúng hay sai",
+    "y": "Kübler-Ross, Stroebe, Bonanno, rối loạn đau buồn kéo dài ICD-11, continuing bonds; việc làm được"
+   },
+   {
+    "id": "tle76",
+    "t": "Đám tang và giỗ: nghi lễ giúp người sống ra sao",
+    "y": "Norton Gino 2014, cải táng miền Bắc, nghi thức tang Việt Nam, chăm sóc giảm nhẹ"
+   }
+  ]
+ },
+ {
+  "k": "dantocyhoc",
+  "nn": "21",
+  "nhom": "Dân tộc y học",
+  "dm": "F: Dân tộc y học",
+  "bai": [
+   {
+    "id": "tle77",
+    "t": "Chữa bệnh của các dân tộc nhìn từ nhân học và dược học",
+    "y": "Kleinman mô hình giải thích, 8 câu hỏi, artemisinin, thuốc người Dao, hiệu quả biểu tượng Lévi-Strauss; hội chứng văn hoá trúng gió Hinton"
+   }
+  ]
+ },
+ {
+  "k": "tghvn",
+  "nn": "21",
+  "nhom": "Tôn giáo học và nghiên cứu tín ngưỡng ở Việt Nam",
+  "dm": "F: Tôn giáo học Việt Nam",
+  "bai": [
+   {
+    "id": "tle78",
+    "t": "Người Việt nghiên cứu tôn giáo của mình: học giả và viện",
+    "y": "Cadière, Nguyễn Văn Huyên, Đào Duy Anh, Đặng Nghiêm Vạn, Ngô Đức Thịnh, Viện Nghiên cứu Tôn giáo"
+   },
+   {
+    "id": "tle79",
+    "t": "Tín ngưỡng, tôn giáo, mê tín: ba chữ và một bộ luật",
+    "y": "Luật Tín ngưỡng tôn giáo 2016, lịch sử chữ mê tín, Nghị định 95/2023, số tổ chức được công nhận"
+   },
+   {
+    "id": "tle80",
+    "t": "Thờ cúng tổ tiên: người Việt đang tin điều gì",
+    "y": "khảo sát, Jellema, Cadière, logic, Pew 2024 Đông Á"
+   }
+  ]
+ },
+ {
+  "k": "lcvutru",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf1",
+    "t": "Ngũ đạo của Aquinas đọc từng đạo",
+    "y": "năm đường trong Summa I q2 a3 nguyên văn, bản tiếng Latinh, chuỗi có thứ tự tại chỗ, Kenny phê bình, người bênh hiện nay"
+   },
+   {
+    "id": "tlf2",
+    "t": "Luận chứng Kalam đi từng bước",
+    "y": "vô hạn thực tế, khách sạn Hilbert, Big Bang, định lý BGV, phản bác"
+   },
+   {
+    "id": "tlf3",
+    "t": "Nguyên lý lý do đầy đủ và luận chứng Leibniz",
+    "y": "PSR, bế tắc tình thái của van Inwagen, sự kiện trần trụi"
+   }
+  ]
+ },
+ {
+  "k": "lcbanthe",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf4",
+    "t": "Bản thể luận tình thái: Plantinga và Gödel",
+    "y": "S5, tiền đề khả thể, định lý kiểm bằng máy của Benzmüller 2014, sụp đổ tình thái"
+   },
+   {
+    "id": "tlf5",
+    "t": "Tinh chỉnh vũ trụ: con số nào, xác suất nào",
+    "y": "hằng số vũ trụ, vấn đề chuẩn hoá, đa vũ trụ, người quan sát"
+   }
+  ]
+ },
+ {
+  "k": "lcac",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf6",
+    "t": "Cái ác về logic và lời đáp tự do ý chí của Plantinga",
+    "y": "Mackie 1955, thế giới khả hữu, đánh giá"
+   },
+   {
+    "id": "tlf7",
+    "t": "Cái ác theo chứng cứ: Rowe, thần học về hoài nghi, và đau khổ của trẻ em, động vật",
+    "y": "nai con, CORNEA, Draper"
+   },
+   {
+    "id": "tlf8",
+    "t": "Sự ẩn mình của Thượng đế",
+    "y": "Schellenberg, lời đáp"
+   }
+  ]
+ },
+ {
+  "k": "lckhac",
+  "nn": "21",
+  "nhom": "Triết học tôn giáo: các luận chứng về Thượng đế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf9",
+    "t": "Ván cược Pascal phân tích bằng lý thuyết quyết định",
+    "y": "Pensées, bốn ô, nhiều thần, vô hạn"
+   },
+   {
+    "id": "tlf10",
+    "t": "Hume bàn về phép lạ và cách tính Bayes về lời chứng",
+    "y": "Enquiry X, Earman, ca Lộ Đức quy trình y khoa"
+   },
+   {
+    "id": "tlf11",
+    "t": "Đức tin có cần bằng chứng không: Clifford, James, Plantinga, Wittgenstein",
+    "y": "duy tín, tri thức luận cải cách"
+   }
+  ]
+ },
+ {
+  "k": "ktbangoi",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf12",
+    "t": "Công đồng Nicaea 325 và cuộc tranh luận Arius",
+    "y": "nhân vật, chữ homoousios, tín biểu, sử liệu"
+   },
+   {
+    "id": "tlf13",
+    "t": "Bài toán logic của Ba Ngôi và các lời giải ngày nay",
+    "y": "xã hội, Latin, đồng nhất tương đối, bí nhiệm; filioque"
+   }
+  ]
+ },
+ {
+  "k": "ktkito",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf14",
+    "t": "Tìm Giêsu lịch sử: sử gia biết gì và biết bằng cách nào",
+    "y": "Schweitzer, tiêu chí xác thực, Josephus, Tacitus"
+   },
+   {
+    "id": "tlf15",
+    "t": "Phục sinh: lập luận của người tin và người không tin",
+    "y": "1 Cr 15, sự kiện tối thiểu, giả thuyết khác, giới hạn của sử học"
+   }
+  ]
+ },
+ {
+  "k": "ktcuudo",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf16",
+    "t": "Các thuyết chuộc tội đặt cạnh nhau",
+    "y": "chi tiết từng thuyết, văn bản gốc, lời phê"
+   },
+   {
+    "id": "tlf17",
+    "t": "Tiền định: từ Augustine tới Calvin và Arminius",
+    "y": "Dordrecht 1618, năm điểm, Molina tri thức trung gian"
+   }
+  ]
+ },
+ {
+  "k": "kttruongphai",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf18",
+    "t": "Kinh viện: Anselm, Aquinas, Scotus, Ockham",
+    "y": "phương pháp, phổ quát, ý chí"
+   },
+   {
+    "id": "tlf19",
+    "t": "Luther và Calvin: công chính bởi đức tin",
+    "y": "95 luận đề, bốn duy, bữa tiệc ly"
+   },
+   {
+    "id": "tlf20",
+    "t": "Chính Thống giáo: thần hoá, linh ảnh và Palamas",
+    "y": "theosis, icon 787, bản thể và năng lượng"
+   }
+  ]
+ },
+ {
+  "k": "kthiendai",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf21",
+    "t": "Thần học tự do và Karl Barth",
+    "y": "Schleiermacher, Harnack, Barth, Bultmann giải huyền thoại"
+   },
+   {
+    "id": "tlf22",
+    "t": "Thần học giải phóng, da đen, nữ quyền",
+    "y": "Gutiérrez, Cone, Ruether; phản ứng của Toà Thánh"
+   }
+  ]
+ },
+ {
+  "k": "kthiendai2",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf23",
+    "t": "Thần học châu Á và hội nhập văn hoá",
+    "y": "Minjung, Pieris, C. S. Song, Phan Đình Cho, lễ giỗ"
+   },
+   {
+    "id": "tlf24",
+    "t": "Thần học tiến trình và thần học mở",
+    "y": "Whitehead, Hartshorne, open theism"
+   }
+  ]
+ },
+ {
+  "k": "ktkinhthanh",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf25",
+    "t": "Phê bình văn bản: làm sao biết câu gốc",
+    "y": "thủ bản, P52, Sinaiticus, Mc 16, 1 Ga 5,7, quy tắc; bài tập"
+   },
+   {
+    "id": "tlf26",
+    "t": "Ngũ Kinh do ai viết: giả thuyết tư liệu",
+    "y": "hai truyện sáng tạo, JEDP, tình trạng hiện nay"
+   }
+  ]
+ },
+ {
+  "k": "ktkinhthanh2",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf27",
+    "t": "Vấn đề nhất lãm và nguồn Q",
+    "y": "bảng đối chiếu, hai nguồn, Farrer"
+   },
+   {
+    "id": "tlf28",
+    "t": "Sách Khải Huyền đọc trong thời của nó",
+    "y": "thể loại khải huyền, 666 và Nero (tính số bằng code), lịch sử đoán ngày"
+   }
+  ]
+ },
+ {
+  "k": "ktbitich",
+  "nn": "18",
+  "nhom": "Thần học Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf29",
+    "t": "Bí tích và Thánh Thể: các giáo hội hiểu khác nhau thế nào",
+    "y": "biến thể, hiện diện, tưởng niệm"
+   },
+   {
+    "id": "tlf30",
+    "t": "Đức Maria, các thánh và ảnh tượng: tín lý và tranh luận",
+    "y": "Ephesus 431, 1854, 1950, La Vang nguồn sử"
+   },
+   {
+    "id": "tlf31",
+    "t": "Trừ quỷ trong Công giáo: luật, nghi thức và y khoa",
+    "y": "giáo luật 1172, De exorcismis 1999, chỉ mô tả, ca Anneliese Michel như cảnh báo"
+   }
+  ]
+ },
+ {
+  "k": "phgoc",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf32",
+    "t": "Mười hai nhân duyên đọc từng mắt",
+    "y": "SN 12.2, chiều thuận nghịch, ba đời và một niệm"
+   },
+   {
+    "id": "tlf33",
+    "t": "Vô ngã và câu hỏi ai tái sinh",
+    "y": "Milinda, Pudgalavada, Parfit"
+   },
+   {
+    "id": "tlf34",
+    "t": "Kinh Kalama: Phật dạy đừng tin gì",
+    "y": "AN 3.65 nguyên văn, hiểu sai thường gặp"
+   }
+  ]
+ },
+ {
+  "k": "phluan",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf35",
+    "t": "Trung luận phẩm 24 và nhị đế đọc từng câu",
+    "y": "nguyên văn, dịch, dựng lập luận"
+   },
+   {
+    "id": "tlf36",
+    "t": "Tâm sở và lộ trình tâm trong A-tỳ-đàm Nam truyền",
+    "y": "52 tâm sở đủ bảng, 17 sát-na, so khoa học nhận thức"
+   },
+   {
+    "id": "tlf37",
+    "t": "Hữu bộ, Kinh lượng bộ, Độc tử bộ: các bộ phái cãi nhau điều gì",
+    "y": "ba đời thật có, cực vi, chủng tử"
+   }
+  ]
+ },
+ {
+  "k": "phkinh",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf38",
+    "t": "Bát-nhã Tâm kinh: từng chữ và nguồn gốc",
+    "y": "bản Huyền Trang, Nattier 1992, phản biện"
+   },
+   {
+    "id": "tlf39",
+    "t": "Kinh Pháp Hoa: bảy dụ ngôn và nhất thừa",
+    "y": "văn bản, niên đại, Nhật Liên"
+   }
+  ]
+ },
+ {
+  "k": "phkinh2",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf40",
+    "t": "Kinh Hoa Nghiêm và lưới trời Đế Thích",
+    "y": "Pháp giới, Pháp Tạng, tương nhập"
+   },
+   {
+    "id": "tlf41",
+    "t": "Kinh Kim Cang đọc theo cấu trúc phủ định",
+    "y": "bản in 868, logic A không phải A nên gọi là A"
+   }
+  ]
+ },
+ {
+  "k": "phvn",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf42",
+    "t": "Trần Nhân Tông và Thiền Trúc Lâm",
+    "y": "Cư trần lạc đạo phú, tổ, nguồn Tam tổ thực lục"
+   },
+   {
+    "id": "tlf43",
+    "t": "Phong trào chấn hưng và biến cố 1963",
+    "y": "hội Phật học, 1951, 1963 kể sử không mô tả cách, 1981"
+   }
+  ]
+ },
+ {
+  "k": "phvn2",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf44",
+    "t": "Nam tông Kinh, Nam tông Khmer và Khất sĩ",
+    "y": "Hộ Tông, Minh Đăng Quang, chùa Khmer"
+   },
+   {
+    "id": "tlf45",
+    "t": "Cúng sao, giải hạn, vong: chỗ nào có trong kinh, chỗ nào không",
+    "y": "văn bản GHPGVN, kinh, ngân sách nguồn báo"
+   }
+  ]
+ },
+ {
+  "k": "phtong",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf46",
+    "t": "Thiên Thai và Hoa Nghiêm: hai cách nhìn vạn vật là một",
+    "y": "một niệm ba nghìn, thập huyền môn"
+   },
+   {
+    "id": "tlf47",
+    "t": "Chân Ngôn: Không Hải và Mật giáo Nhật",
+    "y": "thập trụ tâm, hai mandala"
+   }
+  ]
+ },
+ {
+  "k": "phtong2",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf48",
+    "t": "Thiền Lâm Tế, Tào Động, Đạo Nguyên",
+    "y": "Chánh pháp nhãn tạng, công án và chỉ quán đả toạ"
+   },
+   {
+    "id": "tlf49",
+    "t": "Cách-lỗ và Tông-khách-ba, Ninh-mã và Đại viên mãn",
+    "y": "tranh luận tự tính, hoá thân Đạt-lai"
+   }
+  ]
+ },
+ {
+  "k": "phnay",
+  "nn": "18",
+  "nhom": "Phật học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf50",
+    "t": "Thiền chánh niệm: bằng chứng và tác dụng ngược",
+    "y": "Goyal 2014, Britton, liều, ai nên tránh"
+   },
+   {
+    "id": "tlf51",
+    "t": "Phật giáo và khoa học: hợp nhau tới đâu",
+    "y": "Lopez, Mind and Life, luân hồi, lượng tử"
+   }
+  ]
+ },
+ {
+  "k": "hgthem",
+  "nn": "18",
+  "nhom": "Thần học và khoa học Hồi giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf52",
+    "t": "Tự do và tiền định trong Hồi giáo: kasb của Ash'ari",
+    "y": "lập luận, Mu'tazila công bằng"
+   },
+   {
+    "id": "tlf53",
+    "t": "al-Ghazali và Ibn Rushd: tranh luận về nguyên nhân",
+    "y": "Tahafut, bông và lửa, Hume so sánh"
+   }
+  ]
+ },
+ {
+  "k": "hgthem2",
+  "nn": "18",
+  "nhom": "Thần học và khoa học Hồi giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf54",
+    "t": "Shia Mười hai Imam: ẩn dật, Mahdi và giáo quyền",
+    "y": "sử, wilayat al-faqih"
+   },
+   {
+    "id": "tlf55",
+    "t": "Hồi giáo của người Chăm: Bani và Islam",
+    "y": "Awal, Ramuwan, An Giang; nguồn dân tộc học"
+   }
+  ]
+ },
+ {
+  "k": "dtthem",
+  "nn": "18",
+  "nhom": "Thần học và học vấn Do Thái giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf56",
+    "t": "Maimonides: nói về Thượng đế bằng cách phủ định",
+    "y": "Guide I 51-60, logic, Crescas"
+   },
+   {
+    "id": "tlf57",
+    "t": "Sau Holocaust: còn tin được không",
+    "y": "Rubenstein, Fackenheim, Berkovits, Greenberg"
+   }
+  ]
+ },
+ {
+  "k": "agthem",
+  "nn": "18",
+  "nhom": "Triết học và thần học Ấn giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf58",
+    "t": "Shankara: thế giới là ảo hay không",
+    "y": "adhyasa, dây và rắn, phản bác Ramanuja"
+   },
+   {
+    "id": "tlf59",
+    "t": "Samkhya và Yoga của Patanjali",
+    "y": "25 thực tại đủ bảng, tám chi, luận chứng Purusha"
+   }
+  ]
+ },
+ {
+  "k": "agthem2",
+  "nn": "18",
+  "nhom": "Triết học và thần học Ấn giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf60",
+    "t": "Charvaka: người duy vật Ấn cổ cãi gì",
+    "y": "nguồn qua đối thủ, phê suy luận quy nạp"
+   },
+   {
+    "id": "tlf61",
+    "t": "Bhagavad Gita đọc theo lập luận",
+    "y": "ba con đường, bối cảnh, các cách đọc"
+   }
+  ]
+ },
+ {
+  "k": "dgthem",
+  "nn": "18",
+  "nhom": "Đạo giáo học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf62",
+    "t": "Đạo tạng và Tam Thanh, hàng thần đủ bậc",
+    "y": "ba động, bốn phụ, chư thần, nguồn"
+   },
+   {
+    "id": "tlf63",
+    "t": "Trường sinh và ngoại đan: lịch sử một sai lầm chết người",
+    "y": "hoàng đế trúng độc, Cát Hồng, hoá học; không công thức"
+   }
+  ]
+ },
+ {
+  "k": "gnthem",
+  "nn": "19",
+  "nhom": "Ngộ giáo và các đạo nhị nguyên",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf64",
+    "t": "Tin Mừng Tôma và thư viện Nag Hammadi",
+    "y": "văn bản, niên đại, tranh luận"
+   },
+   {
+    "id": "tlf65",
+    "t": "Mani giáo và ngôi chùa Thảo Am ở Tuyền Châu",
+    "y": "lịch sử, ảnh, văn bản"
+   }
+  ]
+ },
+ {
+  "k": "kbthem",
+  "nn": "19",
+  "nhom": "Kabbalah, thần bí Do Thái",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf66",
+    "t": "Mười Sefirot: từng ô một, chi tiết",
+    "y": "nguồn Zohar, Cordovero, màu, tên thần, phần thân; khác biệt giữa bản"
+   },
+   {
+    "id": "tlf67",
+    "t": "Golem, bùa hộ mệnh và Kabbalah thực hành",
+    "y": "truyền thuyết Praha, thời điểm truyện xuất hiện"
+   }
+  ]
+ },
+ {
+  "k": "tbthem",
+  "nn": "19",
+  "nhom": "Thần bí Kitô giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf68",
+    "t": "Têrêsa Avila: bảy tầng Lâu đài nội tâm",
+    "y": "từng tầng, xuất thần, dấu thử"
+   },
+   {
+    "id": "tlf69",
+    "t": "Gioan Thánh Giá: đêm tối và khác gì trầm cảm",
+    "y": "văn bản, dấu hiệu, y khoa"
+   }
+  ]
+ },
+ {
+  "k": "btthem",
+  "nn": "19",
+  "nhom": "Bí truyền phương Tây",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf70",
+    "t": "Tabula Smaragdina: 13 câu và lịch sử một văn bản",
+    "y": "bản Ả Rập, Newton dịch, giải từng câu"
+   },
+   {
+    "id": "tlf71",
+    "t": "Thuyết tương ứng: luật trên sao dưới vậy phân tích logic",
+    "y": "Agrippa, Foucault, tương tự và nguyên nhân"
+   },
+   {
+    "id": "tlf72",
+    "t": "Tam Điểm ở Việt Nam và Đông Dương",
+    "y": "sử liệu học thuật"
+   }
+  ]
+ },
+ {
+  "k": "btthem2",
+  "nn": "19",
+  "nhom": "Bí truyền phương Tây",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf73",
+    "t": "Hội Thông Thiên Học ở Việt Nam",
+    "y": "tài liệu, nhân vật, giải thể"
+   },
+   {
+    "id": "tlf74",
+    "t": "Âm nhạc, nông nghiệp và trường Steiner: điều gì đã kiểm",
+    "y": "DOK trial, Waldorf nghiên cứu"
+   },
+   {
+    "id": "tlf75",
+    "t": "Cổ Đại Tây Tạng, Shambhala và chuyện chân sư",
+    "y": "Hodgson, Lobsang Rampa, David-Neel; kiểm"
+   }
+  ]
+ },
+ {
+  "k": "gka",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm linh và huyền bí",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf76",
+    "t": "Emoto và tinh thể nước",
+    "y": "thí nghiệm mù 2006, 2008, tái lập, tự thử gạo có kiểm soát"
+   },
+   {
+    "id": "tlf77",
+    "t": "Tần số 432 và 528 Hz, sóng não, âm thanh chữa lành",
+    "y": "bằng chứng, Schumann, phép tính"
+   }
+  ]
+ },
+ {
+  "k": "gka2",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm linh và huyền bí",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf78",
+    "t": "Đá năng lượng và đá phong thủy",
+    "y": "khoáng vật học, giả định, thử mù, đá giả"
+   },
+   {
+    "id": "tlf79",
+    "t": "Ảnh hào quang và máy đo năng lượng ở hội chợ",
+    "y": "cách máy chạy, phần mềm"
+   }
+  ]
+ },
+ {
+  "k": "gkb",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm linh và huyền bí",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf80",
+    "t": "Tâm linh lượng tử: từ thí nghiệm hai khe tới lời quảng cáo",
+    "y": "quan sát là gì, mất kết hợp, tự kiểm"
+   },
+   {
+    "id": "tlf81",
+    "t": "Tự động viết, xuất thần nhập vai và channeling",
+    "y": "ideomotor, lịch sử, Helene Smith"
+   },
+   {
+    "id": "tlf82",
+    "t": "Trị liệu tiền kiếp và Weiss",
+    "y": "Spanos, ký ức giả, rủi ro"
+   }
+  ]
+ },
+ {
+  "k": "tdthem",
+  "nn": "20",
+  "nhom": "Giả khoa học về trời đất và vật lý",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf83",
+    "t": "Tam giác Bermuda và các vùng đất lạ",
+    "y": "Kusche, số liệu Lloyd, hấp dẫn"
+   },
+   {
+    "id": "tlf84",
+    "t": "Dự báo động đất, chim thú báo trước, mây động đất",
+    "y": "USGS, xác suất, Woith 2018"
+   },
+   {
+    "id": "tlf85",
+    "t": "Thuyết hẹn hò thiên thể: Velikovsky, Planet X",
+    "y": "phê"
+   }
+  ]
+ },
+ {
+  "k": "yhthem",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf86",
+    "t": "Giác hơi, cạo gió",
+    "y": "bằng chứng, rủi ro, ngộ nhận"
+   },
+   {
+    "id": "tlf87",
+    "t": "Cấy chỉ, diện chẩn, thập chỉ đạo ở Việt Nam",
+    "y": "nguồn, tình trạng pháp lý, bằng chứng"
+   },
+   {
+    "id": "tlf88",
+    "t": "Bài thuốc gia truyền và quảng cáo thần y",
+    "y": "ca bị phạt, cách kiểm giấy phép từng bước"
+   }
+  ]
+ },
+ {
+  "k": "yhthem2",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf89",
+    "t": "Ung thư và phương pháp thay thế: số liệu sống còn",
+    "y": "Johnson 2018, Gerson, ca Việt Nam"
+   },
+   {
+    "id": "tlf90",
+    "t": "Mật ong, giấm táo, chanh, tỏi: trị bệnh được gì",
+    "y": "tổng quan từng thứ"
+   },
+   {
+    "id": "tlf91",
+    "t": "Vắc-xin và tự kỷ: một nghiên cứu gian lận",
+    "y": "Wakefield, Hviid 2019, logic"
+   }
+  ]
+ },
+ {
+  "k": "yhthem3",
+  "nn": "20",
+  "nhom": "Y học thay thế",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf92",
+    "t": "Hoa Bach và liệu pháp mùi hương",
+    "y": "Ernst 2010, Cochrane, ngộ độc"
+   },
+   {
+    "id": "tlf93",
+    "t": "Nước ion kiềm và nước hydro",
+    "y": "pH tính bằng code, dạ dày, thận"
+   }
+  ]
+ },
+ {
+  "k": "ttthem",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm trí và tính cách",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf94",
+    "t": "MBTI kiểm bằng số liệu",
+    "y": "độ tin cậy, phân phối, so Big Five"
+   },
+   {
+    "id": "tlf95",
+    "t": "Nhóm máu và tính cách",
+    "y": "lịch sử 1927, Nhật Hàn, Nawata"
+   }
+  ]
+ },
+ {
+  "k": "ttthem2",
+  "nn": "20",
+  "nhom": "Giả khoa học về tâm trí và tính cách",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf96",
+    "t": "Mozart làm trẻ thông minh, kích hoạt não giữa, đọc sách bằng tay",
+    "y": "ca Việt Nam, kiểm bịt mắt"
+   },
+   {
+    "id": "tlf97",
+    "t": "Bói chữ ký, chữ viết và nét mặt trên mạng",
+    "y": "meta-analysis, tòa án"
+   }
+  ]
+ },
+ {
+  "k": "gsthem",
+  "nn": "20",
+  "nhom": "Giả sử học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlf98",
+    "t": "Atlantis: từ Plato tới Donnelly",
+    "y": "nguyên văn, địa chất, cách đọc"
+   },
+   {
+    "id": "tlf99",
+    "t": "Kim tự tháp và người ngoài hành tinh",
+    "y": "nhật ký Merer, đo đạc, kỹ thuật"
+   }
+  ]
+ },
+ {
+  "k": "vnthem",
+  "nn": "20",
+  "nhom": "Giả khoa học tâm linh ở Việt Nam",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg1",
+    "t": "Gọi vong, áp vong: chuyện gì xảy ra",
+    "y": "ca chùa Ba Vàng 2019, văn bản xử lý, tâm lý"
+   },
+   {
+    "id": "tlg2",
+    "t": "Hội thánh và giáo phái bị cảnh báo: nhận diện hành vi kiểm soát",
+    "y": "văn bản Ban Tôn giáo, tiêu chí hành vi, công bằng"
+   }
+  ]
+ },
+ {
+  "k": "vnthem2",
+  "nn": "20",
+  "nhom": "Giả khoa học tâm linh ở Việt Nam",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg3",
+    "t": "Trục vong, chữa bệnh âm: khi người bệnh bị chậm chữa",
+    "y": "ca có nguồn, dấu hiệu y khoa cần đi khám"
+   },
+   {
+    "id": "tlg4",
+    "t": "Dạy làm giàu, vũ trụ, nhân số cho trẻ: thị trường chữa lành bằng số liệu",
+    "y": "nguồn báo, luật quảng cáo"
+   }
+  ]
+ },
+ {
+  "k": "clthem",
+  "nn": "23",
+  "nhom": "Cận tâm lý học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg5",
+    "t": "Rhine và số liệu Pearce Pratt đọc lại",
+    "y": "số đúng, Hansel, tính xác suất code"
+   },
+   {
+    "id": "tlg6",
+    "t": "Đồng cốt trước ống kính: Palladino, Home, chị em Fox",
+    "y": "sử, cách thử, thú nhận 1888"
+   },
+   {
+    "id": "tlg7",
+    "t": "Máy số ngẫu nhiên và Dự án Ý thức Toàn cầu",
+    "y": "GCP, 11/9, chọn cửa sổ"
+   }
+  ]
+ },
+ {
+  "k": "clthem2",
+  "nn": "23",
+  "nhom": "Cận tâm lý học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg8",
+    "t": "Khảo sát ảo giác 1894 và điềm báo người thân mất",
+    "y": "Census, trùng hợp tính bằng code"
+   },
+   {
+    "id": "tlg9",
+    "t": "Đồng cốt có biết điều không thể biết: các thử nghiệm bịt mắt",
+    "y": "Schwartz, O'Keeffe Wiseman, Beischel"
+   }
+  ]
+ },
+ {
+  "k": "ctthem",
+  "nn": "23",
+  "nhom": "Cận tử và sự sống sau chết",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg10",
+    "t": "Ca Pam Reynolds và những ca hay được dẫn",
+    "y": "mốc thời gian, Woerlee, Holden"
+   },
+   {
+    "id": "tlg11",
+    "t": "Cận tử ở châu Á và Việt Nam: khác gì phương Tây",
+    "y": "Osis Haraldsson, Thái, Trung Quốc; văn hoá"
+   }
+  ]
+ },
+ {
+  "k": "ctthem2",
+  "nn": "23",
+  "nhom": "Cận tử và sự sống sau chết",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg12",
+    "t": "Tỉnh táo lúc cuối đời",
+    "y": "terminal lucidity Nahm, nghiên cứu, an ủi người nhà"
+   },
+   {
+    "id": "tlg13",
+    "t": "Người chết hiện về với tang quyến: bình thường hay bất thường",
+    "y": "Rees 1971, Castelnovo 2015"
+   }
+  ]
+ },
+ {
+  "k": "hmthem",
+  "nn": "23",
+  "nhom": "Hồn ma và săn ma",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg14",
+    "t": "Poltergeist: Enfield và Columbus",
+    "y": "ca, trẻ em, bằng chứng"
+   },
+   {
+    "id": "tlg15",
+    "t": "Hạ âm, từ trường, khí CO: ba nghi phạm vật lý",
+    "y": "từng thí nghiệm, lặp lại"
+   },
+   {
+    "id": "tlg16",
+    "t": "Ma trong tâm thức Việt: từ cô hồn tới ma da, ma trành",
+    "y": "văn bản, dân tộc học"
+   }
+  ]
+ },
+ {
+  "k": "ufthem",
+  "nn": "23",
+  "nhom": "UFO học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg17",
+    "t": "Roswell theo tài liệu",
+    "y": "Mogul, báo cáo Không quân 1994, 1997"
+   },
+   {
+    "id": "tlg18",
+    "t": "Các video của Hải quân Mỹ phân tích từng cái",
+    "y": "FLIR, Gimbal, Go Fast tính bằng code, AARO"
+   },
+   {
+    "id": "tlg19",
+    "t": "Phương trình Drake và nghịch lý Fermi",
+    "y": "tính code, Sandberg 2018"
+   }
+  ]
+ },
+ {
+  "k": "svthem",
+  "nn": "23",
+  "nhom": "Sinh vật học huyền bí",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg20",
+    "t": "Nessie qua 90 năm bằng chứng",
+    "y": "ảnh 1934, sonar, eDNA"
+   },
+   {
+    "id": "tlg21",
+    "t": "Yeti và Bigfoot qua ADN",
+    "y": "Sykes, Lindqvist 2017, phim Patterson"
+   },
+   {
+    "id": "tlg22",
+    "t": "Loài thật từng bị coi là chuyện kể: sao la, okapi, mực khổng lồ",
+    "y": "cách một loài được công nhận"
+   }
+  ]
+ },
+ {
+  "k": "hnthem",
+  "nn": "21",
+  "nhom": "Nhân học tôn giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg23",
+    "t": "Hồn linh, mana, tô-tem: ba ý tưởng đầu tiên và số phận",
+    "y": "Tylor, Codrington, Durkheim, phê"
+   },
+   {
+    "id": "tlg24",
+    "t": "Phù thuỷ và lời buộc tội: Azande và ngày nay",
+    "y": "Evans-Pritchard, kho thóc sập, hậu quả săn phù thuỷ"
+   }
+  ]
+ },
+ {
+  "k": "hnthem2",
+  "nn": "21",
+  "nhom": "Nhân học tôn giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg25",
+    "t": "Frazer và hai luật của ma thuật",
+    "y": "giống sinh giống, lây lan, Rozin thí nghiệm"
+   },
+   {
+    "id": "tlg26",
+    "t": "Lên đồng dưới mắt nhân học",
+    "y": "Fjelstad, Nguyễn Thị Hiền, Endres, Ngô Đức Thịnh"
+   }
+  ]
+ },
+ {
+  "k": "ntthem",
+  "nn": "21",
+  "nhom": "Khoa học nhận thức về tôn giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg27",
+    "t": "Vì sao tin có linh hồn: trực giác nhị nguyên",
+    "y": "Bloom, Bering, phê văn hoá"
+   },
+   {
+    "id": "tlg28",
+    "t": "Nghi lễ làm bớt lo thế nào",
+    "y": "Lang 2015, Xygalatas, Legare"
+   }
+  ]
+ },
+ {
+  "k": "tgthem",
+  "nn": "21",
+  "nhom": "Tôn giáo học và nghiên cứu tín ngưỡng ở Việt Nam",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg29",
+    "t": "Léopold Cadière và cây đa tín ngưỡng Việt",
+    "y": "văn bản, luận điểm"
+   },
+   {
+    "id": "tlg30",
+    "t": "Tam giáo đồng nguyên: có thật hay khung của học giả",
+    "y": "sử, phê"
+   }
+  ]
+ },
+ {
+  "k": "tgthem2",
+  "nn": "21",
+  "nhom": "Tôn giáo học và nghiên cứu tín ngưỡng ở Việt Nam",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg31",
+    "t": "Số liệu tôn giáo Việt Nam: đếm ai, đếm thế nào",
+    "y": "Tổng điều tra 2009, 2019, Ban Tôn giáo, chênh lệch và lý do"
+   },
+   {
+    "id": "tlg32",
+    "t": "Tín ngưỡng thờ Mẫu trong nghiên cứu và UNESCO 2016",
+    "y": "hồ sơ, tranh luận"
+   }
+  ]
+ },
+ {
+  "k": "tkthem",
+  "nn": "21",
+  "nhom": "Thần kinh học tôn giáo",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg33",
+    "t": "Mũ của Chúa: Persinger và lần thử mù Thuỵ Điển",
+    "y": "Granqvist 2005, chi tiết"
+   },
+   {
+    "id": "tlg34",
+    "t": "Động kinh, Phaolô và Jeanne d'Arc: chẩn đoán người đã khuất",
+    "y": "logic chẩn đoán hồi cứu"
+   }
+  ]
+ },
+ {
+  "k": "ytthem",
+  "nn": "21",
+  "nhom": "Nghiên cứu ý thức",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg35",
+    "t": "Mơ tỉnh: học thế nào, bằng chứng gì",
+    "y": "MILD nghiên cứu Aspy, tín hiệu mắt, an toàn"
+   },
+   {
+    "id": "tlg36",
+    "t": "Xuất thần và nhập đồng trong phòng thí nghiệm",
+    "y": "EEG Bali Oohashi, Peres 2012, phân ly"
+   }
+  ]
+ },
+ {
+  "k": "tuthem",
+  "nn": "21",
+  "nhom": "Tử học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg37",
+    "t": "Rối loạn đau buồn kéo dài: khi nào cần giúp",
+    "y": "ICD-11, DSM-5-TR, trị liệu, đường tìm giúp ở Việt Nam"
+   },
+   {
+    "id": "tlg38",
+    "t": "Cải táng, đốt vàng mã, 49 ngày: nguồn gốc và ý nghĩa",
+    "y": "văn bản, nghiên cứu, số liệu"
+   }
+  ]
+ },
+ {
+  "k": "tmthem",
+  "nn": "21",
+  "nhom": "Thần thoại học so sánh",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg39",
+    "t": "Lévi-Strauss phân tích một truyện từng bước",
+    "y": "cặp đối lập, áp Sơn Tinh Thuỷ Tinh, phê"
+   },
+   {
+    "id": "tlg40",
+    "t": "Hành trình người anh hùng: Campbell đúng tới đâu",
+    "y": "17 chặng, phê dân gian học, Thánh Gióng"
+   },
+   {
+    "id": "tlg41",
+    "t": "Cây phả hệ truyện: khi sinh học đo thần thoại",
+    "y": "d'Huy, da Silva Tehrani 2016, giới hạn"
+   }
+  ]
+ },
+ {
+  "k": "flthem",
+  "nn": "21",
+  "nhom": "Folklore học",
+  "dm": "bài con đào sâu, không lặp bài nền cùng nhóm",
+  "bai": [
+   {
+    "id": "tlg42",
+    "t": "Tấm Cám và 1.000 cô Lọ Lem",
+    "y": "bản Trung Quốc Diệp Hạn, Chăm Kajong Halek, so sánh"
+   },
+   {
+    "id": "tlg43",
+    "t": "Kiểm một chuyện ma lan trên mạng từng bước",
+    "y": "tìm ảnh ngược, thời gian, nguồn đầu; ca Việt Nam"
+   }
+  ]
+ }
+]

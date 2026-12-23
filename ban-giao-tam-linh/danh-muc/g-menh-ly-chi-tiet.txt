@@ -1,0 +1,570 @@
+@ G1 | Hindu astrology | https://en.wikipedia.org/wiki/Hindu_astrology | Wikipedia
+@ G2 | List of Nakshatras | https://en.wikipedia.org/wiki/List_of_Nakshatras | Wikipedia
+@ G3 | Dasha (astrology) | https://en.wikipedia.org/wiki/Dasha_(astrology) | Wikipedia
+@ G4 | FPT Shop: Các thuật ngữ trong tử vi | https://fptshop.com.vn/tin-tuc/for-gamers/cac-thuat-ngu-trong-tu-vi-205931 | trang thương mại
+@ G5 | Nguyễn Hiến Lê: Kinh dịch - Đạo của người quân tử | https://thuvienlamdong.org.vn/Files/Books/53115.pdf | sách, thư viện tỉnh Lâm Đồng
+@ G6 | Sexagenary cycle | https://en.wikipedia.org/wiki/Sexagenary_cycle | Wikipedia
+@ G7 | Hoàng Hà Mobile: Làm sao để biết mình mệnh gì | https://hoanghamobile.com/tin-tuc/lam-sao-de-biet-minh-menh-gi/ | trang thương mại
+@ G8 | Master Sean Chan: Cách đọc bản đồ Kỳ Môn Độn Giáp | https://www.masterseanchan.com/vi/blog/cach-doc-ban-do-qi-men-dun-jia-huong-dan-tung-buoc-danh-cho-nguoi-moi-bat-dau/ | blog người hành nghề
+@ G9 | Master Sean Chan: BaZi auxiliary star matrix | https://www.masterseanchan.com/bazi-aux-star-day-master-matrix/ | blog người hành nghề
+@ G10 | Master Sean Chan: Thập thần trong BaZi | https://www.masterseanchan.com/vi/blog/thap-than-trong-bazi-cach-thuc-phan-loai-tinh/ | blog người hành nghề
+@ G11 | List of hexagrams of the I Ching | https://en.wikipedia.org/wiki/List_of_hexagrams_of_the_I_Ching | Wikipedia
+@ G12 | stem-branch: Mystery Gates | https://h4x0r.github.io/stem-branch/mystery-gates | tài liệu phần mềm lịch pháp
+@ G13 | Twenty-Eight Mansions | https://en.wikipedia.org/wiki/Twenty-Eight_Mansions | Wikipedia
+@ G14 | Luopan | https://en.wikipedia.org/wiki/Luopan | Wikipedia
+@ G15 | Flying Star Feng Shui | https://en.wikipedia.org/wiki/Flying_Star_Feng_Shui | Wikipedia
+# Đơn vị nhỏ của mệnh lý Á Đông và Ấn Độ
+## Tử vi đẩu số: các sao và cung | 紫微斗數 | chi tiết các cung, sao trong lá số tử vi | G4,G12
+### 12 cung tử vi |  | mười hai mảng đời sống | G4
+- Cung Mệnh |  | bản chất, tính cách | G4
+- Cung Phụ mẫu |  | quan hệ cha mẹ | G4
+- Cung Phúc đức |  | phúc phần, nền tảng gia đình | G4
+- Cung Điền trạch |  | nhà cửa, tài sản | G4
+- Cung Quan lộc |  | công danh, sự nghiệp | G4
+- Cung Nô bộc |  | quan hệ xã hội, bạn bè | G4
+- Cung Thiên di |  | môi trường bên ngoài | G4
+- Cung Tật ách |  | sức khoẻ | G4
+- Cung Tài bạch |  | tài chính, thu nhập | G4
+- Cung Tử tức |  | con cái | G4
+- Cung Phu thê |  | hôn nhân | G4
+- Cung Huynh đệ |  | anh chị em | G4
+### 14 chính tinh |  | mười bốn sao chính | G4
+- Tử Vi |  | quyền lực, địa vị | G4
+- Thiên Cơ |  | trí tuệ, linh hoạt | G4
+- Thái Dương |  | năng lượng, danh tiếng | G4
+- Vũ Khúc |  | tài chính, quản lý | G4
+- Thiên Đồng |  | nhẹ nhàng, linh hoạt | G4
+- Liêm Trinh |  | kỷ luật, nguyên tắc | G4
+- Thiên Phủ |  | tài sản, ổn định | G4
+- Thái Âm |  | cảm xúc, tài lộc | G4
+- Tham Lang |  | ham muốn, sáng tạo | G4
+- Cự Môn |  | giao tiếp, tranh luận | G4
+- Thiên Tướng |  | hỗ trợ, trách nhiệm | G4
+- Thiên Lương |  | phúc đức, che chở | G4
+- Thất Sát (sao tử vi) |  | mạnh mẽ, thử thách | G4
+- Phá Quân |  | thay đổi, đột phá | G4
+### Phụ tinh |  | các sao phụ | G4
+- Lộc Tồn |  | tài lộc ổn định | G4
+- Kình Dương |  | tăng xung đột | G4
+- Đà La |  | gây chậm trễ | G4
+- Văn Xương |  | liên quan học hành | G4
+- Văn Khúc |  | liên quan nghệ thuật | G4
+### Tứ hoá |  | bốn biến hoá của sao | G4
+- Hoá Lộc |  | mang lại tài lộc | G4
+- Hoá Quyền |  | nâng cao quyền lực | G4
+- Hoá Khoa |  | nâng cao học vấn | G4
+- Hoá Kỵ |  | tạo trở ngại | G4
+### Vận hạn tử vi |  | các khoảng thời gian luận đoán | G4
+- Đại vận |  | chu kỳ 10 năm | G4
+- Tiểu vận |  | chu kỳ 1 năm | G4
+- Lưu niên |  | ảnh hưởng theo năm | G4
+- Lưu nguyệt |  | ảnh hưởng theo tháng | G4
+### Trạng thái sao và thế cung |  |  | G4
+- Miếu |  | vị trí mạnh của sao | G4
+- Vượng |  | trạng thái tốt | G4
+- Đắc địa |  | phát huy tối đa | G4
+- Hãm |  | trạng thái yếu | G4
+- Tam hợp |  | ba cung hỗ trợ nhau | G4
+- Xung chiếu |  | hai cung đối diện | G4
+## Can chi và bát tự: các đơn vị | 干支, 四柱八字 | bộ ký hiệu năm tháng ngày giờ dùng trong xem mệnh | G6,G9,G10
+### Ngũ hành |  | năm hành gắn với thiên can | G6
+- Hành Mộc |  | Giáp, Ất | G6
+- Hành Hoả |  | Bính, Đinh | G6
+- Hành Thổ |  | Mậu, Kỷ | G6
+- Hành Kim |  | Canh, Tân | G6
+- Hành Thuỷ |  | Nhâm, Quý | G6
+### 10 thiên can | 天干 |  | G6
+- Can Giáp | 甲 | dương Mộc | G6
+- Can Ất | 乙 | âm Mộc | G6
+- Can Bính | 丙 | dương Hoả | G6
+- Can Đinh | 丁 | âm Hoả | G6
+- Can Mậu | 戊 | dương Thổ | G6
+- Can Kỷ | 己 | âm Thổ | G6
+- Can Canh | 庚 | dương Kim | G6
+- Can Tân | 辛 | âm Kim | G6
+- Can Nhâm | 壬 | dương Thuỷ | G6
+- Can Quý | 癸 | âm Thuỷ | G6
+### 12 địa chi | 地支 |  | G6
+- Chi Tý | 子 | con chuột | G6
+- Chi Sửu | 丑 | con trâu (Trung Quốc: bò) | G6
+- Chi Dần | 寅 | con hổ | G6
+- Chi Mão | 卯 | con mèo (Trung Quốc: thỏ) | G6
+- Chi Thìn | 辰 | con rồng | G6
+- Chi Tỵ | 巳 | con rắn | G6
+- Chi Ngọ | 午 | con ngựa | G6
+- Chi Mùi | 未 | con dê | G6
+- Chi Thân | 申 | con khỉ | G6
+- Chi Dậu | 酉 | con gà | G6
+- Chi Tuất | 戌 | con chó | G6
+- Chi Hợi | 亥 | con lợn | G6
+### 30 nạp âm và 60 hoa giáp | 六十甲子 | mỗi nạp âm ứng với hai tổ hợp can chi | G6,G7
+- Hải Trung Kim |  | mệnh Kim | G7
+-- Giáp Tý | 甲子 | thứ 1 trong vòng 60 | G6,G7
+-- Ất Sửu | 乙丑 | thứ 2 trong vòng 60 | G6,G7
+- Lư Trung Hoả |  | mệnh Hoả | G7
+-- Bính Dần | 丙寅 | thứ 3 trong vòng 60 | G6,G7
+-- Đinh Mão | 丁卯 | thứ 4 trong vòng 60 | G6,G7
+- Đại Lâm Mộc |  | mệnh Mộc | G7
+-- Mậu Thìn | 戊辰 | thứ 5 trong vòng 60 | G6,G7
+-- Kỷ Tỵ | 己巳 | thứ 6 trong vòng 60 | G6,G7
+- Lộ Bàng Thổ |  | mệnh Thổ | G7
+-- Canh Ngọ | 庚午 | thứ 7 trong vòng 60 | G6,G7
+-- Tân Mùi | 辛未 | thứ 8 trong vòng 60 | G6,G7
+- Kiếm Phong Kim |  | mệnh Kim | G7
+-- Nhâm Thân | 壬申 | thứ 9 trong vòng 60 | G6,G7
+-- Quý Dậu | 癸酉 | thứ 10 trong vòng 60 | G6,G7
+- Sơn Đầu Hoả |  | mệnh Hoả | G7
+-- Giáp Tuất | 甲戌 | thứ 11 trong vòng 60 | G6,G7
+-- Ất Hợi | 乙亥 | thứ 12 trong vòng 60 | G6,G7
+- Giản Hạ Thuỷ |  | mệnh Thuỷ | G7
+-- Bính Tý | 丙子 | thứ 13 trong vòng 60 | G6,G7
+-- Đinh Sửu | 丁丑 | thứ 14 trong vòng 60 | G6,G7
+- Thành Đầu Thổ |  | mệnh Thổ | G7
+-- Mậu Dần | 戊寅 | thứ 15 trong vòng 60 | G6,G7
+-- Kỷ Mão | 己卯 | thứ 16 trong vòng 60 | G6,G7
+- Bạch Lạp Kim |  | mệnh Kim | G7
+-- Canh Thìn | 庚辰 | thứ 17 trong vòng 60 | G6,G7
+-- Tân Tỵ | 辛巳 | thứ 18 trong vòng 60 | G6,G7
+- Dương Liễu Mộc |  | mệnh Mộc | G7
+-- Nhâm Ngọ | 壬午 | thứ 19 trong vòng 60 | G6,G7
+-- Quý Mùi | 癸未 | thứ 20 trong vòng 60 | G6,G7
+- Tuyền Trung Thuỷ |  | mệnh Thuỷ | G7
+-- Giáp Thân | 甲申 | thứ 21 trong vòng 60 | G6,G7
+-- Ất Dậu | 乙酉 | thứ 22 trong vòng 60 | G6,G7
+- Ốc Thượng Thổ |  | mệnh Thổ | G7
+-- Bính Tuất | 丙戌 | thứ 23 trong vòng 60 | G6,G7
+-- Đinh Hợi | 丁亥 | thứ 24 trong vòng 60 | G6,G7
+- Tích Lịch Hoả |  | mệnh Hoả | G7
+-- Mậu Tý | 戊子 | thứ 25 trong vòng 60 | G6,G7
+-- Kỷ Sửu | 己丑 | thứ 26 trong vòng 60 | G6,G7
+- Tùng Bách Mộc |  | mệnh Mộc | G7
+-- Canh Dần | 庚寅 | thứ 27 trong vòng 60 | G6,G7
+-- Tân Mão | 辛卯 | thứ 28 trong vòng 60 | G6,G7
+- Trường Lưu Thuỷ |  | mệnh Thuỷ | G7
+-- Nhâm Thìn | 壬辰 | thứ 29 trong vòng 60 | G6,G7
+-- Quý Tỵ | 癸巳 | thứ 30 trong vòng 60 | G6,G7
+- Sa Trung Kim |  | mệnh Kim | G7
+-- Giáp Ngọ | 甲午 | thứ 31 trong vòng 60 | G6,G7
+-- Ất Mùi | 乙未 | thứ 32 trong vòng 60 | G6,G7
+- Sơn Hạ Hoả |  | mệnh Hoả | G7
+-- Bính Thân | 丙申 | thứ 33 trong vòng 60 | G6,G7
+-- Đinh Dậu | 丁酉 | thứ 34 trong vòng 60 | G6,G7
+- Bình Địa Mộc |  | mệnh Mộc | G7
+-- Mậu Tuất | 戊戌 | thứ 35 trong vòng 60 | G6,G7
+-- Kỷ Hợi | 己亥 | thứ 36 trong vòng 60 | G6,G7
+- Bích Thượng Thổ |  | mệnh Thổ | G7
+-- Canh Tý | 庚子 | thứ 37 trong vòng 60 | G6,G7
+-- Tân Sửu | 辛丑 | thứ 38 trong vòng 60 | G6,G7
+- Kim Bạch Kim |  | mệnh Kim | G7
+-- Nhâm Dần | 壬寅 | thứ 39 trong vòng 60 | G6,G7
+-- Quý Mão | 癸卯 | thứ 40 trong vòng 60 | G6,G7
+- Phú Đăng Hoả |  | mệnh Hoả | G7
+-- Giáp Thìn | 甲辰 | thứ 41 trong vòng 60 | G6,G7
+-- Ất Tỵ | 乙巳 | thứ 42 trong vòng 60 | G6,G7
+- Thiên Hà Thuỷ |  | mệnh Thuỷ | G7
+-- Bính Ngọ | 丙午 | thứ 43 trong vòng 60 | G6,G7
+-- Đinh Mùi | 丁未 | thứ 44 trong vòng 60 | G6,G7
+- Đại Trạch Thổ |  | mệnh Thổ | G7
+-- Mậu Thân | 戊申 | thứ 45 trong vòng 60 | G6,G7
+-- Kỷ Dậu | 己酉 | thứ 46 trong vòng 60 | G6,G7
+- Thoa Xuyến Kim |  | mệnh Kim | G7
+-- Canh Tuất | 庚戌 | thứ 47 trong vòng 60 | G6,G7
+-- Tân Hợi | 辛亥 | thứ 48 trong vòng 60 | G6,G7
+- Tang Đố Mộc |  | mệnh Mộc | G7
+-- Nhâm Tý | 壬子 | thứ 49 trong vòng 60 | G6,G7
+-- Quý Sửu | 癸丑 | thứ 50 trong vòng 60 | G6,G7
+- Đại Khê Thuỷ |  | mệnh Thuỷ | G7
+-- Giáp Dần | 甲寅 | thứ 51 trong vòng 60 | G6,G7
+-- Ất Mão | 乙卯 | thứ 52 trong vòng 60 | G6,G7
+- Sa Trung Thổ |  | mệnh Thổ | G7
+-- Bính Thìn | 丙辰 | thứ 53 trong vòng 60 | G6,G7
+-- Đinh Tỵ | 丁巳 | thứ 54 trong vòng 60 | G6,G7
+- Thiên Thượng Hoả |  | mệnh Hoả | G7
+-- Mậu Ngọ | 戊午 | thứ 55 trong vòng 60 | G6,G7
+-- Kỷ Mùi | 己未 | thứ 56 trong vòng 60 | G6,G7
+- Thạch Lựu Mộc |  | mệnh Mộc | G7
+-- Canh Thân | 庚申 | thứ 57 trong vòng 60 | G6,G7
+-- Tân Dậu | 辛酉 | thứ 58 trong vòng 60 | G6,G7
+- Đại Hải Thuỷ |  | mệnh Thuỷ | G7
+-- Nhâm Tuất | 壬戌 | thứ 59 trong vòng 60 | G6,G7
+-- Quý Hợi | 癸亥 | thứ 60 trong vòng 60 | G6,G7
+### Thập thần | 十神 | mười quan hệ với can ngày | G10
+- Chính Ấn | 正印 | hỗ trợ truyền thống, mẹ, học vấn | G10
+- Thiên Ấn | 偏印 | kiến thức phi truyền thống, trực giác | G10
+- Tỷ Kiên | 比肩 | bạn ngang hàng, sự tự tin | G10
+- Kiếp Tài | 劫财 | cạnh tranh, hiếu thắng | G10
+- Thực Thần | 食神 | năng khiếu nghệ thuật, tận hưởng | G10
+- Thương Quan | 伤官 | nổi loạn, nhanh trí | G10
+- Chính Tài | 正财 | thu nhập ổn định, tiết kiệm | G10
+- Thiên Tài | 偏财 | vận may bất ngờ, nhạy kinh doanh | G10
+- Chính Quan | 正官 | chính trực, trật tự, luật pháp | G10
+- Thất Sát (thập thần) | 七杀 | áp lực, biến động | G10
+### Thần sát bát tự | 神煞 | các sao phụ trong lá số bát tự | G9
+- Thiên Ất quý nhân | 天乙貴人 | người giúp đỡ đúng lúc | G9
+- Lộc thần | 祿神 | năng lượng đến độ chín | G9
+- Thiên đức | 天德 | che chở, giảm điều xấu | G9
+- Đào hoa | 桃花 | sức hút tình cảm, giao tế | G9
+- Dịch mã | 驛馬 | di chuyển, thay đổi | G9
+- Văn Xương quý nhân | 文昌貴人 | năng khiếu học thuật | G9
+- Hoa cái | 華蓋 | thông minh, nghệ thuật, dễ cô độc | G9
+- Kiếp sát | 劫煞 | rủi ro hùn hạp, tiền bạc | G9
+- Khôi Canh quý nhân | 魁罡貴人 | sắc sảo, có uy | G9
+- Thiên hỷ | 天喜 | chuyện vui như cưới, sinh nở | G9
+## Kinh Dịch: từng quẻ | 易經 | sách bói và triết lý cổ, xếp thành 64 quẻ | G5,G11
+### Bát quái (8 quẻ đơn) | 八卦 |  | G5,G11
+- Quẻ Càn | 乾 | trời, cứng mạnh | G5,G11
+- Quẻ Khôn | 坤 | đất, nhu thuận | G5,G11
+- Quẻ Chấn | 震 | sấm, động | G5,G11
+- Quẻ Tốn | 巽 | gió, vào | G5,G11
+- Quẻ Khảm | 坎 | nước, hiểm trở | G5,G11
+- Quẻ Ly | 離 | lửa, sáng | G5,G11
+- Quẻ Cấn | 艮 | núi, yên tĩnh | G5,G11
+- Quẻ Đoài | 兌 | đầm, vui vẻ | G5,G11
+### 64 quẻ kép | 六十四卦 | theo thứ tự Văn Vương | G11
+- Thuần Càn | 乾 | quẻ 1: sáng tạo | G5,G11
+- Thuần Khôn | 坤 | quẻ 2: tiếp nhận | G5,G11
+- Thuỷ Lôi Truân | 屯 | quẻ 3: khó khăn lúc đầu | G5,G11
+- Sơn Thuỷ Mông | 蒙 | quẻ 4: non dại | G5,G11
+- Thuỷ Thiên Nhu | 需 | quẻ 5: chờ đợi | G5,G11
+- Thiên Thuỷ Tụng | 訟 | quẻ 6: tranh chấp | G5,G11
+- Địa Thuỷ Sư | 師 | quẻ 7: quân đội | G5,G11
+- Thuỷ Địa Tỷ | 比 | quẻ 8: gắn bó | G11
+- Phong Thiên Tiểu Súc | 小畜 | quẻ 9: chế ngự nhỏ | G11
+- Thiên Trạch Lý | 履 | quẻ 10: giẫm bước | G11
+- Địa Thiên Thái | 泰 | quẻ 11: yên ổn | G5,G11
+- Thiên Địa Bĩ | 否 | quẻ 12: bế tắc | G5,G11
+- Thiên Hoả Đồng Nhân | 同人 | quẻ 13: chung lòng với người | G11
+- Hoả Thiên Đại Hữu | 大有 | quẻ 14: có nhiều | G5,G11
+- Địa Sơn Khiêm | 謙 | quẻ 15: khiêm nhường | G11
+- Lôi Địa Dự | 豫 | quẻ 16: hứng khởi | G11
+- Trạch Lôi Tuỳ | 隨 | quẻ 17: đi theo | G11
+- Sơn Phong Cổ | 蠱 | quẻ 18: sửa điều hư hỏng | G5,G11
+- Địa Trạch Lâm | 臨 | quẻ 19: đến gần | G5,G11
+- Phong Địa Quan | 觀 | quẻ 20: xem xét | G5,G11
+- Hoả Lôi Phệ Hạp | 噬嗑 | quẻ 21: cắn đứt | G11
+- Sơn Hoả Bí | 賁 | quẻ 22: vẻ đẹp | G11
+- Sơn Địa Bác | 剝 | quẻ 23: bong rã | G5,G11
+- Địa Lôi Phục | 復 | quẻ 24: trở lại | G5,G11
+- Thiên Lôi Vô Vọng | 无妄 | quẻ 25: vô tư, không dối | G11
+- Sơn Thiên Đại Súc | 大畜 | quẻ 26: chế ngự lớn | G5,G11
+- Sơn Lôi Di | 頤 | quẻ 27: khoé miệng | G11
+- Trạch Phong Đại Quá | 大過 | quẻ 28: vượt trội lớn | G11
+- Thuần Khảm | 坎 | quẻ 29: nước sâu | G11
+- Thuần Ly | 離 | quẻ 30: lửa bám | G11
+- Trạch Sơn Hàm | 咸 | quẻ 31: ảnh hưởng, cảm ứng | G11
+- Lôi Phong Hằng | 恆 | quẻ 32: lâu bền | G5,G11
+- Thiên Sơn Độn | 遯 | quẻ 33: rút lui | G5,G11
+- Lôi Thiên Đại Tráng | 大壯 | quẻ 34: sức mạnh lớn | G11
+- Hoả Địa Tấn | 晉 | quẻ 35: tiến lên | G5,G11
+- Địa Hoả Minh Di | 明夷 | quẻ 36: ánh sáng bị che | G5,G11
+- Phong Hoả Gia Nhân | 家人 | quẻ 37: gia đình | G11
+- Hoả Trạch Khuê | 睽 | quẻ 38: đối nghịch | G11
+- Thuỷ Sơn Kiển | 蹇 | quẻ 39: trở ngại | G11
+- Lôi Thuỷ Giải | 解 | quẻ 40: giải thoát | G11
+- Sơn Trạch Tổn | 損 | quẻ 41: giảm bớt | G11
+- Phong Lôi Ích | 益 | quẻ 42: tăng thêm | G11
+- Trạch Thiên Quải | 夬 | quẻ 43: đột phá | G5,G11
+- Thiên Phong Cấu | 姤 | quẻ 44: gặp gỡ | G5,G11
+- Trạch Địa Tuỵ | 萃 | quẻ 45: tụ họp | G11
+- Địa Phong Thăng | 升 | quẻ 46: đi lên | G11
+- Trạch Thuỷ Khốn | 困 | quẻ 47: khốn cùng | G5,G11
+- Thuỷ Phong Tỉnh | 井 | quẻ 48: cái giếng | G11
+- Trạch Hoả Cách | 革 | quẻ 49: thay đổi lớn | G5,G11
+- Hoả Phong Đỉnh | 鼎 | quẻ 50: cái vạc | G11
+- Thuần Chấn | 震 | quẻ 51: sấm động | G11
+- Thuần Cấn | 艮 | quẻ 52: núi đứng yên | G11
+- Phong Sơn Tiệm | 漸 | quẻ 53: phát triển dần | G11
+- Lôi Trạch Quy Muội | 歸妹 | quẻ 54: gái về nhà chồng | G5,G11
+- Lôi Hoả Phong | 豐 | quẻ 55: dồi dào | G11
+- Hoả Sơn Lữ | 旅 | quẻ 56: người đi xa | G11
+- Thuần Tốn | 巽 | quẻ 57: gió nhẹ | G11
+- Thuần Đoài | 兌 | quẻ 58: vui vẻ | G11
+- Phong Thuỷ Hoán | 渙 | quẻ 59: phân tán | G11
+- Thuỷ Trạch Tiết | 節 | quẻ 60: giới hạn | G5,G11
+- Phong Trạch Trung Phu | 中孚 | quẻ 61: thành thật bên trong | G11
+- Lôi Sơn Tiểu Quá | 小過 | quẻ 62: vượt trội nhỏ | G11
+- Thuỷ Hoả Ký Tế | 既濟 | quẻ 63: đã xong | G5,G11
+- Hoả Thuỷ Vị Tế | 未濟 | quẻ 64: chưa xong | G11
+## Kỳ môn độn giáp: các đơn vị | 奇門遁甲 | lập bàn chín cung với cửa, sao, thần | G8,G12
+### Bát môn (8 cửa) | 八門 |  | G12
+- Hưu Môn | 休門 |  | G12
+- Sinh Môn | 生門 | tài sản, kinh doanh | G8,G12
+- Thương Môn | 傷門 |  | G12
+- Đỗ Môn | 杜門 |  | G12
+- Cảnh Môn | 景門 |  | G12
+- Tử Môn | 死門 |  | G12
+- Kinh Môn | 驚門 |  | G12
+- Khai Môn | 開門 | sự nghiệp | G8,G12
+### Cửu tinh kỳ môn | 九星 | chín sao của kỳ môn | G12
+- Thiên Bồng | 天蓬 |  | G12
+- Thiên Nhuế | 天芮 |  | G12
+- Thiên Xung | 天衝 |  | G12
+- Thiên Phụ | 天輔 |  | G12
+- Thiên Cầm | 天禽 |  | G12
+- Thiên Tâm | 天心 |  | G12
+- Thiên Trụ | 天柱 |  | G12
+- Thiên Nhậm | 天任 |  | G12
+- Thiên Anh | 天英 |  | G12
+### Bát thần | 八神 |  | G12
+- Trực Phù | 值符 |  | G12
+- Đằng Xà | 螣蛇 |  | G12
+- Thái Âm (kỳ môn) | 太陰 |  | G12
+- Lục Hợp | 六合 |  | G12
+- Bạch Hổ (kỳ môn) | 白虎 | dùng ở dương độn | G12
+- Câu Trần (kỳ môn) | 勾陳 | dùng ở âm độn | G12
+- Huyền Vũ (kỳ môn) | 玄武 | dùng ở dương độn | G12
+- Chu Tước (kỳ môn) | 朱雀 | dùng ở âm độn | G12
+- Cửu Địa | 九地 |  | G12
+- Cửu Thiên | 九天 |  | G12
+### Tam kỳ | 三奇 |  | G12
+- Nhật kỳ | 日奇 | can Ất | G12
+- Nguyệt kỳ | 月奇 | can Bính | G12
+- Tinh kỳ | 星奇 | can Đinh | G12
+### Lục nghi | 六儀 | sáu can Mậu, Kỷ, Canh, Tân, Nhâm, Quý | G12
+### Cửu cung | 九宮 | chín cung đánh số | G12
+- Khảm cung | 坎 | cung số 1 | G12
+- Khôn cung | 坤 | cung số 2 | G12
+- Chấn cung | 震 | cung số 3 | G12
+- Tốn cung | 巽 | cung số 4 | G12
+- Trung cung | 中 | cung số 5 | G12
+- Càn cung | 乾 | cung số 6 | G12
+- Đoài cung | 兌 | cung số 7 | G12
+- Cấn cung | 艮 | cung số 8 | G12
+- Ly cung | 離 | cung số 9 | G12
+### Loại bàn và cách lập |  |  | G8,G12
+- Dương độn | 陽遁 |  | G12
+- Âm độn | 陰遁 |  | G12
+- Địa bàn | 地盤 |  | G12
+- Thiên bàn | 天盤 |  | G12
+- Phi bàn | 飛盤 |  | G12
+- Chuyển bàn | 轉盤 |  | G12
+- Trực sử | 值使 |  | G12
+- Thượng nguyên | 上元 |  | G12
+- Trung nguyên | 中元 |  | G12
+- Hạ nguyên | 下元 |  | G12
+- Tiếp khí | 接氣 |  | G12
+- Trí nhuận | 置閏 |  | G12
+- Niên gia kỳ môn | 年家奇門 |  | G12
+- Nguyệt gia kỳ môn | 月家奇門 |  | G12
+- Nhật gia kỳ môn | 日家奇門 |  | G12
+- Thời gia kỳ môn | 時家奇門 |  | G12
+- Kích hình | 击刑 | thế gây tổn thương | G8
+- Không vong | 空亡 | sự trống rỗng | G8
+- Nhập mộ | 入墓 | rơi vào vị trí Mộ | G8
+- Nhập khố | 入库 | rơi vào vị trí Kho | G8
+- Sách bổ | 拆补 |  | G8
+- Mao Sơn | 茅山 | tên một cách điều chỉnh bàn | G8
+## Phong thuỷ: các đơn vị | 風水 | sao bay, hướng núi, vòng la bàn | G14,G15
+### Huyền không phi tinh: 9 sao bay | Flying Star | nghĩa khi sao đúng thời | G15
+- Sao số 1 | 坎 | Thuỷ, danh vọng, tài lộc, trí tuệ | G15
+- Sao số 2 | 坤 | Thổ, sinh sản, sức khoẻ, đất đai | G15
+- Sao số 3 | 震 | Mộc, danh tiếng, tham vọng | G15
+- Sao số 4 | 巽 | Mộc, trí tuệ, tình cảm | G15
+- Sao số 5 |  | Thổ, ở giữa, quyền uy | G15
+- Sao số 6 | 乾 | Kim, quyền uy, lãnh đạo | G15
+- Sao số 7 | 兑 | Kim, vui vẻ, tài lộc | G15
+- Sao số 8 | 艮 | Thổ, giàu có, cao quý | G15
+- Sao số 9 | 离 | Hoả, thành công, thăng tiến, hôn nhân | G15
+### 9 vận |  | mỗi vận 20 năm | G15
+- Vận 1 | Period 1 | 1864–1883, hướng Bắc | G15
+- Vận 2 | Period 2 | 1884–1903, hướng Tây Nam | G15
+- Vận 3 | Period 3 | 1904–1923, hướng Đông | G15
+- Vận 4 | Period 4 | 1924–1943, hướng Đông Nam | G15
+- Vận 5 | Period 5 | 1944–1963, trung tâm | G15
+- Vận 6 | Period 6 | 1964–1983, hướng Tây Bắc | G15
+- Vận 7 | Period 7 | 1984–2003, hướng Tây | G15
+- Vận 8 | Period 8 | 2004–2023, hướng Đông Bắc | G15
+- Vận 9 | Period 9 | 2024–2043, hướng Nam | G15
+### 24 sơn hướng | 二十四山 | 24 hướng, mỗi hướng khoảng 15 độ | G14,G15
+- Sơn Bính | 丙 | hướng Nam | G15
+- Sơn Ngọ | 午 | hướng Nam | G15
+- Sơn Đinh | 丁 | hướng Nam | G15
+- Sơn Mùi | 未 | hướng Tây Nam | G15
+- Sơn Khôn | 坤 | hướng Tây Nam | G15
+- Sơn Thân | 申 | hướng Tây Nam | G15
+- Sơn Canh | 庚 | hướng Tây | G15
+- Sơn Dậu | 酉 | hướng Tây | G15
+- Sơn Tân | 辛 | hướng Tây | G15
+- Sơn Tuất | 戌 | hướng Tây Bắc | G15
+- Sơn Càn | 乾 | hướng Tây Bắc | G15
+- Sơn Hợi | 亥 | hướng Tây Bắc | G15
+- Sơn Nhâm | 壬 | hướng Bắc | G15
+- Sơn Tý | 子 | hướng Bắc | G15
+- Sơn Quý | 癸 | hướng Bắc | G15
+- Sơn Sửu | 丑 | hướng Đông Bắc | G15
+- Sơn Cấn | 艮 | hướng Đông Bắc | G15
+- Sơn Dần | 寅 | hướng Đông Bắc | G15
+- Sơn Giáp | 甲 | hướng Đông | G15
+- Sơn Mão | 卯 | hướng Đông | G15
+- Sơn Ất | 乙 | hướng Đông | G15
+- Sơn Thìn | 辰 | hướng Đông Nam | G15
+- Sơn Tốn | 巽 | hướng Đông Nam | G15
+- Sơn Tỵ | 巳 | hướng Đông Nam | G15
+### Các dạng bàn sao bay |  |  | G15
+- Sao gốc | Base Star |  | G15
+- Sao hướng | Facing Star |  | G15
+- Sao toạ | Sitting Star |  | G15
+- Sao bay theo năm và tháng | Annual and monthly stars |  | G15
+- Sao bay theo ngày | Daily Flying Stars |  | G15
+- Sao bay theo giờ | Bi-hourly Flying Stars |  | G15
+- Dương trạch | Yang Zhai | nhà cho người sống | G15
+- Âm trạch | Yin Zhai | nơi cho người khuất | G15
+### La bàn phong thuỷ | Luopan |  | G14
+- La bàn Tam Hợp | San He luopan | ba vòng 24 hướng | G14
+- La bàn họ Tưởng (Dịch bàn) | Jiang pan, Yi pan | có vòng 64 quẻ | G14
+- La bàn tổng hợp | Combined luopan | ba vòng 24 hướng, thêm vòng 64 quẻ | G14
+- Thiên bàn la bàn | Heaven dial | đĩa xoay, tới 40 vòng | G14
+- Địa bàn la bàn | Earth plate | đế gỗ | G14
+- Thiên tâm thập đạo | Heaven Center Cross Line | đường chữ thập đỏ | G14
+- Vòng chính châm | Earth Plate Correct Needle |  | G14
+- Vòng Bát trạch | Eight Mansions ring | có ở một số mẫu | G14
+## Nhị thập bát tú: từng sao | 二十八宿 | 28 chòm sao cổ, chia bốn phương | G13
+### Thanh Long phương Đông | 青龍 | bảy sao | G13
+- Sao Giác | 角 | con vật ứng: thuồng luồng | G13
+- Sao Cang | 亢 | con vật ứng: rồng | G13
+- Sao Đê | 氐 | con vật ứng: lửng chó | G13
+- Sao Phòng | 房 | con vật ứng: thỏ | G13
+- Sao Tâm | 心 | con vật ứng: cáo | G13
+- Sao Vĩ | 尾 | con vật ứng: hổ | G13
+- Sao Cơ | 箕 | con vật ứng: báo | G13
+### Huyền Vũ phương Bắc | 玄武 | bảy sao | G13
+- Sao Đẩu | 斗 | con vật ứng: giải trãi (thú thần thoại) | G13
+- Sao Ngưu | 牛 | con vật ứng: bò | G13
+- Sao Nữ | 女 | con vật ứng: dơi | G13
+- Sao Hư | 虛 | con vật ứng: chuột | G13
+- Sao Nguy | 危 | con vật ứng: én | G13
+- Sao Thất | 室 | con vật ứng: lợn | G13
+- Sao Bích | 壁 | con vật ứng: dữu (thú thần thoại) | G13
+### Bạch Hổ phương Tây | 白虎 | bảy sao | G13
+- Sao Khuê | 奎 | con vật ứng: sói | G13
+- Sao Lâu | 婁 | con vật ứng: chó | G13
+- Sao Vị | 胃 | con vật ứng: trĩ | G13
+- Sao Mão | 昴 | con vật ứng: gà | G13
+- Sao Tất | 畢 | con vật ứng: quạ | G13
+- Sao Chuỷ | 觜 | con vật ứng: khỉ | G13
+- Sao Sâm | 参 | con vật ứng: vượn | G13
+### Chu Tước phương Nam | 朱雀 | bảy sao | G13
+- Sao Tỉnh | 井 | con vật ứng: bệ ngạn (thú thần thoại) | G13
+- Sao Quỷ | 鬼 | con vật ứng: dê | G13
+- Sao Liễu | 柳 | con vật ứng: hoẵng | G13
+- Sao Tinh | 星 | con vật ứng: ngựa | G13
+- Sao Trương | 張 | con vật ứng: hươu | G13
+- Sao Dực | 翼 | con vật ứng: rắn | G13
+- Sao Chẩn | 軫 | con vật ứng: giun | G13
+### Hoàng Long trung ương | 黃龍 | vùng giữa trời, không đánh số | G13
+## Chiêm tinh Ấn Độ: các đơn vị | Jyotisha | xem mệnh theo sao của Ấn Độ | G1,G2,G3
+### 12 cung hoàng đạo Ấn | Rashi |  | G1
+- Bạch Dương | Mesha |  | G1
+- Kim Ngưu | Vṛṣabha |  | G1
+- Song Tử | Mithuna |  | G1
+- Cự Giải | Karka |  | G1
+- Sư Tử | Siṃha |  | G1
+- Xử Nữ | Kanyā |  | G1
+- Thiên Bình | Tulā |  | G1
+- Bọ Cạp | Vṛścika |  | G1
+- Nhân Mã | Dhanuṣa |  | G1
+- Ma Kết | Makara |  | G1
+- Bảo Bình | Kumbha |  | G1
+- Song Ngư | Mīna |  | G1
+### 9 hành tinh (cửu diệu Ấn) | Navagraha |  | G1
+- Mặt Trời | Surya |  | G1
+- Mặt Trăng | Chandra |  | G1
+- Sao Thuỷ | Budha |  | G1
+- Sao Kim | Shukra |  | G1
+- Sao Hoả | Mangala |  | G1
+- Sao Mộc | Bṛhaspati, Guru |  | G1
+- Sao Thổ | Shani |  | G1
+- La Hầu | Rahu | giao điểm bắc của Mặt Trăng | G1
+- Kế Đô | Ketu | giao điểm nam của Mặt Trăng | G1
+### 27 chòm sao Mặt Trăng | Nakshatra | kèm chủ tinh và thần | G2
+- Ashvini | Ashvini | chủ tinh Ketu, thần Ashvins | G2
+- Bharani | Bharani | chủ tinh Sao Kim, thần Yama | G2
+- Krittika | Krittika | chủ tinh Mặt Trời, thần Agni | G2
+- Rohini | Rohini | chủ tinh Mặt Trăng, thần Brahma | G2
+- Mrigashira | Mrigashira | chủ tinh Sao Hoả, thần Soma | G2
+- Ardra | Ardra | chủ tinh Rahu, thần Rudra | G2
+- Punarvasu | Punarvasu | chủ tinh Sao Mộc, thần Aditi | G2
+- Pushya | Pushya | chủ tinh Sao Thổ, thần Brihaspati | G2
+- Ashlesha | Ashlesha | chủ tinh Sao Thuỷ, thần Naga | G2
+- Magha | Magha | chủ tinh Ketu, thần Pitrs | G2
+- Purva Phalguni | Purva Phalguni | chủ tinh Sao Kim, thần Bhaga | G2
+- Uttara Phalguni | Uttara Phalguni | chủ tinh Mặt Trời, thần Aryaman | G2
+- Hasta | Hasta | chủ tinh Mặt Trăng, thần Savitri | G2
+- Chitra | Chitra | chủ tinh Sao Hoả, thần Tvastar | G2
+- Svati | Svati | chủ tinh Rahu, thần Vayu | G2
+- Vishakha | Vishakha | chủ tinh Sao Mộc, thần Indra và Agni | G2
+- Anuradha | Anuradha | chủ tinh Sao Thổ, thần Mitra | G2
+- Jyeshtha | Jyeshtha | chủ tinh Sao Thuỷ, thần Indra | G2
+- Mula | Mula | chủ tinh Ketu, thần Nirrti | G2
+- Purva Ashadha | Purva Ashadha | chủ tinh Sao Kim, thần Apah | G2
+- Uttara Ashadha | Uttara Ashadha | chủ tinh Mặt Trời, thần Visvedevas | G2
+- Shravana | Shravana | chủ tinh Mặt Trăng, thần Vishnu | G2
+- Dhanishta | Dhanishta | chủ tinh Sao Hoả, thần tám Vasu | G2
+- Shatabhisha | Shatabhisha | chủ tinh Rahu, thần Varuna | G2
+- Purva Bhadrapada | Purva Bhadrapada | chủ tinh Sao Mộc, thần Ajaikapada | G2
+- Uttara Bhadrapada | Uttara Bhadrapada | chủ tinh Sao Thổ, thần Ahirbudhnya | G2
+- Revati | Revati | chủ tinh Sao Thuỷ, thần Pushan | G2
+- Abhijit | Abhijit | chòm thứ 28, thần Vishnu | G2
+### 12 nhà | Bhava | chia theo bốn mục đích đời người | G1
+- Nhà thứ 1 | Bhava 1 | Dharma, bổn phận | G1
+- Nhà thứ 2 | Bhava 2 | Artha, của cải | G1
+- Nhà thứ 3 | Bhava 3 | Kama, vui thú | G1
+- Nhà thứ 4 | Bhava 4 | Moksha, giải thoát | G1
+- Nhà thứ 5 | Bhava 5 | Dharma, bổn phận | G1
+- Nhà thứ 6 | Bhava 6 | Artha, của cải | G1
+- Nhà thứ 7 | Bhava 7 | Kama, vui thú | G1
+- Nhà thứ 8 | Bhava 8 | Moksha, giải thoát | G1
+- Nhà thứ 9 | Bhava 9 | Dharma, bổn phận | G1
+- Nhà thứ 10 | Bhava 10 | Artha, của cải | G1
+- Nhà thứ 11 | Bhava 11 | Kama, vui thú | G1
+- Nhà thứ 12 | Bhava 12 | Moksha, giải thoát | G1
+### Đại vận Ấn Độ | Dasha | các thời kỳ do hành tinh cai quản | G1,G3
+- Vimshottari | Viṁśottarī Daśā | hệ chính, chu kỳ 120 năm | G1,G3
+-- Đại kỳ Ketu | Mahadasha | 7 năm | G3
+-- Đại kỳ Sao Kim | Mahadasha | 20 năm | G3
+-- Đại kỳ Mặt Trời | Mahadasha | 6 năm | G3
+-- Đại kỳ Mặt Trăng | Mahadasha | 10 năm | G3
+-- Đại kỳ Sao Hoả | Mahadasha | 7 năm | G3
+-- Đại kỳ Rahu | Mahadasha | 18 năm | G3
+-- Đại kỳ Sao Mộc | Mahadasha | 16 năm | G3
+-- Đại kỳ Sao Thổ | Mahadasha | 19 năm | G3
+-- Đại kỳ Sao Thuỷ | Mahadasha | 17 năm | G3
+- Ashtottari | Ashtottari |  | G3
+- Udu Dasa | Udu Dasa |  | G3
+- Đại kỳ mạnh | Poorna Dasha | hành tinh mạnh hoặc vượng | G3
+- Đại kỳ yếu | Rikta Dasha | hành tinh không có lực | G3
+- Đại vận theo hành tinh | Graha Daśā |  | G1
+- Đại vận theo cung | Rāśi Daśā |  | G1
+- Kỳ con cấp 4 | Sookshma-antardasa |  | G1
+- Kỳ con cấp 5 | Praana-antardaśā |  | G1
+- Kỳ con cấp 6 | Deha-antardaśā |  | G1
+- Kỳ con cấp 2 | Antar-dasha, Bhukti | phần nhỏ của đại kỳ | G1,G3
+- Kỳ con cấp 3 | Pratyantar-dasha | phần nhỏ của kỳ cấp 2 | G1,G3
+### Nhóm chòm sao tính từ sao lúc sinh | Janma nakshatra |  | G3
+- Janma | Janma |  | G3
+- Sampata | Sampata |  | G3
+- Vipat | Vipat |  | G3
+- Kshema | Kshema |  | G3
+- Pratayari | Pratayari |  | G3
+- Sadhaka | Sadhaka |  | G3
+- Vadha | Vadha |  | G3
+- Mitra | Mitra |  | G3
+- Ati-mitra | Ati-mitra |  | G3
+### Tổ hợp và thuật ngữ khác | Yoga | bổ sung mục chưa có | G1
+- Gandanta | Gandanta |  | G1
+- Ārūḍha Lagna | Ārūḍha Lagna |  | G1
+- Muhurta | Muhurta |  | G1
+- Tithi | Tithi |  | G1
+- Kendra | Kendra |  | G1
+- Trikona | Trikona |  | G1
+- Viśeṣa Dṛṣṭi | Viśeṣa Dṛṣṭi |  | G1
+? Tên Hán Việt của 37 quẻ chỉ gắn G11, cửu tinh, bát thần, bát môn, 24 sơn, 28 tú | nguồn chỉ ghi chữ Hán; phiên âm Hán Việt do người lập danh mục chuyển từ đúng chữ đó, chưa đối chiếu trang tiếng Việt
+? Phụ tinh tử vi còn lại (Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, Hoả Tinh, Linh Tinh, Địa Không, Địa Kiếp, vòng Thái Tuế, Bác Sĩ, Tràng Sinh) | chưa đọc được nguồn có danh sách
+? 12 trực, sao ngày hoàng đạo và hắc đạo | trang lịch không mở được, hết lượt mở trang
+? Lục thân, lục thú của bói lục hào | chưa có nguồn đã đọc
+? Bát trạch 8 du niên | trang phi tinh và la bàn không liệt kê
+? Cửu diệu sao hạn của người Việt (9 sao chiếu mệnh), Tam Tai, Kim Lâu | chưa có nguồn đã đọc
+? Tên từng varga, các hệ dasha còn lại (nguồn nói có ít nhất 43) | nguồn không nêu tên
+! https://quantrimang.com/lich-am/3314-12-28 | lỗi từ trang
+! https://coda.io/@hack-king/vong-thai-tue-trong-tu-vi-va-y-nghia-cac-sao-tai-cung-menh | trang chặn máy đọc
+! https://docs.google.com/document/d/1tuPDRpNODM_IxuwKBqEQF9q0KAViazJ3vLa_ASbOHv4/export?format=pdf | chuyển hướng, không đọc

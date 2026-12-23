@@ -1,0 +1,1613 @@
+@ B1 | Ceremonial magic | https://en.wikipedia.org/wiki/Ceremonial_magic | Wikipedia
+@ B2 | Grimoire | https://en.wikipedia.org/wiki/Grimoire | Wikipedia
+@ B3 | Wicca | https://en.wikipedia.org/wiki/Wicca | Wikipedia
+@ B4 | List of Wiccan organisations | https://en.wikipedia.org/wiki/List_of_Wiccan_organisations | Wikipedia
+@ B5 | Chaos magic | https://en.wikipedia.org/wiki/Chaos_magic | Wikipedia
+@ B6 | Witchcraft | https://en.wikipedia.org/wiki/Witchcraft | Wikipedia
+@ B7 | Hoodoo (spirituality) | https://en.wikipedia.org/wiki/Hoodoo_(spirituality) | Wikipedia
+@ B8 | Haitian Vodou | https://en.wikipedia.org/wiki/Haitian_Vodou | Wikipedia
+@ B9 | Santería | https://en.wikipedia.org/wiki/Santer%C3%ADa | Wikipedia
+@ B10 | Palo (religion) | https://en.wikipedia.org/wiki/Palo_(religion) | Wikipedia
+@ B11 | African diaspora religions | https://en.wikipedia.org/wiki/African_diaspora_religions | Wikipedia
+@ B12 | Seiðr | https://en.wikipedia.org/wiki/Sei%C3%B0r | Wikipedia
+@ B13 | Islam and magic | https://en.wikipedia.org/wiki/Islam_and_magic | Wikipedia
+@ B14 | Onmyōdō | https://en.wikipedia.org/wiki/Onmy%C5%8Dd%C5%8D | Wikipedia
+@ B15 | Fulu | https://en.wikipedia.org/wiki/Fulu | Wikipedia
+@ B16 | Taoist schools | https://en.wikipedia.org/wiki/Taoist_schools | Wikipedia
+@ B17 | Yantra tattooing | https://en.wikipedia.org/wiki/Yantra_tattooing | Wikipedia
+@ B18 | Philippine witches | https://en.wikipedia.org/wiki/Philippine_witches | Wikipedia
+@ B19 | Dukun | https://en.wikipedia.org/wiki/Dukun | Wikipedia
+@ B20 | Lược khảo các hệ phái huyền môn Nam Tông, bài 1 (blog dienbatn) | https://dienbatnblog.blogspot.com/2014/03/luoc-khao-ve-cac-he-phai-huyen-mon-nam.html | blog
+@ B21 | Giải mã lời thề trong võ bùa (vothuat.vn) | https://www.vothuat.vn/chuyen-lang-vo/giai-ma-loi-trong-vo-bua-va-su-ve-duong-cong | báo chí
+@ B22 | Các loại ngải khác (blog omanizen) | http://omanizen.blogspot.com/2010/02/cac-loai-ngai-khac.html | blog
+@ B23 | Các loại ngải nàng (blog Phong Thủy) | http://blogphongthuy24h.blogspot.com/2013/03/cac-loai-ngai-nang.html | blog
+@ B24 | Hiện tượng bùa chú của người Khmer Nam Bộ dưới góc nhìn tri thức bản địa | http://breadandrose.com/blog/hien-tuong-bua-chu-cua-nguoi-khmer-nam-bo-duoi-goc-nhin-tri-thuc-ban-dia/ | bài nghiên cứu đăng blog
+@ B25 | Bùa ngải, Lê Hương, kỳ II (đăng lại ở Tâm Thức) | https://tamthuc.com/bua-ngai/d/19836/bua-ngai-le-huong-ky-ii-.html | blog đăng lại sách
+@ B26 | Bí hiểm bùa ngải vùng Thất Sơn, kỳ 6 (Báo Pháp luật Việt Nam) | https://baophapluat.vn/bi-hiem-bua-ngai-vung-that-son-ky-6-kham-pha-quyen-nang-than-bi-cua-bua-yeu-post359142.html | báo chí
+@ B27 | Giải mã bùa ngải miền Tây Nam Bộ, bài 1 (Báo Pháp luật Việt Nam) | https://baophapluat.vn/giai-ma-nhung-bi-an-bua-ngai-mien-tay-nam-bo-bai-1-thuc-hu-ve-loi-nguyen-cua-thay-bua-cha-va-khien-hang-loat-nguoi-mat-mang-post325874.html | báo chí
+@ B28 | Thực hành Then của người Tày, Nùng, Thái (UNESCO) | https://ich.unesco.org/en/RL/practices-of-then-by-tay-nung-and-thai-ethnic-groups-in-viet-nam-01379 | tổ chức
+@ B29 | Mo trong đời sống đồng bào Mường Phú Thọ | https://dantoc.vietnamtourism.gov.vn/mo-trong-doi-song-dong-bao-muong-phu-tho/ | nhà nước
+@ B30 | Nghi lễ cấp sắc của người Dao (Cục Di sản văn hóa) | https://dsvh.gov.vn/nghi-le-cap-sac-cua-nguoi-dao-1326 | nhà nước
+@ B31 | Nghi lễ đầu năm của người Chăm (Cục Di sản văn hóa) | https://dsvh.gov.vn/nghi-le-dau-nam-cua-nguoi-cham-3422 | nhà nước
+@ B32 | Thầy cúng Chứ Nênh, Nả Nênh của người Mông (Báo Nghệ An) | https://baonghean.vn/thay-cung-chu-nenh-na-nenh-trong-quan-diem-nguoi-mong-10248498.html | báo chí
+@ B33 | Các giá hầu đồng phổ biến (Sun Paradise Land) | https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/tim-hieu-cac-gia-hau-dong-pho-bien-trong-dao-mau-viet-nam-22311 | trang du lịch
+@ B34 | 8 nghi lễ trong thờ Mẫu Tam Tứ phủ (toplist.vn) | https://toplist.vn/top-list/nghi-le-than-bi-nhat-trong-tin-nguong-tho-mau-tam-tu-phu-cua-viet-nam-52169.htm | trang tổng hợp
+@ B35 | Áp vong, gọi hồn (Báo Pháp luật Việt Nam) | https://baophapluat.vn/ap-vong-goi-hon-nhung-bi-mat-rung-ron-duoc-he-lo-post222218.html | báo chí
+@ B36 | Regional forms of shamanism | https://en.wikipedia.org/wiki/Regional_forms_of_shamanism | Wikipedia
+@ B37 | Shamanism | https://en.wikipedia.org/wiki/Shamanism | Wikipedia
+@ B38 | Spirit possession | https://en.wikipedia.org/wiki/Spirit_possession | Wikipedia
+@ B39 | Mediumship | https://en.wikipedia.org/wiki/Mediumship | Wikipedia
+@ B40 | New Age | https://en.wikipedia.org/wiki/New_Age | Wikipedia
+@ B41 | Meditation | https://en.wikipedia.org/wiki/Meditation | Wikipedia
+@ B42 | List of yoga schools | https://en.wikipedia.org/wiki/List_of_yoga_schools | Wikipedia
+@ B43 | Qigong | https://en.wikipedia.org/wiki/Qigong | Wikipedia
+@ B44 | A Field Guide to Qigong (HuffPost) | https://www.huffpost.com/entry/qigong-guide_b_851012 | báo chí
+@ B45 | Toronto Health Qigong Association, chương trình | https://sites.google.com/view/torontohealthqigongassociation/programs | tổ chức
+@ B46 | Tai chi | https://en.wikipedia.org/wiki/Tai_chi | Wikipedia
+@ B47 | Neidan | https://en.wikipedia.org/wiki/Neidan | Wikipedia
+@ B48 | Alchemy | https://en.wikipedia.org/wiki/Alchemy | Wikipedia
+@ B49 | List of mudras (yoga) | https://en.wikipedia.org/wiki/List_of_mudras_(yoga) | Wikipedia
+@ B50 | Mantra | https://en.wikipedia.org/wiki/Mantra | Wikipedia
+@ B51 | Mandala | https://en.wikipedia.org/wiki/Mandala | Wikipedia
+@ B52 | Kundalini | https://en.wikipedia.org/wiki/Kundalini | Wikipedia
+@ B53 | Tantra | https://en.wikipedia.org/wiki/Tantra | Wikipedia
+@ B54 | Energy medicine | https://en.wikipedia.org/wiki/Energy_medicine | Wikipedia
+@ B55 | List of forms of alternative medicine | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
+@ B56 | Reiki | https://en.wikipedia.org/wiki/Reiki | Wikipedia
+@ B57 | Reiki traditions (blog) | https://reikihealingtreatment.blogspot.com/p/traditions.html | blog
+@ B58 | An overview of energy healing (Institute of Noetic Sciences) | https://noetic.org/blog/an-overview-of-energy- | tổ chức
+@ B59 | What tools are used in sound healing (LoveToKnow) | https://lovetoknow.com/life/astrology/what-tools-are-used-sound-healing | trang tổng hợp
+@ B60 | Chữa bệnh bằng năng lượng ngoài không gian (Báo Công an Nhân dân) | https://cand.vn/phong-su/chua-benh-bang-nang-luong-ngoai-khong-gian-ao-tuong-hay-tro-lua-dao--i638699 | báo ngành nhà nước
+@ B61 | Cận cảnh lớp học siêu nhân (VnExpress) | https://vnexpress.net/can-canh-lop-hoc-sieu-nhan-2183263.html | báo chí
+@ B62 | Nhân Điện Việt Nam, bài về luân xa | https://nhandien.com.vn/luan-xa-p2/ | trang của môn phái
+@ B63 | Exorcism | https://en.wikipedia.org/wiki/Exorcism | Wikipedia
+@ B64 | Out-of-body experience | https://en.wikipedia.org/wiki/Out-of-body_experience | Wikipedia
+@ B65 | Lucid dream | https://en.wikipedia.org/wiki/Lucid_dream | Wikipedia
+@ B66 | Altered state of consciousness | https://en.wikipedia.org/wiki/Altered_state_of_consciousness | Wikipedia
+@ B67 | Faith healing | https://en.wikipedia.org/wiki/Faith_healing | Wikipedia
+@ B68 | Magic and religion | https://en.wikipedia.org/wiki/Magic_and_religion | Wikipedia
+@ B69 | Vietnamese folk religion | https://en.wikipedia.org/wiki/Vietnamese_folk_religion | Wikipedia
+@ B70 | Folk religion | https://en.wikipedia.org/wiki/Folk_religion | Wikipedia
+# Pháp thuật, đồng cốt, tu tập và chữa lành
+## Bùa ngải và pháp thuật Việt Nam | Vietnamese sorcery and charms | Niềm tin dân gian dùng bùa, chú, cây ngải để hộ thân, cầu tài, cầu duyên hoặc ếm; nguồn chủ yếu là báo và blog, chuyện kể chưa kiểm chứng | B20,B26,B27
+### Hệ phái huyền môn Nam Tông | Nam Tông | nhóm phái miền Nam, truyền miệng | B20
+- Phái Trà Kha | Chà Kha | phái võ bùa thờ rắn thần Naga | B20
+-- Gồng Trà Kha |  | phép luyện chịu đòn, có sách 1936 | B20
+-- 36 vị Tổ Chánh | Pháp Danh Hội | danh sách tổ của phái | B20
+- Phái Lỗ Ban | Lỗ Ban Sát | bùa gắn nghề mộc, xây nhà | B20,B26
+- Phái Năm Ông |  | tên phái, nguồn không tả thêm | B20
+- Thần quyền Thất Sơn | Thất Sơn thần quyền | võ bùa vùng Bảy Núi | B20,B21
+- Phái Mẹ Sanh |  | tên phái, nguồn không tả thêm | B20
+- Bùa gốc Xiêm và Campuchia |  | nhánh gốc truyền vào Nam Bộ | B20
+- Huyền môn Bắc Tông |  | các pháp miền Bắc | B20
+### Võ bùa, thần quyền | võ thần | luyện võ bằng nhập thần | B21
+- Võ bùa |  | cách gọi chung | B21
+- Võ nhà chùa |  | tên khác của Thất Sơn thần quyền | B21
+- Âm dương công |  | phần được coi là huyền bí | B21
+- Nhập thần, xuất quyền |  | trạng thái ra đòn khi nhập thần | B21
+### Phép luyện và nghi thức của thầy bùa |  | cách gọi trong giới huyền môn | B20
+- Nhập môn, cấp sắc |  | lễ truyền pháp | B20
+- Quán tưởng bùa |  | hình dung lá bùa trong tâm | B20
+- Luyện âm dương |  | luyện theo mặt trời, mặt trăng | B20
+- Luyện đèn |  | nhìn ngọn đèn cầy khi quán bùa | B20
+- Cầu Tổ |  | mời Tổ nhập vào người | B20
+- Hội phép |  | mời chư Tổ trước khi làm phép | B20
+- Khoán bùa |  | vẽ bùa lên các phần thân thể | B20
+- Thư bùa |  | đốt bùa hòa nước hoặc dầu | B20
+- Trù ếm | thư ếm | lời nguyền, yểm hại | B20,B26,B27
+- Sai khiến âm binh |  | mời lực lượng cõi âm giúp việc | B20,B24
+### Loại bùa theo hình thức |  | theo lời thầy bùa miền Tây | B26
+- Bùa viết |  | vẽ bằng bút lông trên giấy | B26
+- Bùa nước lạnh |  | vẽ trên mặt nước | B26,B27
+- Bùa đá lưỡi |  | bùa vẽ bằng lưỡi | B26
+- Bùa gõ tàu |  | dán lên tàu khi hạ thủy | B26
+- Sắc hộ thân |  | bùa giữ mình | B20
+- Sắc triệu thần |  | bùa mời thần tướng | B20
+- Sắc triệu âm binh |  |  | B20
+- Sắc ấn |  | thầy cấp cho đệ tử | B20
+- Bùa Tổ mười chữ |  | bùa của 10 vị Tổ Trà Kha | B20
+- Bùa che mắt |  | khiến người khác không thấy vật | B27
+- Bùa yêu, bùa thương |  | cầu tình duyên, hàn gắn | B26
+- Bùa chiêu tài |  | cầu làm ăn | B20
+- Bùa chữa bệnh |  | niềm tin, không thay điều trị y tế | B20,B26
+- Nèm chữa bệnh |  | mẹo chữa dân gian kèm chú | B27
+- Bùa Chà Và |  | lời nguyền gán cho người Chà | B27
+### Bùa của người Khmer Nam Bộ | bùa Miên | thầy gọi là krou | B24
+- Bùa hộ thân |  | chỉ ngũ sắc, hình xăm chữ Pali | B24
+- Bùa trị bệnh |  | thuốc, chú, thổi bùa | B24
+- Bùa kinh doanh |  | cầu khách, may mắn | B24
+- Bùa dục tình |  | nhóm bùa tình cảm | B24
+-- Bùa thương |  | dạng nhẹ | B24
+-- Bùa mê |  | dạng mạnh | B24
+-- Bùa hàn gắn hoặc chia tách vợ chồng |  |  | B24
+- Bùa thư yếm |  | bùa gây hại | B24
+- Bùa giải trừ |  | hóa giải bùa khác | B24
+- Bùa nghe lời |  |  | B24
+- Dây niệt | Kàtha | bùa khắc trên miếng chì | B25
+- Khăn bùa bỏ túi |  |  | B25
+- Khăn bùa quấn cổ | Kanseng dek chát |  | B25
+- Áo bùa | Ao yon | áo vẽ bùa mặc trong | B25
+- Bùa xăm | Krou Sắc | xăm chữ Phạn, thần Bà-la-môn | B25
+- Vô hột xoàn, vô kim |  | đưa kim cương, kim vào người | B25
+- Nước thuốc luyện gồng | Tuk Thnam Kong |  | B25
+- Bùa chống súng đạn |  | niềm tin thời chiến | B25
+- Bùa tàng hình |  |  | B25
+- Bài chú Khmer | Manh-akôm | lời chú khi làm bùa | B24
+- Thần Arak | Arak | thần dòng họ, giúp pháp sư | B24
+- Ông Tà | Neak Ta | thần bảo hộ xóm làng | B24,B69
+- Vong Misa | Misa | hồn cô gái chết oan | B24
+- Bây Sách |  | quỷ đói | B24
+- Thần Bốn Mặt | Preah Prum |  | B24
+### Ngải, nhóm ngải nàng |  | cây được tin có linh lực | B23
+- Nàng Mơn bông trắng |  |  | B23
+- Nàng Mơn bông đỏ | tóc tiên |  | B23
+- Nàng Mơn bông vàng |  |  | B23
+- Nàng Mơn bông tím nhạt |  |  | B23
+- Nàng Mơn ống |  |  | B23
+- Nàng Chuyền trơn |  |  | B23
+- Nàng Chuyền sọc | dây nhện |  | B23
+- Nàng Chuyền lá dài | xặc kụ | người Khmer trồng ở mộ | B22
+- Nàng Chuyền lá ngắn |  |  | B22
+- Nàng Rù | ngải Quyến |  | B23
+- Nàng Mọi |  |  | B23
+- Nàng Mách |  |  | B23
+- Nàng Quạt | rẻ quạt |  | B23
+- Nàng Sắc | Cô Tiên, Chúa Xiêm |  | B23
+- Nàng Tía |  |  | B23
+- Nàng Hẹ |  |  | B23
+- Nàng Cát | ngải sa-bây |  | B23
+- Nàng Mén | ngải Mén, Chúa Mén | mọc ở núi Cấm | B23
+- Nàng Xoài |  |  | B23
+- Nàng Nghệ |  | củ màu vàng nghệ | B23
+- Nàng Thâm | thiền liền đen |  | B22,B23
+- Nàng Lùn |  |  | B23
+- Nàng Lùa |  |  | B22
+### Ngải, các loại khác |  |  | B22
+- Ngải hổ |  |  | B22,B23
+- Ngải Bạch Hổ | nga truật |  | B22
+- Ngải lục bình | ngải hùm, Cung Hậu |  | B22
+- Ngải tượng | bình vôi |  | B22
+- Ngải Hồng y | loa kèn |  | B22
+- Ngải Ma lai | Hồng Tú cầu |  | B22
+- Ngải Mala lùn |  |  | B22
+- Ngải Mala cao |  |  | B22
+- Minh ty rắn |  | hoa hình đầu rắn | B22
+- Ngải Năm Bà |  |  | B23
+- Ngải Hậu |  |  | B23
+- Ngải Thứ Phi |  |  | B23
+- Ngải Mê Tâm |  | được kể là để thu phục người | B23
+- Ngải tình yêu, ngải mê dâm |  |  | B22
+- Ngải Chúa đinh |  |  | B22
+- Ngải Chúa sát |  |  | B22
+- Ngải Chúa sậy |  |  | B22
+- Khalamây |  |  | B22
+- Apakết |  |  | B22
+- Ngũ hổ tướng |  | tên nhóm ngải | B22
+- Thập nhị ngải nương |  | tên nhóm ngải | B22
+- Sáp ngải | Brô nạp, Nơ nê | sáp nấu từ củ ngải | B22
+## Ma thuật nghi lễ phương Tây | Ceremonial magic | Hệ nghi lễ dài, có áo, vòng tròn, dụng cụ, thịnh ở châu Âu từ Phục Hưng tới nay | B1
+### Hội và dòng truyền | orders | các hội kín, hội nghi lễ | B1
+- Hội Bình Minh Vàng | Hermetic Order of the Golden Dawn | hội Anh cuối thế kỷ 19 | B1
+-- Bậc ngoài | First Order | học nhập môn | B1
+-- Bậc trong | Rosae Rubeae et Aureae Crucis | hội ma thuật bên trong | B1
+- Hội Ánh Sáng Nội Tâm | Fraternity of the Inner Light | do Dion Fortune lập | B1
+- Hội Đền Phương Đông | Ordo Templi Orientis (O.T.O.) | hội gắn với Crowley | B1
+-- Chi hội Agape | Agape Lodge | ở California | B1
+- Dòng A∴A∴ | A∴A∴ | dòng điểm đạo Thelema | B1
+- Dòng O∴A∴A∴ | O∴A∴A∴ | dùng English Qaballa | B1
+- Hội Typhon | Typhonian Order | do Kenneth Grant lập | B1
+- Chi hội Horus-Maat | Horus-Maat Lodge |  | B1
+- Đền Thelema | Temple of Thelema |  | B1
+- Học viện Thelema | College of Thelema |  | B1
+- Đền Ngôi Sao Bạc | Temple of the Silver Star |  | B1
+- Hội Hoa Hồng Thập Tự | Rosicrucianism | phong trào từ thế kỷ 17 | B1
+- Hội Tam Điểm | Freemasons | hội huynh đệ kín | B1
+### Thelema | Thelema | đạo do Aleister Crowley lập | B1
+- Sách Luật | Liber AL vel Legis | kinh của Thelema | B1
+- Lễ Ngộ đạo | Gnostic Mass | lễ công cộng | B1
+- Lễ Phượng Hoàng | Mass of the Phoenix | lễ một người | B1
+- Nghi thức Star Ruby | Star Ruby | nghi thức xua trừ | B1
+- Ma thuật Maat | Maat Magick |  | B1
+- Dòng Typhon | Typhonian tradition |  | B1
+- Công trình Babalon | Babalon Working | nghi lễ năm 1946 | B1
+- Vượt Vực Thẳm | Crossing the abyss | chặng trên Cây Sự Sống | B1
+- Thiên thần hộ mệnh | Holy Guardian Angel |  | B1
+### Hệ và thuật | systems | các hệ con | B1
+- Kabbalah Hermes | Hermetic Qabalah | bí truyền gốc Do Thái | B1
+-- Cây Sự Sống | Tree of Life |  | B1
+-- Mười cõi sáng | Sephiroth |  | B1
+-- Cõi vỏ tối | Qliphoth |  | B1
+- English Qaballa | English Qaballa | số học trên chữ cái Anh | B1
+- Ma thuật Enoch | Enochian magic | ngôn ngữ thiên thần của John Dee | B1
+- Goetia | Goetia | thuật gọi thần linh, quỷ | B1,B2
+- Thần công | Theurgy | nghi lễ hợp với thần thánh | B1
+- Ma thuật tự nhiên | Natural magic | dùng sức cây, đá, sao | B1
+- Ma thuật tính dục | Sex magic |  | B1
+- Ma thuật Abramelin | Abramelin working | khóa tu sáu tháng | B1
+### Nghi thức và kỹ thuật | rituals | tên các phép | B1
+- Trục xuất | Banishing | dọn sạch không gian | B1
+- Nghi thức Ngũ giác nhỏ | Lesser Banishing Ritual of the Pentagram |  | B1
+- Nghi thức Trụ Giữa | Middle Pillar |  | B1
+- Nghi thức Vô Sinh | Bornless Ritual |  | B1
+- Thỉnh nhập | Invocation | mời thần vào mình | B1
+- Triệu gọi | Evocation | gọi linh ra trước mặt | B1
+- Mang hình thần | Assumption of godforms |  | B1
+- Rung danh | Vibration | xướng tên thần | B1
+- Thánh hiến đồ vật | Consecration |  | B1
+- Tẩy tịnh | Purification |  | B1
+- Du hành cõi sao | Astral travel |  | B1
+- Thân ánh sáng | Body of light |  | B1
+- Soi gương, soi nước | Scrying |  | B1
+- Công thức ma thuật | Magical formula |  | B1
+-- Abracadabra |  |  | B1
+-- Abrahadabra |  |  | B1
+- Nhật ký ma thuật | Magical record |  | B1
+### Dụng cụ nghi lễ | magical weapons |  | B1
+- Vòng tròn phép | Magic circle |  | B1
+- Tam giác triệu linh | Triangle of Art |  | B1
+- Gậy phép | Wand |  | B1
+- Chén | Cup |  | B1
+- Kiếm | Sword |  | B1
+- Đĩa ấn | Pentacle |  | B1
+- Thẻ đeo ngực | Lamen |  | B1
+- Bùa cầu, linh phù | Talisman |  | B1
+- Bùa hộ thân | Amulet |  | B1
+## Sách phép | Grimoire | Các sách cổ và cận đại chép nghi thức, tên thần linh, hình bùa | B2
+### Sách phép cổ đại và Trung Cổ |  | trước thế kỷ 16 | B2
+- Giấy cói phép Hy Lạp | Greek Magical Papyri | Ai Cập thời Hy-La | B2
+- Giấy cói phép Copt | Coptic magical papyri |  | B2
+- Giấy cói phép Do Thái | Jewish magical papyri |  | B2
+- Di chúc Solomon | Testament of Solomon |  | B2
+- Sách thứ tám của Moses | Eighth Book of Moses |  | B2
+- Sách Bí Mật | Sefer HaRazim | sách Do Thái cổ | B2
+- Gươm của Moses | The Sword of Moses |  | B2
+- Sách thiên thần Raziel | Sefer Raziel HaMalakh |  | B2
+- Picatrix | Ghâyat al-Hakîm | sách sao và bùa tiếng Ả Rập | B2
+- Mặt trời của tri thức | Shams al-Ma'arif | sách bùa chữ Ả Rập | B2
+- Sách thề của Honorius | Sworn Book of Honorius |  | B2
+- Sổ tay Munich | Munich Manual of Demonic Magic |  | B2
+- Ars Notoria | Ars Notoria | cầu trí nhớ, học vấn | B2
+- Luận thư Hygromancy của Solomon | Magical Treatise of Solomon |  | B2
+### Sách phép Phục Hưng và cận đại |  |  | B2
+- Chìa khóa Solomon | Key of Solomon |  | B2
+- Chìa khóa nhỏ của Solomon | Lesser Key of Solomon |  | B2
+-- Ars Goetia | Ars Goetia | phần liệt kê các quỷ | B2
+- Sách Abramelin | Book of Abramelin |  | B2
+- Ba quyển triết học huyền bí | Three Books of Occult Philosophy | Agrippa, 1533 | B2
+- Quyển thứ tư triết học huyền bí | Fourth Book of Occult Philosophy |  | B2
+- Arbatel | Arbatel de magia veterum |  | B2
+- Heptameron | Heptameron | phép theo ngày trong tuần | B1
+- Pseudomonarchia Daemonum | Pseudomonarchia Daemonum | danh mục quỷ | B2
+- Archidoxis magica | Archidoxis magica |  | B2
+- Ma thuật tự nhiên | Magia Naturalis | Della Porta | B2
+- Sách Soyga | Book of Soyga |  | B2
+- Lịch phép vĩnh cửu | Calendarium Naturale Magicum Perpetuum |  | B2
+- Galdrabók | Galdrabók | sách phép Iceland | B2
+- Sách đen Cyprianus | Black books, Cyprianus | Bắc Âu | B2
+- Sách thánh Cyprian | Libro de San Cipriano | Tây Ban Nha | B2
+- Grand Albert | Grand Albert |  | B2
+- Petit Albert | Petit Albert |  | B2
+- Đại sách phép | Grand Grimoire |  | B2
+- Rồng Đỏ | Dragon rouge |  | B2
+- Gà Mái Đen | Black Pullet |  | B2
+- Grimorium Verum | Grimorium Verum |  | B2
+- Sách phép Giáo hoàng Honorius | Grimoire du Pape Honorius |  | B2
+- Enchiridion Giáo hoàng Leo | Enchiridion Leonis Papae |  | B2
+- Sách thứ sáu và bảy của Moses | Sixth and Seventh Books of Moses |  | B2
+- Bạn đồng hành lâu năm | Long Hidden Friend | sách phép dân gian | B2
+- Pustaha | Pustaha |  | B2
+- The Magus | The Magus | Barrett, 1801 | B2
+- Từ điển Địa ngục | Dictionnaire Infernal | 1818 | B2
+- Giáo lý và nghi thức ma thuật cao | Dogme et Rituel de la Haute Magie | Éliphas Lévi | B2
+### Sách phép hiện đại |  |  | B2
+- Aradia, Phúc âm phù thủy | Aradia, or the Gospel of the Witches | 1899 | B2
+- Sách Bóng Tối | Book of Shadows | sổ nghi lễ Wicca | B2
+- Necronomicon bản Simon | Simon Necronomicon | dựa trên truyện hư cấu | B2
+- Azoëtia | Azoëtia | Andrew Chumbley | B2
+- Sách phép bí mật Turiel | Secret Grimoire of Turiel |  | B2
+## Ma thuật hỗn mang | Chaos magic | Hệ hiện đại coi niềm tin là công cụ, ra đời ở Anh thập niên 1970 | B5
+### Nhóm và hội |  |  | B5
+- Hội Illuminates of Thanateros | Illuminates of Thanateros | hội hỗn mang đầu tiên | B5
+- Đền Thanh niên Tâm linh | Thee Temple ov Psychick Youth |  | B5
+- Vòng Hỗn Mang | Circle of Chaos |  | B5
+- Đạo Discordia | Discordianism | phong trào song song | B5
+### Phép và khái niệm |  |  | B5
+- Ấn ký ước muốn | Sigil |  | B5
+- Trạng thái Gnosis | Gnosis | cao trào ý thức để nạp phép | B5
+- Đổi mô hình bằng xúc xắc | Dice paradigm |  | B5
+- Kỹ thuật cắt dán chữ | Cut-up technique |  | B5
+- Siêu ấn ký | Hypersigil | tác phẩm dài làm ấn | B5
+- Ma thuật văn hóa đại chúng | Pop magic |  | B5
+- Nghi thức Lovecraft | Lovecraftian rites |  | B5
+- Ma thuật băng | Ice magick |  | B5
+- Giải khuôn nếp | Deconditioning |  | B5
+## Wicca và phù thủy hiện đại | Wicca, modern witchcraft | Tôn giáo ngoại giáo mới ở Anh giữa thế kỷ 20, thờ Nữ thần và Thần sừng | B3
+### Dòng truyền | traditions | các nhánh | B3
+- Wicca truyền thống Anh | British Traditional Wicca |  | B3
+- Dòng Gardner | Gardnerian Wicca |  | B3
+- Dòng Alexander | Alexandrian Wicca |  | B3
+- Dòng Algard | Algard |  | B3
+- Dòng Dianic | Dianic Wicca | nhánh nữ | B3
+- Dòng Feri | Feri Tradition |  | B3
+- Dòng Reclaiming | Reclaiming tradition |  | B3
+- Dòng Cochrane | Cochrane's Craft |  | B3
+- Tộc Tubal Cain | Clan of Tubal Cain |  | B3
+- Dòng 1734 | 1734 Tradition |  | B3
+- Cultus Sabbati | Cultus Sabbati | phù thủy truyền thống | B3
+- Ros an Bucca | Ros an Bucca |  | B3
+- Hội Minoan | Minoan Brotherhood | nhánh nam | B3
+- Wicca chiết trung | Eclectic Wicca |  | B3
+- Wicca chiết trung phổ quát | Universal Eclectic Wicca |  | B4
+- Phù thủy truyền thống | Traditional Witchcraft |  | B3
+- Phù thủy Thời đại mới | New Age Witchcraft |  | B3
+- Phục hưng Stregheria | Stregheria | phù thủy Ý phục dựng | B6
+### Hội và nhóm |  |  | B4
+- Nhóm New Forest | New Forest coven |  | B4
+- Nhóm Bricket Wood | Bricket Wood coven |  | B4
+- Nhóm Celeste | Coven Celeste |  | B4
+- Giáo hội và Trường Wicca | Church and School of Wicca |  | B4
+- Giáo hội Wicca Canada | Wiccan Church of Canada |  | B4
+- Minh ước Nữ thần | Covenant of the Goddess |  | B4
+- Thánh địa Circle | Circle Sanctuary |  | B4
+- Giáo hội Đền Bảo Bình | Aquarian Tabernacle Church |  | B4
+- Những đứa con của Artemis | Children of Artemis |  | B4
+- Giáo hội Cây Thanh Lương Trà | The Rowan Tree Church |  | B4
+- Đền Panthean | Panthean Temple |  | B4
+- Tân Chính thống Bình Minh Vàng | New Reformed Orthodox Order of the Golden Dawn |  | B4
+### Nghi lễ | rituals |  | B3
+- Dựng vòng tròn | Casting the circle |  | B3
+- Mời bốn phương | Calling the quarters |  | B3
+- Kéo Mặt Trăng xuống | Drawing down the Moon | mời Nữ thần nhập | B3,B38
+- Hình nón năng lượng | Cone of power |  | B3
+- Đại Lễ | Great Rite |  | B3
+- Lễ trăng | Esbat |  | B3
+- Lễ đặt tên trẻ | Wiccaning |  | B3
+- Lễ buộc tay kết hôn | Handfasting |  | B3
+- Tự điểm đạo | Self-initiation |  | B3
+### Tám lễ Bánh Xe Năm | Wheel of the Year | lịch lễ theo mùa | B3
+- Samhain | Samhain |  | B3
+- Đông chí | Yule |  | B3
+- Imbolc | Imbolc |  | B3
+- Xuân phân | Ostara |  | B3
+- Beltane | Beltane |  | B3
+- Hạ chí | Litha |  | B3
+- Lughnasadh | Lughnasadh, Lammas |  | B3
+- Thu phân | Mabon |  | B3
+### Đồ nghề |  |  | B3
+- Dao nghi lễ | Athame |  | B3
+- Dao cắt thảo dược | Boline |  | B3
+- Chổi | Besom |  | B3
+- Vạc | Cauldron |  | B3
+## Ma thuật dân gian châu Âu | European folk magic | Phép làng quê: chữa, giải, giữ nhà, và niềm tin về phù thủy hại người | B6
+### Người hành phép |  |  | B6
+- Người khôn làng | Cunning folk | thầy phép giúp dân, Anh | B6
+- Thầy đọc kinh bôi thuốc | Signeri | Na Uy | B6
+- Người đi lành | Benandanti | dân gian Ý | B36
+- Thầy chữa dân gian Ý | Guaritore, curatore | chữa người bị nhập | B38
+- Táltos | Táltos | Hungary | B36
+- Molfar | Molfar | người Hutsul, Ukraina | B36
+- Volkhv | Volkhv | thầy tế Slav | B36
+- Phù thủy nam Slav | Vedmak |  | B36
+### Phép và vật |  |  | B6
+- Tà thuật gây hại | Maleficium |  | B6
+- Thuật độc dược | Veneficium |  | B6
+- Chai chống phù thủy | Witch bottle |  | B6
+- Dấu trừ phù thủy | Witch marks |  | B6
+- Búp bê phù thủy bếp | Kitchen witch |  | B6
+- Hội đêm phù thủy | Witches' Sabbath | niềm tin cận đại | B6
+- Thuốc mỡ bay | Flying ointment | theo truyền thuyết | B6
+- Bùa kinh in | Nóminas | bùa cầu nguyện châu Âu | B2
+- Mắt quỷ Hy Lạp | Vaskania | bị nhìn ác ý | B63
+## Pháp thuật Bắc Âu | Norse magic | Thuật tiên tri và chú của người Bắc Âu cổ, nay có nhóm phục dựng | B12
+### Phép |  |  | B12
+- Seiðr | Seiðr | thuật dệt tương lai | B12
+- Hát chú | Galdr |  | B12
+- Tiên tri | Spá |  | B12
+- Gậy phép | Seiðstafr |  | B12
+- Nhóm phục dựng Hrafnar | Hrafnar |  | B12
+### Người hành phép |  |  | B12
+- Nữ tiên tri | Völva |  | B12
+- Nữ hành phép | Seiðkona |  | B12
+- Nam hành phép | Seiðmaðr |  | B12
+- Bà bói | Spákona |  | B12
+- Pháp sư nam | Vitki |  | B12
+- Thầy trống Sami | Noaidi |  | B12
+## Pháp thuật cổ đại Cận Đông và Địa Trung Hải | Ancient magic | Phép của Ai Cập, Lưỡng Hà, Ba Tư, Hy-La cổ | B6,B68
+### Các truyền thống |  |  | B6
+- Heka | Heka | sức phép Ai Cập cổ | B68
+- Chú văn Copt | Coptic spells |  | B68
+- Thầy tế Magi | Magi | Ba Tư cổ | B68
+- Phép hại Lưỡng Hà | Kišpū |  | B6
+- Lễ đốt Maqlû | Maqlû | nghi lễ chống phù thủy | B6
+- Thầy trừ tà Lưỡng Hà | Āšipu |  | B6,B38
+- Ma thuật Hittite | Hittite magic |  | B6
+- Bà bóng Endor | Witch of Endor | gọi hồn trong Kinh Thánh | B6
+- Nghi lễ Korybant | Korybantic rites | nhạc múa chữa, Hy Lạp | B67
+- Ngủ đền Asklepios | Temple sleep | mộng chữa ở đền Hy Lạp | B67
+## Pháp thuật Hồi giáo và Ả Rập | Islamic occult sciences | Các khoa huyền bí tiếng Ả Rập; nhiều học giả Hồi giáo cấm sihr | B13
+### Các khoa huyền bí | ʿulūm al-ghayb |  | B13
+- Thuật yểm hại | Siḥr | bị cấm trong giáo luật | B13
+- Thuật bùa chữ | Al-Himiya | sức của linh phù | B13
+- Thuật sai khiến thần linh | Al-Limiya |  | B13
+- Thuật mê hoặc | As-Simiya |  | B13
+- Thuật ảo giác | Ar-Rimiya |  | B13
+- Thuật luyện kim | Al-Kimiya | giả kim | B13
+- Khoa chữ cái | Ḥurūf |  | B13
+- Jafr | Jafr | ghép chữ đoán việc | B13
+- Ô số ma phương | Wafq |  | B13
+- Khoa linh phù | Ṭilasm |  | B13
+- Hạ thần linh | Istinzāl |  | B13
+- Khống chế thiên thần, jinn | Taskhīrāt |  | B13
+- Phép sáng | Nuri | phép phòng vệ | B13
+- Phép lửa | Nari | phép dữ | B13
+- Áo linh phù | Talismanic shirts | áo viết kinh | B13
+- Ấn Solomon | Seal of Solomon |  | B13
+### Vai trò |  |  | B38
+- Thầy bói jinn | Kāhin | Ả Rập trước Hồi giáo | B38
+- Mắt ác | Evil eye | ghen ghét gây hại | B13
+## Pháp thuật Do Thái | Jewish magic | Bùa, tên thánh, trừ tà trong dân gian và Kabbalah | B70,B2
+### Phép và người |  |  | B38
+- Thầy Danh Thánh | Baal Shem | chữa và trừ tà | B38,B70
+- Hồn nhập dybbuk | Dybbuk | hồn lạc nhập người sống | B38
+- Tượng hộ gia | Teraphim | Israel cổ | B38
+- Danh Thánh nhiều chữ | Semiphoras, Schemhamphorash |  | B2
+- Nghệ thuật Kabbalah | De Arte Cabalistica | sách của Reuchlin | B2
+## Pháp thuật gốc Phi ở châu Mỹ | African diaspora religions | Tôn giáo và phép dân gian do người Phi bị bắt làm nô lệ đưa sang | B11
+### Hoodoo | Hoodoo, conjure, rootwork | phép dân gian Mỹ da đen | B7
+- Túi mojo | Mojo bag | túi bùa | B7
+- Gris-gris | Gris-gris | bùa gốc Mande | B7
+- Quả cầu may | Luck ball |  | B7
+- Cây chai | Bottle tree | treo chai giữ nhà | B7
+- Gậy thầy phép | Conjure cane |  | B7
+- Phép dấu chân | Foot-track magic |  | B7
+- Lễ ngã tư | Crossroads ritual |  | B7
+- Bột goofer | Goofer dust |  | B7
+- Đất nghĩa địa | Graveyard dirt |  | B7
+- Múa vòng hô | Ring shout | vòng ngược kim đồng hồ | B7,B38
+- Rượu tế tổ tiên | Libation |  | B7
+- Biểu đồ vũ trụ Kongo | Kongo cosmogram |  | B7
+- Thầy rễ | Root doctor |  | B7
+- Thầy hai đầu | Two-headed doctor | người thấy hai cõi | B7
+- Bà đỡ | Granny midwife |  | B7
+### Vodou Haiti | Haitian Vodou | đạo thờ lwa ở Haiti | B8
+- Nhóm thần Rada | Rada | nhóm mát, hiền | B8
+- Nhóm thần Petwo | Petwo | nhóm nóng | B8
+- Nhóm thần Gede | Gede | thần cõi chết | B8
+- Thầy nam | Oungan |  | B8
+- Thầy nữ | Manbo |  | B8
+- Thầy phép hai tay | Bòkò |  | B8
+- Thầy lá thuốc | Doktè fèy |  | B8
+- Lễ nhập đạo | Kanzo |  | B8
+- Gội đầu thánh | Lav tèt |  | B8
+- Cho thần ăn | Manje lwa |  | B8
+- Cơn thần nhập | Kriz lwa |  | B8
+- Lễ tách hồn | Desounen |  | B8
+- Rước hồn khỏi nước | Wete mò nan dlo |  | B8
+- Hình vẽ mời thần | Vèvè |  | B8
+- Gói Kongo | Pakèt kongo |  | B8
+- Vật phép wanga | Wanga |  | B8
+- Papa Legba | Papa Legba | thần giữ cổng | B8
+- Baron Samedi | Baron Samedi | đầu nhóm Gede | B8
+- Danbala | Danbala | thần rắn | B8
+- Èzili Freda | Èzili Freda | thần tình yêu | B8
+### Santería | Santería, Regla de Ocha | đạo thờ oricha ở Cuba | B9
+- Bói Ifá | Ifá | hạt cọ, do babalawo xem | B9
+- Bói vỏ ốc | Dilogún |  | B9
+- Bói dừa | Obi |  | B9
+- Lễ trống thánh | Toque de santo | trống mời thần nhập | B9
+- Lễ đặt thần lên đầu | Kariocha |  | B9
+- Dâng lễ | Ebó |  | B9
+- Gội đầu cầu phúc | Rogación de la cabeza |  | B9
+- Lễ gọi hồn | Misa espiritual |  | B9
+- Lễ tang | Itutu |  | B9
+- Nước thánh thảo mộc | Omiero |  | B9
+- Vòng cổ thánh | Elekes |  | B9
+- Thầy bói Ifá | Babalawo |  | B9
+- Eleguá | Eleguá | thần ngã tư | B9
+- Yemayá | Yemayá | thần biển | B9
+- Changó | Changó | thần sấm | B9
+- Ochún | Ochún | thần sông, tình yêu | B9
+### Palo | Palo, Palo Mayombe | đạo gốc Kongo ở Cuba | B10
+- Nhánh Mayombe | Mayombe |  | B10
+- Nhánh Briyumba | Briyumba |  | B10
+- Nhánh Monte | Monte |  | B10
+- Nhánh Kimbisa | Kimbisa |  | B10
+- Vạc linh | Nganga, prenda |  | B10
+- Lễ khắc nhập đạo | Rayamiento |  | B10
+- Chữ ký thần | Firmas |  | B10
+- Bói gương khói | Vititi mensu |  | B10
+- Bói vỏ | Chamalongos |  | B10
+- Bói thuốc súng | Fula |  | B10
+- Giải uế | Limpieza, despojo |  | B10
+### Các truyền thống khác |  |  | B11
+- Arará | Arará | Cuba | B11
+- Vodú Cuba | Cuban Vodú |  | B11
+- Vudú Dominica | Dominican Vudú |  | B38
+- Orisha Trinidad | Trinidad Orisha |  | B11
+- Obeah | Obeah | vùng Caribe | B11
+- Espiritismo | Espiritismo | thông linh Mỹ Latinh | B11
+- Sansé | Sansé |  | B11
+- Umbanda | Umbanda | Brazil, thần dẫn đường nhập | B38
+- Candomblé | Candomblé | Brazil | B70
+- Pomba Gira và Exu | Pomba Gira, Exu | linh dẫn đường | B38
+- Hội thánh Tâm linh da đen | Black Spiritual churches |  | B38
+- Hát nói Maroon | Maroon possession | Jamaica | B38
+- Vật linh Kongo | Nkisi |  | B11,B38
+-- Tượng đinh | Nkisi nkondi |  | B7
+## Brujería và chữa trị Mỹ Latinh | Brujería, curanderismo | Phép và chữa dân gian pha bản địa, Công giáo, châu Phi | B6,B36
+### Người và phép |  |  | B6
+- Thầy phép nam | Brujo |  | B6
+- Bà phép nữ | Bruja |  | B6
+- Thầy chữa dân gian | Curandero |  | B36,B37
+- Thầy chữa Curaçao | Kurioso, kuradó |  | B6
+- Phép nhỏ | Trabou chikí | việc chữa nhỏ | B6
+- Phép lớn | Trabou grandi | việc chữa lớn | B6
+- Phép tình Mexico | Mexican love magic | thời thuộc địa | B6
+- Bàn thờ chữa | Mesa | Peru | B36
+## Tantra | Tantra | Dòng tu bí truyền Ấn Độ và Phật giáo dùng thần chú, đồ hình, thủ ấn | B53
+### Dòng Ấn Độ giáo |  |  | B53
+- Shaiva Siddhanta | Shaiva Siddhanta |  | B53
+- Trika | Trika | Kashmir | B53
+- Krama | Krama | thờ Kali | B53
+- Shiva giáo Kashmir | Kashmir Shaivism |  | B53
+- Kaula | Kaula |  | B53
+- Kapalika | Kapalika | khổ hạnh mang sọ | B53
+- Pashupata | Pashupata |  | B53
+- Aghori | Aghori |  | B53
+- Dòng Nath | Nath |  | B53
+- Sri Vidya | Sri Vidya | thờ Tripura Sundari | B53
+- Dòng Kubjika | Kubjika |  | B53
+- Dòng Guhyakali | Guhyakali |  | B53
+- Sarvamnaya | Sarvamnaya | Nepal | B53
+- Pancharatra | Pancharatra | dòng Vishnu | B53
+- Vaishnava Sahajiya | Sahajiya | Bengal | B53
+- Baul | Bauls | ca sĩ hành đạo Bengal | B53
+- Đường tay phải | Dakshinachara |  | B53
+- Đường tay trái | Vamachara |  | B53
+### Dòng Phật giáo và Jain |  |  | B53
+- Kim Cương thừa | Vajrayana |  | B53
+- Mật tông Tạng | Indo-Tibetan Buddhism |  | B53
+- Mật tông Trung Hoa | Chinese Esoteric Buddhism |  | B53
+- Chân Ngôn tông | Shingon | Nhật | B53
+- Phật giáo Newar | Newar Buddhism | Nepal | B53
+- Mật giáo Nam truyền | Southern Esoteric Buddhism |  | B53
+- Tantra Jain | Jain tantra |  | B53
+- Thời Luân | Kalachakra |  | B53
+- Mật điển Bí Mật Tập Hội | Guhyasamaja |  | B53
+- Mật điển Hỷ Kim Cương | Hevajra |  | B53
+- Mật điển Thắng Lạc | Cakrasamvara |  | B53
+- Mật điển Bí Mật Tạng | Guhyagarbha |  | B53
+- Đại Du-già | Mahayoga |  | B53
+- Vô Thượng Du-già | Anuttarayoga |  | B53
+### Phép tu |  |  | B53
+- Nghi quỹ tu tập | Sadhana |  | B53
+- Quán đảnh, thọ pháp | Diksha |  | B53
+- Đặt thần lên thân | Nyasa |  | B53
+- Bổn tôn du-già | Deity yoga | quán mình là vị tôn | B53
+- Nội hỏa | Tummo |  | B53
+- Chuyển di thần thức | Phowa |  | B53
+- Tu nơi bãi thiêu xác | Charnel ground practice |  | B53
+- Tantra tính dục | Sexual yoga |  | B53
+- Tân Tantra | Neo-Tantra | bản phương Tây hiện đại | B52
+- Thủy lục pháp hội | Shuilu Fahui | lễ cứu độ cõi nước, đất | B53
+- Du-già diệm khẩu | Yujia Yankou | cúng thí quỷ đói | B53
+## Phù chú và pháp thuật Đạo giáo | Taoist talismanic magic | Vẽ phù, gọi thần tướng, trừ tà của đạo sĩ Trung Hoa | B15,B16
+### Phù và chú | fulu |  | B15
+- Phù | Fu | chữ lệnh của thần | B15
+- Lục | Lu | sổ danh thần, chứng thụ đạo sĩ | B15
+- Phái Phù Lục | Fulu pai |  | B15
+- Chúc do | Zhuyou | chữa bằng phù chú | B15
+- Tiền bùa | Coin talisman |  | B15
+- Bùa in mộc bản | Woodblock print |  | B15
+- Bùa Hàn Quốc | Bujeok |  | B15
+- Bùa đền Nhật | Ofuda |  | B14,B15
+### Phái dùng phù chú, trai giới |  |  | B16
+- Thiên Sư đạo | Tianshi Dao | còn gọi Ngũ Đấu Mễ đạo | B16
+- Thái Bình đạo | Taiping Dao |  | B16
+- Chính Nhất | Zhengyi |  | B16
+- Long Hổ tông | Longhu zong |  | B16
+- Thượng Thanh | Shangqing |  | B16
+- Mao Sơn tông | Maoshan zong |  | B16
+- Linh Bảo | Lingbao |  | B16
+- Các Tạo tông | Gezao zong |  | B16
+- Tam Hoàng | Sanhuang |  | B16
+- Tịnh Minh đạo | Jingming Dao |  | B16
+- Lư Sơn | Lushan | phái trừ tà | B63
+### Lôi pháp | leifa, thunder rites | phép gọi sấm | B16
+- Thiên Tâm | Tianxin |  | B16
+- Thần Tiêu | Shenxiao |  | B16
+- Thanh Vi | Qingwei |  | B16
+- Đông Hoa | Donghua |  | B16
+### Người hành pháp |  |  | B63
+- Pháp sư | Fashi |  | B63
+- Đồng kê | Tangki | ông đồng Phúc Kiến | B63
+- Phương sĩ | Fangshi | thầy thuật thời cổ | B47
+- Hàng Đầu thuật | Gong Tau | bùa ếm Hoa và Đông Nam Á | B6
+## Âm Dương đạo và phép Nhật | Onmyōdō | Thuật âm dương, bói ngày giờ, sai thức thần ở triều đình Nhật | B14
+### Gia tộc và cơ quan |  |  | B14
+- Nhà Abe | Abe |  | B14
+- Nhà Kamo | Kamo |  | B14
+- Nhà Tsuchimikado | Tsuchimikado |  | B14
+- Thần đạo Tensha Tsuchimikado | Tensha Tsuchimikado Shinto | nhánh kế thừa | B14
+- Âm Dương Liêu | Bureau of Onmyō |  | B14
+- Thầy âm dương | Onmyōji |  | B14
+### Phép |  |  | B14
+- Thức thần | Shikigami | linh sai khiến | B14
+- Đổi hướng tránh xấu | Katatagae |  | B14
+- Tắm tẩy uế | Misogi |  | B14
+- Lễ thanh tẩy | Harae |  | B14
+- Bùa túi | Omamori |  | B14
+- Kokkuri | Kokkuri | bàn cầu cơ Nhật | B14
+- Tu Nghiệm đạo | Shugendō | khổ tu trên núi | B14
+- Bói Futomani | Futomani |  | B14
+- Tengenjutsu | Tengenjutsu |  | B14
+- Cửu tự ấn | Kuji-kiri | cắt chín chữ | B50
+- Trấn hồn quy thần | Chinkon kishin |  | B38
+- Phù thủy cáo | Fox witch | niềm tin nuôi cáo | B6
+## Bùa phép Đông Nam Á hải đảo và lục địa | Southeast Asian magic | Bùa xăm, bùa chú của Thái, Khmer, Lào, Miến, Mã Lai, Indonesia, Philippines | B17,B18,B19
+### Bùa xăm Sak Yant | Sak Yant | xăm hình thiêng ở Thái, Campuchia, Lào, Miến | B17
+- Yant tám hướng | Yant Paed-thit |  | B17
+- Yant hổ | Tiger yant |  | B17
+- Yant chữ Khmer cổ | Old Khmer script yant |  | B17
+- Bùa yant trên vải, kim loại | Yantra cloth |  | B17
+- Giới kiêng của người xăm | Taboos |  | B17
+- Xăm ở chùa Wat Bang Phra | Wat Bang Phra |  | B17
+### Phép Mã Lai và Indonesia | dukun, bomoh | thầy phép và bùa | B19
+- Dukun | Dukun | thầy phép Indonesia | B19
+- Bomoh | Bomoh | thầy chữa Mã Lai | B36
+- Pawang | Pawang | thầy thiên nhiên Mã Lai | B19,B36
+- Tok batin | Tok batin | trưởng làng kiêm thầy | B19
+- Chú jampi | Jampi | chú chữa | B19
+- Kim bùa susuk | Susuk | cấy kim vào da | B19
+- Santet | Santet | phép hại từ xa | B19
+- Tenung | Tenung | phép hại có tế lễ | B19
+- Jengges | Jengges |  | B19
+- Gendam | Gendam | mê hoặc | B19
+- Sirep | Sirep | gây ngủ | B19
+- Dao kris | Keris | dao thiêng | B19
+- Kejawen | Kejawen | đạo nội tâm Java | B19
+- Kebatinan | Kebatinan | thần bí Java | B19
+### Phép Philippines | kulam | bùa ếm và thầy chữa | B18
+- Kulam | Kulam | bùa ếm Tagalog | B18
+- Gaway | Gaway |  | B18
+- Barang | Barang | sai côn trùng, Visaya | B18
+- Hiwit | Hiwit |  | B18
+- Haplit | Haplit |  | B18
+- Anyaw | Anyaw |  | B18
+- Paktol | Paktol | dùng hình nhân | B18
+- Laga | Lágà | dùng nồi sôi | B18
+- Tanem | Tanem | Ilocano | B18
+- Gamod | Gamod | Ilocano | B18
+- Pantak | Pantak | người Moro | B18
+- Usik | Usik |  | B18
+- Buyag | Buyag | lời nói gây hại | B18
+- Sumpa | Sumpâ | lời nguyền | B18
+- Phép giải | Sumbalik |  | B18
+- Bói tawas | Pagtatawas | xem nguyên nhân bệnh | B18
+- Thầy lá | Albularyo |  | B18
+- Thầy chữa Visaya | Mananambal |  | B18
+- Usog | Usog | bị quở | B6
+- Pasma | Pasma | bệnh dân gian | B6
+## Pháp thuật châu Phi và châu Đại Dương | African and Oceanian magic | Niềm tin phù thủy và thầy giải ở châu Phi, đảo Thái Bình Dương | B6
+### Châu Phi |  |  | B6
+- Phù thủy Azande | Azande witchcraft | sức hại bẩm sinh | B6
+- Tà thuật Azande | Azande sorcery | phép học được | B6
+- Thầy giải phù thủy | Witch doctor |  | B6
+- Thuốc muti | Muti | Nam châu Phi | B36
+### Châu Đại Dương |  |  | B6
+- Purepure | Purepure | Maori | B6
+- Mākutu | Mākutu | lời nguyền Maori | B63
+- Thầy taʻunga | Taʻunga |  | B6
+- Sanguma | Sanguma | Papua New Guinea | B6
+- Phù thủy Vịnh Milne | Milne Bay witchcraft |  | B6
+- Phép Dobu | Dobu sorcery |  | B6
+- Valavala vakalou | Valavala vakalou |  | B6
+- Vật phép maban | Maban | thổ dân Úc | B36
+## Lên đồng và đạo Mẫu | Lên đồng, hầu bóng | Nghi lễ thần thánh nhập vào người hầu, gắn hát văn; Việt Nam | B33,B34,B36
+### Nghi lễ |  |  | B34
+- Hầu đồng | hầu bóng | thánh nhập, ban lộc, phán | B34
+- Trình đồng mở phủ |  | lễ nhập môn | B34
+- Tôn nhang bản mệnh |  | nhận làm đệ tử | B34
+- Tam phủ thục mệnh |  | cầu giải hạn, kéo dài thọ | B34
+- Di cung hoán số |  | phần trong khoa thục mệnh | B34
+- Trả nợ Tào quan |  |  | B34
+- Khất khai thần phiến | mở tòa bói | xin lộc bói | B34
+- Thi mẹ đồng quan |  | nguồn ghi đã thất truyền | B34
+- Đánh đồng thiếp |  | đưa hồn xuống cõi âm | B34
+- Hát chầu văn | chầu văn | nhạc hầu thánh | B33,B36
+### Các dòng thờ có lên đồng |  |  | B36,B69
+- Tam phủ, Tứ phủ |  | Thiên, Địa, Thoải, Nhạc phủ | B33
+- Thờ Đức Thánh Trần | Thánh Trần | nhánh trừ tà | B36,B69
+- Nội Đạo Tràng | Nội Đạo Tràng | đạo phù phép, trừ tà | B36
+- Thiên Tiên Thánh Giáo |  | ở Huế | B69
+- Thờ Thiên Y A Na | Po Nagar | Nha Trang, gốc Chăm | B69
+- Thờ Bà Đen |  | Tây Ninh | B69
+- Thờ Bà Chúa Xứ |  | An Giang | B69
+### Hàng thánh và giá hầu |  |  | B33
+- Tam Tòa Thánh Mẫu |  |  | B33
+-- Mẫu Thượng Thiên | Mẫu Đệ Nhất |  | B33
+-- Mẫu Thượng Ngàn | Mẫu Đệ Nhị |  | B33
+-- Mẫu Thoải | Mẫu Đệ Tam |  | B33
+-- Mẫu Liễu Hạnh | Thánh Mẫu Liễu Hạnh |  | B33
+- Hàng Trần Triều |  | Đức Ông và các tướng nhà Trần | B33
+- Hội đồng Chúa |  |  | B33
+-- Chúa Đệ Nhất Tây Thiên |  |  | B33
+-- Chúa Đệ Nhị Nguyệt Hồ |  |  | B33
+-- Chúa Đệ Tam Lâm Thao |  |  | B33
+-- Tam vị Chúa Mường |  |  | B33
+- Ngũ vị Tôn Ông |  | hàng Quan Lớn | B33
+-- Quan Lớn Đệ Nhất |  |  | B33
+-- Quan Lớn Đệ Nhị |  |  | B33
+-- Quan Lớn Đệ Tam |  |  | B33
+-- Quan Lớn Đệ Tứ |  |  | B33
+-- Quan Lớn Đệ Ngũ |  |  | B33
+- Thập nhị Chầu Bà |  |  | B33
+- Thập vị Ông Hoàng |  |  | B33
+-- Ông Hoàng Bơ |  |  | B33
+-- Ông Hoàng Bảy |  |  | B33
+-- Ông Hoàng Mười |  |  | B33
+- Thập nhị Thánh Cô |  |  | B33
+-- Cô Cả Thượng Thiên |  |  | B33
+-- Cô Đôi Thượng Ngàn |  |  | B33
+- Thánh Cậu |  |  | B33
+## Then, mo và thầy cúng các dân tộc Việt Nam | Ritual masters of Vietnam's ethnic groups | Người hành lễ dẫn hồn, cầu an, chữa vía của từng dân tộc | B28,B29,B30,B31,B32
+### Then | Then | Tày, Nùng, Thái; UNESCO ghi danh 2019 | B28
+- Then của người Tày |  |  | B28
+- Then của người Nùng |  |  | B28
+- Then của người Thái |  |  | B28
+- Thầy Then |  | nam hoặc nữ | B28
+- Đàn tính | tính lute | đàn đi kèm lễ | B28
+- Chuông, chùm xóc nhạc, quạt, kiếm trừ ma |  | đồ hành lễ | B28
+### Mo Mường | Mo Mường | lời mo và lễ của thầy mo | B29
+- Mo Đẻ đất đẻ nước | mo Tlêu | sử thi tạo lập trời đất | B29
+- Mo lên trời | mo dẫn đường |  | B29
+- Mo tang lễ |  |  | B29
+- Mo vía |  |  | B29
+- Mo cúng mụ |  |  | B29
+- Mo giải hạn |  |  | B29
+- Mo cầu thọ |  |  | B29
+- Mo cưới |  |  | B29
+- Mo làm nhà mới |  |  | B29
+- Lễ mát nhà |  | cầu yên nhà | B29
+- Rước vía lúa |  | Mường Tân Sơn | B29
+- Túi phép của thầy mo |  | đựng vật thiêng | B29
+### Cấp sắc của người Dao | Cấp sắc | lễ thụ phép, đặt tên âm | B30
+- Cấp sắc 3 đèn |  | 36 binh mã | B30
+- Cấp sắc 5 đèn | ngũ tinh | 36 binh mã | B30
+- Cấp sắc 7 đèn | thất tinh | 72 binh mã | B30
+- Cấp sắc 9 đèn | cửu tinh | 72 binh mã | B30
+- Cấp sắc 12 đèn | thập nhị tinh | 120 binh mã | B30
+- Cấp sắc Dao Tiền |  |  | B30
+- Cấp sắc Dao Quần Chẹt |  |  | B30
+- Nhảy đồng trong lễ cấp sắc |  |  | B30
+### Thầy cúng người Mông | Ua neeb | thầy đi giữa các cõi | B32
+- Chứ Nênh |  | thầy cúng nam | B32
+- Nả Nênh |  | thầy cúng nữ | B32
+- Lễ ua nênh | Ua neeb | giảng hòa với cõi thần linh | B32,B36
+- Lễ cúng trấn an | Ua neeb saib |  | B32
+- Mo Nênh | Mob neeb | chặng trở thành thầy | B32
+- Chang Thàng | Tsaa Thaaj | lập bàn thờ thầy | B32
+- Khua Nênh | Qhua neeb | thần binh đi cùng thầy | B32
+- Thần nhà Sử Cang | Xwm Kaab |  | B32
+### Múa bóng và chức sắc Chăm | Rija | lễ múa, nhập thần của người Chăm | B31
+- Rija Nâgar |  | lễ múa đầu năm | B31
+- Rija Harei |  | lễ múa ban ngày | B31
+- Lễ tống ôn | Ikak Ghak Ikak Limah |  | B31
+- Lễ cầu đảo | Paralao kasah |  | B31
+- Lễ Po Inâ Nâgar Hamu Kut |  |  | B31
+- Lễ Ngap Yang Po Bin Thuer |  |  | B31
+- Lễ Po Nai và Po Riyak |  |  | B31
+- Thầy vỗ trống | Mâduen |  | B31
+- Thầy múa | Ka-ing |  | B31
+- Bà bóng | Pajau |  | B31
+- Thầy kéo đàn | Kadhar |  | B31
+- Bà bóng tộc họ | Rija, Camânei |  | B31
+## Gọi hồn, áp vong | Vietnamese spirit calling | Các cách người Việt tin là nói chuyện với người đã mất; báo Pháp luật lưu ý khả năng này hay được tin dù thiếu bằng chứng | B35
+### Hình thức |  |  | B35
+- Gọi hồn |  |  | B35
+- Áp vong |  | hồn nhập người thân | B35
+- Triệu hồn |  |  | B35
+- Cầu hồn |  |  | B35
+- Đồng cốt |  | người cho vong nhập | B35
+- Nhà ngoại cảm |  | người nói nhận tin từ người mất | B35
+## Shaman giáo thế giới | Shamanism | Thầy vào trạng thái xuất thần để đi giữa các cõi, chữa và dẫn hồn | B36,B37
+### Siberia và Bắc Á |  |  | B36,B37
+- Shaman Evenk | Evenki | tộc Tungus | B36,B37
+- Shaman Nganasan | Nganasan |  | B36,B37
+- Shaman Khanty | Khanty |  | B37
+- Shaman Nenets | Nenets |  | B37
+- Shaman Enets | Enets |  | B37
+- Shaman Selkup | Selkup |  | B37
+- Shaman Nanai | Nanai | thầy dẫn hồn | B37
+- Shaman Chukchi | Chukchi |  | B36
+- Shaman Sakha | Sakha, Yakut |  | B37
+- Shaman Tuva | Tuvan |  | B37
+- Shaman Buryat | Buryat |  | B36,B37
+-- Lễ thụ pháp Shanar | Shanar |  | B36
+- Alignalghi | Alignalghi | người Eskimo Á-Âu | B36
+### Mông Cổ và Mãn Châu |  |  | B36
+- Shaman Mông Cổ | Mongol shamanism |  | B36
+-- Thầy nam | Böge |  | B36
+-- Thầy nữ | Idugan |  | B36
+- Shaman Darhad | Darhad |  | B37
+- Tengri giáo | Tengriism | thờ Trời | B36
+- Shaman Mãn Châu | Manchu shamanism |  | B36
+- Shaman Oroqen | Oroqen |  | B36
+### Trung Hoa và Tây Tạng |  |  | B36
+- Vu giáo | Wuism | vu thuật Trung Hoa | B36
+- Bôn giáo | Bon | Tây Tạng | B36
+- Đông Ba | Dongba | người Naxi | B36
+- Tín ngưỡng Miêu | Miao folk religion |  | B36
+- Tín ngưỡng Phổ Mễ | Pumi religion |  | B36
+- Sấm truyền Nechung | Nechung Oracle | thần nhập nói tiên tri | B36
+### Triều Tiên, Nhật, Lưu Cầu, Đài Loan |  |  | B36
+- Vu giáo Hàn | Muism |  | B36
+-- Bà đồng | Mudang |  | B36
+-- Ông đồng | Baksu mudang |  | B36
+- Bà mù gọi hồn | Itako | Nhật | B14
+- Nữ tư tế Lưu Cầu | Noro |  | B36
+- Bà đồng Lưu Cầu | Yuta |  | B36
+- Shaman đảo Miyako | Miyako |  | B36
+- Tín ngưỡng Ainu | Ainu religion |  | B36
+### Đông Nam Á |  |  | B36
+- Babaylan | Babaylan | Philippines | B36
+-- Babaylan nam giả nữ | Asog, bayok |  | B36
+-- Lễ gọi linh | Pag-anito |  | B36
+- Catalonan | Katalonan | Tagalog | B36
+- Balian | Balian |  | B36
+- Bobohizan | Bobohizan | Kadazan-Dusun, Sabah | B36
+- Đồng Nat | Nat-kadaw, nat-pwe | Miến Điện | B38
+- Đồng phi miền bắc Thái | Fon phi |  | B38
+- Sanghyang | Sanghyang | múa xuất thần Bali | B38
+- Đi trên lửa Bonerate | Bonerate | Sulawesi | B38
+### Nam Á và Himalaya |  |  | B36
+- Jhakri | Jhakri | Nepal | B36
+- Dhami | Dhaamee | Nepal | B36
+- Jagar | Jagar | Uttarakhand | B36
+- Gur | Gur | Himachal Pradesh | B36
+- Theyyam | Theyyam | Kerala, thần nhập | B36
+- Bhuta Kola | Buta Kola | Karnataka | B36
+- Arulvaakku | Arulvaakku | lời thần Tamil | B36
+- Darshin, Paathri | Darshin | người Tulu | B36
+- Mehandipur Balaji | Mehandipur Balaji | đền trừ tà Ấn Độ | B63
+- Lễ nhập Coast Veddas | Coast Veddas | Sri Lanka | B38
+### Bắc Cực và Bắc Mỹ |  |  | B36
+- Angakkuq | Angakkuq | Inuit | B36
+- Bà Biển Sedna | Sedna | nhân vật thầy tìm gặp | B36
+- Người giữ tẩu Cherokee | Pipe-carrier |  | B37
+- Đi tìm linh ảnh | Vision quest |  | B37
+- Người chữa Navajo, Hopi | Medicine people | giải phù thủy | B6
+### Trung và Nam Mỹ |  |  | B36
+- Machi | Machi | Mapuche, Chile | B36
+- Yatiri | Yatiri | Aymara, Bolivia | B36
+- Thầy ayahuasca | Ayahuasquero | Peru | B36
+- Bài hát chữa | Icaros |  | B37
+- Shaman Urarina | Urarina | Peru | B36
+- Shaman Tukano | Tukano | Colombia | B36
+- Shaman Piaroa | Piaroa |  | B37
+- Yaskomo | Yaskomo | người Waiwai | B36
+- Xon | Xon | Selk'nam | B36
+- Yekamush | Jekamuʃ | Yámana | B36
+- Thầy mưa Nahua | Graniceros, tiemperos | Mexico | B36
+- Thầy Otomi | Badi | Mexico | B36
+- Santo Daime | Santo Daime | đạo dùng ayahuasca, Brazil | B36
+- União do Vegetal | União do Vegetal | Brazil | B36
+### Châu Phi |  |  | B36
+- Sangoma | Sangoma | Nam Phi | B36
+- Inyanga | Inyanga | thầy thuốc Nguni | B36
+- Linh chữa bệnh Amma | Amma | người Dogon, Mali | B36
+- Shaman Sisala | Sisala | Ghana | B36
+- Shaman Nuba | Nuba | Sudan | B36
+- Bệnh gọi nghề | Intwaso | dấu hiệu được chọn, Nam Phi | B38
+### Úc và châu Đại Dương |  |  | B36
+- Người thông thái Úc | Kadji | thổ dân | B36
+- Masalai | Masalai | linh ác, Papua | B36
+- Tổ tiên nhập ở Chuuk | Chuuk possession |  | B38
+- Vũ hội thần linh Urapmin | Spirit disco |  | B38
+### Shaman mới | Neoshamanism |  | B37
+- Shaman Thời đại mới | New Age shamanism |  | B37
+- Shaman mới Buryat | Buryat neo-shamanism |  | B36
+- Du lịch ayahuasca | Ayahuasca tourism |  | B37
+- Shaman nhựa | Plastic shaman | từ chê người giả danh | B37
+### Kỹ thuật của shaman |  |  | B37
+- Đánh trống nhập định | Drumming |  | B37
+- Rước hồn lạc | Soul retrieval |  | B37
+- Du hành linh hồn | Soul travel |  | B37
+- Hát giọng họng | Throat singing |  | B37
+- Gieo xương | Bone throwing |  | B37
+- Cơn bệnh khai tâm | Initiatory crisis |  | B37
+- Người chữa mang thương tích | Wounded healer |  | B37
+## Nhập hồn trong các văn hóa khác | Spirit possession cults | Các tục cho thần, hồn nhập ngoài shaman và lên đồng | B38
+### Châu Phi và Trung Đông |  |  | B38
+- Zār | Zār | Ethiopia, Trung Đông | B38
+- Stambali | Stambali | Tunisia | B38
+- Nhập thần người Hausa | Hausa animism | Nigeria và Niger | B38
+- Zebola | Zebola | CHDC Congo | B38
+- Shaitani | Shaitani | Kenya | B38
+- Kitimiri | Kitimiri | Zanzibar | B38
+- Gamba | Gamba | Mozambique sau chiến tranh | B38
+- Lakwena | Lakwena | Uganda | B38
+- Hồn nhập ở Mayotte | Mayotte trance spirits |  | B38
+- Tục nhập hồn Sidama | Sidama | Ethiopia | B38
+### Nam Á và cộng đồng Ấn |  |  | B38
+- Peye | Peye | ma nhập cô dâu, Tamil | B38
+- Bhūtavidyā | Bhūtavidyā | ngành trừ ma của Ayurveda | B38
+- Sami Aduthal | Sami Aduthal | Ấn kiều Caribe | B38
+- Thần nhập trong tantra | Avesa |  | B53
+## Thuyết thông linh | Spiritualism, mediumship | Phong trào nói chuyện với người mất, thịnh ở Âu Mỹ từ thế kỷ 19 | B39
+### Nhánh và tổ chức |  |  | B39
+- Thông linh Anh-Mỹ | Spiritualism |  | B39
+- Thông linh Kardec | Spiritism | Pháp, Brazil | B39
+- Hội thánh Thông linh | Spiritualist churches |  | B39
+- Hiệp hội Thông linh Mỹ | National Spiritualist Association of Churches |  | B39
+- Liên hiệp Thông linh Anh | Spiritualists' National Union |  | B39
+- Trại Chesterfield | Camp Chesterfield |  | B39
+- Hội Nghiên cứu Tâm linh | Society for Psychical Research | hội khảo cứu, Anh | B39
+- Viện Siêu tâm lý Paris | Institut Métapsychique International |  | B39
+- Thí nghiệm Scole | Scole Experiment |  | B39
+### Kiểu đồng cốt |  |  | B39
+- Đồng tâm trí | Mental mediumship |  | B39
+- Đồng vật lý | Physical mediumship |  | B39
+- Đồng nhập định | Trance mediumship |  | B39
+- Đồng giọng nói trực tiếp | Direct voice |  | B39
+- Đồng sân khấu | Platform mediumship |  | B39
+- Vòng tại gia | Home circle |  | B39
+### Cách liên lạc |  |  | B39
+- Buổi gọi hồn | Séance |  | B39
+- Bàn cầu cơ | Ouija |  | B39
+- Bàn xoay | Table-turning |  | B39
+- Viết tự động | Automatic writing |  | B39
+- Vẽ tự động | Automatic drawing |  | B39
+- Viết bảng đá | Slate-writing |  | B39
+- Đọc thư kín | Billet reading |  | B39
+- Kèn linh hồn | Spirit trumpet |  | B39
+- Buồng linh hồn | Spirit cabinet |  | B39
+- Ảnh linh hồn | Spirit photography |  | B39
+### Hiện tượng được kể |  |  | B39
+- Chất ngoại chất | Ectoplasm |  | B39
+- Hiện hình | Materialization |  | B39
+- Vật tự hiện | Apport |  | B39
+- Bay lên | Levitation |  | B39
+- Tiếng gõ | Rapping |  | B39
+- Linh dẫn đường | Spirit guide |  | B39
+### Giác quan linh | clair-senses |  | B39
+- Thấu thị | Clairvoyance |  | B39
+- Thấu thính | Clairaudience |  | B39
+- Thấu cảm | Clairsentience |  | B39
+- Ngửi linh | Clairalience |  | B39
+- Nếm linh | Clairgustance |  | B39
+- Biết ngay | Claircognizance |  | B39
+## Kênh dẫn thông điệp | Channeling | Người nói mình truyền lời từ thực thể cao; phong trào Thời đại mới | B40
+### Kiểu truyền |  |  | B40
+- Kênh nhập định | Trance channeling |  | B40
+- Kênh mở | Open channeling |  | B40
+- Kênh nghe | Clairaudient channeling |  | B40
+### Nguồn truyền có tên |  |  | B40
+- Tài liệu Seth | Seth Material | Jane Roberts | B40
+- Khóa học phép lạ | A Course in Miracles | Helen Schucman | B40
+- Ramtha | Ramtha | J. Z. Knight | B40
+- Abraham | Abraham | Esther Hicks | B40
+- Đối thoại với Thượng đế | Conversations with God | Neale D. Walsch | B40
+- Aiwass | Aiwass | nguồn Sách Luật | B40
+- Bài đọc Edgar Cayce | Cayce readings |  | B40
+## Thiền | Meditation | Rèn chú tâm và nhận biết, có trong hầu hết tôn giáo và bản thế tục | B41
+### Thiền Phật giáo | Buddhist meditation |  | B41
+- Quán hơi thở | Anapanasati |  | B41
+- Thiền chỉ | Samatha |  | B41
+- Thiền quán | Vipassana |  | B41
+- Tứ niệm xứ | Satipatthana |  | B41
+- Rải tâm từ | Mettā |  | B41
+- Các tầng thiền | Jhana |  | B41
+- Quán thân bất tịnh | Body contemplation |  | B41
+- Quán tử thi | Cemetery contemplation |  | B41
+- Tọa thiền | Zazen |  | B41
+- Chỉ quán đả tọa | Shikantaza | dòng Tào Động | B41
+- Tham công án | Kōan |  | B41
+- Thiền hành | Kinhin |  | B41
+- Lao tác thiền | Samu |  | B41
+- Hồi quang phản chiếu | Turning back the radiance |  | B41
+- Vô niệm | Wu nian |  | B41
+- Khán tịnh | Kanxin |  | B41
+- Thủ nhất | Shou-i |  | B41
+- Niệm Phật | Pure Land mindfulness |  | B41
+- Thiền Thiên Thai | Tiantai |  | B41
+- Thiền quán tưởng Tây Tạng | Tibetan visualization |  | B41
+- Thiền Dhammakaya | Dhammakaya | Thái Lan | B50
+- Đại Toàn Thiện | Dzogchen |  | B50
+### Thiền Ấn Độ giáo | Hindu meditation |  | B41
+- Thiền định | Dhyana |  | B41
+- Tự hỏi mình là ai | Self-inquiry |  | B41
+- Thiền siêu việt | Transcendental Meditation |  | B41
+- Thiền Sahaj Marg | Heartfulness, Sahaj Marg |  | B41
+- Thiền Brahma Kumaris | Brahma Kumaris |  | B41
+- Vihangam Yoga | Vihangam Yoga |  | B41
+- Dòng Inchagiri | Inchagiri Sampradaya |  | B41
+- Chinmaya Mission | Chinmaya Mission |  | B41
+- Đại học Nhất thể | Oneness University |  | B41
+- Divine Light Mission | Divine Light Mission |  | B41
+### Thiền Jain và Sikh |  |  | B41
+- Thiền pháp | Dharma dhyana | Jain | B41
+- Thiền thanh tịnh | Shukla dhyana | Jain | B41
+- Quán thân | Pindastha dhyana | Jain | B41
+- Quán chữ | Padastha dhyana | Jain | B41
+- Quán hình | Rupastha dhyana | Jain | B41
+- Quán vô hình | Rupatita dhyana | Jain | B41
+- Tưởng nhớ Danh | Simran | Sikh | B41
+- Xướng Danh | Nām japnā | Sikh | B41
+### Thiền Đạo giáo | Taoist meditation |  | B41
+- Định | Ding | tập trung | B41
+- Quán | Guan | soi xét | B41
+- Tồn tưởng | Cun | hình dung thần | B41
+- Tọa vong | Zuowang | ngồi quên | B41
+### Thiền Do Thái | Jewish meditation |  | B41
+- Tĩnh nguyện một mình | Hitbodedut |  | B41
+- Chiêm nghiệm | Hitbonenut |  | B41
+- Chủ ý khi cầu | Kavanah |  | B41
+- Thiên xa | Merkabah |  | B41
+- Rèn tính Musar | Musar |  | B41
+### Thiền Kitô giáo | Christian meditation |  | B41
+- Đọc kinh thánh cầu nguyện | Lectio divina |  | B41
+- Tĩnh tọa Chính Thống | Hesychasm |  | B41
+- Kinh Chúa Giêsu | Jesus prayer |  | B41
+- Lần hạt Mân Côi | Rosary |  | B41
+- Linh thao I-nhã | Ignatian meditation |  | B41
+- Chiêm niệm | Contemplatio |  | B41
+### Thiền Hồi giáo và Bahá'í |  |  | B41
+- Tụng niệm Danh | Dhikr |  | B41
+- Tĩnh quan Sufi | Muraqabah |  | B41
+- Suy ngẫm | Tafakkur |  | B41
+- Nghiền ngẫm Kinh | Tadabbur |  | B41
+- Xoay tròn Sufi | Sufi whirling |  | B41
+- Tamarkoz | Tamarkoz |  | B41
+- Thiền Bahá'í | Bahá'í meditation |  | B41
+### Thiền hiện đại | modern methods |  | B41
+- Giảm căng thẳng bằng chánh niệm | MBSR |  | B41
+- Thiền Acem | Acem Meditation | Na Uy | B41
+- Thiền chuẩn hóa lâm sàng | Clinically Standardized Meditation |  | B41
+- Đáp ứng thư giãn | Relaxation response |  | B41
+- Quét thân | Body scan |  | B41
+- Hình dung dẫn dắt | Guided imagery |  | B41
+- Tập tự sinh | Autogenic training |  | B41
+- Thiền động Osho | Dynamic meditation |  | B52
+- Thiền rung Kundalini | Kundalini shaking meditation | Osho | B52
+- Thiền Thời đại mới | New Age meditation |  | B41
+## Yoga | Yoga | Hệ rèn thân tâm gốc Ấn Độ; nhánh hiện đại thiên tư thế | B42
+### Các đường yoga cổ điển |  |  | B42
+- Hatha Yoga | Haṭha Yoga | thân và khí | B42
+- Raja Yoga | Rāja Yoga | thiền định | B42
+- Jnana Yoga | Jñāna Yoga | trí tuệ | B42
+- Bhakti Yoga | Bhakti Yoga | sùng kính | B42
+- Laya Yoga | Lāya Yoga | hòa tan tâm | B42
+- Mantra Yoga | Mantra Yoga | tụng chú | B50
+- Yoga tám nhánh | Ashtanga (Patanjali) | theo Kinh Yoga | B52
+### Trường phái hiện đại |  |  | B42
+- Iyengar | Iyengar Yoga |  | B42
+- Ashtanga Vinyasa | Ashtanga Vinyasa | Pattabhi Jois | B42
+- Sivananda | Sivananda Yoga |  | B42
+- Satyananda, trường Bihar | Bihar School of Yoga |  | B42
+- Yoga Tích hợp | Integral Yoga | Sri Aurobindo | B42
+- Viniyoga | Viniyoga |  | B42
+- Yoga Kundalini | Kundalini Yoga | Yogi Bhajan | B42
+- Yoga Kripalu | Kripalu Yoga |  | B52
+- Ananda Yoga | Ananda Yoga | Kriyananda | B42
+- Hội Tự Chứng Ngộ | Self-Realization Fellowship | Yogananda | B42
+- Ananda Marga | Ananda Marga |  | B42
+- Siddha Yoga | Siddha Yoga | Muktananda | B42
+- Sahaja Yoga | Sahaja Yoga | Nirmala Srivastava | B42
+- Shiva Yoga | Shiva Yoga |  | B42
+- Isha Yoga | Isha Yoga | Sadhguru | B42
+- Nghệ thuật Sống | Art of Living | Ravi Shankar | B42
+- Agni Yoga | Agni Yoga | nhà Roerich | B42
+- Bikram | Bikram Yoga | phòng nóng | B42
+- Yin Yoga | Yin Yoga | giữ thế lâu | B42
+- Power Yoga | Power Yoga |  | B42
+- Rocket Yoga | Rocket Yoga |  | B42
+- Jivamukti | Jivamukti Yoga |  | B42
+- Forrest Yoga | Forrest Yoga |  | B42
+- Anusara | Anusara Yoga |  | B42
+- Yoga Cười | Laughter Yoga | Madan Kataria | B42
+- Yoga Zen | Zen Yoga |  | B42
+- Yoga Kemet | Kemetic Yoga | lấy hình Ai Cập | B42
+- Body & Brain | Korean Yoga | Ilchi Lee, Hàn Quốc | B42
+- Shin Shin Tōitsu-dō | Shin Shin Tōitsu-dō | Nhật | B42
+- Viện Yoga | The Yoga Institute | Shri Yogendra | B42
+- Kaivalyadhama | Kaivalyadhama |  | B42
+- Hội Đời Sống Thiêng | Divine Life Society | Sivananda | B42
+- Viện Himalaya | Himalayan Institute | Swami Rama | B42
+### Yoga Tây Tạng |  |  | B42
+- Trul khor | Tsa lung Trul khor | còn gọi Yantra Yoga | B42
+- Kum Nye | Kum Nye |  | B42
+- Yoga giấc mơ | Dream yoga |  | B65
+### Bộ phận thực hành |  |  | B41
+- Tư thế | Asana |  | B41
+- Điều tức | Pranayama |  | B41
+-- Thở luân phiên hai mũi | Nadi Shodhana |  | B52
+-- Thở ống bễ | Bhastrika |  | B52
+-- Thở sáng sọ | Kapalabhati |  | B52
+-- Nín thở | Kumbhaka |  | B52
+- Rút giác quan | Pratyahara |  | B41
+- Tập trung | Dharana |  | B41
+- Nhập định | Samadhi |  | B41
+- Yoga ngủ | Yoga nidra |  | B65
+- Khóa năng lượng | Bandha |  | B52
+-- Khóa gốc | Mula bandha |  | B52
+-- Khóa bụng | Uddiyana bandha |  | B52
+-- Khóa họng | Jalandhara bandha |  | B52
+- Thanh lọc | Dhauti |  | B52
+## Khí công | Qigong | Thở, động tác, ý niệm để dưỡng khí, gốc Trung Hoa; không thay điều trị y tế | B43
+### Dòng khí công |  |  | B43
+- Khí công y học | Medical qigong |  | B43
+- Khí công Đạo gia | Daoist qigong |  | B43
+- Khí công Phật gia | Buddhist qigong |  | B43
+- Khí công Nho gia | Confucian qigong |  | B43
+- Khí công võ thuật | Martial qigong |  | B43
+- Động công | Dong gong |  | B43
+- Tĩnh công | Jing gong |  | B43
+### Bài cổ truyền |  |  | B43,B45
+- Ngũ cầm hí | Wu Qin Xi | bắt chước năm thú | B43,B45
+- Bát đoạn cẩm | Ba Duan Jin | tám động tác | B43,B45
+- Dịch cân kinh | Yi Jin Jing |  | B43,B45
+- Lục tự quyết | Liu Zi Jue | sáu âm thở | B45
+- Trạm trang | Zhan zhuang | đứng tấn | B43
+- Đạo dẫn | Daoyin | co duỗi dẫn khí | B43
+- Hành khí | Xingqi |  | B43
+- Đại Nhạn khí công | Dayan, Wild Goose |  | B43,B44
+### Bộ khí công sức khỏe soạn mới | Health Qigong | dạy trong hệ Health Qigong | B45
+- Thập nhị đoạn cẩm | Shi Er Duan Jin |  | B45
+- Đại vũ | Da Wu |  | B45
+- Đạo dẫn dưỡng sinh 12 pháp | Dao Yin Yang Sheng Gong 12 Fa |  | B45
+- Đạo dẫn thuật Mã Vương Đôi | Ma Wang Dui Dao Yin Shu |  | B45
+- Gậy Thái cực dưỡng sinh | Taiji Yangsheng Zhang |  | B45
+- Minh mục công | Ming Mu Gong |  | B45
+- Bài dưỡng ngũ tạng | Five Organs Cultivation |  | B45
+- Khí vũ | Qi Wu |  | B45
+### Hệ hiện đại có tên |  |  | B44
+- Trí Năng khí công | Zhineng Qigong |  | B44
+- Hạc Tường Trang | Soaring Crane |  | B44
+- Khí công mới Quách Lâm | Guo Lin New Qigong |  | B44
+- Bàn Cổ khí công | Pan Gu Qigong |  | B44
+- Nga Mi 12 trang | Er Mei 12 Posture |  | B44
+- Hoa Sơn 36 cầu công | Hua Shan 36 Spherical |  | B44
+- Thái Âm khí công | Taiyin Qigong | dành cho nữ | B44
+- Khí công miễn dịch | Immune Qigong |  | B44
+- Trường Đan Đạo | Dantao School |  | B44
+- Trung Công | Zhong Gong |  | B43
+- Pháp Luân Công | Falun Gong |  | B43
+### Ngạnh công | hard qigong |  | B43
+- Thiết bố sam | Iron Shirt |  | B43
+- Thiết sa chưởng | Iron Palm |  | B43
+### Võ nội gia | Neijia | võ dùng nội lực | B43
+- Hình ý quyền | Xingyiquan |  | B43
+- Bát quái chưởng | Baguazhang |  | B43
+- Ý quyền | Yiquan |  | B43
+- Thái cực quyền | Tai chi |  | B46
+-- Trần gia | Chen |  | B46
+-- Dương gia | Yang |  | B46
+-- Ngô gia | Wu |  | B46
+-- Vũ gia | Wu (Hao) |  | B46
+-- Tôn gia | Sun |  | B46
+-- Triệu Bảo | Zhaobao |  | B46
+-- Phó gia | Fu |  | B46
+-- Trịnh Mạn Thanh | Cheng Man-ch'ing |  | B46
+-- Bài 24 thức giản hóa | 24-posture form |  | B46
+-- Bài 42 thức thi đấu | 42 Form |  | B46
+-- Thôi thủ | Tuishou | đẩy tay | B46
+-- Triền ty | Silk reeling |  | B46
+-- Kiếm, đao, quạt, côn, thương Thái cực | Taiji weapons |  | B46
+## Nội đan | Neidan | Luyện tinh, khí, thần trong thân theo Đạo giáo | B47
+### Phái |  |  | B16
+- Toàn Chân | Quanzhen |  | B16
+-- Long Môn | Longmen |  | B16
+-- Ngộ Tiên | Yuxian |  | B16
+-- Nam Vô | Nanwu |  | B16
+-- Tùy Sơn | Suishan |  | B16
+-- Du Sơn | Yushan |  | B16
+-- Hoa Sơn | Huashan |  | B16
+-- Thanh Tĩnh | Qingjing |  | B16
+- Nam tông Kim Đan | Nan zong, Jindan pai |  | B16
+- Ngũ Liễu phái | Wu Liu pai |  | B16
+- Đông phái | Dong pai |  | B16
+- Tây phái | Xi pai |  | B16
+- Tam Phong phái | Sanfeng pai |  | B16
+- Võ Đang | Wudang |  | B16
+- Thuần Dương phái | Chunyang pai |  | B16
+- Lao Sơn | Laoshan |  | B16
+- Côn Lôn | Kunlun |  | B16
+- Nga Mi Bạch Viên | Emei Bai Yuan |  | B16
+- Tiên Thiên đạo | Xiantiandao |  | B16
+- Tàng Mật công | Zangmigong |  | B16
+### Khái niệm và phép |  |  | B47
+- Tam bảo tinh khí thần | Sanbao |  | B47
+- Kim đan | Jindan |  | B47
+- Hoàn đan | Huandan |  | B47
+- Đại đan | Dadan |  | B47
+- Âm đan | Yindan |  | B47
+- Dương đan | Yangdan |  | B47
+- Thai tức | Taixi | thở như thai nhi | B47
+- Phục dược | Fuyao | uống thuốc | B47
+- Dưỡng sinh | Yangsheng |  | B47
+- Phòng trung thuật | Taoist sexual practices |  | B47
+- Tu chân đồ | Xiuzhen Tu | bản đồ thân tu luyện | B47
+- Hoàn hư | Returning to emptiness |  | B47
+### Sách |  |  | B47
+- Tham đồng khế | Cantong qi |  | B47
+- Bí quyết Hoa Vàng | Secret of the Golden Flower | Thái Ất Kim Hoa tông chỉ | B47
+- Trung hòa tập | Book of Balance and Harmony |  | B47
+- Vân cấp thất thiêm | Yunji Qiqian |  | B47
+## Giả kim thuật | Alchemy | Biến đổi chất và tìm thuốc trường sinh, vừa vật chất vừa tâm linh | B48
+### Giả kim Hy Lạp - Ai Cập | Hellenistic alchemy |  | B48
+- Phiến Ngọc Lục Bảo | Emerald Tablet |  | B48
+- Zosimos xứ Panopolis | Zosimos |  | B48
+- Maria người Do Thái | Mary the Jewess |  | B48
+- Giấy cói Leyden X | Leyden papyrus X |  | B48
+- Giấy cói Stockholm | Stockholm papyrus |  | B48
+- Làm vàng | Chrysopoeia |  | B48
+### Giả kim Hồi giáo | Islamic alchemy |  | B48
+- Trường phái Jabir | Jābir ibn Hayyān |  | B48
+- Tạo sinh nhân tạo | Takwin |  | B48
+- Thuyết lưu huỳnh - thủy ngân | Sulphur-mercury theory |  | B48
+- Bí mật của Tạo hóa | Sirr al-Khalīqa |  | B48
+- Bí mật của các Bí mật | Sirr al-Asrār |  | B48
+### Giả kim Ấn Độ | Rasaśāstra |  | B48
+- Rasayana | Rasāyana | trường thọ, hồi xuân | B48
+- Rasashastra | Rasaśāstra | khoa thủy ngân | B48
+- Thân thiêng | Divya-deham |  | B48
+- Kinh Rasārṇava | Rasārṇava |  | B48
+- Rasendramangalam | Rasendramangalam | gán cho Nagarjuna | B48
+- Rasaratnākara | Rasaratnākara |  | B48
+- Rasahṛdayatantra | Rasahṛdayatantra |  | B48
+### Ngoại đan Trung Hoa | Waidan | luyện đan bằng khoáng chất, nhiều chất độc | B47,B48
+- Kinh Thái Thanh | Scripture of Great Clarity |  | B48
+- Kinh Cửu Đan | Scripture of the Nine Elixirs |  | B48
+- Kinh Kim Dịch | Scripture of the Golden Liquor |  | B48
+- Thần đan | Shendan |  | B47
+- Nấm linh chi tiên | Zhi |  | B47
+### Giả kim châu Âu | European alchemy |  | B48
+- Đá triết gia | Philosopher's stone |  | B48
+- Đại công trình | Magnum opus |  | B48
+-- Giai đoạn đen | Nigredo |  | B48
+-- Giai đoạn trắng | Albedo |  | B48
+-- Giai đoạn vàng | Citrinitas |  | B48
+-- Giai đoạn đỏ | Rubedo |  | B48
+- Vật chất đầu tiên | Prima materia |  | B48
+- Thuốc bách bệnh | Panacea |  | B48
+- Turba Philosophorum | Turba Philosophorum |  | B48
+- Splendor Solis | Splendor Solis |  | B48
+- Monas Hieroglyphica | Monas Hieroglyphica | John Dee | B48
+- Giả kim Paracelsus | Paracelsus |  | B48
+### Giả kim hiện đại | modern alchemy |  | B48
+- Thuốc spagyric | Spagyric | chiết cây theo giả kim | B48
+- Giả kim tâm lý Jung | Jungian alchemy |  | B48
+- Biến tố sinh học | Biological transmutation | Kervran nêu, chưa được thừa nhận | B48
+## Thủ ấn | Mudra | Thế tay, thế thân có nghĩa thiêng trong yoga, tantra | B49
+### Ấn tay | Hasta |  | B49
+- Ấn chắp tay | Anjali |  | B49
+- Ấn thiền | Dhyana |  | B49
+- Ấn trí tuệ | Jnana |  | B49
+- Ấn ý thức | Chin |  | B49
+- Ấn thấm ý thức | Chinmaya |  | B49
+- Ấn đầu tiên | Adi |  | B49
+- Ấn gió | Vayu |  | B49
+- Ấn không | Shunya |  | B49
+- Ấn đất | Prithvi |  | B49
+- Ấn nước | Varuna |  | B49
+- Ấn sinh lực | Prana |  | B49
+- Ấn đào thải | Apana |  | B49
+- Ấn Shakti | Shakti |  | B49
+- Ấn Hakini | Hakini |  | B49
+- Ấn Brahma | Poorna, Brahma |  | B49
+- Ấn dạ con | Yoni |  | B49
+- Ấn Bhairava | Bhairav |  | B49
+- Ấn tim | Hridaya |  | B49
+- Ấn Vishnu | Vishnu |  | B49
+- Ấn nút thắt | Granthita |  | B49
+- Ấn đầu lớn | Mahasir |  | B49
+### Ấn đầu và mặt | Mana |  | B49
+- Nhìn giữa mày | Shambhavi |  | B49
+- Nhìn chóp mũi | Nasikagra Drishti |  | B49
+- Cuộn lưỡi | Khechari |  | B49
+- Mỏ quạ | Kaki |  | B49
+- Rắn thở | Bhujangini |  | B49
+- Nhìn hư không | Bhoochari |  | B49
+- Không gian trong | Akashi |  | B49
+- Đóng sáu cửa | Shanmukhi |  | B49
+- Vô tâm | Unmani |  | B49
+### Ấn thân và đáy chậu | Kaya, Adhara |  | B49
+- Thế đảo ngược | Vipareeta Karani |  | B49
+- Ấn Yoga | Yoga Mudra |  | B49
+- Ấn thòng lọng | Pashinee |  | B49
+- Ấn ếch | Manduki |  | B49
+- Ấn bụng ao | Tadagi |  | B49
+- Đại ấn | Maha Mudra |  | B49
+- Ấn ngựa | Ashwini |  | B49
+- Ấn sấm sét | Vajroli, Sahajoli |  | B49
+- Đại phân ấn | Maha Bheda |  | B49
+- Đại xuyên ấn | Maha Vedha |  | B49
+## Thần chú | Mantra | Âm, câu thiêng để tụng trong Ấn giáo, Phật giáo và đạo khác | B50
+### Loại và cách tụng |  |  | B50
+- Chú hạt giống | Bija |  | B50
+- Chú dài | Mala mantra |  | B50
+- Đà-la-ni | Dharani |  | B50
+- Kinh hộ trì | Paritta |  | B50
+- Chú Thái | Katha |  | B50
+- Niệm lặp | Japa |  | B50
+-- Tụng thành tiếng | Vaikhari |  | B50
+-- Tụng thầm | Upamsu |  | B50
+-- Tụng trong tâm | Manasika |  | B50
+-- Viết chú | Likhita japa |  | B50
+- Hát đáp | Kirtan |  | B50
+- Chuỗi 108 hạt | Mala |  | B50
+### Thần chú Ấn Độ giáo |  |  | B50
+- Om |  |  | B50
+- Gayatri | Gayatri Mantra |  | B50
+- Om Namah Shivaya |  |  | B50
+- Thắng tử thần | Mahamrityunjaya |  | B50
+- Hare Krishna | Hare Krishna Maha Mantra |  | B50
+- Om Namo Narayanaya |  |  | B50
+- Om Namo Bhagavate Vasudevaya |  |  | B50
+- Panchadasi | Panchadasi |  | B50
+- So 'ham |  |  | B50
+- Chú hòa bình | Shanti Mantra |  | B50
+### Thần chú Phật giáo |  |  | B50
+- Lục tự đại minh | Om mani padme hum |  | B50
+- Chú Đại Bi | Nilakantha Dharani |  | B50
+- Chú Lăng Nghiêm | Shurangama |  | B50
+- Chú Bát Nhã | Gate gate paragate |  | B50
+- Chú Chuẩn Đề | Cundi Dharani |  | B50
+- Chú Vãng Sanh | Amitabha Sukhavati Dharani |  | B50
+- Chú Dược Sư | Medicine Buddha mantra |  | B50
+- Thập chú | Ten Small Mantras |  | B50
+- Chú Quang Minh | Mantra of Light |  | B50
+- Phật Đảnh Tôn Thắng | Ushnisha Vijaya |  | B50
+- Khổng Tước Minh Vương | Mahamayuri |  | B50
+- Chú Tara xanh | Green Tara |  | B50
+- Chú Kim Cang Tát Đỏa | Vajrasattva |  | B50
+- Chú Văn Thù | Arapacana |  | B50
+- Nam mô Diệu Pháp Liên Hoa Kinh | Namu Myōhō Renge Kyō |  | B50
+- Mười ba chân ngôn Shingon | Thirteen Shingon mantras |  | B50
+- Buddho | Buddho | Thái Lan | B50
+- Samma Araham | Samma Araham | Dhammakaya | B50
+### Thần chú tôn giáo khác |  |  | B50
+- Namokar | Namokar Mantra | Jain | B50
+- Bhaktamara Stotra | Bhaktamara | Jain | B50
+- Mool Mantar | Mool Mantar | Sikh | B50
+- Waheguru | Wahe Guru | Sikh | B50
+- Ahuna Vairya | Ahuna Vairya | Hỏa giáo | B50
+- Ashem Vohu | Ashem Vohu | Hỏa giáo | B50
+- Chú Bôn tám âm | Om Ma Tri Mu Ye Sa Le Du | Bôn giáo | B50
+- Chú Bắc Đẩu | North Star Mantra | Đạo giáo | B50
+- Vô Thái Phật Di Lặc | Wutaifo Mile | Nhất Quán Đạo | B50
+## Mạn-đà-la và yantra | Mandala, yantra | Đồ hình thiêng để quán tưởng, làm lễ | B51
+### Ấn Độ giáo |  |  | B51
+- Sri Yantra | Sri Yantra |  | B51
+- Mạn-đà-la chín hành tinh | Navagraha |  | B51
+- Mạn-đà-la Trika | Trika mandalas |  | B51
+- Goloka Yantra | Goloka Yantra |  | B51
+### Phật giáo |  |  | B51
+- Mạn-đà-la cát | Sand mandala |  | B51
+- Cúng dường mạn-đà-la | Mandala offering |  | B51
+- Thai Tạng giới | Womb Realm |  | B51
+- Kim Cương giới | Diamond Realm |  | B51
+- Mạn-đà-la Thời Luân | Kalachakra |  | B51
+- Ngũ Trí Như Lai | Five Wisdom Buddhas |  | B51
+- Mạn-đà-la Dược Sư | Medicine Buddha |  | B51
+- Mạn-đà-la Vajrayogini | Vajrayogini |  | B51
+- Vũ trụ núi Tu Di | Cosmological mandala |  | B51
+- Gohonzon | Gohonzon | dòng Nhật Liên | B51
+- Đương Ma mạn-đà-la | Taima mandala | Tịnh độ Nhật | B51
+## Kundalini và thân vi tế | Kundalini, subtle body | Thuyết năng lượng nằm ở gốc cột sống, đi qua các luân xa | B52
+### Khái niệm |  |  | B52
+- Luân xa | Chakra |  | B52
+-- Luân xa gốc | Muladhara |  | B52
+-- Luân xa đỉnh đầu | Sahasrara |  | B52
+- Kinh mạch vi tế | Nadi |  | B52
+-- Kênh giữa | Sushumna |  | B52
+-- Kênh trái | Ida |  | B52
+-- Kênh phải | Pingala |  | B52
+- Giọt tinh | Bindu |  | B52
+- Cam lộ | Amrita |  | B52
+### Phép và hiện tượng |  |  | B52
+- Truyền lực từ thầy | Shaktipat |  | B52
+- Động tác kriya | Kriya |  | B52
+- Thức tỉnh Kundalini | Kundalini awakening |  | B52
+- Hội chứng Kundalini | Kundalini syndrome | rối loạn thân tâm khi tập | B52
+- Khủng hoảng tâm linh | Spiritual emergency |  | B52
+## Chữa lành năng lượng | Energy healing | Các phép cho là truyền, cân bằng năng lượng; chưa có bằng chứng khoa học vững, không thay điều trị y tế | B54,B58
+### Reiki | Reiki | đặt tay, gốc Nhật, Mikao Usui | B56,B57
+- Usui Reiki Ryōhō Gakkai | Usui Reiki Ryōhō Gakkai | hội gốc | B57
+- Usui Shiki Ryōhō | Usui Reiki Shiki Ryōhō | dòng Hawayo Takata | B57
+- Jikiden Reiki | Jikiden Reiki | nhà Yamaguchi | B57
+- Gendai Reiki Hō | Gendai Reiki Hō | Hiroshi Doi | B57
+- Kōmyō Reiki Kai | Kōmyō Reiki Kai | Hyakuten Inamoto | B57
+- Reidō Reiki Gakkai | Reidō Reiki Gakkai |  | B57
+- Reiki Usui - Tây Tạng | Usui/Tibetan Reiki |  | B57
+- Bậc 1 | Level 1 | đặt tay | B56
+- Bậc 2 | Level 2 | gửi từ xa | B56
+- Bậc thầy Reiki | Reiki master |  | B56
+### Phép đặt tay hoặc gần thân |  |  | B54,B58
+- Chạm chữa lành | Healing Touch |  | B54,B58
+- Chạm trị liệu | Therapeutic Touch |  | B54,B58
+- Chạm lượng tử | Quantum Touch |  | B58
+- Chữa Prana | Pranic Healing |  | B54,B58
+- Johrei | Johrei | Nhật, ánh sáng từ tay | B54,B58
+- Liệu pháp cực | Polarity therapy |  | B54,B58
+- Zero Balancing | Zero Balancing |  | B54
+- BodyTalk | BodyTalk |  | B58
+- Chữa tái kết nối | Reconnective Healing |  | B58
+- Chữa Vortex | VortexHealing |  | B58
+- Phương pháp Bengston | Bengston Method |  | B58
+- Chữa bí truyền | Esoteric healing |  | B54
+- Bàn tay ánh sáng | Hands of Light |  | B54
+- Chữa từ xa | Distant healing |  | B54
+- Chữa siêu linh | Psychic healing |  | B54
+- Bấm huyệt phản xạ | Reflexology |  | B58
+### Gõ huyệt, tâm lý năng lượng | Energy psychology |  | B54,B58
+- Kỹ thuật tự do cảm xúc | EFT |  | B54,B58
+- Liệu pháp trường ý nghĩ | Thought Field Therapy |  | B58
+- Bấm huyệt Tapas | Tapas Acupressure Technique |  | B54,B58
+### Từ, điện, màu, đá |  |  | B54
+- Chữa bằng pha lê | Crystal healing |  | B54
+- Chữa bằng nam châm | Magnet therapy |  | B54
+- Từ khí động vật | Animal magnetism | Mesmer | B40
+- Cộng hưởng sinh học | Bioresonance therapy |  | B54
+-- MORA | MORA |  | B54
+-- BICOM | BICOM |  | B54
+- Bức xạ học tâm linh | Radionics |  | B54
+- Orgone | Orgone | thuyết Wilhelm Reich | B54
+- Lực Od | Odic force | Reichenbach | B54
+- Chữa bằng màu | Chromotherapy |  | B40,B55
+- Châm màu | Colorpuncture |  | B54
+- Vòng hologram | Hologram bracelet |  | B54
+- Nối đất | Earthing |  | B54
+- Ảnh hào quang Kirlian | Kirlian photography |  | B40
+- Chữa bằng kim loại | Metals healing |  | B40
+### Chữa bằng âm thanh | Sound healing |  | B59
+- Chuông bát Tây Tạng | Singing bowls |  | B59
+- Bát pha lê | Crystal singing bowls |  | B59
+- Kim tự tháp pha lê | Crystal singing pyramids |  | B59
+- Âm thoa | Tuning forks |  | B59
+- Cồng chiêng | Gongs |  | B59
+- Tắm âm thanh | Sound bath |  | B59
+- Chũm chọe Tingsha | Tingshas |  | B59
+- Chuông gió | Chimes |  | B59
+- Didgeridoo | Didgeridoo | kèn thổ dân Úc | B59
+- Ngân giọng | Toning |  | B59
+- Nhịp hai tai | Binaural beats |  | B59
+- Tần số Solfeggio | Solfeggio |  | B59
+### Phép chữa Thời đại mới |  |  | B40
+- Hồi quy tiền kiếp | Past-life regression |  | B40
+- Liệu pháp thiên thần | Angel therapy |  | B40
+- Hình dung ánh sáng trắng | White light visualisation |  | B40
+- Access Consciousness | Access Consciousness | Gary Douglas | B40
+- Trực giác y khoa | Medical intuition |  | B55
+- Hình dung sáng tạo | Creative visualization |  | B55
+- Tự ám thị | Autosuggestion |  | B55
+- Tinh dầu | Aromatherapy |  | B40,B55
+- Y học nhân trí học | Anthroposophical medicine |  | B55
+### Ở Việt Nam |  |  | B60,B61,B62
+- Nhân điện | trường sinh học | dòng thầy Lương Minh Đáng | B62
+-- Lớp 1 đến lớp 4 |  | khai mở và quay luân xa | B62
+-- Các cấp cao |  | cấp 6 tới 20 | B62
+- Cảm xạ | năng lượng cảm xạ | bác sĩ Dư Quang Châu | B60,B61
+-- Con lắc cảm xạ |  |  | B61
+-- Đũa cảm xạ |  |  | B61
+-- Bài nâng khí |  |  | B61
+- Năng lượng sinh học Nguyễn Đình Phư |  |  | B60
+- Năng lượng gốc Trống Đồng |  | Báo Công an Nhân dân dẫn chuyên gia nói có dấu hiệu lừa đảo | B60
+## Chữa lành bằng đức tin | Faith healing | Cầu nguyện, đặt tay, hành hương xin khỏi bệnh; không thay điều trị y tế | B67
+### Kitô giáo |  |  | B67
+- Đặt tay cầu nguyện | Laying on of hands |  | B67
+- Xức dầu bệnh nhân | Anointing of the sick |  | B67
+- Cầu thay | Intercessory prayer |  | B67
+- Khoa học Cơ Đốc | Christian Science |  | B67
+- Chữa lành Ngũ Tuần | Pentecostal healing |  | B67
+- Chữa lành Ân tứ | Charismatic movement |  | B67
+- Chúc phúc tư tế Mặc Môn | Priesthood blessing |  | B67
+- Các cuộc phục hưng chữa lành | Healing revivals |  | B67
+- Lộ Đức | Lourdes | Pháp | B67
+- Fatima | Fatima | Bồ Đào Nha | B67
+### Tôn giáo khác |  |  | B67
+- Pháp môn Tâm Linh Quán Âm | Guan Yin Citta | Lư Quân Hoành | B67
+- Chữa đền Epidaurus | Epidaurus | Hy Lạp cổ | B67
+- Chữa đền Pergamon | Pergamum |  | B67
+- Cầu nguyện khẳng định | Affirmative prayer |  | B55
+## Trừ tà | Exorcism | Nghi lễ đuổi thần linh xấu khỏi người, nhà; người có triệu chứng vẫn cần khám y tế | B63
+### Kitô giáo |  |  | B63
+- Đại trừ tà Công giáo | Major Exorcism | chỉ linh mục được phép | B63
+- Tiểu trừ tà | Minor exorcism | trong lễ rửa tội, dự tòng | B63
+- Sách nghi thức Rôma | Rituale Romanum |  | B63
+- Kinh Tổng lãnh Micae | Prayer to Saint Michael |  | B63
+- Kinh trừ tà Chính Thống | Prayers of Basil, Chrysostom |  | B63
+- Mục vụ giải cứu | Deliverance ministry | Tin Lành | B63
+- Trừ tà Luther | Lutheran exorcism |  | B63
+- Trừ tà Mặc Môn | Latter-day Saints |  | B63
+### Hồi giáo |  |  | B63
+- Ruqya | Ruqya | đọc Kinh Qur'an chữa | B63
+- Trục jinn | Ṭard al-jinn |  | B63
+### Do Thái |  |  | B63
+- Trừ dybbuk | Dybbuk exorcism |  | B63
+- Thánh vịnh 91 | Psalm 91 |  | B63
+- Thổi sừng shofar | Shofar ritual |  | B63
+### Phật giáo |  |  | B63
+- Tụng kinh hộ trì | Paritta |  | B63
+-- Kinh Châu Báu | Ratana Sutta |  | B63
+-- Kinh Từ Bi | Metta Sutta |  | B63
+-- Kinh Ngọn Cờ | Dhajagga Sutta |  | B63
+-- Kinh Āṭānāṭiya | Āṭānāṭiya Sutta |  | B63
+- Lời thề chân thật | Sacca-kiriyā |  | B63
+- Lễ Gutor | Gutor | Tây Tạng cuối năm | B63
+### Ấn Độ giáo |  |  | B63
+- Atharva Veda | Atharva Veda | kinh có chú trừ tà | B63
+- Tụng Hanuman Chalisa | Hanuman Chalisa |  | B63
+- Cầu Narasimha | Narasimha |  | B63
+- Lễ lửa | Yajna |  | B63
+### Đạo giáo và nơi khác |  |  | B63
+- Trừ tà Chính Nhất | Zhengyi |  | B63
+- Trừ tà Toàn Chân | Quanzhen |  | B63
+- Trừ tà Lư Sơn | Lushan |  | B63
+- Gỡ lời nguyền Maori | Mākutu lifting |  | B63
+### Loài linh bị trừ |  |  | B63
+- Jinn | Jinn |  | B63
+- Shayatin | Shayatin |  | B63
+- Bhoot | Bhoota | ma Ấn Độ | B63
+- Preta | Preta | quỷ đói | B63
+- Pishacha | Pisacha |  | B63
+- Div | Div | Ba Tư | B63
+- Arwah | Arwah | hồn người chết | B63
+## Hiện tượng và trạng thái ý thức | Altered states | Những trải nghiệm hay được gắn với tâm linh, khoa học cũng nghiên cứu | B64,B65,B66
+### Ngoài thân | Out-of-body |  | B64
+- Trải nghiệm ngoài thân | OBE |  | B64
+- Xuất vía, xuất hồn | Astral projection |  | B64
+- Đi bằng linh hồn | Spirit walking |  | B64
+- Phân thân hai nơi | Bilocation |  | B64
+- Tự thấy mình | Autoscopy |  | B64
+- Bóng đôi | Doppelgänger |  | B64
+- Sợi dây bạc | Silver cord |  | B64
+- Viện Monroe | Monroe Institute |  | B64
+- Ý thức học, phóng xuất học | Conscientiology, projectiology |  | B64
+- Nhìn từ xa | Remote viewing |  | B64
+### Cận tử và nhập định |  |  | B64,B66
+- Trải nghiệm cận tử | NDE |  | B64,B66
+- Thấy lại đời mình | Life review |  | B64
+- Qua đường hầm | Tunnel experience |  | B64
+- Trạng thái thứ tư | Turiya | Ấn Độ | B64
+- Trải nghiệm thần bí | Mystical experience |  | B66
+- Trải nghiệm đỉnh cao | Peak experience |  | B66
+- Tan bản ngã | Ego dissolution |  | B66
+- Xuất thần | Trance |  | B64,B66
+### Giấc mơ |  |  | B65
+- Mơ tỉnh | Lucid dream |  | B65
+-- Kỹ thuật MILD | MILD |  | B65
+-- Kỹ thuật WBTB | Wake back to bed |  | B65
+-- Kỹ thuật SSILD | SSILD |  | B65
+-- Kỹ thuật tự hỏi | Reflexionstechnik |  | B65
+- Mơ tưởng đã tỉnh | False awakening |  | B65
+- Bóng đè | Sleep paralysis |  | B65
+- Ảo ảnh lúc thiu thiu | Hypnagogia |  | B65
+- Ảo ảnh lúc vừa tỉnh | Hypnopompia |  | B65
+- Ấp mộng | Dream incubation |  | B65
+### Cách gây trạng thái |  |  | B66
+- Thở holotropic | Holotropic breathwork |  | B66
+- Nhập thất bóng tối | Dark retreat |  | B66
+- Múa xuất thần | Ecstatic dance |  | B66
+- Tước giác quan | Sensory deprivation |  | B66
+- Thôi miên | Hypnosis |  | B66
+- Nghi lễ Dionysus | Dionysian rites |  | B66
+- Bí lễ Eleusis | Eleusinian Mysteries |  | B66
+? Bùa Chăm (loại, phái cụ thể) | tìm hai lượt, bài đã mở đều nói không mô tả bùa Chăm
+? Bùa Mường, bùa Tày | nguồn đã mở chỉ nói mo và Then, không nêu loại bùa
+? Bùa Thái Lan các vật thờ (Kuman Thong, Pra khruang...) | chưa thấy trong trang đã mở
+? Pụt, Tào (Tày, Nùng); mỡi, trượng (Mường) | chưa thấy trong trang đã mở
+? Bóng rỗi Nam Bộ, Tết nhảy người Dao, nhảy lửa Pà Thẻn | chỉ thấy ở tên kết quả tìm, chưa mở trang
+? Theta Healing, Karuna Reiki, Holy Fire Reiki, Seichim | chưa thấy trong trang đã mở
+? Rune, bói rune | trang Seiðr không nói; thuộc mảng bói toán
+? Vô Vi, Soi Hồn | chưa thấy trong trang đã mở
+! https://en.wikipedia.org/wiki/Outline_of_magic | không có trang
+! https://en.wikipedia.org/wiki/Category:Magic_(supernatural) | không mở được
+! https://en.wikipedia.org/wiki/Maoshan_(disambiguation) | không có trang
+! https://en.wikipedia.org/wiki/Gong_tau | không mở được
+! https://vienamnhac.vn/Media/Default/Book/Extract%20of%20inventory%20of%20Mo%20Muong.pdf | robots.txt không đọc được
+! https://baotanglichsuquocgia.vn/vi/Articles/2001/65474/he-thong-chu-le-cua-nguoi-cham-balamon-o-ninh-thuan.html | robots.txt không đọc được
+! https://vi.wikipedia.org/wiki/L%E1%BB%85_c%E1%BA%A5p_s%E1%BA%AFc | không mở được
+! https://vi.wikipedia.org/wiki/N%C4%83ng_l%C6%B0%E1%BB%A3ng_g%E1%BB%91c | không mở được
+! https://sites.google.com/site/webduykhanh/kien-thuc-chung/bai-viet/tim-hieu-ve-nhan-ien | đòi đăng nhập

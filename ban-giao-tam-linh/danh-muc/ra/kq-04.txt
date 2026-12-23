@@ -1,0 +1,3 @@
+OK | https://en.wikipedia.org/wiki/Methods_of_divination | 259
+OK | https://en.wikipedia.org/wiki/Schools_of_Buddhism | 276
+OK | https://en.wikipedia.org/wiki/List_of_death_deities | 263

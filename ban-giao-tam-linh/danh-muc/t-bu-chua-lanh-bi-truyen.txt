@@ -1,0 +1,507 @@
+@ T1 | Four Worlds | https://en.wikipedia.org/wiki/Four_Worlds | Wikipedia
+@ T2 | Ordo Templi Orientis | https://en.wikipedia.org/wiki/Ordo_Templi_Orientis | Wikipedia
+@ T3 | Hermetic Order of the Golden Dawn | https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn | Wikipedia
+@ T4 | Bhumi (Buddhism) | https://en.wikipedia.org/wiki/Bhumi_(Buddhism) | Wikipedia
+@ T5 | Seven rays | https://en.wikipedia.org/wiki/Seven_rays | Wikipedia
+@ T6 | Subtle body | https://en.wikipedia.org/wiki/Subtle_body | Wikipedia
+@ T8 | Mysticryst, 22 đường | https://mysticryst.com/blogs/the-mystic-journal/22-paths-hebrew-letters-tarot-astrological-correspondences | tổ chức
+@ T9 | Chakra | https://en.wikipedia.org/wiki/Chakra | Wikipedia
+@ T10 | Massage Liability Insurance Group, các loại Reiki | https://www.massageliabilityinsurancegroup.com/?p=167570 | tổ chức
+@ T11 | Hal (Sufism) | https://en.wikipedia.org/wiki/Hal_(Sufism) | Wikipedia
+@ T12 | The Vô Vi Path (sách của Lương Sĩ Hằng) | https://www.slideshare.net/slideshow/the-vovi-path/62698278 | tổ chức
+@ T13 | Ghi chép Trung y, bài kinh lạc | https://johnnywang1994.github.io/book/articles/daily/%E4%B8%AD%E9%86%AB/%E5%9F%BA%E7%A4%8E%E7%90%86%E8%AB%96/10%E7%B6%93%E7%B5%A1.html | tổ chức
+@ T14 | Pāramitā | https://en.wikipedia.org/wiki/P%C4%81ramit%C4%81 | Wikipedia
+@ T15 | Hermetica | https://en.wikipedia.org/wiki/Hermetica | Wikipedia
+@ T16 | Egregore | https://en.wikipedia.org/wiki/Egregore | Wikipedia
+@ T17 | Quinisext Council | https://en.wikipedia.org/wiki/Quinisext_Council | Wikipedia
+@ T18 | Palad khik | https://en.wikipedia.org/wiki/Palad_khik | Wikipedia
+@ T19 | Skandha | https://en.wikipedia.org/wiki/Skandha | Wikipedia
+@ T20 | Internet Sacred Text Archive, mục Esoteric | https://sacred-texts.com/eso/ | tổ chức
+@ T21 | Breathwork (New Age) | https://en.wikipedia.org/wiki/Breathwork_(New_Age) | Wikipedia
+@ T22 | What Is Water Buffalo Theology (chỉ thấy tên trong kết quả tìm) | https://groups.google.com/g/dependodin/c/2C7BO4_Y4w0 | tổ chức
+@ T23 | Hierarchy of angels | https://en.wikipedia.org/wiki/Hierarchy_of_angels | Wikipedia
+# Kabbalah và hội kín phương Tây
+## Cây Sự Sống: thế giới và đường nối | Tree of Life | Sơ đồ của Kabbalah: các thế giới và 22 đường nối | T1,T8
+### Bốn thế giới và tầng trên | Four Worlds | các tầng từ Chúa xuống vật chất | T1
+- Thế giới Phát xuất | Atziluth |  | T1
+- Thế giới Sáng tạo | Beri'ah |  | T1
+- Thế giới Hình thành | Yetzirah |  | T1
+- Thế giới Hành động | Assiah |  | T1
+- Hành động phần vật chất | Assiah Gashmi |  | T1
+- Hành động phần tâm linh | Assiah Ruchni |  | T1
+- Tầng đứng trước bốn thế giới | Adam Kadmon | Con người nguyên thuỷ | T1
+- Màn ngăn | Parsah |  | T1
+- Thế giới ẩn | Concealed World |  | T1
+- Thế giới lộ | Revealed World |  | T1
+- Hỗn mang | Tohu |  | T1
+- Sửa chữa | Tikun |  | T1
+- Tia sáng | Kav |  | T1
+### Bốn lối đọc kinh ứng với bốn thế giới | Pshat, Remez, Drush, Sod |  | T1
+- Nghĩa đen | Pshat |  | T1
+- Nghĩa ám chỉ | Remez |  | T1
+- Nghĩa giảng | Drush |  | T1
+- Nghĩa bí mật | Sod |  | T1
+### 22 đường và chữ Do Thái | 22 Paths | ghép với bài Tarot và chiêm tinh, theo trang nguồn | T8
+- Đường 11: Aleph א | Aleph א | lá Kẻ Khờ; Khí; nối Keter–Chokmah | T8
+- Đường 12: Beth ב | Beth ב | lá Nhà Ảo Thuật; Sao Thuỷ; nối Keter–Binah | T8
+- Đường 13: Gimel ג | Gimel ג | lá Nữ Tư Tế; Mặt Trăng; nối Keter–Tiphareth | T8
+- Đường 14: Daleth ד | Daleth ד | lá Hoàng Hậu; Sao Kim; nối Chokmah–Binah | T8
+- Đường 15: Heh ה | Heh ה | lá Hoàng Đế; Bạch Dương; nối Chokmah–Tiphareth | T8
+- Đường 16: Vav ו | Vav ו | lá Giáo Hoàng; Kim Ngưu; nối Chokmah–Chesed | T8
+- Đường 17: Zayin ז | Zayin ז | lá Tình Nhân; Song Tử; nối Binah–Tiphareth | T8
+- Đường 18: Cheth ח | Cheth ח | lá Cỗ Xe; Cự Giải; nối Binah–Geburah | T8
+- Đường 19: Teth ט | Teth ט | lá Sức Mạnh; Sư Tử; nối Chesed–Geburah | T8
+- Đường 20: Yod י | Yod י | lá Ẩn Sĩ; Xử Nữ; nối Chesed–Tiphareth | T8
+- Đường 21: Kaph כ | Kaph כ | lá Bánh Xe Số Phận; Sao Mộc | T8
+- Đường 22: Lamed ל | Lamed ל | lá Công Lý; Thiên Bình | T8
+- Đường 23: Mem מ | Mem מ | lá Người Treo; Nước; nối Geburah–Hod | T8
+- Đường 24: Nun נ | Nun נ | lá Cái Chết; Bọ Cạp; nối Tiphareth–Netzach | T8
+- Đường 25: Samekh ס | Samekh ס | lá Tiết Độ; Nhân Mã; nối Tiphareth–Yesod | T8
+- Đường 26: Ayin ע | Ayin ע | lá Ác Quỷ; Ma Kết; nối Tiphareth–Hod | T8
+- Đường 27: Peh פ | Peh פ | lá Toà Tháp; Sao Hoả; nối Netzach–Hod | T8
+- Đường 28: Tzaddi צ | Tzaddi צ | lá Ngôi Sao; Bảo Bình; nối Netzach–Yesod | T8
+- Đường 29: Qoph ק | Qoph ק | lá Mặt Trăng; Song Ngư; nối Netzach–Malkuth | T8
+- Đường 30: Resh ר | Resh ר | lá Mặt Trời; Mặt Trời; nối Hod–Yesod | T8
+- Đường 31: Shin ש | Shin ש | lá Phán Xét; Lửa; nối Hod–Malkuth | T8
+- Đường 32: Tau ת | Tau ת | lá Thế Giới; Sao Thổ; nối Yesod–Malkuth | T8
+## Bậc của các hội kín | Initiatory degrees | Thang bậc nhập môn trong các hội huyền học phương Tây | T2,T3
+### Bậc Hội Bình Minh Vàng | Golden Dawn grades | cặp số ghi trong ngoặc | T3
+- Bậc Neophyte (0=0) | Neophyte |  | T3
+- Bậc Zelator (1=10) | Zelator |  | T3
+- Bậc Theoricus (2=9) | Theoricus |  | T3
+- Bậc Practicus (3=8) | Practicus |  | T3
+- Bậc Philosophus (4=7) | Philosophus |  | T3
+- Bậc Adeptus Minor (5=6) | Adeptus Minor |  | T3
+- Bậc Adeptus Major (6=5) | Adeptus Major |  | T3
+- Bậc Adeptus Exemptus (7=4) | Adeptus Exemptus |  | T3
+- Bậc Magister Templi (8=3) | Magister Templi |  | T3
+- Bậc Magus (9=2) | Magus |  | T3
+- Bậc Ipsissimus (10=1) | Ipsissimus |  | T3
+### Các đền của Hội Bình Minh Vàng | Golden Dawn temples |  | T3
+- Đền Isis-Urania | Isis-Urania | London | T3
+- Đền Osiris | Osiris | Weston-super-Mare | T3
+- Đền Horus | Horus | Bradford | T3
+- Đền Amen-Ra | Amen-Ra | Edinburgh | T3
+- Đền Ahathoor | Ahathoor | Paris | T3
+- Đền Thoth-Hermes | Thoth-Hermes | Chicago | T3
+- Đền Hermes | Hermes | Bristol | T3
+- Đền Smaragdum Thalasses | Whare Ra | Havelock North, New Zealand | T3
+### Nhóm nối tiếp Hội Bình Minh Vàng | Golden Dawn offshoots |  | T3
+- Hội Tám Người | Society of Eight |  | T3
+- Nhóm Quả Cầu | The Sphere |  | T3
+- Hội Morgan Rothe | Order of the Morgan Rothe |  | T3
+### Bậc của O.T.O. | Ordo Templi Orientis degrees |  | T2
+- Bậc 0: Minerval | Minerval | nhóm Người của Đất | T2
+- Bậc I | Man & Brother, Woman & Sister | nhóm Người của Đất | T2
+- Bậc II: Pháp sư | Magician | nhóm Người của Đất | T2
+- Bậc III: Pháp sư trưởng | Master Magician | nhóm Người của Đất | T2
+- Bậc IV: Pháp sư Hoàn hảo | Perfect Magician | Bạn của Vòm Hoàng gia Enoch | T2
+- Bậc P.I.: Người Nhập môn Hoàn hảo | Perfect Initiate | còn gọi Hoàng thân Jerusalem | T2
+- Hiệp sĩ Đông và Tây | Knight of the East & West |  | T2
+- Bậc V: Hoàng thân Hoa Hồng Thập Tự | Sovereign Prince Rose-Croix | nhóm Người Yêu | T2
+- Bậc V: Hiệp sĩ Đại bàng Đỏ | Knight of the Red Eagle | nhóm Người Yêu | T2
+- Bậc VI: Hiệp sĩ Kadosch | Illustrious Knight (Templar) of the Order of Kadosch | nhóm Người Yêu | T2
+- Bậc VI: Đại Thẩm tra | Grand Inquisitor Commander | nhóm Người Yêu | T2
+- Bậc VI: Hoàng thân Bí mật Hoàng gia | Prince of the Royal Secret | nhóm Người Yêu | T2
+- Bậc VII: Theoreticus | Theoreticus | nhóm Người Yêu | T2
+- Bậc VII: Magus of Light | Magus of Light | kèm chức giám mục Ngộ đạo | T2
+- Bậc VII: Grandmaster of Light | Grandmaster of Light | thanh tra nghi thức và bậc | T2
+- Bậc VIII: Giáo trưởng Hoàn hảo | Perfect Pontiff of the Illuminati |  | T2
+- Bậc VIII: Epopt | Epopt of the Illuminati |  | T2
+- Bậc IX: Thánh điện Ngộ đạo | Initiate of the Sanctuary of the Gnosis |  | T2
+- Bậc X | Rex Summus Sanctissimus |  | T2
+- Bậc XI | Initiate of the Eleventh Degree |  | T2
+- Bậc XII: Người đứng đầu bên ngoài | Outer Head of the Order |  | T2
+### Nhóm bậc, đơn vị và lễ của O.T.O. | O.T.O. bodies |  | T2
+- Nhóm Ẩn sĩ | Hermit triad |  | T2
+- Nhóm Người Yêu | Lover triad |  | T2
+- Nhóm Người của Đất | Man of Earth triad |  | T2
+- Trại | Camp | đơn vị địa phương | T2
+- Ốc đảo | Oasis | đơn vị địa phương | T2
+- Hội quán | Lodge | đơn vị địa phương | T2
+- Hội Hoa Hồng Thập Tự địa phương | Chapter of Rose Croix | đơn vị địa phương | T2
+- Phường | Guild |  | T2
+- Thánh lễ Ngộ đạo | Gnostic Mass (Liber XV) |  | T2
+- Nghi thức Memphis và Mizraim | Rite of Memphis and Mizraim |  | T2
+## Thực thể do ý nghĩ tập thể tạo ra | Egregore, thoughtform | Quan niệm huyền học: ý nghĩ chung của nhóm tạo ra thực thể | T16
+- Egregore | Egregore | thực thể từ ý nghĩ, cảm xúc của nhóm | T16
+- Hình tư tưởng | Thoughtform |  | T16
+- Tâm trí nhóm | Group mind |  | T16
+- Hồn thế giới | Anima mundi |  | T16
+- Các Đấng Canh Giữ | Watchers | trong Sách Enoch | T16
+# Thông thiên học và thân vi tế
+## Bảy tia | Seven Rays | Thuyết bảy luồng sáng, mỗi tia gắn phẩm tính và một vị Thầy | T5
+- Tia 1: Quyền năng | Power of God | xanh lam, Thầy El Morya | T5
+- Tia 2: Minh triết | Wisdom of God | vàng kim, Thầy Kuthumi | T5
+- Tia 3: Tình thương | Love of God | hồng, Thầy Paul the Venetian | T5
+- Tia 4: Thanh khiết | Purity of God | trắng, Thầy Serapis Bey | T5
+- Tia 5: Chân lý | Truth of God | xanh lục, Thầy Hilarion | T5
+- Tia 6: Bình an | Peace of God | tím vàng đỏ, Nữ Thầy Nada | T5
+- Tia 7: Tự do | Freedom of God | tím, Thầy Saint Germain | T5
+## Các thân vi tế theo từng truyền thống | Subtle bodies | Quan niệm con người có nhiều lớp thân ngoài thân thịt | T6
+### Năm lớp vỏ | Pancha kosha | Áo nghĩa thư Taittiriya | T6
+- Lớp vỏ thức ăn | Anna-maya |  | T6
+- Lớp vỏ sinh khí | Prana-maya |  | T6
+- Lớp vỏ tâm trí | Mano-maya |  | T6
+- Lớp vỏ thức | Vijnana-maya |  | T6
+- Lớp vỏ hỷ lạc | Ananda-maya |  | T6
+### Ba thân của Vedanta | Sharira |  | T6
+- Thân thô | Physical body |  | T6
+- Thân vi tế | Sukshma sharira |  | T6
+- Thân nhân | Causal body |  | T6
+- Thân tướng | Linga sharira | phương tiện chở ý thức | T6
+### Năm khí vận hành | Vayu |  | T6
+- Khí hít vào | Prana |  | T6
+- Khí thở ra | Udana |  | T6
+- Khí phân phối | Vyana |  | T6
+- Khí tiêu hoá | Samana |  | T6
+- Khí bài tiết | Apana |  | T6
+### Kênh khí | Nadi |  | T6
+- Kênh giữa | Sushumna | Mật giáo Hindu | T6
+- Kênh trái | Ida | Mật giáo Hindu | T6
+- Kênh phải | Pingala | Mật giáo Hindu | T6
+- Kênh giữa (Phật giáo) | Avadhuti |  | T6
+- Kênh trái (Phật giáo) | Lalana |  | T6
+- Kênh phải (Phật giáo) | Rasana |  | T6
+- 72.000 kênh | 72,000 channels | theo Lati Rinbochay, Phật giáo Tây Tạng | T6
+### Thân vi tế Phật giáo Tây Tạng | Tibetan subtle body |  | T6
+- Khí | Lung |  | T6
+- Giọt trắng | White drop |  | T6
+- Giọt đỏ | Red drop |  | T6
+- Thân cực vi tế | Very subtle body | khí nằm trong giọt ở tim | T6
+- Thân do ý tạo | Manomaya-kaya |  | T6
+- Thân bẩm sinh | Nija-deha |  | T6
+- Kênh sáng | 'Od rtsa | Đại Viên Mãn | T6
+### Bốn luân xa Hevajra | Hevajra Tantra chakras |  | T6
+- Luân xa Sáng tạo | Creation | 64 cánh, cơ quan sinh dục | T6
+- Luân xa Bản chất | Essential Nature | 8 cánh, tim | T6
+- Luân xa Thọ hưởng | Enjoyment | 16 cánh, cổ họng | T6
+- Luân xa Đại lạc | Great Bliss | 32 cánh, đỉnh đầu | T6
+### Thân theo Thông thiên học và Heindel | Theosophy, Max Heindel |  | T6
+- Thân sinh lực (ê-te) | Vital body, etheric |  | T6
+- Thân ham muốn (thân cảm dục) | Desire body, astral |  | T6
+- Thân trí | Mental body |  | T6
+### Bốn thân theo Gurdjieff | Gurdjieff, Ouspensky |  | T6
+- Thân vật chất | Physical (planetary) body |  | T6
+- Thân cảm xúc | Emotional (astral) body |  | T6
+- Thân trí tuệ | Mental (spiritual) body |  | T6
+- Thân thần thánh | Divine body |  | T6
+### Thân ánh sáng ở nơi khác | Body of light |  | T6
+- Thân vinh quang | Body of glory | huyền học phương Tây | T6
+- Thân rạng ngời | Augoeides | huyền học phương Tây | T6
+- Thân sao | Astroeides | huyền học phương Tây | T6
+- Thân bất tử | Soma athanaton | Hermes giáo | T6
+- Thân ánh sáng Nurani | Nurani | Alawi, Druze, Ismaili | T6
+- Thân thiêng nhất | Wujud al-aqdas | Sufi | T6
+- Thân chân thật | Jism asli haqiqi | Sufi | T6
+## Luân xa từng cái | Chakras | Các tâm điểm năng lượng theo Yoga; là niềm tin tâm linh, không phải giải phẫu | T9
+### Bảy luân xa | Seven chakras |  | T9
+- Luân xa 1: Gốc | Muladhara | đáy cột sống, đất, 4 cánh | T9
+- Luân xa 2: Xương cùng | Svadhisthana | vùng xương cùng, nước, 6 cánh | T9
+- Luân xa 3: Rốn | Manipura | lửa, 10 cánh | T9
+- Luân xa 4: Tim | Anahata | khí, 12 cánh | T9
+- Luân xa 5: Cổ họng | Vishuddhi | không gian, 16 cánh | T9
+- Luân xa 6: Giữa hai mày | Ajna | 2 cánh lớn | T9
+- Luân xa 7: Đỉnh đầu | Sahasrara | 1000 cánh | T9
+### Bốn luân xa phái Ninh Mã | Nyingma chakras |  | T9
+- Hoá thân | Nirmana | vùng sinh dục | T9
+- Báo thân | Sambhoga | cổ họng | T9
+- Pháp thân | Dharmakaya | tim | T9
+- Đại lạc | Mahasukha | đỉnh đầu | T9
+### Năm luân xa Vô thượng Du-già | Anuttarayoga chakras |  | T9
+- Luân xa đáy | Base | đất | T9
+- Luân xa bụng | Abdomen | nước | T9
+- Luân xa tim | Heart | lửa | T9
+- Luân xa họng | Throat | gió | T9
+- Luân xa đỉnh | Crown | không gian | T9
+# Con đường tu Phật giáo từng bậc
+## Thang bậc Bồ Tát | Bhumi, marga | Các bậc tu từ phát tâm đến thành Phật | T4
+### Mười địa | Daśabhūmika | mỗi địa gắn một hạnh | T4
+- Địa 1: Hoan hỷ | Pramuditā | bố thí | T4
+- Địa 2: Ly cấu | Vimalā | giữ giới | T4
+- Địa 3: Phát quang | Prabhākarī | nhẫn nhục | T4
+- Địa 4: Diệm huệ | Arciṣmatī | tinh tấn | T4
+- Địa 5: Nan thắng | Sudurjayā | thiền định | T4
+- Địa 6: Hiện tiền | Abhimukhī | trí tuệ | T4
+- Địa 7: Viễn hành | Dūraṃgamā | phương tiện | T4
+- Địa 8: Bất động | Acalā | nguyện | T4
+- Địa 9: Thiện huệ | Sādhumatī |  | T4
+- Địa 10: Pháp vân | Dharmameghā | trí | T4
+### Ba địa thêm của Kim Cương thừa | Vajrayana bhūmis |  | T4
+- Địa 11: Ánh sáng khắp cả | Universal Light |  | T4
+- Địa 12: Hoa sen không dính mắc | Lotus of Nonattachment |  | T4
+- Địa 13: Người giữ chuỳ kim cương | Vajra Holder |  | T4
+### Năm đạo | Five paths |  | T4
+- Tư lương đạo | Saṃbhāra-mārga | đường tích luỹ | T4
+- Gia hạnh đạo | Prayoga-mārga | đường chuẩn bị | T4
+- Kiến đạo | Darśana-mārga | đường thấy | T4
+- Tu đạo | Bhāvanā-mārga | đường tu tập | T4
+- Vô học đạo | Aśaikṣā-mārga | không còn phải học | T4
+### Mười tín | Shixin | đầu của 52 bậc | T4
+- Tín tâm | xinxin | lòng tin | T4
+- Niệm tâm | nianxin | chánh niệm | T4
+- Tinh tấn tâm | jingjin xin | gắng sức | T4
+- Định tâm | dingxin | tâm vững | T4
+- Huệ tâm | huixin | hiểu tính không | T4
+- Giới tâm | jiexin | tự giữ mình | T4
+- Hồi hướng tâm | huixiang xin | hồi hướng công đức | T4
+- Hộ pháp tâm | hufa xin | giữ gìn Phật pháp | T4
+- Xả tâm | shexin | buông xả | T4
+- Nguyện tâm | yuanxin | phát nguyện | T4
+### Mười trụ | Shizhu |  | T4
+- Trụ 1: Phát tâm | arousing bodhicitta |  | T4
+- Trụ 2: Sắp đặt cho đúng | putting things in order |  | T4
+- Trụ 3: Tu hành | practice |  | T4
+- Trụ 4: Sinh vào dòng quý | nobility of spiritual rebirth |  | T4
+- Trụ 5: Phương tiện đầy đủ | perfection of expedient means |  | T4
+- Trụ 6: Chánh tâm | rectification of the mind |  | T4
+- Trụ 7: Không lui | non-retrogression |  | T4
+- Trụ 8: Hồn nhiên như trẻ | childlike goodness |  | T4
+- Trụ 9: Pháp vương tử | prince of truth |  | T4
+- Trụ 10: Quán đảnh | coronation (abhiseka) |  | T4
+### Mười hạnh | Shixing |  | T4
+- Hạnh 1: Hoan hỷ | joyful |  | T4
+- Hạnh 2: Lợi ích | beneficial |  | T4
+- Hạnh 3: Không ngăn ngại | unobstructed |  | T4
+- Hạnh 4: Không lay chuyển | unwavering |  | T4
+- Hạnh 5: Không rối loạn | unconfused |  | T4
+- Hạnh 6: Khéo hiện | attractive |  | T4
+- Hạnh 7: Không dính mắc | unattached |  | T4
+- Hạnh 8: Khó được | hard-won |  | T4
+- Hạnh 9: Nêu gương | exemplary |  | T4
+- Hạnh 10: Chân thật | true |  | T4
+### Mười hồi hướng | Shihuixiang |  | T4
+- Hồi hướng 1: Cứu chúng sinh mà không chấp tướng | saving all beings |  | T4
+- Hồi hướng 2: Không phá tướng khác biệt | not destroying phenomenal distinctions |  | T4
+- Hồi hướng 3: Ngang bằng chư Phật | equality with all buddhas |  | T4
+- Hồi hướng 4: Đến khắp mọi nơi | reaching every corner of the universe |  | T4
+- Hồi hướng 5: Kho công đức vô tận | treasury of inexhaustible merit |  | T4
+- Hồi hướng 6: Vào căn lành bình đẳng | good root of non-differentiation |  | T4
+- Hồi hướng 7: Coi mọi loài như nhau | all beings as equally deserving |  | T4
+- Hồi hướng 8: Tướng chân như | form of suchness |  | T4
+- Hồi hướng 9: Giải thoát không trói buộc | liberation without restraints |  | T4
+- Hồi hướng 10: Thấu pháp giới vô lượng | infinitude of each thing |  | T4
+### Hai bậc cuối | Dengjue, miaojue |  | T4
+- Đẳng giác | dengjue |  | T4
+- Diệu giác | miaojue |  | T4
+### Sáu địa theo Du-già sư địa | Yogācārabhūmi |  | T4
+- Địa tu với lòng hiểu chắc | Adhimukticaryābhūmi |  | T4
+- Địa ý vui thanh tịnh | Śuddhādhyāśayabhūmi |  | T4
+- Địa thực hành | Caryāpratipattibhūmi |  | T4
+- Địa quyết định | Niyatabhūmi |  | T4
+- Địa tu quyết định | Niyatacaryābhūmi |  | T4
+- Địa đến cứu cánh | Niṣṭhāgamanabhūmi |  | T4
+## Ba-la-mật | Pāramitā | Các hạnh hoàn thiện mà người tu Phật rèn luyện | T14
+### Mười ba-la-mật Nam truyền | Theravāda pāramī |  | T14
+- Bố thí | Dāna |  | T14
+- Trì giới | Sīla |  | T14
+- Xuất gia | Nekkhamma | từ bỏ | T14
+- Trí tuệ | Paññā |  | T14
+- Tinh tấn | Viriya |  | T14
+- Kham nhẫn | Khanti |  | T14
+- Chân thật | Sacca |  | T14
+- Quyết định | Adhiṭṭhāna |  | T14
+- Tâm từ | Mettā |  | T14
+- Tâm xả | Upekkhā |  | T14
+### Mười ba-la-mật Đại thừa | Mahāyāna pāramitā | sáu hạnh đầu là Lục độ | T14
+- Bố thí (Đại thừa) | Dāna |  | T14
+- Trì giới (Đại thừa) | Śīla |  | T14
+- Nhẫn nhục | Kṣānti |  | T14
+- Tinh tấn (Đại thừa) | Vīrya |  | T14
+- Thiền định | Dhyāna |  | T14
+- Trí tuệ (Đại thừa) | Prajñā |  | T14
+- Phương tiện | Upāya | cách khéo léo | T14
+- Nguyện | Praṇidhāna |  | T14
+- Lực | Bala |  | T14
+- Trí | Jñāna |  | T14
+## Mười tám giới của nhận thức | Dhātu | Cách Phật học phân tích con người và nhận thức | T19
+### Mười tám giới | 18 dhātu | sáu căn, sáu trần, sáu thức | T19
+- Nhãn giới | Cakkhudhātu | mắt | T19
+- Nhĩ giới | Sotadhātu | tai | T19
+- Tỷ giới | Ghānadhātu | mũi | T19
+- Thiệt giới | Jivhādhātu | lưỡi | T19
+- Thân giới | Kāyadhātu | thân | T19
+- Ý giới | Manodhātu | ý | T19
+- Sắc giới (trần) | Rūpadhātu | hình sắc thấy được | T19
+- Thanh giới | Saddadhātu | âm thanh | T19
+- Hương giới | Gandhadhātu | mùi | T19
+- Vị giới | Rasadhātu | vị nếm | T19
+- Xúc giới | Phoṭṭhabbadhātu | chạm | T19
+- Pháp giới | Dhammadhātu | đối tượng của ý | T19
+- Nhãn thức giới | Cakkhuviññāṇadhātu |  | T19
+- Nhĩ thức giới | Sotaviññāṇadhātu |  | T19
+- Tỷ thức giới | Ghānaviññāṇadhātu |  | T19
+- Thiệt thức giới | Jivhāviññāṇadhātu |  | T19
+- Thân thức giới | Kāyaviññāṇadhātu |  | T19
+- Ý thức giới | Manoviññāṇadhātu |  | T19
+# Bổ sung thần học và thần bí Hồi giáo, Kitô giáo
+## Trạng thái tâm hồn Sufi | Hal | Trạng thái đến với người tu Sufi trên đường tìm Chúa | T11
+- Xuất thần | Wajd |  | T11
+- Tiêu tan | Istilam |  | T11
+- Nở lòng | Bast | vui sướng | T11
+- Thắt lòng | Qabd | buồn nản | T11
+- Say | Sukr | ngây ngất | T11
+- Tỉnh | Ṣahw |  | T11
+- Tan biến | Al-fanâ |  | T11
+## Công đồng riêng của Kitô giáo Đông phương | Quinisext and local synods | Họp giám mục đặt luật cho giáo hội | T17
+- Công đồng Trullo | Quinisext Council | họp năm 692 ở Constantinople | T17
+- Hội nghị Ancyra | Synod of Ancyra |  | T17
+- Hội nghị Neocaesarea | Synod of Neocaesarea |  | T17
+- Hội nghị Gangra | Synod of Gangra |  | T17
+- Hội nghị Antioch | Synod of Antioch (341) |  | T17
+- Hội nghị Serdica | Council of Serdica |  | T17
+- Hội nghị Laodicea | Synod of Laodicea |  | T17
+- Các công đồng Carthage | Councils of Carthage |  | T17
+- Hội nghị Constantinople 394 | Council of Constantinople (394) |  | T17
+- Giáo luật Tông đồ | Apostolic Canons |  | T17
+## Bảng thiên thần Hồi giáo và Hoả giáo | Islamic, Zoroastrian angels | Cách xếp bậc thiên thần ngoài Do Thái và Kitô giáo | T23
+- Thiên thần Jibrā'īl | Jibrā'īl | tổng lãnh | T23
+- Thiên thần Mīkhā'īl | Mīkhā'īl | tổng lãnh | T23
+- Thiên thần Isrāfīl | Isrāfīl | tổng lãnh | T23
+- Thiên thần 'Azrā'īl | 'Azrā'īl | tổng lãnh | T23
+- Thiên thần Riḍwan | Riḍwan | giữ thiên đàng | T23
+- Thiên thần Mālik | Mālik | ở địa ngục | T23
+- Nhóm Zabānīya | Zabānīya | ở địa ngục | T23
+- Ruh | Ruh | theo Qazwini | T23
+- Nhóm Ameshaspenta | Ameshaspentas | Hoả giáo | T23
+- Nhóm Yazata | Yazatas | Hoả giáo | T23
+## Thần học bối cảnh châu Á | Contextual theology | Thần học viết theo đời sống từng vùng | T22
+- Thần học trâu nước | Water Buffalo Theology |  | T22
+# Sách huyền học kinh điển
+## Văn bản Hermes | Hermetica | Sách cổ gán cho Hermes Trismegistus | T15
+### Nhóm triết lý và tôn giáo | Religio-philosophical Hermetica |  | T15
+- Bộ Hermes | Corpus Hermeticum | tập 17 khảo luận | T15
+- Poimandres | Poimandres | khảo luận đầu của bộ | T15
+- Asclepius | Asclepius |  | T15
+- Con ngươi của vũ trụ | Korē kosmou |  | T15
+- Luận về Tầng tám và Tầng chín | Discourse on the Eighth and Ninth |  | T15
+- Kinh Tạ ơn | Prayer of Thanksgiving |  | T15
+- Định nghĩa của Hermes gửi Asclepius | Definitions of Hermes Trismegistus to Asclepius |  | T15
+- Hermetica Oxford | Oxford Hermetica |  | T15
+- Hermetica Vienna | Vienna Hermetica |  | T15
+- Sách răn linh hồn | Kitāb fi zajr al-nafs |  | T15
+### Nhóm chiêm tinh và bói | Astrological Hermetica |  | T15
+- Salmeschoiniaka | Salmeschoiniaka |  | T15
+- Văn bản Nechepsos-Petosiris | Nechepsos-Petosiris texts |  | T15
+- Sách Hermes tiếng Latinh | Liber Hermetis |  | T15
+- Sách sấm | Brontologion |  | T15
+- Về động đất | Peri seismōn |  | T15
+- Thơ chiêm tinh | Carmen Astrologicum |  | T15
+- Một trăm lời của Hermes | Centiloquium Hermetis |  | T15
+- Que vàng | Qaḍīb al-dhahab |  | T15
+- Bí mật các vì sao | Kitāb Asrār an-nujūm |  | T15
+### Nhóm giả kim, bùa và ma thuật | Technical Hermetica |  | T15
+- Sách thiêng Hermes gửi Asclepius | Holy Book of Hermes to Asclepius |  | T15
+- Mười lăm sao, đá, cây và hình | Fifteen Stars, Stones, Plants and Images |  | T15
+- Isis nói với con trai Horus | Isis the Prophetess to Her Son Horus |  | T15
+- Cyranides | Cyranides |  | T15
+- Thư về điều bí mật | Risālat al-Sirr |  | T15
+- Kho báu của Alexander | Kitāb dhakhīrat al-Iskandar |  | T15
+- Sách giả kim của Hermes | Liber Hermetis de alchemia |  | T15
+- Kitāb al-Isṭamākhīs | Kitāb al-Isṭamākhīs |  | T15
+- Kitāb al-Isṭamāṭīs | Kitāb al-Isṭamāṭīs |  | T15
+- Kitāb al-Usṭuwwaṭās | Kitāb al-Usṭuwwaṭās |  | T15
+- Kitāb al-Madīṭīs | Kitāb al-Madīṭīs |  | T15
+- Kitāb al-Hādīṭūs | Kitāb al-Hādīṭūs |  | T15
+## Sách huyền học cận hiện đại | Esoteric books | Sách có trong kho Sacred Texts; năm ghi là năm bản in ở đó | T20
+- Pymander Thần thánh | The Divine Pymander | Hermes Trismegistus, bản 1650 | T20
+- Trinh nữ của Thế giới | The Virgin of the World | bản 1884 | T20
+- Bảng Isis của Hồng y Bembo | The Isiac Tablet of Cardinal Bembo | W. Wynn Westcott, 1887 | T20
+- Lời sấm Chaldea của Zoroaster | The Chaldæan Oracles of Zoroaster | W. Wynn Westcott, 1895 | T20
+- Đời và học thuyết Jacob Boehme | The Life and Doctrines of Jacob Boehme | Franz Hartmann, 1891 | T20
+- Dấu ấn vạn vật | The Signature of All Things | Jacob Boehme, bản 1912 | T20
+- Lời tự thú của Jacob Boehme | The Confessions of Jacob Boehme | bản 1920 | T20
+- Người lang thang cõi linh hồn | A Wanderer in the Spirit Lands | Franchezzo, 1896 | T20
+- Ý thức vũ trụ | Cosmic Consciousness | Richard Maurice Bucke, 1901 | T20
+- Khoa học về hơi thở | The Science of Breath | Yogi Ramacharaka, 1904 | T20
+- Raja Yoga | Raja Yoga | Yogi Ramacharaka, 1906 | T20
+- Jesus, vị đại nhập môn cuối | Jesus, the Last Great Initiate | Edouard Schuré, 1908 | T20
+- Đám mây trên Thánh điện | The Cloud Upon the Sanctuary | Karl Eckartshausen, bản 1909 | T20
+- Thần trí học | Theosophy | Rudolf Steiner, 1910 | T20
+- Biết các thế giới cao hơn | Knowledge of the Higher Worlds and Its Attainment | Rudolf Steiner, bản 1947 | T20
+- Các con số, sức mạnh huyền bí | Numbers, Their Occult Power and Mystic Virtues | W. Wynn Westcott, 1911 | T20
+- Kybalion | The Kybalion | ký tên Ba Người Nhập Môn, 1912 | T20
+- Triết lý ma thuật tự nhiên | The Philosophy of Natural Magic | Agrippa, bản 1913 | T20
+- Bá tước Gabalis | Comte de Gabalis | Montfaucon de Villars, bản 1913 | T20
+- Kho báu Qabalah cổ | Hidden Treasures of the Ancient Qabalah | Elias Gewurz, 1918 | T20
+- Bí ẩn của Qabalah | Mysteries of the Qabalah | Elias Gewurz, 1922 | T20
+- Khoa học huyền bí ở Ấn Độ | Occult Science in India | Louis Jacolliot, bản 1919 | T20
+- Khí quyển con người | The Human Atmosphere | Walter J. Kilner, bản 1920 | T20
+- Ý thức của nguyên tử | The Consciousness of the Atom | Alice A. Bailey, 1922 | T20
+- Điểm đạo, nhân loại và thái dương | Initiation, Human and Solar | Alice A. Bailey, 1922 | T20
+- Nghịch lý của khoa học tối cao | Paradoxes of the Highest Science | Éliphas Lévi, bản 1922 | T20
+- Tertium Organum | Tertium Organum | P.D. Ouspensky, bản 1922 | T20
+- Giáo huấn bí mật mọi thời đại | The Secret Teachings of All Ages | Manly P. Hall, 1928 | T20
+- Tam vị Minh triết Chí thánh | The Most Holy Trinosophia | ghi tên Bá tước Saint-Germain, bản 1933 | T20
+- Những bí ẩn được vén màn | Unveiled Mysteries | Godfré Ray King, 1934 | T20
+- Giáo lý bí mật | The Secret Doctrine |  | T20
+- Vén màn Isis | Isis Unveiled |  | T20
+- Tiếng gọi của Enoch | The Calls of Enoch |  | T20
+- Sách Oahspe | The Book of Oahspe |  | T20
+- Chìa khoá Tarot bằng hình của Waite | Pictorial Key |  | T20
+- Principia Discordia | Principia Discordia |  | T20
+- Vùng tự trị tạm thời | The Temporary Autonomous Zone | Hakim Bey, 1991 | T20
+- Sách sigil của TOPY | Thee Sigils Book (The Black Book) |  | T20
+- Bộ luật Ma cà rồng | The Vampire Codex | Michelle Belanger | T20
+# Chữa lành: bổ sung
+## Các hệ Reiki | Reiki systems | Đặt tay truyền năng lượng theo niềm tin; không thay điều trị y tế | T10
+- Reiki Usui | Usui Reiki Ryoho | Mikao Usui | T10
+- Reiki hiện đại Gendai | Gendai Reiki Ho |  | T10
+- Reiki pha lê | Crystal Reiki |  | T10
+- Reiki Kundalini | Kundalini Reiki |  | T10
+- Reiki Tummo | Reiki Tummo |  | T10
+- Reiki Seichim | Seichim Reiki |  | T10
+- Reiki Lightarian | Lightarian Reiki |  | T10
+- Reiki Tây Tạng | Tibetan Reiki |  | T10
+- Reiki Cầu vồng | Rainbow Reiki |  | T10
+- Reiki Shamballa | Shamballa Reiki |  | T10
+## Thuật thở Thời đại Mới | Breathwork | Đổi nhịp thở để đổi trạng thái; bằng chứng hạn chế, không thay điều trị y tế | T21
+- Thở tái sinh | Rebirthing-breathwork | Leonard Orr lập, chuyên gia xếp mất uy tín | T21
+- Liệu pháp tiếng thét gốc | Primal therapy | Arthur Janov lập | T21
+- Phương pháp Buteyko | Buteyko method | tập thở, nhắm người hen | T21
+## Pháp môn Vô Vi | Vô Vi Esoteric Science | Phép thiền do Lương Sĩ Hằng (ông Tám) truyền dạy | T12
+- Tập trung năng lượng tinh thần | Concentration of spiritual energy |  | T12
+- Thở vòng không nén hơi | Cyclical breathing of non-retention | hơi qua rốn, ngực, đầu | T12
+- Thiền chiêm nghiệm | Meditative contemplation | phần thứ ba | T12
+- Thở bụng | Abdominal breathing exercise |  | T12
+- Niệm Nam Mô A Di Đà Phật | Invocation of NAM MÔ A DI ĐÀ PHẬT |  | T12
+- Sách Con đường Vô Vi | The Vô Vi Path | tập bài giảng 1970 đến 1990 | T12
+## Lạc mạch và phần phụ của kinh mạch | 絡脈 | Mạng nhánh của kinh mạch theo Đông y; không thay điều trị y tế | T13
+### Nhóm phụ của kinh mạch | 經絡附屬 |  | T13
+- Mười lăm lạc mạch | 十五絡脈 |  | T13
+- Mười hai kinh biệt | 十二經別 |  | T13
+- Mười hai kinh cân | 十二經筋 |  | T13
+- Mười hai bì bộ | 十二皮部 |  | T13
+### Huyệt lạc của từng kinh | 絡穴 | mỗi kinh một huyệt lạc | T13
+- Liệt khuyết | 列缺 | kinh Phế | T13
+- Thiên lịch | 偏歷 | kinh Đại trường | T13
+- Phong long | 豐隆 | kinh Vị | T13
+- Công tôn | 公孫 | kinh Tỳ | T13
+- Thông lý | 通里 | kinh Tâm | T13
+- Chi chính | 支正 | kinh Tiểu trường | T13
+- Phi dương | 飛揚 | kinh Bàng quang | T13
+- Đại chung | 大鐘 | kinh Thận | T13
+- Nội quan | 內關 | kinh Tâm bào | T13
+- Ngoại quan | 外關 | kinh Tam tiêu | T13
+- Cưu vĩ | 鳩尾 | mạch Nhâm | T13
+- Trường cường | 長強 | mạch Đốc | T13
+## Bùa Thái: palad khik và chú | Palad khik | Bùa hình dương vật, cầu may và che chở | T18
+- Bùa palad khik | ปลัดขิก | gỗ, kim loại, xương, sừng, ngà | T18
+- Chú nạp lực | Kata Bucha |  | T18
+- Chú trái tim | Kata Hua Jai |  | T18
+- Chú Na Ma Pa Ta | Na Ma Pa Ta |  | T18
+- Chú Ja Pa Ga Sa | Ja Pa Ga Sa |  | T18
+? Access Bars, QHHT, Wim Hof, Tera Mai | hết hạn mức mở trang, chưa thấy tên trong trang đã đọc; sound bath, Akashic, tulpa đã có ở tệp B, E, O/Q
+? Soi Hồn, Pháp Luân Thường Chuyển | T12 bằng tiếng Anh, tên Việt không thấy trong phần đã đọc
+? Luân xa phụ, luân xa bàn tay bàn chân | T9 không nêu tên
+? Từng kinh biệt, kinh cân; phù lạc, tôn lạc, đại lạc của Tỳ | T13 chỉ nêu tên nhóm
+? Huyệt lạc kinh Đởm và Can | T13 ghi 蠡溝 cho Đởm, 光明 cho Can, nghi bị đảo nên chưa ghi
+? Đường 21 và 22 nối sefirah nào | T8 ghi cả hai là Geburah–Tiphareth, tự mâu thuẫn, để trống
+? Bảng ghép 22 đường | T8 là blog của cửa hàng, cần đối chiếu sách khác
+? Bảy tia theo Alice Bailey | T5 có bảng riêng, màu và Thầy khác; mới đọc bảng nhóm Chân sư Thăng thiên
+? Thần học Ubuntu, womanist, mujerista, nỗi đau của Thượng Đế | trang mẫu Liberation theology lỗi, hết hạn mức
+? Các hal murāqaba, qurb, maḥabba, khawf, rajā', shawq, uns | T11 không trả tên
+? 17 khảo luận Corpus Hermeticum từng tên | T15 chỉ nêu Poimandres
+? 35 vị Phật sám hối; ba phẩm thiên thần trên cùng | T23 không trả tên ba phẩm; 35 vị chưa mở trang
+? Khí công có tên | trang Qigong (đã đọc) không có bài nào ngoài các bài đã có ở tệp B; chưa tìm trang danh sách riêng
+! https://en.wikipedia.org/wiki/Template:Liberation_theology | không tìm thấy trang

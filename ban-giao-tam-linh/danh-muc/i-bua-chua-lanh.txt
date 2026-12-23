@@ -1,0 +1,464 @@
+@ I1 | List of forms of alternative medicine | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
+@ I2 | Thai Buddha amulet | https://en.wikipedia.org/wiki/Thai_Buddha_amulet | Wikipedia
+@ I3 | Pranayama | https://en.wikipedia.org/wiki/Pranayama | Wikipedia
+@ I4 | List of asanas | https://en.wikipedia.org/wiki/List_of_asanas | Wikipedia
+@ I5 | Then – cái nhìn từ hệ thống tín ngưỡng | https://vjol.info.vn/tapchiviendantochoc/article/download/128895/105736/ | học thuật
+@ I6 | Phương thuật dân gian các dân tộc thiểu số tỉnh Thái Nguyên (báo cáo đề tài, 2019) | https://tnu.edu.vn/upload/2006712/20240907/17174_Bao_cao_Tong_ket_2b70d.pdf | học thuật
+@ I7 | Amulet | https://en.wikipedia.org/wiki/Amulet | Wikipedia
+@ I8 | Breathwork | https://en.wikipedia.org/wiki/Breathwork | Wikipedia
+@ I9 | Nadi (yoga) | https://en.wikipedia.org/wiki/Nadi_(yoga) | Wikipedia
+@ I10 | Meridian (Chinese medicine) | https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine) | Wikipedia
+@ I11 | Crystal Guide A-Z | https://www.crystals.com/blogs/news/crystal-guide-a-z | trang bán đá
+@ I12 | Types of Reiki healing | https://reikiona.pages.dev/what/types-of-reiki-healing/ | blog
+@ I13 | Kuman Thong | https://en.wikipedia.org/wiki/Kuman_Thong | Wikipedia
+@ I14 | Energy healing modalities | https://thalira.com/blogs/news/energy-healing-modalities | blog
+@ I15 | 10 alternative therapies and modalities | https://eshe.in/2023/05/25/10-alternative-therapies-and-modalities-to-help-you-heal-energise-and-grow/ | tạp chí
+# Thầy cúng, bùa và vật hộ mệnh
+## Then, Pụt, Tào, Mo của người Tày, Nùng | Then, Pựt, Tào, Mo | Bốn loại thầy cúng, được kể như anh em một nhà | I5
+### Các loại thầy |  | xếp theo truyện kể anh em | I5
+- Thầy Tào | Tào | người anh cả | I5
+- Thầy Mo | Mo | anh thứ hai | I5
+- Thầy Pụt | Pựt | anh thứ ba | I5
+- Thầy Then | Then | cô em út | I5
+- Hệ Tào - Mo |  | một nhánh thầy cúng | I5
+- Hệ Pụt - Then | Pựt–Then | nhánh thầy cúng còn lại | I5
+### Lễ do thầy làm |  |  | I5
+- Lẩu Then |  | đại lễ xin thăng cấp | I5
+- Cấp sắc Then |  | nâng bậc thầy cúng | I5
+- Then kỳ yên |  | cầu bình an cho gia đình | I5
+- Then giải hạn |  | cầu tránh rủi ro | I5
+- Cúng chuyển mồ mả |  |  | I5
+- Cúng đám tang |  |  | I5
+- Gọi hồn người ốm |  | tìm hồn bị lạc | I5
+- Phá ngục đưa vía |  | cứu vía người ốm | I5
+- Cúng trừ tà ma |  |  | I5
+### Nhạc cụ và đồ hành nghề |  |  | I5
+- Đàn tính |  | làm từ quả bầu | I5
+- Chùm xóc nhạc |  | tượng trưng ngựa cưỡi | I5
+- Quạt |  |  | I5
+- Xích lình |  | dụng cụ bằng gỗ | I5
+- Thanh la |  |  | I5
+- Não bạt |  |  | I5
+- Chũm choẹ |  |  | I5
+- Trống con |  |  | I5
+- Tù và |  |  | I5
+- Sách cúng |  |  | I5
+- Vải đỏ trùm đầu |  |  | I5
+- Mũ có dải vải |  | dải vải chỉ phẩm hàm | I5
+### Thần linh và lực lượng được mời |  |  | I5
+- Ngọc Hoàng Thượng đế |  | cai quản trời | I5
+- Long vương |  | cai quản nước | I5
+- Cuổn Dăm Bồ Tát |  | được cầu xin giúp | I5
+- Dà Cháo |  | trông việc gia đình | I5
+- Binh mã |  | quân lính giúp thầy | I5
+## Phương thuật dân gian các dân tộc thiểu số | folk magic | Phép và mẹo dân gian được ghi trong đề tài của Đại học Thái Nguyên | I6
+### Người làm phép |  |  | I6
+- Ông sắn sui |  | làm phép đám cưới, người Sán Chỉ | I6
+- Pả mằn da |  | thầy phù phép, người Kháng | I6
+### Tên phép làm hại theo lời kể dân gian |  | chỉ ghi tên | I6
+- Plebưng |  | người Xinh Mul | I6
+- Băng phôn |  | người Xinh Mul | I6
+- Hàn hẻo |  | người Xinh Mul | I6
+- Lắng lượt |  | người Xinh Mul | I6
+- Pót pải |  | người Xinh Mul | I6
+- Mít sẩy |  | người Xinh Mul | I6
+- Hù măn |  | người Kháng | I6
+- Trùng độc |  | người Hrê | I6
+- Bùa ngải Khmer |  | bùa phép được cho là huyền bí | I6
+- Ma lai Mtao | Mtao | người Ê-đê | I6
+### Bùa và vật làm phép |  |  | I6
+- Bùa hộ mệnh |  | mang theo tránh tai ương | I6
+- Ván in bùa trấn trạch |  | in bùa giữ nhà | I6
+- Hình nhân |  |  | I6
+- Kim gài áo |  | tin là chống tà khí | I6
+- Củ tỏi |  |  | I6
+- Con dao |  |  | I6
+- Gậy ông ăn xin |  |  | I6
+- Bát nước úp |  | nhốt ma, người Sán Chỉ | I6
+- Quần treo cột |  | chống bão, Nùng Phàn Slình | I6
+### Bói |  |  | I6
+- Bói gương |  | người Tày | I6
+- Bói trứng |  | người Tày | I6
+- Bói gạo |  | người Tày | I6
+- Bói mưa bằng nước |  | người Nùng | I6
+- Tính ngày con rồng |  | đoán thời tiết | I6
+### Phép cầu mưa, tránh bão, sấm |  |  | I6
+- Thuật tránh bão |  | Tày, Nùng, Mông, Sán Dìu | I6
+- Thuật cầu mưa |  | Tày, Nùng | I6
+- Kéo đuôi rồng |  | gọi mưa, người Mông | I6
+- Chọc giận rồng |  | dùng dê gọi mưa, người Mông | I6
+- Phòng tránh sấm sét |  | Dao, Mông | I6
+### Phép trong đời sống |  | mẹo dân gian; không thay điều trị y tế | I6
+- Đổi tay nuôi |  | đổi duyên chăn nuôi, người Mông | I6
+- Thuật trợ sinh |  | nhiều dân tộc | I6
+- Thuật chữa chàm |  |  | I6
+- Thuật chữa nấc |  |  | I6
+- Úp kiềng khi hóc |  |  | I6
+- Đánh cảm bằng tóc rối |  |  | I6
+- Khêu lẹo mắt |  |  | I6
+- Giã cối đón dâu |  | mô phỏng việc sinh nở | I6
+- Tung bánh bao |  | đánh lừa ma, người Sán Chay | I6
+- Chém bàn thờ |  |  | I6
+- Vía lúa |  | hồn lúa: Dao, Mông, Tày | I6
+- Lúa trai, lúa gái |  | người Dao | I6
+### Trò chơi mang phép thuật |  | người Việt | I6
+- Đồng ếch |  |  | I6
+- Đồng chổi |  |  | I6
+- Bói chén |  |  | I6
+- Thôi miên nâng người |  |  | I6
+## Bùa và vật thờ Thái Lan | Thai amulets | Tượng, bài vị và vật nhỏ mang theo cầu may, cầu che chở | I2,I13
+### Phra khruang | Phra khrueang | tên chung các bùa tượng Phật | I2
+- Bài vị đất nung khấn nguyện | Votive tablets | bắt nguồn từ Ấn Độ | I2
+- Phra Kring | Phra Kring | tượng Phật thiền bằng kim loại | I2
+-- Phra Kring Pawaret | Phra Kring Pawaret | tượng Phật Dược Sư | I2
+- Phra Khun Phaen | Phra Khun Phaen | Phật trong thế thiền định | I2
+- Phra Somdej | Phra Somdej | được gọi là vua các bùa | I2,I7
+-- Phra Somdej Wat Rakhang | Phra Somdej Wat Rakhang | do sư Somdej Toh làm | I2
+- Phra Somdet Jitlada | Phra Somdet Jitlada | vua Bhumibol làm, tặng dân | I2
+- Phra Rod | Phra Rod | vùng Lamphun, chùa Mahawan | I2
+- Phra Nang Phaya | Phra Nang Phaya | vùng Phitsanulok | I2
+- Phra Phong Suphan | Phra Phong Suphan | vùng Suphanburi | I2
+- Phra Sum Kor | Phra Sum Kor | vùng Kamphaeng Phet | I2
+- Jatukham Rammathep | Jatukham Rammathep | hai hoàng tử hộ thần | I2
+- Bộ năm Benja Phakhi | Benja Phakhi | năm bùa hiếm nhất | I2
+### Bùa không có hình Phật |  |  | I2
+- Takrut | Takrut | cuộn lá ghi chú | I2,I7
+- Phrajiat | Phrajiat |  | I2
+- Bùa thảo dược | Herbal charms |  | I2
+- Xu nhà sư | Guru monk coins | xu được sư ban phước | I7
+- Ban Neng | Ban Neng Chin Aathan | bùa liên quan xương người chết | I7
+### Kuman Thong và vật liên quan |  |  | I13
+- Kuman Thong | Kuman Thong | thần đồng thờ trong nhà | I13
+- Kuman Nee | Kuman Nee | linh đồng nữ | I13
+- Búp bê Luk Thep | Luk thep | búp bê tin là có hồn | I13
+- Hong Phrai | Hong Phrai |  | I13
+- Dầu Nam Man Prai | Nam Man Prai |  | I13
+- Sơn Ya Lak | Ya Lak | sơn để dát vàng | I13
+- Saiyasat | Saiyasat | tiếng Thái gọi tà thuật | I13
+### Chất liệu làm bùa |  |  | I2
+- Thạch cao | Plaster |  | I2
+- Kim loại | Metal |  | I2
+- Gỗ | Wood |  | I2
+- Xương | Bone |  | I2
+- Tro | Ash |  | I2
+- Tóc nhà sư | Monk hair |  | I2
+- Đất chùa | Temple dirt |  | I2
+- Phấn hoa | Pollen |  | I2
+- Vải áo cà sa | Holy robe cloth |  | I2
+- Hạt Chanuan | Chanuan bead | hạt kêu lách cách | I2
+- Bột Muan San | Muan Sarn powder |  | I2
+## Vật hộ mệnh các nước | Amulets and talismans | Vật mang theo hoặc treo để cầu che chở, cầu may | I7
+### Ai Cập cổ | Egyptian |  | I7
+- Meket | Meket | tên chung bùa hộ mệnh | I7
+- Ankh | Ankh | biểu tượng sự sống vĩnh cửu | I7
+- Mắt Horus | Eye of Horus |  | I7
+- Bọ hung | Scarab | gắn với thần Khepri | I7
+- Bùa Taweret | Taweret | che chở thai phụ | I7
+- Bùa Bes | Bes | che chở trẻ em | I7
+### La Mã cổ | Roman |  | I7
+- Bulla | Bulla | mặt dây trẻ em | I7
+- Lunula | Lunula | hình trăng lưỡi liềm | I7
+- Crepundia | Crepundia | chuỗi bùa trẻ nhỏ | I7
+- Fascinus | Fascinus | bùa hình dương vật | I7
+- Ô chữ Sator | Sator Square | đọc xuôi ngược như nhau | I7
+- Utere felix | Utere felix | dòng chữ chúc may | I7
+- Hộp Thetford | Thetford box | hộp vàng chứa lưu huỳnh | I7
+### Do Thái | Jewish |  | I7
+- Cuộn bạc | Silver Scroll | khắc lời chúc phúc | I7
+- Dây chuyền Chai | Chai | chữ Do Thái nghĩa sự sống | I7
+- Bàn tay Miriam (Hamsa) | Hamsa, Hand of Miriam | chống mắt xấu; cả Hồi giáo | I7
+- Mezuzah | Mezuzah | hộp kinh cửa; còn tranh luận | I7
+- Tefillin | Tefillin | hộp kinh; còn tranh luận | I7
+### Kitô giáo | Christian |  | I7
+- Áo Đức Bà nâu | Brown Scapular | Công giáo | I7
+- Áo Đức Bà xanh | Green Scapular | Công giáo | I7
+- Áo thánh Micae | Scapular of St. Michael | Công giáo | I7
+- Ảnh thánh Biển Đức | Saint Benedict medal |  | I7
+- Thánh giá | Crucifix |  | I7
+- Thánh giá hoàng đế Conrad II | Imperial cross |  | I7
+- Miếng vải Detente bala | Detente bala | hình Thánh Tâm, Tây Ban Nha | I7
+- Filakto | Filakto | ghim áo, Chính thống Hy Lạp | I7
+- Khăn cầu nguyện | Prayer cloth | phái Ngũ Tuần | I7
+### Hồi giáo và Thổ Nhĩ Kỳ | Islamic, Turkish |  | I7
+- Ta'wiz | Ta'wiz | bùa câu kinh Qur'an | I7
+- Hafiz | Hafiz | mặt dây che chở | I7
+- Himala | Himala | mặt dây bùa | I7
+- Tarsh | Tarsh | giấy in lời cầu | I7
+- Kiếm Zulfiqar | Zulfiqar | biểu tượng kiếm của Ali | I7
+- Áo bùa | Talismanic shirt | áo viết chữ che chở | I7
+- Bùa Bảy người ngủ | Seven Sleepers |  | I7
+- Mắt xanh Nazar | Nazar | chống ghen ghét | I7
+### Châu Á | Asia |  | I7
+- Bùa bỏ túi Nhật | Mamorifuda |  | I7
+- Chày kim cương | Dorje | Phật giáo Tây Tạng | I7
+- Sừng chó rừng | Jackal's horn | Ấn Độ, Nepal, Sri Lanka | I7
+- Agimat (anting-anting) | Agimat, Anting-anting | Philippines | I7
+- Ngọc chuối | Hiyas ng saging | Philippines | I7
+### Châu Phi, châu Mỹ và nơi khác |  |  | I7
+- Dilishi | Dilishi | người Makonde | I7
+- Bùa Winti | Winti amulet | người Suriname gốc Phi | I7
+- Ekeko | Ekeko | thần phúc lộc Bolivia | I7
+- Áo ma | Ghost shirts | người bản địa Bắc Mỹ | I7
+- Gương phép hoàng đạo | Zodiac magical mirror |  | I7
+- Cỏ bốn lá | Four-leaf clover | người Celt | I7
+# Chữa lành, hơi thở và thân thể năng lượng
+## Các phép chữa lành tinh thần đương đại | Energy healing modalities | Các phép được gọi là chữa lành; không thay điều trị y tế | I14,I15
+### Phép bằng tay và năng lượng |  | không thay điều trị y tế | I14
+- Karuna Reiki | Karuna Reiki | một chương trình dạy Reiki | I12
+- Reiki Lửa Thánh | Holy Fire Reiki | hệ do nơi dạy định nghĩa | I12
+- Reiki Thiên thần | Angelic Reiki |  | I12
+- Tâm lý trị liệu Prana | Pranic Psychotherapy | nhánh cảm xúc của chữa Prana | I14
+- Chữa bằng âm thanh | Sound healing | chuông bát và cồng | I14
+### Phép về niềm tin, ký ức, gia đình |  | không thay điều trị y tế | I15
+- Theta Healing | ThetaHealing | Vianna Stibal | I14,I15
+- Gõ huyệt EFT | EFT Tapping | Gary Craig | I14
+- Xếp chòm sao gia đình | Family Constellation | làm nhóm, tìm tổn thương gia đình | I15
+- Chữa lành đứa trẻ bên trong | Inner child healing | nhìn lại ký ức tuổi thơ | I15
+- Đọc luân xa | Chakra reading |  | I15
+### Phép khác trong danh sách y học thay thế |  | không thay điều trị y tế | I1
+- Liệu pháp nước | Aquatherapy |  | I1
+- Mã hoá | Coding therapy |  | I1
+- Can thiệp tâm - thân | Mind–body intervention |  | I1
+### Các kiểu thở | Breathwork | không thay điều trị y tế | I8
+- Thở thời đại mới | New Age breathwork | Stanislav Grof, Leonard Orr | I8
+- Thở có ý thức | Conscious breathing | tên chung | I8
+- Thở vòng tròn | Circular breathing | người thổi kèn sáo dùng | I8
+## Đá dùng trong chữa bằng pha lê | Crystal healing stones | Từng loại đá và ý nghĩa do người bán đá gán; không thay điều trị y tế | I11
+### Họ thạch anh | Quartz | ý nghĩa theo trang bán đá | I11
+- Thạch anh tím | Amethyst | bình an, tâm linh | I11
+- Thạch anh tím vân chữ V | Chevron Amethyst |  | I11
+- Thạch anh tím hồng | Pink Amethyst |  | I11
+- Thạch anh tím Trapiche | Trapiche Amethyst |  | I11
+- Thạch anh vàng | Citrine | thịnh vượng | I11
+- Thạch anh trong | Clear Quartz | khuếch đại ý nguyện | I11
+- Thạch anh hồng | Rose Quartz | tình yêu | I11
+- Thạch anh khói | Smoky Quartz | vững tâm | I11
+- Thạch anh tóc | Rutilated Quartz | lớn lên về tinh thần | I11
+- Thạch anh tourmaline | Tourmalinated Quartz | che chở | I11
+- Thạch anh Lemuria | Lemurian Quartz | thiền | I11
+- Kim cương Herkimer | Herkimer Diamond |  | I11
+- Cụm tinh thể nhỏ | Druzy Crystals |  | I11
+- Đá mắt hổ | Tiger's Eye | tự tin | I11
+- Aventurine xanh | Green Aventurine | may mắn | I11
+### Họ mã não, ngọc bích thạch | Agate, jasper, chalcedony | ý nghĩa theo trang bán đá | I11
+- Mã não | Agate | vững vàng | I11
+- Mã não ren xanh | Blue Lace Agate | nói năng êm hoà | I11
+- Mã não ren vàng | Yellow Lace Agate |  | I11
+- Mã não hoa | Flower Agate |  | I11
+- Mã não nho | Grape Agate |  | I11
+- Mã não rêu | Moss Agate | sinh sôi | I11
+- Mã não Orca | Orca Agate |  | I11
+- Đá huyết | Bloodstone, Heliotrope | can đảm | I11
+- Hồng mã não | Carnelian | can đảm, sáng tạo | I11
+- Ngọc tuỷ | Chalcedony | cân bằng cảm xúc | I11
+- Lục ngọc tuỷ | Chrysoprase | niềm vui | I11
+- Mã não đen | Onyx | tự chủ | I11
+- Bích thạch | Jasper | nâng đỡ | I11
+- Bích thạch đỏ | Red Jasper |  | I11
+- Bích thạch đại dương | Ocean Jasper |  | I11
+- Bích thạch Picasso | Picasso Jasper |  | I11
+### Đá khác | Other stones | ý nghĩa theo trang bán đá | I11
+- Amazonite | Amazonite | giao tiếp | I11
+- Ngọc xanh biển | Aquamarine | can đảm | I11
+- Aragonite | Aragonite |  | I11
+- Azurite | Azurite | trực giác | I11
+- Tourmaline | Tourmaline |  | I11
+- Tourmaline đen | Black Tourmaline | che chở | I11
+- Calcite xanh | Blue Calcite | thư giãn | I11
+- Calcite cam | Orange Calcite |  | I11
+- Calcite coban | Cobaltoan Calcite |  | I11
+- Cacoxenite | Cacoxenite |  | I11
+- Celestite | Celestite | thiên thần | I11
+- Charoite | Charoite | biến đổi | I11
+- Chrysocolla | Chrysocolla | giao tiếp | I11
+- Fluorite | Fluorite | sáng suốt | I11
+- Ngọc hồng lựu | Garnet | sức sống | I11
+- Hematite | Hematite | vững tâm | I11
+- Howlite | Howlite | kiên nhẫn | I11
+- Ngọc bích | Jade | khôn ngoan, hoà hợp | I11
+- Kunzite | Kunzite | tình yêu | I11
+- Kyanite | Kyanite |  | I11
+- Labradorite | Labradorite | biến đổi, trực giác | I11
+- Đá lưu ly | Lapis Lazuli | khôn ngoan, sự thật | I11
+- Larimar | Larimar | nói năng bình tĩnh | I11
+- Lepidolite | Lepidolite |  | I11
+- Khổng tước thạch | Malachite | biến đổi | I11
+- Moldavite | Moldavite |  | I11
+- Đá mặt trăng | Moonstone | trực giác, chu kỳ trăng | I11
+- Đá mặt trời | Sunstone | niềm vui | I11
+- Đá vỏ chai | Obsidian |  | I11
+- Opal | Opal | sáng tạo | I11
+- Phosphosiderite | Phosphosiderite |  | I11
+- Prehnite | Prehnite |  | I11
+- Pyrite | Pyrite | sung túc, ý chí | I11
+- Rhodochrosite | Rhodochrosite |  | I11
+- Rhodonite | Rhodonite | chữa lành cảm xúc | I11
+- Ruby Fuchsite | Ruby Fuchsite |  | I11
+- Selenite | Selenite | tẩy sạch | I11
+- Serpentine | Serpentine | năng lượng kundalini | I11
+- Shungite | Shungite | được bán để chắn sóng điện | I11
+- Sodalite | Sodalite | lý trí, trực giác | I11
+- Tanzanite | Tanzanite |  | I11
+- Trolleite | Trolleite |  | I11
+- Vanadinite | Vanadinite |  | I11
+## Điều tức yoga | Pranayama | Các phép tập hơi thở của yoga; không thay điều trị y tế | I3
+### Ba thì của hơi thở |  |  | I3
+- Hít vào | Puraka | bước một | I3
+- Giữ hơi | Kumbhaka | bước hai | I3
+- Thở ra | Rechaka | bước ba | I3
+- Ngưng thở trọn vẹn | Kevala kumbhaka | mức cao nhất | I3
+- Đẩy hơi ra | Pracchardana |  | I3
+- Kìm giữ hơi | Vidharana |  | I3
+### Kiểu thở có tên |  |  | I3
+- Anuloma Viloma | Anuloma Viloma | tên khác của thở luân phiên | I3
+- Hơi thở chiến thắng | Ujjayi | dùng trong Ashtanga | I3
+- Hơi thở mát | Sitali | qua lưỡi cuộn | I3
+- Hơi thở xuyên mặt trời | Surya Bhedana | qua mũi phải | I3
+- Hơi thở ong | Bhramari | kêu vo ve | I3
+- Chín hơi thở thanh lọc | Nine breathings of purification | Tây Tạng, kèm quán tưởng | I3
+### Sách gốc về hơi thở |  |  | I3
+- Kinh Yoga của Patanjali | Yoga Sutras |  | I3
+- Hatha Yoga Pradipika | Hatha Yoga Pradipika | thế kỷ 15 | I3
+- Gheranda Samhita | Gheranda Samhita |  | I3
+- Amritasiddhi | Amṛtasiddhi | sách Phật giáo, ba khoá | I3
+- Gorakshashataka | Gorakṣaśataka |  | I3
+- Kinh Quán niệm hơi thở | Anapanasati Sutta | tiếng Pali | I3
+- Khẩu truyền Vairotsana | Oral Transmission of Vairotsana | Đại Viên Mãn, phái Ninh Mã | I3
+## Tư thế yoga | Asana | Các thế tập có tên trong yoga; không thay điều trị y tế | I4
+### Thế đứng | Standing |  | I4
+- Chó úp mặt | Adho Mukha Shvanasana |  | I4
+- Trăng non | Anjaneyasana |  | I4
+- Nửa vầng trăng | Ardha Chandrasana |  | I4
+- Cái cổng | Parighasana |  | I4
+- Nghiêng góc bên | Parshvakonasana |  | I4
+- Gập sâu bên hông | Parshvottanasana |  | I4
+- Dang chân gập trước | Prasarita Padottanasana |  | I4
+- Chào mặt trời | Surya Namaskar | chuỗi động tác | I4
+- Trái núi | Tadasana |  | I4
+- Tam giác | Trikonasana |  | I4
+- Thế mạnh mẽ | Utkatasana |  | I4
+- Đứng gập người | Uttanasana |  | I4
+- Đứng giữ ngón chân cái | Utthita Hastapadangusthasana |  | I4
+- Chiến binh ngả sau | Viparita Virabhadrasana |  | I4
+- Chiến binh 1 | Virabhadrasana I |  | I4
+- Chiến binh 2 | Virabhadrasana II |  | I4
+- Chiến binh 3 | Virabhadrasana III |  | I4
+### Thế đứng thăng bằng | Standing, balancing |  | I4
+- Durvasa | Durvasasana | tên hiền giả | I4
+- Đại bàng | Garudasana |  | I4
+- Vũ vương Nataraja | Natarajasana |  | I4
+- Đứng xoạc chân | Trivikramasana |  | I4
+- Cái cây | Vrikshasana |  | I4
+### Thế thăng bằng | Balancing |  | I4
+- Cây ngược (trồng chuối tay) | Adho Mukha Vrikshasana |  | I4
+- Tám góc | Astavakrasana |  | I4
+- Con sếu, con quạ | Bakasana, Kakasana |  | I4
+- Ép cánh tay | Bhujapidasana |  | I4
+- Hiền giả Kaundinya | Kaundinyasana |  | I4
+- Con gà trống | Kukkutasana |  | I4
+- Mặt dây đung đưa | Lolasana |  | I4
+- Con công | Mayurasana |  | I4
+- Công xoè lông | Pincha Mayurasana |  | I4
+- Đom đóm | Tittibhasana |  | I4
+- Cái cân | Tulasana |  | I4
+- Hiền giả Vasishta (tấm ván nghiêng) | Vasishtasana |  | I4
+### Thế ngồi | Sitting |  | I4
+- Cung tên | Akarna Dhanurasana |  | I4
+- Góc khép chân | Baddha Konasana, Bhadrasana |  | I4
+- Em bé | Balasana |  | I4
+- Vặn mình Bharadvaja | Bharadvajasana |  | I4
+- Cây gậy | Dandasana |  | I4
+- Thai trong bụng | Garbha Pindasana |  | I4
+- Mặt bò | Gomukhasana |  | I4
+- Người chăn bò Goraksha | Gorakshasana |  | I4
+- Thần khỉ Hanuman | Hanumanasana |  | I4
+- Đầu chạm gối | Janusirsasana |  | I4
+- Con diệc | Kraunchasana |  | I4
+- Con rùa | Kurmasana |  | I4
+- Con ếch ngồi | Mandukasana |  | I4
+- Hiền giả Marichi | Marichyasana |  | I4
+- Chúa loài cá | Matsyendrasana |  | I4
+- Giải thoát | Muktasana |  | I4
+- Con thuyền | Navasana, Naukasana |  | I4
+- Hoa sen | Padmasana |  | I4
+- Ngồi gập trước | Paschimottanasana |  | I4
+- Bồ câu chúa | Rajakapotasana |  | I4
+- Xoạc ngang | Samakonasana |  | I4
+- Thành tựu | Siddhasana | nam | I4
+- Thành tựu cho nữ | Siddha Yoni Asana | nữ | I4
+- Sư tử | Simhasana |  | I4
+- Ngồi thoải mái | Sukhasana |  | I4
+- Điềm lành | Svastikasana |  | I4
+- Ngồi dang chân | Upavishta Konasana |  | I4
+### Thế quỳ | Kneeling |  | I4
+- Con mèo | Bidalasana, Marjariasana |  | I4
+- Bồ câu | Kapotasana |  | I4
+- Lạc đà | Ushtrasana |  | I4
+- Kim cương (sấm sét) | Vajrasana |  | I4
+- Anh hùng | Virasana |  | I4
+### Thế ngồi xổm | Squatting |  | I4
+- Vòng hoa | Malasana |  | I4
+- Thòng lọng | Pashasana |  | I4
+### Thế nằm | Reclining |  | I4
+- Rắn Ananta | Anantasana |  | I4
+- Lạy tám điểm | Ashtanga Namaskara |  | I4
+- Dữ dội | Bhairavasana, Ankushasana |  | I4
+- Con ếch nằm | Bhekasana |  | I4
+- Rắn hổ mang | Bhujangasana |  | I4
+- Tấm ván thấp | Chaturanga Dandasana |  | I4
+- Cánh cung | Dhanurasana |  | I4
+- Vặn bụng | Jathara Parivartanasana |  | I4
+- Cá sấu | Makarasana |  | I4
+- Con cá | Matsyasana |  | I4
+- Châu chấu | Shalabhasana |  | I4
+- Xác chết | Shavasana | nằm thư giãn | I4
+- Nằm giữ ngón chân cái | Supta Padangusthasana |  | I4
+- Chó ngửa mặt | Urdhva Mukha Shvanasana |  | I4
+- Giấc ngủ yoga | Yoganidrasana |  | I4
+### Thế đảo ngược | Inversion |  | I4
+- Cái cày | Halasana |  | I4
+- Ép tai | Karnapidasana |  | I4
+- Đứng bằng vai | Sarvangasana |  | I4
+- Cây cầu tựa vai | Setu Bandha Sarvangasana |  | I4
+- Trồng chuối đầu | Shirshasana |  | I4
+- Cánh cung ngửa (bánh xe) | Urdhva Dhanurasana, Chakrasana |  | I4
+- Cây gậy đảo | Viparita Dandasana |  | I4
+- Gác chân lên tường | Viparita Karani |  | I4
+- Bọ cạp | Vrischikasana |  | I4
+## Kinh mạch và kênh năng lượng | Meridians, nadis, vayus | Đường khí trong quan niệm Trung Hoa và Ấn Độ; không thay điều trị y tế | I9,I10
+### Mười hai kinh chính | 十二正經 | mỗi kinh gắn một hành | I10
+- Kinh Phế | 手太陰肺經 | tay, hành Kim | I10
+- Kinh Đại trường | 手陽明大腸經 | tay, hành Kim | I10
+- Kinh Vị | 足陽明胃經 | chân, hành Thổ | I10
+- Kinh Tỳ | 足太陰脾經 | chân, hành Thổ | I10
+- Kinh Tâm | 手少陰心經 | tay, hành Hoả | I10
+- Kinh Tiểu trường | 手太陽小腸經 | tay, hành Hoả | I10
+- Kinh Bàng quang | 足太陽膀胱經 | chân, hành Thuỷ | I10
+- Kinh Thận | 足少陰腎經 | chân, hành Thuỷ | I10
+- Kinh Tâm bào | 手厥陰心包經 | tay, hành Hoả | I10
+- Kinh Tam tiêu | 手少陽三焦經 | tay, hành Hoả | I10
+- Kinh Đởm | 足少陽膽經 | chân, hành Mộc | I10
+- Kinh Can | 足厥陰肝經 | chân, hành Mộc | I10
+### Tám mạch kỳ kinh | 奇經八脈 |  | I10
+- Mạch Nhâm | 任脈 |  | I10
+- Mạch Đốc | 督脈 |  | I10
+- Mạch Xung | 衝脈 |  | I10
+- Mạch Đới | 帶脈 |  | I10
+- Mạch Âm duy | 陰維脈 |  | I10
+- Mạch Dương duy | 陽維脈 |  | I10
+- Mạch Âm kiểu | 陰蹻脈 |  | I10
+- Mạch Dương kiểu | 陽蹻脈 |  | I10
+### Kênh và gió khí của Ấn Độ | Nadi, vayu |  | I9
+- Kênh trái Sasi | Sasi | tên trong Sat-Cakra-Nirupana | I9
+- Kênh phải Mihira | Mihira | tên trong Sat-Cakra-Nirupana | I9
+- Khí Vyana | Vyana | đi qua các kênh | I9
+- Khí Udana | Udana | đưa lên trên | I9
+? Thầy pháp và bùa Chăm; mỡi, trượng Mường; achar, gru Khmer | chưa thấy trong trang đã mở
+? Bóng rỗi, Tết nhảy, nhảy lửa Pà Thẻn: chi tiết từng phần lễ | đã có tên ở tệp C; chưa mở trang chi tiết
+? Palad khik, naga | không thấy trong trang Thai Buddha amulet và Kuman Thong
+? Seichim, Kundalini Reiki, Rainbow Reiki, Tera Mai | chỉ có trong câu tìm của mình, chưa thấy ở trang đã mở
+? Vô Vi, Soi Hồn | chưa tìm được trang trong hạn mức
+? Access Bars, sound bath, Akashic, quantum healing (QHHT), rebirthing, Wim Hof | chưa thấy đúng tên trong trang đã mở
+? Năm luân xa giữa, luân xa phụ, Prana, Apana, Samana vayu, 72.000 nadi | trang I9 trả về không đủ
+? Kinh biệt, lạc mạch, kinh cân | trang I10 không nêu tên
+! https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | đọc 3 lần; bản lưu chỉ có A-D, M, T, thiếu E-L và N-S

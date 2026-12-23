@@ -1,0 +1,1264 @@
+@ O1 | Hierarchy of angels | https://en.wikipedia.org/wiki/Hierarchy_of_angels | Wikipedia
+@ O2 | List of angels in theology | https://en.wikipedia.org/wiki/List_of_angels_in_theology | Wikipedia
+@ O3 | List of demons in the Ars Goetia | https://en.wikipedia.org/wiki/List_of_demons_in_the_Ars_Goetia | Wikipedia
+@ O4 | Hermetic Qabalah | https://en.wikipedia.org/wiki/Hermetic_Qabalah | Wikipedia
+@ O5 | Tree of life (Kabbalah) | https://en.wikipedia.org/wiki/Tree_of_life_(Kabbalah) | Wikipedia
+@ O6 | Names of God in Islam | https://en.wikipedia.org/wiki/Names_of_God_in_Islam | Wikipedia
+@ O7 | Maqam (Sufism) | https://en.wikipedia.org/wiki/Maqam_(Sufism) | Wikipedia
+@ O8 | List of Christian heresies | https://en.wikipedia.org/wiki/List_of_Christian_heresies | Wikipedia
+@ O9 | Catholic ecumenical councils | https://en.wikipedia.org/wiki/Catholic_ecumenical_councils | Wikipedia
+@ O10 | Existence of God | https://en.wikipedia.org/wiki/Existence_of_God | Wikipedia
+@ O11 | Contextual theology | https://en.wikipedia.org/wiki/Contextual_theology | Wikipedia
+@ O12 | List of Masonic rites | https://en.wikipedia.org/wiki/List_of_Masonic_rites | Wikipedia
+@ O13 | List of magical organizations (đã đọc, hội đều có sẵn ở tệp khác) | https://en.wikipedia.org/wiki/List_of_magical_organizations | Wikipedia
+@ O14 | A∴A∴ | https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4 | Wikipedia
+@ O15 | Buddhist cosmology | https://en.wikipedia.org/wiki/Buddhist_cosmology | Wikipedia
+@ O16 | Outline of Buddhism | https://en.wikipedia.org/wiki/Outline_of_Buddhism | Wikipedia
+@ O17 | List of bodhisattvas | https://en.wikipedia.org/wiki/List_of_bodhisattvas | Wikipedia
+@ O18 | List of Buddhas | https://en.wikipedia.org/wiki/List_of_Buddhas | Wikipedia
+# Thần học và bí truyền: chi tiết từng tên
+## Thiên thần học | Angelology | Các bậc và tên thiên thần trong đạo Do Thái, Kitô, Hồi và các đạo khác | O1,O2
+### Chín phẩm thiên thần Kitô giáo | De Coelesti Hierarchia | theo Pseudo-Dionysius, chia ba bậc | O1
+- Bậc giữa: Quản Thần | Dominions |  | O1
+- Bậc giữa: Dũng Thần | Virtues |  | O1
+- Bậc giữa: Quyền Thần | Powers |  | O1
+- Bậc dưới: Lãnh Thần | Principalities |  | O1
+- Bậc dưới: Tổng Lãnh Thiên Thần | Archangels |  | O1
+- Bậc dưới: Thiên Thần | Angels | gồm vai trò giữ gìn | O1
+- Chín nhiệm vụ theo Bonaventura | Nine offices | công bố, dạy bảo, dẫn dắt, điều hành và các việc khác | O1
+- Cách xếp của Tôma Aquinô | Summa Theologiae | theo chín phẩm, ba bậc của Dionysius | O1
+- Chuỗi kinh Thánh Micae | Chaplet of Saint Michael | kinh kêu cầu chín phẩm thiên thần | O1
+### Mười bậc theo Maimonides | Mishneh Torah | sách luật Do Thái | O1
+- Bậc 1: Sinh vật thánh | Chayot Ha Kodesh | trong thị kiến Ezekiel | O1
+- Bậc 2: Bánh xe | Ophanim | dáng như bánh xe, thị kiến Ezekiel | O1
+- Bậc 3: Erelim | Erelim | nhắc ở sách Isaia 33:7 | O1
+- Bậc 4: Hashmallim | Hashmallim | nhắc ở Ezekiel 1:4 | O1
+- Bậc 5: Seraphim | Seraphim | nhắc ở Isaia 6 | O1
+- Bậc 6: Malakhim, sứ giả | Malakhim | tên chung chỉ thiên thần | O1
+- Bậc 7: Elohim | Elohim | hàng thần linh, không phải Thượng Đế | O1
+- Bậc 8: Con cái Thượng Đế | Bene Elohim |  | O1
+- Bậc 9: Cherubim | Cherubim | nhắc trong Hagigah 13b | O1
+- Bậc 10: Ishim | Ishim | dáng giống người, Sáng Thế 18:2 | O1
+### Các bảng xếp bậc Do Thái khác | Other Jewish rankings | cùng bộ tên, thứ tự khác nhau | O1
+- Bảng trong Zohar | Zohar ranking | mở đầu bằng Malakh, cuối là Ish | O1
+- Bảng Maseket Atzilut | Maseket Atzilut | mở đầu bằng Seraph, cuối là Erel | O1
+- Bảng Berit Menuchah | Berit Menuchah | mở đầu bằng Erel, cuối là Seraph | O1
+- Bảng Reshit Chochmah | Reshit Chochmah | mở đầu bằng Chayot, cuối là Ish | O1
+- Bậc Shinan | Shinan | tả trong sách 3 Enoch | O1
+- Bậc Tarshish | Tarshish | tả trong sách 3 Enoch | O1
+- Bậc El | El | có trong bảng của Zohar | O1
+### Mười ca đoàn theo Golden Dawn | Golden Dawn choirs | mỗi ca đoàn gắn một sefirah và tổng lãnh | O4
+- Ca đoàn Hayot Ha Kodesh | Hayot Ha Kodesh (Keter) | tổng lãnh Metatron, sefirah Keter | O4
+- Ca đoàn Ophanim | Ophanim (Chokmah) | tổng lãnh Raziel, sefirah Chokmah | O4
+- Ca đoàn Erelim | Erelim (Binah) | tổng lãnh Tzaphkiel, sefirah Binah | O4
+- Ca đoàn Hashmallim | Hashmallim (Chesed) | tổng lãnh Tzadkiel, sefirah Chesed | O4
+- Ca đoàn Seraphim | Seraphim (Geburah) | tổng lãnh Khamael, sefirah Geburah | O4
+- Ca đoàn Malakim | Malakim (Tiphareth) | tổng lãnh Raphael, sefirah Tiphareth | O4
+- Ca đoàn Elohim | Elohim (Netzach) | tổng lãnh Haniel, sefirah Netzach | O4
+- Ca đoàn Bene Elohim | Bene Elohim (Hod) | tổng lãnh Michael, sefirah Hod | O4
+- Ca đoàn Cherubim | Cherubim (Yesod) | tổng lãnh Gabriel, sefirah Yesod | O4
+- Ca đoàn Ishim | Ishim (Malkuth) | tổng lãnh Sandalphon, sefirah Malkuth | O4
+### Các hạng thiên thần Hồi giáo | Islamic angelic ranks | theo Fakhr al-Din al-Razi và Qazwini | O1
+- Đấng vác Ngai | Hamalat al-'Arsh | nâng Ngai của Allah | O1
+- Hạng kề cận | Muqarrabun | vây quanh Ngai, ngợi khen | O1
+- Bốn tổng lãnh | Jibrail, Mikha'il, Israfil, 'Azra'il |  | O1
+- Thiên thần thiên đường | Angels of Heaven | như Ridwan | O1
+- Thiên thần địa ngục | Malik và Zabaniya |  | O1
+- Thiên thần hộ vệ | Mu'aqqibat | canh giữ từng người | O1
+- Hai vị ghi chép | Kiraman Katibin | ghi việc làm của người | O1
+- Thiên thần lo việc thế gian | World-affair angels | như vị coi sấm | O1
+- Ruh đứng đầu | Ruh (Qazwini) | đứng đầu mọi thiên thần, theo Qazwini | O1
+- Bảy vị ở bảy tầng trời | Seven angels of the seven heavens | theo Qazwini | O1
+### Các bậc của Hoả giáo | Zoroastrian hierarchy | xếp không chính thức | O1
+- Các Đấng Bất Tử Ban Phúc | Ameshaspentas (bậc) | gắn ngày 2 đến 7 trong tháng | O1
+- Hạng Yazata | Yazatas (bậc) | có tên trong tên ngày | O1
+- Hạng Minoo | Minoos | có tên trong tên ngày | O1
+### Tổng lãnh và thiên thần Do Thái, Kitô | Jewish and Christian angels | xếp theo tên | O2
+- Abaddon | Abaddon | thiên thần của cái chết | O2
+- Abdiel | Abdiel |  | O2
+- Adriel | Adriel |  | O2
+- Af | Af | thiên thần cơn giận | O2
+- Agiel | Agiel | hộ vệ của sao Thổ | O2
+- Aker | Aker | một trong chín vị thời tận thế | O2
+- Ananiel | Ananiel | canh cửa gió Nam | O2
+- Arariel | Arariel | coi sông nước | O2
+- Ariel | Ariel | coi các yếu tố thiên nhiên | O2
+- Arphugitonos | Arphugitonos | một trong chín vị thời tận thế | O2
+- Azrael | Azrael | dẫn hồn, thiên thần của cái chết | O2
+- Barachiel | Barachiel | đứng đầu các thần hộ vệ | O2
+- Beburos | Beburos | một trong chín vị thời tận thế | O2
+- Cassiel | Cassiel | coi sự cô độc và nước mắt | O2
+- Chamuel | Chamuel | coi sự bình yên, lòng sùng kính | O2
+- Dobiel | Dobiel | thần giữ nước Ba Tư xưa | O2
+- Dumah | Dumah | coi sự im lặng và cái chết | O2
+- Exael | Exael | dạy chế máy chiến tranh | O2
+- Gabriel | Gabriel | sứ giả của Thượng Đế | O2
+- Gabuthelon | Gabuthelon | một trong chín vị thời tận thế | O2
+- Gamaliel | Gamaliel | coi sự che chở, sức mạnh | O2
+- Garshanel | Garshanel | đẩy lui tà ma | O2
+- Hadraniel | Hadraniel | gác cửa tầng trời thứ hai | O2
+- Hofniel | Hofniel | tổng lãnh | O2
+- Hutriel | Hutriel | thiên thần trừng phạt | O2
+- Jegudiel | Jegudiel | coi trách nhiệm, lòng thương xót | O2
+- Jehoel | Jehoel | dùng lửa kìm Leviathan | O2
+- Jerahmeel | Jerahmeel | tổng lãnh | O2
+- Jophiel | Jophiel | coi vẻ đẹp, sự khôn ngoan | O2
+- Kasbeel | Kasbeel | giữ lời thề | O2
+- Kepharel | Kepharel | tổng lãnh | O2
+- Kerubiel | Kerubiel | cai quản hàng Cherubim | O2
+- Kolazonta | Kolazonta | thiên thần huỷ diệt | O2
+- Kundaliel | Kundaliel | tổng lãnh | O2
+- Kushiel | Kushiel | phạt linh hồn ở địa ngục | O2
+- Lailah | Lailah | coi ban đêm và sự thụ thai | O2
+- Lucifer | Lucifer |  | O2
+- Macroprosopus | Macroprosopus | giữ tầng trời thứ sáu | O2
+- Mastema | Mastema | thiên thần gây tai hoạ | O2
+- Matriel | Matriel | coi mưa | O2
+- Metatron | Metatron | thư ký trên trời | O2
+- Michael | Michael | thủ lĩnh đạo binh trên trời | O2
+- Mitzrael | Mitzrael |  | O2
+- Netzach | Netzach | coi sự vĩnh cửu | O2
+- Nuriel | Nuriel | coi mưa đá | O2
+- Ophaniel | Ophaniel | thuộc Cherubim hoặc Thrones | O2
+- Phanuel | Phanuel | coi sự sám hối, hy vọng | O2
+- Poteh | Poteh | thiên thần của lãng quên | O2
+- Pravuil | Pravuil | thư ký của Thượng Đế | O2
+- Puriel | Puriel | xét linh hồn | O2
+- Radueriel | Radueriel | giữ sách trên trời | O2
+- Raguel | Raguel | coi sự công bằng | O2
+- Ramiel | Ramiel | dẫn linh hồn lên trời | O2
+- Raphael | Raphael | thiên thần chữa lành | O2
+- Raziel | Raziel | giữ các bí mật | O2
+- Rikbiel | Rikbiel |  | O2
+- Sabriel | Sabriel | thiên thần phép lạ | O2
+- Sachiel | Sachiel | coi của cải, lòng bác ái | O2
+- Sahaquiel | Sahaquiel | giữ tầng trời thứ tư | O2
+- Samael | Samael | thiên thần của cái chết | O2
+- Sandalphon | Sandalphon | che chở trẻ chưa sinh | O2
+- Sarathiel | Sarathiel | coi kỷ luật, việc đền tội | O2
+- Sariel | Sariel |  | O2
+- Selaphiel | Selaphiel | bổn mạng việc cầu nguyện | O2
+- Seraphiel | Seraphiel | thiên thần sự im lặng | O2
+- Temeluchus | Temeluchus | chăm trẻ đã mất | O2
+- Uriel | Uriel | bổn mạng nghệ thuật | O2
+- Uziel | Uziel | tổng lãnh | O2
+- Wormwood | Wormwood | nêu trong Kitô giáo | O2
+- Zachariel | Zachariel | dẫn hồn đến phán xét | O2
+- Zadkiel | Zadkiel | coi tự do, lòng thương xót | O2
+- Zaphkiel | Zaphkiel | đứng đầu hàng Thrones | O2
+- Zebuleon | Zebuleon | một trong chín vị thời tận thế | O2
+- Zephaniel | Zephaniel | đứng đầu hàng Ishim | O2
+- Zephon | Zephon | gắn với Tiphereth | O2
+- Zotiel | Zotiel | hoàng tử của thiên đàng | O2
+### Mười hai thiên thần cung hoàng đạo | Zodiac angels | mỗi vị gắn một tháng | O2
+- Cambiel | Cambiel | thiên thần tháng 1 | O2
+- Baraqiel | Baraqiel | thiên thần tháng 2 | O2
+- Machidiel | Machidiel | thiên thần tháng 3 | O2
+- Asmodel | Asmodel | thiên thần tháng 4 | O2
+- Ambriel | Ambriel | thiên thần tháng 5 | O2
+- Muriel | Muriel | thiên thần tháng 6 | O2
+- Verchiel | Verchiel | thiên thần tháng 7 | O2
+- Hamaliel | Hamaliel | thiên thần tháng 8 | O2
+- Zuriel | Zuriel | thiên thần tháng 9 | O2
+- Barbiel | Barbiel | thiên thần tháng 10 | O2
+- Advachiel | Advachiel | thiên thần tháng 11 | O2
+- Haniel | Haniel | thiên thần tháng 12 | O2
+### Các Canh Thức | Watchers | nhóm thiên thần sa ngã có tên | O2
+- Samyaza | Samyaza | thủ lĩnh các Canh Thức | O2
+- Jequn | Jequn | kẻ cầm đầu | O2
+- Arakiel | Arakiel | dạy bói đất | O2
+- Armaros | Armaros | thiên thần lừa dối | O2
+- Asbeel | Asbeel | thiên thần huỷ diệt | O2
+- Azazel | Azazel |  | O2
+- Bezaliel | Bezaliel |  | O2
+- Chazaqiel | Chazaqiel | coi bầu trời, thời tiết | O2
+- Daniel | Daniel (Watcher) | dạy bói mặt trời | O2
+- Gadreel | Gadreel |  | O2
+- Kokabiel | Kokabiel | cai quản các sao | O2
+- Penemue | Penemue |  | O2
+- Sathariel | Sathariel |  | O2
+- Shamsiel | Shamsiel | cai quản tầng trời thứ tư | O2
+- Tamiel | Tamiel | thiên thần sa ngã | O2
+- Turiel | Turiel |  | O2
+- Yomiel | Yomiel |  | O2
+- Zaqiel | Zaqiel |  | O2
+### Các thiên thần Kabbalah đối với quỷ Goetia | Angels opposed to the Goetia demons | mỗi vị đặt đối với một quỷ Goetia | O2
+- Achaiah | Achaiah | đối với quỷ Amon | O2
+- Aladiah | Aladiah | đối với quỷ Buer | O2
+- Anauel | Anauel | đối với quỷ Andras | O2
+- Aniel | Aniel | đối với quỷ Phenex | O2
+- Asaliah | Asaliah | đối với quỷ Vual | O2
+- Cahethel | Cahethel | đối với quỷ Barbatos | O2
+- Caliel | Caliel | đối với quỷ Bathin | O2
+- Chauakiah | Chauakiah | đối với quỷ Marchosias | O2
+- Damabiah | Damabiah | đối với quỷ Andrealphus | O2
+- Eiael | Eiael | đối với quỷ Amdusias | O2
+- Elemiah | Elemiah | đối với quỷ Samigina | O2
+- Haaiah | Haaiah | đối với quỷ Bune | O2
+- Haamiah | Haamiah | đối với quỷ Halphas | O2
+- Habuhiah | Habuhiah | đối với quỷ Belial | O2
+- Hahahel | Hahahel | đối với quỷ Focalor | O2
+- Hahaiah | Hahaiah | đối với quỷ Sitri | O2
+- Hahasiah | Hahasiah | đối với quỷ Balam | O2
+- Hahuiah | Hahuiah | đối với quỷ Naberius | O2
+- Haiaiel | Haiaiel | đối với quỷ Dantalion | O2
+- Hakamiah | Hakamiah | đối với quỷ Zepar | O2
+- Harahel | Harahel | đối với quỷ Orias | O2
+- Hariel | Hariel | đối với quỷ Eligos | O2
+- Haziel | Haziel | đối với quỷ Paimon | O2
+- Iabamiah | Iabamiah | đối với quỷ Seere | O2
+- Iahhel | Iahhel | đối với quỷ Valac | O2
+- Iehahel | Iehahel | đối với quỷ Valefor | O2
+- Iehuiah | Iehuiah | đối với quỷ Gaap | O2
+- Ieiaiel | Ieiaiel | đối với quỷ Ipos | O2
+- Ieialel | Ieialel | đối với quỷ Amy | O2
+- Ieiazel | Ieiazel | đối với quỷ Raum | O2
+- Ielahiah | Ielahiah | đối với quỷ Shax | O2
+- Ieliel | Ieliel | đối với quỷ Agares | O2
+- Ierathel | Ierathel | đối với quỷ Ronove | O2
+- Iezalel | Iezalel | đối với quỷ Beleth | O2
+- Imamiah | Imamiah | đối với quỷ Alloces | O2
+- Laviah | Laviah | đối với quỷ Gusion | O2
+- Lecabel | Lecabel | đối với quỷ Foras | O2
+- Lehahiah | Lehahiah | đối với quỷ Furfur | O2
+- Levuiah | Levuiah | đối với quỷ Sallos | O2
+- Loviah | Loviah | đối với quỷ Botis | O2
+- Manadel | Manadel | đối với quỷ Stolas | O2
+- Manakel | Manakel | đối với quỷ Kimaris | O2
+- Mahasiah | Mahasiah | đối với quỷ Marbas | O2
+- Mebahel | Mebahel | đối với quỷ Leraie | O2
+- Mebahiah | Mebahiah | đối với quỷ Orobas | O2
+- Mehiel | Mehiel | đối với quỷ Haures | O2
+- Melahel | Melahel | đối với quỷ Aim | O2
+- Mihael | Mihael | đối với quỷ Haagenti | O2
+- Mikael | Mikael | đối với quỷ Vepar | O2
+- Mizrael | Mizrael | đối với quỷ Vapula | O2
+- Mumiah | Mumiah | đối với quỷ Andromalius | O2
+- Nanael | Nanael | đối với quỷ Caim | O2
+- Nelchael | Nelchael | đối với quỷ Morax | O2
+- Nemamiah | Nemamiah | đối với quỷ Ose | O2
+- Nithael | Nithael | đối với quỷ Murmur | O2
+- Nithhaiah | Nithhaiah | đối với quỷ Glasya-Labolas | O2
+- Omael | Omael | đối với quỷ Forneus | O2
+- Pahaliah | Pahaliah | coi thần học, đạo đức | O2
+- Poiel | Poiel | đối với quỷ Gemory | O2
+- Rehael | Rehael | đối với quỷ Malphas | O2
+- Reiaiel | Reiaiel | đối với quỷ Astaroth | O2
+- Rochel | Rochel | đối với quỷ Decarabia | O2
+- Sealiah | Sealiah | đối với quỷ Vine | O2
+- Seehiah | Seehiah | đối với quỷ Berith | O2
+- Sitael | Sitael | đối với quỷ Vassago | O2
+- Umabel | Umabel | đối với quỷ Zagan | O2
+- Vasariah | Vasariah | đối với quỷ Asmoday | O2
+- Vehuel | Vehuel | đối với quỷ Crocell | O2
+- Vehuiah | Vehuiah | đối với quỷ Bael | O2
+- Veualiah | Veualiah | đối với quỷ Sabnock | O2
+### Thiên thần trong Hồi giáo | Islamic angels |  | O2
+- Israfil | Israfil | thổi kèn ngày phán xét | O2
+- Malik | Malik | đứng đầu thiên thần địa ngục | O2
+- Harut | Harut | thiên thần thử thách người | O2
+- Marut | Marut | thiên thần thử thách người | O2
+- Munkar | Munkar | hỏi người chết | O2
+- Nakir | Nakir | hỏi người chết | O2
+- Kalka'il | Kalka'il | gác tầng trời thứ năm | O2
+- Artiya'il | Artiya'il | xua sầu lo, nguồn ghi chưa xác nhận | O2
+### Uthra của Mandae giáo | Mandaean uthras | các đấng ánh sáng của đạo Mandae | O2
+- Abatur | Abatur | cha của các Uthra | O2
+- Adathan | Adathan | canh con sông đầu | O2
+- Yadathan | Yadathan | canh con sông đầu | O2
+- Anush | Anush | thầy của Gioan Tẩy Giả | O2
+- Sheetil | Sheetil | thầy của Gioan Tẩy Giả | O2
+- Bihram Rabba | Bihram Rabba | chủ trì lễ rửa | O2
+- Etinsib Ziwa | Etinsib Ziwa |  | O2
+- Gubran | Gubran | giúp cuộc nổi dậy của Nbat | O2
+- Hibil Ziwa | Hibil Ziwa | thắng Thế giới Bóng tối | O2
+- Manda d-Hayyi | Manda d-Hayyi | sứ giả đến Gioan Tẩy Giả | O2
+- Marfeil | Marfeil | canh phía đông | O2
+- Urfeil | Urfeil | canh phía đông | O2
+- Nbat | Nbat | Vua Không Khí | O2
+- Nidbai | Nidbai | canh sông trên trời | O2
+- Shilmai | Shilmai | canh sông trên trời | O2
+- Nsab | Nsab | con của Yushamin | O2
+- Ptahil | Ptahil | tạo ra thế giới vật chất | O2
+- Sam Ziwa | Sam Ziwa |  | O2
+- Saureil | Saureil | thiên thần của cái chết | O2
+- Shihlun | Shihlun | chống việc tạo vật chất | O2
+- Simat Hayyi | Simat Hayyi | vợ của Yawar Ziwa | O2
+- Yawar Ziwa | Yawar Ziwa | hiện thân của ánh sáng | O2
+- Tarwan | Tarwan |  | O2
+- Yufin-Yufafin | Yufin-Yufafin |  | O2
+- Yukabar | Yukabar | giúp Nbat chống Yushamin | O2
+- Yukašar | Yukašar | con của Ptahil | O2
+- Yurba | Yurba | chiến binh | O2
+- Yushamin | Yushamin | uthra đầu tiên | O2
+- Zihrun | Zihrun | uthra của hào quang | O2
+### Thiên thần trong các đạo khác | Other traditions | Yazidi, Ngộ giáo Seth, Mormon, Canaan | O2
+- Tawûsî Melek | Tawûsî Melek | Thiên thần Công, Yazidi và Yarsan | O2
+- Dadrail | Dadrail | tổng lãnh, các đạo Yazdan | O2
+- Shamnail | Shamnail | tổng lãnh, các đạo Yazdan | O2
+- Turail | Turail | tổng lãnh, các đạo Yazdan | O2
+- Kadkadael | Kadkadael | thần hộ vệ, các đạo Yazdan | O2
+- Zagagel | Zagagel | hộ vệ lòng dũng cảm | O2
+- Daveithai | Daveithai | nguồn sáng trong Ngộ giáo Seth | O2
+- Eleleth | Eleleth | nguồn sáng trong Ngộ giáo Seth | O2
+- Harmozel | Harmozel | nguồn sáng trong Ngộ giáo Seth | O2
+- Oroiael | Oroiael | nguồn sáng trong Ngộ giáo Seth | O2
+- Moroni | Moroni | giữ các bản vàng, đạo Mormon | O2
+- Malakbel | Malakbel | thần mặt trời, Canaan | O2
+- Yarhibol | Yarhibol | chúa các suối, Canaan | O2
+- Hanibal | Hanibal | tôn giáo Lưỡng Hà cổ | O2
+## Quỷ học: danh sách Ars Goetia | Ars Goetia | Sách phép châu Âu nêu 72 quỷ có tước vị; ở đây chỉ ghi tên | O3
+### Hàng Vua | King |  | O3
+- Bael | Bael | Vua | O3
+- Paimon | Paimon | Vua | O3
+- Beleth | Beleth | Vua | O3
+- Purson | Purson | Vua | O3
+- Asmodeus | Asmodeus | Vua | O3
+- Vine | Vine | Vua kiêm Bá tước | O3
+- Balam | Balam | Vua | O3
+- Zagan | Zagan | Vua kiêm Chủ tịch | O3
+- Belial | Belial | Vua | O3
+### Hàng Công tước | Duke |  | O3
+- Amdusias | Amdusias | Công tước | O3
+- Agares | Agares | Công tước | O3
+- Valefar | Valefar | Công tước | O3
+- Barbatos | Barbatos | Công tước kiêm Bá tước | O3
+- Gusion | Gusion | Công tước | O3
+- Eligos | Eligos | Công tước | O3
+- Zepar | Zepar | Công tước | O3
+- Bathin | Bathin | Công tước | O3
+- Saleos | Saleos | Công tước | O3
+- Aim | Aim | Công tước | O3
+- Buné | Buné | Công tước | O3
+- Berith | Berith | Công tước | O3
+- Astaroth | Astaroth | Công tước | O3
+- Focalor | Focalor | Công tước | O3
+- Vepar | Vepar | Công tước | O3
+- Vual | Vual | Công tước | O3
+- Crocell | Crocell | Công tước | O3
+- Allocer | Allocer | Công tước | O3
+- Murmur | Murmur | Công tước kiêm Bá tước | O3
+- Gemory | Gemory | Công tước | O3
+- Vapula | Vapula | Công tước | O3
+- Flauros | Flauros | Công tước | O3
+- Dantalion | Dantalion | Công tước | O3
+### Hàng Hoàng tử | Prince |  | O3
+- Vassago | Vassago | Hoàng tử | O3
+- Sitri | Sitri | Hoàng tử | O3
+- Ipos | Ipos | Hoàng tử kiêm Bá tước | O3
+- Gaap | Gaap | Hoàng tử kiêm Chủ tịch | O3
+- Stolas | Stolas | Hoàng tử | O3
+- Orobas | Orobas | Hoàng tử | O3
+- Seir | Seir | Hoàng tử | O3
+### Hàng Hầu tước | Marquis |  | O3
+- Gamigin | Gamigin | Hầu tước | O3
+- Aamon | Aamon | Hầu tước | O3
+- Leraje | Leraje | Hầu tước | O3
+- Naberius | Naberius | Hầu tước | O3
+- Ronové | Ronové | Hầu tước kiêm Bá tước | O3
+- Forneus | Forneus | Hầu tước | O3
+- Marchosias | Marchosias | Hầu tước | O3
+- Phenex | Phenex | Hầu tước | O3
+- Sabnock | Sabnock | Hầu tước | O3
+- Shax | Shax | Hầu tước | O3
+- Orias | Orias | Hầu tước | O3
+- Andras | Andras | Hầu tước | O3
+- Andrealphus | Andrealphus | Hầu tước | O3
+- Kimaris | Kimaris | Hầu tước | O3
+- Decarabia | Decarabia | Hầu tước | O3
+### Hàng Bá tước | Earl |  | O3
+- Furfur | Furfur | Bá tước | O3
+- Halphas | Halphas | Bá tước | O3
+- Raum | Raum | Bá tước | O3
+- Bifrons | Bifrons | Bá tước | O3
+- Andromalius | Andromalius | Bá tước | O3
+### Hàng Hiệp sĩ | Knight |  | O3
+- Furcas | Furcas | Hiệp sĩ | O3
+### Hàng Chủ tịch | President |  | O3
+- Marbas | Marbas | Chủ tịch | O3
+- Buer | Buer | Chủ tịch | O3
+- Botis | Botis | Chủ tịch kiêm Bá tước | O3
+- Morax | Morax | Chủ tịch kiêm Bá tước | O3
+- Glasya-Labolas | Glasya-Labolas | Chủ tịch kiêm Bá tước | O3
+- Foras | Foras | Chủ tịch | O3
+- Malphas | Malphas | Chủ tịch | O3
+- Haagenti | Haagenti | Chủ tịch | O3
+- Camio | Camio | Chủ tịch | O3
+- Ose | Ose | Chủ tịch | O3
+- Amy | Amy | Chủ tịch | O3
+- Valac | Valac | Chủ tịch | O3
+## Kabbalah: khái niệm bổ sung | Kabbalah concepts | Thần bí Do Thái và nhánh Qabalah phương Tây | O4,O5
+### Trước cây Sự Sống | Preliminary states |  | O4,O5
+- Hư vô | Ain | tầng "không có gì" | O4
+- Vô hạn | Ain Suph | không có giới hạn | O4
+- Ánh sáng vô hạn | Ain Suph Aur | ánh sáng không giới hạn | O4
+### Bổ sung về Cây Sự Sống | Tree of Life |  | O4,O5
+- Netzach, bền bỉ | Netsah | sefirah thứ bảy | O5
+- Hod, uy nghi | Hod | sefirah thứ tám | O5
+- Da'at, tri thức | Da'at | sefirah ẩn, có trong vài sơ đồ | O5
+- 22 đường nối | Tzinnorot | nối các sefirot, ứng 22 chữ Do Thái | O5
+- Sơ đồ cây Kabbalah | Ilanot | tranh vẽ Cây Sự Sống | O5
+- Ba cột của Cây | Three columns | thường ví như ba cây trụ | O5
+- Liber Trigrammaton | Liber Trigrammaton | sách của dòng Thelema | O4
+- Liber 777 | Liber 777 | sách bảng đối chiếu biểu tượng | O4
+## Chín mươi chín danh xưng Allah | Asma al-Husna | Các tên đẹp chỉ phẩm tính của Allah trong Hồi giáo | O6
+### Danh sách theo thứ tự nguồn | The 99 names |  | O6
+- Thượng Đế | Allāh | tên số 1 | O6
+- Đấng rất nhân từ | ar-Raḥmān | tên số 2 | O6
+- Đấng rất thương xót | ar-Raḥīm | tên số 3 | O6
+- Đấng làm Vua | al-Malik | tên số 4 | O6
+- Đấng chí thánh | al-Quddūs | tên số 5 | O6
+- Đấng bình an | as-Salām | tên số 6 | O6
+- Đấng ban an ổn | al-Muʾmin | tên số 7 | O6
+- Đấng trông coi | al-Muhaymin | tên số 8 | O6
+- Đấng oai quyền | al-ʿAzīz | tên số 9 | O6
+- Đấng toàn năng | al-Jabbār | tên số 10 | O6
+- Đấng cao cả | al-Mutakabbir | tên số 11 | O6
+- Đấng sáng tạo | al-Khāliq | tên số 12 | O6
+- Đấng làm ra muôn vật | al-Bāriʾ | tên số 13 | O6
+- Đấng tạo hình | al-Muṣawwir | tên số 14 | O6
+- Đấng luôn tha thứ | al-Ghaffār | tên số 15 | O6
+- Đấng chế phục | al-Qahhār | tên số 16 | O6
+- Đấng ban tặng | al-Wahhāb | tên số 17 | O6
+- Đấng nuôi dưỡng | ar-Razzāq | tên số 18 | O6
+- Đấng mở ra | al-Fattāḥ | tên số 19 | O6
+- Đấng biết hết | al-ʿAlīm | tên số 20 | O6
+- Đấng thu lại | al-Qābiḍ | tên số 21 | O6
+- Đấng nới rộng | al-Bāsiṭ | tên số 22 | O6
+- Đấng hạ xuống | al-Khāfiḍ | tên số 23 | O6
+- Đấng nâng lên | ar-Rāfiʿ | tên số 24 | O6
+- Đấng ban vinh dự | al-Muʿizz | tên số 25 | O6
+- Đấng làm cho hèn | al-Muḏill | tên số 26 | O6
+- Đấng nghe hết | as-Samīʿ | tên số 27 | O6
+- Đấng thấy hết | al-Baṣīr | tên số 28 | O6
+- Đấng phán xử | al-Ḥakam | tên số 29 | O6
+- Đấng công bằng | al-ʿAdl | tên số 30 | O6
+- Đấng dịu dàng | al-Laṭīf | tên số 31 | O6
+- Đấng tường tận | al-Khabīr | tên số 32 | O6
+- Đấng khoan dung | al-Ḥalīm | tên số 33 | O6
+- Đấng vĩ đại | al-ʿAẓīm | tên số 34 | O6
+- Đấng hay tha thứ | al-Ghafūr | tên số 35 | O6
+- Đấng biết ơn | ash-Shakūr | tên số 36 | O6
+- Đấng cao nhất | al-ʿAliyy | tên số 37 | O6
+- Đấng lớn nhất | al-Kabīr | tên số 38 | O6
+- Đấng gìn giữ | al-Ḥafīẓ | tên số 39 | O6
+- Đấng cấp dưỡng | al-Muqīt | tên số 40 | O6
+- Đấng tính sổ | al-Ḥasīb | tên số 41 | O6
+- Đấng uy nghi | al-Jalīl | tên số 42 | O6
+- Đấng cao quý | al-Karīm | tên số 43 | O6
+- Đấng dõi theo | ar-Raqīb | tên số 44 | O6
+- Đấng đáp lời | al-Mujīb | tên số 45 | O6
+- Đấng bao la | al-Wāsiʿ | tên số 46 | O6
+- Đấng khôn ngoan | al-Ḥakīm | tên số 47 | O6
+- Đấng yêu thương | al-Wadūd | tên số 48 | O6
+- Đấng vinh hiển | al-Majīd | tên số 49 | O6
+- Đấng làm sống lại | al-Bāʿith | tên số 50 | O6
+- Đấng chứng giám | ash-Shahīd | tên số 51 | O6
+- Đấng chân thật | al-Ḥaqq | tên số 52 | O6
+- Đấng đáng nương nhờ | al-Wakīl | tên số 53 | O6
+- Đấng mạnh mẽ | al-Qawiyy | tên số 54 | O6
+- Đấng vững chắc | al-Matīn | tên số 55 | O6
+- Đấng giúp đỡ | al-Waliyy | tên số 56 | O6
+- Đấng đáng ngợi khen | al-Ḥamīd | tên số 57 | O6
+- Đấng đếm hết | al-Muḥsī | tên số 58 | O6
+- Đấng khởi đầu | al-Mubdiʾ | tên số 59 | O6
+- Đấng khôi phục | al-Muʿīd | tên số 60 | O6
+- Đấng ban sự sống | al-Muḥyī | tên số 61 | O6
+- Đấng cho chết | al-Mumīt | tên số 62 | O6
+- Đấng hằng sống | al-Ḥayy | tên số 63 | O6
+- Đấng tự tồn | al-Qayyūm | tên số 64 | O6
+- Đấng tìm thấy | al-Wājid | tên số 65 | O6
+- Đấng vẻ vang | al-Mājid | tên số 66 | O6
+- Đấng duy nhất | al-Wāḥid | tên số 67 | O6
+- Đấng tự đủ | aṣ-Ṣamad | tên số 68 | O6
+- Đấng làm được mọi sự | al-Qādir | tên số 69 | O6
+- Đấng định đoạt | al-Muqtadir | tên số 70 | O6
+- Đấng cho đi trước | al-Muqaddim | tên số 71 | O6
+- Đấng cho lui sau | al-Muʾakhkhir | tên số 72 | O6
+- Đấng đầu tiên | al-Awwal | tên số 73 | O6
+- Đấng cuối cùng | al-Ākhir | tên số 74 | O6
+- Đấng hiển lộ | aẓ-Ẓāhir | tên số 75 | O6
+- Đấng ẩn kín | al-Bāṭin | tên số 76 | O6
+- Đấng bảo trợ | al-Wālī | tên số 77 | O6
+- Đấng tối cao | al-Mutaʿālī | tên số 78 | O6
+- Đấng làm lành | al-Barr | tên số 79 | O6
+- Đấng nhận sự sám hối | at-Tawwāb | tên số 80 | O6
+- Đấng báo phạt | al-Muntaqim | tên số 81 | O6
+- Đấng xoá lỗi | al-ʿAfuww | tên số 82 | O6
+- Đấng nhân hậu | ar-Raʾūf | tên số 83 | O6
+- Chủ mọi quyền cai trị | Mālik al-Mulk | tên số 84 | O6
+- Chủ của uy nghi và vinh dự | Dhū l-Jalāl wa l-Ikrām | tên số 85 | O6
+- Đấng xử công minh | al-Muqsiṭ | tên số 86 | O6
+- Đấng quy tụ | al-Jāmiʿ | tên số 87 | O6
+- Đấng giàu có | al-Ghanī | tên số 88 | O6
+- Đấng làm cho giàu | al-Mughnī | tên số 89 | O6
+- Đấng ngăn giữ | al-Māniʿ | tên số 90 | O6
+- Đấng gây khốn khó | aḍ-Ḍārr | tên số 91 | O6
+- Đấng ban lợi ích | an-Nāfiʿ | tên số 92 | O6
+- Ánh sáng | an-Nūr | tên số 93 | O6
+- Đấng dẫn đường | al-Hādī | tên số 94 | O6
+- Đấng khởi tạo | al-Badīʿ | tên số 95 | O6
+- Đấng còn mãi | al-Bāqī | tên số 96 | O6
+- Đấng thừa kế | al-Wārith | tên số 97 | O6
+- Đấng chỉ đường đúng | ar-Rashīd | tên số 98 | O6
+- Đấng kiên nhẫn | aṣ-Ṣabūr | tên số 99 | O6
+## Các trạm và trạng thái Sufi | Maqamat, ahwal | Từng bậc tu của thần bí Hồi giáo | O7
+### Bảy trạm | Maqamat | bậc bền, đạt bằng cố gắng | O7
+- Sám hối | Tawba | hứa không phạm lại | O7
+- Cẩn trọng | Wara' | tránh điều còn nghi ngờ | O7
+- Từ bỏ | Zuhd | bỏ điều cấm và điều không chắc | O7
+- Nghèo khó | Faqr | không ham của cải đời này | O7
+- Kiên nhẫn | Ṣabr | chịu khó vì Thượng Đế | O7
+- Phó thác | Tawakkul | giao mình cho ý Thượng Đế | O7
+- Hài lòng | Riḍā | vui nhận điều Thượng Đế định | O7
+### Ý phụ của từng trạm | Sub-ranks | theo các thầy Sufi | O7
+- Ba hạng cẩn trọng | Ranks of wara' | người thường, người chọn, người rất được chọn | O7
+- Ba điều kiện sám hối | Conditions of tawba | hối tiếc, bỏ ngay, quyết không tái phạm; theo Ibn Arabi | O7
+- Các loại kiên nhẫn | Kinds of ṣabr | như đau đớn, giận dữ, chiến trận; theo al-Ghazali | O7
+- Ba bậc từ bỏ | Ranks of zuhd | bậc cuối là bỏ cả sự từ bỏ | O7
+- Trạng thái, ơn ban thoáng qua | Ḥāl, aḥwāl | đến rồi đi, khác trạm bền vững | O7
+## Lạc giáo trong sử Kitô giáo | Christian heresies | Những thuyết, nhóm từng bị các giáo hội Kitô gọi là lạc giáo; gọi theo sử giáo hội | O8
+### Thời đầu và nhóm Ngộ giáo | Early and Gnostic |  | O8
+- Phái Nicôla | Nicolaism |  | O8
+- Phái Saturninus | Saturnians | nhóm Ngộ giáo ở Antiôkia | O8
+- Phái Elcesai | Elcesaites | nhóm Do Thái Kitô vùng Giođan | O8
+- Thuyết Chúa Cha chịu khổ | Patripassianism | Chúa Cha cùng chịu khổ trên thập giá | O8
+- Thuyết Giêsu chỉ là người | Psilanthropism | Giêsu không phải thần | O8
+- Phái Bardaisan | Bardaisanites | pha triết học, chiêm tinh, Kitô giáo | O8
+- Phái Basilides | Basilidianism | Ngộ giáo ở Alexandria | O8
+### Từ thế kỷ 4 đến Trung cổ | Late antique and medieval |  | O8
+- Phái Collyris | Collyridianism | thờ Đức Maria như thần | O8
+- Phái Euchites | Euchites | gốc Lưỡng Hà | O8
+- Phái chống Đức Maria trọn đời đồng trinh | Antidicomarians |  | O8
+- Phái Priscillianô | Priscillianism | Ngộ giáo ở Tây Ban Nha | O8
+- Ba Chương | Three Chapters | ba tập văn bị hoàng đế Justinian lên án | O8
+- Phái Pasagi | Pasagians | giữ luật Môsê, vùng Lombardia | O8
+- Phái Stêphanô | Stephanism | Ethiopia, bỏ việc kính ảnh | O8
+### Thời cận hiện đại | Early modern and modern |  | O8
+- Thuyết Febroniô | Febronianism | Đức, giảm quyền giáo hoàng | O8
+- Thuyết giáo hội theo sắc tộc | Phyletism | đồng nhất giáo hội với dân tộc | O8
+- Thuyết Mỹ châu | Americanism |  | O8
+- Thuyết Feeney | Feeneyism | bác phép rửa bằng ước muốn | O8
+## Các công đồng chung | Ecumenical councils | Hội nghị giám mục toàn cầu định tín điều; danh sách 21 của Công giáo | O9
+### Tám công đồng đầu | First eight |  | O9
+- Nicêa I | Nicaea I | 325; Chúa Con đồng bản thể Chúa Cha | O9
+- Constantinôpôli I | Constantinople I | 381; thần tính Chúa Thánh Thần | O9
+- Êphêsô | Ephesus | 431; Đức Maria là Mẹ Thiên Chúa | O9
+- Canxêđônia | Chalcedon | 451; Đức Kitô có hai bản tính | O9
+- Constantinôpôli II | Constantinople II | 553; lên án Ba Chương | O9
+- Constantinôpôli III | Constantinople III | 680–681; Đức Kitô có hai ý chí | O9
+- Nicêa II | Nicaea II | 787; khôi phục việc kính ảnh tượng | O9
+- Constantinôpôli IV | Constantinople IV | 869–870; lên án Photius | O9
+### Trung cổ | Medieval |  | O9
+- Latêranô I | Lateran I | 1123; phê chuẩn thoả ước Worms | O9
+- Latêranô II | Lateran II | 1139; phế giáo hoàng đối lập Anacletus II | O9
+- Latêranô III | Lateran III | 1179; lên án Cathar, cấm mua bán chức thánh | O9
+- Latêranô IV | Lateran IV | 1215; xưng tội hằng năm, biến thể | O9
+- Lyon I | Lyon I | 1245; phế hoàng đế Frederick II | O9
+- Lyon II | Lyon II | 1274; tìm hợp nhất với Hy Lạp | O9
+- Viên | Vienne | 1311–1312 | O9
+- Constance | Constance | 1414–1418; phế ba giáo hoàng tranh ngôi | O9
+- Basel, Ferrara, Florence | Basel, Ferrara, Florence | 1431–1442; hợp nhất với các giáo hội Đông | O9
+- Latêranô V | Lateran V | 1512–1517; dạy linh hồn bất tử | O9
+### Cận hiện đại | Modern |  | O9
+- Trentô | Trent | 1545–1563; định nghĩa bí tích, nguyên tội, công chính hoá | O9
+- Vaticanô I | Vatican I | 1869–1870; giáo hoàng bất khả ngộ | O9
+- Vaticanô II | Vatican II | 1962–1965; 16 văn kiện mục vụ | O9
+### Tín điều gắn với công đồng | Conciliar dogmas |  | O9
+- Đồng bản thể | Consubstantiality | Nicêa I, năm 325 | O9
+- Biến thể | Transubstantiation | nói rõ ở Latêranô IV | O9
+## Các luận chứng về Thượng Đế | Arguments about God | Lý lẽ triết học ủng hộ và phản bác việc có Thượng Đế | O10
+### Ủng hộ | Arguments for |  | O10
+- Luận chứng vũ trụ | Cosmological argument | vũ trụ cần nguyên nhân; Platon, Aristotle | O10
+- Luận chứng vũ trụ Kalam | Kalam cosmological argument | có khởi đầu thì có nguyên nhân; al-Ghazali, Craig | O10
+- Luận chứng bản thể | Ontological argument | từ khái niệm Đấng hoàn hảo; Anselm, Descartes | O10
+- Chứng minh bản thể của Gödel | Gödel's ontological proof | dùng logic tình thái | O10
+- Luận chứng kiểu Meinong | Meinongian argument | dựa vào các loại hiện hữu | O10
+- Năm con đường | Five Ways | năm chứng minh của Tôma Aquinô | O10
+- Luận chứng từ bậc hoàn hảo | Argument from degrees | có bậc thì có tột đỉnh; Aquinô | O10
+- Luận chứng dấu ấn | Trademark argument | ý niệm Thượng Đế bẩm sinh; Descartes | O10
+- Chứng minh của người chân thật | Proof of the Truthful | phải có Đấng tất hữu; Avicenna | O10
+- Luận chứng Tân Platon | Neoplatonic arguments | mọi sự phát từ một nguồn; al-Farabi | O10
+- Luận chứng quan phòng và sáng chế | Providence and invention | Averroes | O10
+- Luận chứng từ chuyển động của Maimonides | Maimonides' argument from motion |  | O10
+- Cảm thức về thần linh | Sensus divinitatis | giác quan bẩm sinh; Calvin, Plantinga | O10
+- Luận chứng thiết kế | Teleological argument | phức tạp thì có người thiết kế; Paley | O10
+- Luận chứng từ luật tự nhiên | Argument from natural laws | trật tự vũ trụ cần người đặt luật | O10
+- Luận chứng từ cái đẹp | Argument from beauty |  | O10
+- Luận chứng từ ý thức | Argument from consciousness | J. P. Moreland | O10
+- Luận chứng từ khát vọng | Argument from desire | C. S. Lewis | O10
+- Luận chứng từ tình yêu | Argument from love |  | O10
+- Luận chứng từ toán học | Argument from mathematics | William Lane Craig | O10
+- Luận chứng từ đạo đức | Argument from morality | luật đạo đức cần nguồn; Kant | O10
+- Luận chứng từ lý trí | Argument from reason | C. S. Lewis, Plantinga | O10
+- Luận chứng siêu nghiệm | Transcendental argument | Kant, Van Til | O10
+- Luận chứng từ trải nghiệm tôn giáo | Religious experience argument |  | O10
+- Luận chứng từ trải nghiệm ảo giác | Psychedelic experience argument |  | O10
+- Luận chứng nhân chứng | Witness argument | Swinburne | O10
+- Luận chứng từ phép lạ | Argument from miracles |  | O10
+- Luận chứng đồng thuận chung | Common consent argument | số đông xưa nay tin | O10
+- Luận chứng văn chương Quran | Qur'an literary argument | kinh độc nhất nên từ Thượng Đế | O10
+- Luận chứng Kuzari | Kuzari argument | mặc khải trước cả dân tộc; Judah Halevi | O10
+- Luận chứng Kitô học | Christological arguments | dựa vào chuyện Phúc Âm | O10
+- Luận chứng người tìm thành tâm | Sincere seeker's argument | al-Ghazali, các Sufi | O10
+- Niềm tin nền tảng | Argument from proper basis | Plantinga | O10
+- Luận chứng từ nghiệp | Karma argument | nghiệp cần Đấng ban quả; Shankara, phái Nyaya | O10
+- Luận chứng tiến hoá chống chủ nghĩa tự nhiên | Evolutionary argument against naturalism | Plantinga | O10
+- Luận chứng dấu vết Thượng Đế | Trace of God | Joseph Hinman | O10
+### Phản bác và phê bình | Arguments against |  | O10
+- Vấn đề sự ác, bản logic | Logical problem of evil | toàn năng, toàn thiện mà vẫn có ác; Mackie | O10
+- Vấn đề sự ác của Epicurus | Epicurus's problem of evil |  | O10
+- Nghịch lý toàn năng | Omnipotence paradox | tạo được tảng đá không nhấc nổi? | O10
+- Nghịch lý toàn tri | Omniscience paradox | biết trước thì còn tự do không | O10
+- Nước cờ Boeing 747 tột cùng | Ultimate Boeing 747 gambit | Dawkins | O10
+- Phê bình của Hume về thiết kế | Hume's critique of design |  | O10
+- Phê bình từ thuyết Darwin | Darwinian critique | tiến hoá giải thích sự phức tạp | O10
+- Phê bình của Feuerbach | Feuerbach's critique | thần là hình chiếu bản tính người | O10
+- Phê bình của Kant về luận chứng bản thể | Kant's critique | hiện hữu không phải thuộc tính | O10
+- Thực chứng logic | Logical positivism | lời nói về thần là vô nghĩa | O10
+- Phản bác ảo giác | Hallucination objection |  | O10
+- Thuyết phi nhận thức thần học | Theological noncognitivism | từ ngữ đạo thiếu nghĩa nhận thức | O10
+### Lập trường khác | Other positions |  | O10
+- Hữu thần cá vị | Theistic personalism | thần có tương quan như một ngôi vị | O10
+- Hộ giáo tiền giả định | Presuppositional apologetics | Van Til, Bahnsen | O10
+- Bất khả tri mạnh | Strong agnosticism | không bao giờ biết được | O10
+- Bất khả tri yếu | Weak agnosticism | chưa biết, có thể biết | O10
+- Vô thần bất khả tri | Agnostic atheism |  | O10
+- Thang xác suất hữu thần | Dawkins's spectrum | bảy mức tin | O10
+## Thần học bối cảnh | Contextual theology | Thần học xuất phát từ hoàn cảnh văn hoá, xã hội từng nơi | O11
+### Cách làm và khái niệm | Approaches |  | O11
+- Bản địa hoá | Indigenization | thích nghi niềm tin với văn hoá | O11
+- Hội nhập văn hoá | Inculturation | đưa đức tin vào văn hoá địa phương | O11
+- Ba tự | Three-self formula | tự quản, tự nuôi, tự truyền; Venn và Anderson | O11
+- Bối cảnh hoá | Contextualization | Shoki Coe, Đài Loan, phổ biến | O11
+## Tam Điểm: các nghi thức còn thiếu | Masonic rites | Mỗi nghi thức là một hệ bậc và lễ riêng | O12
+### Đang hoặc từng dùng | Rites with degrees |  | O12
+- Nghi thức Cổ và Nguyên thuỷ | Ancient and Primitive Rite | 33 bậc, rút gọn từ Memphis | O12
+- Nghi thức Bồ Đào Nha | Portuguese Rite | 3 bậc | O12
+- Nghi thức Brazil | Brazilian Rite | 33 bậc | O12
+- Nghi thức Ireland | Irish Rite | 3 bậc | O12
+- Nghi thức Moor | Moorish Rite | chịu ảnh hưởng Moorish Science | O12
+- Nghi thức Quốc gia Mexico | National Mexican Rite | 9 bậc | O12
+- Nghi thức Scotland Nguyên thuỷ | Primitive Scottish Rite | 33 bậc, lập ở Namur | O12
+- Nghi thức Scotland Chuẩn | Standard Scottish Rite | 3 bậc | O12
+- Nghi thức Pháp Hiện đại Khôi phục | Rite Français Moderne Rétabli | 7 bậc | O12
+- Nghi thức Baldwyn | Rite of Baldwyn | 7 bậc, chỉ có ở Bristol, Anh | O12
+- Nghi thức Thợ xây Salomon | Rite Opératif de Salomon | 9 bậc | O12
+- Nghi lễ Preston-Webb | Preston-Webb Ritual | dùng ở phần lớn bang Mỹ | O12
+- Nghi thức Pennsylvania | Pennsylvania Rite | chỉ có ở Pennsylvania | O12
+- Nghi thức Chiết trung | Eclectic Rite | 3 bậc | O12
+- Nghi thức Pháp Triết học | Philosophical French Rite | 3 bậc | O12
+- Nghi lễ McBride | McBride Ritual | dùng ở thủ đô Washington | O12
+- Nghi thức Haiti | Haitian Rite | 3 bậc | O12
+### Nghi thức xưa, ít tài liệu | Historical and obscure rites |  | O12
+- Nghi thức Cổ Cải cách | Ancient Reformed Rite |  | O12
+- Nghi thức Nữ của Cagliostro | Cagliostro Adoption Rite |  | O12
+- Nghi thức Hiệp sĩ Hai Đại bàng | Rite of the Knights of the Two Eagles |  | O12
+- Nghi thức Amicists | Amicists Rite |  | O12
+- Nghi thức Chương hội Clermont | Rite of the Chapter of Clermont |  | O12
+- Nghi thức Chaldea | Chaldean Rite | 3 bậc | O12
+- Nghi thức Giáo sĩ Tuân thủ Nới lỏng | Clerks of the Relaxed Observance Rite | 10 bậc | O12
+- Nghi thức Huynh đệ Henoch | Rite of Brother Henoch | 4 bậc | O12
+- Nghi thức Ấn Độ | Indian Rite | 3 bậc | O12
+- Nghi thức Thương nhân | Rite of the Negotiates | 3 bậc, theo Pythagoras | O12
+- Nghi thức Hiệp sĩ Thiện nguyện | Rite of the Benevolent Knights |  | O12
+- Huynh đệ Hoa Hồng Thập Tự | Brothers of the Rose-Croix |  | O12
+- Huynh đệ Moravia | Brotherhood of Moravian Brothers | còn gọi Dòng Hạt Cải | O12
+- Hội nghị Templar-Kadosh Anh | English Conclave of Templar-Kadosh Rite |  | O12
+- Nghi thức Scotland Cải cách | Rite of Reformed Scots |  | O12
+- Nghi thức Scotland Cải cách Saint-Martin | Rite of Reformed Scots of Saint-Martin | 7 bậc | O12
+- Nghi thức Kẻ Chọn của Sự Thật | Rite of the Elect of the Truth | 14 bậc | O12
+- Nghi thức Eon | Eons Rite | Tam Điểm kiểu Hoả giáo | O12
+- Nghi thức Hiệp sĩ Sao Bắc Cực | Rite of the Knights of the Polar Star |  | O12
+- Nghi thức Huynh đệ | Rite of the Brothers |  | O12
+- Dòng Palladium | Order of Palladium | nằm trong trò lừa của Taxil | O12
+- Nghi thức Huynh đệ Đen | Rite of the Black Brothers |  | O12
+- Nghi thức Người Ai Cập Hoàn hảo | Rite of the Perfect Egyptian Initiates | 7 bậc, Lyon | O12
+- Nghi thức Hài hoà Vũ trụ | Rite of Universal Harmony |  | O12
+- Nghi thức Đại hội Ba Quả cầu | Rite of the Grand Lodge of the Three Globes | 17 bậc, Berlin | O12
+- Nghi thức Heredom | Heredom Rite | 25 bậc, còn gọi Hoàn thiện | O12
+- Nghi thức Người Vô hình | Rite of the Invisibles |  | O12
+- Hoa Hồng Thập Tự Chỉnh lý | Rose Croix Rectified of Schroeder | 7 bậc | O12
+- Nghi thức Tự do | Rite of Liberty | lập ở Paris | O12
+- Nghi thức Các Thầy được Trang trí | Rite of the Decorated Masters |  | O12
+- Nghi thức Noah Pháp | French Noahides Rite | thời Napoleon | O12
+- Nghi thức Đền Thánh phương Đông | Rite of the Templar Orient |  | O12
+- Nghi thức Đất Palestine | Rite of the Land of Palestine |  | O12
+- Nghi thức Triết học Ba Tư | Persian Philosophical Rite | 7 bậc | O12
+- Nghi thức Vieille Bru | Rite de la Vieille Bru | 9 bậc, Toulouse | O12
+- Nghi thức Môn đệ Hermes | Rite of the Disciples of Hermes |  | O12
+- Nghi thức Huynh đệ Mani | Manichaean Brothers Rite |  | O12
+- Nghi thức Phiếm thần | Pantheists Rite | còn gọi Hội quán Socrates | O12
+- Nghi thức Hiệp sĩ Sự thật Thuần khiết | Rite of the Knights of the Pure Truth |  | O12
+- Nghi thức Người Ăn khô | Xerophagists Rite |  | O12
+- Nghi thức Hoàng đạo Soi sáng | Rite of the Illuminated Zodiac |  | O12
+## Hội ma thuật và hệ cấp bậc | Magical orders and grades | Hội kín có bậc nhập môn từ thấp lên cao | O14
+### Các bậc của A∴A∴ | A∴A∴ grades | hệ của Crowley và Jones, số bậc = số sefirah | O14
+- Người thử việc | Probationer | 0=0, tập và ghi nhật ký một năm | O14
+- Bậc 1=10 | 1°=10□ |  | O14
+- Zelator | Zelator | 2=9, tư thế và hơi thở | O14
+- Bậc 3=8 | 3°=8□ | xong phần rèn trí, học Qabalah | O14
+- Bậc 4=7 | 4°=7□ | xong phần rèn đạo đức | O14
+- Chủ Ngưỡng Cửa | Dominus Liminis | nối dòng thứ nhất và thứ hai | O14
+- Tiểu Thượng nhân | Lesser Adept | 5=6 | O14
+- Đại Thượng nhân | Greater Adept | 6=5 | O14
+- Thượng nhân Miễn trừ | Exempt Adept | 7=4 | O14
+- Hài nhi của Vực thẳm | Babe of the Abyss | giai đoạn nối qua Vực thẳm | O14
+- Thầy của Đền | Magister Templi | 8=3, sefirah Binah | O14
+- Magus | Magus | 9=2, sefirah Chokmah | O14
+- Ipsissimus | Ipsissimus | 10=1, sefirah Kether | O14
+- Dòng thứ nhất | First Order (A∴A∴) | mang tên Golden Dawn | O14
+- Dòng thứ hai | Second Order (A∴A∴) | R.R. et A.C. | O14
+- Dòng thứ ba | Third Order (A∴A∴) | S.S. | O14
+- Vực thẳm | The Abyss | chỗ phải vượt giữa dòng hai và ba | O14
+## Vũ trụ quan Phật giáo | Buddhist cosmology | Ba cõi, các tầng trời, địa ngục, thế giới và kiếp | O15
+### Cõi Vô sắc | Ārūpyadhātu | bốn tầng không hình sắc | O15
+- Phi tưởng phi phi tưởng xứ | Nevasaññānāsaññāyatana | không có tưởng, không phải không tưởng | O15
+- Vô sở hữu xứ | Ākiñcaññāyatana | cảnh không có gì | O15
+- Thức vô biên xứ | Viññāṇañcāyatana | ý thức không bờ | O15
+- Không vô biên xứ | Ākāsānañcāyatana | không gian không bờ | O15
+### Cõi Sắc | Rūpadhātu | các tầng trời theo bốn thiền | O15
+- Sắc cứu cánh | Akaniṣṭha | trời Tịnh cư | O15
+- Thiện kiến | Sudarśana | trời Tịnh cư, thấy rõ | O15
+- Thiện hiện | Sudṛśa | trời Tịnh cư, đẹp đẽ | O15
+- Vô nhiệt | Atapa | trời Tịnh cư, không phiền | O15
+- Vô phiền | Avṛha | trời Tịnh cư | O15
+- Quảng quả | Bṛhatphala | thiền thứ tư | O15
+- Vô tưởng | Asaññasatta | thiền thứ tư, chúng sinh không tưởng | O15
+- Phước sinh | Puṇyaprasava | thiền thứ tư, chỉ Nhất thiết hữu bộ | O15
+- Vô vân | Anabhraka | thiền thứ tư, chỉ Nhất thiết hữu bộ | O15
+- Biến tịnh | Śubhakṛtsna | thiền thứ ba | O15
+- Vô lượng tịnh | Apramāṇaśubha | thiền thứ ba | O15
+- Thiểu tịnh | Parīttaśubha | thiền thứ ba | O15
+- Quang âm | Ābhāsvara | thiền thứ hai | O15
+- Vô lượng quang | Apramāṇābha | thiền thứ hai | O15
+- Thiểu quang | Parīttābha | thiền thứ hai | O15
+- Đại Phạm | Mahābrahmā | thiền thứ nhất | O15
+- Phạm phụ | Brahmapurohita | thiền thứ nhất, cận thần của Phạm thiên | O15
+- Phạm chúng | Brahmapāriṣadya | thiền thứ nhất | O15
+### Cõi Dục | Kāmadhātu | từ trời dục đến địa ngục | O15
+- Tha hoá tự tại | Parinirmita-vaśavartin | làm chủ vật người khác hoá ra | O15
+- Hoá lạc | Nirmāṇarati | vui với vật mình hoá ra | O15
+- Đâu suất | Tuṣita | cõi trời vui vẻ | O15
+- Dạ ma | Yāma | trời không có chiến tranh | O15
+- Đao lợi | Trāyastriṃśa | trời Ba mươi ba | O15
+- Tứ thiên vương | Cāturmahārājakāyika | trời của bốn vị vua | O15
+- A tu la | Asura |  | O15
+- Cõi người | Manuṣyaloka |  | O15
+- Súc sinh | Tiryagyoni-loka |  | O15
+- Ngạ quỷ | Pretaloka | ma đói | O15
+- Địa ngục | Naraka |  | O15
+### Tám địa ngục nóng | Hot narakas |  | O15
+- Đẳng hoạt | Sañjīva | chết rồi sống lại | O15
+- Hắc thằng | Kālasūtra | dây đen | O15
+- Chúng hợp | Saṃghāta | ép nghiền | O15
+- Hiệu khiếu | Raurava | kêu gào | O15
+- Đại khiếu | Mahāraurava | kêu gào lớn | O15
+- Viêm nhiệt | Tāpana | nung nóng | O15
+- Đại nhiệt | Mahātāpana | nung rất nóng | O15
+- Vô gián | Avīci | không gián đoạn | O15
+### Tám địa ngục lạnh | Cold narakas |  | O15
+- Át bộ đà | Arbuda | phồng rộp | O15
+- Ni lạt bộ đà | Nirarbuda | vỡ chỗ phồng | O15
+- Át chiết tra | Ataṭa | run rẩy | O15
+- Hoắc hoắc bà | Hahava | than khóc | O15
+- Hổ hổ bà | Huhuva | răng va vào nhau | O15
+- Ốt bát la | Utpala | da xanh như sen | O15
+- Bát đặc ma | Padma (naraka) | da nứt | O15
+- Ma ha bát đặc ma | Mahāpadma | thân đông cứng vỡ ra | O15
+### Núi, châu và thế giới | Mountains, continents, world-systems |  | O15
+- Núi Tu di | Sumeru | núi giữa thế giới | O15
+- Núi Thiết vi | Cakravāḍa | vòng núi ở rìa thế giới | O15
+- Nam Thiệm bộ châu | Jambudvīpa | châu phía nam | O15
+- Đông Thắng thần châu | Pūrvavideha | châu phía đông | O15
+- Tây Ngưu hoá châu | Aparagodānīya | châu phía tây | O15
+- Bắc Câu lô châu | Uttarakuru | châu phía bắc | O15
+- Tiểu thiên thế giới | Culanika Lokadhātu | một nghìn thế giới | O15
+- Trung thiên thế giới | Dvisahassi Majjhima Lokadhātu | một triệu thế giới | O15
+- Đại thiên thế giới | Trisahassi Mahāsassi Lokadhātu | một tỷ thế giới | O15
+- Cõi Ta bà | Sahālokadhātu | thế giới của chúng ta | O15
+### Bốn cõi thánh | Four noble realms | theo Đại thừa | O15
+- Thanh văn | Śrāvaka | cõi của đệ tử, A la hán | O15
+- Duyên giác | Pratyekabuddha | cõi của Phật độc giác | O15
+- Bồ Tát | Bodhisattva (cõi) |  | O15
+- Phật | Buddha (cõi) |  | O15
+### Tịnh độ và cõi Phật | Pure Lands |  | O15
+- Cực lạc phương Tây | Sukhāvatī | của Phật A Di Đà | O15
+- Diệu hỷ phương Đông | Abhirati | của Phật A Súc | O15
+- Tịnh Lưu Ly | Vaiḍūryanirbhāsa | của Phật Dược Sư | O15
+- Tịnh độ Vô thắng | Wúshèng | của Phật Thích Ca | O15
+- Liên hoa tạng thế giới | Padmagarbha-lokadhātu | của Phật Tỳ Lô Giá Na | O15
+- Kim cang giới | Vajradhātu | mạn đà la phái Shingon | O15
+- Thai tạng giới | Garbhadhātu | mạn đà la phái Shingon | O15
+### Các kiếp | Kalpas | đơn vị thời gian rất dài | O15
+- Đại kiếp | Mahākalpa |  | O15
+- Thành kiếp | Vivartakalpa | thời thế giới hình thành | O15
+- Trụ kiếp | Vivartasthāyikalpa | thời thế giới tồn tại | O15
+- Hoại kiếp | Saṃvartakalpa | thời thế giới tan rã | O15
+- Không kiếp | Saṃvartasthāyikalpa | thời đã tan rã | O15
+- Trung kiếp | Antarakalpa |  | O15
+## Pháp số Phật giáo | Numbered lists of doctrine | Các nhóm giáo lý đếm số, theo truyền thống Pali | O16
+### Năm uẩn | Pañcakkhandha | năm nhóm làm nên con người | O16
+- Sắc | rūpa | hình thể | O16
+- Thọ | vedanā | cảm giác | O16
+- Tưởng | saññā | tri giác | O16
+- Hành | saṅkhāra | các tạo tác của tâm | O16
+- Thức | viññāṇa | ý thức | O16
+### Mười hai nhân duyên | Paṭiccasamuppāda | chuỗi duyên sinh | O16
+- Vô minh | avijjā | không hiểu | O16
+- Hành | saṅkhāra | tạo tác | O16
+- Thức | viññāṇa |  | O16
+- Danh sắc | nāmarūpa | tâm và thân | O16
+- Lục nhập | saḷāyatana | sáu giác quan | O16
+- Xúc | phassa | chạm | O16
+- Thọ | vedanā | cảm giác | O16
+- Ái | taṇhā | khao khát | O16
+- Thủ | upādāna | bám giữ | O16
+- Hữu | bhava | trở thành | O16
+- Sinh | jāti |  | O16
+- Già chết | jarāmaraṇa |  | O16
+### Bốn thiền sắc giới | Rūpajhāna | bốn tầng định | O16
+- Sơ thiền | paṭhama jhāna | có tầm, tứ, hỷ, lạc, nhất tâm | O16
+- Nhị thiền | dutiya jhāna | có hỷ, lạc, nhất tâm | O16
+- Tam thiền | tatiya jhāna | có lạc, nhất tâm | O16
+- Tứ thiền | catuttha jhāna | có nhất tâm, xả | O16
+### Bốn thiền vô sắc | Arūpajhāna | bốn tầng định cao hơn | O16
+- Định không vô biên | ākāsānañcāyatana |  | O16
+- Định thức vô biên | viññāṇañcāyatana |  | O16
+- Định vô sở hữu | ākiñcaññāyatana |  | O16
+- Định phi tưởng phi phi tưởng | nevasaññānāsaññāyatana |  | O16
+### Mười kiết sử | Saṃyojana | mười sợi dây trói | O16
+- Thân kiến | sakkāyadiṭṭhi | tin có cái tôi | O16
+- Nghi | vicikicchā |  | O16
+- Giới cấm thủ | sīlabbataparāmāsa | bám vào nghi lễ | O16
+- Dục ái | kāmacchanda |  | O16
+- Sân | vyāpāda | ác ý | O16
+- Sắc ái | rūparāga | ham cõi sắc | O16
+- Vô sắc ái | arūparāga | ham cõi vô sắc | O16
+- Mạn | māna | kiêu mạn | O16
+- Trạo cử | uddhacca | bồn chồn | O16
+- Vô minh | avijjā |  | O16
+### Bốn quả thánh | Ariyapuggala | bốn bậc giác ngộ | O16
+- Tu đà hoàn, Dự lưu | sotāpanna | vào dòng | O16
+- Tư đà hàm, Nhất lai | sakadāgāmī | trở lại một lần | O16
+- A na hàm, Bất lai | anāgāmī | không trở lại | O16
+- A la hán | arahant |  | O16
+### Bảy giác chi | Bojjhaṅga | bảy yếu tố giác ngộ | O16
+- Niệm | sati | chánh niệm | O16
+- Trạch pháp | dhammavicaya | xét kỹ pháp | O16
+- Tinh tấn | viriya |  | O16
+- Hỷ | pīti |  | O16
+- Khinh an | passaddhi |  | O16
+- Định | samādhi |  | O16
+- Xả | upekkhā |  | O16
+### Năm triền cái | Nīvaraṇa | năm điều cản trở | O16
+- Tham dục | kāmacchanda |  | O16
+- Sân hận | vyāpāda |  | O16
+- Hôn trầm thuỵ miên | thīnamiddha | lười và buồn ngủ | O16
+- Trạo hối | uddhaccakukkucca | bồn chồn và hối tiếc | O16
+- Nghi ngờ | vicikicchā |  | O16
+### Ba mươi bảy phẩm trợ đạo | Bodhipakkhiyā dhammā | bảy nhóm pháp giúp giác ngộ | O16
+- Tứ niệm xứ | cattāro satipaṭṭhānā | quán thân, thọ, tâm, pháp | O16
+- Tứ chánh cần | cattāro sammappadhānā |  | O16
+- Tứ như ý túc | cattāro iddhipādā | dục, tấn, tâm, quán | O16
+- Ngũ căn | pañcindriyāni | tín, tấn, niệm, định, tuệ | O16
+- Ngũ lực | pañcabalāni | tín, tấn, niệm, định, tuệ | O16
+- Thất giác chi | sattabojjhaṅgā |  | O16
+- Bát chánh đạo | aṭṭhangiko maggo |  | O16
+### Tám phần của Bát chánh đạo | Aṭṭhangiko maggo |  | O16
+- Chánh kiến | sammādiṭṭhi |  | O16
+- Chánh tư duy | sammāsaṅkappa |  | O16
+- Chánh ngữ | sammāvācā |  | O16
+- Chánh nghiệp | sammākammanta |  | O16
+- Chánh mạng | sammāājīva |  | O16
+- Chánh tinh tấn | sammāvāyāma |  | O16
+- Chánh niệm | sammāsati |  | O16
+- Chánh định | sammāsamādhi |  | O16
+### Bốn niệm xứ | Satipaṭṭhāna |  | O16
+- Quán thân | kāyānupassanā |  | O16
+- Quán thọ | vedanānupassanā |  | O16
+- Quán tâm | cittānupassanā |  | O16
+- Quán pháp | dhammānupassanā |  | O16
+### Sáu căn | Saḷāyatana |  | O16
+- Mắt | cakkhu |  | O16
+- Tai | sota |  | O16
+- Mũi | ghāna |  | O16
+- Lưỡi | jivhā |  | O16
+- Thân | kāya |  | O16
+- Ý | mano |  | O16
+### Mười sáu tuệ minh sát | Vipassanāñāṇa | các chặng thấy biết khi thiền | O16
+- Tuệ phân biệt danh sắc | nāmarūpaparicchedañāṇa |  | O16
+- Tuệ nắm nhân duyên | paccayapariggahañāṇa |  | O16
+- Tuệ thẩm sát | sammasanañāṇa | thấy vô thường, khổ, vô ngã | O16
+- Tuệ sinh diệt | udayabbayañāṇa |  | O16
+- Tuệ diệt | bhaṅgañāṇa |  | O16
+- Tuệ sợ hãi | bhayañāṇa |  | O16
+- Tuệ thấy nguy hại | ādīnavañāṇa |  | O16
+- Tuệ chán ngán | nibbidāñāṇa |  | O16
+- Tuệ muốn giải thoát | muñcitukamyatāñāṇa |  | O16
+- Tuệ xét lại | paṭisaṅkhāñāṇa |  | O16
+- Tuệ xả hành | saṅkhārupekkhāñāṇa |  | O16
+- Tuệ thuận thứ | anulomañāṇa |  | O16
+- Tuệ chuyển tộc | gotrabhūñāṇa |  | O16
+- Đạo tuệ | maggañāṇa |  | O16
+- Quả tuệ | phalañāṇa |  | O16
+- Tuệ phản khán | paccavekkhaṇañāṇa |  | O16
+### Mười đề mục kasiṇa | Kasiṇa | vật để tập trung tâm | O16
+- Đất | pathavī |  | O16
+- Nước | āpo |  | O16
+- Lửa | tejo |  | O16
+- Gió | vāyo |  | O16
+- Xanh | nīla |  | O16
+- Vàng | pīta |  | O16
+- Đỏ | lohita |  | O16
+- Trắng | odāta |  | O16
+- Ánh sáng | āloka |  | O16
+- Hư không | ākāsa |  | O16
+### Mười đề mục bất tịnh | Asubha | quán xác chết để bớt bám | O16
+- Tử thi trương | uddhumātaka |  | O16
+- Tử thi đổi màu | vinīlaka |  | O16
+- Tử thi chảy mủ | vipubbaka |  | O16
+- Tử thi bị cắt | vicchiddaka |  | O16
+- Tử thi bị gặm | vikkhāyitaka |  | O16
+- Tử thi rời rạc | vikkhittaka |  | O16
+- Tử thi bị chặt, rời | hatavikkhittaka |  | O16
+- Tử thi đẫm máu | lohitaka |  | O16
+- Tử thi có giòi | puḷuvaka |  | O16
+- Bộ xương | aṭṭhika |  | O16
+### Mười niệm | Anussati | mười điều nhớ nghĩ | O16
+- Niệm Phật | buddhānussati |  | O16
+- Niệm Pháp | dhammānussati |  | O16
+- Niệm Tăng | saṅghānussati |  | O16
+- Niệm giới | sīlānussati |  | O16
+- Niệm thí | cāgānussati |  | O16
+- Niệm chư thiên | devatānussati |  | O16
+- Niệm chết | maraṇānussati |  | O16
+- Niệm thân | kāyagatāsati |  | O16
+- Niệm hơi thở | ānāpānasati |  | O16
+- Niệm tịch tịnh | upasamānussati |  | O16
+### Bốn vô lượng tâm | Brahmavihāra |  | O16
+- Từ | mettā | lòng tốt lành | O16
+- Bi | karuṇā | thương người khổ | O16
+- Hỷ | muditā | vui theo niềm vui người | O16
+- Xả | upekkhā | bình thản | O16
+### Hai đề mục thiền còn lại | Kammaṭṭhāna | cùng các nhóm trên đủ 40 đề mục | O16
+- Tưởng thức ăn đáng chán | āhāre paṭikkūlasaññā |  | O16
+- Phân tích tứ đại | dhātuvavatthāna |  | O16
+## Các vị Phật có tên | Named Buddhas | Danh hiệu Phật trong Nam truyền và Đại thừa | O18
+### 28 vị Phật Nam truyền và vị tương lai | Buddhas in Theravāda | tên Pali, theo thứ tự | O18
+- Phật Taṇhaṅkara | Taṇhaṅkara | vị thứ 1 | O18
+- Phật Medhaṅkara | Medhaṅkara | vị thứ 2 | O18
+- Phật Saraṇaṅkara | Saraṇaṅkara | vị thứ 3 | O18
+- Phật Nhiên Đăng | Dīpaṅkara | vị thứ 4 | O18
+- Phật Koṇḍañña | Koṇḍañña | vị thứ 5 | O18
+- Phật Maṅgala | Maṅgala | vị thứ 6 | O18
+- Phật Sumana | Sumana | vị thứ 7 | O18
+- Phật Revata | Revata | vị thứ 8 | O18
+- Phật Sobhita | Sobhita | vị thứ 9 | O18
+- Phật Anomadassi | Anomadassi | vị thứ 10 | O18
+- Phật Paduma | Paduma | vị thứ 11 | O18
+- Phật Nārada | Nārada | vị thứ 12 | O18
+- Phật Padumuttara | Padumuttara | vị thứ 13 | O18
+- Phật Sumedha | Sumedha | vị thứ 14 | O18
+- Phật Sujāta | Sujāta | vị thứ 15 | O18
+- Phật Piyadassi | Piyadassi | vị thứ 16 | O18
+- Phật Atthadassi | Atthadassi | vị thứ 17 | O18
+- Phật Dhammadassī | Dhammadassī | vị thứ 18 | O18
+- Phật Siddhattha | Siddhattha | vị thứ 19 | O18
+- Phật Tissa | Tissa | vị thứ 20 | O18
+- Phật Phussa | Phussa | vị thứ 21 | O18
+- Phật Tỳ Bà Thi | Vipassī | vị thứ 22 | O18
+- Phật Thi Khí | Sikhī | vị thứ 23 | O18
+- Phật Tỳ Xá Phù | Vessabhū | vị thứ 24 | O18
+- Phật Câu Lưu Tôn | Kakusandha | vị thứ 25 | O18
+- Phật Câu Na Hàm Mâu Ni | Koṇāgamana | vị thứ 26 | O18
+- Phật Ca Diếp | Kassapa | vị thứ 27 | O18
+- Phật Thích Ca Mâu Ni | Gotama | vị thứ 28 | O18
+- Phật Di Lặc | Metteyya | vị Phật tương lai | O18
+### Phật trong Đại thừa | Mahāyāna Buddhas |  | O18
+- Đại Nhật Như Lai | Mahāvairocana | thuộc Ngũ Trí Như Lai | O18
+- A Súc | Akshobhya | thuộc Ngũ Trí Như Lai | O18
+- Bảo Sanh | Ratnasambhava | thuộc Ngũ Trí Như Lai | O18
+- A Di Đà | Amitābha | thuộc Ngũ Trí Như Lai | O18
+- Bất Không Thành Tựu | Amoghasiddhi | thuộc Ngũ Trí Như Lai | O18
+- Dược Sư | Bhaiṣajyaguru |  | O18
+- Đa Bảo | Prabhūtaratna |  | O18
+- Phổ Hiền Như Lai | Samantabhadra (Phật) |  | O18
+- Thế Tự Tại Vương | Lokeśvararāja |  | O18
+- Bố Đại | Budai |  | O18
+## Các vị Bồ Tát có tên | Named bodhisattvas | Danh hiệu Bồ Tát trong kinh Đại thừa và Mật tông | O17
+### Các vị chính | Principal bodhisattvas |  | O17
+- Quan Thế Âm | Avalokiteśvara | đại bi, nghe tiếng kêu | O17
+- Địa Tạng | Kṣitigarbha | che chở chúng sinh địa ngục | O17
+- Đại Thế Chí | Mahāsthāmaprāpta | sức mạnh trí tuệ | O17
+- Di Lặc | Maitreya | vị Phật tương lai | O17
+- Văn Thù Sư Lợi | Mañjuśrī | trí tuệ | O17
+- Phổ Hiền | Samantabhadra | hạnh tu và thiền | O17
+- Hư Không Tạng | Ākāśagarbha | gắn với hư không | O17
+- Kim Cang Thủ | Vajrapāṇi | hộ vệ Đức Phật | O17
+- Trì Thế | Vasudhārā | của cải, sung túc | O17
+- Nhật Quang | Sūryaprabha | theo hầu Phật Dược Sư | O17
+- Nguyệt Quang | Candraprabha | theo hầu Phật Dược Sư | O17
+- Thường Bất Khinh | Sadāparibhūta | tiền thân của Phật Thích Ca | O17
+- Duy Ma Cật | Vimalakīrti | mẫu người tu tại gia | O17
+- Đa La, Tara | Tārā | nữ Bồ Tát của thành tựu | O17
+### Mười Bồ Tát tương lai Nam truyền | Ten Bodhisattas |  | O17
+- Bồ Tát Uttararama | Uttararama | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Pasenadi | Pasenadi | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Abhibhū | Abhibhū | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Dīghasoṇī | Dīghasoṇī | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Caṅkī | Caṅkī | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Subha | Subha | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Todeyya | Todeyya | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Nāḷāgirī | Nāḷāgirī | trong danh sách Mười Bồ Tát | O17
+- Bồ Tát Pālileyya | Pālileyya | trong danh sách Mười Bồ Tát | O17
+### Mười sáu vị Hiền kiếp | Sixteen Honored Ones | xếp theo bốn phương | O17
+- Bồ Tát Amoghadarśana | Amoghadarśana | phương đông | O17
+- Bồ Tát Sarvāpāyajaha | Sarvāpāyajaha | phương đông | O17
+- Bồ Tát Sarvaśokatamonirghātana | Sarvaśokatamonirghātana | phương đông | O17
+- Bồ Tát Gandhahastin | Gandhahastin | phương nam | O17
+- Bồ Tát Śauraya | Śauraya | phương nam | O17
+- Bồ Tát Gaganagañja | Gaganagañja | phương nam | O17
+- Bồ Tát Jñānaketu | Jñānaketu | phương nam | O17
+- Bồ Tát Amitaprabha | Amitaprabha | phương tây | O17
+- Bồ Tát Bhadrapāla | Bhadrapāla | phương tây | O17
+- Bồ Tát Jālinīprabha | Jālinīprabha | phương tây | O17
+- Bồ Tát Akṣayamati | Akṣayamati | phương bắc | O17
+- Bồ Tát Pratibhānakūṭa | Pratibhānakūṭa | phương bắc | O17
+- Bồ Tát Vajragarbha | Vajragarbha | phương bắc | O17
+### Mười sáu Đại Bồ Tát Kim Cang | Sixteen Great Bodhisattvas | xếp theo bốn phương | O17
+- Bồ Tát Vajrasattva | Vajrasattva | phương đông | O17
+- Bồ Tát Vajrarāga | Vajrarāga | phương đông | O17
+- Bồ Tát Vajrarāja | Vajrarāja | phương đông | O17
+- Bồ Tát Vajrasādhu | Vajrasādhu | phương đông | O17
+- Bồ Tát Vajraratna | Vajraratna | phương nam | O17
+- Bồ Tát Vajraketu | Vajraketu | phương nam | O17
+- Bồ Tát Vajrateja | Vajrateja | phương nam | O17
+- Bồ Tát Vajrahāsa | Vajrahāsa | phương nam | O17
+- Bồ Tát Vajradharma | Vajradharma | phương tây | O17
+- Bồ Tát Vajrahetu | Vajrahetu | phương tây | O17
+- Bồ Tát Vajratīkṣṇa | Vajratīkṣṇa | phương tây | O17
+- Bồ Tát Vajrabhāṣa | Vajrabhāṣa | phương tây | O17
+- Bồ Tát Vajrakarma | Vajrakarma | phương bắc | O17
+- Bồ Tát Vajrayakṣa | Vajrayakṣa | phương bắc | O17
+- Bồ Tát Vajrarakṣa | Vajrarakṣa | phương bắc | O17
+- Bồ Tát Vajrasaṃdhi | Vajrasaṃdhi | phương bắc | O17
+### Các vị hộ trì Tịnh độ phương Tây | Western Pure Land protectors |  | O17
+- Bồ Tát Bhaiṣajyarāja | Bhaiṣajyarāja |  | O17
+- Bồ Tát Bhaiṣajyasamudgata | Bhaiṣajyasamudgata |  | O17
+- Bồ Tát Dharmeśvara | Dharmeśvara |  | O17
+- Bồ Tát Siṃhanāda | Siṃhanāda |  | O17
+- Bồ Tát Dhāraṇī | Dhāraṇī |  | O17
+- Bồ Tát Guṇagarbha | Guṇagarbha |  | O17
+- Bồ Tát Ratnagarbha | Ratnagarbha |  | O17
+- Bồ Tát Vajra | Vajra |  | O17
+- Bồ Tát Girisāgaramati | Girisāgaramati |  | O17
+- Bồ Tát Raśmiprabharāja | Raśmiprabharāja |  | O17
+- Bồ Tát Avataṃsakarāja | Avataṃsakarāja |  | O17
+- Bồ Tát Gaṇaratnarāja | Gaṇaratnarāja |  | O17
+- Bồ Tát Candraprabharāja | Candraprabharāja |  | O17
+- Bồ Tát Divākararāja | Divākararāja |  | O17
+- Bồ Tát Samādhirāja | Samādhirāja |  | O17
+- Bồ Tát Samādhīśvararāja | Samādhīśvararāja |  | O17
+- Bồ Tát Maheśvararāja | Maheśvararāja |  | O17
+- Bồ Tát Śuklahastarāja | Śuklahastarāja |  | O17
+- Bồ Tát Mahātejarāja | Mahātejarāja |  | O17
+- Bồ Tát Anantakāya | Anantakāya |  | O17
+### Các vị trong kinh Duy Ma Cật | Vimalakīrti list | giữ tên Phạn, nguồn không giải thích | O17
+- Bồ Tát Agnidatta | Agnidatta |  | O17
+- Bồ Tát Ākāṅkṣitamukha | Ākāṅkṣitamukha |  | O17
+- Bồ Tát Amoghadarśin | Amoghadarśin |  | O17
+- Bồ Tát Anantamati | Anantamati |  | O17
+- Bồ Tát Anantapratibhāna | Anantapratibhāna |  | O17
+- Bồ Tát Anantavikrāmin | Anantavikrāmin |  | O17
+- Bồ Tát Anārambaṇadhyāyin | Anārambaṇadhyāyin |  | O17
+- Bồ Tát Anikṣiptadhura | Anikṣiptadhura |  | O17
+- Bồ Tát Aniñjya | Aniñjya |  | O17
+- Bồ Tát Anupalipta | Anupalipta |  | O17
+- Bồ Tát Anupamamati | Anupamamati |  | O17
+- Bồ Tát Aśokadatta | Aśokadatta | phương nam | O17
+- Bồ Tát Āśvāsahasta | Āśvāsahasta |  | O17
+- Bồ Tát Bhadraśrī | Bhadraśrī |  | O17
+- Bồ Tát Brahmajāla | Brahmajāla |  | O17
+- Bồ Tát Bhaiṣajyasena | Bhaiṣajyasena |  | O17
+- Bồ Tát Buddhaghoṣa | Buddhaghoṣa |  | O17
+- Bồ Tát Buddhiśrī | Buddhiśrī |  | O17
+- Bồ Tát Candrabhānu | Candrabhānu |  | O17
+- Bồ Tát Candraśrī | Candraśrī |  | O17
+- Bồ Tát Candrasūryatrailokyadhārin | Candrasūryatrailokyadhārin |  | O17
+- Bồ Tát Caryamati | Caryamati | phương tây | O17
+- Bồ Tát Daśaśataraśmihutārci | Daśaśataraśmihutārci |  | O17
+- Bồ Tát Devarāja | Devarāja |  | O17
+- Bồ Tát Dhanaśrī | Dhanaśrī |  | O17
+- Bồ Tát Dharaṇīdhara | Dharaṇīdhara |  | O17
+- Bồ Tát Dharaṇīṃdhara | Dharaṇīṃdhara |  | O17
+- Bồ Tát Dharaṇīśvararāja | Dharaṇīśvararāja |  | O17
+- Bồ Tát Dharmadhara | Dharmadhara |  | O17
+- Bồ Tát Dharmaketu | Dharmaketu |  | O17
+- Bồ Tát Dharmakṣema | Dharmakṣema |  | O17
+- Bồ Tát Dharmamati | Dharmamati |  | O17
+- Bồ Tát Dharmavyūha | Dharmavyūha |  | O17
+- Bồ Tát Dhṛtiparipūrna | Dhṛtiparipūrna |  | O17
+- Bồ Tát Dundubhisvara | Dundubhisvara |  | O17
+- Bồ Tát Gadgadasvara | Gadgadasvara |  | O17
+- Bồ Tát Gajagandhahastin | Gajagandhahastin |  | O17
+- Bồ Tát Gambhīraghoṣasvaranādita | Gambhīraghoṣasvaranādita |  | O17
+- Bồ Tát Guhyagupta | Guhyagupta |  | O17
+- Bồ Tát Harisiṃha | Harisiṃha |  | O17
+- Bồ Tát Indrajāla | Indrajāla |  | O17
+- Bồ Tát Jayadatta | Jayadatta | phương bắc | O17
+- Bồ Tát Jayamati | Jayamati |  | O17
+- Bồ Tát Jñānadarśana | Jñānadarśana |  | O17
+- Bồ Tát Jñānagarbha | Jñānagarbha |  | O17
+- Bồ Tát Jñānākara | Jñānākara |  | O17
+- Bồ Tát Jñānamati | Jñānamati |  | O17
+- Bồ Tát Jñānaprabha | Jñānaprabha |  | O17
+- Bồ Tát Jñānaśrī | Jñānaśrī |  | O17
+- Bồ Tát Jyotirasa | Jyotirasa |  | O17
+- Bồ Tát Kṣetralaṃkṛta | Kṣetralaṃkṛta |  | O17
+- Bồ Tát Lakṣaṇakūṭasamatikrānta | Lakṣaṇakūṭasamatikrānta |  | O17
+- Bồ Tát Lakṣaṇasamalaṁkṛta | Lakṣaṇasamalaṁkṛta |  | O17
+- Bồ Tát Mahābrahmāśaṅku | Mahābrahmāśaṅku |  | O17
+- Bồ Tát Mahāghoṣasvararāja | Mahāghoṣasvararāja |  | O17
+- Bồ Tát Mahākaruṇācandrin | Mahākaruṇācandrin |  | O17
+- Bồ Tát Mahāmati | Mahāmati |  | O17
+- Bồ Tát Mahāmeru | Mahāmeru |  | O17
+- Bồ Tát Mahāpratibhāna | Mahāpratibhāna |  | O17
+- Bồ Tát Mahāvikrāmin | Mahāvikrāmin |  | O17
+- Bồ Tát Mahāvyūha | Mahāvyūha |  | O17
+- Bồ Tát Maṇicūḍa | Maṇicūḍa |  | O17
+- Bồ Tát Maṇiratnacchattra | Maṇiratnacchattra |  | O17
+- Bồ Tát Mārajit | Mārajit |  | O17
+- Bồ Tát Mārapramardin | Mārapramardin |  | O17
+- Bồ Tát Megharāja | Megharāja |  | O17
+- Bồ Tát Meru | Meru |  | O17
+- Bồ Tát Merudhvaja | Merudhvaja |  | O17
+- Bồ Tát Merukūṭa | Merukūṭa |  | O17
+- Bồ Tát Merupradīparāja | Merupradīparāja |  | O17
+- Bồ Tát Merurāja | Merurāja |  | O17
+- Bồ Tát Meruśikharadhara | Meruśikharadhara |  | O17
+- Bồ Tát Meruśikharasaṁghaṭṭanarāja | Meruśikharasaṁghaṭṭanarāja |  | O17
+- Bồ Tát Merusvara | Merusvara |  | O17
+- Bồ Tát Nakṣatrarāja | Nakṣatrarāja |  | O17
+- Bồ Tát Nakṣatrarājasaṃkusumitābhijña | Nakṣatrarājasaṃkusumitābhijña |  | O17
+- Bồ Tát Nārāyaṇa | Nārāyaṇa |  | O17
+- Bồ Tát Nityaprahasitapramuditendriya | Nityaprahasitapramuditendriya |  | O17
+- Bồ Tát Nityodyukta | Nityodyukta |  | O17
+- Bồ Tát Nityotkaṇṭhita | Nityotkaṇṭhita |  | O17
+- Bồ Tát Nityotkṣiptahasta | Nityotkṣiptahasta |  | O17
+- Bồ Tát Nityotpalakṛtahasta | Nityotpalakṛtahasta |  | O17
+- Bồ Tát Pradānaśūra | Pradānaśūra |  | O17
+- Bồ Tát Padmagarbha | Padmagarbha |  | O17
+- Bồ Tát Padmanetra | Padmanetra |  | O17
+- Bồ Tát Padmapāṇi | Padmapāṇi | phương đông nam | O17
+- Bồ Tát Padmaśrī | Padmaśrī |  | O17
+- Bồ Tát Padmaśrīgarbha | Padmaśrīgarbha |  | O17
+- Bồ Tát Padmavyūha | Padmavyūha |  | O17
+- Bồ Tát Padmottara | Padmottara | phương dưới | O17
+- Bồ Tát Prabhāketu | Prabhāketu |  | O17
+- Bồ Tát Prabhāvyūha | Prabhāvyūha |  | O17
+- Bồ Tát Prajñākūta | Prajñākūta |  | O17
+- Bồ Tát Prāmodyarāja | Prāmodyarāja |  | O17
+- Bồ Tát Praṇidhiprayātaprāpta | Praṇidhiprayātaprāpta |  | O17
+- Bồ Tát Praśāntacāritramati | Praśāntacāritramati |  | O17
+- Bồ Tát Pratisaṃvitpraṇādaprāpta | Pratisaṃvitpraṇādaprāpta |  | O17
+- Bồ Tát Pratisaṃvitprāpta | Pratisaṃvitprāpta |  | O17
+- Bồ Tát Pṛthivīvaralocana | Pṛthivīvaralocana |  | O17
+- Bồ Tát Pūrṇacandra | Pūrṇacandra |  | O17
+- Bồ Tát Ratiṁkara | Ratiṁkara |  | O17
+- Bồ Tát Ratnacandra | Ratnacandra |  | O17
+- Bồ Tát Ratnacūḍa | Ratnacūḍa |  | O17
+- Bồ Tát Ratnadhvaja | Ratnadhvaja |  | O17
+- Bồ Tát Ratnadvīpa | Ratnadvīpa |  | O17
+- Bồ Tát Ratnajaha | Ratnajaha |  | O17
+- Bồ Tát Ratnajāli | Ratnajāli |  | O17
+- Bồ Tát Ratnākara | Ratnākara |  | O17
+- Bồ Tát Ratnaketu | Ratnaketu |  | O17
+- Bồ Tát Ratnakūṭa | Ratnakūṭa |  | O17
+- Bồ Tát Ratnamudrāhasta | Ratnamudrāhasta |  | O17
+- Bồ Tát Ratnamukuṭa | Ratnamukuṭa |  | O17
+- Bồ Tát Ratnananda | Ratnananda |  | O17
+- Bồ Tát Ratnapāṇi | Ratnapāṇi |  | O17
+- Bồ Tát Ratnaprabha | Ratnaprabha |  | O17
+- Bồ Tát Ratnaprabhāsa | Ratnaprabhāsa |  | O17
+- Bồ Tát Ratnaśikhara | Ratnaśikhara |  | O17
+- Bồ Tát Ratnaśrī | Ratnaśrī |  | O17
+- Bồ Tát Ratnayaṣṭi | Ratnayaṣṭi |  | O17
+- Bồ Tát Ratnavara | Ratnavara | phương tây bắc | O17
+- Bồ Tát Ratnavīra | Ratnavīra |  | O17
+- Bồ Tát Ratnavyūha | Ratnavyūha |  | O17
+- Bồ Tát Ratnolkādhārin | Ratnolkādhārin |  | O17
+- Bồ Tát Sāgaramati | Sāgaramati |  | O17
+- Bồ Tát Sahacittotpādadharmacakrapravartin | Sahacittotpādadharmacakrapravartin |  | O17
+- Bồ Tát Śailaśikharasaṃghaṭṭanarāja | Śailaśikharasaṃghaṭṭanarāja |  | O17
+- Bồ Tát Samadarśin | Samadarśin |  | O17
+- Bồ Tát Samādhigarbha | Samādhigarbha |  | O17
+- Bồ Tát Samādhivikurvaṇarāja | Samādhivikurvaṇarāja |  | O17
+- Bồ Tát Samantacandra | Samantacandra |  | O17
+- Bồ Tát Samantacāritramati | Samantacāritramati |  | O17
+- Bồ Tát Samantanetra | Samantanetra |  | O17
+- Bồ Tát Samantaprabha | Samantaprabha | phương đông | O17
+- Bồ Tát Samantaprāsādika | Samantaprāsādika |  | O17
+- Bồ Tát Samanteryapatha | Samanteryapatha |  | O17
+- Bồ Tát Samatāvihārin | Samatāvihārin |  | O17
+- Bồ Tát Samaviṣamadarśin | Samaviṣamadarśin |  | O17
+- Bồ Tát Sarvabhayahara | Sarvabhayahara |  | O17
+- Bồ Tát Sarvamalāpagata | Sarvamalāpagata |  | O17
+- Bồ Tát Sarvamaṅgaladhārin | Sarvamaṅgaladhārin |  | O17
+- Bồ Tát Sarvanīvaraṇaviṣkambhin | Sarvanīvaraṇaviṣkambhin |  | O17
+- Bồ Tát Sarvapuṇyalakṣaṇadhārin | Sarvapuṇyalakṣaṇadhārin |  | O17
+- Bồ Tát Sarvārthanāman | Sarvārthanāman |  | O17
+- Bồ Tát Sarvasattvapriyadarśana | Sarvasattvapriyadarśana |  | O17
+- Bồ Tát Sarvaśūra | Sarvaśūra |  | O17
+- Bồ Tát Sarvatīrthamaṅgaladhārin | Sarvatīrthamaṅgaladhārin |  | O17
+- Bồ Tát Satatamabhayaṁdad | Satatamabhayaṁdad |  | O17
+- Bồ Tát Satatasamitābhiyukta | Satatasamitābhiyukta |  | O17
+- Bồ Tát Satatodyukta | Satatodyukta |  | O17
+- Bồ Tát Siṃhaketu | Siṃhaketu |  | O17
+- Bồ Tát Siṃhaghoṣābhigarjitaśvara | Siṃhaghoṣābhigarjitaśvara |  | O17
+- Bồ Tát Siṃhamati | Siṃhamati |  | O17
+- Bồ Tát Siṁhanādanādin | Siṁhanādanādin |  | O17
+- Bồ Tát Siṁhavikrīḍita | Siṁhavikrīḍita |  | O17
+- Bồ Tát Siddhārthamati | Siddhārthamati |  | O17
+- Bồ Tát Śrīgarbha | Śrīgarbha |  | O17
+- Bồ Tát Śubhagarbha | Śubhagarbha |  | O17
+- Bồ Tát Śubhakanakaviśuddhiprabha | Śubhakanakaviśuddhiprabha |  | O17
+- Bồ Tát Śubhavimalagarbha | Śubhavimalagarbha |  | O17
+- Bồ Tát Sumati | Sumati |  | O17
+- Bồ Tát Supratiṣṭhitabuddhi | Supratiṣṭhitabuddhi |  | O17
+- Bồ Tát Sūryagarbha | Sūryagarbha |  | O17
+- Bồ Tát Suvarnacūḍa | Suvarnacūḍa |  | O17
+- Bồ Tát Suvarṇagarbha | Suvarṇagarbha |  | O17
+- Bồ Tát Suvikrāntamati | Suvikrāntamati |  | O17
+- Bồ Tát Svaraviśuddhiprabha | Svaraviśuddhiprabha |  | O17
+- Bồ Tát Svaravyūha | Svaravyūha |  | O17
+- Bồ Tát Uṣṇīṣavijayā | Uṣṇīṣavijayā |  | O17
+- Bồ Tát Uttaramati | Uttaramati |  | O17
+- Bồ Tát Vairocanarāśmipratimaṅḍitadhvajarājan | Vairocanarāśmipratimaṅḍitadhvajarājan |  | O17
+- Bồ Tát Vajramati | Vajramati |  | O17
+- Bồ Tát Vajrasena | Vajrasena |  | O17
+- Bồ Tát Vardamānamati | Vardamānamati |  | O17
+- Bồ Tát Varuṇa | Varuṇa |  | O17
+- Bồ Tát Vidyuddeva | Vidyuddeva |  | O17
+- Bồ Tát Vijayavikrāmin | Vijayavikrāmin | phương đông bắc | O17
+- Bồ Tát Vikurvaṇarāja | Vikurvaṇarāja |  | O17
+- Bồ Tát Vimalagarbha | Vimalagarbha |  | O17
+- Bồ Tát Vimalanetra | Vimalanetra |  | O17
+- Bồ Tát Vimukticandra | Vimukticandra |  | O17
+- Bồ Tát Viśālanetra | Viśālanetra |  | O17
+- Bồ Tát Viśeṣamati | Viśeṣamati |  | O17
+- Bồ Tát Vyūharāja | Vyūharāja |  | O17
+
+? 22 đường Kabbalah từng đường | O4, O5 chỉ nói có 22, không ghép chữ
+? Bốn thế giới Atziluth, Beriah, Yetzirah, Assiah | mới thấy tên trang en.wikipedia Four_Worlds trong kết quả tìm, chưa đọc
+? Thập địa Bồ Tát | phần cuối O16 bị cắt; trang gợi ý: tibetanbuddhistencyclopedia The_Ten_Bhumis
+? Mười ba-la-mật, 18 giới | phần cuối O16 chưa đọc
+? Các bậc O.T.O. (Minerval và các bậc sau) | trang gợi ý: en.wikipedia Ordo_Templi_Orientis, chưa đọc
+? Tên bậc Golden Dawn Neophyte, Theoricus, Practicus, Philosophus | O14 không ghi đủ tên
+? Bảy tia, thân vi tế từng lớp | chưa có trang đọc được trong hạn mức
+? Egregore, tulpa | chưa có trang đọc được trong hạn mức
+? Thần học Ubuntu, water buffalo, womanist, mujerista, nỗi đau của Thượng Đế | O11 không nêu; cần Oxford Handbook of Asian Christian Theologies hoặc trang riêng
+? Các hal Sufi từng tên | O7 chỉ định nghĩa hal, không liệt kê
+? Ba phẩm trên: Seraphim, Cherubim, Thrones | bản đọc O1 không trả tên; hai tên đầu và Thrones có ở mục khác
+? 35 vị Phật sám hối | O18 chỉ nhắc tên danh sách
+? Công đồng Trullo và công đồng riêng phương Đông | O9 không nêu

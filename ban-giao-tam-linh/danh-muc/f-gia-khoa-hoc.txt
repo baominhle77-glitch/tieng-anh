@@ -1,0 +1,1181 @@
+@ F1 | Danh sách chủ đề bị xem là giả khoa học | https://en.wikipedia.org/wiki/List_of_topics_characterized_as_pseudoscience | Wikipedia
+@ F2 | Danh sách các hình thức y học thay thế | https://en.wikipedia.org/wiki/List_of_forms_of_alternative_medicine | Wikipedia
+@ F3 | Bách khoa triết học Stanford: Khoa học và giả khoa học | https://plato.stanford.edu/entries/pseudo-science/ | học thuật
+@ F4 | Cận tâm lý học | https://en.wikipedia.org/wiki/Parapsychology | Wikipedia
+@ F5 | Tôn giáo học | https://en.wikipedia.org/wiki/Religious_studies | Wikipedia
+@ F6 | Hiện tượng siêu nhiên | https://en.wikipedia.org/wiki/Paranormal | Wikipedia
+@ F7 | Danh sách khả năng ngoại cảm | https://en.wikipedia.org/wiki/List_of_psychic_abilities | Wikipedia
+@ F8 | UFO học | https://en.wikipedia.org/wiki/Ufology | Wikipedia
+@ F9 | Săn ma | https://en.wikipedia.org/wiki/Ghost_hunting | Wikipedia
+@ F10 | Danh sách sinh vật bí ẩn | https://en.wikipedia.org/wiki/List_of_cryptids | Wikipedia
+@ F11 | Nhân học tôn giáo | https://en.wikipedia.org/wiki/Anthropology_of_religion | Wikipedia
+@ F12 | Các lý thuyết về tôn giáo | https://en.wikipedia.org/wiki/Theories_about_religion | Wikipedia
+@ F13 | Tâm lý học tôn giáo | https://en.wikipedia.org/wiki/Psychology_of_religion | Wikipedia
+@ F14 | Khoa học nhận thức về tôn giáo | https://en.wikipedia.org/wiki/Cognitive_science_of_religion | Wikipedia
+@ F15 | Tâm lý học siêu cá nhân | https://en.wikipedia.org/wiki/Transpersonal_psychology | Wikipedia
+@ F16 | Huyền bí học phương Tây | https://en.wikipedia.org/wiki/Western_esotericism | Wikipedia
+@ F17 | VnExpress: Tìm hiểu về khoa học nhân thể | https://vnexpress.net/tim-hieu-ve-khoa-hoc-nhan-the-2062346.html | báo
+@ F18 | Tiền Phong: Nhà ngoại cảm cảnh báo ngoại cảm giả | https://tienphong.vn/xa-hoi/637176/Nha-ngoai-cam-canh-bao-ngoai-cam-gia-tpov.html | báo
+@ F19 | Tiền Phong: Ngoại cảm - Chuyện thật hay bịa? | https://tienphong.vn/Thoi-Su/544045/Ngoai-cam---Chuyen-that-hay-bia-tp.html | báo
+@ F20 | VietNamNet: TS Nguyễn Văn Khải nói về ngoại cảm | https://vietnamnet.vn/en/so-called-telepathy-is-absurd-E11275.html | báo
+@ F21 | VOV: Thực hư nước ion kiềm phòng chống ung thư | https://vov.vn/suc-khoe/thuc-hu-nuoc-ion-kiem-phong-chong-ung-thu-854239.vov | báo
+@ F22 | Hello Bacsi: Thần số học có đúng không? | https://hellobacsi.com/community/suc-khoe-tinh-than/coi-than-so-hoc-de-biet-tinh-cach-va-van-menh-co-dung-khong-246049/ | tổ chức
+@ F23 | Xã hội học tôn giáo | https://en.wikipedia.org/wiki/Sociology_of_religion | Wikipedia
+@ F24 | Triết học tôn giáo | https://en.wikipedia.org/wiki/Philosophy_of_religion | Wikipedia
+@ F25 | Thần thoại học so sánh | https://en.wikipedia.org/wiki/Comparative_mythology | Wikipedia
+@ F26 | Folklore học | https://en.wikipedia.org/wiki/Folklore_studies | Wikipedia
+@ F27 | Tử học | https://en.wikipedia.org/wiki/Thanatology | Wikipedia
+@ F28 | Trạng thái biến đổi ý thức | https://en.wikipedia.org/wiki/Altered_state_of_consciousness | Wikipedia
+@ F29 | Thần kinh học tôn giáo | https://en.wikipedia.org/wiki/Neurotheology | Wikipedia
+@ F30 | Danh sách chẩn đoán bị xem là giả khoa học | https://en.wikipedia.org/wiki/List_of_diagnoses_characterized_as_pseudoscience | Wikipedia
+@ F31 | Tạp chí Nghiên cứu Tôn giáo (bài về nghiên cứu lý thuyết của Viện) | https://vjol.info.vn/rsr/article/download/85878/73049 | học thuật
+@ F32 | Tạp chí Nghiên cứu Tôn giáo: Tôn giáo học trong công trình của GS Đặng Nghiêm Vạn | https://vjol.info.vn/rsr/article/download/85877/73048 | học thuật
+@ F33 | Tôn giáo và địa lý | https://en.wikipedia.org/wiki/Religion_and_geography | Wikipedia
+@ F34 | Dân tộc y học | https://en.wikipedia.org/wiki/Ethnomedicine | Wikipedia
+@ F35 | Nghiên cứu cận tử | https://en.wikipedia.org/wiki/Near-death_studies | Wikipedia
+@ F36 | Khảo cổ học tôn giáo và nghi lễ | https://en.wikipedia.org/wiki/Archaeology_of_religion_and_ritual | Wikipedia
+@ F37 | VnExpress: Chữa bệnh bằng nhân điện rởm | https://vnexpress.net/chua-benh-bang-nhan-dien-rom-2023137.html | báo
+@ F38 | VnExpress: Thực hư chuyện dùng que tìm vàng | https://vnexpress.net/thuc-hu-chuyen-dung-que-tim-vang-2085967.html | báo
+@ F39 | Hello Bacsi: Tìm hiểu tính cách qua sinh trắc vân tay | https://hellobacsi.com/nuoi-day-con/cham-soc-be/tim-hieu-tinh-cach-qua-sinh-trac-van-tay | tổ chức
+# GIẢ KHOA HỌC
+## Giả khoa học về đời sống tâm linh và huyền bí | paranormal and esoteric | Các niềm tin và phép bị danh sách Wikipedia (F1) hoặc Bách khoa Stanford (F3) xếp vào nhóm giả khoa học; đây là cách xếp của nguồn, không phải phán xét tôn giáo | F1,F3
+### Bói toán và đoán người | divination | Đoán tính cách, vận mệnh | F1,F3
+- Chiêm tinh học | astrology | Vị trí sao nói lên việc người | F1,F3
+- Xem chỉ tay | palmistry | Đường chỉ tay cho biết tương lai | F1
+- Thần số học | numerology | Con số gắn với sự việc trùng hợp | F1,F22
+- Mật mã kinh sách | scriptural codes | Kinh sách giấu thông điệp bí mật | F1
+- Kim tự tháp học | pyramidology | Mục liên quan trong danh sách | F1
+- Bói Tarot | Tarot divination | Có trong danh sách y học thay thế | F2
+### Liên lạc cõi vô hình | spirit contact | Nói chuyện với linh hồn | F1
+- Truyền tin từ linh thể | channeling | Linh thể nói qua một người | F1
+- Gọi hồn | séance | Nghi thức liên lạc người chết | F1
+- Giọng nói điện tử của hồn ma | electronic voice phenomenon, EVP | Hồn nói qua máy ghi âm | F1
+- Săn ma | ghost hunting | Dùng máy dò nơi có ma | F1,F9
+### Năng lực đặc biệt | psychic powers | Khả năng vượt giác quan | F1
+- Ngoại cảm | extra-sensory perception, ESP | Biết điều ngoài năm giác quan | F1
+- Thấu thị | clairvoyance | Thấy điều ở xa hoặc bị che | F3
+- Tâm lực di vật | psychokinesis | Ý nghĩ tác động vật ở xa | F1
+- Khinh thân | levitation | Tự nâng khỏi mặt đất bằng ý nghĩ | F1
+- Dò mạch bằng que | dowsing | Tìm nước, kim loại không cần máy | F1,F3,F38
+- Mổ tâm linh | psychic surgery | Giả lấy khối u bằng ảo thuật tay | F1
+- Cận tâm lý học | parapsychology | Nghiên cứu ngoại cảm và hồn ma | F1,F3
+- Chụp ảnh Kirlian | Kirlian photography | Bị Bách khoa Stanford nêu làm ví dụ | F3
+### Năng lượng và ý niệm | energy and thought | Năng lượng không đo được | F1
+- Năng lượng tâm linh | energy (esotericism) | Năng lượng máy đo không thấy | F1
+- Khí | qi | Sinh khí phải giữ cân bằng | F1
+- Lực Od | odic force | Sinh lực dùng để giải thích thôi miên | F1
+- Orgone | orgone | Sinh lực phổ quát trong vũ trụ | F1
+- Thuyết sinh lực | vitalism | Sự sống không chỉ là lý và hoá | F1
+- Luật hấp dẫn | law of attraction | Nghĩ gì sẽ gặp điều ấy | F1
+- Thần bí lượng tử | quantum mysticism | Mượn lượng tử biện minh tâm linh | F1
+- Cộng hưởng hình thái | morphic resonance | Tự nhiên có ký ức tập thể | F1
+- Trường xoắn | torsion field | Trường giả định đứng sau ngoại cảm | F1
+- Sóng thời gian số không | Timewave Zero | Công thức số của Terence McKenna | F1
+### Phong trào tôn giáo và tâm linh có luận điểm bị nêu | religious and spiritual beliefs | Chỉ luận điểm khoa học bị nêu, không phải cả tôn giáo | F1,F3
+- Khoa học Cơ Đốc | Christian Science | Tên có chữ khoa học nên bị bàn cãi | F1
+- Tiên tri khoa học trong kinh Koran | Koranic scientific foreknowledge | Kinh đã nói trước khoa học | F1
+- Dianetics | Dianetics | Xoá tâm trí phản ứng để hết bệnh | F1
+- Chương trình thanh lọc và Narconon | Purification Rundown, Narconon | Xông hơi, vitamin để thải ma tuý | F1
+- Thiền Siêu việt | Transcendental Meditation | Thiền thần chú; phần lợi ích sức khoẻ bị bàn | F1
+- Access Consciousness | Access Consciousness | Chạm các thanh năng lượng trên đầu | F1
+### Người ngoài hành tinh và sinh vật lạ | aliens and creatures | Khách lạ, thú lạ | F1
+- UFO học | ufology | Nghiên cứu UFO, tin có khách ngoài hành tinh | F1,F3
+- Phi hành gia cổ đại | ancient astronauts | Người ngoài hành tinh lập văn minh xưa | F1,F3
+- Người thằn lằn | lizard people | Bò sát ngoài hành tinh cai trị người | F1
+- Vòng tròn trên cánh đồng | crop circles | Do UFO hoặc luồng khí tạo ra | F1
+- Sinh vật học huyền bí | cryptozoology | Tìm loài chưa được chứng minh | F1
+- Tam giác Bermuda | Bermuda Triangle | Mất tích do điều bất thường | F1
+## Giả khoa học về nguồn gốc vũ trụ và muôn loài theo kinh thánh | creation science | Đem truyện sáng thế làm khoa học; theo danh sách Wikipedia và Stanford | F1,F3
+### Thuyết sáng tạo | creationism | Các nhánh của sáng tạo luận | F1,F3
+- Khoa học sáng tạo | creation science | Khoa học chứng minh sách Sáng Thế | F1
+- Phân loại theo giống tạo dựng | baraminology | Xếp loài theo giống trong Kinh Thánh | F1
+- Sinh học sáng tạo | creation biology | Sinh học không có đại tiến hoá | F1
+- Vũ trụ học sáng tạo | creationist cosmologies | Vũ trụ chỉ vài nghìn năm tuổi | F1
+- Địa chất hồng thuỷ | flood geology | Đại hồng thuỷ tạo ra địa chất | F1
+- Tìm tàu Nô-ê | searches for Noah's Ark | Nhiều lần báo tìm thấy sai | F1
+- Thiết kế thông minh | intelligent design | Phải có đấng thiết kế | F1,F3
+- Phức tạp không thể giản lược | irreducible complexity | Có hệ quá phức tạp để tiến hoá | F1
+- Phức tạp đặc định | specified complexity | Phức tạp là dấu hiệu thiết kế | F1
+## Giả khoa học về trời đất và vật lý | astronomy, earth science, physics | Các thuyết về vũ trụ, trái đất, năng lượng trong danh sách Wikipedia | F1
+### Vũ trụ và tận thế | astronomy | Các thuyết về trời | F1
+- Tận thế 2012 | 2012 phenomenon | Thảm hoạ ngày 21/12/2012 | F1
+- Va chạm Nibiru | Nibiru cataclysm | Hành tinh lạ sắp đâm trái đất | F1
+- Khuôn mặt trên Sao Hoả | Face on Mars | Khối đá là công trình ngoài hành tinh | F1
+- Thuyết đổ bộ mặt trăng giả | Moon landing conspiracy theories | Các chuyến Apollo bị dàn dựng | F1
+- Trái đất phẳng | modern flat Earth beliefs | Trái đất là đĩa phẳng | F1
+- Thuyết tai biến Velikovsky | Velikovskian catastrophism | Bị Bách khoa Stanford nêu làm ví dụ | F3
+### Trái đất | earth science | Các thuyết về lòng đất, khí hậu | F1
+- Trái đất rỗng | hollow Earth | Lòng đất rỗng, có sự sống | F1
+- Trái đất giãn nở | expanding Earth | Đất phình làm lục địa trôi | F1
+- Hình học cự thạch | megalithic geometry | Người Anh cổ giỏi hình học | F1
+- Phủ nhận biến đổi khí hậu | climate change denial | Bác đồng thuận khoa học khí hậu | F1,F3
+### Vật lý và năng lượng | physics | Máy và thuyết trái định luật | F1
+- Năng lượng miễn phí | free energy | Máy chạy mãi không cần nguồn | F1
+- Xe chạy bằng nước | water-fueled cars | Chạy bằng nước, không nạp năng lượng | F1
+- Viên xăng | gasoline pill | Biến nước thành xăng | F1
+- Nước thần Hồng Thành | Hongcheng Magic Liquid | Chất lỏng biến nước thành nhiên liệu | F1
+- Tự động lực học | autodynamics | Cho rằng thuyết tương đối sai | F1
+- Phủ nhận thuyết tương đối | relativity theory denial | Stanford xếp vào phủ nhận khoa học | F3
+- Tia N | N rays | Bức xạ do thiên kiến mà thấy | F1
+- Nước đa phân | polywater | Dạng nước không tồn tại | F1
+- Nước Penta | Penta Water | Nước xếp cụm năm phân tử có lợi | F1
+- Khối lập phương thời gian | Time Cube | Mỗi ngày là bốn ngày cùng lúc | F1
+- Thuyết Lawson | Lawsonomy | Triết và vật lý của Alfred Lawson | F1
+- Chỉnh âm bằng dây và đá | audiophile tweaks | Dây, đá làm tiếng hay hơn | F1
+- Thuyết âm mưu 5G | 5G conspiracies | 5G gây bệnh và COVID-19 | F1
+- Mũ giấy bạc | tin foil hat | Chặn đọc và điều khiển ý nghĩ | F1
+### Nông nghiệp và sinh học | agriculture, biology | Các thuyết về cây trồng, tiến hoá | F1
+- Nông nghiệp sinh học động lực | biodynamic agriculture | Trồng theo lịch chiêm tinh | F1
+- Thuyết Lysenko | Lysenkoism | Liên Xô bác bỏ di truyền học | F1
+- Hoài nghi thực phẩm biến đổi gen | GMO skepticism | Cho rằng vốn đã nguy hại | F1
+- Vượn dưới nước | aquatic ape hypothesis | Tổ tiên người từng sống dưới nước | F1
+## Y học thay thế bị nêu là giả khoa học | alternative medicine | Các cách chữa theo danh sách Wikipedia; mức bằng chứng từng môn khác nhau; không thay điều trị y tế | F1,F2
+### Khái niệm và niềm tin chung | concepts | Nền của các phép chữa; không thay điều trị y tế | F1
+- Y học thay thế | alternative or fringe medicine | Tên chung của cách chữa ngoài chính thống | F1
+- Y học năng lượng | energy medicine | Thầy truyền năng lượng cho người bệnh | F1
+- Chữa bằng đức tin | faith healing | Cầu nguyện để khỏi bệnh | F1
+- Từ khí động vật | animal magnetism | Lực vô hình của Mesmer | F1
+- Trực giác y khoa | medical intuitive | Dùng trực giác đoán bệnh | F1
+- Giải độc | detoxification | Thải độc tố khỏi cơ thể | F1
+- Ký ức của nước | water memory | Nước nhớ chất từng hoà tan | F1
+- Nhịp sinh học | biorhythm theory | Chu kỳ đoán các mặt đời sống | F1
+- Phủ nhận thuyết vi trùng | germ theory denialism | Vi trùng không gây bệnh | F1
+- Đông lạnh người chờ hồi sinh | cryonics | Giữ xác lạnh mong sống lại | F1
+- Thuyết phá thai gây ung thư vú | abortion–breast cancer hypothesis | Cho rằng phá thai tăng ung thư vú | F1
+- Vắc-xin gây tự kỷ | autism and vaccines | Cho rằng vắc-xin gây tự kỷ | F1
+- Quá tải vắc-xin | vaccine overload | Nhiều mũi làm trẻ yếu đi | F1
+- Chống vắc-xin | anti-vaccination | Stanford xếp vào phủ nhận khoa học | F3
+- Phủ nhận HIV và AIDS | HIV, AIDS denial | Stanford xếp vào phủ nhận khoa học | F3
+- Phủ nhận tác hại thuốc lá | tobacco disease denial | Stanford xếp vào phủ nhận khoa học | F3
+- Tin sai về COVID-19 | COVID-19 misinformation | Nhiều tin sai về đại dịch | F1
+- Tuyên bố Great Barrington | Great Barrington Declaration | Văn bản kêu gọi bảo vệ tập trung | F1
+### Hệ y học cổ truyền | traditional systems | Phần lý thuyết hoặc phép bị danh sách nêu; không thay điều trị y tế | F1,F2
+- Y học cổ truyền Trung Hoa | traditional Chinese medicine | Dựa trên khí và âm dương | F1,F2
+-- Châm cứu | acupuncture | Kim cân bằng dòng khí | F1,F2
+-- Kinh lạc | meridians | Đường khí đi trong người | F1
+-- Tạng phủ | zang-fu | Tạng chứa khí, theo âm dương | F1
+-- Bắt mạch | pulse diagnosis | Mạch cho biết bệnh | F1
+-- Dược liệu | TCM materia medica | Cây thuốc, bộ phận thú | F1
+-- Giác hơi | cupping | Hút da để lưu thông máu | F1
+-- Cạo gió | gua sha, coin rubbing | Cạo da cho nhẹ người | F1,F2
+-- Bấm huyệt | acupressure | Ấn huyệt thay kim | F2
+-- Cứu ngải | moxibustion | Đốt ngải gần huyệt | F2
+-- Thôi nã | tui na | Xoa bóp kiểu Trung Hoa | F2
+-- Thực dưỡng Trung Hoa | Chinese food therapy | Ăn uống theo Đông y | F2
+-- Khí công | qigong | Động tác, hơi thở, thiền | F1
+-- Đạo dẫn | daoyin | Bài tập dẫn khí | F2
+-- Thái cực quyền | tai chi | Quyền chậm dưỡng sinh | F2
+- Ayurveda | Ayurveda | Hệ y học Ấn Độ; có chế phẩm độc | F1,F2
+- Y học cổ truyền Hàn Quốc | traditional Korean medicine | | F2
+- Y học cổ truyền Nhật Bản | traditional Japanese medicine | | F2
+- Y học cổ truyền Mông Cổ | traditional Mongolian medicine | | F2
+- Y học cổ truyền Tây Tạng | traditional Tibetan medicine | | F2
+- Bảng nhìn mắt Tây Tạng | Tibetan eye chart | | F2
+### Chữa bằng năng lượng, đá, ánh sáng, nam châm | energy healing | Không thay điều trị y tế | F1,F2
+- Reiki | Reiki | Truyền năng lượng qua lòng bàn tay | F1
+- Chạm chữa lành | therapeutic touch | Đưa tay chỉnh trường năng lượng | F1,F2
+- Chữa bằng đá quý | crystal healing | Đá có sức chữa lành | F1,F2
+- Chữa bằng màu sắc | chromotherapy | Ánh sáng màu cân bằng năng lượng | F1,F2
+- Châm màu | colorpuncture | Nhánh của chữa bằng màu | F2
+- Luân xa | chakra | Các điểm năng lượng trên thân | F2
+- Chữa bằng nam châm | magnet therapy | Nam châm làm khoẻ người | F1,F2
+- Vòng tay sức khoẻ | health bracelets | Vòng tăng khí hoặc sức khoẻ | F1
+- Tiếp đất | earthing therapy | Chạm đất giảm đau | F1
+- Radionics | radionics | Máy bắt bức xạ để chẩn bệnh | F1
+- Vi lượng đồng căn điện | electrohomeopathy | Kết hợp điện và vi lượng đồng căn | F1
+- Ion âm | negative air ionization therapy | Máy tạo ion để chữa bệnh | F1
+### Vi lượng, hoa, nước, chất uống | remedies | Không thay điều trị y tế | F1,F2
+- Vi lượng đồng căn | homeopathy | Thuốc pha cực loãng trị triệu chứng giống | F1,F3
+- Tinh chất hoa Bach | Bach flower remedies | Nước hoa cỏ xoa dịu cảm xúc | F1
+- Nước lục giác | hexagonal water | Nước có cấu trúc đặc biệt | F1
+- Bạc keo | colloidal silver | Uống bạc trị bệnh | F1,F2
+- Uống nước tiểu | urine therapy | Nước tiểu trị bệnh | F1
+- Súc dầu | oil pulling | Ngậm dầu thải độc | F1
+- Nước Jilly | Jilly Juice | Nước lên men trị nhiều bệnh | F1
+- Vitamin liều cao | orthomolecular medicine, megavitamin | Sửa mất cân bằng hoá sinh | F1,F2
+- Than hoạt tính thải độc | activated charcoal cleanse | | F2
+- Thải kim loại | chelation therapy | | F2
+- Chữa bằng sản phẩm ong | apitherapy | | F2
+- Hương liệu pháp | aromatherapy | Dùng mùi tinh dầu | F2
+- Rửa ruột | colon cleansing | Loại độc tố khỏi ruột | F1,F2
+- Nến tai | ear candling | Đốt nến hút ráy tai | F1
+### Ăn uống | diets | Không thay điều trị y tế | F1
+- Chế độ ăn theo mốt | fad diet | Hứa nhiều, ít bằng chứng | F1
+- Ăn toàn thịt | carnivore diet | Cho rằng chỉ ăn thịt là tốt | F1
+- Ăn theo nhóm máu | blood type diet | | F1
+- Thực dưỡng Ohsawa | macrobiotic lifestyle | | F2
+### Nắn chỉnh và chạm thân thể | bodywork | Không thay điều trị y tế | F1,F2
+- Nắn cột sống | chiropractic | Nắn sai lệch cột sống để trị bệnh | F1,F2
+- Nắn xương | osteopathic manipulative medicine | Nắn để trị nhiều bệnh | F1
+- Liệu pháp sọ - xương cùng | craniosacral therapy | Chạm đầu điều hoà dịch não | F1,F2
+- Phản xạ học | reflexology | Ấn bàn chân trị toàn thân | F1
+- Châm tai | auriculotherapy | Tai là bản đồ cơ thể | F1,F2
+- Shiatsu | shiatsu | Bấm nắn kiểu Nhật | F1
+- Rolfing | Rolfing | Nắn cơ giải ký ức đau thương | F1
+- Kỹ thuật Alexander | Alexander technique | | F2
+- Phương pháp Trager | Trager approach | | F2
+- Giải phóng cân cơ | myofascial release | | F2
+- Xoa bóp Thái | Thai massage | | F2
+- Xoa bóp Tantra | Tantra massage | | F2
+- Bấm huyệt Tapas | Tapas Acupressure Technique | | F2
+- Dẫn lưu bạch huyết bằng tay | manual lymphatic drainage | | F2
+- Điểm kích hoạt đau | trigger point | | F2
+- Tắm khoáng | balneotherapy | Ngâm nước khoáng chữa bệnh | F1
+- Liệu pháp biển | thalassotherapy | Dùng nước biển | F2
+- Asahi | Asahi Health | | F2
+### Chẩn đoán thay thế | diagnostics | Không thay khám y tế | F1
+- Xem mống mắt | iridology | Mống mắt cho biết nội tạng | F1
+- Thử cơ | applied kinesiology | Đo sức cơ để đoán bệnh | F1,F2
+- Phân tích tóc | hair analysis | Xét tóc tìm bệnh | F1
+- NAET | NAET | Trị dị ứng bằng nhiều phép ghép | F1
+### Trường phái y học phương Tây khác | other systems | Không thay điều trị y tế | F1
+- Thiên nhiên liệu pháp | naturopathy | Sinh lực điều khiển cơ thể | F1
+- Y học nhân trí học | anthroposophic medicine | Hệ y học huyền bí của Steiner | F1,F2
+- Y học chức năng | functional medicine | Chữa gốc rễ, phần lớn chưa chứng minh | F1
+- Tân y học Đức | Germanic New Medicine | Bệnh là chương trình có nghĩa | F1
+- Chữa ung thư thay thế | alternative cancer treatments | Cách chữa chưa được duyệt | F1,F2
+- Phương pháp Bates | Bates method | Căng mắt là gốc tật mắt | F1
+- Quy trình Lightning | Lightning Process | Trị bệnh dựa trên NLP | F1
+- Tập não | Brain Gym | Bài tập giúp học giỏi | F1
+- Phương pháp Tomatis | Tomatis Method | Luyện nghe giúp trẻ tự kỷ | F1
+- Giao tiếp có người đỡ tay | facilitated communication | Người đỡ viết thay người khuyết tật | F1
+- Phương pháp gợi nhắc nhanh | rapid prompting method | Cách giao tiếp tự kỷ đã bị bác | F1
+- Chỉnh sắc cực đoan | looksmaxxing | Cách cực đoan để đẹp trai | F1
+### Phép tâm - thân | mind–body | Có trong danh sách y học thay thế; không thay điều trị y tế | F2
+- Thiền | meditation | | F2
+- Cầu nguyện khẳng định | affirmative prayer | | F2
+- Tự ám thị | autosuggestion | | F2
+- Luyện tự sinh | autogenic training | | F2
+- Hình dung sáng tạo | creative visualization | | F2
+- Liệu pháp điện ảnh | cinema therapy | | F2
+- Liệu pháp với thú vật | animal-assisted therapy | | F2
+- Cưỡi ngựa trị liệu | therapeutic horseback riding | | F2
+- Luyện hoà nhập thính giác | auditory integration training | | F2
+- Võ thuật | martial arts | | F2
+### Tên bệnh bị xem là không có cơ sở | diagnoses | Theo danh sách Wikipedia; người có triệu chứng vẫn cần đi khám | F1,F30
+- Mệt mỏi tuyến thượng thận | adrenal fatigue | Cho rằng căng thẳng làm kiệt tuyến | F1,F30
+- Quá mẫn nấm men | candida hypersensitivity | Nấm men gây nhiều bệnh | F1,F30
+- Lyme mạn tính | chronic Lyme disease | Nhiễm dai dẳng gây triệu chứng | F1,F30
+- Quá mẫn điện từ | electromagnetic hypersensitivity | Khó chịu vì sóng điện từ | F1,F30
+- Hội chứng rò ruột | leaky gut syndrome | Ruột rò độc tố gây bệnh | F1,F30
+- Morgellons | Morgellons | Tự thấy sợi lạ trong vết loét | F1,F30
+- Hội chứng Wilson nhiệt độ thấp | Wilson's (temperature) syndrome | Thân nhiệt thấp gây nhiều chứng | F1,F30
+- Hội chứng tua-bin gió | wind turbine syndrome | Tua-bin gây bệnh nặng | F1,F30
+- Viêm ruột tự kỷ | autistic enterocolitis | Bệnh ruột do Wakefield nêu | F1,F30
+- Mê sảng kích động | excited delirium | Trạng thái gây chết đột ngột | F30
+- Nhạy cảm đa hoá chất | multiple chemical sensitivity | Khó chịu do lượng hoá chất nhỏ | F30
+- Giun dây | rope worms | | F30
+- Hội chứng Shoenfeld | Shoenfeld's syndrome | Tá dược gây tự miễn | F30
+- Bán trật đốt sống | vertebral subluxation | Cột sống lệch cản dòng chảy | F30
+- Cuồng loạn nữ | female hysteria | Tên cũ gộp nhiều triệu chứng | F30
+- Hội chứng Stendhal | Stendhal syndrome | Ngất trước tác phẩm đẹp | F30
+- Hội chứng Stockholm | Stockholm syndrome | Con tin gắn bó kẻ bắt giữ | F30
+- Hội chứng xa lánh cha mẹ | parental alienation syndrome | Con ghét do bị xúi | F30
+- Hội chứng thiếu hụt khen thưởng | reward deficiency syndrome | Giải thích các thói nghiện | F30
+- Phiền muộn giới khởi phát nhanh | rapid-onset gender dysphoria | Cho rằng lây qua bạn bè | F30
+- Autogynephilia | autogynephilia | Khái niệm gây tranh cãi về giới | F30
+## Giả khoa học về tâm trí và tính cách | psychology | Các phép đoán người, chữa tâm lý theo danh sách Wikipedia và Stanford | F1,F3
+### Đoán tính cách | personality | Xếp loại con người | F1
+- Tướng sọ học | phrenology | Bướu sọ lộ tính cách | F1
+- Bút tướng học | graphology | Chữ viết lộ tính cách | F1
+- Trắc nghiệm MBTI | Myers–Briggs Type Indicator | Chia người thành 16 kiểu | F1
+- Kiểu não | brain types | 16 kiểu não giống MBTI | F1
+- Kiểu thân hình | somatotype, constitutional psychology | Vóc dáng đoán khí chất | F1
+- Tính cách theo nhóm máu | blood type personality theory | | F1
+- Đàn ông alpha và beta | alpha and beta male | Gán thứ bậc thú cho nam giới | F1
+### Dò nói dối và điều khiển | detection and influence | Máy đo và lời nói | F1
+- Máy phát hiện nói dối | polygraph | Đo thân thể để dò nói dối | F1
+- Phân tích giọng căng thẳng | voice stress analysis | Giọng lộ nói dối | F1
+- Lập trình ngôn ngữ tư duy | neuro-linguistic programming, NLP | Ngôn ngữ đổi hành vi | F1
+- Thôi miên | hypnosis | Bản chất còn tranh cãi; gồm hồi quy tiền kiếp | F1
+- Hồi quy tiền kiếp | past-life regression | Thôi miên tìm kiếp trước | F1
+- Mã hoá cai nghiện | coding (therapy) | Doạ sợ để cai nghiện | F1,F2
+### Trị liệu bị phê phán | therapies | Không thay điều trị y tế | F1
+- Liệu pháp gắn bó cưỡng ép | attachment therapy | Kiểm soát trẻ kiểu bạo hành | F1,F2
+- Liệu pháp chuyển đổi | conversion therapy | Ép đổi xu hướng tính dục, giới | F1,F2
+- Phân tâm học | psychoanalysis | Stanford nêu trong các ví dụ được bàn | F3
+- Tâm thần phân liệt tiến triển chậm | sluggish schizophrenia | Chẩn đoán dùng giam người bất đồng | F1,F30
+## Giả sử học và giả khoa học xã hội | pseudohistory, racial theories | Các thuyết sai về lịch sử, chủng tộc, ngôn ngữ theo danh sách Wikipedia | F1
+### Lịch sử | history | Viết lại lịch sử | F1
+- Giả khảo cổ | pseudoarchaeology | Dựng quá khứ bằng cách không kiểm chứng | F1
+- Phủ nhận diệt chủng Do Thái | Holocaust denial | Chối bỏ sự kiện có thật | F1,F3
+- Chúa Giê-su là huyền thoại | Christ myth theory | Cho rằng Giê-su chưa từng có thật | F1
+- Niên đại mới Fomenko | new chronology | Sự kiện cổ xảy ra thời Trung cổ | F1
+- Giả thuyết Khazar | Khazar hypothesis | Người Do Thái Ashkenazi gốc Khazar | F1
+- Luận đề sử Thổ | Turkish History Thesis | Người Thổ truyền văn minh khắp nơi | F1
+### Ngôn ngữ và chủng tộc | language, race | Các thuyết gốc ngôn ngữ, hơn kém | F1
+- Thuyết ngôn ngữ Mặt Trời | Sun Language Theory | Mọi tiếng gốc từ tiếng Thổ | F1
+- Thuyết Japhetic | Japhetic theory | Nhiều họ tiếng chung một gốc | F1
+- Phân biệt chủng tộc khoa học | scientific racism | Lấy khoa học biện minh hơn kém | F1
+- Thuyết Aryan | Aryanism | Cho chủng Aryan hơn người | F1
+- Thuyết melanin | melanin theory | Sắc tố chứng tỏ hơn người | F1
+- Drapetomania | drapetomania | Coi nô lệ bỏ trốn là bệnh | F1,F30
+- Tiến hoá đơn tuyến | unilineal evolution | Xã hội tiến theo một đường | F1
+## Việt Nam: các môn bị báo chí hoặc nhà khoa học nêu nghi vấn | Vietnam cases | Chỉ ghi môn có bài báo hoặc trang đã đọc; ghi rõ ai nói | F18,F19,F20,F21,F22,F37,F38
+### Ngoại cảm và tìm mộ | psychics and grave finding | Có người bác, có trung tâm nghiên cứu bênh | F18,F19,F20
+- Ngoại cảm tìm mộ | | TS Nguyễn Văn Khải nói là vô lý | F18,F20
+- Gọi vong, áp vong nhập | | TS Khải nói là phi khoa học | F19,F20
+- Dùng máy hiện đại nghe tiếng người chết | | TS Khải nói là phi khoa học | F20
+- Năng lượng bí ẩn | | TS Khải nói là vô lý | F20
+- Tóc bốc khói Nam Định | | TS Khải: hoá chất; Nguyễn Phúc Giác Hải bênh | F20
+- Trung tâm tìm mộ tự xưng ở Nghệ An | | PGS Bùi Tiến Quý gọi phần lớn là rởm | F19
+### Chữa bệnh và sức khoẻ | health claims | Không thay điều trị y tế | F21,F37
+- Nhân điện | | Truyền điện từ người; một vụ bị báo gọi là rởm | F37
+- Nước ion kiềm trị ung thư | | PGS Trần Thượng Quảng: không có bằng chứng | F21
+### Đoán người và dò tìm | reading and detecting | Đang phổ biến ở Việt Nam | F22,F38,F39
+- Thần số học (nhân số học) | numerology | Hello Bacsi xếp vào nguỵ khoa học | F22
+- Sinh trắc vân tay đoán tính cách | dermatoglyphics | Bài quảng bá không dẫn nghiên cứu nào | F39
+-- Vân sóng đơn giản | simple arch | | F39
+-- Vân cá chép | tented arch | | F39
+-- Vân nước xuôi | ulnar loop | | F39
+-- Vân nước ngược | radial loop | | F39
+-- Vân đồng tâm | concentric whorl | | F39
+-- Vân xoắn ốc | spiral whorl | | F39
+-- Vân bầu dục | press whorl | | F39
+-- Vân xoắn vào trong | imploding whorl | | F39
+-- Vân xoắn ghép | composite whorl | | F39
+-- Mắt công | | | F39
+-- Vân biến thể | variant | | F39
+-- Góc ATD | ATD angle | Góc đo trên bàn tay, gán cho sự nhạy bén | F39
+- Que dò, cảm xạ (định vị sinh học) | dowsing | Thử ở Đức: như đoán mò | F38
+-- Que chữ Y | | | F38
+-- Que chữ L | | | F38
+-- Quả dọi (con lắc) | | | F38
+-- Máy định vị sinh học | | | F38
+## Triết học về ranh giới khoa học và giả khoa học | demarcation problem | Ngành bàn thế nào là khoa học; chưa có tiêu chuẩn duy nhất được mọi người nhận | F3
+### Người bàn và tiêu chuẩn có tên | theorists | Theo Bách khoa Stanford | F3
+- Nhóm Vienna | Vienna Circle | Thực chứng logic | F3
+- Karl Popper | Karl Popper | Khoa học phải có thể bị bác bỏ | F3
+- Thomas Kuhn | Thomas Kuhn | Khoa học là giải câu đố | F3
+- Imre Lakatos | Imre Lakatos | Xét cả chương trình nghiên cứu | F3
+- Paul Thagard | Paul Thagard | | F3
+- Robert K. Merton | Robert K. Merton | Chuẩn mực của giới khoa học | F3
+- Mario Bunge | Mario Bunge | | F3
+- Sven Ove Hansson | Sven Ove Hansson | | F3
+- Larry Laudan | Larry Laudan | | F3
+- Paul Feyerabend | Paul Feyerabend | | F3
+### Khái niệm gần nghĩa | related terms | Các mức gần giả khoa học | F1,F3
+- Khoa học rìa | fringe science | Ngoài dòng chính | F1,F8
+- Tiền khoa học | protoscience | | F1
+- Khoa học bệnh lý | pathological science | Irving Langmuir bàn tới | F1,F3
+- Khoa học hàng hoá sùng bái | cargo cult science | | F1
+- Giả triết học | pseudophilosophy | | F1
+- Chủ nghĩa phủ nhận khoa học | science denialism | Chối điều đã chứng minh | F1,F3
+- Lang băm | quackery | | F3
+- Giả hoài nghi | pseudoscepticism | | F3
+# CẬN TÂM LÝ VÀ HIỆN TƯỢNG SIÊU NHIÊN
+## Cận tâm lý học | parapsychology | Ngành nghiên cứu ngoại cảm và việc sau cái chết; giới khoa học chính thống coi là giả khoa học, chưa phép nào được công nhận là có thật | F4,F1
+### Ngoại cảm nhận biết | extrasensory perception, psi-gamma | Biết mà không qua giác quan | F4,F7
+- Thần giao cách cảm | telepathy | Truyền ý nghĩ cho nhau | F4,F7
+- Thấu thị | clairvoyance | Thấy vật, việc bị che | F4
+- Tiên tri, biết trước | precognition | Biết việc chưa xảy ra | F4,F7
+- Linh cảm báo trước | premonition | | F6
+- Biết quá khứ | retrocognition | Thấy việc đã qua | F7
+- Nhìn từ xa | remote viewing | Tả nơi xa không thấy được | F4,F7
+- Đọc vật bằng tay | psychometry | Chạm vật để biết chuyện | F4,F7
+- Thấy bằng da | dermo-optical perception | Cảm hình, màu qua da | F7
+- Thần giao trong mơ | dream telepathy | Truyền hình ảnh vào giấc mơ | F4
+- Dò tìm bằng que | dowsing | Tìm nước bằng que | F7
+- Lời tiên tri | prophecy | Nói trước việc tương lai | F7
+### Tâm lực tác động vật chất | psychokinesis, psi-kappa | Ý nghĩ làm đổi vật | F4,F7
+- Di chuyển vật | telekinesis | Dời vật không chạm | F7
+- Bẻ thìa | spoon bending | Gắn với Uri Geller | F6
+- Tác động lên sinh vật | DMILS, bio-PK | Ý nghĩ ảnh hưởng cơ thể người khác | F4
+- Tạo lửa bằng ý | pyrokinesis | | F7
+- Điều khiển nước | hydrokinesis | | F7
+- Điều khiển gió | aerokinesis | | F7
+- Gọi thời tiết | atmokinesis | | F7
+- Điều khiển băng lạnh | cryokinesis | | F7
+- Điều khiển điện | electrokinesis | | F7
+- Điều khiển năng lượng từ xa | ergokinesis | | F7
+- Điều khiển đất đá | geokinesis | | F7
+- Điều khiển ánh sáng | photokinesis | | F7
+- Điều khiển bóng tối | umbrakinesis | | F7
+- Điều khiển cây cỏ | phytokinesis, chlorokinesis | | F7
+- Điều khiển sinh vật | biokinesis | | F7
+- In hình bằng ý nghĩ | thoughtography | In ảnh lên phim, bề mặt | F7
+- Khinh thân | levitation | Bay hoặc lơ lửng | F7
+- Dịch chuyển tức thời | teleportation | Đến nơi không qua quãng đường | F4,F7
+- Hiện vật từ hư không | materialization | Tạo vật từ nguồn không rõ | F4,F7
+- Vật tự chuyển tới | apportation | | F4
+- Giữ người bằng lực tâm linh | psychic hold | | F7
+- Hoá đá | petrification | Nhìn làm người thành đá | F7
+- Điều khiển tâm trí | mind control | | F7
+### Rời thân và trạng thái lạ | body and self | Hồn rời xác, thân khác thường | F4,F7
+- Xuất hồn | out-of-body experience | Thấy mình ngoài thân xác | F4
+- Chiếu thể vía | astral projection | Chủ động đưa thể vía đi | F7
+- Một người ở hai nơi | bilocation | | F7
+- Tàng hình | invisibility | | F7
+- Tạo ảo ảnh | illusions | | F7
+- Sống không ăn uống | inedia | Lời kể; rất nguy hiểm nếu thử | F7
+- Nói tiếng lạ chưa học | xenoglossy | | F7
+- Viết tự động | automatic writing | Tay viết không chủ ý | F7
+- Đồng cốt | mediumship | Nói thay người chết | F4,F7
+- Lời nguyền | curse | Cầu điều xấu cho người khác | F7
+- Được linh thể ghé thăm | witnessing | | F7
+- Người giữ ký ức linh hồn | memory librarian | | F7
+- Hào quang | aura | Vầng sáng quanh người | F4,F6
+- Trùng hợp có ý nghĩa | synchronicity | | F4
+### Thần thông trong tôn giáo | religious powers | Năng lực do thiền theo kinh sách | F7
+- Thắng trí | abhijñā | Trí cao trong Phật giáo | F7
+- Thần thông | iddhi | Phép do thiền, Phật giáo | F7
+- Siddhi | siddhi | Phép do thiền, Ấn giáo | F7
+### Thí nghiệm có tên | experiments | Các phép thử trong lịch sử ngành | F4
+- Thí nghiệm Ganzfeld | Ganzfeld | Bịt giác quan để thử thần giao | F4
+- Ganzfeld tự động | autoganzfeld | | F4
+- Bài Zener | Zener cards | Bộ bài dùng để thử đoán | F4
+- Thử xúc xắc | dice tests | Đoán, tác động mặt xúc xắc | F4,F6
+- Máy tạo số ngẫu nhiên | RNG experiments | Thử ý nghĩ làm lệch số | F4
+- Thử cảm giác bị nhìn | staring experiments | | F4
+- Thử Pearce–Pratt | Pearce-Pratt | | F4
+- Thử Pratt–Woodruff | Pratt-Woodruff | | F4
+- Thử Warner–Raible | Warner-Raible | | F4
+- Chuỗi Ownbey–Zirkle | Ownbey-Zirkle | | F4
+- Thử thần giao xa Turner–Ownbey | Turner-Ownbey | | F4
+- Thử chị em Creery | Creery sisters | | F4
+- Thử Smith–Blackburn | Smith-Blackburn | | F4
+- Thử Soal–Goldney | Soal-Goldney | | F4
+- Thử Brugmans | Brugmans | | F4
+- Thử Coover | Coover | | F4
+- Nhìn từ xa Targ–Puthoff | Targ-Puthoff | Làm ở viện SRI | F4
+- Lặp lại của Marks–Kammann | Marks-Kammann | Kiểm lại nhìn từ xa | F4
+- Giấc mơ và tranh Krippner–Ullman | Krippner-Ullman | Thử ở bệnh viện Maimonides | F4
+- Dự án Stargate | Stargate Project | Mỹ thử nhìn từ xa | F4
+- Dự án Alpha | Project Alpha | Màn lừa để thử nhà nghiên cứu | F4
+- Điều tra ảo giác | Census of Hallucinations | | F4
+- Hồ sơ luân hồi của Stevenson | Stevenson case studies | | F4
+- Dự án SOPHIA | SOPHIA Project | Thuộc phòng Veritas | F4
+### Khái niệm kiểm chứng | methods | Vì sao kết quả bị nghi ngờ | F4
+- Rò rỉ giác quan | sensory leakage | Người thử vô tình nhận gợi ý | F4
+- Hiệu ứng người làm thí nghiệm | psi-experimenter effect | | F4
+- Bài bị cất ngăn kéo | file drawer problem | Kết quả xấu không được đăng | F4
+- Thiên lệch công bố | publication bias | | F4
+- Phân tích gộp | meta-analysis | Gộp nhiều thí nghiệm | F4
+### Tổ chức và phòng nghiên cứu | organizations | Các nơi có tên | F4
+- Hội Nghiên cứu Tâm linh Anh | Society for Psychical Research, SPR | | F4,F9
+- Hội Nghiên cứu Tâm linh Mỹ | American Society for Psychical Research | | F4
+- Hiệp hội Cận tâm lý | Parapsychological Association | | F4
+- Quỹ Cận tâm lý | Parapsychology Foundation | | F4
+- Trung tâm Rhine | Rhine Research Center | | F4
+- Phòng Cận tâm lý Đại học Duke | Duke Parapsychology Laboratory | | F4
+- Quỹ nghiên cứu bản chất con người | FRNM | | F4
+- Phòng PEAR Princeton | PEAR | | F4
+- Viện SRI | Stanford Research Institute | | F4
+- Viện Khoa học Noetic | Institute of Noetic Sciences | | F4
+- Khoa Nghiên cứu Tri giác, Virginia | Division of Perceptual Studies | Nghiên cứu cận tử, luân hồi | F4,F35
+- Đơn vị Koestler, Edinburgh | Koestler Parapsychology Unit | | F4
+- Phòng Veritas, Arizona | Veritas Laboratory | | F4
+- Phòng McDonnell, Đại học Washington | McDonnell Laboratory | | F4
+- Phòng thí nghiệm giấc mơ Maimonides | Maimonides dream lab | | F4
+- Trung tâm Northampton | CSAPP Northampton | Nghiên cứu quá trình tâm lý lạ | F4
+- Viện Nghiên cứu Cận tâm lý Úc | Australian Institute of Parapsychological Research | | F4
+- Hội Nghiên cứu Tâm điện tử quốc tế | International Association for Psychotronic Research | | F4
+- Hội Nghiên cứu Kirlian quốc tế | International Kirlian Research Association | | F4
+- Viện Cận khoa học | Institute of Parascience | | F4
+- Học viện Tôn giáo và Nghiên cứu Tâm linh | Academy of Religion and Psychical Research | | F4
+### Tạp chí | journals | | F4
+- Tạp chí Cận tâm lý | Journal of Parapsychology | | F4
+- Tạp chí Hội SPR | Journal of the SPR | | F4
+- Tạp chí Cận tâm lý châu Âu | European Journal of Parapsychology | | F4
+- Tạp chí Cận tâm lý Úc | Australian Journal of Parapsychology | | F4
+- Tạp chí Khám phá Khoa học | Journal of Scientific Exploration | | F4
+- Bách khoa Psi | Psi Encyclopedia | | F4
+## Nghiên cứu tiềm năng con người ở Việt Nam và Trung Quốc | human potential, human body science | Các nhóm nghiên cứu ngoại cảm; kết quả chưa được khoa học công nhận | F17,F18,F19
+### Việt Nam | Vietnam | Trung tâm và bộ môn có tên | F18,F19,F20
+- Trung tâm Nghiên cứu tiềm năng con người | | Thuộc Liên hiệp các Hội KHKT Việt Nam | F19,F20
+- Bộ môn Cận tâm lý | | Bộ môn của Trung tâm trên | F19
+- Phòng Trắc nghiệm | | Thẩm định người xưng ngoại cảm | F19
+- Viện nghiên cứu và ứng dụng tiềm năng con người | | | F18
+- Trung tâm trắc nghiệm tư vấn và bồi dưỡng | | Thuộc Viện trên | F18
+### Trung Quốc | 人體科學 | Khoa học nhân thể | F17
+- Học hội Khoa học nhân thể | | Hội nghiên cứu hiện tượng bí ẩn | F17
+- Trường sinh học | | Giáo sư Đại học Phúc Đán nghiên cứu | F17
+- Nhìn vật trong hộp kín | | | F17
+- Đọc chữ từ xa | | | F17
+- Truyền cảm hình ảnh, số liệu | | | F17
+- Truyền cảm vị giác, khứu giác | | | F17
+- Linh cảm trước tai hoạ | | | F17
+## Nghiên cứu cận tử và sự sống sau chết | near-death studies | Nghiên cứu lời kể của người suýt chết; cách giải thích còn tranh cãi | F35
+### Hiện tượng | phenomena | Những điều được kể lại | F35
+- Trải nghiệm cận tử | near-death experience | Điều thấy khi gần chết | F35
+- Cận tử cốt lõi | core NDE | Mẫu nhiều chặng của Kenneth Ring | F35
+- Nhìn lại cả đời | life review | | F35
+- Thị kiến lúc lâm chung | deathbed visions | | F35
+- Cận tử nơi chiến trận | combat NDE | | F35
+- Cận tử ở trẻ em | pediatric NDE | Melvin Morse nghiên cứu | F35
+- Tỉnh khi hồi sức tim | CPR-induced consciousness | | F35
+- Giải thể nhân cách | depersonalization | Thấy mình tách rời khi nguy cấp | F35
+- Ký ức kiếp trước | past lives | Ian Stevenson quan tâm chính | F35
+### Cách giải thích | explanations | Ba hướng lớn | F35
+- Giải thích tâm lý | psychological | Sản phẩm của tâm trí | F35
+- Giải thích sinh lý | physiological | Sản phẩm của não và thân | F35
+- Giải thích siêu việt | transcendental | Coi là bằng chứng cõi khác | F35
+- Trong não và ngoài não | in-brain, out-of-brain | Hai khung của Agrillo | F35
+### Công trình và thang đo | studies and scales | | F35
+- Nghiên cứu Hà Lan của van Lommel | 2001 | Theo dõi bệnh nhân ngừng tim | F35
+- Dự án AWARE | AWARE | Ý thức khi hồi sức | F35
+- Dự án AWARE II | AWARE II | Công bố năm 2023 | F35
+- Thang cận tử Greyson | NDE Scale | 16 câu hỏi | F35
+- Thang NDE-C | NDE-C | Bản mới 20 câu | F35
+- Chỉ số trải nghiệm cốt lõi | WCEI | Ring đo độ sâu | F35
+- Bảng kê đổi đời | Life Changes Inventory | Đo thay đổi giá trị sống | F35
+### Tổ chức, tạp chí, sách | organizations | | F35
+- Hội Quốc tế Nghiên cứu Cận tử | IANDS | | F35
+- Quỹ Nghiên cứu Trải nghiệm Cận tử | NDERF | Jeffrey Long lập | F35
+- Tạp chí Nghiên cứu Cận tử | Journal of Near-Death Studies | | F35
+- Sự sống sau sự sống | Life After Life | Sách của Raymond Moody | F35
+## Hồn ma và săn ma | ghosts, ghost hunting | Tìm dấu vết hồn ma; Wikipedia xếp săn ma vào giả khoa học | F6,F9
+### Loại hiện tượng | phenomena | | F4,F6,F9
+- Ma | ghosts | Hồn người chết hiện ra | F6
+- Hiện hình | apparitions | Thấy bóng người chết, người xa | F4
+- Ma quậy | poltergeist | Hồn gây ồn, ném đồ | F6,F9
+- Nhà ma | haunted houses | Nơi bị cho là có ma | F6,F9
+- Nhập hồn | spirit possession | | F6
+- Quỷ nhập | demonic possession | | F6,F9
+- Chuyện ma dân gian | ghostlore | | F6
+- Điểm lạnh | cold spots | Chỗ lạnh bất thường | F9
+- Đốm sáng trong ảnh | orbs | Thường do bụi, hơi ẩm | F9
+- Chất ngoại tiết | ectoplasm | Chất cho là đồng tiết ra | F9
+- Giọng nói điện tử | EVP | Tiếng lạ trong băng ghi | F9
+- Ảnh chụp hồn ma | spirit photography | | F4,F6,F9
+- Giọng trực tiếp | direct voice mediumship | Tiếng hồn phát quanh đồng | F9
+- Bàn xoay | table-tipping | Bàn nghiêng khi gọi hồn | F4
+### Dụng cụ và cách làm | equipment | Đồ người săn ma hay mang theo | F9
+- Máy đo điện từ | EMF meter | | F9
+- Camera nhiệt | thermal camera | | F9
+- Nhiệt kế hồng ngoại | infrared thermometer | | F9
+- Camera nhìn đêm | night vision | | F9
+- Máy ghi âm | audio recorder | | F9
+- Hộp ma | ghost box | Quét sóng radio tìm lời | F9
+- Ovilus | Ovilus | Máy phát ra từ ngữ | F9
+- Bảng cầu cơ | Ouija board | | F9
+- Lưới laze | laser grid | | F9
+- Cảm biến chuyển động | motion sensors | | F9
+- Máy đo hạ âm | infrasound monitor | | F9
+- Máy đếm Geiger | Geiger counter | | F9
+- La bàn | compass | | F9
+- Vật mồi | trigger objects | Đồ chơi để dụ hồn | F9
+- Camera SLS | SLS, Kinect | | F9
+### Vụ nổi tiếng | cases | Các vụ được kể nhiều; Amityville bị nêu là dàn dựng | F9
+- Nhà xứ Borley | Borley Rectory | Harry Price điều tra | F9
+- Vụ Amityville | Amityville Horror | | F9
+- Ma quậy Enfield | Enfield Poltergeist | | F9
+- Vụ nhà Smurl | Smurl haunting | | F9
+- Vụ nhà Snedeker | Snedeker haunting | | F9
+- Vụ nhà Perron | Perron family | Nguồn phim The Conjuring | F9
+- Vụ xử Arne Cheyenne Johnson | | Bị cáo khai quỷ nhập | F9
+### Nhóm săn ma | groups | | F9
+- Câu lạc bộ Ma Luân Đôn | The Ghost Club | | F9
+- Phòng thí nghiệm của Harry Price | National Laboratory of Psychical Research | Lập năm 1926 | F9
+- Hội New England của nhà Warren | New England Society for Psychic Research | Lập năm 1952 | F9
+- TAPS | The Atlantic Paranormal Society | Nhóm trong phim Ghost Hunters | F9
+- ASSAP | ASSAP | Hội nghiên cứu ở Anh | F9
+- Du lịch nhà ma | haunted tourism | | F9
+## UFO học | ufology | Tìm hiểu vật thể bay chưa xác định; bị xếp vào giả khoa học, nhưng có dự án nhà nước điều tra | F8
+### Hiện tượng | phenomena | | F8
+- Khí cầu bí ẩn | mystery airships | Cuối những năm 1890 | F8
+- Foo fighter | foo fighters | Đốm sáng phi công Thế chiến thấy | F8
+- Tên lửa ma | ghost rockets | Bắc Âu năm 1946 | F8
+- Đĩa bay | flying saucers | | F8
+- Vụ Kenneth Arnold | 1947 | Mở đầu tên gọi đĩa bay | F8
+- Vụ Roswell | Roswell Incident | Lời kể UFO rơi năm 1947 | F8
+- Người ngoài hành tinh bắt cóc | alien abduction | | F8,F6
+- Vật cấy | alien implants | | F8
+- Gia súc bị xẻ | cattle mutilations | | F8
+- Người xám | Grey alien | Hình mẫu quen thuộc | F8
+- Người xanh nhỏ | little green men | | F8
+- Tài liệu Majestic 12 | Majestic 12 | Tài liệu mật bị nghi vấn | F8
+### Giả thuyết | hypotheses | UFO là gì | F8
+- Khách ngoài trái đất | extraterrestrial hypothesis | | F8
+- Tâm lý xã hội | psychosocial hypothesis | Do tâm lý và văn hoá | F8
+- Chiều không gian khác | interdimensional hypothesis | | F8
+- Người du hành thời gian | time-traveler hypothesis | | F8
+- Loài ẩn trên trái đất | cryptoterrestrial hypothesis | | F8
+### Cách phân loại | classification | | F8
+- Hệ Hynek | Hynek system | Gồm các mức chạm trán gần | F8
+- Hệ Vallée | Vallée system | | F8
+- Chạm trán gần | close encounters | | F8
+### Dự án và cơ quan | projects | | F8
+- Dự án Sign | Project Sign | Mỹ | F8
+- Dự án Blue Book | Project Blue Book | Mỹ | F8
+- Hội đồng Robertson | Robertson Panel | Mỹ | F8
+- Uỷ ban Condon | Condon Committee | Mỹ | F8
+- Văn phòng AARO | All-domain Anomaly Resolution Office | Mỹ | F8
+- Nhóm nghiên cứu UAP của NASA | NASA UAP study team | Mỹ | F8
+- Dự án Galileo | Galileo Project | Avi Loeb dùng kính thiên văn | F8
+- Dự án Magnet | Project Magnet | Canada | F8
+- Dự án Second Storey | Project Second Storey | Canada | F8
+- Nhóm Đĩa bay | Flying Saucer Working Party | Anh | F8
+- Dự án Condign | Project Condign | Anh | F8
+- GEIPAN | GEIPAN | Cơ quan vũ trụ Pháp | F8
+- Chiến dịch Prato | Operation Prato | Brazil | F8
+- Dự án Hessdalen | Project Hessdalen | Ánh sáng lạ ở Na Uy | F8
+- Viện 22 | Institute 22 | Liên Xô | F8
+- Dự án Công khai | Disclosure Project | | F8
+### Tín ngưỡng UFO | UFO religion | | F8
+- Tôn giáo UFO | UFO religion | Niềm tin lấy UFO làm gốc | F8
+- Posadism | Posadism | Nhánh Trotskyist tin UFO | F8
+## Sinh vật học huyền bí | cryptozoology | Tìm các loài chỉ có trong lời kể; bị xếp vào giả khoa học | F10,F1
+### Thuỷ quái | aquatic | Sống dưới nước | F10
+- Quái vật hồ Loch Ness | Loch Ness Monster | Scotland | F10
+- Champ | Champ | Hồ Champlain, Bắc Mỹ | F10
+- Ogopogo | Ogopogo | Hồ Okanagan, Canada | F10
+- Igopogo | Igopogo | Hồ Simcoe, Canada | F10
+- Manipogo | Manipogo | Hồ Manitoba, Canada | F10
+- Cadborosaurus | Cadborosaurus | Bờ Thái Bình Dương Bắc Mỹ | F10
+- Mokele-mbembe | Mokele-mbembe | Giống khủng long, Congo | F10
+- Mbielu-mbielu-mbielu | | Congo | F10
+- Bunyip | Bunyip | Đầm nước Úc | F10
+- Dobhar-chú | Dobhar-chú | Rái cá khổng lồ, Ireland | F10
+- Morgawr | Morgawr | Rắn biển Cornwall | F10
+- Rắn biển | sea serpents | Nhiều vùng biển | F10
+- Rắn biển Gloucester | Gloucester sea serpent | Mỹ | F10
+- Selma | Selma | Hồ Seljord, Na Uy | F10
+- Quái vật Storsjö | Storsjöodjuret | Thuỵ Điển | F10
+- Quỷ hồ Labynkyr | Labynkyr Devil | Nga | F10
+- Người cá | mermaid | | F10
+- Iemisch | Iemisch | Patagonia | F10
+- Quái vật Montauk | Montauk Monster | Mỹ | F10
+- Cá mập Megalodon còn sống | megalodon | | F10
+- Khỉ biển Steller | Steller's sea ape | Bắc Thái Bình Dương | F10
+- Rùa Busco | Beast of Busco | Mỹ | F10
+- Người ếch Loveland | Loveland Frog | Mỹ | F10
+- Lươn lông | anguila peluda | Quần đảo Canary | F10
+- Cá mập mặt đất | ground shark | Biển Timor | F10
+### Người rừng, vượn lạ | hominids | Giống người, nhiều lông | F10
+- Chân To | Bigfoot | Mỹ, Canada | F10
+- Người tuyết | Yeti | Himalaya | F10
+- Dã nhân | Yeren | Trung Quốc | F10
+- Yowie | Yowie | Úc | F10
+- Almas | Almas | Châu Á, Kavkaz | F10
+- Chuchunya | Chuchunya | Nga | F10
+- Orang Pendek | Orang Pendek | Sumatra, Indonesia | F10
+- Amomongo | Amomongo | Philippines | F10
+- Người khỉ Bukit Timah | Bukit Timah Monkey Man | Singapore | F10
+- Nittaewo | Nittaewo | Sri Lanka | F10
+- Mapinguari | Mapinguari | Brazil | F10
+- Vượn chồn hôi | skunk ape | Florida, Mỹ | F10
+- Quái vật Fouke | Fouke Monster | Mỹ | F10
+- Quái vật đầm Honey Island | Honey Island Swamp monster | Mỹ | F10
+- Quái vật Chatawa | Chatawa Monster | Mỹ | F10
+- Người khổng lồ Kandahar | Kandahar Giant | Afghanistan | F10
+### Thú lạ trên cạn | land creatures | | F10
+- Chupacabra | Chupacabra | Hút máu dê, châu Mỹ | F10
+- Sâu tử thần Mông Cổ | Mongolian death worm | Sa mạc Gobi | F10
+- Mèo lớn nước Anh | British big cats | | F10
+- Hổ Queensland | Queensland Tiger | Úc | F10
+- Hổ Tasmania còn sống | thylacine | Úc | F10
+- Chim Moa còn sống | moa | New Zealand | F10
+- Gấu Nandi | Nandi bear | Đông Phi | F10
+- Kangaroo ma | phantom kangaroo | | F10
+- Quỷ Dover | Dover Demon | Mỹ | F10
+- Người dê | Goatman | Mỹ | F10
+- Người chó Michigan | Michigan Dogman | Mỹ | F10
+- Người thằn lằn Scape Ore | Lizard Man | Mỹ | F10
+- Kẻ đi đêm Fresno | Fresno nightcrawler | Mỹ | F10
+- Quái vật Grafton | Grafton monster | Mỹ | F10
+- Rắn Katanga | Katanga snake | Congo | F10
+### Sinh vật bay | flying | | F10
+- Người bướm | Mothman | Tây Virginia, Mỹ | F10
+- Quỷ Jersey | Jersey Devil | Mỹ | F10
+- Kongamato | Kongamato | Giống thằn lằn bay, châu Phi | F10
+- Quái vật Flatwoods | Flatwoods monster | Mỹ | F10
+## Hiện tượng lạ khác và giới kiểm chứng | Forteana, skeptics | Chuyện lạ được sưu tầm và những người kiểm tra | F6
+### Hiện tượng Fort | Forteana | Theo tên Charles Fort | F6
+- Mưa ếch, mưa cá | falls of frogs and fishes | | F6
+- Người tự bốc cháy | spontaneous combustion | | F6
+- Sét hòn | ball lightning | | F6
+- Bánh xe ánh sáng trên biển | giant wheels of light | | F6
+- Tiếng nổ không rõ nguồn | unexplained noises | | F6
+- Hiện vật lạc thời | OOPArts | | F6
+- Atlantis | Atlantis | Văn minh cổ mất tích | F6
+- Trải nghiệm huyền nhiệm | mystical experience | | F6
+- Số may mắn | lucky numbers | | F6
+### Cách nghiên cứu | approaches | | F6
+- Sưu tầm giai thoại | anecdotal approach | | F6
+- Thí nghiệm | experimental approach | | F6
+- Quan sát tham dự | participant-observer approach | | F6
+- Điều tra hoài nghi | skeptical investigation | | F6
+- Tâm lý học dị thường | anomalistic psychology | Giải thích bằng tâm lý thường | F6
+- Tư duy ma thuật | magical thinking | | F6,F12
+### Tổ chức kiểm chứng và giải thưởng | skeptics | | F6
+- Uỷ ban Điều tra Hoài nghi | CSI, trước là CSICOP | | F6
+- Quỹ James Randi | JREF | | F6
+- Thử thách một triệu đô | One Million Dollar Challenge | Chưa ai qua vòng loại | F6,F38
+- Nhóm Điều tra Độc lập | IIG | | F6
+- Đơn vị Tâm lý Dị thường Goldsmiths | APRU | | F4
+- Tạp chí Người hoài nghi | Skeptical Inquirer | | F6
+- Tạp chí Fortean Times | Fortean Times | | F6
+# CÁC NGÀNH HỌC THUẬT NGHIÊN CỨU TÂM LINH
+## Tôn giáo học | religious studies | Ngành nghiên cứu tôn giáo khách quan, không nhằm truyền đạo; dạy ở đại học nhiều nước | F5
+### Phân ngành | subfields | | F5
+- Lịch sử tôn giáo | history of religion | Tôn giáo đổi thay qua thời gian | F5,F12
+- Tôn giáo so sánh | comparative religion | So các đạo với nhau | F5,F12
+- Hiện tượng học tôn giáo | phenomenology of religion | Tả trải nghiệm như người trong đạo thấy | F5
+- Nghiên cứu liên tôn | interreligious studies | Quan hệ giữa các đạo | F5
+- Luật và tôn giáo | law and religion | | F5
+- Tôn giáo và điện ảnh | religion and film | | F5
+- Tôn giáo sống | lived religion | Đạo trong đời sống hằng ngày | F5,F12
+- Nguồn gốc tôn giáo | origin of religion | | F5
+- Khoa học và tôn giáo | science and religion | | F11
+### Cách tiếp cận | methods | | F5,F12
+- Chức năng luận | functionalism | Tôn giáo dùng để làm gì | F5
+- Bản chất luận | substantive theories | Tôn giáo là gì về nội dung | F12
+- Giải thích học | hermeneutics | Đọc hiểu văn bản thiêng | F5
+- Phân tích văn chương kinh sách | literary approach | | F5
+- Người trong và người ngoài | emic, etic | Hai góc nhìn khi nghiên cứu | F12
+- Tự nhiên luận phương pháp | methodological naturalism | Không dùng lời giải siêu nhiên | F12
+- Gác lại phán xét | epoché | Husserl, Ninian Smart dùng | F5
+- Phê phán khái niệm tôn giáo | critique of "religion" | Asad, Masuzawa, McCutcheon, Fitzgerald | F5
+### Hiện tượng học: người và khái niệm | phenomenology | | F5,F12
+- Cái linh thánh khác hẳn | numinous | Rudolf Otto | F12
+- Huyền nhiệm đáng sợ | mysterium tremendum | Otto | F12
+- Huyền nhiệm cuốn hút | mysterium fascinans | Otto | F12
+- Cái thiêng hiển lộ | hierophany | Mircea Eliade | F12
+- Thần hiện | theophany | Thần xuất hiện | F12
+- Quy hồi vĩnh cửu | eternal return | Eliade | F12
+- Thời gian tuần hoàn | cyclic time | Eliade | F12
+- Trục thế giới | axis mundi | Eliade | F25
+- Tôn giáo trong bản chất và biểu hiện | van der Leeuw | Sách năm 1933, sáu bước | F5
+- Phân loại của Chantepie de la Saussaye | | Giáo trình năm 1887 | F5
+### Học giả mở đường | founders | | F5
+- Max Müller | | Nhập môn khoa học tôn giáo, 1873 | F5
+- Cornelis Tiele | | | F5
+- al-Shahrastani | | Sách về các giáo phái, 1127 | F5
+- Ninian Smart | | Các tôn giáo trên thế giới | F5
+- Jonathan Z. Smith | | | F5
+- Mircea Eliade | | Đại học Chicago | F5
+## Nhân học tôn giáo | anthropology of religion | Nghiên cứu tín ngưỡng trong đời sống từng cộng đồng, bằng cách sống cùng họ | F11
+### Lý thuyết có tên | theories | | F11,F12
+- Thuyết vạn vật hữu linh của Tylor | animism | Tôn giáo là tin vào linh hồn | F11,F12
+- Ma thuật, tôn giáo, khoa học của Frazer | The Golden Bough | Ba chặng phát triển | F11,F12
+- Ma thuật giao cảm | sympathetic magic | Dựa vào bắt chước và tiếp xúc | F11,F12
+- Nguyên lý lây truyền | principle of contagion | | F11
+- Thuyết vật tổ | totemism | Vật thiêng đại diện thị tộc | F11,F12
+- Tàn dư văn hoá | survivals | Tục cũ còn sót lại | F12
+- Chức năng luận Malinowski | functionalism | Tôn giáo nảy từ cái chết | F12
+- Phù thuỷ, sấm truyền của người Azande | Evans-Pritchard | | F11
+- Nghi lễ chuyển đổi | rite of passage | Arnold van Gennep | F11
+- Ngưỡng và cộng cảm | liminality, communitas | Victor Turner | F11
+- Trong sạch và nguy hiểm | Purity and Danger | Mary Douglas | F11
+- Tôn giáo là hệ biểu tượng | symbolic anthropology | Clifford Geertz | F11,F12
+- Miêu tả dày | thick description | Geertz | F12
+- Duy vật văn hoá | cultural materialism | | F12
+- Cấu trúc luận về vật tổ và huyền thoại | structuralism | Lévi-Strauss | F36
+- Tư duy tiền logic | prelogical thinking | Lévy-Bruhl | F12
+- Thuyết của Marett | | Bổ sung thuyết Tylor | F12
+- Bốn loại tôn giáo của Wallace | | Cá nhân, sa man, cộng đồng, giáo hội | F11
+### Đề tài nghiên cứu | topics | | F11
+- Sa man giáo | shamanism | | F11
+- Mana | mana | Quyền lực thiêng châu Đại Dương | F11
+- Điều cấm kỵ | taboo | | F11
+- Thờ vật thiêng | fetishism | | F11
+- Thờ cúng tổ tiên | veneration of the dead | | F11
+- Hiến tế | sacrifice | | F11
+- Bùa trừ tà | apotropaic magic | | F11
+- Bùa đeo | amulet | | F11
+- Trừ tà | exorcism | | F11
+- Bói toán | divination | | F11
+- Điềm báo | omen | | F11
+- Gọi hồn đoán việc | necromancy | | F11
+- Nghi lễ phồn thực | fertility rite | | F11
+- Nữ thần mẹ | mother goddess | | F11
+- Mặt nạ | mask | | F11
+- Kachina | kachina | | F11
+- Xuất thần tôn giáo | religious ecstasy | | F11
+- Tìm thị kiến | vision quest | | F11
+- Phong thần | apotheosis | Người được tôn thành thần | F11
+- Bí nhiệm Hy - La | Greco-Roman mysteries | | F11
+## Xã hội học tôn giáo | sociology of religion | Nghiên cứu tôn giáo và xã hội tác động nhau thế nào | F23
+### Lý thuyết | theories | | F23,F12
+- Thiêng và tục | sacred–profane | Durkheim chia hai cõi | F23,F12
+- Sôi trào tập thể | collective effervescence | Durkheim | F12
+- Cộng đồng đạo đức | moral community | Durkheim | F23
+- Thuốc phiện của nhân dân | opium of the people | Karl Marx | F23,F12
+- Tha hoá | alienation | Feuerbach, Marx | F12,F23
+- Đạo đức Tin Lành và chủ nghĩa tư bản | Protestant ethic | Max Weber | F23
+- Uy quyền sức hút và thường nhật hoá | charismatic authority | Weber | F12
+- Duy lý hoá | rationalization | Weber | F23
+- Thế tục hoá | secularization | Hiện đại thì đạo giảm; bị tranh cãi | F23,F12
+- Tấm màn thiêng | The Sacred Canopy | Peter Berger | F5,F23
+- Tôn giáo dân sự | civil religion | Robert Bellah | F23
+- Lựa chọn hợp lý | rational choice theory | Stark, Bainbridge | F12,F23
+- Kinh tế tôn giáo | religious economy | Các đạo cạnh tranh như chợ | F12,F23
+- Vật bù đắp | compensators | Stark, Bainbridge | F12
+- Tôn giáo vô hình của cá nhân | Thomas Luckmann | Coi đời người là vấn đề tôn giáo | F23
+- Biện thần luận | theodicy | Vì sao có đau khổ | F23
+- Lý thuyết hệ thống về tôn giáo | Niklas Luhmann | | F12
+### Kiểu tổ chức | church-sect typology | Troeltsch và Weber | F12,F23
+- Giáo hội chính thống | ecclesia | | F12,F23
+- Hệ phái | denomination | | F12,F23
+- Giáo phái | sect | Nhóm căng thẳng với xã hội | F12,F23
+- Phong trào tôn giáo mới | cult, new religious movement | | F12,F23
+### Mô hình lập đạo | founding models | | F12
+- Mô hình tâm bệnh | psychopathological model | Lập đạo lúc khủng hoảng nặng | F12
+- Mô hình doanh nhân | entrepreneurial model | Người lập như làm sản phẩm | F12
+- Mô hình xã hội | social model | Nhóm khép kín sinh đạo | F12
+- Mô hình mặc khải thường | normal revelations model | Hiểu điều thường thành siêu nhiên | F12
+### Đo mộ đạo | religiosity | | F23
+- Năm chiều của Glock | Glock dimensions | Tin, hiểu, trải nghiệm, thực hành, hệ quả | F23
+- Sáu thành phần của Verbit | Verbit | | F23
+- Chênh lệch giới trong mộ đạo | gender gap | | F23
+- Bỏ đạo | apostasy | | F23
+- Toàn cầu hoá tôn giáo | globalization | | F23
+- Không tôn giáo | irreligion | | F23
+## Tâm lý học tôn giáo | psychology of religion | Nghiên cứu tâm trí khi tin, cầu nguyện, cải đạo | F13
+### Lý thuyết và người khởi xướng | theories | | F13
+- Các loại trải nghiệm tôn giáo | William James | Sách năm 1902 | F13,F5
+- Bốn dấu hiệu huyền nhiệm của James | ineffability, noetic, transiency, passivity | | F13
+- Tôn giáo là ảo tưởng | Freud | Mong ước thời thơ ấu | F13,F12
+- Vật tổ và cấm kỵ | Totem and Taboo | Freud | F12
+- Nguyên mẫu, vô thức tập thể | Carl Jung | | F13
+- Bù đắp tự ti | Alfred Adler | | F13
+- Khung định hướng | Erich Fromm | | F13
+- Tôn giáo trưởng thành và chưa trưởng thành | Gordon Allport | | F13
+- Tôn giáo nội tại và ngoại tại | intrinsic, extrinsic | Allport và Ross | F13
+- Tôn giáo là tìm kiếm | religion as quest | Daniel Batson | F13
+- Các giai đoạn đức tin | stages of faith | James Fowler | F13
+- Đối phó bằng tôn giáo | religious coping | Kenneth Pargament | F13
+- Tâm trí hai ngăn | bicameral mind | Julian Jaynes | F13
+- Gắn bó và cải đạo | correspondence, compensation hypotheses | | F13
+- Kiểm soát bù trừ | compensatory control | | F13
+- Cỗ máy tạo Thượng đế | God engine | James Alcock | F13
+- Quản lý nỗi sợ chết | terror management theory | | F12
+### Nhánh | branches | | F13
+- Tâm lý học tiến hoá về tôn giáo | evolutionary psychology of religion | | F13,F14
+- Tâm lý học mục vụ | pastoral psychology | | F13
+- Tôn giáo và sức khoẻ | religion and health | | F13
+- Tâm lý trị liệu hữu thần | theistic psychotherapy | | F13
+- Tâm lý học cầu nguyện | prayer research | | F13
+### Thang đo | scales | | F13
+- Thang định hướng tôn giáo | Religious Orientation Scale | | F13
+- Bảng kê đời sống tôn giáo | Religious Life Inventory | | F13
+- RCOPE | RCOPE | Đo cách đối phó | F13
+- Chỉ số trải nghiệm tâm linh | Spiritual Experiences Index | | F13
+- Thang phát triển đức tin | Faith Development Scale | | F13
+## Triết học tôn giáo | philosophy of religion | Dùng lý lẽ xét các khái niệm và niềm tin tôn giáo | F24
+### Quan niệm về thần | concepts of God | | F24
+- Độc thần | monotheism | Một thần tối cao | F24
+- Đa thần | polytheism | Nhiều thần | F24
+- Vô thần | atheism | | F24
+- Bất khả tri | agnosticism | Chưa biết có thần không | F24
+- Phi hữu thần | non-theism | Thực tại cuối không phải thần | F24
+- Thần học tiến trình | process theology | | F24
+- Thần học phủ định | via negativa | Biết thần qua điều không phải | F24
+### Lý lẽ và vấn đề | arguments, problems | | F24
+- Thần học tự nhiên | natural theology | Chứng minh thần bằng lý trí | F24
+- Lý lẽ đạo đức của Kant | moral argument | | F24
+- Vấn đề cái ác | problem of evil | | F24
+- Biện hộ tự do ý chí | free will defense | | F24
+- Lý lẽ từ người không tin | argument from nonbelief | | F24
+- Lý lẽ mặc khải mâu thuẫn | inconsistent revelations | | F24
+- Lý lẽ Hume chống phép lạ | Hume on miracles | | F24
+- Nghịch lý Euthyphro | Euthyphro dilemma | | F24
+- Đạo đức theo lệnh thần | divine command theory | | F24
+- Tiền định | predestination | | F24
+- Bước nhảy đức tin | leap of faith | Kierkegaard | F24
+- Mối bận tâm tối hậu | ultimate concern | Paul Tillich | F24
+### Đức tin và lý trí | faith and reason | | F24
+- Duy chứng luận | evidentialism | Tin phải có bằng chứng | F24
+- Nhận thức luận cải cách | Reformed epistemology | Tin thần là niềm tin nền | F24
+- Duy tín luận | fideism | Đức tin tách khỏi lý trí | F24
+- Thuyết Thomas | Thomism | Đức tin và lý trí đi cùng | F24
+- Ý chí muốn tin | will to believe | William James | F24
+- Hai lĩnh vực không chồng lấn | non-overlapping magisteria | | F24
+- Luận đề xung đột | conflict thesis | Khoa học và đạo luôn chống nhau | F24
+### Nhiều đạo, một sự thật? | religious diversity | | F24
+- Loại trừ luận | exclusivism | Chỉ một đạo đúng | F24
+- Bao hàm luận | inclusivism | | F24
+- Đa nguyên luận | pluralism | John Hick | F24
+- Tương đối luận | relativism | | F24
+- Trường cửu luận | perennialism | Mọi đạo chung lõi | F24
+- Kiến tạo luận về huyền nhiệm | constructivism | Văn hoá định hình trải nghiệm | F24
+### Sau khi chết | afterlife | | F24
+- Hồn tồn tại | soul survival | | F24
+- Thân xác sống lại | bodily resurrection | | F24
+- Tái sinh | rebirth | | F24
+- Vô ngã | anatta | Không có cái tôi cố định | F24
+### Truyền thống phương Đông được xét | Asian traditions | | F24
+- Trung quán | Madhyamaka | Tính không | F24
+- Duy thức | Yogacara | Mọi sự do tâm | F24
+- Nyaya | Nyaya | Phái Ấn bênh vực một thần | F24
+- Bất nhị Vedanta | Advaita Vedanta | | F24
+- Carvaka | Carvaka | Phái Ấn hoài nghi siêu nhiên | F24
+- Huyền học | Xuanxue | Vương Bật: gốc ở vô | F24
+- Thuyết nhiều mặt | anekantavada | Kỳ Na giáo | F24
+## Khoa học nhận thức về tôn giáo | cognitive science of religion | Giải thích vì sao trí óc người dễ tin điều siêu nhiên | F14
+### Khái niệm | concepts | | F14
+- Bộ dò tác nhân quá nhạy | hyperactive agency detection | Nghe động liền nghĩ có kẻ | F14
+- Gán tính người | anthropomorphism | Stewart Guthrie | F14
+- Ý niệm hơi trái trực giác | minimally counterintuitive | Lạ vừa đủ nên dễ nhớ | F14
+- Sản phẩm phụ của trí óc | byproduct, spandrel | | F14,F12
+- Tôn giáo có ích cho sinh tồn | adaptationism | | F12,F14
+- Tín hiệu tốn kém | costly signaling | Hy sinh để chứng tỏ thật lòng | F14
+- Hai kiểu tính tôn giáo | modes of religiosity | Harvey Whitehouse | F14
+- Lý thuyết nghi lễ nhận thức | Lawson, McCauley | | F14
+- Kế thừa kép gen và văn hoá | dual inheritance theory | | F14
+- Sai lệch thần học | theological incorrectness | Jason Slone | F14
+- Nhận thức về nhập hồn | spirit possession cognition | Cohen | F14
+- Lý thuyết nhận thức về ma thuật | Sørensen | | F14
+- Hội Quốc tế ngành này | IACSR | | F14
+- Tạp chí Nhận thức và Văn hoá | Journal of Cognition and Culture | | F14
+## Thần kinh học tôn giáo | neurotheology, neuroscience of religion | Đo não khi cầu nguyện, thiền; kết quả còn tranh cãi, có người coi là giả khoa học | F29
+### Thí nghiệm và giả thuyết | studies | | F29
+- Mũ Thượng đế | God helmet | Persinger; nhóm Granqvist không lặp lại được | F29
+- Cảm giác có ai bên cạnh | sensed presence | | F29
+- Vùng định hướng | orientation area | Newberg: ranh giới ta và ngoài ta | F29
+- Điểm Thượng đế trong não | God spot | Beauregard bác bỏ | F29
+- Nghiên cứu nữ tu dòng Kín | Carmelite nuns study | Beauregard, 2006 | F29
+- Nghiên cứu tín hữu Mormon | Ferguson et al. 2018 | | F29
+- Hội chứng Geschwind | Geschwind syndrome | Động kinh thuỳ thái dương và mộ đạo | F29
+- Quá mộ đạo | hyperreligiosity | | F29
+- Giả thuyết DMT và tuyến tùng | Strassman | Chỉ là suy đoán | F29
+- Dự án căn phòng ma | Haunt project | Sóng điện từ không gây hiệu ứng | F29
+- Trung tâm Trải nghiệm Tôn giáo | RERC | Alister Hardy lập năm 1969 | F29
+- Lý thuyết sinh học - văn hoá | biocultural theory | Armin Geertz | F29
+## Địa lý tôn giáo | geography of religion | Nghiên cứu nơi chốn và tôn giáo ảnh hưởng nhau | F33
+### Nhánh và khái niệm | subfields | | F33
+- Địa lý Kinh Thánh | biblical geography | Định vị địa danh trong Kinh Thánh | F33
+- Địa lý giáo hội | ecclesiastical geography | Vẽ sự lan của Kitô giáo | F33
+- Không gian thiêng | sacred space | | F33
+- Chính trị nơi thiêng | politics of sacred sites | Tranh quyền dùng nơi thiêng | F33
+- Địa lý đa nguyên tôn giáo | religious pluralism | | F33
+- Địa lý chủ nghĩa bảo thủ cực đoan | fundamentalism | | F33
+- Nơi tôn giáo không chính thức | unofficial sites | Trường, nhà, truyền thông | F33
+- Quyết định luận môi trường | environmental determinism | Môi trường sinh ra đạo; từng bị lạm dụng | F33
+## Khảo cổ học tôn giáo và nghi lễ | archaeology of religion and ritual | Tìm tín ngưỡng xưa qua mộ, đền, đồ cúng | F36
+### Cách làm | methods | | F36
+- Khảo cổ thiên văn | archaeoastronomy | Công trình hướng theo sao | F36
+- Khảo cổ Kinh Thánh | biblical archaeology | | F36
+- Khảo cổ Phật giáo | Buddhist archaeology | | F36
+- Khảo cổ khu truyền giáo | mission archaeology | | F36
+- Khảo cổ gia đình | household archaeology | Đạo trong nhà ở | F36
+- Suy từ dân tộc học | ethnographic analogy | | F36
+- Phân tích mai táng | burial analysis | | F36
+### Loại chứng cứ | evidence | | F36
+- Hài cốt và đồ tuỳ táng | burial assemblages | | F36
+- Đền thờ, công trình | religious buildings | | F36
+- Cảnh quan thiêng | sacred landscapes | | F36
+- Đường hát thổ dân Úc | songlines | | F36
+- Đồ dâng cúng | votive deposits | | F36
+- Hình tượng tôn giáo | iconography | | F36
+- Gốm bị đập trong lễ | ritual pottery destruction | Lễ Lửa Mới Aztec | F36
+## Thần thoại học so sánh | comparative mythology | So thần thoại các dân tộc để tìm điểm chung | F25
+### Trường phái | schools | | F25
+- Thuyết mặt trời | solar theory | Thần thoại là chuyện mặt trời méo đi | F25
+- Ba chức năng Ấn - Âu | tripartite ideology | Georges Dumézil | F25
+- Đối lập nhị phân | binary oppositions | Claude Lévi-Strauss | F25
+- Hình thái truyện cổ | Vladimir Propp | Chuỗi sự kiện cố định | F25
+- Hành trình một anh hùng | monomyth | Joseph Campbell | F25
+- Nguyên mẫu | archetypes | Carl Jung | F25
+- Huyền thoại và nghi lễ | myth and ritual | | F25
+- Thuyết gốc Babylon | Panbabylonism | | F25
+- Cây phả hệ thần thoại | mythological phylogenies | | F25
+- Thuyết thần là người xưa | Euhemerus | | F12
+- Bệnh so sánh quá đà | parallelomania | | F25
+### Mô-típ chung | motifs | | F25
+- Sáng thế | creation myth | | F25
+- Trứng vũ trụ | cosmic egg | | F25
+- Nặn người từ đất | creation from clay | | F25
+- Trộm lửa | theft of fire | | F25
+- Đại hồng thuỷ | great flood | | F25
+- Thần chết rồi sống lại | dying god | | F25
+- Thân thần hoá thế giới | Pangu, Purusha, Ymir | Bàn Cổ, Purusha, Ymir | F25
+- Cây vũ trụ | cosmic tree | | F25
+- Rốn thế giới | navel of the world | Delphi | F25
+- Thần tối cao rút lui | deus otiosus | | F25
+- Thần trẻ chống thần già | younger, older gods | | F25
+- Đánh rồng hỗn mang | Chaoskampf | | F25
+- Rắn cắn đuôi | Ouroboros | | F25
+- Âm phủ | underworld | | F25
+- Tận thế | end of the world | Ragnarök, Kali Yuga | F25
+- Cặp người đầu tiên | primordial couple | Phục Hy và Nữ Oa... | F25
+- Hỗn mang ban đầu | primordial chaos | Hỗn Độn, Ginnungagap | F25
+## Folklore học (văn hoá dân gian) | folklore studies | Nghiên cứu truyện, tục, tín ngưỡng truyền miệng | F26
+### Lý thuyết và phương pháp | methods | | F26
+- Phương pháp địa lý - lịch sử | Finnish method | Tìm bản gốc từ các dị bản | F26
+- Bảng loại truyện Aarne–Thompson | Aarne–Thompson index | | F26,F25
+- Bảng mô-típ Thompson | Motif-Index | | F26,F25
+- Luật tự sửa | Law of Self-Correction | Walter Anderson | F26
+- Chức năng luận của Bascom | functionalism | | F26
+- Đọc theo phân tâm học | Alan Dundes | | F26
+- Nghiên cứu trình diễn | performance studies | Richard Bauman | F26
+- Folklore giả | fakelore | Richard Dorson | F26
+- Folklore hoá | folklorism | Hermann Bausinger | F26
+- Folklore ứng dụng | public, applied folklore | | F26
+- Volkskunde | Volkskunde | Ngành dân gian học Đức | F26
+### Thể loại | genres | | F26
+- Truyện cổ tích | fairy tale | | F26
+- Truyện dân gian | folk tale | | F26
+- Ngụ ngôn | fable | | F26
+- Tục ngữ | proverb | | F26
+- Sử thi | epic poem | | F26
+- Dân ca | folk song | | F26
+- Tục lệ | custom | | F26
+- Khóc tang Ireland | keening | | F26
+### Tổ chức và văn kiện | organizations | | F26
+- Hội Folklore Anh | Folklore Society | Lập năm 1878 | F26
+- Hội Folklore Mỹ | American Folklore Society | Lập năm 1888 | F26
+- Công ước di sản phi vật thể 2003 | UNESCO | | F26
+## Nghiên cứu huyền bí học phương Tây | study of Western esotericism | Ngành sử học nghiên cứu Hermes giáo, Kabbalah, hội kín | F16
+### Cách định nghĩa | models | | F16
+- Sáu đặc điểm của Faivre | Antoine Faivre | | F16
+- Tri thức bị loại bỏ | rejected knowledge | Hanegraaff | F16
+- Tri thức cao hơn | higher knowledge | von Stuckrad | F16
+- Thế giới còn huyền diệu | enchantment | | F16
+- Gnosis của Versluis | Arthur Versluis | | F16
+- Bất khả tri phương pháp | methodological agnosticism | | F16
+### Dòng được nghiên cứu | currents | | F16
+- Hermes giáo | Hermeticism | | F16
+- Ngộ đạo giáo | Gnosticism | | F16
+- Tân Plato | Neoplatonism | | F16
+- Thuật mời thần | theurgy | | F16
+- Kabbalah | Kabbalah | | F16
+- Kabbalah Kitô giáo | Christian Kabbalah | | F16
+- Phái Paracelsus | Paracelsianism | | F16
+- Hoa Hồng Thập Tự | Rosicrucianism | | F16
+- Hội Tam Điểm | Freemasonry | | F16
+- Thuyết Mesmer | Mesmerism | | F16
+- Thông linh học | Spiritualism | | F16
+- Huyền bí thuật | occultism | | F16
+- Chủ nghĩa Truyền thống | Traditionalism | | F16
+- Phái Martin | Martinism | | F16
+- Hội Thông Thiên Học | Theosophical Society | | F16
+- Hội Bình Minh Vàng | Golden Dawn | | F16
+- Thelema | Thelema | | F16
+- Wicca | Wicca | | F16
+- Ma thuật hỗn mang | chaos magick | | F16
+- Thời Đại Mới | New Age | | F16
+### Hội, tạp chí, ghế giáo sư | institutions | | F16
+- Hội châu Âu ESSWE | ESSWE | | F16
+- Hội Bắc Mỹ ASE | ASE | | F16
+- Tạp chí Aries | Aries | | F16
+- Ghế giáo sư ở Paris | École pratique des hautes études | Từ năm 1965 | F16
+- Ghế giáo sư ở Amsterdam | History of Hermetic Philosophy | Từ năm 1999 | F16
+- Trung tâm ở Exeter | Exeter | Từ năm 2005 | F16
+- Viện Warburg | Warburg Institute | | F16
+## Tâm lý học siêu cá nhân | transpersonal psychology | Nghiên cứu trải nghiệm vượt cái tôi; bị phê là thiếu chặt chẽ khoa học | F15
+### Lý thuyết và người lập | theories | | F15
+- Lực lượng thứ tư | fourth force | Abraham Maslow | F15
+- Stanislav Grof | | Người cùng sáng lập | F15
+- Anthony Sutich | | Người lập tạp chí | F15
+- Mô hình phát triển của Wilber | Ken Wilber | Sau gọi là tích hợp | F15
+- Mô hình của Washburn | Michael Washburn | | F15
+- Vấn đề tôn giáo hoặc tâm linh trong DSM | religious or spiritual problem | Lukoff, Lu đề xuất | F15
+- Phong trào tiềm năng con người | Human Potential Movement | | F15
+### Phương pháp và nhánh | methods | | F15
+- Trị liệu siêu cá nhân | transpersonal psychotherapy | | F15
+- Tâm thần học siêu cá nhân | transpersonal psychiatry | | F15
+- Nhân học siêu cá nhân | transpersonal anthropology | | F15
+- Thở toàn hướng | holotropic breathwork | Cách gây biến đổi ý thức | F28
+- Chánh niệm | mindfulness | | F15
+### Tổ chức và tạp chí | organizations | | F15
+- Hội Tâm lý học Siêu cá nhân | ATP | Lập năm 1972 | F15
+- Viện Tâm lý học Siêu cá nhân | nay là Sofia University | Lập năm 1975 | F15
+- Viện Esalen | Esalen | Mỹ | F15
+- Viện Tích hợp | Integral Institute | Lập năm 1998 | F15
+- Đại học Naropa | Naropa University | Mỹ | F15
+- Viện CIIS | California Institute of Integral Studies | Mỹ | F15
+- Tạp chí Tâm lý học Siêu cá nhân | Journal of Transpersonal Psychology | Từ năm 1969 | F15
+## Nghiên cứu ý thức và trạng thái biến đổi ý thức | altered states of consciousness | Nghiên cứu mơ, thiền, xuất thần, thôi miên | F28
+### Trạng thái | states | | F28
+- Mơ | dreaming, REM | | F28
+- Thôi miên | hypnosis | | F28
+- Trạng thái thiền | meditative states | | F28
+- Xuất thần | ecstatic state | | F28
+- Trạng thái huyền nhiệm | mystic state | | F28
+- Đỉnh cao cảm nghiệm | peak experience | | F28
+- Tan biến cái tôi | ego dissolution | | F28
+- Phân ly | dissociation | | F28
+- Trạng thái do chất gây ảo giác | psychedelic state | Chỉ ghi tên đề tài nghiên cứu | F28
+### Con đường được nghiên cứu | induction | Chỉ ghi tên, không hướng dẫn | F28
+- Trống sa man | shamanic drumming | | F28
+- Múa xuất thần | ecstatic dance | | F28
+- Tĩnh cư trong bóng tối | dark retreat | | F28
+- Cắt cảm giác | sensory deprivation | | F28
+- Nhịn ăn, thiếu ngủ | fasting, sleep deprivation | Có hại nếu quá mức | F28
+- Bí lễ Eleusis | Eleusinian Mysteries | | F28
+- Nghi lễ Dionysus | rites of Dionysus | | F28
+### Cách phân loại | classifications | | F28
+- Năm nhóm của Vaitl | Vaitl | | F28
+- Ba chiều của Dittrich | Dittrich | | F28
+- Bốn chế độ của Winkelman | Winkelman | | F28
+- Trạng thái rời rạc của Tart | Charles Tart | | F28
+- Trục kích thích và thư giãn của Fischer | ergotropic, trophotropic | | F28
+- Não hỗn độn | entropic brain | Carhart-Harris | F28
+- Định nghĩa của Ludwig | Ludwig 1966 | | F28
+- Thang tan biến cái tôi | Ego-Dissolution Inventory | | F28
+## Tử học | thanatology | Nghiên cứu cái chết, tang lễ, đau buồn | F27
+### Nhánh | branches | | F27
+- Xã hội học về cái chết | sociology of death | | F27
+- Nhân học về cái chết | cultural anthropology | | F27
+- Giáo dục về cái chết | death education | | F27
+- Tham vấn tang chế | grief counseling | | F27
+- Âm nhạc bên giường người hấp hối | music thanatology | | F27
+- Chăm sóc giảm nhẹ | palliative care | | F27
+- Chăm sóc cuối đời | hospice care | | F27
+- Lão khoa | gerontology | | F27
+### Lý thuyết | theories | | F27
+- Năm giai đoạn đau buồn | Kübler-Ross | Bị một số nhà tử học tranh cãi | F27
+- Cái chết đẹp | good death | | F27
+- Nỗi sợ chết | fear of death | | F27
+- Chối bỏ cái chết | denial of death | | F27
+### Tổ chức và tạp chí | organizations | | F27
+- Hội Giáo dục và Tham vấn về Cái chết | ADEC | Mỹ | F27
+- Tạp chí Death Studies | Death Studies | | F27
+- Tạp chí Omega | Omega | | F27
+- Tạp chí Mortality | Mortality | | F27
+## Dân tộc y học | ethnomedicine | Nghiên cứu cách chữa bệnh truyền thống các dân tộc; không thay điều trị y tế | F34
+### Ngành liên quan | related fields | | F34
+- Nhân học y tế | medical anthropology | | F34
+- Thực vật dân tộc học | ethnobotany | | F34
+- Dược lý dân tộc học | ethnopharmacology | | F34
+- Dược liệu học | pharmacognosy | | F34
+- Thực vật trị liệu | phytotherapy | | F34
+- Dược lý ngược | reverse pharmacology | Từ bài thuốc cũ tìm hoạt chất | F34
+- Phân loại học dân gian | ethnotaxonomy | | F34
+- Chữa bằng côn trùng | entomotherapy | | F34
+## Tôn giáo học và nghiên cứu tín ngưỡng ở Việt Nam | religious studies in Vietnam | Ngành nghiên cứu tôn giáo trong nước, có viện và tạp chí riêng | F31,F32
+### Cơ quan và tạp chí | institutions | | F31,F32
+- Ban Khoa học về tôn giáo | | Năm 1991 | F32
+- Trung tâm Nghiên cứu Tôn giáo | | | F32
+- Viện Nghiên cứu Tôn giáo | | Thuộc Viện Hàn lâm KHXH Việt Nam | F31
+- Viện Nghiên cứu Tín ngưỡng Tôn giáo | | Học viện Chính trị Quốc gia Hồ Chí Minh | F31
+- Tạp chí Nghiên cứu Tôn giáo | | Số 1 ra tháng 9/1999 | F31
+- Tạp chí Công tác tôn giáo | | | F31
+### Hướng nghiên cứu | research areas | | F31,F32
+- Tôn giáo học Mác-xít | | | F31
+- Lịch sử tư tưởng về tôn giáo | | | F31
+- Đường lối, chính sách tôn giáo | | | F31
+- Quan hệ Nhà nước và Giáo hội | | | F31
+- Hiện tượng tôn giáo mới (đạo lạ) | | | F31,F32
+- Tôn giáo nội sinh Nam Bộ | | | F31
+- Nguồn lực tôn giáo | | | F31
+- Sinh thái học tôn giáo | | | F31
+- Hình thái học lễ hội | | | F31
+- Không gian thiêng | | | F31
+- Cá thể hoá niềm tin | | | F31
+- Phân biệt tín ngưỡng với tôn giáo | | | F32
+- Đạo thờ Tổ tiên | | Tổ nước, tổ làng, tổ họ | F32
+- Đạo Mẫu | | | F31
+- Thờ Tam phủ, Tứ phủ | | | F32
+- Thành hoàng làng | | | F31,F32
+- Thờ thần bản mệnh | | | F32
+- Thờ Trời | | | F32
+- Mê tín dị đoan, hủ tục | | Đề tài phân định trong ngành | F32
+### Học giả tiêu biểu | scholars | | F31,F32
+- Đặng Nghiêm Vạn | | Coi thờ tổ tiên là đạo dân tộc | F31,F32
+- Đỗ Quang Hưng | | | F31
+- Ngô Đức Thịnh | | | F31
+- Nguyễn Duy Hinh | | | F31
+- Nguyễn Hồng Dương | | Viện trưởng 2007–2012 | F32
+- Nguyễn Đức Lữ | | | F31
+- Nguyễn Quốc Tuấn | | | F31
+- Léopold Cadière | L. Cadière | Được dẫn trong công trình ngành | F32
+! https://en.wikipedia.org/wiki/List_of_paranormal_topics | không tồn tại (đã dùng F6, F7, F8, F9, F10 thay)
+! https://thesaigontimes.vn/?p=1143912 | không đọc được robots.txt
+! Britannica | tìm không ra trang về giả khoa học, chưa mở được trang nào
+? Danh sách y học thay thế, phần chữ D đến L và N đến S | trang lưu bản cắt, thiếu các chữ này; bù bằng F1
+? Sinh trắc vân tay là giả khoa học | chưa mở được bài nào có nhà khoa học nói thẳng; chỉ ghi bài quảng bá không dẫn nghiên cứu
+? Bộ Y tế nói về nhân điện | chưa thấy nguồn; chỉ có bài VnExpress về một vụ
+? Tang lễ học | chưa thấy nguồn gọi là ngành riêng; đã để trong tử học và khảo cổ mai táng

@@ -1,0 +1,552 @@
+@ U1 | Vietnam Law Magazine: The Bru-Van Kieu | https://vietnamlawmagazine.vn/the-bru-van-kieu-4305.html | nhà nước
+@ U2 | Vietnam Law Magazine: Xinh Mun ethnos, customs and practices | https://vietnamlawmagazine.vn/xinh-mun-ethnos-%E2%80%93-its-customs-and-practices-4274.html | nhà nước
+@ U3 | Vietnam Law Magazine: Unique cultural customs of Chu Ru | https://vietnamlawmagazine.vn/unique-cultural-customs-of-chu-ru-ethnic-group-4300.html | nhà nước
+@ U4 | Vietnam Law Magazine: Customs, practices and folk laws of Chut | https://vietnamlawmagazine.vn/customs-practices-and-folk-laws-of-chut-ethnos-4313.html | nhà nước
+@ U5 | Vietnam Law Magazine: The Chut ethnic minority | https://vietnamlawmagazine.vn/the-chut-ethnic-minority-4258.html | nhà nước
+@ U6 | Vietnam Law Magazine: The Cong families and traditions | https://vietnamlawmagazine.vn/the-cong-families-and-traditions-6231.html | nhà nước
+@ U7 | Vietnam Law Magazine: Taboos of the La Ha | https://vietnamlawmagazine.vn/taboos-of-the-la-ha-4154.html | nhà nước
+@ U8 | Vietnam Law Magazine: La Ha ethnicity | https://vietnamlawmagazine.vn/la-ha-ethnicity-its-customs-practices-and-folk-laws-4204.html | nhà nước
+@ U9 | Vietnam Law Magazine: New Year festival of the Bo Y | https://vietnamlawmagazine.vn/new-year-festival-of-the-bo-y-5281.html | nhà nước
+@ U10 | Báo Nhân Dân: Lễ bỏ mả của người Ra Glai | https://nhandan.vn/le-bo-ma-cua-nguoi-ra-glai-post268878.html | nhà nước
+@ U11 | Báo Sài Gòn Giải Phóng: Người Cor ăn Tết ngã rạ | https://www.sggp.org.vn/nguoi-cor-an-tet-nga-ra-post461207.html | nhà nước
+@ U12 | Cổng du lịch Vietnamtourism.com: Đám tang Việt Nam | https://www.vietnamtourism.com/vi/dam-tang-viet-nam-truyen-thong-tuc-le-de-tang-va-nhung-dieu | tổ chức
+@ U13 | Luật Minh Khuê: Lời dẫn chương trình tang lễ | https://luatminhkhue.vn/loi-dan-chuong-trinh-tang-le-va-kich-ban-to-chuc-tang-le.aspx | tổ chức
+@ U14 | Ủy ban Nhà nước về người Việt Nam ở nước ngoài: Lễ tục đám cưới | https://scov.gov.vn/ban-sac-van-hoa/tu-dien-van-hoa/le-tuc-tieu-bieu-cua-dam-cuoi-viet-nam.html | nhà nước
+@ U15 | Hello Bacsi: Vì sao bà đẻ kiêng quét nhà | https://hellobacsi.com/community/suc-khoe-phu-nu/vi-sao-ba-de-kieng-quet-nha-quan-niem-o-cu-kieng-quet-nha-co-dung-khong/ | tổ chức
+@ U16 | Tạp chí Nghiên cứu Tôn giáo: bài về Bửu Sơn Kỳ Hương | https://vjol.info.vn/rsr/article/download/85488/72667 | học thuật
+@ U17 | Phật giáo Khất sĩ (Thư viện Hoa Sen) | https://thuvienhoasen.org/images/file/f-CmKM4u1ggQABxO/phat-giao-khat-si.pdf | tổ chức
+@ U18 | Champa.one: Acar Awal Bani | https://champa.one/files/Linh%20Tinh2/acar_awal_bani.pdf | tổ chức
+@ U19 | Tạp chí Nghiên cứu Tôn giáo: tín ngưỡng, nghi lễ Chăm | https://vjol.info.vn/nctg/article/download/126491/103825/ | học thuật
+@ U20 | Wikipedia: Traditional Cambodian medicine | https://en.wikipedia.org/wiki/Traditional_Cambodian_medicine | Wikipedia
+@ U21 | Wikipedia: Achar (Buddhism) | https://en.wikipedia.org/wiki/Achar_(Buddhism) | Wikipedia
+@ U22 | Tạp chí Nghiên cứu Tôn giáo: thờ mẹ sinh sản, Then, Pụt | https://vjol.info.vn/rsr/article/download/23852/20392 | học thuật
+@ U23 | ĐH KHXH&NV TP.HCM: Mấy nét đặc sắc của tín ngưỡng dân gian Nam Bộ | https://hcmussh.edu.vn/static/document/MaynetdacsaccuaTNDGNB.pdf | học thuật
+@ U24 | Tạp chí Phát triển KH&CN, ĐHQG-HCM: các ông đạo Nam Bộ | https://ssh.vnuhcmjournal.com.vn/index.php/ssh/article/download/992/1359 | học thuật
+@ U25 | VnExpress: Câu hỏi ở chùa Ba Vàng | https://vnexpress.net/cau-hoi-o-chua-ba-vang-3898894.html | tổ chức
+@ U26 | RFA: Tổ cải lương là ai và thờ Tổ từ bao giờ | https://www.rfa.org/vietnamese/news/programs/TraditionalMusic/traditional-music-09052014-nm-09052014121539.html | tổ chức
+@ U27 | Wikipedia: Ghosts in Vietnamese culture | https://en.wikipedia.org/wiki/Ghost_in_Vietnam | Wikipedia
+@ U28 | VnExpress: Người Raglai ăn Tết đầu lúa (đọc tên bài trong kết quả tìm) | https://vnexpress.net/nguoi-raglai-an-tet-dau-lua-4231753.html | tổ chức
+@ U29 | HoaTieu: Lễ tạ Thổ công cuối năm (đọc tên bài trong kết quả tìm) | https://hoatieu.vn/tai-lieu/le-ta-tho-cong-cuoi-nam-206131 | tổ chức
+@ U30 | FPT Shop: Văn khấn giao thừa (đọc tên bài trong kết quả tìm) | https://fptshop.com.vn/tin-tuc/for-gamers/van-khan-giao-thua-215504 | tổ chức
+@ U31 | Luật Minh Khuê: Văn khấn Thổ Công, Thần Tài (đọc tên bài trong kết quả tìm) | https://luatminhkhue.vn/van-khan-cung-tho-cong-than-tai-mung-1-va-ngay-ram.aspx | tổ chức
+@ U32 | Báo Mới: Văn khấn thần linh mùng 1 Tết (đọc tên bài trong kết quả tìm) | https://baomoi.com/van-khan-than-linh-ngay-mung-1-tet-nguyen-dan-c48297195.epi | tổ chức
+@ U33 | Báo Đầu tư: Văn khấn gia tiên mùng 1 Tết (đọc tên bài trong kết quả tìm) | https://baodautu.vn/bai-van-khan-cung-gia-tien-ngay-mung-1-tet-d58178.html | tổ chức
+# Bổ sung tín ngưỡng, phong tục và tổ chức ở Việt Nam
+## Tín ngưỡng các dân tộc (bổ sung chi tiết) |  | Thần, lễ và kiêng kỵ của từng dân tộc | U1,U2,U3,U4,U6,U7,U9,U10,U11
+### Người Ra Glai | Raglai |  | U10,U28
+- Tết đầu lúa |  |  | U28
+- Lễ bỏ mả của người Ra Glai |  | nhiều phần lễ, có rước Kagor | U10
+-- Lễ bầu chủ nhang |  | chọn ba người điều hành nghi thức | U10
+-- Lễ dặn hồn mả |  |  | U10
+-- Cúng Kagor | Kagor |  | U10
+-- Lễ đập heo, đập gà |  |  | U10
+-- Cúng mời hồn mả về nhà ăn cơm |  |  | U10
+-- Lễ dứt đứt |  |  | U10
+-- Cúng cơm sáng |  |  | U10
+-- Lễ chia của |  |  | U10
+-- Lễ tiễn Kagor |  |  | U10
+-- Rước Kagor đến nhà mồ |  |  | U10
+- Thuyền Kagor | Kagor | thuyền gỗ trang trí trên nóc nhà mồ | U10
+- Chủ nhang |  | người điều hành lễ bỏ mả | U10
+- Vật thiêng dẫn hồn |  |  | U10
+- Vật thiêng giữ hồn người chết |  |  | U10
+- Nhà mồ và trụ nhà mồ Ra Glai |  |  | U10
+### Người Chu Ru | Chu Ru |  | U3
+- Thần đập nước | Bo Mung | thần quan trọng nhất, cúng dê, ngựa | U3
+- Thần mương | Ro Bong | thần trong lễ làm ruộng | U3
+- Thần lúa Chu Ru | Khau Doong | thần trong lễ làm ruộng | U3
+- Cây thần của làng | Yang Wer | cây có vị thần mạnh trú ngụ | U3
+- Hình nhân gỗ dâng Yang Wer |  | lễ vật dâng cây thần | U3
+- Yang gây bệnh | yang | tin là nguyên nhân mọi bệnh | U3
+- Thầy cúng làng Chu Ru |  | người quan trọng thứ hai trong làng | U3
+- Già làng chủ lễ Chu Ru |  | chủ trì mọi lễ chung | U3
+- Lễ cúng tổ tiên Chu Ru |  | mổ trâu, bò; nhà không có bàn thờ | U3
+- Lễ cúng ở nghĩa địa |  | lập bàn thờ cho người mất | U3
+- Lễ hội bắt chồng | Husband-catching festival |  | U3
+- Lễ trao nhẫn và vòng |  | ông mối trao cho chú rể | U3
+- Góa phụ để tang một năm |  | hết tang mới được tái giá | U3
+### Người Co | Cor |  | U11
+- Tết ngã rạ |  |  | U11
+- Lễ cúng cơm mới của người Co |  |  | U11
+- Lễ cúng xuống giống |  |  | U11
+- Lễ cúng cầu mưa của người Co |  |  | U11
+- Lễ cúng khi chim, chuột phá lúa |  |  | U11
+- Lễ đâm trâu của người Co |  |  | U11
+- Lao động phép ngoài rẫy |  |  | U11
+- Đấu chiêng |  |  | U11
+- Thần giữ giống lúa | Mo Hwýt |  | U11
+- Thần phù hộ lúa tốt | Mo Crai |  | U11
+- Bà Chúa Ngọc của người Co |  |  | U11
+- Ma Ga Ru |  | mỗi nhà góp bánh khi cúng | U11
+- Ma hàng |  |  | U11
+- Ma Trầu |  |  | U11
+- Ma Quế |  |  | U11
+- Ma suối, ma đồi |  |  | U11
+- Ma tốt, ma xấu |  |  | U11
+- Dời Tết khi có người mất |  | lùi khoảng 7 ngày | U11
+- Ăn phép thịt chuột |  | chuột cúng để đến hôm sau | U11
+### Người Bru - Vân Kiều | Bru-Van Kieu |  | U1
+- Điềm mộng chọn đất |  | mộng xấu thì bỏ đất đó | U1
+- Cột thờ ma nhà |  | dựng đầu tiên, không bao giờ thay | U1
+- Rưới nước lên cột thiêng |  | trưởng họ khấn tổ tiên rồi rưới | U1
+- Lễ vào nhà mới Bru - Vân Kiều |  | trưởng họ vào trước, giữ lửa ba đêm | U1
+- Nước ngâm gỗ trầm |  | rưới khi vào nhà mới | U1
+- Đốt tre đuổi tà |  | đốt, đập tre vào cột đêm đầu | U1
+- Lễ trải chiếu |  | vợ và con trai cả trải trước | U1
+- Kiêng nóc nhà chĩa vào nhau |  |  | U1
+- Lễ vật kiếm và nồi đồng |  | đồ dạm hỏi cho nhà gái | U1
+- Tục trao kiếm |  | chuôi phải quay về người nhận | U1
+- Cắm kiếm vào bếp |  | nhà gái rưới nước lên kiếm | U1
+- Rượt đuổi đoàn rước dâu |  | trai nhà gái chạy theo rồi tiễn | U1
+- Cô dâu rửa chân, nhóm lửa |  | lễ khi về nhà chồng | U1
+- Bốn chiếc bát nhận rể |  | nhà gái mang về | U1
+- Mổ lợn cúng tổ tiên ngày cưới |  |  | U1
+- Đòi của | Doi cua | họ nhà gái xin quà nhà trai | U1
+- Vai trò cậu bên mẹ |  | bàn việc cưới với hai nhà | U1
+### Người Chứt | Chut |  | U4,U5
+- Cha của làng | Pu caven | người chủ trì cúng lễ | U4,U5
+- Người coi sóc núi rừng | Cham Ru | danh xưng vai trò tâm linh của Pu caven | U4
+- Bô lão giúp việc cúng | Ngai Kamac | bàn việc lễ và việc làng | U4
+- Thần rừng của người Chứt |  | vị thần cao nhất | U5
+- Thần suối, thần khí, thần đất |  | các thần bậc dưới | U5
+- Vua bếp và hoàng hậu bếp |  | thần trú trong nhà | U5
+- Lễ cúng thần lúa của người Chứt |  |  | U5
+- Lễ gieo hạt của người Chứt |  | lễ chung của làng | U5
+- Lễ thu hoạch của người Chứt |  | lễ chung của làng | U5
+- Lễ tạ tội với tổ tiên và thần bếp |  | làm khi loạn luân, ngoại tình | U4
+- Trưởng họ giữ việc thờ |  | truyền cho em rồi đời sau | U4,U5
+- Bó củi tỏ tình |  | lời ngỏ, nhà gái nhận hoặc từ chối | U5
+- Thịt khỉ khô trong lễ cưới |  | lễ vật chính ở nhà gái | U5
+- Lạy cha mẹ xin ở riêng |  |  | U5
+- Lễ mừng bếp mới |  | thiếu lễ tin là sinh bệnh | U5
+- Chòi đẻ trong rừng |  | sản phụ sinh một mình | U5
+- Xông hơi đá nóng sau sinh |  | nung đá rồi dội nước | U5
+- Đón mẹ con về nhà |  | sau bảy ngày | U5
+### Người Bố Y | Bo Y |  | U9
+- Tết Nguyên đán Bố Y |  | ba ngày, cúng tổ tiên và thần | U9
+- Tết rằm tháng Giêng Bố Y | Sip ha |  | U9
+- Tết ngày 30 tháng Giêng | Chenh dap |  | U9
+- Tết mùng 3 tháng Ba Bố Y | Chenh xam |  | U9
+- Tết mùng 5 tháng Năm Bố Y | Toan vu |  | U9
+- Tết mùng 6 tháng Sáu Bố Y | Chenh xoc |  | U9
+- Tết rằm tháng Bảy Bố Y | Chenh xip phay |  | U9
+- Tết cơm mới Bố Y | Chenh o mua |  | U9
+- Xem chân gà trống |  | đoán vận nhà ngày mùng hai | U9
+- Lễ tiết gà |  | tiết, lông gà và giấy tiền | U9
+- Cúng thần bếp nửa đêm giao thừa |  | dâng bánh khoai | U9
+- Thánh mẫu của người Bố Y | Holy mother | thờ ở bàn riêng | U9
+- Xôi nhuộm đỏ |  | lễ vật cho lễ lớn nhất | U9
+- Cúng chay sáng mùng một |  | đậu phụ và món chay | U9
+- Mua tỏi lấy may |  | mua trước Tết | U9
+- Xông đất của người Bố Y |  | chọn người khỏe, khôn khéo | U9
+- Cho trâu bò ăn bánh Tết |  | bánh bọc rơm hoặc cỏ | U9
+- Kiêng phụ nữ bày mâm giao thừa |  |  | U9
+- Kiêng sát sinh, ăn thịt mùng một |  |  | U9
+- Kiêng quét nhà ba ngày Tết |  |  | U9
+- Kiêng làm vỡ đồ dịp Tết |  |  | U9
+- Kiêng đi chúc Tết khi nhà có người ốm, mất |  | tính trong năm trước | U9
+### Người Cống | Cong |  | U6
+- Tết ngô | Que La Loong | trai gái hát múa ở Mường Tè | U6
+- Họ Chảo kiêng ăn chim cắt | Chao |  | U6
+- Họ Lý kiêng ăn sóc | Ly |  | U6
+- Họ Hù kiêng ăn hổ | Hu |  | U6
+- Thờ tổ tiên theo từng họ |  | mỗi họ có cách riêng | U6
+- Lập bàn thờ khi mới cưới |  |  | U6
+- Cậu ruột chủ trì đám cưới cháu gái |  |  | U6
+- Quà cầu con của cậu |  | gà trống, gà mái, hạt giống, khoai sọ | U6
+### Người Xinh Mun | Xinh Mun |  | U2
+- Bói thanh tre chọn đất nhà | Kho sinh | gập theo từng người trong nhà | U2
+- Lễ mừng nhà mới Xinh Mun |  | cả nhà ngồi ăn trên cọc giữa | U2
+- Cậu dựng cột cái và bếp |  |  | U2
+- Giữ lửa bếp suốt lễ nhà mới |  |  | U2
+- Bắn súng báo tang của người Xinh Mun |  | báo cho ma và hàng xóm | U2
+- Ném đá bếp vào bàn thờ |  | con trai người mất làm | U2
+- Con rể cầm đuốc, đốt hai đống lửa |  | để ngăn tà | U2
+- Con rể đi quanh thi hài năm vòng |  |  | U2
+- Bói trứng chọn đất mộ |  | trứng vỡ là đất được nhận | U2
+- Vung củi cháy và dao đuổi tà |  | con trai làm khi đưa tang | U2
+- Lót củi gỗ trong huyệt |  |  | U2
+- Cắt tóc đặt trước mộ |  | vợ hoặc chồng và con rể | U2
+- Nhóm lại lửa sau tang |  | con rể dập lửa cũ, nhóm mới | U2
+- Con rể được miễn kiêng trong tang |  |  | U2
+- Lễ cơm mới Xinh Mun |  | cúng ở nhà anh cả | U2
+- Lễ đặt tên và đổi tên |  | hay ốm thì đổi tên | U2
+- Tên chung của vợ chồng |  | đặt khi ở rể | U2
+- Cấm chị vợ, em chồng theo thứ bậc |  | chỉ được lấy em vợ, chị dâu góa | U2
+### Người La Ha | La Ha |  | U7,U8
+- Thần làng Khun Cha | Khun Cha | cầu mùa tốt, làng khỏe | U7
+- Thần làng Khun Uông | Khun Uong | thờ cùng Khun Cha | U7
+- Lễ cúng thần làng La Ha |  | có trước năm 1954 | U7
+- Ma nhà của người La Ha | ma nha, kda lon | cha mẹ đã mất của chủ nhà | U7,U8
+- Ma ruộng nương | kda bong | trông coi hoa màu | U8
+- Thay phên thờ ma cha |  | tưởng nhớ cha đã mất | U8
+- Lễ đưa vợ về nhà chồng | thu ma phu |  | U7,U8
+- Làm lễ đưa dâu cho cha mẹ đã mất | thu ma phu | để đoàn tụ ở thế giới bên kia | U7
+- Lễ cưới nhỏ của góa phụ | thu coi pong | chồng mới báo hồn chồng cũ | U7
+- Tiền mua vợ | nang kha pom | nộp cho cha mẹ vợ | U8
+- Lễ xuân tạ ơn cha mẹ |  | tạ công sinh thành | U8
+- Lễ kết anh em của người không con |  | dâng gà, rượu, khoai sọ, bí đỏ | U7
+- Giã cối không sau khi chôn |  | tin là chặn tà vào nhà | U7
+- Kiêng đun củi cả ba phía kiềng |  |  | U7
+- Kiêng quay quai nồi ra cửa |  | hướng nằm của người chết | U7
+- Kiêng mang rau, thịt sống qua cửa phụ nữ |  | chỉ làm khi có tang | U7
+- Đầu xà và đầu nằm quay về núi |  |  | U7
+- Hồn vợ ở với chồng đầu |  |  | U7
+## Hệ chức sắc và nghi lễ của người Chăm | Awal, Ahier | Hai nhánh Awal (Bàni) và Ahier (Bà-la-môn) | U18,U19
+### Chức sắc Chăm Awal, Bàni | Awal, Bani | giáo sĩ gọi chung là Acar | U18
+- Giáo sĩ Acar | Acar | tên chung của giáo sĩ Awal | U18,U19
+- Sư cả | Gru, Po Gru | đứng đầu thánh đường trong làng | U18
+- Hakim | Hakim | đứng đầu chức sắc, giỏi giáo luật | U18
+- Phó giáo cả | Naep | thay khi Hakim vắng | U18
+- Ahly | Ahly | giúp Hakim việc xã hội | U18
+- Thầy Imam của người Chăm | Imam | điều khiển lễ, hướng dẫn cầu nguyện | U18
+- Nhóm Imam 40 vị | Imam Pak pluh | chọn lọc nghiêm ngặt | U18
+- Thầy giảng Katip | Khotip, Katip | đọc bài giảng trên bục | U18
+- Thầy Madin | Madin, Tuan, Ustaz | lo lễ, dạy giáo lý | U18
+- Người gọi cầu nguyện | Bilal | dùng trong Hồi giáo Islam | U18
+### Nghi lễ và nơi thờ Awal |  |  | U18
+- Kakuh | Kakuh | lễ thờ phụng hằng ngày | U18
+- Sambah yang | Sambah yang | lễ thờ phụng hằng ngày | U18
+- Lễ thứ Sáu của người Awal |  | lễ chính hằng tuần | U18
+- Tháng chay Ramawan | Ramawan |  | U18,U19
+- Bài giảng Khutbah | Khutbah | đọc trong lễ thứ Sáu | U18
+- Tiếng gọi Bang | Bang | tiếng gọi cầu nguyện của Awal | U18
+- Nghi thức nhập đạo Awal | Tama Bani |  | U18
+- Thánh đường Bàni | Magik |  | U18
+- Nhà lễ tạm | Kajang | dựng bằng tre, gỗ, lá | U18,U19
+### Chức sắc Chăm Bà-la-môn | Ahier |  | U19
+- Chủ lễ Po Adhia | Po Adhia | chủ lễ cao cấp | U19
+- Chủ lễ phó Po Bac | Po Bac | thay chủ lễ trong lễ hỏa táng | U19
+- Thầy Basaih | Basaih | chủ trì nhiều lễ đền tháp | U19
+- Nữ trợ lễ Muk Pajau | Muk Pajau | phụ lễ cùng thầy Kadhar | U19
+- Người giữ đền tháp | Camanei |  | U19
+### Thầy cúng Chăm |  |  | U19
+- Thầy cúng đất | Gru urang | chủ trì lễ cúng đất | U19
+- Thầy cho người chết uống nước | Gru kaleng |  | U19
+- Bà Rija | Muk Rija | chủ trì lễ Éw Praok | U19
+-- Bà Rija bậc đầu | Muk Rija anâk |  | U19
+-- Bà Rija bậc cao | Muk Rija gru |  | U19
+- Thầy trống bậc cao nhất | Mâduen gru |  | U19
+- Thầy bóng Ka-ing | Ka-ing | phối hợp thầy trống trong lễ Rija | U19
+- Xuất thần giao tiếp với thần | Trun puec |  | U19
+### Thần Chăm | Yang |  | U19
+- Thần trời Chăm | Po Lingik | có trong thần thoại sáng thế | U19
+- Thần đất Chăm | Po Tanah Riya | có trong thần thoại sáng thế | U19
+- Po Kuk | Po Kuk | thần sáng thế | U19
+- Po Atmahekat | Po Atmahekat | thần tự sinh ra | U19
+- Po Aulua Huk | Po Aulua Huk | thần sinh từ cây Mosri | U19
+- Thần cha | Po Yang Amu | cặp với Po Inâ Nâgar | U19
+- Po Auluah | Po Auluah | thần gốc Hồi giáo, sinh muôn vật | U19
+- Po Nabi Mohamad | Po Nabi Mohamad | thần gốc Hồi giáo | U19
+- Po Ali | Po Ali | thần gốc Hồi giáo | U19
+- Thần phương hướng | Yang Dar Dik |  | U19
+- Po Klaong Garai | Po Klaong Garai | thần tháp ở Ninh Thuận | U19
+- Po Ramé | Po Ramé | thần tháp, vua được thờ | U19
+- Po Riyak | Po Riyak | người được thần hóa | U19
+- Po Tang Ahaok | Po Tang Ahaok | người được thần hóa | U19
+- Po Haniim Par | Po Haniim Par | người được thần hóa | U19
+- Po Ban Gana, Patra, Patri | Po Ban Gana, Patra, Patri | nhóm thần gốc Malaysia | U19
+- Thần đền tháp | Yang bimong-Kalan |  | U19
+- Thần làng Chăm | Yang klak |  | U19
+- Thần mới | Yang biruw | chịu ảnh hưởng Hồi giáo | U19
+- Po Ginuer Mantri | Po Ginuer Mantri | thần được xin phép mở cửa tháp | U19
+- Bò thiêng Kapil | Kapil | đưa hồn người chết lên trời | U19
+- Tổ tiên Po Praok | Po Praok Likei, Kamei | thờ trong lễ Éw Praok | U19
+- Tộc Cau | Kramukavamsa | tổ tiên vật tổ | U19
+- Tộc Dừa | Narikelavamsa | tổ tiên vật tổ | U19
+### Lễ cộng đồng Chăm |  |  | U19
+- Rija Praong | Rija Praong | lễ múa lớn | U19
+- Rija Dayep | Rija Dayep | lễ múa ban đêm | U19
+- Rija Patruh | Rija patruh | tấn phong bà Rija | U19
+- Rija hala auen | Rija hala auen | tấn phong, múa mừng bà Rija | U19
+- Lễ mở cửa tháp | Peh mbang yang |  | U19
+- Lễ cầu đảo Yuer Yang | Yuer Yang |  | U19
+- Lễ Cambur | Cambur | cúng ở tháp, làng và gia đình | U19
+- Lễ hiến trâu | Puis, Payak | dâng trâu cho thần | U19
+- Lễ cúng đất của người Chăm |  | đầu năm, xua tà, cầu an | U19
+- Lễ cúng tổ tiên Éw Praok | Éw Praok |  | U19
+- Éw muk kei | Ew muk kei | lễ tục truyền thống | U19
+### Tang lễ và nhập Kut |  |  | U19
+- Cho người chết uống nước | Laik aia |  | U19
+- Tắm cho người chết | Pamânei |  | U19
+- Khoác áo liệm lớn | Pambeng anguei |  | U19
+- Lễ hỏa táng Chăm | Ndam cuh |  | U19
+- Lễ giỗ Chăm | Cip padhi |  | U19
+-- Giỗ ngày hỏa táng | Ngap patrip talang |  | U19
+-- Giỗ tròn tháng đầu | Ngap patrip bak bilan |  | U19
+-- Giỗ năm sau | Ngap patrip klaoh thun |  | U19
+-- Giỗ trước khi nhập Kut | Ngap patrip palao |  | U19
+-- Giỗ cuối trước nhập Kut | Ngap patrip talang tapuen |  | U19
+- Lễ nhập Kut |  | đưa xương vào mộ đá họ mẹ | U19
+### Lễ nhập nghề thầy trống Mâduen | Mâduen |  | U19
+- Tắm nhập môn | Pahuel nik |  | U19
+- Ndung akaok | Ndung akaok | nghi thức quan trọng khi nhập môn | U19
+- Tấn phong Mâduen | Ngap noja patruh Mâduen |  | U19
+- Lên bậc Mâduen gru | Ngap noja tagok Mâduen gru |  | U19
+## Thầy pháp và người hành lễ Khmer | kru, achar | Thầy thuốc, thầy bói, thầy bùa, chủ lễ | U20,U21,U23
+### Các loại kru | Kru Khmer | tên theo sách về Campuchia | U20
+- Thầy thuốc lá | Kru thnam, Kru phsam thnam |  | U20
+- Thầy nắn xương | Kru bakbek, Kru ta chh'oeng |  | U20
+- Thầy bói Khmer | Kru teay |  | U20
+- Thầy bùa yêu | Kru sneh | làm bùa yêu, bùa may | U20
+- Thầy bói có thần riêng | Kru santhet |  | U20
+- Thầy phù thủy gây bệnh | Kru thmob | bị cho là gây bệnh | U20
+- Thầy đồng nhập xác | Kru chol rub, Kru baromei | đoán bệnh, trừ tà | U20
+- Thầy thuốc bậc cao | Kru pet | học lý thuyết, xưa trọng nhất | U20
+- Bà mụ vườn Khmer | Chhmab boran | có thần riêng dẫn dắt | U20
+- Thầy của thầy | Kru Khom | vẫn nối về tâm linh | U20
+- Bói bằng cách thổi | sdaoh phlum |  | U20
+- Rót nước qua linga | linga pouring | ở Prasat Chrey | U20
+### Các loại achar | Achar |  | U21
+- Achar wat | Achar wat |  | U21
+- Achar yogi | Achar yogi |  | U21
+- Achar khmaoch | Achar khmaoch |  | U21
+- Achar kar | Achar kar |  | U21
+- Achar thom | Achar thom |  | U21
+- Achar rong | Achar rong |  | U21
+- Achar kamathan | Achar kamathan |  | U21
+- Bopachar | Bopachar |  | U21
+- Oteachar | Oteachar |  | U21
+- Nisayachar | Nisayachar |  | U21
+- Thomachar | Thomachar |  | U21
+- Hotachar | Hotachar |  | U21
+- Hora | Hora |  | U21
+- Mongol tepeachar | Mongol tepeachar |  | U21
+- Smot | Smot |  | U21
+- Pre rup | Pre rup |  | U21
+- Thvoeu bon banchho sema | Thvoeu bon banchho sema |  | U21
+### Người hành nghề Khmer ở Nam Bộ |  |  | U23
+- Thầy pháp Khmer | Krou | chữa bệnh bằng pháp thuật | U23
+- Người lên đồng Khmer | Rup | thần nhập để trả lời | U23
+- Người làm thư, yểm | Thmup | biết bùa chú, yểm trù | U23
+- Acha phum sóc | Acha | lo đời sống lễ nghi của dân làng | U23
+- Tổ tiên Arak | Arak | tổ tiên trong tín ngưỡng Khmer | U23
+- Néak Ta Khlang Meoun | Néak Ta Khlang Meoun | thầy pháp hy sinh, được thờ | U23
+- Cúng Néak Ta đầu mùa mưa |  | cầu mưa thuận gió hòa | U23
+- Bôi máu vật tế lên đá |  | nghi thức cúng Néak Ta | U23
+- Xin nước phép ở miếu Néak Ta |  | nước để qua đêm trong miếu | U23
+## Then, Pụt và bói của người Tày, Nùng, Thái |  | Các dòng thầy cúng và mẹ sinh sản | U22
+### Bói và tìm vía |  |  | U22
+- Bói trứng Nàng Sáy | Nàng Sáy | người Tày hỏi nàng qua quả trứng | U22
+- Bói gà của người Việt cổ | Việt vu | có trong sử Hán | U22
+- Gạo vía | Khẩu Khoăn | bát hương có trứng gà, hình nhân | U22
+- Áo vía | Sửa Khoăn | túi thu vía cho gia đình | U22
+- Vía lạc |  | tin là gây ốm, phải gọi về | U22
+- Hành trình lên Mường Trời |  | qua 33 tầng để tìm vía | U22
+- Lễ lên Mẹ Bẩu gọi hồn |  | tìm hồn người ốm | U22
+- Buộc chỉ cổ tay nhận con nuôi |  | thầy nhận người đã khỏi | U22
+- Phép Căm Măn | Căm Măn | dọa ma quỷ | U22
+### Các dòng thầy cúng |  |  | U22
+- Then nam | Dàng |  | U22
+- Then Nùng |  |  | U22
+- Pụt Tày |  |  | U22
+- Pụt Nùng |  |  | U22
+- Tào Tày |  |  | U22
+- Tào Nùng |  |  | U22
+- Bà Siên | Mẻ Siên, Mẻ Siếng | người được tiên nhập | U22
+- Sư công |  | thầy có kinh sách, người Choang | U22
+- Đạo công |  | thầy theo Đạo giáo, người Choang | U22
+### Mẹ sinh sản và tổ nghề cúng |  |  | U22
+- Mẹ Hoa | Mẻ Va, Mẻ Bioóc | bà mẹ sinh nở, giữ bản mệnh | U22
+- Hoa Vương Thánh Mẫu |  | tên tôn xưng của Mẻ Va | U22
+- Mẹ Bẩu | Mẹ Then | tổ tạo ra người, Thái trắng | U22
+- Mẹ Trăng |  | thờ trong hội Nàng Hai | U22
+- Mẹ Molojia | Molojia | nữ thần sáng tạo của người Choang | U22
+- Poloto | Poloto | cha tổ và tổ nghề cúng Choang | U22
+- Ông Trời của người Nùng | Pò Phạ | sai tiên xuống dạy nghề | U22
+- Ham Hác | Ham Hác | tổ nghề từ Trung Quốc | U22
+- Bát hương nhà Then | Hướn Mô, Hướn Sên |  | U22
+- Tổ tiên Thái | Pu đẳm, Da đẳm |  | U22
+- Thần bếp Thái | Pu mỏ khang, Da mỏ nửng | ông cái ninh, bà cái chảo | U22
+- Khu mộ tổ | Pá heo |  | U22
+- Hồn trai gái xấu số | chim ky | hóa chim than thân | U22
+- Lễ tạ cửa Mẻ Va |  | có trong hầu hết đại lễ | U22
+- Lễ giải hạn, nối số, mừng thọ |  | có tục tạ mẹ sinh | U22
+- Tết động sinh dục |  | người Choang cúng động Mẻ Va | U22
+- Lễ thụ giới, xuất sư |  | mổ gà trống trình tổ | U22
+## Các ông đạo và đạo nội sinh Nam Bộ |  | Người lập đạo hoặc được gọi là ông đạo | U16,U24
+### Các ông đạo và người lập đạo |  |  | U16,U24
+- Đạo Dừa | Coconut Religion | Nguyễn Thành Nam, Bến Tre | U24
+- Tô Quang Xuân |  | mất 1842, Cà Mau | U24
+- Hà Minh Nhựt |  | Chợ Mới, An Giang | U24
+- Ông Đạo Kiến |  | Lê Văn Kiến, Chợ Mới | U24
+- Ông Đạo Tưởng |  | Lâm Văn Quốc, Tân Châu, 1939 | U24
+- Tà Pônl | Tà Pônl | Trần Hữu Lễ, Tri Tôn | U24
+- Nguyễn Hội Chân |  | Sài Gòn | U24
+- Phan Xích Long |  | tên thật Phan Phát Sanh | U24
+- Quản cơ Trần Văn Thành |  | thủ lĩnh khởi nghĩa Bảy Thưa | U16,U24
+- Ông Đạo Ngoạn |  | đứng đầu trại ruộng Cần Lố | U16
+- Ông Đạo Sang |  | mở chùa Phước Điền, Tịnh Biên | U16
+- Bùi Văn Thân |  | mở trại ruộng Hưng Thới, Xuân Sơn | U16
+- Ông Đình Tây |  | Bùi Văn Tây, truyền thuyết bắt sấu | U16
+- Ông Tăng Chủ |  | truyền thuyết cứu hổ | U16
+- Ông Thẻ |  | nhân vật truyền thuyết cắm đất | U16
+- Mười hai đại đệ tử | Thập Nhị Hiền Thủ | còn gọi là 12 ông đạo | U16
+### Chi phái Bửu Sơn Kỳ Hương |  |  | U16
+- Chi phái Thường Lạc |  | Đồng Tháp, công nhận năm 2008 | U16
+- Chi phái Tân Châu |  | theo Phạm Thanh Quang, Trần Văn Soái | U16
+- Chi phái Châu Đức |  | theo ông Sư Hai, Bà Rịa - Vũng Tàu | U16
+- Phật giáo Vĩnh Xương |  | gắn với chùa Bửu Sơn Thiền Lâm | U16
+### Chức danh và nghi thức |  |  | U16
+- Ông Gánh |  | chức danh cư sĩ Tứ Ân Hiếu Nghĩa | U16
+- Ông Trò |  | chức danh cư sĩ Tứ Ân Hiếu Nghĩa | U16
+- Thờ Trần điều |  | tấm vải đỏ, biểu tượng thờ chính | U16
+- Cúng bốn thời |  | giờ Mão, Ngọ, Dậu, Tý | U16
+- Cỗ lệ hằng tháng |  | ngày 14 và 29 âm lịch | U16
+- Cúng ngọ chùa Thới Sơn |  | khoảng 11 giờ trưa | U16
+- Cúng hậu chiều |  | sau 5 giờ chiều | U16
+- Vía Phật Thầy Tây An |  | 12 tháng Tám âm lịch | U16
+- Cúng cơm ông Từ Sáu |  | 20 tháng Bảy âm lịch | U16
+- Cúng cơm ông Từ Lão |  | mùng 2 tháng Mười một âm lịch | U16
+- Giỗ Phạm Thanh Quang |  | 18 tháng Tám âm lịch | U16
+- Giỗ Trần Văn Soái |  | 22 tháng Sáu âm lịch | U16
+- Lễ miếu Thần Nông Tân Châu |  | 19 tháng Tư âm lịch | U16
+- Giấy vàng và nước lã |  | dùng trong phép chữa bệnh của Phật Thầy | U16
+- Nước thiêng ban Phật Thầy |  | uống cầu bình an | U16
+## Hệ phái Khất sĩ |  | Phật giáo do tổ sư Minh Đăng Quang lập | U17
+### Các giáo đoàn |  |  | U17
+- Giáo đoàn I |  | tổ sư Minh Đăng Quang, 1944 | U17
+- Giáo đoàn II |  | trưởng lão Giác Tánh, Giác Tịnh | U17
+- Giáo đoàn III |  | trưởng lão Giác An | U17
+- Giáo đoàn IV |  | pháp sư Giác Nhiên | U17
+- Giáo đoàn V |  | trưởng lão Giác Lý | U17
+- Giáo đoàn VI |  | hòa thượng Giác Huệ, 1962 | U17
+- Giáo đoàn Du Tăng |  | trưởng lão Giác Chánh hướng dẫn | U17
+- Giáo đoàn Ni giới Khất sĩ |  | ni trưởng Huỳnh Liên | U17
+- Phân đoàn Ni giới Giáo đoàn III |  |  | U17
+- Giáo hội Tăng già Khất sĩ |  | Giác Nhu, Giác Tường sáng lập | U17
+- Giáo hội Ni giới Khất sĩ Việt Nam |  | trụ sở tịnh xá Ngọc Phương | U17
+### Nơi tu, sách và pháp tu |  |  | U17
+- Tịnh xá Ngọc Phương |  | Gò Vấp | U17
+- Tịnh xá Lộc Uyển |  | quận 6, TP.HCM | U17
+- Bộ Chơn lý |  | sách của Minh Đăng Quang | U17
+- Luật nghi Khất sĩ |  | sách của Minh Đăng Quang | U17
+- Nối truyền Thích Ca chánh pháp |  | phương châm của hệ phái | U17
+- Tứ y pháp trung đạo |  |  | U17
+- Ngọ chay |  | mỗi ngày một bữa chay trưa | U17
+- Khất thực |  | xin ăn nuôi thân | U17
+- Du phương hành đạo |  |  | U17
+- Ba hạng khất sĩ |  | Thanh văn, Duyên giác, Bồ tát | U17
+- Nên tập sống chung tu học |  | lời dạy của hệ phái | U17
+## Tang lễ, cưới hỏi, sinh nở (bổ sung) |  | Bước lễ và kiêng kỵ nhỏ | U12,U13,U14,U15
+### Bước trong tang lễ |  |  | U12,U13
+- Cáo phó |  | báo tin để họ hàng đến viếng | U12,U13
+- Tắm rửa, thay đồ cho người mất |  | làm trước khi khâm liệm | U12
+- Lập bàn thờ vong |  | bàn thờ người mới mất | U13
+- Lễ phát tang |  | sau khi đặt linh cữu | U13
+- Ghi sổ tang |  |  | U13
+- Lễ truy điệu |  | đọc điếu văn, mặc niệm | U13
+- Điếu văn |  | bài tiễn biệt người mất | U13
+- Lễ di quan |  | đưa linh cữu đi | U13
+- Hỏa táng |  | thiêu người đã mất | U12,U13
+- Cúng tuần |  | cúng hằng tuần sau tang | U13
+- Phủ quân kỳ |  | cho cựu quân nhân đủ điều kiện | U13
+### Tang phục và tục lệ |  |  | U12
+- Nón rơm, đai chuối |  | trang phục đưa tang xưa | U12
+- Gậy tre tròn |  | dùng khi mất cha | U12
+- Gậy tre vuông |  | dùng khi mất mẹ | U12
+- Khăn vàng, khăn đỏ |  | cho chắt và đời sau | U12
+- Nhạc hiếu |  | nhạc nghi lễ đám tang | U12
+- Vải ghi tên Phật, kinh kệ |  | dùng trong tang lễ Phật giáo | U12
+- Đi đường khác về nhà |  | để hồn không theo về | U12
+- Kiêng mời nhà có tang đi hội |  |  | U12
+### Bước trong cưới hỏi |  |  | U14
+- Lễ ăn hỏi |  |  | U14
+- Lễ dẫn cưới |  |  | U14
+- Lễ xin dâu |  |  | U14
+- Lễ rước dâu |  |  | U14
+- Lễ gia tiên ngày cưới |  | thắp hương bàn thờ tổ tiên | U14
+- Người mắn con trải chiếu |  | trải giường cưới | U14
+- Cơi trầu, chai rượu |  | lễ vật | U14
+- Bánh cốm, bánh xu xê |  | lễ vật | U14
+### Kiêng cữ sau sinh theo dân gian |  | nguồn ghi là quan niệm, không phải y khoa | U15
+- Ở cữ 3 tháng 10 ngày |  |  | U15
+- Bà đẻ kiêng quét nhà |  | sợ đau lưng, còng lưng | U15
+- Bà đẻ kiêng tắm gội |  | khoảng một tháng, sợ cảm lạnh | U15
+- Bà đẻ kiêng cắt móng tay |  |  | U15
+- Bà đẻ kiêng nói nhiều |  |  | U15
+- Bà đẻ kiêng đánh răng |  |  | U15
+## Vong, ma và thỉnh vong |  | Tên gọi hồn ma và các lễ gọi, trừ vong | U25,U27
+### Lễ liên quan đến vong |  | nêu trong vụ chùa Ba Vàng | U25
+- Thỉnh vong | thỉnh oan gia trái chủ |  | U25
+- Giải vong báo oán |  | chùa Ba Vàng từng tổ chức | U25
+- Thỉnh vong qua điện thoại |  | theo lời phật tử kể | U25
+- Trục vong |  | Giáo hội nói không có trong đạo Phật | U25
+- Hiến cúng cho người đã khuất |  | dâng đồ ăn cho người mất | U25
+- Hồi hướng |  | nghi thức kết thúc buổi giảng | U25
+### Tên gọi hồn ma |  |  | U27
+- Hồn ma |  |  | U27
+- Bóng ma |  |  | U27
+- Vong hồn |  |  | U27
+- Đọc chú đuổi ma |  | người chuyên làm lễ đọc | U27
+- Cúng xôi cho ma đói |  | để không quấy phá trước lễ | U27
+## Tổ nghề sân khấu cải lương |  | Thờ tổ và kiêng kỵ của giới cải lương | U26
+### Các vị tổ |  |  | U26
+- Tam Vị Thánh Tổ | Đại Thánh Tổ | ba vị đứng đầu | U26
+-- Vị áo vàng |  | hoàng tử đời Tấn | U26
+-- Hồng Tào Xạc |  | áo đỏ, tướng cướp biển | U26
+-- Quách Di |  | áo xanh, người ăn mày | U26
+- Tiên hiền, hậu hiền của nghề |  | các vị tổ khác | U26
+### Lễ giỗ tổ |  |  | U26
+- Giỗ Tổ cải lương | Cúng Ông | 11 và 12 tháng Tám âm lịch | U26
+- Tắm Tổ |  | thay áo, chít khăn mới cho tượng | U26
+- Hưởng lộc Tổ |  | ăn uống sau lễ | U26
+- Ông Từ, Bà Từ của gánh hát |  | trông coi bàn Tổ | U26
+- Khánh Tổ ráp mộng |  | không dùng đinh | U26
+- Cốt Tổ gỗ vông |  | tượng tiện bằng cây vông | U26
+### Kiêng kỵ hậu trường |  |  | U26
+- Kiêng đi guốc vông |  |  | U26
+- Kiêng mắc võng ở hậu trường |  |  | U26
+- Kiêng mang trái thị qua bàn Tổ |  | thị chín | U26
+- Kiêng mang đồ dơ gần bàn Tổ |  |  | U26
+- Kiêng kim khí dưới lư hương |  |  | U26
+- Kiêng châm thuốc bằng đèn Tổ |  |  | U26
+## Thần và miếu ở Nam Bộ (bổ sung) |  | Thần thờ kèm, lễ, nơi thờ có tên | U23
+### Thần và lễ |  |  | U23
+- Ngựa Xích Thố |  | ngựa của Quan Đế | U23
+- Trương Tiên, Vương Linh Quan |  | thờ cùng Quan Đế ở Hà Tiên | U23
+- Lâm Mặc Nương |  | gốc truyền thuyết của Thiên Hậu | U23
+- Thuận Phong Nhĩ, Lý Thiên Nhãn |  | hai thần bị Thiên Hậu thu phục | U23
+- Thạch thần |  | tên trên bài vị Ông Tà | U23
+- Vắt khăn đỏ lên đá Ông Tà |  | cách thờ của người Việt, Hoa | U23
+- Lễ khai ấn miếu Tuệ Thành |  | miếu Thiên Hậu ở TP.HCM | U23
+- Vay tiền Bà, trả cuối năm |  | tục cầu tài với Bà | U23
+- Mời vua phối hưởng |  | trong tế Thành hoàng Nam Bộ | U23
+- Vía Ngũ Hành |  | 19 tháng Ba âm lịch | U23
+### Nơi thờ và hành hương |  |  | U23
+- Miếu Bà Chúa Xứ núi Sam |  | An Giang | U23
+- Điện Bà núi Bà Đen | Linh Sơn Điện | Tây Ninh | U23
+- Miếu Tuệ Thành |  | thờ Thiên Hậu, TP.HCM | U23
+- Chùa Ngọc Hoàng |  | quận 1, TP.HCM | U23
+- Chùa Ông Nghĩa An Hội quán |  | thờ Quan Đế, quận 5 | U23
+- Chùa Ông Quảng Triệu Hội quán |  | thờ Quan Đế, Cần Thơ | U23
+- Chùa Minh Hương |  | miếu Quan Đế, TP.HCM | U23
+- Chùa Năm Ông |  | miếu Quan Đế ở Hà Tiên | U23
+- Miếu Bà Thiên Hậu Thủ Dầu Một |  | Phú Cường, Bình Dương | U23
+- Đình Minh Hương Gia Thạnh |  | xây năm 1797, quận 5 | U23
+- Đình Phong Phú |  | quận 9, TP.HCM | U23
+- Đình Phú Nhuận |  | TP.HCM | U23
+- Đình An Phú |  | quận 12, TP.HCM | U23
+- Thất Sơn |  | vùng núi tu luyện bùa ngải, An Giang | U23
+- Núi Tà Lơn |  | nơi ẩn tu ở Campuchia | U23
+## Văn khấn |  | Bài đọc khi cúng; mới gom được vài loại | U29,U30,U31,U32,U33
+### Các loại văn khấn |  |  | U29,U30,U31,U32,U33
+- Văn khấn giao thừa ngoài trời |  |  | U30
+- Văn khấn giao thừa trong nhà |  |  | U30
+- Văn khấn thần linh mùng 1 Tết |  |  | U32
+- Văn khấn gia tiên mùng 1 Tết |  |  | U33
+- Văn khấn Thổ Công, Thần Tài mùng 1 và rằm |  |  | U31
+- Lễ tạ Thổ công cuối năm |  |  | U29
+? Bán khoán, áp vong, giải bùa, hú hồn, hái lộc | chỉ nằm trong câu tìm của mình, chưa trang nào mở được nêu tên
+? Thờ cây, thờ rắn | kết quả tìm có bài Lao Động về rắn thần trong tín ngưỡng thờ Mẫu, chưa mở
+? Nạp thái, vấn danh, nạp cát, nạp tệ, thỉnh kỳ, thân nghinh, lại mặt | chưa thấy trong trang đã mở; baophapluat.vn có hai bài chưa mở
+? Mộc dục, phạn hàm, phát dẫn, tiểu tường, đại tường | tên chữ Hán không có trong trang đã mở; chỉ ghi được tên thuần Việt tương ứng
+? Ma trơi, ma xó | không có trong trang đã mở
+? Tổ nghề kim hoàn, tổ đúc đồng | chưa mở được trang nêu tên
+? Chùa, đền hành hương miền Bắc, miền Trung | trang vietnambooking chặn đọc
+? Đạo Nằm, đạo Ngồi, đạo Câm, đạo Chuối, đạo Khùng | không có trong hai bài học thuật đã mở
+? Phật giáo Hoa tông, Thiên Thai giáo quán tông | hết hạn mức, chưa thấy trong trang đã mở
+? Bói que Thái, Tày; mỡi, trượng và bói Mường | bài U22 không nêu
+! https://phunu.daklak.gov.vn/documents/10182/304600/kien+thuc+co+ban+ve+tin+nguong+o+viet+nam.pdf/08234873-842d-431c-b790-4e1a201b0d0a | trả về khung trang, không có nội dung
+! https://luatduonggia.vn/?p=834393 | lỗi phía trang
+! https://www.vietnambooking.com/du-lich/blog-du-lich/dia-diem-hanh-huong-ve-dat-phat-dau-nam.html | trang không cho máy đọc

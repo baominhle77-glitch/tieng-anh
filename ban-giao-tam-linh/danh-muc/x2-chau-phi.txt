@@ -1,0 +1,587 @@
+@ X201 | Tôn giáo truyền thống Zulu | https://en.wikipedia.org/wiki/Zulu_traditional_religion | Wikipedia
+@ X202 | Thầy chữa truyền thống Nam châu Phi | https://en.wikipedia.org/wiki/Traditional_healers_of_Southern_Africa | Wikipedia
+@ X203 | Tôn giáo truyền thống Shona | https://en.wikipedia.org/wiki/Shona_traditional_religion | Wikipedia
+@ X204 | Thần thoại Malagasy | https://en.wikipedia.org/wiki/Malagasy_mythology | Wikipedia
+@ X205 | Tôn giáo người San | https://en.wikipedia.org/wiki/San_religion | Wikipedia
+@ X206 | Tôn giáo Kongo | https://en.wikipedia.org/wiki/Kongo_religion | Wikipedia
+@ X207 | Thần thoại Bantu | https://en.wikipedia.org/wiki/Bantu_mythology | Wikipedia
+@ X208 | Tôn giáo Serer | https://en.wikipedia.org/wiki/Serer_religion | Wikipedia
+@ X209 | Tôn giáo Akan | https://en.wikipedia.org/wiki/Akan_religion | Wikipedia
+@ X210 | Các tôn giáo truyền thống châu Phi | https://en.wikipedia.org/wiki/Traditional_African_religions | Wikipedia
+@ X211 | Bwiti | https://en.wikipedia.org/wiki/Bwiti | Wikipedia
+@ X212 | Tôn giáo Dogon | https://en.wikipedia.org/wiki/Dogon_religion | Wikipedia
+@ X213 | Tôn giáo Dinka | https://en.wikipedia.org/wiki/Dinka_religion | Wikipedia
+@ X214 | Tôn giáo Nuer | https://en.wikipedia.org/wiki/Nuer_religion | Wikipedia
+@ X215 | Tôn giáo Berber truyền thống | https://en.wikipedia.org/wiki/Traditional_Berber_religion | Wikipedia
+@ X216 | Gnawa | https://en.wikipedia.org/wiki/Gnawa | Wikipedia
+@ X217 | Vodún Tây Phi | https://en.wikipedia.org/wiki/West_African_Vodún | Wikipedia
+@ X218 | Thần thoại Somali | https://en.wikipedia.org/wiki/Somali_mythology | Wikipedia
+@ X219 | Zār | https://en.wikipedia.org/wiki/Zār | Wikipedia
+# Châu Phi: bổ sung theo nước và dân tộc
+## Tôn giáo bản địa châu Phi | African traditional religions | Tín ngưỡng tổ tiên, thần linh, nghi lễ các dân tộc châu Phi | X201,X202,X203,X204,X206,X208,X209,X210,X211,X212,X213,X214,X215,X217,X218
+### Nam Phi: người Zulu | Zulu |  | X201
+- isiNtu | isiNtu | luật cao dạy người Zulu thời đầu | X201
+### Nam Phi: người Xhosa | Xhosa |  | X202
+- Izinyanya | izinyanya | hồn tổ tiên | X202
+### Lesotho: người Sotho | Basotho |  | X202
+- Badimo người Sotho | badimo | hồn tổ tiên | X202
+### Eswatini: người Swazi | Swazi |  | X202
+- Amadloti | amadloti | hồn tổ tiên | X202
+- Abandzawo | abandzawo | hồn ngoại tộc gọi người đi chữa | X202
+### Zimbabwe: người Shona | Shona |  | X203
+- Mbuya Nehanda | Mbuya Nehanda | nhân vật tổ tiên có tên | X203
+- Sekuru Kaguvi | Sekuru Kaguvi | nhân vật tổ tiên có tên | X203
+- Đền Njelele | Njelele | đền thiêng để liên lạc tổ tiên | X203
+- Hang Gulabahwe | Gulabahwe Cave | hang nơi hồn linh ở | X203
+- Hang Silozwana | Silozwana caves | hang nơi hồn linh ở | X203
+- Hồ Diana | Diana's Pool | hồ nơi hồn linh ở | X203
+- Hang Chinhoyi | Chinhoyi Caves | hang nơi hồn linh ở | X203
+- Kupfupira | kupfupira | lễ làm dịu đất thiêng | X203
+- Điều kiêng Zviera | ziviera | điều cấm mang ý đạo đức | X203
+### Madagascar | Malagasy |  | X204
+- Đạo Fomba Gasy | Fomba Gasy | tín ngưỡng truyền thống Madagascar | X204
+- Famadihana | famadihana | bốc xác, thay khăn liệm mỗi 5–10 năm | X204
+- Vải lamba | lamba | vải dệt tay bọc người chết | X204
+- Hasina | hasina | sức sống thiêng huyền bí | X204
+- Fady | fady | hệ kiêng kỵ của cộng đồng | X204
+- Vượn babakoto | babakoto, indri | vượn cáo thiêng, chung tổ với người | X204
+### Congo: người Kongo | Kongo |  | X206
+- Bakulu | bakulu | tổ tiên canh giữ con cháu | X206
+- Linh nước simbi | simbi, bisimbi | dẫn tổ tiên sang cõi linh | X206
+- Linh nkita | nkita | linh thiên nhiên vùng phía đông | X206
+- Linh kiteki | kiteki | linh thiên nhiên vùng phía bắc | X206
+- Rừng thiêng mfinda | mfinda | nối cõi vật chất với cõi linh | X206
+- Lùm cây chibila | chibila | nơi kính linh rừng | X206
+- Ku Nseke | Ku Nseke | cõi người sống, nửa trên vũ trụ | X206
+- Ku Mpemba | Ku Mpémba | cõi tổ tiên, nửa dưới vũ trụ | X206
+- Đường Kalunga | Kalûnga Line | ranh giới nước giữa hai cõi | X206
+- Mbungi | Mbûngi | khoảng trống tròn ban đầu | X206
+- Biểu đồ Dikenga | Yowa, Dikenga | vòng tròn có chữ thập, vòng đời | X206
+- Musoni | Musoni | giai đoạn thụ thai | X206
+- Kala | Kala | giai đoạn sinh, mặt trời mọc | X206
+- Tukula | Tukula | giai đoạn chín chắn | X206
+- Luvemba | Luvemba | giai đoạn chết, vào cõi linh | X206
+- Mwela-ngindu | mwèla-ngindu | hồn và trí đi được hai cõi | X206
+### Senegal, Gambia: người Serer | Serer |  | X208,X210
+- O yaal pangool | o yaal pangool | thầy chủ thờ tổ tiên | X208
+- Ciiɗ | ciiɗ | tin đầu thai, hồn đổi mới | X208
+- Jaaniiw | Jaaniiw | nơi hồn tốt yên nghỉ | X208
+- Tiim | tiim | vật tổ của dòng họ, phải kiêng | X208
+- Jom | Jom | luật danh dự | X208
+- Mbeel | mbeel | luật rộng lượng, hiếu khách | X208
+- Ndut | ndut | lễ trưởng thành con trai | X208
+- Ướp xác người quyền quý | Serer mummification | giữ xác cho đời sau | X208
+- Mộ hình chóp | pyramid tomb | kiểu mộ của người Serer | X208
+- Vòng đá Senegambia | Senegambian stone circles | cụm đá đứng, nơi thờ cổ | X208
+- Ao thiêng Tukar | sacred pond of Tukar | đền của Luguuñ Joof | X208
+- Mũi Sangomar | Point of Sangomar | nơi thiêng của người Serer | X210
+- Giếng Tahompa | Well of Tahompa | nơi tử đạo thế kỷ 19 | X208
+- Bùa juju Serer | juju | đồ tổ tiên đeo để che chở | X208
+### Ghana: người Akan | Akan |  | X209
+- Abosom | abosom | các thần bậc dưới giúp người | X209
+- Atano | Atano | nhóm thần sông do Tano đứng đầu | X209
+- Ewim | Ewim | nhóm thần trời phán xét | X209
+- Abo | Abo | nhóm thần núi, chữa lành | X209
+- Nsamanfo | nsamanfo | tổ tiên được rót rượu kính | X209
+- Bàn thờ yawa | yawa | chậu đồng nơi thần ngự | X209
+- Nhà thờ bosombuw | bosombuw | phòng đặt bàn thờ thần | X209
+- Lễ rước bàn thờ ra sông | shrine procession | mỗi năm đem bàn thờ đi rửa | X209
+- Thứ năm kiêng cày | Asase Yaa Thursday | nông dân kính đất mẹ | X209
+- Đất sét hyirew | hyirew | đất trắng rắc lên bàn thờ | X209
+### Kenya | Kenya |  | X210
+- Đồi Tulwap Kipsigis | Tulwap Kipsigis | nơi thiêng ở Kenya | X210
+### Gabon | Gabon |  | X210,X211
+- Bwiti người Fang | Fang Bwiti | dân Fang theo Bwiti | X211
+- Bwiti người Mitsogo | Mitsogo Bwiti | dân Mitsogo theo Bwiti | X211
+- Bwiti người Punu | Punu Bwiti | dân rừng Punu theo Bwiti | X211
+- Bwiti pha Kitô giáo | syncretic Bwiti sects | có nhánh dùng lịch Kitô | X211
+- Lễ nhập môn Bwiti | Bwiti initiation | nhịn ăn, xông khói, nôn, thấy ảo ảnh | X211
+- Lễ trưởng thành Bwiti | Bwiti rite of passage | nghi lễ dùng rễ iboga | X211
+- Lễ kính tổ tiên Bwiti | ancestor homage | mở theo kỳ | X211
+- Lễ đuổi linh dữ | spirit-expulsion ceremony | xua linh hại người | X211
+- Thầy N'ganga Bwiti | N'ganga | người dẫn lễ, thầy chữa | X211
+- Rễ iboga | Tabernanthe iboga | vỏ rễ gây ảo giác, có rủi ro sức khoẻ | X211
+- Đuốc mupeto | mupeto | đuốc vỏ cây và nhựa | X211
+- Đàn hạc ngombi | ngombi | đàn trong lễ | X211
+- Cung nhạc mongongo | mongongo | nhạc cụ trong lễ | X211
+### Mali: người Dogon | Dogon |  | X212
+- Hogon | Hogon | thầy cả, thủ lĩnh đạo | X212
+- Hội mặt nạ Awa | Awa Society | múa mặt nạ trong lễ dama | X212
+- Yasigine | Yasigine | người nữ duy nhất của hội mặt nạ | X212
+- Lễ dama | dama | đưa hồn sang cõi sau, hết tang | X212
+- Baga bundo | baga bundo | múa hai ngày sau chôn đàn ông | X212
+- Mặt nạ Lớn | imina na | mặt nạ hình rắn đầu tiên | X212
+- Mặt nạ sirige | sirige | mặt nạ gỗ dùng trong tang lễ | X212
+- Mặt nạ bede | bede | bộ bốn mặt nạ | X212
+- Nyama | nyama | sức sống thoát ra khi chết | X212
+- Thợ rèn Jemo và Iru | Jemo, Iru | thợ rèn làm người trung gian | X212
+- Ogotemmêli | Ogotommeli | cụ già kể tín ngưỡng cho Griaule | X212
+### Nam Sudan: người Dinka | Dinka |  | X213
+- Jok, jaak | jok, jaak | hồn tổ tiên, các sức siêu nhiên | X213
+- Vật tổ kuar | kuar | người Dinka nhận là bà con, không thờ | X213
+- Kính rắn hổ lục | Atemyath, Maluang | dâng pho mát rồi thả | X213
+- Hiến bò | ox sacrifice | đọc lời khấn, giáo; chuyển rủi vào con vật | X213
+- Bài hát bò | ox-songs | thánh ca khi hiến tế | X213
+- Tên sao Dinka | Wathal Jook, Cuur | chòm Lạp Hộ, Bọ Cạp theo người Dinka | X213
+### Nam Sudan: người Nuer | Nuer |  | X214
+- Các linh trên không | spirits of the air above | mạnh nhất trong linh bậc dưới | X214
+- Linh giáo của thị tộc | clan-spear spirits | gắn với tên giáo mỗi thị tộc | X214
+- Linh bò | ox spirit | rủa người giết bò không có nghi lễ | X214
+- Hôn nhân với người chết | ghost marriage | người chết vẫn có con nối dòng | X214
+- Rạch mặt gaar | gaar | dấu trưởng thành | X214
+- Nơi của các hồn | place of the ghosts | nơi hồn đến sau khi chết | X214
+### Tunisia | Tunisia |  | X215
+- Núi Boukornine | Jebel Boukornine | trung tâm thờ Baal Hammon | X215
+### Người Berber (Libya) | Libyan Berber |  | X215
+- Tế mặt trời, mặt trăng | sacrifice to sun and moon | cắt tai con vật trước khi tế | X215
+- Thề trên mộ tổ tiên | oath on ancestral tombs | tục người Libya cổ | X215
+- Đền Ghirza | Ghirza | đền thờ Gurzil | X215
+- Xác ướp Uan Muhuggiag | Uan Muhuggiag | di chỉ xác ướp cổ | X215
+- Lễ Athena bên hồ Tritonis | Athena maiden contest | các cô gái đánh nhau bằng đá, gậy | X215
+### Người Berber (Algeria) | Berber |  | X215
+- Lăng Medracen | Medracen | mộ Numidia trước La Mã | X215
+- Lăng hoàng gia Tipaza | Kbour-er-Roumia | mộ vua Mauretania | X215
+- Nghĩa địa đá Roknia | Roknia | khu mộ đá lớn | X215
+- Nghĩa địa Sigus | Sigus | mộ đá, cột đá, vòng đá | X215
+- Mộ gò bazina | bazina | gò mộ kiểu Berber | X215
+- Bôi đất son lên xác | ochre burial | chôn co người, kèm vỏ trứng đà điểu | X215
+### Người Berber (Maroc) | Berber |  | X215
+- Vòng đá Msoura | Msoura | gò mộ có vòng đá, nơi hành hương | X215
+- Kính thánh marabout | maraboutic saints | kính mộ người thánh | X215
+### Benin: người Fon | Fon |  | X217
+- Acɛ | acɛ | sức thần làm vật, linh có hiệu lực | X217
+- Kutomɛ | Kútmómɛ | cõi chết vô hình song song | X217
+- Vodunsi | vodúnsi | "vợ của thần", người đã nhập đạo | X217
+- Hungan người Fon | hùngán | thầy cúng nam | X217
+- Mamisi | mamisi | nữ tư tế Mami Wata | X217
+- Yawotcha | yawotcha | lễ kết hôn với thần | X217
+- Vɔ | vɔ | lễ hiến vật | X217
+- Đền vodunxɔ | vodúnxɔ, hunxɔ | nhà nơi linh ngự | X217
+- Nước lá vodunsin | vodùnsin | nước lá rửa bàn thờ, người | X217
+- Đá sấm | sò kpɛn | đá cần cho bàn thờ Xɛvioso | X217
+- Hội Egungun ở Benin | Egúngún | hội mặt nạ tổ tiên của nam giới | X217
+- Egungun agbanon | agbanon | kiểu quay cuồng, đuổi người | X217
+- Egungun weduto | weduto | kiểu múa khoan thai | X217
+- Hội Oro ở Benin | Oró | hội kín chỉ có nam | X217
+- Đạo Attingali | Attingali | thần gốc bắc Ghana, giữ lễ Hồi giáo | X217
+- Đạo Tron | Tron | thần hạt kola, chống phù thủy | X217
+### Togo, Ghana: người Ewe | Ewe |  | X217
+- Gorovodu | Gorovodu | thờ hồn nô lệ người phương bắc | X217
+- Đạo Tchamba | Tchamba | kính hồn tổ tiên từng bị làm nô lệ | X217
+- Maman Tchamba | Maman Tchamba | các nữ linh Tchamba | X217
+- Vòng tchambagan | tchambagan | vòng kim loại đen, trắng, đỏ | X217
+### Somalia | Somalia |  | X218
+- Wadaad | wadaad | thầy chủ lễ ở đền | X218
+- Đền taallo | taallo | đền cổ làm lễ quan trọng | X218
+- Kính thánh Aw-Barkhadle | Aw-Barkhadle | di tích vị thánh ở Somaliland | X218
+- Tên đất mang chữ Waaq | Ceel Waaq, Caabudwaaq | nghĩa "giếng Thần", "người thờ Thần" | X218
+## Thần linh châu Phi và gốc Phi | African and diaspora deities | Các vị thần, nhân vật truyện thần theo từng dân tộc | X201,X203,X204,X205,X206,X207,X208,X209,X212,X213,X214,X215,X217,X218
+### Nam Phi: người Zulu | Zulu |  | X201,X207
+- Unkulunkulu | Unkulunkulu | đấng tạo hoá trời đất | X201
+- uMvelinqangi | uMvelinqangi | thần trời, sấm và động đất | X201
+- Umkhuluwomkhulu | Umkhuluwomkhulu | "đấng lớn nhất", sinh từ đầm lau | X201
+- uSomandla | uSomandla | tên khác của đấng tối cao | X201
+- Inkosazana | Inkosazana | nữ thần sinh sôi | X201
+- Nomhoyi, Mamlambo | Nomhoyi, Mamlambo | nữ thần sông | X201
+- uNgungi | uNgungi | thần của thợ rèn | X201
+- iNyanga | iNyanga | nữ thần mặt trăng, gắn với thầy chữa | X201
+- Sonzwaphi | Sonzwaphi | thần chữa lành | X201
+- Ukhulukhulwana | Ukhulukhulwana | tổ tiên từ sao xuống, dạy dựng nhà, luật | X201
+- Uncama | Uncama | người anh hùng xuống cõi dưới đất | X207
+### Nam Phi: người Xhosa | Xhosa |  | X207
+- uThixo | uThixo | đấng tối cao | X207
+- Qamata | Qamata | tên khác của đấng tối cao | X207
+### Lesotho: người Sotho | Basotho |  | X207
+- Modimo | Modimo | đấng tối cao, cả người Tswana | X207
+- Chó rừng khôn | jackal | thay thỏ trong truyện ngụ ngôn | X207
+### Mozambique | Mozambique |  | X207
+- Muluku | Muluku | đấng tối cao của người Makua | X207
+### Zimbabwe: người Shona | Shona |  | X203
+- Mwari | Mwari | đấng tối cao | X203
+- Musikavanhu | Musikavanhu | tên khác của Thượng đế | X203
+- Ishe | Ishe | tên khác của Thượng đế | X203
+### Zimbabwe: người Ndebele | Ndebele |  | X203
+- uMdali | uMdali | tên gọi Thượng đế | X203
+- uNkulunkulu của người Ndebele | uNkulunkulu | tên gọi Thượng đế | X203
+### Madagascar | Malagasy |  | X204
+- Zanahary | Zanahary | thần trời tạo hoá, được kính nhất | X204
+- Andrianerinerina | Andrianerinerina | con trai Zanahary, anh hùng nổi loạn | X204
+- Andriamanitra | Andriamanitra | tên người Merina gọi tổ tiên được kính | X204
+- Ratovantany | Ratovantany | thần đất nặn người từ đất sét | X204
+- Andriambahomanana | Andriambahomanana | người đàn ông đầu tiên, thần trăng | X204
+- Kotofetsy và Mahaka | Kotofetsy, Mahaka | cặp thần tinh quái lừa lọc | X204
+- Rapeto | Rapeto | thần đất khổng lồ tạo hình đất | X204
+- Vazimba | Vazimba | cư dân đầu tiên nhỏ bé trong truyện | X204
+- Rafohy | Rafohy | nữ hoàng Vazimba | X204
+- Sử thi Ibonia | Ibonia | chuỗi truyện sử thi cổ | X204
+- Angano | angano | lối kể chuyện truyền miệng | X204
+### Người San (Botswana, Namibia, Nam Phi) | San |  | X205
+- ǀKaggen, thần Bọ ngựa | ǀKágge̥n | bọ ngựa tinh quái, đấng tạo tác | X205
+- ǀHunntuǃattǃatten | ǀHúnntuǃattǃatte̥n | vợ ǀKaggen, con đa man | X205
+- ǃXo | ǃXo | con gái nuôi, con nhím | X205
+- ǀKwammang-a | ǀKwammang-a | kẻ lạ nguy hiểm, chồng ǃXo | X205
+- Ichneumon | Ichneumon | cầy, con của ǃXo | X205
+- ǂKagara và ǃHaunu | ǂKá̦gára, ǃHãunu | hai anh em rể đánh nhau bằng sét | X205
+### Người Khoikhoi (Nam Phi, Namibia) | Khoikhoi |  | X205
+- ǃXu | ǃXu | từ Khoikhoi nghĩa "Chúa tể" | X205
+### Congo: người Kongo | Kongo |  | X206
+- Nzambi Mpungu | Nzambi Ampungu | đấng tạo hoá vũ trụ và linh | X206
+- Nzambici | Nzambici | phần nữ của Nzambi, gắn với đất | X206
+- Kalunga | Kalûnga | tia lửa đầu, sức chuyển động | X206
+- Nzazi | Nzazi | linh sấm, gọi mưa | X206
+- Lusiemo | Lusiemo | linh chớp | X206
+- Ngonda | Ngonde | linh mặt trăng, kinh nguyệt | X206
+- Ntangu | Ntangu | linh thời gian và mặt trời | X206
+- Chicamassichinuinji | Chicamassi-chinuinji | vua biển cả | X206
+- Mpulu Bunzi | Mpulu Bunzi | nữ thần mưa và mùa gặt | X206
+- Mbumba | Mbumba | rắn nước cầu vồng | X206
+- Mbola | Mbola | người hoá linh nước, dạy thuốc | X206
+### Angola | Angola |  | X206
+- Linh kilundu | kilundu | linh của người từng sống, vùng Ndongo | X206
+- Navieza và Cassumba | Navieza, Cassumba | sau khi chết thành linh ngừa bệnh | X206
+### Uganda: người Baganda | Baganda |  | X207
+- Ggulu | Gulu | tên đấng tối cao | X207
+- Walumbe | Walumbe | linh đem hồn người đi | X207
+- Mpobe | Mpobe | anh hùng xuống cõi chết | X207
+### Uganda: người Basoga, Banyoro | Basoga, Banyoro |  | X207
+- Kibumba | Kibumba | đấng tối cao của người Basoga | X207
+- Ruhanga | Ruhanga | đấng tối cao của người Nyoro, Nkole | X207
+### Rwanda | Banyarwanda |  | X207
+- Imana | Imana | đấng tối cao, cả người Burundi | X207
+### Tanzania | Tanzania |  | X207
+- Ruwa | Ruwa | thần tối cao của người Chagga | X207
+- Mwenembago | Mwenembago | chúa rừng của người Zaramo | X207
+- Mungu | Mungu | từ Swahili chỉ Thượng đế | X207
+### Kenya | Kenya |  | X207
+- Ngai | Ngai | thần cao của người Kamba, Kikuyu, Embu | X207
+### Malawi | Malawi |  | X207
+- Mulungu | Mulungu | tên đấng tối cao, người Yao, Chewa | X207
+### Namibia: người Herero, Himba | Herero, Himba |  | X207
+- Mukuru | Mukuru | đấng tối cao | X207
+### Cameroon: các dân Sawa | Sawa |  | X207
+- Jengu | jengu, miengu | linh nước mang may và chữa bệnh | X207
+- Liengu | liengu | tên jengu của người Bakweri | X207
+- Bisima | bisima | tên jengu của người Bakoko | X207
+### Vùng Bantu chung | Bantu |  | X207
+- Thỏ khôn | hare | kẻ tinh khôn trong truyện | X207
+- Linh cẩu gian | hyena | đối thủ lừa dối của thỏ | X207
+- Rùa kiên nhẫn | turtle | con vật khôn, bền chí | X207
+- Tắc kè hoa đưa tin | chameleon | sứ giả chậm, báo người bất tử | X207
+- Thằn lằn đưa tin | lizard | sứ giả nhanh, báo người phải chết | X207
+- Hang nhím | porcupine burrow | lối xuống cõi dưới đất | X207
+- Nyambe | Nyambe | tên thần tối cao, gốc nhiều biến thể | X207
+### Senegal, Gambia: người Serer | Serer |  | X208
+- Roog | Roog, Roog Sene | đấng tạo hoá tối cao | X208
+- Koox | Koox, Kooh | tên Roog trong các tiếng Cangin | X208
+- Pangool | Pangool | hồn tổ tiên, cầu nối với Roog | X208
+- Mendiss | Mindis | nữ thần giữ vùng Fatick, nhánh biển | X208
+- Tiurakh | Tiurakh | thần giàu sang | X208
+- Takhar | Takhar | thần công lý hoặc báo thù | X208
+- Luguuñ Joof | Luguuñ Joof | vị thánh dẫn đường Lamane Jegan Joof | X208
+### Ghana: người Akan | Akan |  | X209
+- Nyame | Nyame | thần tạo hoá, xa con người | X209
+- Odomankoma | Odomankoma | tên khác của đấng tạo hoá | X209
+- Epo | Epo | con Nyame, thần đại dương | X209
+- Bosomtwe | Bosomtwe | con Nyame, thần linh dương của hồ | X209
+- Anansi | Anansi | nhện tinh khôn, thần trí tuệ và truyện | X209
+- Bosompo | Bosompo | nữ thần biển ban sơ | X209
+- Afua Kranka | Afua Kranka | vợ Tano, nữ thần thắng trận | X209
+- Osrane | Osrane | thần trăng trông trẻ chơi | X209
+- Owia | Owia | thần mặt trời xử tranh chấp | X209
+- Esum | Esum | đêm được nhân hoá | X209
+- Kyekye | Kyekye | sao Hôm, vợ Osrane | X209
+- Ayensu | Ayensu | sông ba đầu, anh của Densu | X209
+- Densu | Densu | thần sông, em Ayensu | X209
+- Abena Mansa | Abena Mansa | nữ thần giữ kho báu biển | X209
+- Antoa Nyamaa | Antoa Nyamaa | thần sông, linh báo thù | X209
+- Agya Kweku | Agya Kweku | thần bảo trợ người săn phù thủy | X209
+- Tutu Abo | Tutu Abo | thần chiến tranh Akwamu, thần đá | X209
+- Bosommuru | Bosommuru | thần trăn sinh sôi | X209
+- Okraman | Okraman | thần chó đem lửa cho người | X209
+- Oyene Mma | Oyene Mma | nữ thần mẹ, giúp người hiếm con | X209
+- Amii | Amii | thần chuột ở làng Tanoboase | X209
+### Mali: người Dogon | Dogon |  | X212
+- Amma đấng tạo hoá | Amma | thần trời tối cao không giới tính | X212
+- Nommo | Nommo | linh nước tổ tiên | X212
+- Lebe | Lewe, Lebe | thần đất | X212
+- Andoumboulou | Andoumboulou | người được cho là chế ra mặt nạ | X212
+- Bậc Thầy Lời nói | Master of Speech | tổ thứ bảy, cho tiếng nói, dệt vải | X212
+### Nam Sudan: người Dinka | Dinka |  | X213
+- Nhialic | Nhialic | đấng tạo hoá, trời và mưa | X213
+- Abuk | Abuk | nữ thần vườn tược, phụ nữ; biểu tượng rắn | X213
+- Garang | Garang | người đầu tiên, cũng là tên thần | X213
+- Du Chie | Du Chie | thần tạo dựng cùng Nhialic | X213
+- Ayum | Ayum | nữ thần gió giữ mưa lại | X213
+- Alwet | Alwet | nữ thần mưa | X213
+- Nyanngol | Nyanngol | nữ thần | X213
+- Ayueldit | Ayueldit | nhân vật sai người đi về phía mặt trời lặn | X213
+- Dây nối trời đất | rope of heaven | Nhialic cắt dây, trời đất lìa nhau | X213
+### Nam Sudan: người Nuer | Nuer |  | X214
+- Kwoth | Kwoth | Thượng đế, linh của trời | X214
+- WiW | WiW | linh chiến tranh gắn với sấm | X214
+### Người Berber (Algeria) | Berber |  | X215
+- Bacax | Bacax | thần hang động | X215
+- Gda | Gda | thần hang động | X215
+- Baldir | Baldir | thần sân đập lúa | X215
+- Damio | Damio | thần nông nghiệp | X215
+- Lilleo | Lilleo | thần sạch sẽ | X215
+- Tisianes | Tisianes | thần chữa lành | X215
+- Macurgum | Macvrgvm | thần chiến tranh và rắn | X215
+- Fudina, Vihinam | Fudina, Vihinam | thần sinh nở | X215
+- Settut | Settut | thần phép thuật | X215
+- Cillenus | Cillenus | thần đưa tin | X215
+- Suggan | Suggan | thần núi ở Numidia | X215
+- Varsissima | Varsissima | nữ thần chiến tranh | X215
+- Mathamodis | Mathamodis | nữ tư tế được thờ | X215
+- Ifri | Ifri, Africa | nữ thần hang, sinh sôi, có trên tiền Numidia | X215
+### Người Berber (Maroc) | Berber |  | X215
+- Anzar | Anzar | thần mưa và nước, cả Algeria | X215
+- Tafukt | Tafukt | thần mặt trời | X215
+- Ayyur | Ayyur | thần mặt trăng | X215
+- Atlas | Atlas | Titan gắn với dãy Atlas | X215
+- Antaeus | Anti, Antaeus | vua khổng lồ có mộ trong truyện | X215
+- Avislava | Avislava | thần sinh sôi, có thờ ở Volubilis | X215
+### Người Berber (Libya) | Libyan Berber |  | X215
+- Gurzil | Gurzil | thần chiến tranh hình bò | X215
+- Sinifere | Sinifere | thần chiến tranh | X215
+- Mastiman | Mastiman | thần chiến tranh, sau ví với Mercury | X215
+- Nanna Tala | Nanna Tala | thần sinh sôi của suối thiêng | X215
+- Ammon Libya | Amon, Ammon | thần sấm truyền ở ốc đảo Siwa | X215
+- Triton và Tritonis | Triton, Tritonis | thần hồ và tiên hồ Libya | X215
+### Tunisia | Tunisia |  | X215
+- Bonchor | Bonchor | thần giữ gìn trong chiến tranh | X215
+- Varriccala | Varriccala | thần gắn với Pluto | X215
+- Saturn châu Phi | Saturn | thần La Mã nhận đạo thờ Baal Hammon | X215
+### Benin: người Fon | Fon |  | X217
+- Nana-Buluku | Nana-Buluku | mẹ sáng tạo của Mawu-Lisa | X217
+- Mawu-Lisa | Mawu-Lisa | thần đôi trăng và mặt trời | X217
+- Sakpata | Sakpata | thần đất, bệnh đậu mùa | X217
+- Xɛvioso | Xɛvioso, Hevioso | thần sấm sét, công lý | X217
+- Agbe | Agbe | thần biển | X217
+- Gu | Gû | thần sắt, chiến tranh, kỹ thuật | X217
+- Agê | Agê | thần nông nghiệp và rừng | X217
+- Jo | Jo | thần không khí | X217
+- Legba | Lɛgbà | thần ngã tư, mở lối nói với linh | X217
+- Dan | Dàn | thần rắn của cải | X217
+- Gbadu | Gbădu | vợ thần bói Fá | X217
+- Tohosu | Tohosu | thần của hoàng tộc, hồ và dị tật | X217
+- Mami Wata Tây Phi | Mami Wata | linh nước quyến rũ, đem của cải | X217
+- Mami Dan | Mami Dan | linh mở đường cho Mami Wata | X217
+- Yalodè | Yalódè | bàn thờ trang trí vòng đồng | X217
+### Somalia | Somalia |  | X218
+- Eebbe | Eebbe | đấng toàn năng trước Hồi giáo | X218
+- Waaq của người Somali | Waaq | thần trời, mưa trước Hồi giáo | X218
+- Habbad ina Kamas | Habbad ina Kamas | người khổng lồ tàn ác | X218
+- Biriir ina Barqo | Biriir ina Barqo | người khổng lồ công bằng | X218
+- Nữ hoàng Arrawelo | Arrawelo | mộ được phụ nữ kính | X218
+- Nữ hoàng Kola | Kola | chủ pháo đài ở Abasa | X218
+## Bói toán và lời sấm theo vùng |  | Cách bói riêng của từng dân tộc | X202,X208,X209,X215,X217
+### Nam Phi: người Zulu | Zulu |  | X202
+- Ném xương | bone-throwing divination | gieo xương, vỏ ốc, xu; tổ tiên điều khiển | X202
+- Xương linh cẩu | hyena bone | quẻ chỉ kẻ trộm | X202
+- Đọc giấc mơ | dream interpretation | thầy tìm lời tổ tiên trong mơ | X202
+### Ghana: người Akan | Akan |  | X209
+- Hỏi thần Penkye Otu | Penkye Otu divination | dùng viên bi đỏ, đen, trắng | X209
+### Người Berber (Libya) | Libyan Berber |  | X215
+- Ngủ trên mộ để mơ | Nasamones tomb-sleeping | hỏi tổ tiên qua giấc mơ | X215
+- Hỏi mộ ở Awjila | Augilae dream consultation | người Augilae hỏi hồn tổ tiên | X215
+- Lời sấm Siwa | Siwa oracle | đền thần Amon, nay thuộc Ai Cập | X215
+### Benin: người Fon | Fon |  | X217
+- Bói Fá | Fá, Afa | bói hạt cọ, có hội người nhập môn | X217
+- Bokono | bokónó | thầy bói Fá | X217
+- Fákínan | fákínan | hỏi người đã nhập môn Fá | X217
+- Chuỗi bói Fá | divination chain | tám nửa vỏ hạt | X217
+- Khay bói vuông | Fon divination tray | khay của người Fon | X217
+- Bói hạt kola | kola nut divination | thầy đạo Tron dùng | X217
+- Soi gương Mami Wata | mirror gazing | nữ tư tế nhìn gương | X217
+## Pháp thuật châu Phi và châu Đại Dương | African and Oceanian magic | Bùa phép, phù thủy, thầy chữa | X202,X206,X208,X209,X217
+### Nam Phi: người Zulu | Zulu |  | X202
+- Sangoma | sangoma, isangoma | thầy bói kiêm chữa, làm việc với tổ tiên | X202
+- Tập sự sangoma | ithwasane | người đang học làm sangoma | X202
+- Ukuthwasa | ukuthwasa | kỳ học nghề, nghĩa là "ra đời lại" | X202
+- Ngoma | ngoma | phép chữa bằng trống và múa | X202
+- Nhà chữa thiêng | indumba | lều chữa nơi tổ tiên ngự | X202
+- Góc thiêng tạm | imsamo | chỗ thiêng nhỏ dựng tạm | X202
+- Cỏ impepho | impepho | cây đốt để mời tổ tiên | X202
+- Phalaza | phalaza | uống nước lá rồi tự nôn để tẩy sạch | X202
+- Futha | futha | xông hơi lá trong chăn | X202
+- Ukugcaba | ukugcaba | xoa bột thuốc vào vết rạch da | X202
+- Mỡ sư tử | lion fat | làm cho trẻ em để có can đảm | X202
+- Thử tìm vật giấu | hidden-object test | chứng tỏ người tập sự "nhìn thấy" | X202
+- Lễ ra nghề ba ngày | ukuthwasa graduation | có tắm sông lúc rạng đông | X202
+### Nam Phi: người Xhosa | Xhosa |  | X202
+- Amagqirha | amagqirha, igqirha | thầy bói chữa được tổ tiên gọi | X202
+- Amaxhwele | amaxhwele | thầy thuốc lá | X202
+- Ubungoma | ubungoma | tiếng gọi làm nghề chữa | X202
+- Amafufunyana | amafufunyana | chứng được tin là bị quỷ nhập | X202
+### Nam Phi: người Venda | Venda |  | X202
+- Mungome | mungome | thầy chữa truyền thống | X202
+### Nam Phi: người Sotho Bắc | Pedi, Northern Sotho |  | X202
+- Ngaka | ngaka | thầy chữa truyền thống | X202
+- Thuốc sinh sản Bapedi | Bapedi reproductive remedies | dùng cây như đậu biếc, cúc kim tiền | X202
+### Lesotho: người Sotho | Basotho |  | X202
+- Selaoli | selaoli | thầy chữa truyền thống | X202
+### Mozambique | Mozambique |  | X202
+- N'anga người Tsonga | n'anga, mungoma | thầy chữa | X202
+- Hồn Ndau | Ndau spirit | hồn nhìn thấu, từ nạn nhân lính Gaza | X202
+### Congo: người Kongo | Kongo |  | X206
+- Nganga | nganga, banganga | thầy chữa giao tiếp với tổ tiên | X206
+- Nganga Nzazi | Nganga Nzazi | thầy gọi sấm sét | X206
+- Kitomi | kitomi | tư tế thờ linh nkita | X206
+- Nkondi | nkondi | vật để giáng đau lên kẻ thù | X206
+- Biteke | biteke | tượng thiêng gõ giả tiếng sấm | X206
+- Bilongo | bilongo | phần thuốc bên trong nkisi | X206
+- Mooyo | mooyo | phần hồn của nkisi, gốc chữ "mojo" | X206
+- Nhà quimpazi | nzo a quimpazi | nhà thờ linh nkita, bị giáo sĩ phá | X206
+### Senegal, Gambia: người Serer | Serer |  | X208
+- Trung tâm CEMETRA | CEMETRA | giữ y học cổ truyền ở Fatick | X208
+### Ghana: người Akan | Akan |  | X209
+- Asuman | asuman | bùa mang sức linh | X209
+- Abayifo | abayifo | phù thủy bị sợ | X209
+- Kiếm hồn akrafena | akrafena | kiếm chống phù thủy | X209
+- Kiếm linh bosomfena | bosomfena | kiếm chống phù thủy | X209
+- Sasa | sasa | sức báo thù nguy hiểm | X209
+### Benin: người Fon | Fon |  | X217
+- Bùa bo | bǒ, gris-gris | vật hộ mệnh, đọc chú mới có hiệu lực | X217
+- Tượng bocio | bǒciɔ | tượng người giữ nhà, đền | X217
+- Chú bogbe | bǒgbé | lời bí mật mở bùa | X217
+- Azě | azě | sức vô hình, có khi gọi là phù thủy | X217
+- Azě trắng | azě wèwé | mặt che chở | X217
+- Azě đen | azě wiwi | mặt phá hại | X217
+- Azětɔ | azětɔ | người xưng dùng sức azě | X217
+- Kɛnnɛsi, Minona | Kɛnnɛsi, Mǐnɔna | các linh lấy sức từ azě | X217
+## Nhập hồn trong các văn hóa khác | Spirit possession cults | Tục cho thần, hồn nhập người | X209,X216,X219
+### Ghana: người Akan | Akan |  | X209
+- Okomfo | okomfo, akomfo | thầy đồng phục vụ một vị thần | X209
+- Si so | si so | linh giáng xuống người | X209
+- Váy odoso | odoso | váy cọ mặc khi thần nhập | X209
+### Maroc: người Gnawa | Gnawa |  | X216
+- Jedba | jedba | lễ nhập hồn, múa xuất thần | X216
+- Lễ chữa Gnawa | Gnawa healing ritual | dùng nhạc và múa | X216
+- Người Ganga | Ganga | nhóm Gnawa ở Haha và Sous | X216
+- Múa kouyou | kouyou | điệu múa của người Ganga | X216
+- Đàn guembri | guembri, sintir, hajhouj | đàn da ba tên gọi | X216
+- Chũm choẹ krakeb | krakeb | nhịp trong lễ | X216
+- Trống tebel | tebel, ganga | trống lớn khi rước | X216
+### Somalia | Somalia |  | X219
+- Saar | saar | tên zār của người Somali | X219
+- Mingis | mingis | một dạng saar | X219
+- Boorane | boorane | một dạng saar | X219
+- Sharax | sharax | một dạng saar | X219
+- Wadaaddoo | wadaaddoo | một dạng saar | X219
+- Numbi | numbi | một dạng saar | X219
+### Ethiopia | Ethiopia |  | X219
+- Zār nhập môn | conversion zār | dạng xuất thần | X219
+- Zār bói | seer zār | người bị nhập nói điều sắp tới | X219
+- Zār chữa theo nhóm | group therapy zār | có thầy bala zar dẫn | X219
+- Bala zar | bala zar | thầy zār | X219
+- Weqabi | weqabi | linh dữ đổi thành linh che chở | X219
+- Adbar | adbar | linh lành bảo hộ | X219
+- Wárobal Máma | Wárobal Máma | vua các linh ở hồ Alobar | X219
+- Sároch | Sároch | 88 linh sứ giả gây hại | X219
+- Buda và Ganyen | Buda, Ganyen | linh khác zār, phải trừ | X219
+- Mười lăm người con giấu của Eva | Eve's hidden children | chuyện gốc của các linh zār | X219
+- Hát trận fukkara | fukkara | lời xướng riêng từng linh | X219
+### Sudan | Sudan |  | X219
+- Zār bori | zār bori | lễ của phụ nữ tự do, bắc Sudan | X219
+- Zār tumbura | zār tumbura | của nhóm con cháu nô lệ | X219
+- Zār nugara | zār nugāra | lễ trống, nhiều nam giới | X219
+- Zār Nyamanyam | zār Nyamānyam | lễ trống gắn với người Azande | X219
+- Zār Sawakiniyya | zār Sawākiniyya | của người Beja, vùng Suakin | X219
+- Zār Sennar | zār Sennar | pha bori và tumbura | X219
+- Shaykha | shaykha | người nữ đứng đầu | X219
+- Sanjak | sanjak | người chỉ huy trống tumbura | X219
+- Kashf al-atar | kashf al-atar | tìm linh qua dấu vết người bệnh | X219
+- Tabyita | tabyita | để vật dưới gối gọi mộng | X219
+- Girding | girding ceremony | lễ thắt đai lập người đứng đầu | X219
+- Khayt | khayt | "sợi", loại linh và bài hát riêng | X219
+- Đàn tanbura | tanbūra | đàn lia sáu dây | X219
+- Đai manjur | manjur | đai móng dê lắc kêu | X219
+- Nhóm linh Darawish | Darawish | linh các thầy Sufi | X219
+- Abdalgadir al-Jaylani (zār) | 'Abdalgadir al-Jaylani | linh dervish, chuyện sinh con | X219
+- Sitti Khudara | Sitti Khudara | "Bà Xanh", con al-Jaylani | X219
+- Lulīya | Lulīya Habishīya | linh nữ Ethiopia lả lơi | X219
+- Banāt Jozay | Banāt Jozay | cặp linh nữ sinh đôi | X219
+- Birono | Birono | vua Ethiopia theo Kitô giáo | X219
+- Sultan al-Habish | Sultan al-Habish | vua Ethiopia, dựa Haile Selassie | X219
+- Wilād Mama | Wilād Mama | quan lớn của mọi linh zār | X219
+- Nhóm linh Khawājāt | Khawājāt | linh người châu Âu | X219
+- Nhóm linh Pashawat | Pashawat | khoảng 300 linh quan Thổ | X219
+- Hakim Pasha | Hakim Pasha | linh thầy thuốc trưởng | X219
+- Basha Korday | Basha Korday | linh có ria, gắn với Korda | X219
+- Gordel | Gordel | linh ứng với tướng Gordon | X219
+- Azraq Banda | Azraq Banda | linh xanh, gắn với người Banda | X219
+- Nuba | Nuba | linh dân tộc dữ dằn | X219
+- Gumuz | Gumuz | linh dân tộc thấp bé | X219
+- Babūrāt | Bābūrāt | linh "tàu thuyền" cổ | X219
+- Bāshawāt | Bāshawāt | linh lính Anh - Ai Cập | X219
+- Bilal (zār) | Bilal | người gọi cầu nguyện đầu tiên | X219
+- Dinkawi | Dinkawi | linh người chăn bò Dinka | X219
+- Farigallah | Farigallah | linh cụ bà người Nuba | X219
+- At-Tumsah | At-Tumsah | linh thầy phép cá sấu | X219
+- Hindiya | Hindiya | linh nữ Ấn Độ | X219
+- Jamama | Jamama | linh nữ Trung Hoa | X219
+- Sitt an-Nisa | Sitt an-Nisa | linh nữ người Canada | X219
+- Salma | Salma | "Con gái dòng sông", linh sông | X219
+### Ai Cập | Egypt |  | X219
+- Lễ Bà Lớn | Grand Lady rites | chuỗi lễ riêng tuổi mãn kinh | X219
+- Zār Afnu | zār 'Afnu | ban nhạc gốc nô lệ, nay không còn | X219
+- Kodya | kodya | người dẫn lễ Bà Lớn | X219
+- Hadra zār | hadra | buổi nhạc hằng tuần làm vui linh | X219
+- Yawra Bey | Yawra Bey | linh công tử bảnh bao | X219
+- Rakousha | Rakousha | linh bé gái, con Yawra | X219
+- Gado | Gado | linh đưa tin gắn với nhà tắm | X219
+- Maryouma | Meram, Maryouma | vợ Gado, bị cho là gây hiếm muộn | X219
+- Sayed El Dair | Sayed El Dair | linh tu viện, giữ lễ Copt | X219
+- El Sultan El Ahmar | El Sultan El Ahmar | vua đỏ, áo choàng đỏ | X219
+- Hakim Basha | Hakim Basha | linh bác sĩ | X219
+- Sitt Safina | Sitt Safina | nàng tiên cá | X219
+- Amir Tadrus | Amir Tadrus | linh người Copt | X219
+- Linh đôi karin | karin | bản sao linh của mỗi người | X219
+## Shaman giáo thế giới | Shamanism | Thầy vào trạng thái xuất thần để đi giữa các cõi | X205
+### Người San (Botswana, Namibia, Nam Phi) | San |  | X205
+- Đại vũ xuất thần | great dance, trance dance | múa vòng tròn, vỗ tay, hát | X205
+- Săn linh hộ thân | tutelary spirit hunt | lễ nhập môn thầy shaman | X205
+- Linh dương eland | eland | vật linh hay gặp nhất | X205
+- Mỡ linh dương eland | eland fat | dùng trong lễ trưởng thành | X205
+- Người thú trong tranh đá | therianthropes | hình nửa người nửa thú | X205
+- Tranh đá Drakensberg | uKhahlamba | tranh đạo khoảng 3.000 năm tuổi | X205
+- Tranh đá Cederberg | Cederberg | vẽ linh dương xám | X205
+## Hồn ma và ma quỷ theo văn hoá | Ghosts by culture | Các loại hồn ma, quỷ, quái vật có tên | X204,X207,X209
+### Nam Phi: người Zulu | Zulu |  | X207
+- Amazimu | amazimu | quái vật ăn thịt người | X207
+- Umkovu | umkovu | xác chết bị dựng dậy, bị cắt xẻo | X207
+### Madagascar | Malagasy |  | X204
+- Angatra | angatra | ma ám mộ, gây rủi | X204
+- Kinoly | kinoly | người ma mắt đỏ moi ruột | X204
+### Malawi | Malawi |  | X207
+- Ndondocha | ndondocha | xác chết dựng dậy, người Yao | X207
+### Ghana: người Akan | Akan |  | X209
+- Sasabonsam | Sasabonsam | linh rừng nguy hiểm | X209
+- Mmoatia | mmoatia | người rừng nhỏ gắn với thiên nhiên | X209
+## Lễ hội tôn giáo thế giới | Religious festivals | Ngày lễ theo từng dân tộc, tôn giáo | X208,X212,X216,X217
+### Senegal, Gambia: người Serer | Serer |  | X208
+- Lễ Raan | Raan | cúng cầu mưa ở Tukar | X208
+- Lễ mưa | Serer rain ceremony | saltigue đoán mưa | X208
+- Daqaar mboob | daqaar mboob | lễ cầu mùa kê, lạc | X208
+- Gamo | Gamo | lễ bói cổ | X208
+- Tobaski cổ | Tobaski | lễ săn cổ của người Serer | X208
+- Weri Kor | Weri Kor | mùa lễ trưởng thành con trai | X208
+- Tourou Peithie | Tourou Peithie | lễ Serer, nguồn không giải thích | X208
+- Mbosseh | Mbosseh | lễ Serer, nguồn không giải thích | X208
+### Mali: người Dogon | Dogon |  | X212
+- Lễ Sigi | Sigi | 60 năm một lần, nhớ buổi đầu tiếng nói | X212
+- Lễ Bulo | Bulo | năm mới nhà nông, có hiến tế | X212
+- Lễ Bado | Bado | lễ xuân của bậc cao niên | X212
+- Lễ Bago | Bago | lễ gặt mùa thu | X212
+- Lễ Gogo | Gogo | lễ mùa đông | X212
+- Làng Youga Dogorou | Youga Dogorou | nơi đám rước Sigi bắt đầu và kết thúc | X212
+### Maroc: người Gnawa | Gnawa |  | X216
+- Lễ hội Gnaoua Essaouira | Gnaoua World Music Festival | mỗi năm ở Essaouira | X216
+- Hội Moulay Brahim | Moulay Brahim | quanh ngày sinh Muhammad | X216
+- Hội Tamesloht | Tamesloht | đền Moulay Abdullah bin Tsain | X216
+- Hội Khamlia | Khamlia | tháng 8, làng gần Erg Chebbi | X216
+### Benin: người Fon | Fon |  | X217
+- Ngày Vodún quốc gia | National Vodún Day | 10 tháng 1 hằng năm | X217
+- Ouidah '92 | Ouidah '92 | liên hoan Vodún quốc tế 1993 | X217
+- Lễ Annual Customs | Annual Customs of Dahomey | lễ vua xưa, từng có tế người | X217

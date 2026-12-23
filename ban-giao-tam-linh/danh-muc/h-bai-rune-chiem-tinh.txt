@@ -1,0 +1,495 @@
+@ H1 | Minor Arcana | https://en.wikipedia.org/wiki/Minor_Arcana | Wikipedia
+@ H2 | Aeclectic Tarot: Complete List of the 78 Tarot Card Meanings | https://aeclectic.net/tarot/learn/meanings | tổ chức
+@ H3 | Global Spiritual Studies: The 36 Lenormand Cards | https://www.globalspiritualstudies.com/free-lenormand-cards-chart/ | tổ chức
+@ H4 | Lenormand Card Library | https://lenormand-io.pages.dev/cards/ | tổ chức
+@ H5 | Kipperkarten (tiếng Đức) | https://de.wikipedia.org/wiki/Kipperkarten | Wikipedia
+@ H6 | U.S. Games Systems: Introducing Kipper Fortune Telling Cards | https://www.usgamesinc.com/introducing-kipper-fortune-telling-cards.html | tổ chức
+@ H7 | The Daily Oracle: A-Z of Traditional Bohemian Fortune | https://oraclecarddaily.substack.com/p/a-z-of-traditional-bohemian-fortune | tổ chức
+@ H8 | Elder Futhark | https://en.wikipedia.org/wiki/Elder_Futhark | Wikipedia
+@ H9 | Younger Futhark | https://en.wikipedia.org/wiki/Younger_Futhark | Wikipedia
+@ H10 | Ogham | https://en.wikipedia.org/wiki/Ogham | Wikipedia
+@ H11 | Astrological symbols | https://en.wikipedia.org/wiki/Astrological_symbols | Wikipedia
+@ H12 | House (astrology) | https://en.wikipedia.org/wiki/House_(astrology) | Wikipedia
+@ H13 | Human Design | https://en.wikipedia.org/wiki/Human_Design | Wikipedia
+@ H14 | Weton | https://en.wikipedia.org/wiki/Weton | Wikipedia
+@ H15 | Tạp chí Dân tộc học: nghi lễ vòng đời, buộc vía của người Thái (bài 125975) | https://vjol.info.vn/tapchiviendantochoc/article/download/125975/103373/ | học thuật
+@ H16 | Tạp chí Dân tộc học: nghi lễ chăm sóc sức khoẻ của người Tày (bài 126940) | https://vjol.info.vn/tapchiviendantochoc/article/download/126940/104131/ | học thuật
+@ H17 | Vikaspedia: Krishnamurti Paddhati (KP) Astrology (đọc tên trong kết quả tìm) | https://en.vikaspedia.in/viewcontent/education/education-best-practices/krishnamurti-paddhati-(kp)-astrology | nhà nước
+@ H18 | Hamburg School of Astrology (đọc tên trong kết quả tìm) | https://wikipedia.com/wiki/Uranian_astrology | Wikipedia
+@ H19 | Astrolearn: Bibliography of Reinhold Ebertin and others on cosmobiology (đọc tên trong kết quả tìm) | https://www.astrolearn.com/?p=58703 | tổ chức
+# Bói toán, chiêm tinh và huyền học (bổ sung chi tiết)
+## Tarot và các bộ bài bói | Cartomancy | Bói bằng lá bài: Tarot, Lenormand, Kipper | H1,H3,H5
+### 56 lá ẩn phụ của Tarot | Minor Arcana | bốn chất, mỗi chất 14 lá | H1,H2
+- Chất Gậy | Suit of Wands | lửa; ý chí, sáng tạo | H1
+-- Át Gậy | Ace of Wands |  | H2
+-- Hai Gậy | Two of Wands |  | H2
+-- Ba Gậy | Three of Wands | Bình Minh Vàng gắn với Sao Thổ | H2,H1
+-- Bốn Gậy | Four of Wands | Bình Minh Vàng gắn với Sao Mộc | H2,H1
+-- Năm Gậy | Five of Wands | Bình Minh Vàng gắn với Sao Hoả | H2,H1
+-- Sáu Gậy | Six of Wands | Bình Minh Vàng gắn với Mặt Trời | H2,H1
+-- Bảy Gậy | Seven of Wands | Bình Minh Vàng gắn với Sao Kim | H2,H1
+-- Tám Gậy | Eight of Wands | Bình Minh Vàng gắn với Sao Thuỷ | H2,H1
+-- Chín Gậy | Nine of Wands | Bình Minh Vàng gắn với Mặt Trăng | H2,H1
+-- Mười Gậy | Ten of Wands | Bình Minh Vàng gắn với Trái Đất | H2,H1
+-- Tiểu Đồng Gậy | Page of Wands |  | H2
+-- Hiệp Sĩ Gậy | Knight of Wands |  | H2
+-- Hoàng Hậu Gậy | Queen of Wands |  | H2
+-- Vua Gậy | King of Wands |  | H2
+- Chất Cốc | Suit of Cups | nước; cảm xúc, tình yêu | H1
+-- Át Cốc | Ace of Cups |  | H2
+-- Hai Cốc | Two of Cups |  | H2
+-- Ba Cốc | Three of Cups | Bình Minh Vàng gắn với Sao Thổ | H2,H1
+-- Bốn Cốc | Four of Cups | Bình Minh Vàng gắn với Sao Mộc | H2,H1
+-- Năm Cốc | Five of Cups | Bình Minh Vàng gắn với Sao Hoả | H2,H1
+-- Sáu Cốc | Six of Cups | Bình Minh Vàng gắn với Mặt Trời | H2,H1
+-- Bảy Cốc | Seven of Cups | Bình Minh Vàng gắn với Sao Kim | H2,H1
+-- Tám Cốc | Eight of Cups | Bình Minh Vàng gắn với Sao Thuỷ | H2,H1
+-- Chín Cốc | Nine of Cups | Bình Minh Vàng gắn với Mặt Trăng | H2,H1
+-- Mười Cốc | Ten of Cups | Bình Minh Vàng gắn với Trái Đất | H2,H1
+-- Tiểu Đồng Cốc | Page of Cups |  | H2
+-- Hiệp Sĩ Cốc | Knight of Cups |  | H2
+-- Hoàng Hậu Cốc | Queen of Cups |  | H2
+-- Vua Cốc | King of Cups |  | H2
+- Chất Kiếm | Suit of Swords | khí; lý trí, trí tuệ | H1
+-- Át Kiếm | Ace of Swords |  | H2
+-- Hai Kiếm | Two of Swords |  | H2
+-- Ba Kiếm | Three of Swords | Bình Minh Vàng gắn với Sao Thổ | H2,H1
+-- Bốn Kiếm | Four of Swords | Bình Minh Vàng gắn với Sao Mộc | H2,H1
+-- Năm Kiếm | Five of Swords | Bình Minh Vàng gắn với Sao Hoả | H2,H1
+-- Sáu Kiếm | Six of Swords | Bình Minh Vàng gắn với Mặt Trời | H2,H1
+-- Bảy Kiếm | Seven of Swords | Bình Minh Vàng gắn với Sao Kim | H2,H1
+-- Tám Kiếm | Eight of Swords | Bình Minh Vàng gắn với Sao Thuỷ | H2,H1
+-- Chín Kiếm | Nine of Swords | Bình Minh Vàng gắn với Mặt Trăng | H2,H1
+-- Mười Kiếm | Ten of Swords | Bình Minh Vàng gắn với Trái Đất | H2,H1
+-- Tiểu Đồng Kiếm | Page of Swords |  | H2
+-- Hiệp Sĩ Kiếm | Knight of Swords |  | H2
+-- Hoàng Hậu Kiếm | Queen of Swords |  | H2
+-- Vua Kiếm | King of Swords |  | H2
+- Chất Tiền | Suit of Pentacles | đất; của cải, sự nghiệp | H1
+-- Át Tiền | Ace of Pentacles |  | H2
+-- Hai Tiền | Two of Pentacles |  | H2
+-- Ba Tiền | Three of Pentacles | Bình Minh Vàng gắn với Sao Thổ | H2,H1
+-- Bốn Tiền | Four of Pentacles | Bình Minh Vàng gắn với Sao Mộc | H2,H1
+-- Năm Tiền | Five of Pentacles | Bình Minh Vàng gắn với Sao Hoả | H2,H1
+-- Sáu Tiền | Six of Pentacles | Bình Minh Vàng gắn với Mặt Trời | H2,H1
+-- Bảy Tiền | Seven of Pentacles | Bình Minh Vàng gắn với Sao Kim | H2,H1
+-- Tám Tiền | Eight of Pentacles | Bình Minh Vàng gắn với Sao Thuỷ | H2,H1
+-- Chín Tiền | Nine of Pentacles | Bình Minh Vàng gắn với Mặt Trăng | H2,H1
+-- Mười Tiền | Ten of Pentacles | Bình Minh Vàng gắn với Trái Đất | H2,H1
+-- Tiểu Đồng Tiền | Page of Pentacles |  | H2
+-- Hiệp Sĩ Tiền | Knight of Pentacles |  | H2
+-- Hoàng Hậu Tiền | Queen of Pentacles |  | H2
+-- Vua Tiền | King of Pentacles |  | H2
+- Lá hoàng gia | Court cards | có thể chỉ người mình gặp | H1
+### 36 lá Petit Lenormand | Lenormand cards | nghĩa từ khoá theo Global Spiritual Studies | H3,H4
+- 1 Kỵ Sĩ | Rider | tin tức, chuyển động | H3,H4
+- 2 Cỏ Ba Lá | Clover | may mắn, cơ hội | H3,H4
+- 3 Con Tàu | Ship | chuyến đi, buôn bán | H3,H4
+- 4 Ngôi Nhà | House | gia đình, an toàn | H3,H4
+- 5 Cái Cây | Tree | sức khoẻ, tuổi thọ | H3,H4
+- 6 Đám Mây | Clouds | rối, nghi ngờ | H3,H4
+- 7 Con Rắn | Snake | lừa dối, phức tạp | H3,H4
+- 8 Quan Tài | Coffin | kết thúc, mất mát | H3,H4
+- 9 Bó Hoa | Bouquet | quà tặng, cái đẹp | H3,H4
+- 10 Lưỡi Hái | Scythe | thay đổi đột ngột, nguy hiểm | H3,H4
+- 11 Cây Roi | Whip | xung đột, cãi vã | H3,H4
+- 12 Bầy Chim | Birds | trò chuyện, lời đồn | H3,H4
+- 13 Đứa Trẻ | Child | khởi đầu mới, ngây thơ | H3,H4
+- 14 Con Cáo | Fox | khôn lỏi, tư lợi | H3,H4
+- 15 Con Gấu | Bear | quyền lực, sức mạnh | H3,H4
+- 16 Ngôi Sao | Stars | hy vọng, cảm hứng | H3,H4
+- 17 Con Cò | Stork | đổi thay, làm mới | H3,H4
+- 18 Con Chó | Dog | trung thành, tình bạn | H3,H4
+- 19 Toà Tháp | Tower | cơ quan, cô lập | H3,H4
+- 20 Khu Vườn | Garden | giao tiếp xã hội | H3,H4
+- 21 Ngọn Núi | Mountain | trở ngại, chậm trễ | H3,H4
+- 22 Ngã Rẽ | Crossroads | lựa chọn, quyết định | H3,H4
+- 23 Đàn Chuột | Mice | mất mát, trộm, căng thẳng | H3,H4
+- 24 Trái Tim | Heart | tình yêu, say đắm | H3,H4
+- 25 Chiếc Nhẫn | Ring | cam kết, hợp đồng | H3,H4
+- 26 Quyển Sách | Book | bí mật, học hành | H3,H4
+- 27 Lá Thư | Letter | tin nhắn, giấy tờ | H3,H4
+- 28 Người Đàn Ông | Gentleman | người hỏi là nam | H3,H4
+- 29 Người Phụ Nữ | Lady | người hỏi là nữ | H3,H4
+- 30 Hoa Huệ | Lilies | chín chắn, khôn ngoan | H3,H4
+- 31 Mặt Trời | Sun | thành công, hạnh phúc | H3,H4
+- 32 Mặt Trăng | Moon | cảm xúc, trực giác | H3,H4
+- 33 Chìa Khoá | Key | lời giải, chắc chắn | H3,H4
+- 34 Con Cá | Fish | tiền bạc, kinh doanh | H3,H4
+- 35 Mỏ Neo | Anchor | ổn định, bền bỉ | H3,H4
+- 36 Cây Thánh Giá | Cross | gánh nặng, khổ, bổn phận | H3,H4
+### Cách trải bài Lenormand | Lenormand spreads |  | H3
+- Trải toàn bộ bài | Grand Tableau |  | H3
+- Hàng hai lá và ba lá | lines of two and three |  | H3
+- Hàng năm lá | line of five |  | H3
+### Bài Kipper | Kipperkarten | 36 lá, in lần đầu ở München năm 1890 | H5
+- 1 Nhân vật chính nam | Hauptperson | người hỏi hoặc bạn đời | H5
+- 2 Nhân vật chính nữ | Hauptperson | người hỏi hoặc bạn đời | H5
+- 3 Hôn nhân | Ehestandskarte | sự gắn kết | H5
+- 4 Gặp gỡ | Zusammenkunft |  | H5
+- 5 Quý ông tốt | Guter Herr | người nam lớn tuổi có thiện ý | H5
+- 6 Quý bà tốt | Gute Dame | người nữ lớn tuổi có thiện ý | H5
+- 7 Lá thư dễ chịu | Angenehmer Brief | tin tốt | H5
+- 8 Người giả dối | Falsche Person | không thành thật | H5
+- 9 Một thay đổi | Eine Veränderung | khởi đầu mới | H5
+- 10 Một chuyến đi | Eine Reise | phát triển bản thân | H5
+- 11 Được nhiều tiền | Viel Geld gewinnen |  | H5
+- 12 Cô gái giàu | Reiches Mädchen | người nữ nhà khá giả | H5
+- 13 Quý ông giàu và tốt | Reicher guter Herr | người đỡ đầu, cấp trên | H5
+- 14 Tin buồn | Traurige Nachricht | phiền muộn | H5
+- 15 Kết cục tốt trong tình yêu | Guter Ausgang in der Liebe |  | H5
+- 16 Suy nghĩ của người ấy | Seine Gedanken | cảm xúc người hỏi | H5
+- 17 Nhận quà | Geschenk bekommen | bất ngờ | H5
+- 18 Đứa trẻ nhỏ | Ein kleines Kind |  | H5
+- 19 Một cái chết | Ein Todesfall | biến động lớn | H5
+- 20 Ngôi nhà | Haus | cuộc sống riêng, an toàn | H5
+- 21 Phòng khách | Wohnzimmer | riêng tư | H5
+- 22 Quân nhân | Militärperson | người từ quá khứ | H5
+- 23 Toà án | Gericht | quyết định | H5
+- 24 Trộm cắp | Diebstahl | mất mát, chia tay | H5
+- 25 Được vinh dự cao | Zu hohen Ehren kommen | được công nhận | H5
+- 26 Đại may mắn | Großes Glück | lá mạnh nhất | H5
+- 27 Tiền bất ngờ | Unverhofftes Geld | hợp đồng | H5
+- 28 Chờ đợi | Erwartung | kiên nhẫn | H5
+- 29 Nhà tù | Gefängnis | bế tắc | H5
+- 30 Người của toà | Gerichtsperson | luật sư, công chứng viên | H5
+- 31 Bệnh ngắn | Kurze Krankheit | vấn đề mau giải quyết | H5
+- 32 Phiền muộn và trái ý | Kummer und Widerwärtigkeiten | nỗi sợ | H5
+- 33 Ý nghĩ u ám | Trübe Gedanken | nghĩ ngợi nhiều | H5
+- 34 Công việc | Arbeit | nhiệm vụ | H5
+- 35 Con đường dài | Ein langer Weg | mục tiêu xa | H5
+- 36 Hy vọng | Die Hoffnung | nước lớn, trực giác | H5
+### Các bộ bài kiểu Kipper và Di-gan | Kipper decks, Zigeunerkarten |  | H5,H6,H7
+- Kipper nguyên bản | Original Kipper | ASS Altenburger phát hành từ năm 2000 | H5
+- Kipper Salish | Salish | bản vẽ mới | H5
+- Kipper Huyền Bí | Mystical Kipper | Regula Elizabeth Fiechter | H5,H6
+- Kipper Cuối Thế Kỷ | Fin de Siècle Kipper | Ciro Marchetti | H6
+- Bài Di-gan | Zigeunerkarten | giống Kipper nhưng không trùng | H5
+- Bài bói Bohemia | Bohemian fortune cards | 36 lá | H7
+- La Vera Sibilla | La Vera Sibilla | bài Sibilla | H7
+- Sibylle des Salons | Sibylle des Salons |  | H7
+## Chữ rune và chữ Ogham | Runes, Ogham | Chữ cổ Bắc Âu và Ireland, nay có người dùng để bói | H8,H9,H10
+### 24 rune Elder Futhark | Elder Futhark | bộ rune cổ; tên được phục dựng | H8
+- ᚠ Fehu | *fehu | gia súc, của cải | H8
+- ᚢ Uruz | *ūruz | bò rừng | H8
+- ᚦ Thurisaz | *þurisaz | người khổng lồ | H8
+- ᚨ Ansuz | *ansuz | thần | H8
+- ᚱ Raido | *raidō | cưỡi ngựa, hành trình | H8
+- ᚲ Kauna | *kauną | mụn nhọt | H8
+- ᚷ Gebo | *gebō | quà tặng | H8
+- ᚹ Wunjo | *wunjō | niềm vui | H8
+- ᚺ Hagalaz | *hagalaz | mưa đá | H8
+- ᚾ Naudiz | *naudiz | thiếu thốn, khổ | H8
+- ᛁ Isaz | *īsaz | băng | H8
+- ᛃ Jera | *jēra- | năm, mùa gặt | H8
+- ᛇ Eihwaz | *ī(h)waz | cây thông đỏ | H8
+- ᛈ Pertho | *perþō | nghĩa chưa rõ | H8
+- ᛉ Algiz | *algiz | nai sừng tấm | H8
+- ᛊ Sowilo | *sōwilō | mặt trời | H8
+- ᛏ Tiwaz | *tīwaz | thần Tiwaz | H8
+- ᛒ Berkanan | *berkanan | cây bạch dương | H8
+- ᛖ Ehwaz | *ehwaz | ngựa | H8
+- ᛗ Mannaz | *mannaz | con người | H8
+- ᛚ Laguz | *laguz | nước | H8
+- ᛜ Ingwaz | *ingwaz | thần Ing | H8
+- ᛟ Othala | *ōþala- | thừa kế, gia sản | H8
+- ᛞ Dagaz | *dagaz | ngày | H8
+### 16 rune Younger Futhark | Younger Futhark | bộ rune rút gọn về sau | H9
+- ᚠ Fé | fé | của cải | H9
+- ᚢ Úr | úr | mưa | H9
+- ᚦ Thurs | þurs | người khổng lồ | H9
+- ᚬ Áss | áss | một vị thần | H9
+- ᚱ Reið | reið | cưỡi ngựa | H9
+- ᚴ Kaun | kaun | vết loét | H9
+- ᚼ Hagall | hagall | mưa đá | H9
+- ᚾ Nauðr | nauðr | thiếu thốn | H9
+- ᛁ Íss | íss | băng | H9
+- ᛅ Ár | ár | sung túc | H9
+- ᛋ Sól | sól | mặt trời | H9
+- ᛏ Týr | Týr | một vị thần | H9
+- ᛒ Bjǫrk | bjǫrk | cây bạch dương | H9
+- ᛘ Maðr | maðr | con người | H9
+- ᛚ Lǫgr | lǫgr | biển | H9
+- ᛦ Ýr | ýr | cây thông đỏ | H9
+### Các dạng viết Younger Futhark | variants |  | H9
+- Rune cành dài | long-branch | kiểu Đan Mạch | H9
+- Rune cành ngắn | short-twig | kiểu Thuỵ Điển, Na Uy | H9
+- Rune Hälsinge | staveless runes | thế kỷ 10 đến 12, lược bớt nét | H9
+### Chữ Ogham | Ogham | 20 chữ chia bốn nhóm, thêm nhóm phụ | H10
+- Nhóm Beithe | Aicme beithe |  | H10
+-- Beith | beith | bạch dương | H10
+-- Luis | luis | thanh lương trà | H10
+-- Fearn | fearn | cây tống quán sủi | H10
+-- Sail | sail | cây liễu | H10
+-- Nion | nion | cái chĩa, hoặc cây tần bì | H10
+- Nhóm hÚatha | Aicme hÚatha |  | H10
+-- Uath | uath | nỗi sợ, hoặc táo gai | H10
+-- Dair | dair | cây sồi | H10
+-- Tinne | tinne | thỏi kim loại, hoặc nhựa ruồi | H10
+-- Coll | coll | cây phỉ | H10
+-- Ceirt | ceirt | bụi cây, hoặc cây táo | H10
+- Nhóm Muine | Aicme muine |  | H10
+-- Muin | muin | cổ, mưu mẹo; hoặc cây nho | H10
+-- Gort | gort | cánh đồng, hoặc thường xuân | H10
+-- Ngéadal | ngéadal | giết, hoặc đậu chổi, dương xỉ | H10
+-- Straif | straif | lưu huỳnh, hoặc mận gai | H10
+-- Ruis | ruis | màu đỏ, hoặc cơm cháy | H10
+- Nhóm Ailme | Aicme ailme |  | H10
+-- Ailm | ailm | cây thông hoặc linh sam | H10
+-- Onn | onn | tần bì, hoặc kim tước gai | H10
+-- Úr | úr | đất, hoặc thạch nam | H10
+-- Eadhadh | eadhadh | chưa rõ, hoặc dương rung | H10
+-- Iodhadh | iodhadh | chưa rõ, hoặc thông đỏ | H10
+- Nhóm chữ phụ | Forfeda |  | H10
+-- Ébad | ébad | chưa rõ, hoặc dương rung | H10
+-- Óir | óir | vàng, hoặc thường xuân | H10
+-- Uilleann | uilleann | khuỷu tay, hoặc kim ngân | H10
+-- Pín, Ifín | pín, ifín | gai, hoặc lý gai | H10
+-- Emancholl | emancholl | cặp đôi của cây phỉ | H10
+-- Peith | peith | chỉ có trong bản chép tay | H10
+### Bói Ogham | Ogham divination |  | H10
+- Gieo que trên tấm vải có hình | stick-casting | phái tân ngoại giáo, đoán theo cây | H10
+-- Cửa sổ Finn | Finn's Window | hình vẽ trên vải gieo que | H10
+- Que thông đỏ của Dalan | Tochmarc Étaíne | truyện cổ; có phải bói hay không chưa rõ | H10
+## Chiêm tinh phương Tây chi tiết | Western astrology | Cung, sao, nhà, điểm và góc chiếu trong lá số | H11,H12
+### Mười hai cung hoàng đạo | Zodiac signs |  | H11
+- Bạch Dương | Aries |  | H11
+- Kim Ngưu | Taurus |  | H11
+- Song Tử | Gemini |  | H11
+- Cự Giải | Cancer |  | H11
+- Sư Tử | Leo |  | H11
+- Xử Nữ | Virgo |  | H11
+- Thiên Bình | Libra |  | H11
+- Bọ Cạp | Scorpio |  | H11
+- Nhân Mã | Sagittarius |  | H11
+- Ma Kết | Capricorn |  | H11
+- Bảo Bình | Aquarius |  | H11
+- Song Ngư | Pisces |  | H11
+- Xà Phu | Ophiuchus | có ký hiệu, ngoài bộ 12 cung | H11
+### Mặt trời, mặt trăng và hành tinh | Planets |  | H11
+- Mặt Trời | Sun |  | H11
+- Mặt Trăng | Moon |  | H11
+- Sao Thuỷ | Mercury |  | H11
+- Sao Kim | Venus |  | H11
+- Trái Đất | Earth |  | H11
+- Sao Hoả | Mars |  | H11
+- Sao Mộc | Jupiter |  | H11
+- Sao Thổ | Saturn |  | H11
+- Sao Thiên Vương | Uranus |  | H11
+- Sao Hải Vương | Neptune |  | H11
+- Sao Diêm Vương | Pluto |  | H11
+### Tiểu hành tinh | Asteroids |  | H11
+- Ceres | Ceres | cũng là hành tinh lùn | H11
+- Pallas | Pallas |  | H11
+- Juno | Juno |  | H11
+- Vesta | Vesta |  | H11
+- Astraea | Astraea |  | H11
+- Hygiea | Hygiea |  | H11
+### Thiên thể nhóm nhân mã | Centaurs |  | H11
+- Chiron | Chiron |  | H11
+- Pholus | Pholus |  | H11
+- Nessus | Nessus |  | H11
+- Chariklo | Chariklo |  | H11
+- Hylonome | Hylonome |  | H11
+- Cyllarus | Cyllarus |  | H11
+### Hành tinh lùn và vật thể xa hơn Hải Vương | Trans-Neptunian objects |  | H11
+- Eris | Eris |  | H11
+- Haumea | Haumea |  | H11
+- Makemake | Makemake |  | H11
+- Gonggong | Gonggong |  | H11
+- Sedna | Sedna |  | H11
+- Quaoar | Quaoar |  | H11
+- Orcus | Orcus |  | H11
+- Salacia | Salacia |  | H11
+- Varda | Varda |  | H11
+- Varuna | Varuna |  | H11
+- Ixion | Ixion |  | H11
+- Typhon | Typhon |  | H11
+- Chaos | Chaos |  | H11
+- Rhadamanthus | Rhadamanthus |  | H11
+- Gǃkúnǁʼhòmdímà | Gǃkúnǁʼhòmdímà |  | H11
+### Các điểm trong lá số | Points, nodes, lots |  | H11
+- Vertex | Vertex |  | H11
+- Đối điểm Vertex | Anti-vertex |  | H11
+- Nút lên của Mặt Trăng | Ascending Node |  | H11
+- Nút xuống của Mặt Trăng | Descending Node |  | H11
+- Trăng Đen Lilith | Black Moon, Lilith | viễn điểm của Mặt Trăng | H11
+- Trăng Đen thật | True Black Moon |  | H11
+- Trăng Trắng Selena | White Moon, Selena |  | H11
+- Trăng Trắng thật Arta | True White Moon, Arta |  | H11
+- Viễn điểm Mặt Trời | Solar apogee |  | H11
+- Điểm May Mắn | Lot of Fortune |  | H11
+### Mười hai nhà | Astrological houses |  | H12
+- Nhà 1 | Vita | bản thân, sức sống | H12
+- Nhà 2 | Lucrum | của cải, giá trị bản thân | H12
+- Nhà 3 | Fratres | giao tiếp, học tập | H12
+- Nhà 4 | Genitor | gia đình, gốc rễ | H12
+- Nhà 5 | Nati | sáng tạo, thể hiện mình | H12
+- Nhà 6 | Valetudo | sức khoẻ, việc hằng ngày | H12
+- Nhà 7 | Uxor | bạn đời, hợp đồng | H12
+- Nhà 8 | Mors | biến đổi, tài sản chung | H12
+- Nhà 9 | Iter | đi xa, học cao | H12
+- Nhà 10 | Regnum | sự nghiệp, danh tiếng | H12
+- Nhà 11 | Benefacta | bạn bè, cộng đồng | H12
+- Nhà 12 | Carcer | ẩn mình, phần khuất | H12
+### Nhóm nhà | House groupings |  | H12
+- Nhà góc | Angular | nhà 1, 4, 7, 10 | H12
+- Nhà kế | Succedent | nhà 2, 5, 8, 11 | H12
+- Nhà tàn | Cadent | nhà 3, 6, 9, 12 | H12
+- Bộ ba nhà Lửa | Fire triplicity | nhà 1, 5, 9 | H12
+- Bộ ba nhà Đất | Earth triplicity | nhà 2, 6, 10 | H12
+- Bộ ba nhà Khí | Air triplicity | nhà 3, 7, 11 | H12
+- Bộ ba nhà Nước | Water triplicity | nhà 4, 8, 12 | H12
+### Các hệ chia nhà | House systems | cách tính ranh giới 12 nhà | H12
+- Trọn cung | Whole Sign |  | H12
+- Nhà đều | Equal house |  | H12
+- Hệ M-House | M-House |  | H12
+- Hệ Porphyry | Porphyry |  | H12
+- Hệ Carter | Carter's Poli-Equatorial |  | H12
+- Hệ Kinh tuyến | Meridian, Axial |  | H12
+- Hệ Morinus | Morinus |  | H12
+- Hệ Regiomontanus | Regiomontanus |  | H12
+- Hệ Alcabitius | Alcabitius |  | H12
+- Hệ Placidus | Placidus |  | H12
+- Hệ Koch | Koch |  | H12
+- Hệ Topocentric | Topocentric, Polich-Page |  | H12
+- Hệ Krusiński | Krusiński |  | H12
+- Hệ hình sin | Sinusoidal |  | H12
+### Góc chiếu ít gặp | Minor aspects |  | H11
+- Góc chia 20 | Vigintile, semidecile |  | H11
+- Góc chia 11 | Undecile |  | H11
+- Góc chia 10 | Decile |  | H11
+- Góc chia 9 | Novile |  | H11
+- Hai phần chín | Binovile |  | H11
+- Bốn phần chín | Quadranovile |  | H11
+- Góc chia 7 | Septile |  | H11
+- Hai phần bảy | Biseptile |  | H11
+- Ba phần bảy | Triseptile |  | H11
+- Ba phần mười | Tredecile |  | H11
+- Góc Centile | Centile, sentagon | ký hiệu của giới chiêm tinh Nga | H11
+- Che khuất | Occultation |  | H11
+### Chiêm tinh Uranian, phái Hamburg | Hamburg School of Astrology | dùng thêm hành tinh giả định | H11,H18
+- Tám hành tinh giả định | Uranian planets |  | H11
+-- Cupido | Cupido |  | H11
+-- Hades | Hades |  | H11
+-- Zeus | Zeus |  | H11
+-- Kronos | Kronos |  | H11
+-- Apollon | Apollon |  | H11
+-- Admetos | Admetos |  | H11
+-- Vulcanus | Vulcanus |  | H11
+-- Poseidon | Poseidon |  | H11
+- Hành tinh giả định khác | Hypothetical planets |  | H11
+-- Proserpina | Proserpina |  | H11
+-- Kora | Kora |  | H11
+-- Transpluto | Transpluto |  | H11
+### Sinh học vũ trụ | Cosmobiology | gắn với tác giả Reinhold Ebertin | H19
+### Phương pháp Krishnamurti | Krishnamurti Paddhati, KP | một hệ chiêm tinh Ấn Độ | H17
+## Human Design | Human Design | Hệ pha chiêm tinh, Kinh Dịch, Kabbalah, Vệ Đà và vật lý | H13
+### Các kiểu năng lượng | Energy types |  | H13
+- Người khởi xướng | Manifestor |  | H13
+- Người tạo năng lượng | Generator |  | H13
+- Người dẫn hướng | Projector |  | H13
+- Người phản chiếu | Reflector |  | H13
+- Người khởi xướng kiêm tạo năng lượng | Manifesting Generator | kiểu lai, có khi tính là kiểu thứ năm | H13
+### Thành phần của lá đồ | Bodygraph |  | H13
+- Lá đồ cơ thể | Bodygraph |  | H13
+- Chín trung tâm năng lượng | Nine centers |  | H13
+- 64 quẻ Kinh Dịch | 64 hexagrams |  | H13
+- Chiến lược theo kiểu | Strategy | mỗi kiểu có một chiến lược | H13
+## Bói ngày sinh Java | Weton, Wetonan | Xem số phận, ngày lành theo lịch Java ở Indonesia | H14
+### Tuần chợ năm ngày | Pasaran |  | H14
+- Legi | Legi, Manis | trắng, hướng đông | H14
+- Pahing | Pahing, Pait | đỏ, hướng nam | H14
+- Pon | Pon, Pethak | vàng, hướng tây | H14
+- Wage | Wage, Cemeng | đen, hướng bắc | H14
+- Kliwon | Kliwon, Asih | màu pha, trung tâm | H14
+### Tuần bảy ngày | Saptawara |  | H14
+- Thứ Hai | Senin |  | H14
+- Thứ Ba | Selasa |  | H14
+- Thứ Tư | Rebo |  | H14
+- Thứ Năm | Kemis |  | H14
+- Thứ Sáu | Jemuwah |  | H14
+- Thứ Bảy | Setu |  | H14
+- Chủ Nhật | Minggu, Ahad |  | H14
+### Chu kỳ Wetonan và Pawukon | Wetonan, Pawukon |  | H14
+- Vòng 35 ngày | Wetonan | ghép tuần 5 ngày với tuần 7 ngày | H14
+- Vòng 210 ngày | Pawukon |  | H14
+- Vòng tám năm | Windu | có lễ cúng slametan khi hết vòng | H14
+- Vòng 120 năm | Kurup |  | H14
+### Mười hai mùa | Pranata mangsa | mùa theo mặt trời, dùng đoán tính người | H14
+- Kaso | Kaso | từ 23.6 | H14
+- Karo | Karo | từ 3.8 | H14
+- Katelu | Katelu | từ 26.8 | H14
+- Kapat | Kapat | từ 19.9 | H14
+- Kalima | Kalima | từ 14.10 | H14
+- Kanem | Kanem | từ 11.11 | H14
+- Kapitu | Kapitu | từ 23.12 | H14
+- Kawolu | Kawolu | từ 4.2 | H14
+- Kasanga | Kasanga | từ 2.3 | H14
+- Kasadasa | Kasadasa | từ 27.3 | H14
+- Desta | Desta | từ 20.4 | H14
+- Saddha | Saddha | từ 13.5 | H14
+### Mười hai tháng trăng Java | Wulan |  | H14
+- Tháng 1 Sura | Sura |  | H14
+- Tháng 2 Sapar | Sapar |  | H14
+- Tháng 3 Mulud | Mulud |  | H14
+- Tháng 4 Bakda Mulud | Bakda Mulud |  | H14
+- Tháng 5 Jumadil Awal | Jumadil Awal |  | H14
+- Tháng 6 Jumadil Akir | Jumadil Akir |  | H14
+- Tháng 7 Rejeb | Rejeb |  | H14
+- Tháng 8 Ruwah | Ruwah |  | H14
+- Tháng 9 Pasa | Pasa |  | H14
+- Tháng 10 Sawal | Sawal |  | H14
+- Tháng 11 Sela | Sela |  | H14
+- Tháng 12 Besar | Besar |  | H14
+### Tám năm trong một windu | Tahun |  | H14
+- Năm Alip | Purwana, Alip |  | H14
+- Năm Ehe | Karyana, Ehe |  | H14
+- Năm Jemawal | Anama, Jemawal |  | H14
+- Năm Je | Lalana, Je |  | H14
+- Năm Dal | Ngawanga, Dal |  | H14
+- Năm Be | Pawaka, Be |  | H14
+- Năm Wawu | Wasana, Wawu |  | H14
+- Năm Jimakir | Swasana, Jimakir |  | H14
+### Bốn loại windu | Windu |  | H14
+- Adi | Adi |  | H14
+- Kunthara | Kunthara |  | H14
+- Sengara | Sengara |  | H14
+- Sancaya | Sancaya |  | H14
+### Ngày quý | Dina Mulya |  | H14
+- Mùng một Sura | Satu Sura | năm mới Java | H14
+- Thứ Ba Kliwon | Anggara Kasih |  | H14
+- Thứ Sáu Legi | Dina Purnama, Jumat Legi | đêm đi hành hương | H14
+## Bói bệnh và nghi lễ vía của người Tày, Thái |  | Xem nguyên nhân ốm đau theo tín ngưỡng rồi làm lễ | H15,H16
+### Cách xem của người Thái và người Tày |  |  | H15,H16
+- Xem quẻ qua áo người bệnh |  | thầy bói người Thái tìm nguyên nhân bệnh | H15
+- Bói bệnh của thầy then |  | xem ma nào hại, tổ tiên đòi lễ | H16
+### Lễ của người Thái |  |  | H15
+- Buộc vía cổ tay | ết văn, hằng văn | gọi hồn vía về | H15
+- Buộc vía cho vợ chồng trẻ | văn pó, púc bốông | làm trong đám cưới | H15
+- Làm vía lớn mừng thọ | hằng văn thầu, khoăn luông |  | H15
+- Cúng ông bà bên nội | pang cụm | mo môn chủ trì | H15
+- Cúng vía cho bên ngoại | ết văn, khoăn lùng ta |  | H15
+- Cúng dây hẹn | xên xai hẹn | mo Một chủ trì | H15
+- Cúng giải hạn | xên xai hạn | mo Một chủ trì | H15
+- Thả bè hình nhân thế mạng | lay pè | thả xuống suối | H15
+### Lễ của người Tày |  |  | H16
+- Lễ gọi khoăn về | khoăn | gọi hồn vía đã rời xác | H16
+- Lễ an bjoóc | an bjoóc | cầu an cho thai phụ | H16
+- Lễ báo mè bjoóc | mè bjoóc | tạ bà mụ sau sinh ba ngày | H16
+- Lễ oóc bươn | oóc bươn | trẻ đầy tháng | H16
+- Lễ pủ lường | pủ lường | thêm gạo vào hũ gạo mệnh | H16
+- Yểm chữ lên lưng áo |  | thầy viết chữ trong lễ cúng giải | H16
+? Thần số Chaldea; số đường đời, linh hồn, biểu đạt; số thiên thần từng số (111, 222) | chưa tới lượt mở trang, đã chạm trần 18 trang
+? Gene Keys, Destiny Matrix (Ma trận định mệnh), Enneagram bí truyền | trang Human Design không nhắc; chưa có nguồn
+? Human Design: tên 9 trung tâm, thẩm quyền, 12 hồ sơ, 36 kênh, 64 cổng | trang Wikipedia không kê tên
+? Jaimini riêng, Lal Kitab, chiêm tinh cây Celtic | kết quả tìm không ra trang nêu tên
+? Saju Hàn Quốc, sanmeigaku Nhật | chưa có nguồn
+? Primbon và tên 30 tuần wuku | trang Weton không kê tên
+? Bấm độn và 6 cung Đại An, Lưu Niên, Tốc Hỷ, Xích Khẩu, Tiểu Cát, Không Vong | tìm không ra trang tiếng Việt nêu đủ
+? Bói trứng, bói que của Thái, Tày, Mường | hai bài Tạp chí Dân tộc học đã mở không nhắc
+? Các kiểu trải bài Tarot (Celtic Cross, ba lá...); từng lá Sibilla, từng lá bài Di-gan | chưa có nguồn mở được
+? Kỹ thuật dự đoán: solar return, profection, firdaria, zodiacal releasing | chưa mở trang
+? Nghĩa từng lá ẩn phụ | Aeclectic chỉ kê tên lá
+! https://oraclecarddaily.substack.com/p/list-of-kipper-cards-1-36 | danh sách bị khoá trả tiền
+! https://www.globalspiritualstudies.com/free-minor-arcana-chart/ | trang trả về rỗng

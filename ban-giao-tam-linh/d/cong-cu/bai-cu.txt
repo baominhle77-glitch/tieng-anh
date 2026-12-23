@@ -1,0 +1,144 @@
+ht 20 
+  ht1: Hệ thống là gì và vì sao không chỉ là một đống các bộ phận
+  ht2: Kho và dòng: vì sao nhiều thứ thay đổi chậm hơn ta tưởng
+  ht3: Vòng phản hồi cân bằng: cơ chế giữ mọi thứ quanh một mục tiêu
+  ht4: Vòng phản hồi tăng cường: khi điều đang xảy ra tự làm nó xảy ra mạnh hơn
+  ht5: Độ trễ, trò chơi bia và hiệu ứng roi da trong chuỗi cung ứng
+  ht6: Tính trồi: khi toàn thể có những tính chất mà từng phần không có
+  ht7: Hậu quả ngoài ý muốn và sự kháng cự của chính sách
+  ht8: Điểm đòn bẩy: can thiệp vào đâu thì hiệu quả
+  ht9: Bi kịch của tài nguyên chung và lời giải của Elinor Ostrom
+  ht10: Định luật Goodhart và luật Campbell: khi con số trở thành mục tiêu
+  ht11: Mọi mô hình đều sai, nhưng có mô hình hữu ích
+  ht12: Phụ thuộc lối mòn: vì sao chuyện nhỏ lúc đầu có thể khoá chặt về sau
+  ht13: Điểm bùng phát và những dấu hiệu cảnh báo sớm
+  ht14: Những cái bẫy hệ thống thường gặp và cách thoát ra
+  ht15: Vẽ ranh giới hệ thống và sơ đồ vòng nhân quả
+  ht16: Khả năng phục hồi: khác với sự ổn định như thế nào
+  ht17: Giới hạn tăng trưởng: mô hình World3, kiểm chứng sau ba mươi năm và những phê phán
+  ht18: Điều khiển học và luật đa dạng cần thiết của Ashby
+  ht19: Hệ thích nghi phức hợp: khi các phần của hệ thống tự học và tự thay đổi
+  ht20: Áp dụng tư duy hệ thống để phân tích một vấn đề từng bước
+tl 25 
+  tl1: Hai kiểu tư duy: nghĩ nhanh theo trực giác và nghĩ chậm có chủ ý
+  tl2: Lối tắt trong phán đoán và sai lệch có hệ thống: mỏ neo giá gạch ngang và nỗi sợ do bảng t
+  tl3: Thuyết triển vọng: vì sao mất mát làm ta đau hơn được lợi, và vì sao ta sợ bỏ lỡ
+  tl4: Thiên kiến xác nhận: vì sao ta chỉ thấy điều mình muốn thấy, và vì sao tin giả lan nhanh t
+  tl5: Bất hoà nhận thức: khi việc mình làm trái với điều mình nghĩ, và vì sao ta bênh vực điều đ
+  tl6: Trí nhớ không phải cuộn băng ghi hình: mỗi lần nhớ là một lần dựng lại (ảnh ghép, tin giả,
+  tl7: Gắn bó: cách trẻ nhỏ dựa vào người chăm sóc và điều đó còn lại gì khi lớn
+  tl8: Điều tiết cảm xúc: thay đổi cách nhìn hay đè nén cảm xúc, và khi mạng xã hội làm ta thấy t
+  tl9: Động lực từ bên trong và tác dụng ngược của phần thưởng: từ lượt thích, chuỗi ngày học đến
+  tl10: Tính cách: năm nét lớn, di truyền, thay đổi theo tuổi, và vì sao trắc nghiệm trên mạng hay
+  tl11: Bất lực tập nhiễm: thí nghiệm năm 1967, bản sửa của chính tác giả sau 50 năm, và cảm giác 
+  tl12: Khủng hoảng tái lập: khi những phát hiện nổi tiếng không lặp lại được (ca “tư thế quyền lự
+  tl13: Áp lực số đông và sự vâng lời: điều các thí nghiệm nổi tiếng thật sự cho thấy, và chúng hi
+  tl14: Liệu pháp nhận thức – hành vi (CBT): ý tưởng cốt lõi, bằng chứng, và đối chiếu với ứng dụn
+  tl15: Cơ chế phòng vệ: ý tưởng của Freud qua lăng kính nghiên cứu hiện đại, và cách tự nhận ra m
+  tl16: Những “sự thật” tâm lý đại chúng cần xem lại: từ video TikTok về ADHD, MBTI, “não trái não
+  tl17: Thói quen hình thành mất bao lâu và hình thành như thế nào
+  tl18: Căng thẳng phụ thuộc vào cách ta đánh giá tình huống
+  tl19: Trí nhớ làm việc và sự chú ý: chiếc bàn làm việc chật hẹp của tâm trí trong thời điện thoạ
+  tl20: Học bằng liên kết: điều kiện hoá cổ điển, điều kiện hoá thao tác và vòng lặp lướt mạng xã 
+  tl21: Thuyết tâm trí: khả năng hiểu rằng người khác nghĩ khác mình
+  tl22: Trầm cảm và rối loạn lo âu theo tiêu chuẩn của Tổ chức Y tế Thế giới, và trào lưu tự chẩn 
+  tl23: Giấc ngủ và trí nhớ: vì sao ngủ sau khi học giúp nhớ lâu hơn, và vì sao “thức khuya trả th
+  tl24: Trẻ em hiểu thế giới như thế nào: Piaget, Vygotsky và những phát hiện mới
+  tl25: Cách đọc một nghiên cứu tâm lý: cỡ mẫu, tương quan và nhân quả, nhóm đối chứng
+xh 21 
+  xh1: Sự thật xã hội: những thứ không nằm trong đầu riêng ai nhưng vẫn ràng buộc mọi người
+  xh2: Tiền, hôn nhân, công ty: thực tại do con người cùng tạo ra
+  xh3: Chuẩn mực xã hội: ta làm theo vì nghĩ người khác làm và mong ta làm
+  xh4: Phe ta và phe họ: chỉ cần chia nhóm là đã thiên vị
+  xh5: Đời thường như một sân khấu: cách nhìn của Erving Goffman
+  xh6: Vì sao người ta chịu nghe theo quyền lực: ba kiểu quyền uy chính đáng của Max Weber
+  xh7: Thể chế là luật chơi của xã hội, và vì sao luật chơi quyết định giàu nghèo
+  xh8: Hợp tác nảy sinh thế nào giữa những người vốn vì lợi ích riêng
+  xh9: Sức mạnh của mối quen biết xa: vì sao người quen sơ hay mang cơ hội mới
+  xh10: Quan hệ xã hội và tuổi thọ: cô đơn có hại đến mức nào
+  xh11: Người ngoài cuộc: đông người thì ít ai giúp, hay đông người thì dễ có người giúp?
+  xh12: Lời tiên tri tự hoàn thành: khi một niềm tin sai tự biến thành sự thật
+  xh13: Bất bình đẳng và cơ hội đi lên: nơi sinh ra quan trọng đến mức nào
+  xh14: Vốn xã hội: mạng lưới, lòng tin và thói quen giúp nhau như một loại tài sản
+  xh15: Karl Marx: sản xuất, giai cấp, tha hoá và hệ tư tưởng
+  xh16: Văn hoá tích luỹ: bí mật thành công của loài người
+  xh17: Xã hội hoá: con người học cách làm thành viên của xã hội như thế nào
+  xh18: Lệch chuẩn: vì sao xã hội tạo ra “người lệch chuẩn”, và cái giá của việc bị dán nhãn
+  xh19: Tôn giáo trong xã hội: Durkheim, Weber và một kiểm định hiện đại
+  xh20: Mạng xã hội có làm xã hội phân cực hơn không: bằng chứng thực nghiệm
+  xh21: Thị trường và nhà nước: mỗi bên giỏi gì, hỏng ở đâu
+tr 23 
+  tr1: Ẩn dụ hang động của Plato: từ cái bóng đến hiểu biết thật
+  tr2: Thế nào là “biết”? Định nghĩa truyền thống và bài toán Gettier
+  tr3: Chủ nghĩa hoài nghi: làm sao biết mình không đang bị lừa?
+  tr4: Vấn đề quy nạp của Hume: lấy gì đảm bảo tương lai giống quá khứ?
+  tr5: Popper và tính khả bác bỏ: điều gì làm một lý thuyết trở thành khoa học?
+  tr6: Kuhn: khoa học thay đổi qua các cuộc cách mạng mô thức
+  tr7: Dao cạo Occam: vì sao nên ưu tiên lời giải thích đơn giản?
+  tr8: Ngụy biện: những lỗi lập luận thường gặp và cách nhận ra
+  tr13: Ý chí tự do: nếu mọi thứ đều có nguyên nhân, ta có thật sự tự chọn?
+  tr14: Tâm trí và cơ thể: nhị nguyên, duy vật và bài toán khó về ý thức
+  tr15: Bản sắc cá nhân: tôi của mười năm trước có phải là tôi?
+  tr9: Hệ quả luận: đúng hay sai được quyết định bởi kết quả
+  tr10: Nghĩa vụ luận và Kant: có những việc không được làm dù kết quả tốt
+  tr11: Đạo đức học đức hạnh: hỏi “nên trở thành người thế nào”
+  tr12: Bài toán xe điện: khi giết một người để cứu năm người
+  tr16: Khế ước xã hội: vì sao chúng ta phải tuân theo nhà nước?
+  tr17: Chủ nghĩa hiện sinh và cái phi lý: tự tạo ra mình trong một thế giới im lặng
+  tr18: Chủ nghĩa khắc kỷ: phân biệt điều tuỳ thuộc vào ta và điều không
+  tr19: Triết lý của Đức Phật: khổ, nguyên nhân của khổ và vô ngã
+  tr20: Khổng Tử: nhân, lễ, chính danh và người quân tử
+  tr21: Đạo gia: Lão Tử, Trang Tử và ý tưởng vô vi
+  tr22: Ý nghĩa cuộc sống: triết học trả lời ra sao
+  tr23: Thuyết tương đối đạo đức: có phải mỗi nền văn hoá một sự thật?
+tra 7 
+  tra1: Logic cơ bản: lập luận hợp lệ, lập luận vững và lập luận quy nạp mạnh
+  tra2: Suy luận tới lời giải thích tốt nhất: cách thám tử, bác sĩ và nhà khoa học suy nghĩ
+  tra3: Duy lý luận và kinh nghiệm luận: hiểu biết đến từ lý trí hay từ trải nghiệm?
+  tra4: Suy luận Bayes: cập nhật niềm tin khi có bằng chứng mới
+  tra5: Thực tại luận khoa học: những thứ không nhìn thấy trong lý thuyết có thật không?
+  tra6: Socrates và phương pháp đặt câu hỏi
+  tra7: Wittgenstein: ý nghĩa của từ là cách ta dùng nó
+trb 5 
+  trb1: Nguyên tắc tác hại của John Stuart Mill: khi nào xã hội được hạn chế tự do của một người?
+  trb2: Công lý phân phối: Rawls và Nozick tranh luận về chia của cải
+  trb3: Đạo đức với động vật: Singer, Regan và câu hỏi “chúng có biết đau không?”
+  trb4: Nietzsche: phê phán đạo đức, “Thượng đế đã chết” và phép thử quy hồi vĩnh cửu
+  trb5: Đạo đức y khoa: bốn nguyên tắc tự chủ, không gây hại, làm lợi và công bằng
+md 9 
+  md1: Hiệu ứng Mandela là gì: tên gọi, các ví dụ nổi tiếng và nghiên cứu năm 2022
+  md2: Vì sao nhiều người cùng nhớ sai: giải thích của tâm lý học trí nhớ và khoa học thần kinh
+  md3: Hiệu ứng Mandela dưới góc xã hội, mạng xã hội và triết học: vũ trụ song song có phải lời g
+  md4: Tự kiểm tra một “ký ức Mandela” của chính mình: các bước dựa trên bằng chứng
+  md5: Vật lý thật sự nói gì: cơ học lượng tử, đa vũ trụ và máy gia tốc hạt của CERN
+  md7: Giả khoa học quanh hiệu ứng Mandela: các thuyết đang lan, lập luận của người tin và vì sao
+  md6: Triết học về trí nhớ và sự thật: “ký ức Mandela” có thể đúng không, và lấy gì để biết?
+  md8: Tôn giáo và hiệu ứng Mandela: niềm tin “Kinh Thánh bị đổi chữ” và văn bản gốc nói gì
+  md9: Tổng kết chuyên đề hiệu ứng Mandela: nối tám góc nhìn lại, điều gì chắc chắn, điều gì còn 
+ba 3 
+  ba1: Bắt ấn (thủ ấn, mudra) là gì: nguồn gốc và ý nghĩa trong Phật giáo, Ấn Độ giáo, Mật tông v
+  ba3: Bắt ấn có tác dụng gì: điều các truyền thống tin, điều nghiên cứu đã kiểm và điều chưa kiể
+  ba2: Thực hành bắt ấn: tư thế ngồi, cách thở và cách bắt 5 ấn chính của tượng Phật, có hình min
+at 12 
+  at1: Ám thị và tự ám thị: lời gợi ý thay đổi cảm nhận và hành vi như thế nào
+  at2: Thôi miên là gì: lịch sử, cách đo, các thuyết giải thích và điều xảy ra trong não
+  at3: Thôi miên trong chữa bệnh, trên sân khấu và các rủi ro thật
+  at4: Giả dược và nocebo: khi niềm tin làm bớt đau hoặc gây ra triệu chứng
+  at5: Hiệu ứng mồi (priming): phần vững chắc, phần không lặp lại được, và bài học về khủng hoảng
+  at6: Lập trình ngôn ngữ tư duy (NLP): vì sao giới khoa học coi là thiếu cơ sở
+  at7: Hiệu ứng Barnum và đọc nguội: vì sao lời mô tả chung chung nghe như viết riêng cho mình
+  at8: Thao túng tâm lý, tẩy não và thuyết phục cưỡng ép: nhận diện và tự vệ
+  at9: Lây lan cảm xúc, bệnh tâm lý tập thể và trạng thái xuất thần: ám thị ở quy mô đám đông
+  at10: Tổng kết chuyên đề: bảng so sánh, các mối liên hệ và kết luận cuối cùng về ám thị, thôi mi
+  at11: Thôi miên và trí nhớ giả: vì sao ký ức “lấy lại” bằng thôi miên không đáng tin
+  at12: Các bước tự thôi miên chi tiết theo nguồn lâm sàng: chuẩn bị, dẫn nhập, làm sâu, tự ám thị
+jg 9 9
+hm 16 16
+[["GT","Hình này là gì","Sáu ô nối nhau, ô số 4 to nhất vì gánh nhiều nhất. Bên phải mỗi ô là ví dụ của một người muốn ngủ sớm.",[]],["GT","Bước 1: ý định là việc mình làm","Không viết “tôi ngủ ngon”, viết “22:30 tôi tắt đèn”.",[]],["GT","Bước 2: chọn màu và vật nhắc","Một vật lạ mắt, đặt đúng nơi việc xảy ra. Cách chọn ở bài hm13.",["hm_rogers2016"]],["GT","Bước 3: khung mở dưới 60 giây","Một động tác, một câu. Dài hơn là đang trốn việc.",["hm_crowley1929ban"]],["BC","Bước 4: câu nếu–thì","“Nếu đánh răng xong thì viết 5 dòng việc ngày mai.” Kiểu kế hoạch này có phân tích gộp ủng hộ (bài hm4).",["hm_gollwitzer2006"]],["BC","Bước 5: ghi một con số","Ghi ra giấy, vì ghi ra làm tác dụng lớn hơn.",["hm_harkin2016"]],["GT","Bước 6: hẹn ngày đối chiếu","Viết ngày vào lịch ngay hôm nay, thường là 14 ngày sau.",[]]]
+undefined [
+  'hm_carroll2020arc',
+  'hm_vice2021',
+  'hm_crowley1929',
+  'hm_harkin2016',
+  'hm_karlan2010'
+] {"hoi":"Muốn dùng những gì đã học cho tiền, việc, học, ngủ, quan hệ thì làm từng bước ra sao và đo thế nào?","noi":"Bài trước cho biết phần nào có bằng chứng. Bài này ghép những phần ấy thành quy trình cho từng mục tiêu.","sau":"Có quy trình và cách đo rồi, bài sau xem người ta thật sự làm gì với chaos magic trên mạng: WitchTok, ứng dụng vẽ sigil, “manifesting”.","chang":[["Dây chuyền sáu mắt xích",0],["Tiền và việc làm",6],["Học và ngủ",10],["Quan hệ, tự tin, sức khoẻ",14],["Vì sao dễ tưởng là linh, và cách thử",18],["Khi hỏng, và điều không làm được",22],["Tóm lại",25]]}

@@ -1,0 +1,347 @@
+@ S1 | Pawukon calendar | https://en.wikipedia.org/wiki/Pawukon_calendar | Wikipedia
+@ S2 | Luật Minh Khuê: Bảng tính sao hạn và cửu diệu năm Bính Ngọ 2026 | https://luatminhkhue.vn/bang-tinh-sao-han-va-cuu-dieu-nam-binh-ngo-2026.aspx | trang thương mại
+@ S3 | Lal Kitab | https://en.wikipedia.org/wiki/Lal_Kitab | Wikipedia
+@ S4 | Astrological progression | https://en.wikipedia.org/wiki/Astrological_progression | Wikipedia
+@ S5 | Xem Lịch Âm: trang lịch ngày 6 tháng 6 năm 1844 | https://www.xemlicham.com/am-lich/nam/1844/thang/6/ngay/6 | trang lịch
+@ S6 | Ziwei doushu | https://en.wikipedia.org/wiki/Ziwei_doushu | Wikipedia
+@ S7 | Batdongsan Wiki: Xem cung mệnh | https://wiki.batdongsan.com.vn/wiki/xem-cung-menh-evr-801810 | trang thương mại
+@ S8 | Satyori: Human Design | https://satyori.com/human-design/ | trang người hành nghề
+@ S9 | Astrology Weekly: All Time Lord Techniques | https://forum.astrologyweekly.com/threads/all-time-lord-techniques.132214 | diễn đàn
+@ S10 | Psychic Science: Cartomancy Spreads | https://psychicscience.org/spreads | tổ chức
+@ S11 | Four Pillars of Destiny | https://en.wikipedia.org/wiki/Four_Pillars_of_Destiny | Wikipedia
+@ S12 | Celtic astrology | https://en.wikipedia.org/wiki/Celtic_astrology | Wikipedia
+# Mệnh lý, bói và chiêm tinh: phần bù
+## Tử vi đẩu số: sao và phái bổ sung | 紫微斗數 | bổ sung sao phụ, trường phái | S6
+### Phụ tinh bổ sung |  |  | S6
+- Tả Phụ | 左輔 | sao phò tá bên trái | S6
+- Hữu Bật | 右弼 | sao phò tá bên phải | S6
+- Hoả Tinh | 火星 | sao Lửa | S6
+- Linh Tinh | 鈴星 | sao Chuông | S6
+### Trường phái tử vi |  |  | S6
+- Phái Phi Tinh tử vi | 飛星派 | phái sao bay | S6
+## Bát tự: tên theo nước và sách | 四柱命理 | xem mệnh theo bốn trụ năm, tháng, ngày, giờ | S11
+### Bát tự ở Hàn Quốc và Nhật Bản |  |  | S11
+- Saju | 사주, 四柱 | tên gọi ở Hàn Quốc | S11
+- Shichū Suimei | 四柱推命 | tên gọi ở Nhật Bản | S11
+### Bốn trụ và khái niệm |  |  | S11
+- Trụ năm | 年柱 |  | S11
+- Trụ tháng | 月柱 |  | S11
+- Trụ ngày | 日柱 |  | S11
+- Trụ giờ | 時柱 |  | S11
+- Nhật chủ | 日主 | can của ngày sinh | S11
+- Đại vận bát tự | 大運 | chu kỳ vận lớn | S11
+- Lưu niên bát tự | 流年 | ảnh hưởng theo năm | S11
+- Thân vượng | 旺 |  | S11
+- Thân nhược | 弱 |  | S11
+- Hai mươi bốn tiết khí | 二十四節氣 | mốc theo Mặt Trời | S11
+### Sách và người lập phép bát tự |  |  | S11
+- Uyên Hải Tử Bình | 淵海子平 | sách | S11
+- Tam Mệnh Thông Hội | 三命通會 | sách | S11
+- Trích Thiên Tuỷ | 滴天髓 | sách | S11
+- Lý Hư Trung | 李虛中 | nhân vật gắn với phép này | S11
+- Từ Tử Bình | 徐子平 | nhân vật gắn với phép Tử Bình | S11
+- Vạn Dân Anh | 萬民英 | nhân vật gắn với phép này | S11
+## Phong thuỷ Bát trạch: du niên và cung mệnh | 八宅 | chia hướng nhà hợp, không hợp theo cung mệnh | S7
+### Tám du niên bát trạch |  | bốn cung tốt, bốn cung xấu | S7
+- Sinh Khí |  | cung tốt | S7
+- Thiên Y |  | cung tốt | S7
+- Diên Niên |  | cung tốt | S7
+- Phục Vị |  | cung tốt | S7
+- Tuyệt Mệnh |  | cung xấu | S7
+- Ngũ Quỷ |  | cung xấu | S7
+- Lục Sát |  | cung xấu | S7
+- Hoạ Hại |  | cung xấu | S7
+### Tám cung mệnh |  | mỗi cung ứng một hành, một hướng | S7
+- Đông tứ mệnh |  | hợp Đông, Đông Nam, Bắc, Nam | S7
+-- Mệnh Chấn |  | hành Mộc, hướng Đông | S7
+-- Mệnh Tốn |  | hành Mộc, hướng Đông Nam | S7
+-- Mệnh Khảm |  | hành Thuỷ, hướng Bắc | S7
+-- Mệnh Ly |  | hành Hoả, hướng Nam | S7
+- Tây tứ mệnh |  | hợp Tây, Tây Nam, Tây Bắc, Đông Bắc | S7
+-- Mệnh Càn |  | hành Kim, hướng Tây Bắc | S7
+-- Mệnh Khôn |  | hành Thổ, hướng Tây Nam | S7
+-- Mệnh Cấn |  | hành Thổ, hướng Đông Bắc | S7
+-- Mệnh Đoài |  | hành Kim, hướng Tây | S7
+## Sao hạn hằng năm của người Việt | Cửu diệu | tin rằng mỗi năm mỗi tuổi có một sao, một hạn | S2
+### Chín sao chiếu mệnh |  | nghĩa theo Luật Minh Khuê | S2
+- Sao Thái Dương |  | tài lộc, thăng tiến | S2
+- Sao Thái Âm |  | hỷ sự, tiền bạc | S2
+- Sao Mộc Đức |  | an lành, may mắn | S2
+- Sao La Hầu |  | thị phi, tai nạn | S2
+- Sao Kế Đô |  | buồn phiền, hao tài | S2
+- Sao Thái Bạch |  | hao tiền | S2
+- Sao Vân Hớn |  | nóng nảy, kiện tụng | S2
+- Sao Thổ Tú |  | trở ngại quan hệ, gia đạo bất hoà | S2
+- Sao Thuỷ Diệu |  | tài lộc, đề phòng sông nước | S2
+### Tám hạn niên |  |  | S2
+- Hạn Huỳnh Tuyền |  |  | S2
+- Hạn Toán Tận |  |  | S2
+- Hạn Diêm Vương |  |  | S2
+- Hạn Thiên La |  |  | S2
+- Hạn Địa Võng |  |  | S2
+- Hạn Thiên Tinh |  |  | S2
+- Hạn Ngũ Mộ |  |  | S2
+- Hạn Tam Kheo |  |  | S2
+### Hạn tính theo tuổi khác |  |  | S2
+- Tam Tai |  | có năm phạm thứ hai trong bảng tra | S2
+## Xem ngày giờ theo lịch âm |  | lịch ghi sao, trực, giờ tốt xấu từng ngày | S5
+### Mục xem trên lịch ngày |  |  | S5
+- Trực trong ngày |  | lịch ghi trực của từng ngày | S5
+-- Trực Bế |  | hợp xây tường, chôn cất; kỵ nhậm chức | S5
+- Giờ hoàng đạo |  | các giờ coi là tốt | S5
+- Giờ hắc đạo |  | các giờ coi là xấu | S5
+- Giờ xuất hành Lý Thuần Phong |  | chọn giờ đi theo từng khung | S5
+- Ngày xuất hành Khổng Minh |  | xếp ngày tốt xấu để đi xa | S5
+-- Ngày Không Vong |  | ngày hung theo Khổng Minh | S5
+- Hướng Hỷ Thần |  | hướng thần mừng | S5
+- Hướng Tài Thần |  | hướng thần tài | S5
+- Hướng Hạc Thần |  | hướng coi là xấu | S5
+### Sao tốt trong ngày |  |  | S5
+- Thiên Quý |  | tốt mọi việc | S5
+- Phúc Hậu |  | hợp khai trương, cầu tài | S5
+- Đại Hồng Sa |  | tốt mọi việc | S5
+- Hoàng Ân |  | tốt mọi việc | S5
+### Sao xấu trong ngày |  |  | S5
+- Tiểu Hồng Sa |  | xấu mọi việc | S5
+- Thổ Phủ |  | kỵ xây dựng, động thổ | S5
+- Thụ Tử |  | xấu mọi việc, trừ săn bắn | S5
+- Lục Bất Thành |  | xấu cho xây dựng | S5
+- Câu Trận Hắc Đạo |  | kỵ mai táng | S5
+- Dương Thác |  | kỵ xuất hành, cưới, an táng | S5
+## Lịch Pawukon Bali | Pawukon | chu kỳ 30 tuần wuku và mười kiểu tuần chồng nhau | S1
+### Ba mươi tuần wuku | Wuku | theo thứ tự trong chu kỳ | S1
+- Wuku Sinta | Sinta | tuần thứ 1 | S1
+- Wuku Landep | Landep | tuần thứ 2 | S1
+- Wuku Ukir | Ukir | tuần thứ 3 | S1
+- Wuku Kulantir | Kulantir | tuần thứ 4 | S1
+- Wuku Taulu | Taulu | tuần thứ 5 | S1
+- Wuku Gumbreg | Gumbreg | tuần thứ 6 | S1
+- Wuku Wariga | Wariga | tuần thứ 7 | S1
+- Wuku Warigadian | Warigadian | tuần thứ 8 | S1
+- Wuku Julungwangi | Julungwangi | tuần thứ 9 | S1
+- Wuku Sungsang | Sungsang | tuần thứ 10 | S1
+- Wuku Dunggulan | Dunggulan | tuần thứ 11 | S1
+- Wuku Kuningan | Kuningan | tuần thứ 12 | S1
+- Wuku Langkir | Langkir | tuần thứ 13 | S1
+- Wuku Medangsia | Medangsia | tuần thứ 14 | S1
+- Wuku Pujut | Pujut | tuần thứ 15 | S1
+- Wuku Pahang | Pahang | tuần thứ 16 | S1
+- Wuku Krulut | Krulut | tuần thứ 17 | S1
+- Wuku Merakih | Merakih | tuần thứ 18 | S1
+- Wuku Tambir | Tambir | tuần thứ 19 | S1
+- Wuku Medangkungan | Medangkungan | tuần thứ 20 | S1
+- Wuku Matal | Matal | tuần thứ 21 | S1
+- Wuku Uye | Uye | tuần thứ 22 | S1
+- Wuku Menail | Menail | tuần thứ 23 | S1
+- Wuku Parangbakat | Parangbakat | tuần thứ 24 | S1
+- Wuku Bala | Bala | tuần thứ 25 | S1
+- Wuku Ugu | Ugu | tuần thứ 26 | S1
+- Wuku Wayang | Wayang | tuần thứ 27 | S1
+- Wuku Kelawu | Kelawu | tuần thứ 28 | S1
+- Wuku Dukut | Dukut | tuần thứ 29 | S1
+- Wuku Watugunung | Watugunung | tuần thứ 30 | S1
+### Mười kiểu tuần |  | tuần từ 1 đến 10 ngày | S1
+- Tuần một ngày |  |  | S1
+-- Ngày Luang | Luang | trong tuần một ngày | S1
+- Tuần hai ngày |  |  | S1
+-- Ngày Menga | Menga | trong tuần hai ngày | S1
+-- Ngày Pepet | Pepet | trong tuần hai ngày | S1
+- Tuần ba ngày |  |  | S1
+-- Ngày Pasah | Pasah | trong tuần ba ngày | S1
+-- Ngày Beteng | Beteng | trong tuần ba ngày | S1
+-- Ngày Kajeng | Kajeng | trong tuần ba ngày | S1
+- Tuần bốn ngày |  |  | S1
+-- Ngày Sri | Sri | trong tuần bốn ngày | S1
+-- Ngày Laba | Laba | trong tuần bốn ngày | S1
+-- Ngày Jaya | Jaya | trong tuần bốn ngày | S1
+-- Ngày Menala | Menala | trong tuần bốn ngày | S1
+- Tuần năm ngày |  |  | S1
+-- Ngày Paing | Paing | trong tuần năm ngày | S1
+-- Ngày Pon | Pon | trong tuần năm ngày | S1
+-- Ngày Wage | Wage | trong tuần năm ngày | S1
+-- Ngày Keliwon | Keliwon | trong tuần năm ngày | S1
+-- Ngày Umanis | Umanis | trong tuần năm ngày | S1
+- Tuần sáu ngày |  |  | S1
+-- Ngày Tungleh | Tungleh | trong tuần sáu ngày | S1
+-- Ngày Aryang | Aryang | trong tuần sáu ngày | S1
+-- Ngày Urukung | Urukung | trong tuần sáu ngày | S1
+-- Ngày Paniron | Paniron | trong tuần sáu ngày | S1
+-- Ngày Was | Was | trong tuần sáu ngày | S1
+-- Ngày Maulu | Maulu | trong tuần sáu ngày | S1
+- Tuần bảy ngày |  |  | S1
+-- Ngày Redite | Redite | trong tuần bảy ngày | S1
+-- Ngày Soma | Soma | trong tuần bảy ngày | S1
+-- Ngày Anggara | Anggara | trong tuần bảy ngày | S1
+-- Ngày Buda | Buda | trong tuần bảy ngày | S1
+-- Ngày Wraspati | Wraspati | trong tuần bảy ngày | S1
+-- Ngày Sukra | Sukra | trong tuần bảy ngày | S1
+-- Ngày Saniscara | Saniscara | trong tuần bảy ngày | S1
+- Tuần tám ngày |  |  | S1
+-- Ngày Sri | Sri | trong tuần tám ngày | S1
+-- Ngày Indra | Indra | trong tuần tám ngày | S1
+-- Ngày Guru | Guru | trong tuần tám ngày | S1
+-- Ngày Yama | Yama | trong tuần tám ngày | S1
+-- Ngày Ludra | Ludra | trong tuần tám ngày | S1
+-- Ngày Brahma | Brahma | trong tuần tám ngày | S1
+-- Ngày Kala | Kala | trong tuần tám ngày | S1
+-- Ngày Uma | Uma | trong tuần tám ngày | S1
+- Tuần chín ngày |  |  | S1
+-- Ngày Dangu | Dangu | trong tuần chín ngày | S1
+-- Ngày Jangur | Jangur | trong tuần chín ngày | S1
+-- Ngày Gigis | Gigis | trong tuần chín ngày | S1
+-- Ngày Nohan | Nohan | trong tuần chín ngày | S1
+-- Ngày Ogan | Ogan | trong tuần chín ngày | S1
+-- Ngày Erangan | Erangan | trong tuần chín ngày | S1
+-- Ngày Urungan | Urungan | trong tuần chín ngày | S1
+-- Ngày Tulus | Tulus | trong tuần chín ngày | S1
+-- Ngày Dadi | Dadi | trong tuần chín ngày | S1
+- Tuần mười ngày |  |  | S1
+-- Ngày Sri | Sri | trong tuần mười ngày | S1
+-- Ngày Pati | Pati | trong tuần mười ngày | S1
+-- Ngày Raja | Raja | trong tuần mười ngày | S1
+-- Ngày Manuh | Manuh | trong tuần mười ngày | S1
+-- Ngày Duka | Duka | trong tuần mười ngày | S1
+-- Ngày Manusa | Manusa | trong tuần mười ngày | S1
+-- Ngày Raksasa | Raksasa | trong tuần mười ngày | S1
+-- Ngày Suka | Suka | trong tuần mười ngày | S1
+-- Ngày Dewa | Dewa | trong tuần mười ngày | S1
+-- Ngày Pandita | Pandita | trong tuần mười ngày | S1
+### Ngày trùng đặc biệt |  | hai kiểu tuần gặp nhau | S1
+- Buda-Keliwon | Buda-Keliwon |  | S1
+- Saniscara-Keliwon | Saniscara-Keliwon |  | S1
+- Buda-Wage | Buda-Wage |  | S1
+- Anggara-Keliwon | Anggara-Keliwon |  | S1
+- Redite-Keliwon | Redite-Keliwon |  | S1
+## Lal Kitab | Lal Kitab | sách chiêm tinh kết hợp xem tay, có cách hoá giải | S3
+### Năm tập Lal Kitab |  |  | S3
+- Lal Kitab Ke Farman | The Edicts of Lal Kitab | 1939, 383 trang | S3
+- Lal Kitab Ke Arman | Ilm Samudrik Kee Lal Kitab Ke Armaan | 1940, 280 trang | S3
+- Gutka | Ilm Samudrik Kee Lal Kitab | phần ba, 1941, 428 trang | S3
+- Lal Kitab Tarmeem Shuda | Lal Kitab Ke Farman | 1942, 384 trang | S3
+- Ilm-e Samudrik ki buniyad par ki Lalkitab |  | 1952, 1173 trang | S3
+### Khái niệm và cách hoá giải | Upaya | theo sách Lal Kitab | S3
+- Roop Chand Joshi | Pandit Roop Chand Joshi | 1898–1982, gắn với bộ sách | S3
+- Sổ nợ đời | duniyavi hisaab kitaab | coi lá số như sổ ghi đời người | S3
+- Thả đồng xu xuống sông |  | làm khi đi qua sông | S3
+- Cho bò ăn cỏ |  |  | S3
+- Cho chó ăn bánh mì |  |  | S3
+- Mời cơm bé gái chưa chồng |  |  | S3
+## Chiêm tinh cây Celtic | Celtic astrology | gắn với Robert Graves và chữ Ogham | S12
+### Thành phần |  |  | S12
+- Bảng chữ cây Celt | Celtic Tree Alphabet |  | S12
+- Lịch Celt | Celtic calendar |  | S12
+## Dự đoán theo thời gian trong chiêm tinh | Time-lord techniques | cách chia đời người hoặc năm theo sao | S4,S9
+### Phép tiến trình | Progressions | đẩy lá số sinh theo thời gian | S4
+- Tiến trình thứ cấp | Secondary progression | một ngày ứng một năm đời | S4
+- Cung Mặt Trời | Solar arc direction | cả lá số dời một độ mỗi năm | S4
+- Tiến trình tam cấp | Tertiary progression | một ngày ứng một tháng trăng | S4
+- Tiến trình tứ cấp | Quaternary, minor progression | một tháng trăng ứng một năm | S4
+- Tiến trình ngược | Converse progression | đẩy lá số lùi từ lúc sinh | S4
+-- Thứ cấp ngược | CSP | một ngày trước sinh ứng một năm | S4
+-- Tam cấp ngược | CTP | một ngày trước sinh ứng một tháng trăng | S4
+-- Tứ cấp ngược | CQP | một tháng trăng trước sinh ứng một năm | S4
+- Cung biểu tượng | Symbolic arc progression | dời hành tinh theo tốc độ tự chọn | S4
+- Tiến trình Sao Mộc | Jupiter progression | một ngày ứng 12 năm | S4
+- Tiến trình Sao Thổ | Saturn progression | một tháng ứng 30 năm | S4
+### Phép chuyển cung | Profections | mỗi kỳ dời một cung | S9
+- Chuyển cung theo năm | Annual profections | mỗi năm một cung | S9
+- Chuyển cung theo tháng | Monthly profections | mỗi tháng một cung | S9
+- Chuyển cung theo ngày | Daily profections | mỗi ngày một cung | S9
+- Chuyển cung theo giờ | Hourly profections | mỗi giờ một cung | S9
+- Chuyển cung theo số | Numerical profections |  | S9
+### Phép chủ tinh thời kỳ | Time lords | sao làm chủ từng giai đoạn | S9
+- Giải phóng hoàng đạo | Zodiacal releasing | chia chương đời từ một điểm lộc | S9
+- Đi vòng qua các giới | Circumambulation through the bounds |  | S9
+- Phép mười năm | Decennials | chu kỳ mười năm theo sao | S9
+- Monomoiria | Monomoiria |  | S9
+- Phép 28 năm của Critodemus | Critodemus | chu kỳ 28 năm | S9
+- Năm của hành tinh | Planetary years | số năm gán cho sao | S9
+- Thời gian mọc của cung | Ascensional times |  | S9
+- Phép 129 năm | 129 years method |  | S9
+- Phép vượng tinh | Exaltation method |  | S9
+- Chia đời theo bộ ba | Triplicity division | đời người chia ba phần | S9
+- Chủ tinh theo giao điểm | Nodal time rulers |  | S9
+- Chín năm Mặt Trăng | Nine years of the Moon |  | S9
+- Chia năm cho các sao | Annual divisions |  | S9
+- Dawr | Dawr | chu kỳ dùng cho việc thế gian | S9
+### Lá số trở lại và mốc trời | Returns |  | S9
+- Lá số Mặt Trời trở lại | Solar return |  | S9
+- Lá số Mặt Trăng trở lại | Lunar return |  | S9
+- Phép chia năm của Junctinus | Junctinus solar revolution |  | S9
+- Lá số Mặt Trời vào Bạch Dương | Aries ingress | xem việc thế gian | S9
+- Hành tinh vào cung mới | Sign ingress |  | S9
+- Năm đại hội tụ | Great conjunction | xem việc thế gian | S9
+- Nhật thực và nguyệt thực | Eclipses |  | S9
+- Chu kỳ Saros | Saros cycle | chuỗi nhật nguyệt thực | S9
+- Trăng mới và trăng tròn | Syzygies |  | S9
+- Hành tinh đứng | Stations | lúc đổi chiều đi | S9
+- Ngày trăng | Lunar days |  | S9
+- Ngày thứ 3, 7, 40 của Mặt Trăng |  |  | S9
+## Human Design: bổ sung | Human Design | tên trung tâm, thẩm quyền và hồ sơ | S8
+### Chín trung tâm | Centers | nghĩa theo Satyori | S8
+- Trung tâm Đầu | Head | áp lực trí óc | S8
+- Trung tâm Ajna | Ajna | nhận thức trí óc | S8
+- Trung tâm Họng | Throat | biểu lộ qua lời nói, hành động | S8
+- Trung tâm G | G, Identity | bản thân, hướng đi, tình yêu | S8
+- Trung tâm Tim | Heart, Ego | ý chí, lời hứa, giá trị bản thân | S8
+- Trung tâm Xương cùng | Sacral | động lực sống | S8
+- Trung tâm Đám rối thái dương | Solar Plexus | cảm xúc | S8
+- Trung tâm Lá lách | Spleen | bản năng | S8
+- Trung tâm Gốc | Root | áp lực và sức đẩy | S8
+### Bảy thẩm quyền | Authorities |  | S8
+- Thẩm quyền Cảm xúc | Emotional |  | S8
+- Thẩm quyền Xương cùng | Sacral |  | S8
+- Thẩm quyền Lá lách | Splenic |  | S8
+- Thẩm quyền Ý chí | Ego |  | S8
+- Thẩm quyền Tự chiếu | Self-Projected |  | S8
+- Thẩm quyền Môi trường | Environmental | của Người dẫn hướng trí óc | S8
+- Thẩm quyền Mặt Trăng | Lunar |  | S8
+### Mười hai hồ sơ | Profiles | ghép hai trong sáu vai | S8
+- Hồ sơ 1/3 | Investigator, Martyr | Người tìm hiểu, người chịu thử thách | S8
+- Hồ sơ 1/4 | Investigator, Opportunist | Người tìm hiểu, người nắm cơ hội | S8
+- Hồ sơ 2/4 | Hermit, Opportunist | Người ẩn dật, người nắm cơ hội | S8
+- Hồ sơ 2/5 | Hermit, Heretic | Người ẩn dật, người dị giáo | S8
+- Hồ sơ 3/5 | Martyr, Heretic | Người chịu thử thách, người dị giáo | S8
+- Hồ sơ 3/6 | Martyr, Role Model | Người chịu thử thách, người làm gương | S8
+- Hồ sơ 4/1 | Opportunist, Investigator | Người nắm cơ hội, người tìm hiểu | S8
+- Hồ sơ 4/6 | Opportunist, Role Model | Người nắm cơ hội, người làm gương | S8
+- Hồ sơ 5/1 | Heretic, Investigator | Người dị giáo, người tìm hiểu | S8
+- Hồ sơ 5/2 | Heretic, Hermit | Người dị giáo, người ẩn dật | S8
+- Hồ sơ 6/2 | Role Model, Hermit | Người làm gương, người ẩn dật | S8
+- Hồ sơ 6/3 | Role Model, Martyr | Người làm gương, người chịu thử thách | S8
+## Kiểu trải bài | Cartomancy spreads | cách xếp lá bài khi bói | S10
+### Các kiểu trải |  |  | S10
+- Trải một lá | Single-card | câu trả lời nhanh, chủ đề ngày | S10
+- Trải ba lá | Three-card | quá khứ, hiện tại, tương lai | S10
+- Trải bốn lá, bốn mùa | The Seasons | diễn tiến dự án, quan hệ | S10
+- Trải bảy lá, móng ngựa | Horseshoe | toàn cảnh, trở ngại, hành động | S10
+- Trải mười lá, thập giá Celt | Celtic Cross | đọc sâu một tình huống | S10
+-- Vị trí 1 | Heart of the Matter | cốt lõi vấn đề | S10
+-- Vị trí 2 | Obstacles | trở ngại | S10
+-- Vị trí 3 | Back Story | chuyện phía sau | S10
+-- Vị trí 4 | Passing Away | điều đang qua đi | S10
+-- Vị trí 5 | Ideal or Aspired Situation | điều mong muốn | S10
+-- Vị trí 6 | Coming | điều sắp tới | S10
+-- Vị trí 7 | Current Attitude | thái độ hiện tại | S10
+-- Vị trí 8 | Environment or Other People | hoàn cảnh, người khác | S10
+-- Vị trí 9 | Hopes and Fears | hy vọng và lo sợ | S10
+-- Vị trí 10 | Final Outcome | kết quả cuối | S10
+- Trải mười một lá | Watchword Keys | tự khám phá bản thân | S10
+- Trải mười hai lá, mười hai nhà | Astrological Houses | đọc rộng về đời sống | S10
+? Tên từng sao vòng Thái Tuế, Bác Sĩ, Tràng Sinh; Thiên Khôi, Thiên Việt, Địa Không, Địa Kiếp | không trang mở được nào liệt kê
+? Tên 11 trực còn lại; bộ 12 sao hoàng đạo, hắc đạo (trừ Câu Trận) | trang lịch chỉ nêu trực và sao của đúng một ngày
+? Lục thân, lục thú | chưa tìm được, hết lượt
+? Các loại Kim Lâu, các cung Hoang Ốc | trang sao hạn không nhắc; tài liệu Google Docs không mở được
+? Bấm độn 6 cung Đại An, Lưu Niên, Tốc Hỷ, Xích Khẩu, Tiểu Cát, Không Vong | trang lịch chỉ nêu khung giờ, không nêu tên cung
+? Thần số Chaldea, số chủ đạo, linh hồn, biểu đạt, từng số thiên thần | trang Numerology không nêu, hết lượt
+? Gene Keys, Destiny Matrix | chưa mở được nguồn, hết lượt
+? Human Design: 36 kênh, 64 cổng | trang Satyori không kê tên
+? Jaimini riêng, sanmeigaku, primbon | chưa có nguồn; trang Primbon trên Wikipedia không tồn tại
+? Tên từng cây trong chiêm tinh cây Celtic | trang Celtic astrology không kê tên cây
+? Tên tuần wuku theo cách viết Java | S1 là lịch Bali
+? Tên Hán Việt sách và người ở mục bát tự; tên Việt của kỹ thuật chiêm tinh, thẩm quyền, hồ sơ, vị trí bài | người lập danh mục tự chuyển hoặc dịch từ tên gốc, chưa đối chiếu trang tiếng Việt
+! https://en.wikipedia.org/wiki/Primbon | không có trang
+! https://quantrimang.com/lich-am/1606-12-06 | lỗi trang
+! https://coda.io/@hack-king/vong-thai-tue-trong-tu-vi-va-y-nghia-cac-sao-tai-cung-menh | cấm đọc tự động
+! https://www.thegioididong.com/hoi-dap/sao-thai-tue-la-gi-1603648 | không đọc được robots.txt
+! hai tài liệu Google Docs tìm thấy | một lỗi trang, một bị giới hạn lượt

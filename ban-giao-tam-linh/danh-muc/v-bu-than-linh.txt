@@ -1,0 +1,1633 @@
+@ V1 | List of Hurrian deities | https://en.wikipedia.org/wiki/List_of_Hurrian_deities | Wikipedia
+@ V2 | Canaanite religion | https://en.wikipedia.org/wiki/Canaanite_religion | Wikipedia
+@ V3 | List of Etruscan mythological figures | https://en.wikipedia.org/wiki/List_of_Etruscan_mythological_figures | Wikipedia
+@ V4 | Korean mythology | https://en.wikipedia.org/wiki/Korean_mythology | Wikipedia
+@ V5 | List of Australian Aboriginal mythological figures | https://en.wikipedia.org/wiki/List_of_Australian_Aboriginal_mythological_figures | Wikipedia
+@ V6 | List of Hindu deities | https://en.wikipedia.org/wiki/List_of_Hindu_deities | Wikipedia
+@ V7 | Chinese gods and immortals | https://en.wikipedia.org/wiki/Chinese_gods_and_immortals | Wikipedia
+@ V8 | List of Yoruba deities | https://en.wikipedia.org/wiki/List_of_Yoruba_deities | Wikipedia
+@ V9 | Lwa | https://en.wikipedia.org/wiki/Lwa | Wikipedia
+@ V10 | Bon | https://en.wikipedia.org/wiki/Bon | Wikipedia
+@ V11 | List of Māori deities | https://en.wikipedia.org/wiki/List_of_M%C4%81ori_deities | Wikipedia
+@ V13 | Hawaiian religion | https://en.wikipedia.org/wiki/Hawaiian_religion | Wikipedia
+@ V14 | Sacred dance | https://en.wikipedia.org/wiki/Sacred_dance | Wikipedia
+@ V15 | Magical tools in Wicca | https://en.wikipedia.org/wiki/Magical_tools_in_Wicca | Wikipedia
+@ V16 | Jewish ceremonial art | https://en.wikipedia.org/wiki/Jewish_ceremonial_art | Wikipedia
+@ V17 | List of Jewish prayers and blessings | https://en.wikipedia.org/wiki/List_of_Jewish_prayers_and_blessings | Wikipedia
+@ V18 | Sikh scriptures | https://en.wikipedia.org/wiki/Sikh_scriptures | Wikipedia
+@ V19 | Bardo | https://en.wikipedia.org/wiki/Bardo | Wikipedia
+@ V20 | Ancient Egyptian conception of the soul | https://en.wikipedia.org/wiki/Ancient_Egyptian_conception_of_the_soul | Wikipedia
+@ V21 | Divine Comedy | https://en.wikipedia.org/wiki/Divine_Comedy | Wikipedia
+@ V22 | Jannah | https://en.wikipedia.org/wiki/Jannah | Wikipedia
+@ V23 | Jahannam | https://en.wikipedia.org/wiki/Jahannam | Wikipedia
+@ V24 | Seven Heavens | https://en.wikipedia.org/wiki/Seven_Heavens | Wikipedia
+@ V25 | Curse | https://en.wikipedia.org/wiki/Curse | Wikipedia
+@ V26 | Theatrical superstitions | https://en.wikipedia.org/wiki/Theatrical_superstitions | Wikipedia
+@ V27 | Sailors' superstitions | https://en.wikipedia.org/wiki/Sailors%27_superstitions | Wikipedia
+@ V28 | Russian traditions and superstitions | https://en.wikipedia.org/wiki/Russian_traditions_and_superstitions | Wikipedia
+# Thần linh các nền văn hoá (bổ sung chi tiết)
+## Tôn giáo Hurri | Hurrian religion | hệ thần của người Hurri ở vùng Lưỡng Hà cổ và lân cận | V1
+### Các thần chính của người Hurri | Main Hurrian deities | các thần được thờ rộng rãi | V1
+- Teššub |  | vua các thần, thần thời tiết | V1
+- Šauška |  | nữ thần chiến tranh, tình yêu, phép thuật, chữa bệnh | V1
+- Kumarbi |  | cha của các thần, sinh ra Teššub | V1
+- Ḫepat | Hebat | vợ Teššub, được trọng ở vùng phía tây | V1
+- Šimige |  | thần mặt trời, bảo trợ lời sấm | V1
+- Kušuḫ |  | thần mặt trăng, giữ lời thề | V1
+- Allani |  | nữ thần cai quản cõi âm | V1
+- Išḫara |  | nữ thần tình yêu, lời thề, cõi âm; gốc Ebla | V1
+- Hayya | Ea | dạng Hurri của thần trí tuệ Ea | V1
+- Hutena và Hutellura | Hutena, Hutellura | các nữ thần số phận, bà đỡ thần thánh | V1
+- Nabarbi |  | nữ thần đồng cỏ vùng thượng Khabur | V1
+- Nupatik |  | thần chung của người Hurri, ít tư liệu | V1
+- Tilla |  | thần vùng Hurri phía đông, hay gọi là thần bò | V1
+### Các thần Hurri khác | Other Hurrian deities | thần địa phương, thần hầu cận, thần vay mượn | V1
+- Adamma |  | vợ thần Resheph ở Ebla, sau gắn với Kubaba | V1
+- Allanzu |  | con gái Ḫepat và Teššub | V1
+- Ammarik |  | thần núi gốc Ebla | V1
+- Aranzaḫ |  | hiện thân sông Tigris | V1
+- Aštabi |  | thần chiến binh gốc Ebla | V1
+- Ayakun |  | được đồng nhất với Ninsun và Alammuš | V1
+- Ayu-Ikalti | Aya | vợ thần mặt trời Šimige | V1
+- Belet Nagar |  | nữ thần Syria của thành Nagar | V1
+- Dadmiš |  | nữ thần chữa bệnh hoặc cõi âm | V1
+- Damkina |  | vợ thần Ea | V1
+- Nữ thần Đêm | DINGIR.GE6 | nữ thần đêm và giấc mơ ở Kizzuwatna | V1
+- Ebrimuša |  | thần công lý gắn với Ḫepat | V1
+- Hašuntarhi |  | nữ thần có tên trong văn bản Kizzuwatna | V1
+- Ḫabūrītum |  | nữ thần hiện thân sông Khabur | V1
+- Ḫešui |  | thần chiến tranh trong nhóm Teššub | V1
+- Ḫupuštukar |  | thần hầu cận của Ḫešui | V1
+- Impaluri |  | thần hầu cận của thần biển | V1
+- Iršappa |  | thần chợ, bắt nguồn từ Resheph | V1
+- Irširra |  | các thần nuôi trẻ và đỡ đẻ | V1
+- Iškalli |  | thần trong triều của Ḫepat, đi cặp với Uršui | V1
+- Izzummi | Isimud | người hầu của thần Ea | V1
+- Karḫuḫi |  | thần thành Carchemish, gắn với Kubaba | V1
+- Kiaše |  | thần biển | V1
+- Kubaba |  | nữ thần kiện tụng trong nhóm Ḫepat | V1
+- Kunzišalli |  | con gái Ḫepat và Teššub | V1
+- Kurri |  | được thờ ở đền Allani tại Kizzuwatna | V1
+- Kurwe |  | có lẽ là thần thành Azuhinnu | V1
+- Lelluri |  | nữ thần núi, "bà chúa các núi" | V1
+- Lipparuma |  | thần hầu cận của Šimige | V1
+- Maliya |  | nữ thần vườn và ngũ cốc vùng Anatolia | V1
+- Manuzi |  | thần núi, chồng Lelluri | V1
+- Milkunni |  | thần gắn với cõi âm | V1
+- Mitra-ššil |  | thần bảo hộ vương triều Mitanni, gốc Ấn-Âu | V1
+- Aruna-ššil | (W)aruna-ššil | thần bảo hộ vương triều Mitanni, gốc Ấn-Âu | V1
+- Indra (Mitanni) | Indra | thần bảo hộ vương triều Mitanni, gốc Ấn-Âu | V1
+- Našattiyana |  | thần bảo hộ vương triều Mitanni, gốc Ấn-Âu | V1
+- Mukišānu |  | thần hầu cận của Kumarbi | V1
+- Mušītu |  | nữ thần đêm thờ ở Emar | V1
+- Mušuni |  | nữ thần công lý, đi cặp với Ḫepat | V1
+- Namni |  | thần núi trong đoàn của Teššub | V1
+- Ḫazzi |  | thần núi trong đoàn của Teššub, núi Jebel Aqra | V1
+- Namrazunna |  | nữ thần trong đoàn của Šauška | V1
+- Naya |  | chỉ biết qua tên người mang tên thần | V1
+- Nikkal |  | nữ thần ở Ugarit, bắt nguồn từ Ningal | V1
+- Ninatta |  | nữ hầu của Šauška | V1
+- Kulitta |  | nữ hầu của Šauška | V1
+- Pairra |  | nhóm thần "thợ xây", khi lành khi dữ | V1
+- Partaḫi |  | thần của Šuda trong một hoà ước | V1
+- Pentikalli |  | vợ lẽ của Teššub | V1
+- Pinikir |  | nữ thần gốc Elam, có thể là sao Kim | V1
+- Pišaišapḫi |  | thần núi Pišaiša | V1
+- Saggar |  | thần dãy Sinjar, có nét mặt trăng | V1
+- Samnuha |  | thần bảo hộ thành Šadikanni | V1
+- Sarie |  | thần có đền ở Apenaš | V1
+- Sumuqan |  | thần thú hoang, chăn nuôi và len | V1
+- Šaluš |  | vợ thần Dagan | V1
+- Pidenḫi |  | tên khác của Šaluš | V1
+- Šarrēna |  | tên chung các vua được phong thần | V1
+- Šarruma |  | con trai Teššub và Ḫepat | V1
+- Šeri |  | bò kéo xe của Teššub | V1
+- Ḫurri |  | con bò đi cặp với Šeri | V1
+- Šinan-tatukarni |  | thần vận rủi gắn với Šauška | V1
+- Šintal-irti |  | thần bảy vú trong đoàn của Šauška | V1
+- Šintal-wuri |  | thần bảy mắt trong đoàn của Šauška | V1
+- Šuwala |  | nữ thần cõi âm ở Mardaman | V1
+- Takitu |  | thần hầu cận của Ḫepat | V1
+- Tapšuwari |  | thần hầu cận của Kušuḫ hoặc của Kumarbi | V1
+- Tašmišu |  | em và thần hầu cận của Teššub | V1
+- Tenu |  | thần hầu cận của Teššub trong vài nghi lễ | V1
+- Tirwi |  | nam thần của Azuhinnu | V1
+- Tiyabenti |  | thần hầu cận của Ḫepat | V1
+- Ugur |  | hầu cận của Nergal, thần chiến tranh và cõi âm | V1
+- Undurumma |  | thần hầu cận của Šauška | V1
+- Uršui |  | nữ thần đi cặp với Iškalli | V1
+- Zarwan |  | nam thần của Apenaš và Azuhinnu | V1
+### Thần nguyên thuỷ và quái vật Hurri | Primordial deities and monsters | các nhân vật trong truyện tranh ngôi trời | V1
+- Nhóm thần nguyên thuỷ | Ammatina Enna | thường gồm mười hai vị | V1
+- Alalu |  | vua đầu tiên của các thần, bị truất ngôi | V1
+- Anu (Hurri) | Anu | thần nguyên thuỷ bị Kumarbi truất ngôi | V1
+- Bạc | Silver, Ušḫune | con trai Kumarbi, làm vua thần ít lâu | V1
+- Ḫedammu |  | quái vật biển, con của Kumarbi | V1
+- Šertapšuruḫi |  | con gái thần biển Kiaše | V1
+- Ullikummi |  | người khổng lồ bằng đá, sinh ra để đánh Teššub | V1
+- Upelluri |  | người khổng lồ đội thế giới | V1
+- Eltara |  | thần nguyên thuỷ, có thể gốc Ugarit | V1
+- Thần cha | Eni attanni | tương ứng với Ilib ở Ugarit | V1
+- Đất và Trời thần hoá | Eše hawurni |  | V1
+- Teišeba |  | thần Urartu, tên cùng gốc với Teššub | V1
+- Šiwini |  | thần Urartu, tên cùng gốc với Šimige | V1
+- Eribuški |  | đại bàng thần thoại gắn với Manuzi | V1
+## Tôn giáo Canaan và Ugarit | Canaanite religion | hệ thần cổ vùng Levant ven Địa Trung Hải | V2
+### Các thần Canaan | Canaanite deities | các thần có tên trong nguồn | V2
+- El |  | đứng đầu các thần, thần sáng tạo, chồng Asherah | V2
+- Elyon |  | danh hiệu của El, nghĩa là "Đấng Tối Cao" | V2
+- El Shaddai |  | danh hiệu của El, gắn với núi | V2
+- Elohim |  | tập thể các con thần của El | V2
+- Baalshamin |  | danh hiệu khác của Hadad | V2
+- Ba'al Zephon |  | chúa núi Zaphon, một dạng của Hadad | V2
+- Ba'al Hermon |  | thần địa phương núi Hermon | V2
+- Ba'al Zebub |  | "chúa ruồi", gắn với dịch bệnh | V2
+- Ba'alat Gebal |  | nữ thần thành Byblos | V2
+- Ba'alah |  | dạng nữ của Baal | V2
+- Ba'al Berith |  |  | V2
+- Ba'al Marqod |  | thần múa | V2
+- Baal Hammon |  | thần Carthage, đi cặp với Tanit | V2
+- Anat (Canaan) | Anat | nữ thần đồng trinh của chiến tranh | V2
+- Attar |  | thần sao mai, không thay nổi Baal | V2
+- Dagon |  | thần mùa màng và ngũ cốc | V2
+- Resheph |  | thần dịch bệnh và chữa lành | V2
+- Mot |  | thần chết | V2
+- Kothar-wa-Khasis |  | thần thợ khéo tay | V2
+- Lotan |  | rắn bảy đầu, đồng minh của Yam | V2
+- Gupan và Ugar | Gupan and Ugar | hai thần đưa tin của Baal | V2
+- Horon | Haurun | đồng cai quản cõi âm, anh em sinh đôi với Melqart | V2
+- Arsay |  | nữ thần cõi âm, con gái Baal | V2
+- Ashima |  | nữ thần số phận | V2
+- Gad |  | thần may mắn | V2
+- Ishat |  | nữ thần lửa | V2
+- Moloch |  | được cho là thần lửa | V2
+- Kotharat |  | bảy nữ thần hôn nhân và thai nghén | V2
+- Pidray |  | nữ thần ánh sáng và chớp | V2
+- Qadeshtu |  | được cho là nữ thần tình yêu | V2
+- Shachar |  | thần bình minh, sinh đôi | V2
+- Shalim |  | thần hoàng hôn, sinh đôi | V2
+- Shapash |  | nữ thần mặt trời | V2
+- Tallai |  | nữ thần mưa và sương | V2
+- Yarikh |  | thần mặt trăng, chồng Nikkal | V2
+- Chemosh |  | thần chiến tranh của Moab và Ammon | V2
+- Eshmun |  | thần chữa bệnh, bảo hộ thành Sidon | V2
+- Melqart |  | thần thành Tyre và cõi âm | V2
+- Milcom |  | thần quốc gia của người Ammon | V2
+- Misor |  | anh em sinh đôi với Sydyk | V2
+- Taautus |  | con của Misor, người phát minh chữ viết | V2
+- Sydyk |  | thần chính trực và công lý | V2
+- Qos |  | thần quốc gia của người Edom | V2
+- Yahweh | YHWH | thần quốc gia của người Israel | V2
+- Bethel |  | được thờ nhiều thời Tân Babylon | V2
+- Beruth |  | vợ của Elion theo nguồn Hy Lạp | V2
+- Adonis |  |  | V2
+- Atargatis |  |  | V2
+- Azizos |  |  | V2
+- Shadrafa |  |  | V2
+- Tarhunt |  | thần bão Hittite, được sánh với Baal | V2
+- Elkunirša |  | tên trong bản Hittite, liên quan Asherah | V2
+- Amurru |  | thần của người Amorite | V2
+## Thần thoại Etrusca | Etruscan mythology | hệ thần của người Etrusca ở Ý cổ | V3
+### Các thần Etrusca | Etruscan deities |  | V3
+- Các thần | ais, aiser | từ chung chỉ thần linh | V3
+- Các thần ánh sáng | aiser si |  | V3
+- Các thần bóng tối | aiser seu |  | V3
+- Tinia |  | thần trời đứng đầu, tương ứng Zeus | V3
+- Uni |  | nữ thần tối cao, vợ Tinia | V3
+- Menerva |  | nữ thần trí tuệ, tương ứng Minerva | V3
+- Achvizr |  | nhân vật chưa rõ, gắn với Turan | V3
+- Aita |  | cai quản cõi âm, danh hiệu của Śuri | V3
+- Alpanu |  | tên nghĩa là "sẵn lòng" | V3
+- Aminth |  | thần có cánh dáng trẻ con | V3
+- Ani |  | thần ở phần bắc trên lá gan đồng Piacenza | V3
+- Apulu |  | tương ứng Apollo, danh hiệu của Śuri | V3
+- Aril |  | được đồng nhất với Atlas | V3
+- Aritimi |  | tương ứng Artemis | V3
+- Athrpa |  | tương ứng Atropos, nữ thần số phận | V3
+- Calu |  | thần sói cõi âm, danh hiệu của Śuri | V3
+- Catha |  | được gọi là "Mẹ Cath" | V3
+- Cel |  | nữ thần đất | V3
+- Crapsti |  | có trong sách vải Liber Linteus | V3
+- Culsans |  | thần hai mặt giữ cửa | V3
+- Culsu |  | nữ quỷ cõi âm giữ cổng | V3
+- Esplace |  | thầy thuốc huyền thoại, tương ứng Asklepios | V3
+- Ethausva |  | nữ thần có mặt lúc Menerva sinh ra | V3
+- Horta |  | có thể là nữ thần nông nghiệp | V3
+- Hercle |  | anh hùng, tương ứng Heracles, con Tinia | V3
+- Ilithiia |  | nữ thần sinh nở | V3
+- Laran |  | thần chiến tranh | V3
+- Lasa |  | nhóm thần theo hầu | V3
+- Lasa Vecuvia |  | nữ thần tiên tri | V3
+- Leinth |  | có thể liên quan cái chết | V3
+- Letham |  | nữ thần cõi âm | V3
+- Letun |  | tương ứng nữ thần Leto | V3
+- Lur |  | thần cõi âm của tiên tri và chiến tranh | V3
+- Malavisch |  | thần của gương soi | V3
+- Mania |  | nữ thần cõi âm, mẹ các Lares | V3
+- Manth |  | thần cõi âm, đi cặp với Mania | V3
+- Maris |  | nhóm thần chiến tranh | V3
+- Mean |  | tương ứng nữ thần chiến thắng Nike | V3
+- Munthukh |  | nữ thần tình yêu và sức khoẻ, hầu Turan | V3
+- Nethuns |  | thần suối và nước | V3
+- Nortia |  | nữ thần số phận và may rủi | V3
+- Phersipnai |  | hoàng hậu cõi âm, tương ứng Persephone | V3
+- Phersu |  | thần của mặt nạ | V3
+- Rath |  | danh hiệu của Śuri, tương ứng Apollo | V3
+- Satre |  | gắn với Saturn của La Mã | V3
+- Selvans |  | thần ranh giới và tài sản | V3
+- Sethlans |  | thần thợ rèn, tương ứng Hephaestus | V3
+- Śuri |  | thần sấm truyền và cõi âm | V3
+- Svutaf |  | thần có cánh, có thể là Eros | V3
+- Tecum |  | thần của tầng lớp cai trị | V3
+- Thalna |  | thần của sinh nở và tiên tri | V3
+- Thanr |  | có mặt khi các thần ra đời | V3
+- Thesan |  | nữ thần bình minh | V3
+- Thetlvmth |  | thần chưa rõ trên lá gan Piacenza | V3
+- Thufltha |  | thần chưa rõ trên lá gan Piacenza | V3
+- Tiur |  | thần mặt trăng | V3
+- Tlusc |  | thần chưa rõ trên lá gan Piacenza | V3
+- Turan |  | nữ thần tình yêu, tương ứng Aphrodite | V3
+- Turmś |  | thần đưa tin, tương ứng Hermes | V3
+- Turnu |  | con của Turan, kiểu thần Eros | V3
+- Usil |  | thần mặt trời, danh hiệu của Śuri | V3
+- Vea |  | tên có thể gắn với thành Veii | V3
+- Veltha |  | thần chung của liên minh Etrusca | V3
+- Vēiove |  | danh hiệu cõi âm của Śuri | V3
+- Vesuna |  | nữ thần Ý trong bảng đồng Iguvium | V3
+### Linh thể và người tiên tri Etrusca | Etruscan spirits and seers |  | V3
+- Charun |  | người đưa kẻ chết | V3
+- Vanth |  | nữ quỷ có cánh, dẫn đường cõi âm | V3
+- Tuchulcha |  | quỷ cõi âm | V3
+- Farthan |  | thần hộ mệnh trong Liber Linteus | V3
+- Man |  | nhóm hồn người chết | V3
+- Vegoia | Begoë, Vecu | tiên nữ tiên tri, có quyền trên sét | V3
+- Celsclan |  | người khổng lồ, con của Cel | V3
+- Chaluchasu |  | người máy bằng đồng, có thể là Talos | V3
+- Evan |  | hầu cận của Turan | V3
+- Tusna |  | thiên nga của Turan | V3
+- Tages |  | người lập ra tôn giáo Etrusca | V3
+- Tarchies |  | nhân vật trung tâm trong cảnh bói | V3
+- Tarchon |  | anh hùng khai sáng, lập liên minh | V3
+- Tyrrhenus |  | anh hùng khai sáng, sinh đôi với Tarchon | V3
+- Umaele |  | thầy xem gan vật tế | V3
+- Epiur |  | cậu bé bói toán được đưa đến Tinia | V3
+- Alpunea |  | nữ tiên tri ở đền Tivoli | V3
+- Achrum |  | sông cõi âm, tương ứng Acheron | V3
+## Thần thoại Hàn Quốc | Korean mythology | truyện thần lập quốc và truyện thần của thầy mudang | V4
+### Các thần và tổ thần Hàn | Korean deities |  | V4
+- Hoàn Nhân | Hwanin, Haneunim | thần trời tối cao | V4
+- Hoàn Hùng | Hwanung | con trai Hoàn Nhân, cha của Đàn Quân | V4
+- Hùng Nữ | Ungnyeo | nữ thần gấu, mẹ của Đàn Quân | V4
+- Bà Mago | Mago-Halmi | nữ thần đất, tách trời khỏi đất | V4
+- Công chúa Bari | Baridegi | tổ của thầy mudang, dẫn đường linh hồn | V4
+- Gangrim | Gangrim Doryeong | sứ giả dẫn hồn | V4
+- Gosure |  | lời khấn thần nông nghiệp | V4
+- Phong Bá, Vân Sư, Vũ Sư | Pungbaek, Unsa, Usa | thần gió, mây, mưa | V4
+- Jachongbi |  | nữ thần nông nghiệp đảo Jeju | V4
+- Bà Yeongdeung | Yeongdeung-halmang | nữ thần gió, ban hải sản mỗi năm | V4
+- Onari |  | nữ thần các mùa ở Jeju | V4
+- Bà Samsin | Samsin Halmoni | nữ thần sinh nở, định số trẻ em | V4
+- Thất Tinh thần | Chilseongsin | bảy thần sao định số phận | V4
+- Gameunjang'agi |  | nữ thần số phận và may mắn ở Jeju | V4
+- Duduri |  | thần rừng, thần hộ vệ | V4
+- Saradoryong |  | thần cõi sau | V4
+- Bà Kaeyang | Kaeyang-hami | nữ thần biển Hoàng Hải, che chở ngư dân | V4
+- Goeulla, Yangeulla, Bueulla |  | ba tổ của Jeju, từ hang đất đi lên | V4
+- Bà Seolmundae | Seolmundae Halmang | nữ thần tạo ra đảo Jeju | V4
+- Bà cõi âm | Jeoseung-halmang | nữ thần chết, trước là thần sinh nở | V4
+- Lộc Túc phu nhân | Nongnyo, Lady Nokjok | nai thần, tổ một làng ở Bình Nhưỡng | V4
+- Tam Kỳ hồ thần | Samgi Hosin | hồ ly giúp nhà sư Won'gwan | V4
+- Vua Munmu | King Munmu | vua rồng huyền thoại ở biển Nhật Bản | V4
+- Chang Bogo |  | người đi biển Silla, được thờ làm thần biển | V4
+- Lý Thuấn Thần | Yi Sunshin | đô đốc Joseon, được thờ làm thần chiến tranh | V4
+- Kang Gamchan |  | tướng Goryeo được dân gian thờ | V4
+- Kim Yushin |  | tướng Silla thế kỷ 7, được thờ | V4
+- Hae Mosu | Haemosu | thần mặt trời, lập nước Buyeo | V4
+- Hà Bá | Habaek | thần sông Áp Lục | V4
+- Jumong | Chumo | người lập Goguryeo, "người bắn giỏi" | V4
+- Yuhwa |  | nữ thần sinh sôi, mẹ của Jumong | V4
+- Soeburi-sin |  | thần luyện sắt của Goguryeo | V4
+- Yongsong-sin |  | thần sao của Goguryeo | V4
+- Somori-sin |  | thần nông nghiệp đầu bò của Goguryeo | V4
+- Gutae |  | người lập Baekje, được thờ làm thần | V4
+- Tiên Đào Thánh Mẫu | Seondo-seongmo | nữ thần núi ở Gyeongju | V4
+- Hyeokgeose |  | người lập Silla, sinh từ trứng | V4
+- Ibigaji |  | thần trời của Gaya | V4
+- Jeonggyeon-moju |  | nữ thần của Gaya | V4
+- Ijinasi |  | người lập Gaya | V4
+- Mireuk | Di Lặc trong truyện sáng thế Hàn | thần sáng tạo, tách trời và đất | V4
+- Seokga |  | thần cướp ngôi trong truyện sáng thế | V4
+- Thiên Địa Vương | Cheonji-wang | thần trời ở Jeju | V4
+- Đại Biệt Vương | Daebyeol-wang | một trong cặp sinh đôi, cai quản cõi sau | V4
+- Tiểu Biệt Vương | Sobyeol-wang | một trong cặp sinh đôi, cai quản cõi sống | V4
+- Heo Hwang'ok |  | công chúa từ Ayuta, vợ vua Suro | V4
+- Seok Talhae |  | hoàng tử cung rồng, vua Silla | V4
+- Alji |  | cậu bé trong rương vàng, tổ họ Kim | V4
+- Cheoyong |  | con Long Vương, trừ thần đậu mùa | V4
+- Dorang-seonbi và Cheongjeong-gaksi |  | đôi vợ chồng thành thần trong lễ Mangmuk-gut | V4
+- Khách đậu mùa | Sonnim | các thần đậu mùa đi lang thang | V4
+- Danggeum-aegi |  | nữ thần sinh nở, mẹ ba thần Jeseok | V4
+- Ba thần Đế Thích | Jeseok triplets | các thần sinh sôi | V4
+### Truyện thần kể trong lễ gut | Korean shamanic narratives | truyện do mudang hát kể | V4
+- Truyện Đế Thích | Jeseok bon-puri | truyện các thần sinh sôi, có khắp Hàn Quốc | V4
+- Truyện Chogong | Chogong bon-puri | bản Jeju của truyện Đế Thích | V4
+- Truyện công chúa Bari | Princess Bari | công chúa bị bỏ rơi cứu sống cha mẹ | V4
+- Lễ kể Sonnim | Sonnim-gut narrative | hành trình và hình phạt của thần đậu mùa | V4
+- Truyện Woncheon'gang | Woncheon'gang bon-puri | cô gái tìm cha mẹ rồi thành nữ thần | V4
+- Truyện Simcheong | Simcheong-gut narrative | truyện người mù, cầu tránh bệnh mắt | V4
+- Truyện Jemyeon | Jemyeon-gut narrative | ghi lần đầu năm 1974 ở Gangneung | V4
+- Truyện Jangja | Jangja-puri | người giàu tránh các thần chết | V4
+- Truyện Thất Tinh | Chilseong-puri | bảy anh em thành thần Bắc Đẩu | V4
+- Truyện Seng | Seng-gut narrative | sáng thế ghép truyện Đế Thích | V4
+- Truyện thần Tiền | Donjeon-puri | hai vợ chồng thành thần tiền | V4
+- Truyện Jim'gajang | Jim'gajang narrative | ba cậu bé đầu thai làm con kẻ giết mình | V4
+- Truyện Thành Chủ | Seongju-puri | gốc tích thần giữ nhà | V4
+- Truyện Segyeong | Segyeong bon-puri | truyện thần nông nghiệp Jeju | V4
+- Truyện Igong | Igong-bonpuri | truyện thần cõi sau Saradoryong | V4
+- Truyện Samgong | Samgongmaji | truyện nữ thần may mắn Gameunjang'agi | V4
+## Thần thoại thổ dân Úc | Australian Aboriginal mythology | các nhân vật tổ tiên và thần linh của nhiều dân tộc bản địa Úc | V5
+### Nhân vật vùng đông nam Úc | South-eastern Australia |  | V5
+- Baiame |  | thần sáng tạo của người Gamilaraay, Wiradjuri | V5
+- Bahloo |  | mặt trăng, người Gamilaraay | V5
+- Daramulum |  | anh hùng trời, con Baiame | V5
+- Dirawong |  | đấng sáng tạo, người Bundjalung | V5
+- Dulagal |  | kẻ ăn thịt trẻ con, người Yuin | V5
+- Ganhanbili |  | vợ thứ hai của Baiame | V5
+- Gurangatch |  | rắn cầu vồng thời Mộng | V5
+- Mirragañ |  | mèo túi săn Gurangatch | V5
+- Mungoon-Gali |  | kỳ đà khổng lồ, người Yuwaalaraay | V5
+- Kubbitha |  | vịt đen, tạo ra sông Murrumbidgee | V5
+- Ouyouboolooey |  | rắn đen cướp nọc độc | V5
+- Whowie |  | kỳ đà sáu chân đầu ếch, sông Murray | V5
+- Wurrunna |  | anh hùng văn hoá | V5
+- Yhi |  | mặt trời, người Gamilaraay | V5
+- Balayang |  | thần dơi, em của Bunjil | V5
+- Binbeal |  | thần cầu vồng, con của Bunjil | V5
+- Bunjil |  | thần đại bàng sáng tạo, người Kulin | V5
+- Gnowee |  | nữ thần mặt trời đi tìm con | V5
+- Karatgurk |  | bảy chị em, chòm sao Thất Nữ | V5
+- Kondole |  | người thành cá voi đầu tiên | V5
+- Lo-an-tuka |  | vợ của Loo-errn | V5
+- Loo-errn |  | thần tổ của người Brataualung | V5
+- Nargun |  | nửa người nửa đá, người Gunai | V5
+- Thinan-malkia |  | linh hồn ác giăng bẫy | V5
+- Tiddalik |  | con ếch uống hết nước | V5
+- Waang |  | quạ tinh ranh, anh hùng của người Kulin | V5
+- Wambeen |  | nhân vật ác ném sét | V5
+- Moinee |  | thần sáng tạo ở Tasmania | V5
+- Droemerdene |  | anh em sinh đôi với Moinee | V5
+- Rageowrapper |  | linh hồn dữ | V5
+### Nhân vật miền trung và Lãnh thổ phía Bắc | Central Australia and Northern Territory |  | V5
+- Adnoartina |  | thằn lằn canh núi Uluru | V5
+- Altjira |  | thần trời, người Arrernte | V5
+- Ankotarinja |  | người đầu tiên, người Arrernte | V5
+- Bamapana |  | thần tinh quái, người Yolngu | V5
+- Banaitja |  | thần sáng tạo | V5
+- Barnumbirr |  | thần sáng tạo, người Yolngu | V5
+- Barraiya |  |  | V5
+- Thằn lằn lưỡi xanh | Bluetongue Lizard | ông già tinh quái | V5
+- Bobbi-Bobbi |  | thần lành | V5
+- Binbinga (thần rắn) | Binbinga |  | V5
+- Djanggawul |  | ba anh chị em sáng tạo, Arnhem Land | V5
+- Djunkgao |  | các chị em gắn với lũ và dòng nước | V5
+- Eingana |  | rắn cầu vồng cho thức ăn, người Jawoyn | V5
+- Galeru |  | rắn cầu vồng nuốt Djanggawul | V5
+- Garkain |  | kẻ săn mồi bắt giữ linh hồn | V5
+- Inapertwa |  | tổ tiên của người Arrernte | V5
+- Ipilja-ipilja |  | tắc kè khổng lồ, người Anindilyakwa | V5
+- Karora |  | thần sáng tạo | V5
+- Kunapipi |  | nữ thần mẹ | V5
+- Malingee |  | linh hồn dữ ban đêm | V5
+- Mamaragan |  | thần sét | V5
+- Mangar-kunjer-kunja |  | thần thằn lằn tạo ra người | V5
+- Manuriki |  | thần của vẻ đẹp | V5
+- Maratji |  | thằn lằn canh hố nước | V5
+- Minawara |  | tổ tiên huyền thoại, người Nambutji | V5
+- Multultu |  | tổ tiên huyền thoại, người Nambutji | V5
+- Mokoi |  | linh hồn ác bắt trẻ con, người Yolngu | V5
+- Namarrkon |  | người sét | V5
+- Ngintaka |  | đấng sáng tạo, người Pitjantjatjara | V5
+- Nogomain |  | thần ban linh hồn trẻ con | V5
+- Papinijuwari |  | khổng lồ một mắt ăn xác | V5
+- Tjilpa-men |  | người mèo túi, người Aranda và dân khác | V5
+- Tjinimin |  | tổ tiên người Úc, theo người Murinbata | V5
+- Kunmanggur |  | rắn cầu vồng, người Murinbata | V5
+- Ulanji |  | tổ tiên rắn, người Binbinga | V5
+- Wala |  | nữ thần mặt trời | V5
+- Wawalag |  | hai chị em bị rắn nuốt rồi nhả ra | V5
+- Wuluwaid |  | thần mưa, Arnhem Land | V5
+- Wuriupranili |  | nữ thần mặt trời | V5
+- Wurugag |  | người đàn ông đầu tiên, người Kunwinjku | V5
+- Waramurungundi |  | người đàn bà đầu tiên, người Kunwinjku | V5
+- Yawkyawk |  | người cá biến hình, người Kunwinjku | V5
+- Ngalyod |  | rắn cầu vồng | V5
+- Yee-Na-Pah |  | cô gái thằn lằn gai, người Arrernte | V5
+- Yurlungur |  | thần rắn của lễ trưởng thành và tái sinh | V5
+### Nhân vật Queensland, Nam Úc, Tây Úc và chung | Queensland, South and Western Australia, pan-Australian |  | V5
+- Gaiya |  | chó dingo khổng lồ, Cape York | V5
+- Dhakhan |  | thần tổ tiên, người Kabi | V5
+- I'wai |  | anh hùng văn hoá, người Kuuku-Ya'u | V5
+- Yalungur |  | thần của đứa bé đầu tiên | V5
+- Yarri |  | thú săn biết trèo cây, sông Herbert | V5
+- Akurra |  | đại xà, người Adnyamathanha | V5
+- Bila |  | nữ thần mặt trời ăn thịt người | V5
+- Chinny-kinik |  | khổng lồ ăn thịt người | V5
+- Mar'rallang |  | hai chị em sinh đôi thành sao | V5
+- Chim Minka | Minka Bird | chim báo tử, người Ngarrindjeri | V5
+- Muldjewangk |  | thuỷ quái sông Murray | V5
+- Thardid Jimbo |  | khổng lồ ăn thịt người | V5
+- Tjilbruke |  | tổ tiên sáng tạo, người Kaurna | V5
+- Bagadjimbiri |  | cặp thần sáng tạo, người Karadjeri | V5
+- Julana |  | linh hồn dâm đãng, người Jumu | V5
+- Kidili |  |  | V5
+- Mandjindja |  | thần mặt trăng | V5
+- Kurdaitcha |  | người hành quyết theo nghi lễ, người Arrernte | V5
+- Ngariman |  | người mèo túi giết Bagadjimbiri | V5
+- Njirana |  | thần của người Jumu, cha Julana | V5
+- Wagyl |  | đấng sáng tạo hình rắn, người Noongar | V5
+- Wati-kutjara |  | cặp người thằn lằn, Tây Úc | V5
+- Wirnpa |  | rắn làm mưa, vùng hồ Percival | V5
+- Wondjina |  | linh hồn mây và mưa | V5
+- Erathipa |  | tảng đá hình phụ nữ mang thai | V5
+- Ánh sáng Min Min | Min Min light | ánh sáng bí ẩn ở Queensland | V5
+- Kinie Ger |  | thú ác nửa người nửa mèo túi | V5
+- Yara-ma-yha-who |  | quái lùn hút máu | V5
+## Thần thoại Māori | Māori mythology | hệ thần của người Māori ở New Zealand | V11
+### Các nam thần Māori | Māori gods |  | V11
+- Ranginui |  | cha trời nguyên thuỷ | V11
+- Haumiatiketike |  | thần thức ăn mọc hoang, rễ dương xỉ | V11
+- Rongomātāne | Rongo | thần cây trồng, khoai kūmara, hoà bình | V11
+- Tānemahuta | Tāne | thần rừng và chim | V11
+- Tangaroa |  | thần biển và sinh vật biển | V11
+- Tāwhirimātea |  | thần bão và thời tiết dữ | V11
+- Tūmatauenga |  | thần chiến tranh, săn bắn, trồng trọt | V11
+- Whiro |  | chúa bóng tối, cái ác, cái chết | V11
+- Aituā |  | thần chết, bất hạnh | V11
+- Ao |  | hiện thân ánh sáng | V11
+- Auahitūroa |  | hiện thân sao chổi, nguồn gốc lửa | V11
+- Haere |  | hiện thân cầu vồng | V11
+- Ikatere |  | thần cá, cha các sinh vật biển | V11
+- Io | Io Matua Kore | đấng tối cao | V11
+- Kahukura |  | thần chiến tranh, vòng trên của cầu vồng đôi | V11
+- Kiwa |  | thần canh giữ đại dương | V11
+- Makeatutara |  | cha của Māui, canh cõi âm | V11
+- Maru |  | thần nước ngọt, thần chiến tranh ở phía nam | V11
+- Mataaho |  | thần động đất, núi lửa vùng Auckland | V11
+- Māui |  | bán thần tinh ranh, anh hùng văn hoá | V11
+- Motoro |  |  | V11
+- Ngahue |  | người tìm ra ngọc pounamu | V11
+- Pūhaorangi |  | thần trời yêu Te Kuraimonoa | V11
+- Punga |  | tổ của cá mập, thằn lằn, cá đuối | V11
+- Rehua |  | thần sao có sức chữa lành | V11
+- Rongomai |  | tên chung của vài thần khác nhau | V11
+- Rūaumoko |  | thần núi lửa, động đất, mùa | V11
+- Tamanuiterā |  | hiện thân mặt trời | V11
+- Tane-rore |  | hiện thân làn khí nóng rung rinh | V11
+- Tāwhaki |  | người nửa thần, gắn với sấm chớp | V11
+- Te Uira |  | hiện thân tia chớp | V11
+- Tiki |  | người đầu tiên, người tạo ra loài người | V11
+- Tinirau |  | thần giữ cá | V11
+- Tūtewehiwehi |  | cha các loài bò sát | V11
+- Uenuku |  | thần cầu vồng, gắn với chiến tranh | V11
+- Urutengangana |  | thần ánh sáng | V11
+### Các nữ thần Māori | Māori goddesses |  | V11
+- Papatūānuku |  | mẹ đất nguyên thuỷ | V11
+- Ārohirohi |  | nữ thần ảo ảnh và khí nóng | V11
+- Hinauri |  | chị em hoặc vợ của Māui, gắn với trăng | V11
+- Hinekapea |  | nữ thần lòng trung thành | V11
+- Hinehōaka |  | nữ thần đá cát | V11
+- Hinenuitepō |  | nữ thần đêm và cái chết, cai quản cõi âm | V11
+- Hine-kau-ataata |  |  | V11
+- Hinepūkohurangi |  | nữ thần sương mù | V11
+- Hineteiwaiwa |  | nữ thần sinh nở, dệt và nghệ thuật | V11
+- Hinemoana |  | nữ thần đại dương | V11
+- Ikaroa |  | con cá dài sinh ra dải Ngân Hà | V11
+- Kohara |  |  | V11
+- Kui |  | bán thần dưới đất | V11
+- Mahuika |  | nữ thần lửa | V11
+- Mārikoriko |  |  | V11
+- Moekahu |  | thần hình chó của người Tūhoe | V11
+- Rohe |  | nữ thần cõi linh hồn | V11
+- Tangotango |  | người trời lấy Tāwhaki | V11
+- Tūāwhiorangi |  | vợ Kahukura, vòng dưới cầu vồng | V11
+- Whaitiri |  | hiện thân tiếng sấm | V11
+## Tôn giáo Hawaii | Hawaiian religion | tín ngưỡng đa thần bản địa của người Hawaii | V13
+### Các thần và linh thể Hawaii | Hawaiian deities and spirits |  | V13
+- Kāne |  | thần trời và sáng tạo | V13
+- Kū |  | thần chiến tranh | V13
+- Lono |  | thần hoà bình, mưa, sinh sôi | V13
+- Kanaloa |  | thần đại dương | V13
+- Pele |  | nữ thần núi lửa | V13,V14
+- Laka |  |  | V13
+- Kihawahine |  |  | V13
+- Haumea |  |  | V13
+- Papahānaumoku | Papa | mẹ đất, vợ Wākea | V13
+- Wākea |  | cha trời | V13
+- Hoʻohokukalani |  | con gái Wākea | V13
+- Hina |  | dạng nữ, thầy chữa bệnh khấn cùng Kū | V13
+- Laʻilaʻi |  | người nữ đầu tiên trong bài ca Kumulipo | V13
+- Kiʻi |  | người nam đầu tiên trong bài ca Kumulipo | V13
+- Thần linh nói chung | Akua |  | V13
+- Thần tổ gia đình | ʻAumākua | thần hộ vệ gia đình, tổ tiên hoá thần | V13
+- Hồn người chết | ʻUhane |  | V13
+- Kupua |  | thần nhỏ gắn với nghề nghiệp | V13
+- Bốn thần lớn | Ka hā |  | V13
+- Bốn mươi thần | Ke kanahā | bốn mươi nam thần, hoặc các mặt của Kāne | V13
+- Bốn trăm thần | Ka lau |  | V13
+- Muôn vàn thần | Ke kini akua |  | V13
+### Khái niệm, nơi thờ và nghi lễ Hawaii | Hawaiian concepts, sites and rites |  | V13
+- Thầy chuyên môn | Kahuna | chuyên gia hoặc người lo việc đạo | V13
+- Đại tư tế | Kahuna nui |  | V13
+- Đền thờ | Heiau | nơi dâng cúng, hiến tế, cầu nguyện | V13
+- Miếu nhỏ | Koʻa | nơi dâng cúng và cầu nguyện | V13
+- Bàn thờ nhà | Kuahu |  | V13
+- Nơi linh thiêng | Wahi pana |  | V13
+- Thành lánh nạn | Puʻuhonua | tha cho người phạm điều cấm | V13
+- Điều cấm | Kapu | hệ kiêng kỵ tách sạch và uế | V13
+- Nam nữ ăn riêng | ʻAikapu |  | V13
+- Bãi bỏ kiêng kỵ 1819 | ʻAi noa |  | V13
+- Mùa thờ Lono | Makahiki |  | V13
+- Phép hại người | Hoʻopiʻopiʻo | cần làm lễ hoá giải | V13
+- Xoa bóp kèm cầu nguyện | Lomilomi |  | V13
+- Nhập hồn | Noho | trạng thái như xuất thần, tiếp xúc linh hồn | V13
+- Thần lực | Mana | sức thiêng của thần và người | V13
+- Cân bằng, ngay thẳng | Pono |  | V13
+- Uế tạp | Haumia | thứ phải tách riêng | V13
+- Cõi đêm của thần | Pō |  | V13
+- Cõi ngày của người | Ao (Hawaii) |  | V13
+- Bài ca sáng thế | Kumulipo | nối dòng vua với các thần | V13
+## Danh mục thần Ấn Độ giáo | Hindu deities | các thần, hoá thân và dạng thờ trong Ấn Độ giáo | V6
+### Brahma và danh hiệu | Brahma | thần sáng tạo trong bộ ba Trimurti | V6
+- Brahma |  | thần sáng tạo | V6
+- Vedanatha |  | danh hiệu, chúa kinh Veda | V6
+- Chaturmukha |  | danh hiệu, đấng bốn mặt | V6
+- Prajapati |  | thần sáng tạo thời Veda | V6
+- Vedagarbha |  | danh hiệu, lòng mẹ của kinh Veda | V6
+### Vishnu và các hoá thân | Vishnu and avatars | thần bảo hộ trong bộ ba Trimurti | V6
+- Vishnu |  | thần bảo hộ | V6
+- Cá Matsya | Matsya | hoá thân cá, cứu kinh Veda | V6
+- Rùa Kurma | Kurma | hoá thân rùa, đỡ việc khuấy biển sữa | V6
+- Lợn rừng Varaha | Varaha | hoá thân lợn rừng, cứu trái đất | V6
+- Người sư tử Narasimha | Narasimha, Narsimha | diệt Hiranyakashipu | V6
+- Người lùn Vamana | Vamana | khuất phục Bali | V6
+- Parashurama |  | chiến binh Bà-la-môn | V6
+- Rama |  | vua, anh hùng sử thi Ramayana | V6
+- Krishna |  | nhân vật chính Mahabharata và Gita | V6
+- Đức Phật (hoá thân thứ chín) | Buddha | theo một số truyền thống Ấn giáo | V6
+- Balarama |  | anh của Krishna, có khi kể là hoá thân | V6
+- Jagannath |  | một dạng Vishnu | V6
+- Vithoba |  | một dạng Vishnu | V6
+- Prithu |  | một dạng của Vishnu | V6
+- Mohini |  | dạng nữ của Vishnu | V6
+- Dhanvantari |  | một dạng của Vishnu | V6
+- Kapila |  | một dạng của Vishnu | V6
+- Yajna |  | một dạng của Vishnu | V6
+- Dattatreya |  | một dạng của Vishnu | V6
+### Shiva và danh hiệu | Shiva | thần huỷ diệt trong bộ ba Trimurti | V6
+- Shiva |  | thần huỷ diệt | V6
+- Hara |  | danh hiệu của Shiva | V6
+- Rudra |  | danh hiệu của Shiva | V6
+- Virupaksha |  | danh hiệu của Shiva | V6
+- Manjunatha |  | danh hiệu của Shiva | V6
+- Bholenath |  | danh hiệu, chúa chất phác | V6
+- Maheshvara |  | danh hiệu, đại chúa | V6
+### Các dạng Saraswati | Forms of Saraswati | nữ thần học vấn, âm nhạc, lời nói | V6
+- Savitri |  |  | V6
+- Vani |  | nữ thần lời nói | V6
+- Brahmani |  |  | V6
+- Maha Saraswati |  | dạng vĩ đại | V6
+- Gayatri |  | hiện thân câu chú Gayatri | V6
+- Vāc |  | nữ thần lời nói | V6
+- Para Saraswati |  | dạng tối cao | V6
+- Shatarupa |  |  | V6
+- Medha |  | nữ thần trí tuệ | V6
+- Sharada |  |  | V6
+- Bharati |  |  | V6
+- Aditi |  |  | V6
+- Neel Saraswati |  | dạng màu xanh | V6
+### Các dạng Lakshmi | Forms of Lakshmi | nữ thần thịnh vượng, vợ Vishnu | V6
+- Adi Lakshmi |  | nâng đỡ người tìm về nguồn cội | V6
+- Dhana Lakshmi |  | ban của cải | V6
+- Dhanya Lakshmi |  | ban mùa màng | V6
+- Gaja Lakshmi |  | ban gia súc | V6
+- Santana Lakshmi |  | ban con cái | V6
+- Dhairya Lakshmi |  | ban lòng can đảm | V6
+- Vijaya Lakshmi |  | ban chiến thắng | V6
+- Vidya Lakshmi |  | ban tri thức | V6
+- Bhumi |  | nữ thần đất | V6
+- Vedavati |  |  | V6
+- Sita |  | vợ của Rama | V6
+- Radha |  | phối ngẫu chính của Krishna | V6
+- Các cô chăn bò Gopi | Gopis | sùng kính Krishna | V6
+- Tám vợ của Krishna | Ashtabharya |  | V6
+- Revati |  |  | V6
+- Padmavathi |  |  | V6
+- Niladevi |  |  | V6
+- Tulasi |  | dạng cây hương nhu thiêng | V6
+- Rahi |  |  | V6
+- Andal |  | thánh nữ thi sĩ xứ Tamil | V6
+- Narasimhi |  | dạng nữ của Narasimha | V6
+- Varahi |  | dạng nữ của Varaha | V6
+- Vaishno Devi |  | nữ thần mẹ | V6
+### Các dạng Parvati | Forms of Parvati | nữ thần quyền năng và sinh sôi, vợ Shiva | V6
+- Durga |  | nữ thần sức mạnh, diệt Mahishasura | V6
+- Annapurna |  | nữ thần lương thực | V6
+- Shitala |  | nữ thần bệnh tật ở một số vùng | V6
+- Bhramari |  | nữ thần ong | V6
+- Bhavani |  | dạng địa phương của Parvati | V6
+- Meenakshi |  | nữ thần bảo trợ Madurai | V6
+- Kamakhya |  | nữ thần ở các đền Shakti | V6
+- Bipadtarini |  | nữ thần che chở khỏi nguy hiểm | V6
+- Kali |  | dạng dữ, diệt kẻ ác | V6
+### Chín dạng Durga | Navadurga | chín dạng của nữ thần Durga | V6
+- Shailaputri |  | con gái núi Himalaya | V6
+- Brahmacharini |  | người tu khổ hạnh | V6
+- Chandraghanta |  | nữ thần có dấu hình chuông | V6
+- Kushmanda |  | người tạo ra vũ trụ | V6
+- Skandamata |  | mẹ của Kartikeya | V6
+- Katyayani |  | nữ chiến binh | V6
+- Kalaratri |  | nữ thần đêm đen | V6
+- Mahagauri |  | nữ thần trắng rạng rỡ | V6
+- Siddhidhatri |  | ban các năng lực siddhi | V6
+### Mười Đại Trí | Dasa Mahavidya | mười nữ thần trí tuệ | V6
+- Kali (Đại Trí thứ nhất) | Kali | thời gian, biến đổi, huỷ diệt | V6
+- Tara (Ấn giáo) | Tara | lời nói và dẫn dắt | V6
+- Tripura Sundari |  | người đẹp của ba cõi | V6
+- Bhuvaneshvari |  | nữ thần thế giới vật chất | V6
+- Bhairavi |  | nữ thần dữ của cái chết và biến đổi | V6
+- Chhinnamasta |  | tự chặt đầu, biểu tượng tự hiến | V6
+- Dhumavati |  | nữ thần goá phụ, nghịch cảnh | V6
+- Bagalamukhi |  | làm kẻ thù tê liệt | V6
+- Matangi |  | trí tuệ bên trong và nghệ thuật | V6
+- Kamalatmika |  | thịnh vượng và giàu có tâm linh | V6
+### Các nữ thần khác | Regional and other goddesses |  | V6
+- Ushas |  | nữ thần bình minh trong Rigveda | V6
+- Chandi |  | một dạng của Durga | V6
+- Korravai |  | nữ thần chiến tranh xứ Tamil | V6
+- Vindhyavasini |  | một dạng của Yogamaya | V6
+- Shakambhari |  | nữ thần cây cỏ | V6
+- Sati |  | người vợ đầu của Shiva | V6
+- Ganga |  | hiện thân sông Hằng | V6
+- Yami |  | hiện thân sông Yamuna | V6
+- Kaushiki |  | nữ thần hiện ra từ Parvati | V6
+- Narmada |  | hiện thân sông Narmada | V6
+- Shashthi |  | nữ thần trẻ em và sinh sản | V6
+- Svaha |  | nữ thần tế lễ, vợ Agni | V6
+- Mhalsa |  | dạng địa phương của Mohini hoặc Parvati | V6
+- Renuka |  | mẹ của Parashurama | V6
+- Akilandeshwari |  | một dạng của Đại Nữ Thần | V6
+- Kanya Kumari | Devi Kanya Kumari | nữ thần bảo trợ Kanyakumari | V6
+- Dewi Danu |  | nữ thần nước | V6
+### Các thần được thờ phổ biến | Popular deities |  | V6
+- Ganesha |  | thần đầu voi, dẹp trở ngại, trí tuệ | V6
+- Kartikeya |  | thần chiến tranh | V6
+- Ayyappan |  | con của Shiva và Mohini | V6
+- Hanuman |  | thần khỉ, hết lòng với Rama | V6
+- Chín hành tinh | Navagrahas | chín thần hành tinh | V6
+- Kamadeva |  | thần tình yêu | V6
+- Rati |  | nữ thần tình yêu và khoái lạc | V6
+- Garuda |  | chim thần, vật cưỡi của Vishnu | V6
+- Shesha |  | rắn thần của Vishnu | V6
+- Nandi |  | bò, vật cưỡi của Shiva | V6
+- Vasuki |  | vua loài rắn naga | V6
+### Các thần Aditya | Adityas | nhóm thần trong ba mươi ba thần | V6
+- Mitra |  | thần lời thề và tình bạn | V6
+- Varuna |  | thần nước, biển, mưa | V6
+- Savitr |  | thần mặt trời buổi sớm | V6
+- Aṃśa |  | thần mặt trời | V6
+- Aryaman |  | thần phong tục, hiếu khách, hôn nhân | V6
+- Bhaga |  | thần vận may | V6
+- Vivasvan |  | thần mặt trời | V6
+- Tvāṣṭṛ |  | thần kiến trúc và nghề rèn | V6
+- Pūshan |  | thần của lữ khách và người chăn nuôi | V6
+- Dhāta |  | thần sức khoẻ và phép thuật | V6
+### Mười một Rudra | Eleven Rudras | theo Matsya Purana | V6
+- Nirriti |  |  | V6
+- Shambhu |  |  | V6
+- Aparajita |  |  | V6
+- Mrigavyadha |  |  | V6
+- Kapardi |  |  | V6
+- Dahana |  |  | V6
+- Khara |  |  | V6
+- Ahirabradhya |  |  | V6
+- Kapali |  |  | V6
+- Pingala (Rudra) | Pingala |  | V6
+- Senani |  |  | V6
+### Tám Vasu và hai Ashvin | Vasus and Ashvins | thần các yếu tố tự nhiên và cặp thần y | V6
+- Agni |  | thần lửa | V6
+- Vāyu |  | thần gió và không khí | V6
+- Dyauṣ |  | thần trời | V6
+- Pṛthivī |  | nữ thần đất | V6
+- Sūrya |  | thần mặt trời | V6
+- Soma |  | thần mặt trăng | V6
+- Nakshatrani | Dhruva | nhóm sao | V6
+- Nasatya |  | thần y, sinh đôi | V6
+- Dasra |  | thần y, sinh đôi | V6
+## Danh mục thần tiên Trung Hoa | Chinese gods and immortals | các thần, tiên trong tín ngưỡng dân gian, Đạo giáo Trung Hoa | V7
+### Trời và các danh hiệu của Trời | Tian and Shangdi |  | V7
+- Thiên | 天 Tian | thần tối cao, trật tự vũ trụ | V7
+- Thượng Đế | 上帝 Shangdi | thần cao nhất | V7
+- Đế | 帝 Di |  | V7
+- Thái Đế | 太帝 Taidi |  | V7
+- Ngọc Đế | 玉帝 Yudi | thần Trời mang dáng người | V7
+- Thái Nhất | 太一 Taiyi | cai quản Bắc Đẩu | V7
+- Thiên Đế | 天帝 Tiandi |  | V7
+- Thiên Chủ | 天主 Tianzhu |  | V7
+- Thiên Hoàng | 天皇 Tianhuang |  | V7
+- Thiên Vương | 天王 Tianwang |  | V7
+- Thiên Công | 天公 Tiangong |  | V7
+- Thiên Quân | 天君 Tianjun |  | V7
+- Thiên Tôn | 天尊 Tianzun | thần cao của Đạo giáo | V7
+- Lão Thiên Gia | 老天爺 Laotianye | cách gọi Ông Trời | V7
+- Hoàng Thiên | 皇天 Huang Tian | chúa của muôn vật | V7
+- Hạo Thiên | 昊天 Hao Tian | trời bao la | V7
+- Mân Thiên | 旻天 Min Tian | trời thương xót, nghe lẽ phải | V7
+- Thượng Thiên | 上天 Shang Tian | trời cao nhất | V7
+- Thương Thiên | 蒼天 Cang Tian | trời xanh thẳm | V7
+- Đẩu Phụ | 斗父 Doufu | cha của chòm Bắc Đẩu | V7
+- Cửu Hoàng Đại Đế | 九皇大帝 Jiuhuangdadi |  | V7
+- Thánh Mẫu Nguyên Quân | 聖母元君 | nữ thần tối cao của Đạo giáo | V7
+### Thần sáng thế và vũ trụ | Cosmic gods |  | V7
+- Bàn Cổ | 盤古 Pangu | khổng lồ tách âm dương | V7
+- Phục Hy | 伏羲 Fuxi | dạy chữ viết, săn bắn | V7
+- Nữ Oa | 女媧 Nüwa | tạo ra loài người, vá trời | V7
+- Thần Nông | 神農 Shennong | thần nghề nông và cây thuốc | V7
+- Tây Vương Mẫu | 西王母 Xiwangmu | mẹ phương Tây, sự bất tử | V7
+- Đông Vương Công | 東王公 Dongwanggong | ông phương Đông, nguyên lý dương | V7
+- Viêm Đế | 炎帝 Yandi | thần lửa | V7
+- Hậu Thổ | 后土 Houtu | nữ thần đất | V7
+- Âm Dương Công | 陰陽公 Yinyanggong | sự hợp nhất âm dương | V7
+- Hậu Nghệ | 后羿 Hou Yi | người bắn cung tìm thuốc bất tử | V7
+- Diêm Vương | 閻王 Yanwang | cai quản cõi âm | V7
+- Hắc Bạch Vô Thường | 黑白無常 Heibai Wuchang | hai sứ giả dẫn hồn | V7
+- Đầu Trâu Mặt Ngựa | Ox-Head and Horse-Face | dẫn hồn cõi âm | V7
+### Ngũ phương đế | Wudi 五帝 | năm mặt của Trời theo năm phương | V7
+- Hoàng Đế | 黃帝 Huangdi | tổ của người Hoa Hạ, trung ương | V7
+- Hiên Viên Hoàng Đế | 軒轅黃帝 |  | V7
+- Trung Nhạc Đại Đế | 中岳大帝 | thần núi Trung Nhạc | V7
+- Thanh Đế | 青帝, 蒼帝 | phương Đông, mùa xuân | V7
+- Đông Nhạc Đại Đế | 東岳大帝 | thần núi phía Đông | V7
+- Thái Hạo | 太昊 Taihao | thần phương Đông, hành Mộc | V7
+- Hắc Đế | 黑帝 Heidi | phương Bắc, nước | V7
+- Bắc Nhạc Đại Đế | 北岳大帝 | thần núi phía Bắc | V7
+- Chuyên Húc | 顓頊 Zhuanxu | vua cổ, thờ như Huyền Vũ | V7
+- Huyền Vũ | 玄武 Xuanwu | thần phương Bắc | V7
+- Chân Vũ | 真武 Zhenwu | thần phương Bắc | V7
+- Xích Đế | 赤帝 Chidi | phương Nam, lửa | V7
+- Nam Nhạc Đại Đế | 南岳大帝 | thần núi phía Nam | V7
+- Bạch Đế | 白帝 Baidi | phương Tây, kim loại | V7
+- Tây Nhạc Đại Đế | 西岳大帝 | thần núi phía Tây | V7
+- Thiếu Hạo | 少昊 Shaohao | phương Tây, kim loại, mùa thu | V7
+- Tứ Diện Thần | 四面神 Simianshen | thần bốn mặt | V7
+### Tam Quan và Long Vương | Three Officials and Dragon Kings |  | V7
+- Thiên Quan | 天官 Tianguan | quan cõi trời | V7
+- Địa Quan | 地官 Diguan | quan cõi đất | V7
+- Thuỷ Quan | 水官 Shuiguan | quan cõi nước | V7
+- Long Thần | 龍神 Longshen | thần rồng ở các nguồn nước | V7
+- Tứ Hải Long Vương | 四海龍王 | vua rồng bốn biển | V7
+- Bạch Long | 白龍 Bailong | biển Tây | V7
+- Huyền Long | 玄龍 Xuanlong | biển Bắc | V7
+- Chu Long | 朱龍 Zhulong | biển Nam | V7
+- Thanh Long | 青龍 Qinglong | biển Đông | V7
+- Hoàng Long | 黃龍 Huanglong | rồng trung ương | V7
+### Thần thiên nhiên | Nature gods |  | V7
+- Thần Mưa đá | 雹神 Baoshen |  | V7
+- Bát Chá | 八蜡 Bala | các thần côn trùng | V7
+- Trùng Thần | 蟲神 Chongshen |  | V7
+- Trùng Vương | 蟲王 Chongwang |  | V7
+- Địa Chủ Thần | 地主神 Dizhushen |  | V7
+- Đậu Thần | 痘神 Doushen | thần đậu mùa | V7
+- Phi Liêm | 飛帘 Fei Lian | gắn với gió | V7
+- Phong Thần | 風神 Fengshen | thần gió | V7
+- Hải Thần | 海神 Haishen | thần biển | V7
+- Hà Bá Trung Hoa | 河伯 Hebo | thần sông | V7
+- Hà Thần | 河神 Heshen | thần sông | V7
+- Cốc Thần | 穀神 Gushen |  | V7
+- Hoả Thần | 火神 Huoshen | thần lửa | V7
+- Hồ Thần | 湖神 Hushen | thần hồ | V7
+- Xã Thần | 社神 Sheshen | thần đất trồng | V7
+- Tắc Thần | 稷神 Jishen | thần ngũ cốc | V7
+- Kim Thần | 金神 Jinshen | thần kim loại, mùa thu | V7
+- Nhục Thu | 蓐收 Rushou | hiện thân thần kim loại | V7
+- Tỉnh Thần | 井神 Jingshen | thần giếng, mạch nước | V7
+- Lôi Thần | 雷神 Leishen | thần sấm | V7
+- Lôi Công | 雷公 Leigong | ông sấm | V7
+- Điện Mẫu | 電母 Dianmu | bà chớp | V7
+- Mộc Thần | 木神 Mushen | thần rừng cây | V7
+- Xuân Thần | 春神 Chunshen | thần mùa xuân | V7
+- Câu Mang | 句芒 Jumang | thần mùa xuân và cây | V7
+- Sơn Thần | 山神 Shanshen | thần núi | V7
+- Thuỷ Thần | 水神 Shuishen | thần nước | V7
+- Thổ Thần | 土神 Tushen |  | V7
+- Ôn Thần | 瘟神 Wenshen | thần dịch bệnh | V7
+- Tương Thuỷ Thần | 湘水神 | các nữ thần sông Tương | V7
+- Tuyết Thần | 雪神 Xueshen | thần tuyết | V7
+- Vũ Thần | 雨神 Yushen | thần mưa | V7
+- Hy Hoà | 羲和 Xihe | nữ thần mặt trời | V7
+- Thái Dương Thần | 太陽神 Taiyangshen |  | V7
+- Nguyệt Thần | 月神 Yueshen |  | V7
+- Thường Hy | 常羲 Changxi | mẹ của mười hai mặt trăng | V7
+### Thần văn và thần võ | Civil and military deities |  | V7
+- Văn Xương Đế | 文昌帝 Wenchangdi | thần làm văn hoá hưng thịnh | V7
+- Khôi Tinh | 魁星 Kuixing | thần thi cử | V7
+- Võ Đế | 武帝 Wudi | thần quân sự | V7
+- Quan Đế, Quan Công | 關帝 Guandi, 關公 | tướng Quan Vũ được phong thần | V7
+### Các thần và tiên khác | Other gods and immortals | thần nghề, thần nhà, thần che chở | V7
+- Bảo Sinh Đại Đế | 保生大帝 Baoshengdadi | bảo vệ sự sống | V7
+- Bát Tiên | 八仙 Baxian | tám vị tiên | V7
+- Tàm Thần | 蠶神 Canshen | thần tằm | V7
+- Tàm Mẫu | 蠶母 Canmu | mẹ tằm | V7
+- Tàm Cô | 蠶姑 Cangu | cô tằm | V7
+- Thanh Y Thần | 青衣神 Qingyishen | cổ vũ nghề tằm | V7
+- Tàm Tùng | 蠶叢 Cancong | vua đầu tiên nước Thục | V7
+- Tài Thần | 財神 Caishen | thần của cải | V7
+- Diêm Thần | 鹽神 Yanshen | thần muối | V7
+- Xi Vưu | 蚩尤 Chiyou | được coi là thần muối | V7
+- Túc Sa Thị | 宿沙氏 Sushashi | người đầu tiên làm muối | V7
+- Quản Trọng | 管仲 Guan Zhong | thần của việc độc quyền muối | V7
+- Thương Hiệt | 倉頡 Cangjie | người tạo chữ Hán | V7
+- Thương Thần | 倉神 Cangshen | thần kho lúa | V7
+- Xuyên Chủ | 川主 Chuanzhu | chúa đất Tứ Xuyên | V7
+- Thành Hoàng | 城隍神 Chenghuangshen | thần hào và tường thành | V7
+- Trần Tĩnh Cô | 陳靖姑 Chen Jinggu |  | V7
+- Lâm Thuỷ Phu Nhân | 臨水夫人 Linshui Furen |  | V7
+- Hộ Thần | 戶神 Hushen | thần cửa | V7
+- Xa Thần | 車神 Cheshen | thần xe cộ | V7
+- Nhị Lang Thần | 二郎神 Erlangshen | thần của kỹ thuật công trình | V7
+- Quảng Trạch Tôn Vương | 廣澤尊王 |  | V7
+- Quan Âm | 觀音 Guanyin | nữ thần từ bi | V7
+- Hoàng Đại Tiên | 黃大仙 Huang Daxian |  | V7
+- Tế Công | 濟公 Jigong |  | V7
+- Tửu Thần | 酒神 Jiushen | thần rượu | V7
+- Nghi Địch | 儀狄 Yidi | hiện thân thần rượu | V7
+- Cửu Thiên Huyền Nữ | 九天玄女 Jiutian Xuannü |  | V7
+- Long Mẫu | 龍母 Longmu | mẹ rồng | V7
+- Lỗ Ban | 魯班 Lu Ban | tổ nghề mộc | V7
+- Lộ Thần | 路神 Lushen | thần đường | V7
+- Hành Thần | 行神 Xingshen | thần việc đi lại | V7
+- Ma Tổ | 媽祖 Mazu | Thiên Hậu, mẹ tổ | V7
+- Phán Quan | 判官 Panguan | quan xét xử | V7
+- Bình An Thần | 平安神 | gắn với Mao Trạch Đông | V7
+- Thanh Thuỷ Tổ Sư | 清水祖師 Qingshui Zushi |  | V7
+- Đào Thần | 陶神 Taoshen | thần nghề gốm | V7
+- Thố Nhi Thần | 兔兒神 Tuershen | thần thỏ, tình yêu nam giới | V7
+- Thác Tháp Lý Thiên Vương | 托塔李天王 | vua trời nâng tháp, Lý Tĩnh | V7
+- Kim Tra | 金吒 Jinzha | thần hộ vệ | V7
+- Mộc Tra | 木吒 Muzha | thần hộ vệ | V7
+- Na Tra | 哪吒 Nezha | thần hộ vệ | V7
+- Ngũ Hiển | 五顯 Wuxian |  | V7
+- Hỷ Thần | 喜神 Xishen | thần niềm vui | V7
+- Dược Thần | 藥神 Yaoshen | thần thuốc | V7
+- Dược Vương | 藥王 Yaowang | vua thuốc | V7
+- Nguyệt Hạ Lão Nhân | 月下老人 Yuexia Laoren | ông tơ se duyên | V7
+- Ngục Thần | 獄神 Yushen | thần nhà ngục | V7
+- Táo Thần | 灶神 Zaoshen | thần bếp | V7
+- Sàng Thần | 床神 Chuangshen | thần giường | V7
+- Môn Thần | 門神 Menshen | thần giữ cửa | V7
+- Thần Đồ | 神荼 Shentu | trị quỷ, giữ cửa | V7
+- Uất Luỹ | 鬱壘 Yulü | trị quỷ, giữ cửa | V7
+- Xí Thần | 廁神 Cesheng | thần nhà xí | V7
+- Tử Cô | 紫姑 Zigu | hiện thân thần nhà xí | V7
+- Tam Tinh Phúc Lộc Thọ | 三星 Sanxing | ba thần của cuộc sống tốt lành | V7
+- Hoa Thần | 花神 Huashen | nữ thần hoa | V7
+- Mã Thần | 馬神 Mashen | thần ngựa | V7
+- Ngưu Thần | 牛神 Niushen | thần trâu bò | V7
+- Lang Thần | 狼神 Langshen | thần sói | V7
+- Thụ Thần | 樹神 Shushen | thần cây | V7
+- Ngũ Cốc Thần | 五穀神 Wugushen |  | V7
+- Viên Thần | 猿神 Yuanshen | thần khỉ | V7
+- Tôn Ngộ Không | 孫悟空 Sun Wukong | vua khỉ | V7
+- Chi Ma Thần | 芝蔴神 Zhimashen | thần vừng | V7
+- Lạc Thần | 洛神 Luoshen | nữ thần sông Lạc | V7
+- Kim Hoa Thánh Mẫu | 金花聖母 Jin Hua Shengmu | nữ thần của người Quảng Đông | V7
+- Thạch Cảm Đương | Shi Gandang | bảo vệ nhà cửa | V7
+- Hanh Cáp Nhị Tướng | 哼哈二將 Heng and Ha | hai tướng giữ cổng chùa | V7
+- Thành Cát Tư Hãn | 成吉思汗 | vua Mông Cổ được phong thần | V7
+### Các nữ thần mẹ | Mother goddesses |  | V7
+- Bích Hà Nguyên Quân | 碧霞元君 Bixia Yuanjun | bà chúa bình minh xanh | V7
+- Thiên Tiên Nương Nương | 天仙娘娘 |  | V7
+- Thái Sơn Nương Nương | 泰山娘娘 | bà chúa núi Thái Sơn | V7
+- Cửu Thiên Thánh Mẫu | 九天聖母 |  | V7
+- Ban Chẩn Nương Nương | 瘢疹娘娘 | che chở trẻ khỏi bệnh | V7
+- Thôi Sinh Nương Nương | 催生娘娘 | giúp sinh nhanh | V7
+- Nãi Mẫu Nương Nương | 奶母娘娘 | sữa mẹ, nuôi con | V7
+- Bồi Cô Nương Nương | 培姑娘娘 | vun đắp trẻ nhỏ | V7
+- Bồi Dưỡng Nương Nương | 培養娘娘 | nuôi dạy trẻ | V7
+- Tống Tử Nương Nương | 送子娘娘 | ban con | V7
+- Nhãn Quang Nương Nương | 眼光娘娘 | giữ đôi mắt | V7
+- Dẫn Mông Nương Nương | 引蒙娘娘 | dẫn dắt trẻ nhỏ | V7
+- Thất Tinh Nương Nương | 七星娘娘 | nữ thần bảy sao | V7
+- Vân Tiêu | Yunxiao | một trong ba bà Tam Tiêu | V7
+- Quỳnh Tiêu | Qiongxiao | một trong ba bà Tam Tiêu | V7
+- Bích Tiêu | Bixiao | một trong ba bà Tam Tiêu | V7
+- Luy Tổ | 嫘祖 Leizu | mẹ tằm, vợ Hoàng Đế | V7
+- Ma Cô | 麻姑 Magu |  | V7
+- Tảo Thanh Nương | 掃清娘 Saoqing Niang | nữ thần quét sạch | V7
+- Tam Châu Nương Nương | 三洲娘娘 |  | V7
+- Vô Sinh Lão Mẫu | Wusheng Laomu |  | V7
+### Các tiên loài vật vùng Đông Bắc | Northeast China animal deities |  | V7
+- Hồ Tiên | 狐仙 Huxian | tiên cáo | V7
+- Hồ Tam Thái Gia | 胡三太爺 | ông lớn của tiên cáo | V7
+- Hồ Tam Thái Nãi | 胡三太奶 | bà lớn của tiên cáo | V7
+- Hoàng Tiên | 黃仙 Huangxian | tiên chồn | V7
+- Xà Tiên | 蛇仙 Shexian | tiên rắn | V7
+- Liễu Tiên | 柳仙 Liuxian | dạng rắn | V7
+- Thường Tiên | 常仙 Changxian | tiên rắn lục | V7
+- Mãng Tiên | 蟒仙 Mangxian | tiên trăn | V7
+- Bạch Tiên | 白仙 Baixian | tiên nhím | V7
+- Hắc Tiên | 黑仙 Heixian |  | V7
+- Ô Nha Tiên | 烏鴉仙 Wuyaxian | tiên quạ | V7
+- Hôi Tiên | 灰仙 Huixian | tiên chuột | V7
+## Danh mục Orisha Yoruba | Yoruba deities | các thần của người Yoruba ở Tây Phi | V8
+### Các Orisha | Orishas |  | V8
+- Ọlọrun | Olódùmarè | Đấng Tối Cao | V8
+- Obatala |  | tạo ra đất và người, sự trong sạch | V8
+- Oduduwa |  | tổ thần của người Yoruba | V8
+- Ọrunmila |  | thần trí tuệ và bói Ifá | V8
+- Ogun |  | thần chiến tranh và sắt | V8
+- Ṣango | Shango | thần sấm sét và công lý | V8
+- Yemoja |  | thần sông, cá, tình mẹ | V8
+- Oṣun | Oshun | thần sông, sắc đẹp, tình yêu | V8
+- Eṣu | Eshu | thần ngã ba đường, mưu mẹo, lữ khách | V8
+- Ajaka |  | hoà bình, tình thương, bình đẳng | V8
+- Aganju |  | vua chiến binh của lửa và nơi hoang dã | V8
+- Agemo |  | tắc kè hoa đưa tin giữa thần và Ọlọrun | V8
+- Aje |  | thần của cải | V8
+- Ayangalu |  | bảo trợ người đánh trống | V8
+- Ara |  | thần thời tiết, bão, sấm | V8
+- Ayelala |  | thần công lý, lời thề, báo ứng | V8
+- Ayé |  | thần trái đất | V8
+- Biri |  | thần bóng tối, nửa đêm | V8
+- Babalu Aye |  | thần đậu mùa và chữa lành | V8
+- Bayanni | Dada | công lý, trẻ em, trí tuệ | V8
+- Ela |  | ánh sáng thuần khiết và lòng nhân | V8
+- Cặp sinh đôi Ibeji | Ibeji | thần sinh đôi, tinh nghịch | V8
+- Iroko |  | vua các thần rừng | V8
+- Iya Nla |  | linh thể nguyên thuỷ | V8
+- Logun Edé |  | thần rừng, sông, chiến tranh | V8
+- Moremi |  | nữ hoàng huyền thoại cứu Ile-Ife | V8
+- Oba |  | thần sông, hôn nhân, việc nhà | V8
+- Ọbalufọn |  | vua Ife được phong thần | V8
+- Oke |  | thần núi đồi | V8
+- Olokun |  | thần đại dương và giàu sang | V8
+- Olumo |  | thần núi đá Olumo | V8
+- Ọranyan |  | vua Ife huyền thoại, lập nước Oyo | V8
+- Orò |  | thần ống gió rít và công lý cộng đồng | V8
+- Oronsen |  | vợ của Olowo Rerengejen | V8
+- Ori |  | thần số mệnh và bản sắc mỗi người | V8
+- Oṣosi |  | chiến binh săn bắn, rừng | V8
+- Oṣunmare |  | thần cầu vồng và tái sinh | V8
+- Otin |  | thần sông che chở | V8
+- Yemowo |  | thần nước, vợ Obatala | V8
+- Yewa |  | thần sông Yewa | V8
+### Các linh thể tai ương Ajogun | Ajogun | nhóm linh thể gây hại, đứng đầu là Iku | V8
+- Arun |  | bệnh tật | V8
+- Ẹgba |  | liệt, suy yếu | V8
+- Epe |  | lời nguyền | V8
+- Eṣe |  | thương tích | V8
+- Ẹwọn |  | tù đày | V8
+- Ofo |  | mất mát tài sản | V8
+- Oran |  | rắc rối, xung đột | V8
+## Danh mục Lwa Vodou Haiti | Lwa | các linh thể được thờ trong Vodou Haiti | V9
+### Các dòng lwa | Nanchon | các "dân tộc" của lwa | V9
+- Dòng Rada | Rada | hiền, mát, gốc Arada | V9
+- Dòng Petwo | Petwo | nóng, mạnh | V9
+- Dòng Wangol | Wangol |  | V9
+- Dòng Ginen | Ginen |  | V9
+- Dòng Kongo | Kongo |  | V9
+- Dòng Nago | Nago, Anago |  | V9
+- Dòng Ibo | Ibo |  | V9
+- Dòng Ogu | Ogu |  | V9
+### Các lwa có vai trò nêu rõ | Lwa with described roles |  | V9
+- Damballa |  | linh thể rắn, gắn với thánh Patrick | V9
+- Agwé |  | linh thể biển, làm lễ bên nước | V9
+- Azaka |  | nông nghiệp, gắn với thánh Isidore | V9
+- Erzulie | Ezili | linh thể tình yêu | V9
+- Ezili Freda |  | tình yêu và xa hoa | V9
+- Ezili mắt đỏ | Ezili Je-Rouge | dạng Petwo nguy hiểm của Ezili | V9
+- Gede |  | gia đình linh thể người chết | V9
+- Maman Brigitte |  | trông coi nghĩa địa | V9
+- Gede Nibo |  | thuộc nhà Gede | V9
+- Gede Doub |  | thuộc nhà Gede | V9
+- Gede L'Orage |  | thuộc nhà Gede | V9
+- Gede-Linto |  | thuộc nhà Gede | V9
+- Kalfu | Maître Carrefour | linh thể ngã tư | V9
+- Kafou Legba |  | dạng Petwo tinh quái, đổi số phận | V9
+- Cặp sinh đôi Marassa | Marassa | gắn với hai thánh Cosma và Đamianô | V9
+- Simbi |  | linh thể nước | V9
+- Simbi Dlo |  | linh thể nước, gắn với tôn giáo Bakongo | V9
+### Các lwa khác | Other lwa | nguồn chỉ nêu tên | V9
+- Adjassou-Linguetor |  |  | V9
+- Adjinakou |  |  | V9
+- Adya Houn'tò |  |  | V9
+- Agaou |  |  | V9
+- Agassou |  |  | V9
+- Anaisa Pye |  |  | V9
+- Anmino |  |  | V9
+- Ayizan |  |  | V9
+- Bacalou |  |  | V9
+- Badessy |  |  | V9
+- Baron Criminel |  |  | V9
+- Belie Belcan |  |  | V9
+- Bossou Ashadeh |  |  | V9
+- Boum'ba Maza |  |  | V9
+- Brize |  |  | V9
+- Captain Debas |  |  | V9
+- Captain Zombi |  |  | V9
+- Clermeil |  |  | V9
+- Congo (lwa) | Congo |  | V9
+- Dan Petro |  |  | V9
+- Dan Wédo |  |  | V9
+- Demeplait |  |  | V9
+- Dereyale |  |  | V9
+- Diable Tonnère |  |  | V9
+- Diejuste |  |  | V9
+- Dinclinsin |  |  | V9
+- Filomez |  |  | V9
+- Jean Zombi |  |  | V9
+- Joseph Danger |  |  | V9
+- Joumalonge |  |  | V9
+- Klemezin Klemay |  |  | V9
+- Lemba |  |  | V9
+- La Sirène |  |  | V9
+- Limba |  |  | V9
+- Lovana |  |  | V9
+- Mademoiselle Charlotte |  |  | V9
+- Maîtresse Délai |  |  | V9
+- Maîtresse Hounon'gon |  |  | V9
+- Marinette |  |  | V9
+- Maroule |  |  | V9
+- Mombu |  |  | V9
+- Manze Marie |  |  | V9
+- Mounanchou |  |  | V9
+- Nago Shango |  |  | V9
+- Nanan-bouclou |  |  | V9
+- Ogoun |  |  | V9
+- Pie |  |  | V9
+- Silibo |  |  | V9
+- Sobo |  |  | V9
+- Sousson-Pannan |  |  | V9
+- Senegal (lwa) | Senegal |  | V9
+- Ti Jean Petro |  |  | V9
+- Ti Jean Quinto |  |  | V9
+- Ti Kita |  |  | V9
+- Ti Malice |  |  | V9
+- Wawe |  |  | V9
+## Đạo Bon Tây Tạng | Bon | truyền thống tôn giáo Tây Tạng, gần gũi với Phật giáo dòng Nyingma | V10
+### Thần, Phật và tổ của Bon | Bon deities and teachers |  | V10
+- Tonpa Shenrab | Tonpa Shenrab Miwoche | Phật sáng lập, bậc thầy tối cao | V10
+- Shenlha Okar |  | thần sáng tạo của ánh sáng trắng, trí tuệ | V10
+- Kuntuzangpo |  | Phật nguyên thuỷ | V10
+- Kuntuzangmo |  | mặt nữ của nguyên lý tối hậu | V10
+- Satrig Ersang |  | nữ Phật trí tuệ | V10
+- Sherab Chamma |  | bà mẹ trí tuệ yêu thương | V10
+- Sangpo Bumtri |  | thần sinh thành | V10
+- Phurba (thần) | Purpa | gần giống Vajrakilaya | V10
+- Nyelwa Nakpo |  | hình đen, tạo ra quỷ | V10
+- Öserden |  | hình trắng, tạo mặt trời, mặt trăng | V10
+- Belchen Kékhö |  | sinh từ trứng vũ trụ | V10
+- Gyalpo Pehar |  | thần hộ vệ xứ Zhangzhung | V10
+- Düza Minkar |  | vợ của Pehar | V10
+- Shangpo |  | góp phần sinh ra chín thần | V10
+- Chucham |  | nữ thần nước, mẹ chín thần | V10
+- Khổng Tử trong Bon | Confucius | được kính là vua thánh, bậc thầy bói toán | V10
+- Magyu Sangchog Tartug |  | hộ Phật của mẫu tục mật điển | V10
+- Trowo Tsochog Khagying |  | hộ Phật phẫn nộ | V10
+- Welse Ngampa |  | hộ Phật dữ | V10
+- Meri |  | hộ Phật núi lửa | V10
+- Takla Mebar |  | hiền giả, học trò Tonpa Shenrab | V10
+- Sangwa Dupa |  | hiền giả từ xứ Tazik | V10
+- Zangsa Ringtsun |  | bà mẹ trường thọ | V10
+- Drenpa Namkha |  | lạt ma Bon thế kỷ 8 được tôn thờ | V10
+- 360 Kékhö |  | các thần ở trên núi Kailash | V10
+- 360 Werma |  | các thần gắn với ngày trong năm | V10
+### Các lớp linh thể và người hành lễ | Bon spirits and ritualists |  | V10
+- Thần trên trời | lha |  | V10
+- Rồng rắn nước | klu |  | V10
+- Nữ thần | lhamo |  | V10
+- Quỷ | bdud | các thế lực chống lại | V10
+- Nhà sư Bon | trangsong |  | V10
+- Tư tế của vua | kushen | tư tế cổ hộ thân vua | V10
+- Thầy cúng làng | lhabon, aya, bombo |  | V10
+### Các dòng Bon | Bon traditions |  | V10
+- Bon Vĩnh Cửu | Yungdrung Bon | truyền thống kinh điển từ thế kỷ 10–11 | V10
+- Bon tiền sử | Prehistoric Bon | hệ niềm tin cổ, nay gần như mất | V10
+- Bon Mới | Bon Sarma | phong trào từ thế kỷ 14, có yếu tố Phật giáo | V10
+- Dòng Menri | Manri tradition |  | V10
+- Khẩu truyền Zhangzhung | Zhang-zhung Nyen-gyu | dòng Đại Viên Mãn truyền miệng | V10
+- A-khrid |  | hệ Đại Viên Mãn gồm tám mươi thời thiền | V10
+- Dzogchen Yangtse Longchen |  | hệ Đại Viên Mãn từ kinh tạng năm 1080 | V10
+- Dongba |  | đạo của người Nạp Tây, được cho là từ Bon | V10
+- Hangui |  | đạo của người Phổ Mễ, được cho là từ Bon | V10
+- Bö Murgel |  | truyền thống Buryat vùng hồ Baikal | V10
+- Balti Bon |  | Bon ở xứ Baltistan | V10
+### Chín thừa của Bon | Nine Ways of Bon | chín con đường tu học | V10
+- Đường Tiên đoán | phyva gshen theg pa | bói, nghi lễ, y học, chiêm tinh | V10
+- Đường Thế giới hữu hình | snang shen theg pa | nghi lễ cho thần địa phương | V10
+- Đường Huyễn thuật | 'phrul gshen theg pa | nghi lễ trừ tà | V10
+- Đường Sự sống | srid gshen theg pa | tang lễ, giữ sinh lực người sống | V10
+- Đường Cư sĩ | dge bsnyen theg pa | đạo đức người tại gia | V10
+- Đường Tu sĩ | drang srong theg pa | khổ hạnh, thiền, đời tu | V10
+- Đường Âm nguyên thuỷ | a dkar theg pa | mật chú, mật điển | V10
+- Đường Shen nguyên thuỷ | ye gshen theg pa | các phép yoga đặc biệt | V10
+- Đường Tối thượng | bla med theg pa | Đại Viên Mãn | V10
+### Kinh sách và kho tàng Bon | Bon scriptures |  | V10
+- Kanjur của Bon | Bon Kanjur | lời dạy của Shenrab | V10
+- Tenjur của Bon | Bon Tenjur | luận giải và triết học | V10
+- Zibji | Gzi brjid | tiểu sử Shenrab | V10
+- Mdo 'dus |  |  | V10
+- Gzer mig |  |  | V10
+- Kho báu Hang động | Mdzod phug | kinh tạng do Shenchen Luga tìm ra | V10
+- Rùa Vàng | Gserbal | văn bản Đại Viên Mãn chính của Bon | V10
+- Kho tàng phương Bắc | Byang gter |  | V10
+- Kho tàng trung tâm | Dbus gter |  | V10
+- Kho tàng phương Nam | Lho gter |  | V10
+- Bốn Cửa và Kho Thứ Năm | Four Portals and the Fifth | cách phân loại giáo pháp | V10
+- Kho Lời Hay | Legs bshad mdzod | sách của Shardza bênh vực Bon Mới | V10
+### Nghi lễ, thực hành và tu viện Bon | Bon practices and monasteries |  | V10
+- Gọi vận may | g.yang 'gug |  | V10
+- Gọi hồn về | bla 'gugs | thu lại sinh lực | V10
+- Lễ chuộc | mdos | dâng vật thay thế để làm dịu linh thể | V10
+- Trekchö |  | pháp "cắt đứt" của Đại Viên Mãn | V10
+- Thogal |  | pháp ánh sáng trực tiếp của Đại Viên Mãn | V10
+- Nhập thất bóng tối | dark retreat | tu trong bóng tối | V10
+- Thân cầu vồng | rainbow body | biến hoá khi giác ngộ | V10
+- Đốt bách xù | juniper burning | cúng thần trong nhà | V10
+- Tu viện Menri | Menri Monastery | xây năm 1405 ở Tsang | V10
+- Menri ở Dolanji | Pal Shen-ten Menri Ling | lập lại tại Ấn Độ | V10
+- Triten Norbutse |  | tu viện Bon ở Kathmandu | V10
+- Yungdrung Dungdrakling | Shurishing Yungdrung Dungdrakling |  | V10
+# Nghi lễ, pháp khí, kinh sách (bổ sung chi tiết)
+## Múa thiêng | Sacred dance | điệu múa gắn với thờ cúng ở nhiều tôn giáo | V14
+### Múa thiêng Ấn Độ và Hồi giáo | Sacred dance in India and Islam |  | V14
+- Múa rắn Paampu attam | Serpent dances | để tránh bệnh, Ấn Độ | V14
+- Bharatanatyam |  | múa đền thờ Ấn Độ | V14
+- Kathak |  | múa kể chuyện, Ấn Độ | V14
+- Odissi |  | múa cổ điển gắn với thờ cúng | V14
+- Mohiniattam |  | múa cổ điển gắn với thờ cúng | V14
+- Múa xoay Sufi | Sufi whirling | thiền xoay tròn của dòng Mevlevi | V14
+- Múa vòng Haḍra | Haḍra | múa vòng tròn Hồi giáo | V14
+### Múa thiêng Do Thái và Kitô | Jewish and Christian sacred dance |  | V14
+- Múa của vua Đavít | King David's dance | múa trước Hòm Giao ước | V14
+- Múa của Miriam | Miriam's dance | sau khi vượt Biển Đỏ | V14
+- Múa ngày Simchat Torah | Simchat Torah dancing | múa trong hội đường | V14
+- Múa Hasidic | Hasidic dancing | có từ thế kỷ 18, Đông Âu | V14
+- Múa thờ phượng | Liturgical dance | múa trong thờ phượng Kitô giáo | V14
+- Múa vòng Công vụ Gioan | Acts of John circle dance | thế kỷ 2 | V14
+- Múa đi trên lửa Anastenaria | Anastenaria | lễ ở Hy Lạp và Bulgaria | V14
+### Múa thiêng cổ đại và bản địa | Ancient and indigenous sacred dance |  | V14
+- Múa Ariadne | Ariadne's Dance | trong sử thi Iliad | V14
+- Múa cho Demeter và Persephone |  | Hy Lạp cổ | V14
+- Múa hội Karneia | Karneios festival dance | lễ thần Apollo | V14
+- Múa rước Hittite | Hittite processional dance | ở Yazılıkaya | V14
+- Múa hoá thân Hathor | Hathor impersonation dance | Ai Cập cổ | V14
+- Hula |  | múa tôn vinh nữ thần Pele, Hawaii | V14
+- Múa quanh lợn tế | Kayan pig-circling dance | người Kayan ở Sarawak | V14
+- Múa nhập thần Candomblé | Candomblé possession dance | mời các Orisha, Brazil | V14
+- Múa cột tháng Năm | Maypole dance | dân gian châu Âu | V14
+### Múa thiêng hiện đại | Modern sacred dance |  | V14
+- Các động tác Gurdjieff | Gurdjieff movements | múa để tự quan sát | V14
+- Múa Hoà bình Thế giới | Dances of Universal Peace | hát câu thiêng nhiều tôn giáo | V14
+- Múa vòng Wosien | Wosien circle dance | đưa vào Findhorn, Scotland | V14
+## Pháp khí Wicca | Magical tools in Wicca | đồ dùng trong nghi lễ Wicca | V15
+### Các pháp khí | Wiccan tools |  | V15
+- Đĩa sao năm cánh | Pentacle, Paten | đĩa khắc để ban phúc | V15
+- Dao cán đen | Athame | dẫn năng lượng khi vẽ vòng | V15
+- Kiếm | Sword | dùng thay dao athame | V15
+- Đũa phép | Wand | gọi linh thể, gắn với khí hoặc lửa | V15
+- Chén thánh | Chalice | yếu tố nước, biểu tượng Nữ Thần | V15
+- Chổi | Besom | dùng trong lễ cưới và sinh sôi | V15
+- Dao lưỡi cong | Boline | cắt cây thuốc | V15
+- Dao cán trắng | Kirfane | khắc nến và dây | V15
+- Vạc | Cauldron | đốt hương, nhìn nước bói | V15
+- Dây lưng | Cingulum | đo vòng tròn, màu chỉ cấp bậc | V15
+- Roi nghi lễ | Scourge | dùng trong lễ nhập môn | V15
+- Giáo | Spear | của Seax-Wica, tượng trưng Woden | V15
+- Gậy chạc | Stang | gắn với Thần Sừng | V15
+## Đồ lễ Do Thái giáo | Jewish ceremonial art | vật dụng trong nghi lễ Do Thái | V16
+### Đồ lễ ngày Sabbath | Sabbath objects |  | V16
+- Cốc Kiddush | Kiddush cup | đựng rượu thánh hoá ngày Sabbath | V16
+- Chân nến Sabbath | Shabbat candlesticks |  | V16
+- Cốc rửa tay | Netilat yadayim cup | rửa tay theo nghi lễ | V16
+- Thớt và khăn bánh challah | Challah board and cover |  | V16
+- Nến Havdalah | Havdalah candle | nến tiễn ngày Sabbath | V16
+- Hộp hương Havdalah | Havdalah spice box | đựng hương liệu | V16
+### Đồ lễ các ngày hội | Festival objects |  | V16
+- Chân đèn Hanukkah | Hanukkiah, menorah | đèn nhiều nhánh | V16
+- Con quay | Dreidel | chơi dịp Hanukkah | V16
+- Hộp đựng quả etrog | Etrog box |  | V16
+- Lều Sukkah | Sukkah | lều tạm dịp lễ Sukkot | V16
+- Bó lá Lulav | Lulav | dùng dịp Sukkot | V16
+- Sách Haggadah | Haggadah | đọc trong bữa Seder | V16
+- Đĩa Seder | Seder plate | sáu món tượng trưng lễ Vượt Qua | V16
+- Đĩa bánh matzah | Matzot dish | đựng ba tấm bánh không men | V16
+### Đồ cầu nguyện | Prayer objects |  | V16
+- Tua áo tzitzit | Tzitzit |  | V16
+- Hộp kinh tefillin | Tefillin | chứa các đoạn Kinh Thánh | V16
+- Mizrach |  | chỉ hướng cầu nguyện | V16
+- Màn che hòm Torah | Parochet |  | V16
+- Shiviti |  | bản chữ treo để suy niệm | V16
+## Kinh cầu và lời chúc Do Thái | Jewish prayers and blessings | các lời cầu nguyện có tên trong Do Thái giáo | V17
+### Các lời kinh chính | Main prayers |  | V17
+- Shema |  | lời tuyên tín, đọc sáng và tối | V17
+- Amidah | Shemoneh Esreh | kinh đứng, đọc nhiều lần mỗi ngày | V17
+- Nửa Kaddish | Half kaddish | kết thúc từng phần kinh | V17
+- Kaddish đầy đủ | Full kaddish | đọc sau Amidah | V17
+- Kaddish người có tang | Kaddish yatom | đọc mười một tháng | V17
+- Kaddish của giáo sĩ | Kaddish d'rabanan | sau khi học luật truyền khẩu | V17
+- Kaddish lớn | Kaddish hagadol |  | V17
+### Các lời chúc trong Amidah | Amidah blessings |  | V17
+- Tổ phụ | Avot |  | V17
+- Quyền năng | Gevurot |  | V17
+- Thánh danh Chúa | Kedushat Hashem |  | V17
+- Trí hiểu | Daat |  | V17
+- Trở về | Teshuva |  | V17
+- Tha thứ | Selicha |  | V17
+- Cứu chuộc | Geula |  | V17
+- Chữa lành | Refua | cầu sức khoẻ | V17
+- Chúc phúc năm | Birkat Hashanim | cầu hoa màu và mưa | V17
+- Quy tụ người lưu đày | Kibutz Galuyot |  | V17
+- Công lý | Mishpat | cầu có quan toà chính trực | V17
+- Minim |  | lời cầu chống kẻ dị giáo | V17
+- Người công chính | Tzadikim |  | V17
+- Dựng lại Jerusalem | Boneh Yerushalayim |  | V17
+- Vương quyền Đavít | Malchut bet David |  | V17
+- Nghe lời cầu | Shomea tefilla |  | V17
+- Thánh hoá ngày | Kedushat hayom |  | V17
+- Ghi nhớ | Zichronot |  | V17
+- Tiếng tù và | Shofarot |  | V17
+- Phụng sự | Avoda |  | V17
+- Tạ ơn | Modim |  | V17
+- Bình an | Shalom |  | V17
+### Lời chúc trong ngày Sabbath và ngày hội | Sabbath and festival blessings |  | V17
+- Thắp nến Sabbath | Lighting candles |  | V17
+- Kiddush |  | thánh hoá ngày Sabbath với rượu | V17
+- Havdalah |  | tách ngày thánh và ngày thường | V17
+- Nghe tù và | Shofar blessing | dịp năm mới Rosh Hashana | V17
+- Ngồi lều | Sukkah blessing |  | V17
+- Ăn bánh không men | Matzah blessing |  | V17
+- Ăn rau đắng | Maror blessing |  | V17
+- Cầm bó lá | Lulav blessing |  | V17
+- Đọc sách Ester | Megilla blessing | dịp Purim | V17
+- Thắp đèn Hanukkah | Hanukkah candles |  | V17
+- Yaaleh V'Yavo |  | đoạn thêm ngày hội và đầu tháng | V17
+- Al HaNissim |  | tạ ơn phép lạ Hanukkah và Purim | V17
+### Lời chúc khi ăn uống | Food blessings |  | V17
+- Rửa tay | Netilat yadayim | trước khi ăn bánh | V17
+- Bánh mì | Hamotzi |  | V17
+- Món từ ngũ cốc | Mezonot |  | V17
+- Rượu nho | HaGafen |  | V17
+- Trái cây trên cây | HaEtz |  | V17
+- Hoa màu từ đất | HaAdama |  | V17
+- Món khác | Shehakol |  | V17
+- Tạ ơn sau bữa | Birkat Hamazon | sau bữa có bánh mì | V17
+- Ya Comimos |  | kinh sau bữa của người Sephardi | V17
+- Bendigamos |  | bài hát sau bữa của người Sephardi | V17
+### Lời chúc theo dịp | Occasional blessings |  | V17
+- Trải nghiệm mới | Shehecheyanu | việc lần đầu, quả đầu mùa, áo mới | V17
+- Tin lành | Hatov v'hametiv |  | V17
+- Tin dữ | Dayan ha'emet | cũng đọc ở tang lễ | V17
+- Thoát nạn | Hagomel | sau khi qua cơn nguy hiểm | V17
+- Gắn hộp kinh cửa | Mezuzah blessing |  | V17
+- Tắm nước thánh | Mikveh immersion |  | V17
+- Thấy chớp, kỳ quan | Natural wonders |  | V17
+- Nghe sấm | Thunder blessing |  | V17
+- Thấy cầu vồng | Rainbow blessing |  | V17
+- Thấy biển lớn | Large water |  | V17
+- Cây trổ hoa mùa xuân | Blossoming trees |  | V17
+## Kinh sách đạo Sikh | Sikh scriptures | các bộ kinh và bài kinh của đạo Sikh | V18
+### Các bộ kinh | Main scriptures |  | V18
+- Dasam Granth |  | tác phẩm của Guru Gobind Singh | V18
+- Sarbloh Granth |  | tuyển tập của Guru Gobind Singh và các nhà thơ | V18
+- Bản Kartarpuri | Kartarpuri Bir | bản đầu của Guru Arjan, năm 1604 | V18
+- Bản Bhai Banno | Bhai Banno Bir | bản không chính thức, có thêm phần ngoài | V18
+- Bản Lahore | Lahori Bir |  | V18
+- Bản Damdami | Damdami Bir | bản của Guru Gobind Singh | V18
+- Varan Bhai Gurdas |  | 40 chương, chìa khoá hiểu kinh chính | V18
+- Dasam Granth của Nihang | Nihang Dasam Granth | bản 70 chương | V18
+### Bài kinh trong Guru Granth Sahib | Compositions in Guru Granth Sahib |  | V18
+- Mul Mantar |  | lời mở đầu của bộ kinh | V18
+- Japji Sahib |  | bài kinh nền tảng của Guru Nanak | V18
+- So Dar |  |  | V18
+- So Purakh |  | bốn bài ca ngợi đấng thiêng | V18
+- Sohila | Kirtan Sohila | năm bài đọc trước khi ngủ | V18
+- Sukhmani |  | bài kinh về bình an | V18
+- Asa ki Var |  |  | V18
+- Barah Maha |  | bài thơ mười hai tháng | V18
+- Anandu |  | đọc buổi sáng | V18
+- Rahrasi |  | đọc buổi tối | V18
+- Mundavani |  | lời kết của Guru Arjan | V18
+- Ragamala |  | phần cuối gây tranh luận | V18
+### Bài kinh trong Dasam Granth | Compositions in Dasam Granth |  | V18
+- Jaap Sahib |  | về các thuộc tính của Thượng Đế | V18
+- Bichitra Natak |  | tự truyện của Guru Gobind Singh | V18
+- Akal Ustat |  | ca ngợi đấng vượt thời gian | V18
+- Chandi Charitar |  | truyện nữ thần Chandi, hai phần | V18
+- Chandi di Var |  | bài ca nữ thần Durga | V18
+- Gian Prabodh |  | thức tỉnh tri thức | V18
+- Chaubis Avtar |  | hai mươi tư hoá thân của Vishnu | V18
+- Brahm Avtar |  | hoá thân của Brahma | V18
+- Rudar Avtar |  | hoá thân của Shiva | V18
+- Shabad Hazare |  | mười bài shabad | V18
+- Swayyae |  | ba mươi ba khổ thơ | V18
+- Benati Chaupai |  | đọc buổi tối | V18
+- Khalsa Mahima | Khalsa Mehma | ca ngợi cộng đồng Khalsa | V18
+- Shastar Nam Mala | Shaster Nam Mala | danh mục tên vũ khí | V18
+- Triya Charitar |  | truyện về dục vọng và cạm bẫy | V18
+- Zafarnamah |  | thư chiến thắng gửi hoàng đế Aurangzeb | V18
+- Hikayats |  | tập truyện | V18
+### Các loại sách kinh Sikh | Types of Sikh volumes |  | V18
+- Sách kinh nhỏ | Gutka | tuyển các bài kinh ngắn | V18
+- Sundar Gutka |  | sách kinh và thánh ca nghi lễ | V18
+- Sách kinh cỡ vừa | Pothi |  | V18
+- Bản kinh trọn bộ | Bir |  | V18
+# Linh hồn, cõi bên kia, lời nguyền, mê tín (bổ sung chi tiết)
+## Các bardo Phật giáo Tây Tạng | Bardo | các trạng thái trung gian giữa sống, chết và tái sinh | V19
+### Sáu bardo | Six bardos |  | V19
+- Bardo đời sống | skye gnas bar do | từ thụ thai đến lúc chết | V19
+- Bardo giấc mơ | rmi lam bar do | trạng thái ngủ và mơ | V19
+- Bardo thiền định | bsam gtan bar do | trạng thái thiền sâu | V19
+- Bardo lúc chết | 'chi kha'i bar do | từ lúc hấp hối đến ánh sáng trong | V19
+- Bardo pháp tánh | chos nyid bar do | sau hơi thở cuối, có các linh ảnh | V19
+- Bardo tái sinh | srid pa bar do | thần thức mang thân ý, cho tới tái sinh | V19
+## Các phần hồn Ai Cập cổ | Ancient Egyptian soul | người Ai Cập cổ tin con người gồm nhiều phần | V20
+### Chín phần của con người | Parts of the soul |  | V20
+- Thân xác | Khet | phải giữ gìn để chịu phán xét | V20
+- Thân linh | Sah | đi lại, giao tiếp ở cõi sau | V20
+- Tên | Ren | căn tính, cần để sống sau khi chết | V20
+- Ba (cá tính) | Ba | nét riêng của mỗi người, sống sau cái chết | V20
+- Ka (sinh lực) | Ka | rời khỏi xác thì chết | V20
+- Trái tim | Ib | đem cân khi phán xét | V20
+- Bóng | Shuyet, Shut | giữ một phần của con người | V20
+- Quyền lực, hình thể | Sekhem | sinh lực còn sau phán xét | V20
+- Hồn đã biến hoá | Akh | hồn người chết hợp nhất ở cõi sau | V20
+### Văn bản tang lễ Ai Cập | Egyptian funerary texts |  | V20
+- Văn bản Quan tài | Coffin Texts | các câu chú giúp người chết | V20
+- Sách của Người Chết | Book of the Dead | các câu chú tránh hiểm hoạ cõi sau | V20
+- Sách Hơi thở | Books of Breathing | đặt cùng xác ướp | V20
+- Cuộn giấy Ani | Papyrus of Ani | có cảnh cân trái tim | V20
+## Ba cõi trong Thần khúc của Dante | Divine Comedy | địa ngục, luyện ngục, thiên đàng trong trường ca của Dante | V21
+### Địa ngục của Dante | Inferno | chín vòng | V21
+- Vòng 1: Limbo | Limbo | người ngoại đạo có đức hạnh | V21
+- Tầng trên, ngoài thành Dis | Upper Hell | dâm dục, tham ăn, tham của, giận dữ | V21
+- Vòng 6 | Circle 6 | tà thuyết | V21
+- Vòng 7 | Circle 7 | bạo lực với người khác, với mình, với Chúa | V21
+- Vòng 8 | Circle 8 | lừa dối | V21
+- Vòng 9 | Circle 9 | phản bội | V21
+- Đáy địa ngục | Lucifer | nơi Lucifer ở | V21
+### Luyện ngục của Dante | Purgatorio | ngọn núi bảy bậc | V21
+- Tiền luyện ngục | Ante-Purgatory | người bị vạ tuyệt thông, người ăn năn muộn | V21
+- Bậc kiêu ngạo | Pride | yêu sai hướng | V21
+- Bậc ghen tị | Envy | yêu sai hướng | V21
+- Bậc giận dữ | Wrath | yêu sai hướng | V21
+- Bậc lười biếng | Sloth | yêu quá ít | V21
+- Bậc tham lam | Greed | yêu quá mức | V21
+- Bậc tham ăn | Gluttony | yêu quá mức | V21
+- Bậc dâm dục | Lust | yêu quá mức | V21
+- Đỉnh núi: vườn Địa Đàng | Garden of Eden |  | V21
+### Thiên đàng của Dante | Paradiso | chín tầng trời và Thiên cực | V21
+- Tầng Mặt Trăng | Moon | người không giữ trọn, thiếu can đảm | V21
+- Tầng Sao Thuỷ | Mercury | người tham vọng, thiếu công chính | V21
+- Tầng Sao Kim | Venus | những người yêu, thiếu tiết độ | V21
+- Tầng Mặt Trời | Sun | người khôn ngoan | V21
+- Tầng Sao Hoả | Mars | người can đảm chết vì đạo | V21
+- Tầng Sao Mộc | Jupiter | các vua công chính | V21
+- Tầng Sao Thổ | Saturn | người tiết độ, tu sĩ | V21
+- Tầng Sao Cố định | Fixed stars | tin, cậy, mến | V21
+- Tầng Động lực đầu tiên | Primum Mobile | các thiên thần | V21
+- Thiên cực | Empyrean | bản thể của Chúa | V21
+## Thiên đường Hồi giáo | Jannah | nơi ở vĩnh viễn của người công chính theo Hồi giáo | V22
+### Các tầng, vườn Jannah | Levels of Jannah | tên gọi khác nhau theo cách xếp | V22
+- Firdaws |  | tầng cao nhất, gần ngai Thượng Đế | V22
+- 'Iliyin |  | tên khác của bậc cao nhất | V22
+- Vườn Eden | Jannat 'Adn | nơi ở của Adam và Eva | V22
+- Vườn Hoan lạc | Jannat al-Na'im |  | V22
+- Vườn Nương náu | Jannat al-Ma'wa |  | V22
+- Vườn Vĩnh cửu | Jannat al-Khuld |  | V22
+- Nhà Vĩnh cửu | Dar al-Khuld |  | V22
+- Nhà Bình an | Dar al-Salam |  | V22
+- Nhà Vinh quang | Dar al-Jalal |  | V22
+- Dar al-Jinan |  |  | V22
+### Các cửa Jannah | Gates of Jannah |  | V22
+- Cửa Cầu nguyện | Bab al-Salah | người giữ giờ cầu nguyện | V22
+- Cửa Jihad | Bab al-Jihad | người tham gia jihad | V22
+- Cửa Bố thí | Bab al-Sadaqah | người hay làm phúc | V22
+- Cửa Rayyan | Bab al-Rayyan | người giữ chay | V22
+- Cửa Hành hương | Bab al-Hajj |  | V22
+- Cửa Nén giận | Bab al-Kazimin al-Ghayz | người nén giận và tha thứ | V22
+- Cửa Đức tin | Bab al-Iman |  | V22
+- Cửa Tưởng niệm | Bab al-Dhikr | người siêng tưởng nhớ Allah | V22
+### Sông, suối, cây ở Jannah | Rivers and trees |  | V22
+- Saihan |  | sông Syr Darya | V22
+- Jaihan |  | sông Amu Darya | V22
+- Furat |  | sông Euphrates | V22
+- Nil |  | sông Nile | V22
+- Kawthar |  | nguồn nước trong Kinh Qur'an | V22
+- Kafur |  |  | V22
+- Tasnim |  | nước cho người gần Thượng Đế | V22
+- Salsabil |  | con suối | V22
+- Cây Táo Giới Hạn Cuối | Sidrat al-Muntaha | cây ở cuối tầng trời thứ bảy | V22
+### Những người, linh thể ở Jannah | Inhabitants of Jannah |  | V22
+- Trinh nữ thiên đường | Houris | bạn của người được cứu | V22
+- Thiếu niên hầu | Ghulman | trẻ mãi | V22
+- Ridwan |  | thiên thần canh thiên đường theo vài truyền thống | V22
+- Người tử đạo | Shahid | vào thẳng thiên đường sau khi chết | V22
+## Địa ngục Hồi giáo | Jahannam | nơi trừng phạt theo Hồi giáo | V23
+### Các tầng, tên gọi địa ngục | Levels of Jahannam |  | V23
+- Tầng Jahannam | Jahannam | tên chung, có khi là tầng trên cùng | V23
+- Lửa | al-Nar | tên chung của địa ngục | V23
+- Jahim | al-Jahim | lửa bốc cao | V23
+- Laza |  | ngọn lửa | V23
+- Hutama | al-Hutama | lửa nuốt chửng | V23
+- Sa'ir | al-Sa'ir | ngọn lửa | V23
+- Saqar |  | lửa thiêu | V23
+- Hawiya | al-Hawiya | vực thẳm, cho kẻ đạo đức giả | V23
+- Barrāniyya |  | tầng ngoài, gần như luyện ngục | V23
+- Zamharir | Zamhareer | vùng cực lạnh | V23
+### Nơi chốn và kẻ canh địa ngục | Places and guardians |  | V23
+- Cầu Sirat | As-Sirāt | cầu bắc qua địa ngục | V23
+- Cây Zaqqum | Zaqqum | mọc từ đáy địa ngục | V23
+- Thung lũng Ghayy | Ghayy | người trễ nải cầu nguyện | V23
+- Thung lũng Wayl | Wayl | người bỏ cầu nguyện | V23
+- Sijjin |  | nơi giữ sổ và ngục tối | V23
+- Hố giữa | Qa'r |  | V23
+- Batih |  | thung lũng lưu huỳnh sôi | V23
+- Hayn |  | vùng có rắn khổng lồ | V23
+- Basit |  | ngục của gió | V23
+- Zabaniyya | Zabaniyyah | thiên thần canh ngục | V23
+- Wadi Jahannam |  | hẻm núi ở Afghanistan, "cửa địa ngục" | V23
+- Gehenna | Gei-Hinnom | thung lũng bị nguyền gần Jerusalem | V23
+## Bảy tầng trời | Seven heavens | quan niệm nhiều tầng trời ở nhiều tôn giáo | V24
+### Tầng trời Lưỡng Hà | Mesopotamian heavens | ba vòm, từ thấp lên cao | V24
+- Vòm ngọc thạch anh | Jasper dome | nơi của các vì sao | V24
+- Vòm Saggilmut | Saggilmut | nơi ở của các thần Igigi | V24
+- Vòm Luludānītu | Luludānītu | cao nhất, hiện thân là thần trời An | V24
+### Bảy tầng trời Do Thái | Jewish seven heavens | theo Talmud | V24
+- Vilon |  | tầng thứ nhất | V24
+- Raki'a |  | vòm trời | V24
+- Shehaqim |  | tầng mây | V24
+- Zebul |  | nơi Chúa ngự | V24
+- Ma'on |  | nơi ở | V24
+- Machon |  |  | V24
+- Araboth |  | tầng bảy, có ngai của Chúa | V24
+### Bảy tầng trời Hồi giáo | Islamic seven heavens | tên theo al-Suyuti | V24
+- Raqi'a |  | bằng nước, nơi Adam và Eva | V24
+- Araqlun |  | bằng ngọc trai trắng, nơi Yahya và Isa | V24
+- Qaydum |  | bằng sắt hoặc ngọc trai, nơi Yusuf | V24
+- Ma'una |  | bằng đồng hoặc vàng trắng, nơi Idris | V24
+- Di'a |  | bằng bạc, nơi Aaron | V24
+- Daqua |  | bằng vàng hoặc hồng ngọc, nơi Musa | V24
+- ʿAriba |  | bằng ánh sáng, nơi Ibrahim | V24
+### Bảy cõi trên Ấn Độ giáo | Upper lokas | theo các sách Purana | V24
+- Bhuloka |  | trái đất | V24
+- Bhuvarloka |  |  | V24
+- Svargaloka |  |  | V24
+- Maharloka |  |  | V24
+- Janarloka |  |  | V24
+- Tapaloka |  |  | V24
+- Satyaloka |  |  | V24
+### Tầng trời trong truyền thống khác | Other heavens |  | V24
+- Tầng trời thứ ba | Third heaven | nơi Phaolô được đưa lên trong thị kiến | V24
+- Bảy trời của Ngộ đạo | Gnostic seven heavens | mỗi tầng do một Archon cai quản | V24
+- Trạm thu thuế linh hồn | Maṭarta | giữa Thế giới Ánh sáng và trần gian, đạo Mandae | V24
+## Lời nguyền | Curse | lời hoặc phép được tin là gây hại, và các lời nguyền nổi tiếng | V25
+### Các kiểu nguyền trong dân gian | Types of curse |  | V25
+- Jinx |  | phép gây rủi trong hoodoo | V25
+- Bị chặn đường | Crossed conditions | hoodoo, cản trở thành công | V25
+- Phép dấu chân | Foot track magic | vật nguyền để người đi qua | V25
+- Phép Hex | Hexing | gốc từ Đức | V25
+### Các lời nguyền nổi tiếng | Famous curses | người tin kể lại, không phải sự thật đã chứng minh | V25
+- Lời nguyền các Pharaoh | Curse of the Pharaohs | cho kẻ xâm phạm lăng mộ | V25
+- Ghế Busby | Busby's stoop chair | kể rằng ai ngồi sẽ chết | V25
+- Viên kim cương Hope | Hope Diamond | kể rằng chủ nhân gặp rủi | V25
+- Nhẫn Andvaranaut |  | nhẫn gây hoạ trong thần thoại Bắc Âu | V25
+- Lời nguyền bọn cướp biên giới | Gavin Dunbar's curse | của một tổng giám mục, năm 1525 | V25
+### Lời nguyền trong Kinh Thánh và Ấn giáo | Biblical and Hindu curses |  | V25
+- Chúa nguyền con rắn | Genesis 3:14 |  | V25
+- Chúa nguyền đất | Genesis 3:17 |  | V25
+- Chúa nguyền Cain | Genesis 4:11 |  | V25
+- Noah nguyền Canaan | Genesis 9:25 |  | V25
+- Joshua nguyền người xây lại Jericho | Joshua 6:26 |  | V25
+- Các lời nguyền sách Lêvi | Leviticus 26 | cho kẻ phạm luật | V25
+- Mười tai hoạ Ai Cập | Ten Plagues of Egypt |  | V25
+- Cây vả bị nguyền | Cursing of the fig tree | Chúa Giêsu nguyền cây không quả | V25
+- Bhrigu nguyền Nahusha | Bhrigu's curse | hiền giả Ấn nguyền một vị vua | V25
+### Lời nguyền trong thể thao | Sports curses |  | V25
+- Lời nguyền Nhà hát Crucible | Crucible curse | bi-a snooker thế giới | V25
+- Lời nguyền con dê | Curse of the Billy Goat | đội Chicago Cubs | V25
+- Lời nguyền Bambino | Curse of the Bambino | đội Boston Red Sox | V25
+- Lời nguyền Krukow | Krukow Kurse | đội Giants | V25
+- Lời nguyền Đại tá | Curse of the Colonel | đội Hanshin Tigers, Nhật | V25
+- Lời nguyền Gillette | Gillette curse | các ngôi sao quảng cáo Gillette | V25
+## Mê tín sân khấu | Theatrical superstitions | điều kiêng và lời chúc của giới sân khấu | V26
+### Kiêng kỵ ở nhà hát | Theatre taboos |  | V26
+- Kiêng nói tên Macbeth | Macbeth | lỡ nói thì phải làm lễ giải | V26
+- Kiêng chúc may mắn | Good luck | cho là xui | V26
+- Kiêng huýt sáo | Whistling |  | V26
+- Kiêng để giày trên bàn | Shoes on a table |  | V26
+- Đèn ma | Ghost light | để một đèn sáng khi nhà hát vắng | V26
+- Tổng duyệt hỏng là điềm tốt | Bad dress rehearsal |  | V26
+### Lời chúc thay thế | Theatre good-luck phrases |  | V26
+- Gãy chân nhé | Break a leg |  | V26
+- Chookas |  | cách chúc ở Úc | V26
+- Merde |  | giới múa | V26
+- Mucha mierda |  | Tây Ban Nha | V26
+- Toi toi toi |  | giới opera | V26
+- Vào miệng sói | In bocca al lupo | Ý, đáp lại "Crepi il lupo" | V26
+### Chuyện ma nhà hát | Theatre ghosts | lời kể, chưa chứng minh | V26
+- Ma Olive Thomas | Olive Thomas | nhà hát New Amsterdam | V26
+- Ma David Belasco | David Belasco | nhà hát Belasco | V26
+- Ma nhà hát Palace | Palace Theatre ghosts | kể có hơn một trăm hồn ma | V26
+- Ma Clyde Fitch | Clyde Fitch | nhà hát Lyric | V26
+## Mê tín thuỷ thủ | Sailors' superstitions | niềm tin của người đi biển | V27
+### Điềm xấu và kiêng kỵ trên tàu | Bad luck at sea |  | V27
+- Bình minh đỏ | Red sunrise | báo nguy hiểm | V27
+- Người mang xui | Jonah | hành khách bị cho là đem rủi | V27
+- Kiêng ra khơi thứ Sáu | Friday departures |  | V27
+- Kiêng khởi hành ngày Lễ Nến | Candlemas Day |  | V27
+- Kiêng phụ nữ lên tàu | Women aboard |  | V27
+- Kiêng giết hải âu lớn | Killing an albatross |  | V27
+- Kiêng chuối trên thuyền | Bananas aboard |  | V27
+- Chai rượu không vỡ khi hạ thuỷ | Unbroken christening bottle |  | V27
+- Kiêng số 13 | Thirteen | có tàu bỏ boong 13 | V27
+- Kiêng số 17 | Seventeen | xui ở Ý, tàu MSC bỏ boong 17 | V27
+- Kiêng đổi tên tàu | Renaming a ship |  | V27
+- Kiêng huýt sáo trên tàu | Whistling aboard | gọi gió mạnh | V27
+- Kiêng để mèo rơi xuống biển | Cat overboard | gọi bão | V27
+### Điềm tốt và vật hộ thân của thuỷ thủ | Good luck at sea |  | V27
+- Mèo đen trên tàu | Black ship's cat | thuỷ thủ Anh và Ireland | V27
+- Chim cốc | Cormorants | mang hồn thuỷ thủ mất tích, Na Uy | V27
+- Lửa Thánh Elmo | Saint Elmo's fire | thường là điềm lành | V27
+- Bánh chữ thập | Hot cross buns | tránh đắm tàu | V27
+- Chạm cổ áo thuỷ thủ | Touching a sailor's collar |  | V27
+- Màng ối trẻ sơ sinh | Caul | giữ khỏi chết đuối | V27
+- Hình xăm lợn và gà | Pig and hen tattoos | sống sót khi đắm tàu | V27
+- Hình xăm sao Bắc Cực | North Star tattoo | tìm được đường về | V27
+- Hình xăm mỏ neo | Anchor tattoo |  | V27
+- Hình xăm HOLD FAST | HOLD FAST tattoo | khỏi ngã từ cột buồm | V27
+- Lễ vượt xích đạo | Line-crossing ceremony |  | V27
+- Nút thắt bán gió Phần Lan | Finnish wind knots | cởi nút thì có gió | V27
+- Thánh giá thuỷ thủ | Mariner's cross |  | V27
+### Linh thể và thánh của người đi biển | Spirits and patrons of the sea |  | V27
+- Klabautermann |  | yêu tinh giúp việc trên tàu | V27
+- Rương Davy Jones | Davy Jones' Locker | cách nói về chết ở biển | V27
+- Fiddler's Green |  | cõi sau của thuỷ thủ ngoan đạo | V27
+- Thánh Nicholas | Saint Nicholas | dẹp bão bằng lời cầu | V27
+- Thánh Brendan | Saint Brendan | bảo trợ thuỷ thủ | V27
+- Thánh Elmo | Saint Elmo | che chở khỏi bão và sét | V27
+## Mê tín Nga | Russian superstitions | niềm tin dân gian ở Nga | V28
+### Điềm từ cơ thể | Body omens |  | V28
+- Ngứa mũi | Itchy nose | sắp uống rượu | V28
+- Ngứa mắt phải, mắt trái | Itchy eye | phải vui, trái buồn | V28
+- Ngứa môi | Itchy lips | sắp hôn | V28
+- Ngứa tay phải, tay trái | Itchy hand | phải nhận tiền, trái mất tiền | V28
+- Nấc | Hiccups | có người đang nhớ | V28
+- Nóng tai, nóng má | Hot ears | có người nói xấu | V28
+- Lông mi rụng | Fallen eyelash | sắp có quà hoặc điều ước | V28
+- Hắt hơi khi đang nói | Sneezing | người nói nói thật | V28
+- Đoán tai ù | Ringing ear | đoán đúng thì ước | V28
+### Kiêng kỵ và điềm trong nhà | House omens |  | V28
+- Ngồi lặng trước chuyến đi | Sitting before a journey |  | V28
+- Kiêng quay lại lấy đồ quên | Returning home |  | V28
+- Gõ gỗ | Knocking on wood | xua xui | V28
+- Nhổ qua vai | Spitting over the shoulder | xua rủi | V28
+- Gặp người xách xô không | Empty buckets | điềm xấu | V28
+- Kiêng nâng cốc rỗng | Empty glass toast |  | V28
+- Kiêng để chai rỗng trên bàn | Empty bottle |  | V28
+- Rơi nĩa, rơi thìa | Falling fork | khách nữ | V28
+- Rơi dao | Falling knife | khách nam | V28
+- Kiêng ăn bằng dao | Eating from a knife | thành người dữ | V28
+- Đổ muối | Spilled salt | sinh cãi cọ | V28
+- Vỡ cốc | Broken glass | may mắn | V28
+- Kiêng huýt sáo trong nhà | Whistling indoors | mất tiền | V28
+- Mặc áo trái | Inside-out clothing | sắp bị đánh | V28
+- Lá nguyệt quế trong bát canh | Bay leaf | sắp có thư | V28
+- Đứng giữa hai người trùng tên | Same-name wish | điều ước thành | V28
+### Điềm từ con vật và thời tiết | Animal and weather omens |  | V28
+- Mèo rửa mặt | Cat washing | sắp có khách | V28
+- Mèo đen cắt đường | Black cat | xui | V28
+- Thỏ rừng cắt đường | Hare | xui | V28
+- Phân chim rơi trúng | Bird droppings | may mắn, giàu | V28
+- Mưa lúc lên đường | Rain when leaving | điềm lành, sẽ trở lại | V28
+- Mưa ngày cưới | Wedding rain | sẽ giàu có | V28
+### Thế lực ô uế trong niềm tin Nga | Unclean force |  | V28
+- Thần nhà | Domovoi | bị chọc giận thì quấy phá | V28
+- Thần rừng | Leshy |  | V28
+- Thần nước | Vodianoi |  | V28
+- Rusalka |  | dụ đàn ông xuống nước | V28
+- Người chết ô uế | Unclean dead | tự tử, say rượu, trẻ chưa rửa tội | V28
+- Bị yểm | Porcha | do mắt dữ hoặc phép thuật | V28
+- Chứng la hét | Klikushestvo | la, ngã khi gần đồ thánh | V28
+? Chín thế giới Bắc Âu từng tên | tìm kiếm chỉ trả về đường dẫn (worldhistory.org/article/1305), hết 28 lượt mở trang
+? Tên từng hồn, từng vía trong ba hồn bảy vía | tìm kiếm chỉ ra trang Hun and po, chưa mở được, hết lượt
+? Sông thiêng (Godavari, Kaveri, Jordan, Osun...) | có trang Sacred waters, Category:Sacred rivers, chưa mở, hết lượt
+? Điểm xoáy năng lượng, luân xa Trái đất | có trang lovetoknow, thetravel, chưa mở, hết lượt
+? Các bậc moksha, kaivalya, satori, fana, theosis | có trang Moksha, chưa mở, hết lượt
+? Mê tín Nhật, Ý, Trung Quốc theo nước | có trang Japanese superstitions, chưa mở, hết lượt
+? Pháp khí Tây Tạng (chuỳ kim cang, chuông, trống damaru...) | tìm không ra trang danh sách phù hợp
+? Novena và các dạng cầu nguyện Kitô giáo | chưa mở trang, hết lượt
+? Địa ngục Dante vòng 2 đến 5 từng vòng, các rãnh vòng 8 | trang Divine Comedy không gán riêng từng vòng
+? Thần Hittite riêng, thần Polynesia ngoài Māori và Hawaii | chưa mở trang riêng, hết lượt
+? Phần cuối trang V1, V4, V23 | trang dài, 20.000 ký tự cuối chưa đọc
+? Lwa chỉ có tên | nguồn V9 chỉ liệt kê tên, không nêu vai trò
+! https://en.wikipedia.org/wiki/List_of_superstitions | bản đọc được chỉ có phần Nam Á, không dùng

@@ -1,0 +1,231 @@
+# khuôn: "= k | NN | tên môn (nhom) | mục danh mục tương ứng", mỗi dòng sau là một bài: tên | phải có
+= ranhgioi | 20 | Nền tảng: khoa học, niềm tin và cách kiểm | F: Triết học về ranh giới
+Khoa học và giả khoa học khác nhau ở đâu | Popper, Kuhn, Lakatos, Thagard, Hansson, Mahner; vì sao không có một tiêu chuẩn; bộ câu hỏi chấm; làm trọn 1 ca (chiêm tinh theo Thagard); phân biệt khoa học, phi khoa học, giả khoa học, khoa học sai, tôn giáo
+Phân tích logic một niềm tin từng bước | BÀI NỀN CẢ MỤC: tách câu khẳng định, tiền đề ẩn, dạng suy luận (diễn dịch, quy nạp, giải thích tốt nhất), hợp lệ và đúng, câu kiểm được và không kiểm được, gánh nặng chứng minh, Bayes; bản 8 bước; làm trọn 3 ca (bói đúng, cầu được ước thấy, tôn giáo)
+Tự kiểm một lời khẳng định bằng thử mù | giả thuyết viết trước, ngẫu nhiên hoá, mù đơn mù đôi, số lần, phân phối nhị thức, bảng ngưỡng tính bằng code; lịch sử thử mù (Franklin 1784 và từ khí động vật); quy trình an toàn làm ở nhà
+Vì sao người thông minh vẫn tin: các lỗi suy luận quanh chuyện tâm linh | Barnum, xác nhận, hậu nghiệm, hồi quy về trung bình, sống sót, trùng hợp và luật số lớn, tương quan ảo, thấy hình trong nhiễu; mỗi lỗi có nghiên cứu, cách nhận ra, cách chặn
+Đọc một nghiên cứu về chuyện lạ | cỡ mẫu, p, khoảng tin cậy, chọn báo kết quả, phân tích tổng hợp, đăng ký trước, tạp chí săn mồi; quy trình 10 câu; làm trọn 1 bài báo thật
+= cantamly | 23 | Cận tâm lý học | F: Cận tâm lý học
+Lịch sử ngành: từ hội nghiên cứu tâm linh 1882 đến phòng thí nghiệm Rhine | SPR, William James, Rhine Duke 1934, Parapsychological Association vào AAAS 1969; các nhánh ESP, PK, sống sau chết; thuật ngữ
+Thần giao cách cảm và thẻ Zener: cách thử, cách tính | quy trình thẻ, xác suất 1/5, số liệu Rhine, rò rỉ giác quan, Soal gian lận; thực hành thử với 100 lượt, tính bằng code
+Ganzfeld: thí nghiệm mạnh nhất của ngành và cuộc tranh luận 50 năm | quy trình, 25%, Honorton Hyman, Bem Honorton 1994, Milton Wiseman 1999, Storm 2010, đăng ký trước mới đây
+Linh cảm tương lai: Bem 2011 và khủng hoảng lặp lại | 9 thí nghiệm, Wagenmakers, Ritchie 2012, Galak 2012, Transparent Psi Project (Kekecs 2023), bài học
+Tâm lực: ý nghĩ có làm đổi vật chất không | thìa cong và ảo thuật, Randi Project Alpha, PEAR và máy ngẫu nhiên, Bösch 2006 phân tích tổng hợp, máy ở ba phòng thí nghiệm lặp lại 2000
+Nhìn từ xa và chương trình Stargate | SRI, CIA, báo cáo AIR 1995 Utts và Hyman, tài liệu CIA; cách thử có người chấm mù
+Thần thông trong kinh sách và trong phòng thí nghiệm | iddhi, siddhi trong kinh Phật và Yoga Sutra; điều kinh nói, điều đã kiểm; giải thưởng 1 triệu đô JREF
+= tiemnang | 23 | Tiềm năng con người ở Việt Nam và Trung Quốc | F: Nghiên cứu tiềm năng con người
+Khoa học nhân thể Trung Quốc: từ đọc chữ bằng tai 1979 đến khi thoái trào | Đường Vũ, Tiền Học Sâm, khí công sốt, thử nghiệm và phản bác, Vu Quang Viễn
+Nghiên cứu ngoại cảm và tiềm năng con người ở Việt Nam | các trung tâm có thật, UIA, tuyên bố, phản biện, văn bản nhà nước, kết quả kiểm
+= cantu | 23 | Cận tử và sự sống sau chết | F: Nghiên cứu cận tử
+Trải nghiệm cận tử là gì và thang Greyson chấm thế nào | Moody 1975, 16 câu thang Greyson, ngưỡng 7, tỉ lệ; chấm trọn một lời kể
+Các nghiên cứu trong bệnh viện: van Lommel, AWARE, AWARE II | cỡ mẫu, thiết kế, hình trên kệ cao, kết quả, hạn chế
+Vì sao thấy đường hầm và ánh sáng: các cách giải thích từ não và từ người tin hồn | thiếu oxy, thuỳ thái dương, REM, DMT chuột, sóng gamma lúc chết (Borjigin 2013, 2023), luận điểm nhị nguyên, chỗ mỗi bên mạnh yếu
+Xuất hồn và bóng đè: cảm giác rời thân do đâu | Blanke 2002 kích thích góc gyrus, ảo giác thân người Ehrsson 2007, bóng đè tỉ lệ, an toàn
+Trẻ nhớ kiếp trước: hồ sơ Stevenson và Tucker | số ca, cách ghi, điểm mạnh, phản bác, ca Việt Nam nếu có nguồn học thuật hoặc báo chính thống
+= giakhoavn | 20 | Giả khoa học tâm linh ở Việt Nam | F: Việt Nam: các môn bị nêu nghi vấn
+Ngoại cảm tìm mộ: từ niềm an ủi tới vụ án cậu Thuỷ | số liệt sĩ chưa tìm được, giám định ADN, vụ Nguyễn Thanh Thuý (báo, toà), quy định nhà nước, cơ chế ám thị và đọc nguội, đường tìm chính thống từng bước
+Sinh trắc vân tay: đọc tính cách trẻ từ dấu tay | lời quảng cáo, dermatoglyphics thật là gì, thiếu bằng chứng, bài học bản đồ não, cách kiểm
+Thần số học dưới con mắt kiểm chứng | tính một con số (code), nghiên cứu kiểm, Barnum, làm thử mù trên chính mình; nói rõ cách tính chi tiết thuộc môn Thần số học
+Cảm xạ, con lắc, nhân điện và trường sinh học | ở Việt Nam ai dạy, ideomotor, thử GWUP/Munich, xử phạt có nguồn
+Nước ion kiềm, thực dưỡng Ohsawa, thải độc: các lời hứa chữa bệnh | bằng chứng, Bộ Y tế, ca bệnh có nguồn, đọc nhãn quảng cáo
+Khoá học chữa lành, luật hấp dẫn, năng lượng gốc: nhận diện và tự vệ | nghiên cứu về hình dung tích cực (Oettingen), dấu hiệu lừa, luật Việt Nam: Bộ luật hình sự điều 320, 174, Nghị định 38/2021; mẫu bảng kiểm trước khi đóng tiền
+= luanchung | 21 | Triết học tôn giáo: các luận chứng về Thượng đế | F: Triết học tôn giáo
+Bản đồ các luận chứng: chứng minh Thượng đế nghĩa là gì | tiền nghiệm, hậu nghiệm, tích luỹ xác suất, đức tin và lý trí
+Luận chứng vũ trụ luận: vì sao có thứ gì đó thay vì không có gì | Aquinas ngũ đạo (đọc Summa I q2 a3), Kalam (Ghazali, Craig), Leibniz; dựng tiền đề, phản bác Hume, Kant, Russell, vật lý Big Bang
+Luận chứng bản thể luận: từ khái niệm tới tồn tại | Anselm Proslogion 2, Gaunilo hòn đảo, Kant, Plantinga logic tình thái S5, Gödel
+Luận chứng thiết kế và tinh chỉnh vũ trụ | Paley, Hume, Darwin, hằng số, đa vũ trụ, nguyên lý vị nhân, xác suất Bayes
+Luận chứng đạo đức và luận chứng từ trải nghiệm tôn giáo | Kant, Euthyphro, Alston, Swinburne nguyên tắc tin cậy, đa dạng tôn giáo
+Vấn đề cái ác: nếu có Thượng đế tốt lành thì vì sao có đau khổ | Epicurus Hume, Mackie logic, Plantinga tự do, Rowe chứng cứ, Hick rèn hồn, kinh Job
+Phép lạ, ván cược Pascal và quyền được tin | Hume, Bayes, Pascal ma trận quyết định tính code, Clifford và James, Plantinga niềm tin cơ bản, ấm trà Russell
+Linh hồn, tái sinh và nhiều đạo một sự thật | luận chứng bất tử (Phaedo), nhân thân, Hick đa nguyên, độc tôn, bao gồm
+= laptruong | 18 | Các lập trường về thần | E: Các lập trường về thần
+Một thần, nhiều thần, thần tối thượng giữa nhiều thần | đơn thần, đa thần, henotheism, monolatry; ví dụ Việt Nam: Trời, tín ngưỡng dân gian
+Thần ở ngoài, ở trong hay chính là thế giới | hữu thần, thần luận (deism), phiếm thần, phiếm tại thần, Spinoza, Brahman, Đạo
+Không tin và không biết: vô thần, bất khả tri, và chuyện "không theo đạo" ở Việt Nam | định nghĩa, Huxley, số liệu Tổng điều tra 2019, Pew; phân biệt không tôn giáo và vô thần
+Các thuộc tính của Thượng đế và những nghịch lý | toàn năng (tảng đá), toàn tri và tự do, đơn giản, vĩnh hằng; dựng nghịch lý từng bước
+= kitogiao | 18 | Thần học Kitô giáo | E: Thần học Kitô giáo
+Thần học là gì và làm thần học thế nào | các ngành, Kinh Thánh, truyền thống, lý trí, kinh nghiệm; quaestio của Aquinas từng bước
+Ba Ngôi: một Thiên Chúa, ba ngôi vị | Nicaea 325, 381, Kinh Tin Kính, homoousios, Arius; bài toán logic và các lời giải
+Đức Kitô là Thiên Chúa và là người: tranh luận Kitô học | Chalcedon 451, Nestorius, nhất tính; hệ quả tới Chính Thống Đông phương
+Vì sao cần được cứu: tội nguyên tổ và các thuyết chuộc tội | Augustine, Anselm Cur Deus Homo, Abelard, thay thế hình phạt, Christus Victor
+Ân sủng và tự do: Augustine, Pelagius, Calvin, Arminius | TULIP, Dordrecht, công chính hoá, Tuyên bố chung 1999
+Đọc Kinh Thánh như nhà nghiên cứu: chú giải và phê bình | phê bình văn bản, nguồn (JEDP, Q), thể loại, biên soạn; bài tập đối chiếu ba Tin Mừng nhất lãm
+Công giáo, Chính Thống, Tin Lành khác nhau ở đâu | 1054, 1517, bí tích, uy quyền, Đức Maria; bảng so
+Từ Aquinas tới Barth và thần học giải phóng: các trường phái | kinh viện, Cải cách, tự do, tân chính thống, giải phóng, nữ quyền, châu Á (Minjung, C. S. Song), hậu hiện đại
+Các thuyết bị bác thời xưa | Arius, Docetism, Marcion, Pelagius, Donatus...; vì sao bị bác, ai quyết định
+Thần học Kitô giáo ở Việt Nam | Alexandre de Rhodes Phép giảng tám ngày 1651, tranh luận lễ nghi thờ tổ tiên, Plane compertum est 1939, 1964-1965, hội nhập văn hoá, Tin Lành
+Chuyện sau cùng: thiên đàng, hoả ngục, luyện ngục, tận thế | cánh chung học, tiền/hậu/vô thiên niên, Khải Huyền thể loại khải huyền, các lần đoán tận thế sai
+= phathoc | 18 | Phật học | E: Phật học
+Bản đồ Phật học: kinh, luật, luận và các bộ phái | Tam tạng, kết tập, 18 bộ phái, ba thừa, ngôn ngữ kinh
+Tứ diệu đế và Bát chánh đạo đọc từ kinh gốc | SN 56.11, từng bước lập luận kiểu y khoa, thực hành quan sát
+Duyên khởi và vô ngã: lập luận từng bước | 12 nhân duyên, SN 22.59, cỗ xe Milinda; phản bác và trả lời
+Nghiệp và tái sinh: Phật giáo nói gì, tranh luận gì | AN 6.63, MN 135, logic, kiểm chứng được gì, hiểu sai nghiệp ở Việt Nam
+A-tỳ-đàm: phân tích tâm thành từng mảnh | tâm, tâm sở, danh sách, lộ trình tâm, liên hệ thiền
+Trung quán: Long Thọ và tính không | tứ cú, vận động, nhị đế, Trung luận 24; phản bác tự mâu thuẫn
+Duy thức: tám thức và ba tự tính | Vô Trước, Thế Thân, Nhị thập tụng, Huyền Trang, Thành duy thức
+Nhân minh: môn logic của Phật giáo | Trần Na, Pháp Xứng, ba chi, ba tướng, bánh xe lý do; bài tập kiểm luận
+Như Lai tạng và các kinh lớn Đại thừa | Bát nhã, Pháp Hoa, Hoa Nghiêm, Duy Ma, Lăng Già; niên đại, nguồn gốc, dụ ngôn
+Thiền tông và công án | Bồ-đề-đạt-ma, Huệ Năng Đàn kinh và Đôn Hoàng, công án, mặc chiếu; lịch sử và truyền thuyết
+Tịnh độ: niệm Phật và tha lực | Vô Lượng Thọ, A Di Đà, 48 nguyện, Thiện Đạo, Pháp Nhiên, Thân Loan; thực hành niệm; Việt Nam
+Phật giáo Nam truyền và thiền minh sát | Thanh tịnh đạo, bảy giai đoạn thanh tịnh, Satipatthana, Mahasi, rủi ro thiền; Nam tông Khmer
+Phật giáo Việt Nam: Khương Tăng Hội tới Trúc Lâm và phong trào chấn hưng | Thiền uyển tập anh, Tì-ni-đa-lưu-chi, Vô Ngôn Thông, Trúc Lâm Trần Nhân Tông, Lâm Tế Liễu Quán, chấn hưng, GHPGVN 1981, khất sĩ
+Phật giáo Tạng, Nhật, Hàn: các tông và chỗ khác nhau | Ninh-mã, Ca-nhĩ-cư, Tát-ca, Cách-lỗ, Thiên Thai, Chân Ngôn, Nhật Liên, Tào Động, Tào Khê
+Phật giáo hiện đại: nhập thế, chánh niệm và thế tục | Ambedkar, Thích Nhất Hạnh, MBSR Kabat-Zinn, bằng chứng phân tích tổng hợp, phê phán
+= hoigiao | 18 | Thần học và khoa học Hồi giáo | E: Thần học và các khoa học Hồi giáo
+Tín điều Hồi giáo và cách lập luận của Kalam | sáu đức tin, Mu'tazila, Ash'ari, Maturidi, tự do và tiền định, Quran tạo ra hay không
+Sunni, Shia và các nhánh | lịch sử 632, 680, Mười hai Imam, Ismaili, Ibadi, Salafi; Chăm Bani và Chăm Islam Việt Nam
+Luật Hồi giáo hình thành thế nào: Fiqh và nguyên lý luật | bốn nguồn, bốn trường phái, qiyas làm trọn ví dụ rượu, ijtihad; phân biệt sharia và luật nước
+Kiểm lời truyền: khoa học Hadith và chú giải Quran | isnad, matn, bậc sahih; vẽ một chuỗi; phê bình Goldziher, Schacht, Motzki; tafsir
+= dothai | 18 | Thần học và học vấn Do Thái giáo | E: Thần học và học vấn Do Thái giáo
+Torah, Talmud và cách học của các rabbi | Tanakh, Mishnah, Gemara, trang Talmud, chavruta, Midrash; đọc một trang mẫu (Sefaria)
+Halakha: lập luận từ câu kinh tới luật sống | 13 quy tắc của Rabbi Ishmael, kal va-chomer làm trọn, kosher
+Tư tưởng Do Thái: Maimonides tới sau Holocaust | 13 nguyên lý, thần học phủ định, Spinoza, Buber, Heschel, Chính thống, Cải cách, Bảo thủ
+= angiao | 18 | Triết học và thần học Ấn giáo | E: Triết học và thần học Ấn giáo
+Sáu hệ tư tưởng Ấn Độ và hai nhóm ngoài Veda | Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa, Vedanta, Charvaka; pramana
+Nyaya: suy luận năm phần của Ấn Độ | khói và lửa, vyapti, ngụy lý hetvabhasa, luận chứng Ishvara của Udayana; bài tập
+Vedanta: linh hồn và Brahman là một hay hai | Shankara, Ramanuja, Madhva, Upanishad tat tvam asi; bảng
+Các dòng thờ Shiva, Vishnu và Nữ thần | Shaiva Siddhanta, Kashmir Shaiva, Alvar, Chaitanya; Chăm Balamon, Mỹ Sơn
+Các con đường tu và khái niệm nghiệp, luân hồi, giải thoát | karma, bhakti, jnana, raja; Bhagavad Gita; logic
+= daogiao | 18 | Đạo giáo học | E: Đạo giáo học
+Đạo giáo hình thành thế nào: từ Thiên Sư tới Đạo tạng | Trương Đạo Lăng 142, Thượng Thanh, Linh Bảo, Đạo tạng, phân biệt Đạo gia
+Toàn Chân và nội đan: luyện tinh khí thần nghĩa là gì | Vương Trùng Dương, ẩn dụ giả kim, Chung Lữ; mô tả, rủi ro, không dạy nín thở; ngoại đan chết vì thuỷ ngân
+Phù lục, Chính Nhất và Đạo giáo ở Việt Nam | tam giáo đồng nguyên, đạo quán, thầy pháp, Trấn Vũ, Bạch Mã, tam giáo đồng nguyên; liên hệ
+= thandao | 18 | Thần đạo học | E: Thần đạo học
+Kami là gì: thần đạo và cách người Nhật giải nghĩa thần | Kojiki, Motoori Norinaga định nghĩa kami, thần Phật dung hợp, honji suijaku
+Các phái Thần đạo, thần đạo nhà nước và tân tôn giáo | Yoshida, Ise, Kokugaku, State Shinto, 13 phái, Tenrikyo, Oomoto; cách viếng đền từng bước
+= jaina | 18 | Triết học Jaina giáo | E: Triết học Jaina giáo
+Bảy cách nói đúng: logic nhiều mặt của đạo Jain | anekantavada, syadvada 7 vị ngữ làm trọn, naya, tranh luận mâu thuẫn, người mù sờ voi
+Bất hại, nghiệp như vật chất và các hệ phái Jain | ahimsa, 5 giới, karma vật chất, Digambara, Svetambara; sallekhana chỉ nhắc lịch sử, không mô tả cách
+= sikh | 18 | Thần học Sikh | E: Thần học Sikh
+Đạo Sikh tin gì và tổ chức ra sao | Ik Onkar, Mul Mantar đọc từng chữ, Guru Granth Sahib, ba trụ, Khalsa 5K, langar, các nhánh
+= hoagiao | 18 | Thần học Hoả giáo | E: Thần học Hoả giáo
+Zoroaster và cuộc chiến giữa thiện và ác | Gatha, Avesta, niên đại tranh cãi, Ahura Mazda, tự do chọn, giải bài toán cái ác
+Hoả giáo ảnh hưởng tới các đạo khác tới đâu và các trường phái | Zurvan, Mazdak, Parsi; ảnh hưởng tới Do Thái, Kitô: chứng cứ và tranh luận
+= thanbisosanh | 19 | Thần bí học so sánh | E: Thần bí học so sánh
+Trải nghiệm thần bí là gì: bốn dấu hiệu của William James | James 1902, Stace hướng nội hướng ngoại, thang MEQ30 và Hood; chấm một đoạn văn
+Mọi đạo gặp cùng một thứ hay khác nhau | vĩnh hằng luận Huxley, kiến tạo Katz, Forman, lập luận hai bên, bí giáo Hy Lạp
+= thanbikito | 19 | Thần bí Kitô giáo | E: Thần bí Kitô giáo
+Ba chặng đường: thanh tẩy, soi sáng, kết hợp | Pseudo-Dionysius, Gioan Thánh Giá, Têrêsa Avila lâu đài 7 phòng
+Các cách cầu nguyện: đọc kinh chậm, chiêm niệm, Kinh Chúa Giêsu | Lectio Divina 4 bước Guigo II, Inhã, Philokalia, hesychasm, Palamas; thực hành từng bước
+Eckhart, các nữ thần bí và phong trào | Hildegard, Julian, Eckhart xét xử 1329, Quaker, Pentecostal
+= kabbalah | 19 | Kabbalah, thần bí Do Thái | E: Thần bí Do Thái
+Kabbalah từ đâu ra: Merkavah, Zohar, Luria | Scholem, Moses de León, Safed, Sefer Yetzirah
+Cây Sự Sống: mười Sefirot đọc từng ô | bảng 10, đường nối, tikkun, tzimtzum, shevirat; vẽ sơ đồ
+Gematria: tính số của chữ và kiểm bằng logic | bảng chữ, tính code vài từ, Mật mã Kinh Thánh, McKay 1999 bác, xác suất trùng
+Hasidism và Kabbalah ngoài Do Thái | Baal Shem Tov, Kabbalah Kitô giáo, Hermetic Qabalah, Kabbalah Centre
+= sufi | 19 | Sufi, thần bí Hồi giáo | E: Sufi
+Con đường Sufi: trạm và trạng thái | maqam, hal, fana, baqa, Hallaj, Ghazali; bảng
+Dhikr, thơ Rumi và điệu xoay Mevlevi | phép tu, sama, đọc một đoạn thơ (bản dịch hết bản quyền), chứng cứ về sức khoẻ
+Các dòng Sufi lớn và Sufi phương Tây | Qadiri, Naqshbandi, Chishti, Shadhili, Bektashi; silsila; Inayat Khan; tranh cãi Salafi
+= tantra | 19 | Tantra và Mật giáo | E: Tantra, Mật giáo Ấn Độ
+Tantra là gì và không phải là gì | niên đại, Shaiva Tantra, hiểu lầm phương Tây, Urban, định nghĩa
+Mật giáo Phật giáo: mandala, chân ngôn, quán tưởng | bốn bộ, mandala đọc từng lớp, quán đảnh cần thầy, Chân Ngôn; Việt Nam
+Luân xa và thân vi tế: từ kinh Ấn tới biểu đồ bảy màu | Sat-cakra-nirupana 1577, Woodroffe 1919, bảy màu có từ thế kỷ 20, đối chiếu giải phẫu
+= thanbidong | 19 | Thần bí Phật giáo và Đạo gia | E: Thần bí Phật giáo và Đạo gia
+Định, tuệ và giác ngộ nói về cái gì | bốn tầng thiền jhana theo kinh, nibbana, nghiên cứu não người thiền lâu năm, rủi ro
+Tâm trai, toạ vong: Trang Tử và con đường hoà với Đạo | đọc văn bản, Nội nghiệp, so sánh
+= ngogiao | 19 | Ngộ giáo và các đạo nhị nguyên | E: Ngộ giáo
+Ngộ giáo: thế giới này do ai làm ra | Nag Hammadi 1945, Demiurge, Pleroma, Valentinus, Sethian; sơ đồ huyền thoại Apocryphon of John
+Mani, Cathar và Ngộ giáo mới | Mani giáo tới Trung Hoa (Thảo Am), Bogomil, Cathar, thập tự chinh 1209, tranh luận khái niệm Ngộ giáo (Williams, King), Mandaean
+= bitruyen | 19 | Bí truyền phương Tây | E: Bí truyền phương Tây
+Bí truyền phương Tây là gì: bản đồ 2000 năm | Faivre 4 đặc điểm, Hanegraaff tri thức bị bác, dòng chính; đọc như sử
+Hermes và Phục Hưng: Corpus Hermeticum, Ficino, Agrippa | Casaubon 1614, Emerald Tablet, tương ứng trên dưới, phân tích logic tương ứng
+Hoa Hồng Thập Tự: ba bản tuyên ngôn và một hội có thật không | Fama 1614, Confessio, Chymical Wedding, Andreae, AMORC
+Tam Điểm: biểu tượng, bậc và thuyết âm mưu | 1717, ba bậc, vụ Taxil, cấm của Công giáo, Tam Điểm ở Đông Dương
+Thông Thiên Học: Blavatsky và dấu vết ở Việt Nam | 1875, bảy cõi, báo cáo Hodgson 1885, Krishnamurti, Hội Thông Thiên Học Việt Nam, ảnh hưởng New Age và Cao Đài (có nguồn mới viết)
+Steiner, Gurdjieff và Martin giáo | nhân trí học, Waldorf, biodynamic kiểm chứng, Đường thứ tư, Saint-Martin
+Golden Dawn, Thelema và các hội ma thuật nghi lễ | 1888, bản mã giả, bậc, Crowley; Satan giáo chỉ kể lịch sử; nối bài hỗn mang hm12
+= gkhtamlinh | 20 | Giả khoa học về tâm linh và huyền bí | F: Giả khoa học về đời sống tâm linh và huyền bí
+Chiêm tinh qua các phép thử | Carlson 1985, Dean, Forer, Gauquelin; tự thử mù lá số
+Bảng cầu cơ, con lắc, đũa dò: tay tự động mà không biết | Faraday 1853, Carpenter ideomotor, Andersen 2018, thí nghiệm che mắt an toàn; không cổ vũ gọi hồn
+Hào quang, ảnh Kirlian và năng lượng con người | Kirlian vật lý, thử của Rosa 1998 (Emily), aura photography
+Lượng tử, tần số, rung động: mượn chữ khoa học thế nào | khái niệm vật lý thật, chỗ mượn sai, Emoto nước, Radin, Schumann, 432 Hz
+Luật hấp dẫn và ý nghĩ tạo ra thực tại | New Thought lịch sử, The Secret, Oettingen, WOOP làm từng bước
+= sangtao | 20 | Sáng tạo luận và truyện sáng thế | F: Giả khoa học về nguồn gốc
+Sáng tạo luận và tiến hoá: các lập trường | trái đất trẻ, già, thiết kế thông minh, tiến hoá hữu thần, Dover 2005, thái độ các giáo hội
+Đọc bằng chứng: tuổi Trái Đất, hoá thạch, trận lụt lớn | định tuổi phóng xạ tính code, Behe tiên mao, Noah và Gilgamesh
+= troidat | 20 | Giả khoa học về trời đất và vật lý | F: Giả khoa học về trời đất và vật lý
+Trái đất phẳng, trái đất rỗng: tự đo bằng gậy và bóng nắng | Eratosthenes tính code, thí nghiệm Bedford Level, các chứng cứ
+Tận thế, Nibiru và lịch Maya: vì sao lời đoán sai vẫn có người theo | Festinger, 2012, NASA, các lần đoán
+Trăng tròn có làm người ta điên không | Rotton Kelly 1985, giấc ngủ Cajochen 2013, tương quan ảo, thực hành phân tích dữ liệu
+Máy chạy mãi, năng lượng tự do và chạy xe bằng nước | hai định luật nhiệt động, tính cân bằng năng lượng, ca Việt Nam có nguồn
+= yhocthaythe | 20 | Y học thay thế | F: Y học thay thế bị nêu là giả khoa học
+Làm sao biết một cách chữa có hiệu quả | tự khỏi, hồi quy, giả dược, RCT, Cochrane, GRADE; tử vong khi chỉ dùng thay thế (Johnson 2018); làm trọn đọc 1 tổng quan
+Vi lượng đồng căn: pha loãng tới khi không còn gì | Hahnemann, tính 30C code, Shang 2005, NHMRC 2015
+Châm cứu và kinh lạc: phần nào đứng vững | lý thuyết, kim giả, Vickers 2018, GERAC, chỉ định, an toàn; Việt Nam
+Đông y: âm dương, ngũ hành, tạng phủ nhìn từ lịch sử và bằng chứng | Nội kinh, Tuệ Tĩnh, Hải Thượng Lãn Ông, artemisinin Đồ U U, thuốc nam trộn, axit aristolochic; Luật khám chữa bệnh
+Ayurveda, y học Tạng và các hệ cổ truyền | ba dosha, kim loại nặng Saper 2008, WHO
+Reiki, nhân điện, chạm chữa lành | nguồn gốc Usui, RCT, Cochrane, nghi thức quan tâm có tác dụng gì
+Nắn xương, chiropractic, bấm huyệt bàn chân | Palmer, bằng chứng đau lưng, tai biến động mạch đốt sống, bản đồ bàn chân
+Thải độc, nhịn ăn, chế độ ăn thần kỳ | gan thận làm gì, cà phê thụt nguy hiểm, detox review Klein 2015; không dạy nhịn ăn; ca Việt Nam
+Đá, nam châm, màu, hoa Bach, tinh dầu, nhang ngải | bằng chứng từng thứ, French crystal study, ngộ độc tinh dầu trẻ em
+Soi mống mắt, đo năng lượng và máy lượng tử chẩn đoán | iridology Ernst 2000, EAV, quantum resonance; ca Việt Nam bị phạt
+Bệnh không có trong sách y: mệt tuyến thượng thận, nhiễm nấm toàn thân | danh sách, vì sao triệu chứng thật mà nhãn sai, đi khám thế nào
+= tamtri | 20 | Giả khoa học về tâm trí và tính cách | F: Giả khoa học về tâm trí và tính cách
+Tướng sọ, chữ viết, nhóm máu và MBTI: đoán tính cách | Gall, Parker Jones 2018, graphology Neter 1989, nhóm máu Nawata 2014, MBTI
+Máy phát hiện nói dối, thông điệp ngầm và đọc vị | NAS 2003, Vicary 1957, Bond DePaulo 54%
+Các trị liệu bị phê phán: hồi quy tiền kiếp, giao tiếp có người đỡ, ký ức chôn vùi | FC, rebirthing chết người, bằng chứng; dẫn at11
+= giasu | 20 | Giả sử học | F: Giả sử học và giả khoa học xã hội
+Atlantis, người ngoài hành tinh cổ đại và cách làm sử giả | Plato Timaeus, Däniken, Nazca, kiểm; phương pháp sử
+Thuyết chủng tộc và ngôn ngữ giả | Morton Gould, phrenology, Aryan, hậu quả; di truyền hiện đại
+Sử giả về người Việt: chữ khoa đẩu, Kinh Dịch của người Việt, các bộ ngọc phả | ca cụ thể, luận điểm, phản biện học thuật; tôn trọng
+= honma | 23 | Hồn ma và săn ma | F: Hồn ma và săn ma
+Vì sao người ta thấy ma: từ bóng đè tới hạ âm và khí độc | Tandy 1998, CO 1921, French 2009 Haunt project, gợi ý, tang chế, tỉ lệ tin
+Dụng cụ săn ma và cách kiểm từng thứ | EMF, EVP, orb, nhiệt; giải thích; quy trình điều tra tỉnh táo an toàn
+Các vụ nổi tiếng và ma Việt Nam | Amityville, Enfield, Borley, Fox sisters; Heonik Kwon Ghosts of War in Vietnam, chuyện ma gia đình
+= ufo | 23 | UFO học | F: UFO học
+UFO từ 1947 tới báo cáo của Mỹ | Arnold, Roswell, Blue Book 12.618/701, AARO 2024, NASA 2023
+Hynek phân loại và cách điều tra một vật lạ trên trời | CE1-3, sao Kim, bóng thám không, Starlink; làm trọn quy trình
+Người bị bắt cóc và tôn giáo UFO | Clancy, bóng đè, Raelian, Heaven's Gate chỉ nêu, Fermi
+= sinhvat | 23 | Sinh vật học huyền bí | F: Sinh vật học huyền bí
+Loch Ness, Bigfoot, Yeti: vì sao chưa tìm ra | ảnh bác sĩ phẫu thuật, eDNA 2018 Gemmell, Sykes 2014, xác suất quần thể
+Người rừng, ma trơi và thuỷ quái Việt Nam | người rừng Tây Nguyên, sao la 1992 phát hiện thật, thuồng luồng, phân loại chứng cứ
+= fort | 23 | Chuyện lạ và giới kiểm chứng | F: Hiện tượng lạ khác và giới kiểm chứng
+Charles Fort, mưa cá, vòng tròn lúa và tam giác Bermuda | từng ca, cách giải
+Giới kiểm chứng làm việc ra sao | CSICOP, Randi, giải thưởng, Nickell; phê bình; giao thức công bằng
+= tongiaohoc | 21 | Tôn giáo học | F: Tôn giáo học
+Nghiên cứu tôn giáo mà không truyền đạo: ngành này làm gì | Müller, định nghĩa tôn giáo, Smart 7 chiều, emic etic; áp vào một lễ hội Việt
+Cái thiêng: Otto, Eliade và phê phán | numinous, hierophany, Jonathan Z. Smith, Asad
+= nhanhoc | 21 | Nhân học tôn giáo | F: Nhân học tôn giáo
+Từ Tylor tới Geertz: các cách giải thích tín ngưỡng | hồn linh, Frazer, Durkheim, Malinowski, Evans-Pritchard, Geertz
+Nghi lễ đổi đời: Van Gennep và Turner | ba pha, liminality, communitas; phân tích đám cưới, tang, hầu đồng
+Điền dã một ngôi đền: cách quan sát và ghi chép | đạo đức, sổ tay, phỏng vấn; mẫu ghi
+= xahoihoc | 21 | Xã hội học tôn giáo | F: Xã hội học tôn giáo
+Tôn giáo gắn kết hay chia rẽ xã hội: Durkheim, Weber, Marx và sau đó | thế tục hoá, thị trường tôn giáo, dẫn xh19
+Giáo hội, giáo phái, đạo mới và giáo phái độc hại; đo mộ đạo thế nào | church-sect, phân loại, dấu hiệu kiểm soát, WVS, Pew; Việt Nam
+= tamlytongiao | 21 | Tâm lý học tôn giáo | F: Tâm lý học tôn giáo
+Vì sao người ta tin, cầu nguyện, đổi đạo | James, Allport động cơ trong ngoài thang, Pargament ứng phó, gắn bó; cầu nguyện chữa bệnh STEP 2006; dẫn link Jung, tl
+= nhanthuc | 21 | Khoa học nhận thức về tôn giáo | F: Khoa học nhận thức về tôn giáo
+Bộ óc dễ tin thần linh: phát hiện tác nhân và ý niệm hơi trái lẽ | Guthrie, Barrett HADD, Boyer MCI, trí nhớ; phê phán lặp lại
+Thần giám sát, nghi lễ tốn kém và hợp tác | Norenzayan, Whitehouse Nature rút, credible displays, Xygalatas
+= thankinh | 21 | Thần kinh học tôn giáo | F: Thần kinh học tôn giáo
+Não khi cầu nguyện và thiền | Newberg, Beauregard, mũ Persinger và Granqvist 2005, suy luận ngược
+Trong não có thần không: đo được gì, không kết luận được gì | động kinh thuỳ thái dương, tổn thương não Ferguson 2022, logic mức độ mô tả
+= diali | 21 | Địa lý tôn giáo | F: Địa lý tôn giáo
+Đất thiêng và đường hành hương | Kong, hành hương, bản đồ tôn giáo, núi Bà Đen, Yên Tử, Chùa Hương; tự vẽ bản đồ thiêng
+= khaoco | 21 | Khảo cổ học tôn giáo và nghi lễ | F: Khảo cổ học tôn giáo
+Đọc tín ngưỡng từ mộ và đồ cúng | Göbekli Tepe, Shanidar tranh cãi hoa, Renfrew tiêu chí nghi lễ
+Khảo cổ tín ngưỡng Việt Nam: trống đồng, Óc Eo, Mỹ Sơn, Hoàng thành | đọc mặt trống Ngọc Lũ từng vành, chứng cứ và suy đoán
+= thanthoai | 21 | Thần thoại học so sánh | F: Thần thoại học so sánh
+So sánh thần thoại: các trường phái | Müller, Dumézil, Lévi-Strauss, Campbell, Witzel, phylogenetics
+Trận lụt lớn, cây vũ trụ, người anh hùng: mô-típ khắp thế giới | bảng, di truyền hay trùng hợp, Sơn Tinh Thuỷ Tinh, Quả bầu
+Lạc Long Quân và Âu Cơ đọc bằng phương pháp | Lĩnh Nam chích quái, Kelley 2012 phản biện, tầng văn bản
+= folklore | 21 | Folklore học | F: Folklore học
+Truyện kể dân gian truyền đi thế nào: ATU và mô-típ | ATU 510A Tấm Cám, Propp 31 chức năng làm trọn, cây phả hệ Tehrani
+Truyền thuyết đô thị và chuyện ma mạng xã hội | Brunvand, creepypasta, kiểm tin; UNESCO di sản thờ Mẫu 2016
+= ngcuuhuyenbi | 21 | Nghiên cứu huyền bí học phương Tây | F: Nghiên cứu huyền bí học
+Học về huyền bí mà không theo huyền bí | Yates, Faivre, Hanegraaff, von Stuckrad, Asprem, ghế Amsterdam 1999, ESSWE; phương pháp đọc bản thảo
+= sieucanhan | 21 | Tâm lý học siêu cá nhân | F: Tâm lý học siêu cá nhân
+Tâm lý học về điều vượt cái tôi | Maslow, Grof, Wilber, khủng hoảng tâm linh, DSM-IV V62.89, phê phán; holotropic breathwork rủi ro không dạy
+= ythuc | 21 | Nghiên cứu ý thức | F: Nghiên cứu ý thức và trạng thái biến đổi
+Các trạng thái ý thức: mơ, mơ tỉnh, xuất thần, thiền | thang ASC, mơ tỉnh LaBerge, Konkoly 2021; nhật ký mơ từng bước
+Ý thức là gì: các thuyết và chỗ tâm linh chen vào | IIT, GNW, Cogitate 2025, vấn đề khó, panpsychism; dẫn tr14
+= tuhoc | 21 | Tử học | F: Tử học
+Đau buồn: năm giai đoạn đúng hay sai | Kübler-Ross, Stroebe, Bonanno, rối loạn đau buồn kéo dài ICD-11, continuing bonds; việc làm được
+Đám tang và giỗ: nghi lễ giúp người sống ra sao | Norton Gino 2014, cải táng miền Bắc, nghi thức tang Việt Nam, chăm sóc giảm nhẹ
+= dantocyhoc | 21 | Dân tộc y học | F: Dân tộc y học
+Chữa bệnh của các dân tộc nhìn từ nhân học và dược học | Kleinman mô hình giải thích, 8 câu hỏi, artemisinin, thuốc người Dao, hiệu quả biểu tượng Lévi-Strauss; hội chứng văn hoá trúng gió Hinton
+= tghvn | 21 | Tôn giáo học và nghiên cứu tín ngưỡng ở Việt Nam | F: Tôn giáo học Việt Nam
+Người Việt nghiên cứu tôn giáo của mình: học giả và viện | Cadière, Nguyễn Văn Huyên, Đào Duy Anh, Đặng Nghiêm Vạn, Ngô Đức Thịnh, Viện Nghiên cứu Tôn giáo
+Tín ngưỡng, tôn giáo, mê tín: ba chữ và một bộ luật | Luật Tín ngưỡng tôn giáo 2016, lịch sử chữ mê tín, Nghị định 95/2023, số tổ chức được công nhận
+Thờ cúng tổ tiên: người Việt đang tin điều gì | khảo sát, Jellema, Cadière, logic, Pew 2024 Đông Á

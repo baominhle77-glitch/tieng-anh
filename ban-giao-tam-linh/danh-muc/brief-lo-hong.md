@@ -1,0 +1,9 @@
+# Đợt lấp lỗ hổng theo nước, vùng, dân tộc
+Đọc brief-chung.md (khuôn tệp, luật bằng chứng). Khác biệt:
+- "### " phải là TÊN NƯỚC hoặc DÂN TỘC bằng tiếng Việt, cột 2 tên gốc. "## " dùng đúng tên môn có sẵn cho hợp mảng: Tôn giáo bản địa châu Phi / Bắc Mỹ / Trung và Nam Mỹ / châu Úc và châu Đại Dương / Đông Á / Đông Nam Á / Nam Á; Shaman giáo thế giới; Bói toán và lời sấm theo vùng; Pháp thuật châu Phi và châu Đại Dương; Bùa phép Đông Nam Á hải đảo và lục địa; Ma thuật dân gian châu Âu; Tôn giáo cổ đại châu Âu; Thần thoại (xem grep '^## ' ở n-*.txt); Hồn ma theo văn hoá (xem q-*.txt); Lễ hội (xem p-*.txt). Nước chưa hợp môn nào thì "## Tôn giáo và tín ngưỡng theo nước".
+- Với MỖI nước/dân tộc được giao, cố phủ 10 cột: tôn giáo đang có (nhóm cụ thể), tín ngưỡng bản địa, bói toán, pháp thuật và bùa, đồng cốt và thầy cúng, ma quỷ và tang ma, lễ hội và nơi thiêng, chữa lành dân gian, thần thoại (thần có tên), hiện tượng/đạo mới. Mục tiêu từ 10 mục mỗi nước trở lên nếu nguồn có. Ưu tiên một trang giàu mục cho mỗi nước: "Religion in X", "Traditional religion", "X mythology", encyclopedia.com/everyculture.com, nghiên cứu, bảo tàng, UNESCO.
+- Trước khi thêm: grep -i tên gốc trong ?-*.txt và ??-*.txt cùng thư mục; có rồi thì bỏ, trừ khi mục cũ chỉ có tên mà nay có lời giải.
+- Cột 3 chỉ viết điều nguồn nói. Không nhớ thêm. Trung lập với từng dân tộc.
+- Ngân sách: tối đa 40 trang + 10 lần tìm, gọi 5–8 lệnh song song mỗi lượt; ghi tệp ngay sau mỗi lượt; kết thúc trước ~170k token. Không gọi mcp__hearthbot__*, không mở agent con, không đụng kho git. vi.wikipedia, britannica.com không mở được.
+- Ô nào có hệ thống riêng dày, đáng có bài học riêng: ghi vào /mnt/project-files/tam-linh-bai/them-bai-<mã tệp>.txt từng dòng: THEM BAI | nhóm A (huyền học, bói) / B (pháp thuật, đồng cốt, tu tập) / C (tôn giáo, tín ngưỡng) / D (thần học, giả khoa học) | tên bài tiếng Việt | địa chỉ nguồn đã mở.
+- Cuối tệp ghi "? " chỗ còn thiếu. Trả lời cuối tối đa 5 dòng.

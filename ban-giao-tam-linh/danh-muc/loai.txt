@@ -1,0 +1,5 @@
+f-gia-khoa-hoc.txt | Phong thuỷ | thân bài Stanford không nêu làm ví dụ, chỉ có ở thư mục sách tham khảo
+f-gia-khoa-hoc.txt | Luân hồi | như trên
+f-gia-khoa-hoc.txt | Nhân trí học | như trên
+f-gia-khoa-hoc.txt | Ma thuật | Stanford nêu là "không phải khoa học", không gọi là giả khoa học
+f-gia-khoa-hoc.txt | Giả kim thuật | đọc lại Stanford không thấy nêu làm ví dụ giả khoa học

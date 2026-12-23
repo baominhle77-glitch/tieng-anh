@@ -1,0 +1,422 @@
+@ K1 | Nhân Dân bản tiếng Pháp: Dân tộc Hrê | https://special.nhandan.vn/dt_hre_fr/index.html | nhà nước
+@ K2 | Tạp chí Dân tộc học: bài về người Brâu | https://vjol.info.vn/tapchiviendantochoc/article/download/125438/103062/ | học thuật
+@ K3 | Tạp chí Dân tộc học: bài về tín ngưỡng nhiều dân tộc | https://vjol.info.vn/tapchiviendantochoc/article/download/125573/103167/ | học thuật
+@ K4 | Vietnam Law Magazine (TTXVN): Si La | https://vietnamlawmagazine.vn/customs-practices-and-folk-laws-of-si-la-ethnos-4103.html | nhà nước
+@ K5 | Vietnam Law Magazine: Ngái | https://vietnamlawmagazine.vn/the-ngai-5850.html | nhà nước
+@ K6 | Tạp chí Dân tộc học: tín ngưỡng dân gian người Sán Dìu ở Đồng Hỷ, Thái Nguyên | https://vjol.info.vn/tapchiviendantochoc/article/download/127672/104699/ | học thuật
+@ K7 | Báo Văn Hoá: lễ mở cửa kho lúa của người Rơ Măm | https://baovanhoa.vn/doi-song-van-hoa/doc-dao%C2%A0le-mo-cua-kho-lua-cua-nguoi-ro-mam-33069.html | nhà nước
+@ K8 | Vietnam Law Magazine: Pu Péo | https://vietnamlawmagazine.vn/pu-peo-ethnos-its-customs-practices-and-customary-laws-4124.html | nhà nước
+@ K9 | Vietnam Law Magazine: phong tục Pà Thẻn | https://vietnamlawmagazine.vn/customs-practices-and-folk-laws-of-the-pa-then-4120.html | nhà nước
+@ K10 | Vietnam Law Magazine: nghi lễ nông nghiệp Pà Thẻn | https://vietnamlawmagazine.vn/farming-rituals-of-the-pa-then-27557.html | nhà nước
+@ K11 | Vietnam Law Magazine: La Chí | https://vietnamlawmagazine.vn/the-la-chi-customs-and-practices-4310.html | nhà nước
+@ K12 | Vietnam Law Magazine: phong tục người Thổ | https://vietnamlawmagazine.vn/tho-ethnos-its-customs-practices-and-folk-laws-4209.html | nhà nước
+@ K13 | Vietnam Law Magazine: nghi lễ nông nghiệp người Thổ | https://vietnamlawmagazine.vn/farming-ceremonies-of-the-tho-5421.html | nhà nước
+@ K14 | Vietnam Law Magazine: Tà Ôi | https://vietnamlawmagazine.vn/the-ta-oi-customary-laws-and-practices-4323.html | nhà nước
+@ K15 | Vietnam Law Magazine: Gié Triêng | https://vietnamlawmagazine.vn/the-customary-law-of-gie-trieng-4287.html | nhà nước
+@ K16 | Vietnam Law Magazine: Chơ Ro | https://vietnamlawmagazine.vn/the-cho-ro-its-customs-and-practices-4149.html | nhà nước
+@ K17 | Vietnam Law Magazine: tục thờ cúng của người Cơ Tu | https://vietnamlawmagazine.vn/worship-customs-of-the-co-tu-4295.html | nhà nước
+@ K18 | Vietnam Law Magazine: Hrê | https://vietnamlawmagazine.vn/hre-minority-its-customs-practices-and-conventions-4265.html | nhà nước
+@ K19 | Vietnam Law Magazine: Rơ Măm | https://vietnamlawmagazine.vn/the-ro-mam-5152.html | nhà nước
+@ K20 | Vietnam Law Magazine: Lô Lô | https://vietnamlawmagazine.vn/customs-practices-and-folk-laws-of-lo-lo-ethnic-group-4177.html | nhà nước
+@ K21 | Vietnam Law Magazine: Lự | https://vietnamlawmagazine.vn/the-lu-ethnic-minority-people-and-their-customary-laws-4317.html | nhà nước
+@ K22 | Vietnam Law Magazine: Mạ | https://vietnamlawmagazine.vn/customs-and-practices-of-ma-ethnic-minority-4200.html | nhà nước
+@ K23 | Vietnam Law Magazine: Xtiêng | https://vietnamlawmagazine.vn/the-xtieng-4950.html | nhà nước
+@ K24 | Vietnam Law Magazine: Giáy | https://vietnamlawmagazine.vn/giay-ethnos-its-practices-and-customary-laws-4150.html | nhà nước
+@ K25 | Vietnam Law Magazine: La Hủ | https://vietnamlawmagazine.vn/la-hu-ethnos-%E2%80%94-its-customs-and-practices-4108.html | nhà nước
+@ K26 | Vietnam Law Magazine: Phù Lá | https://vietnamlawmagazine.vn/phu-la-ethnos-its-customs-practices-and-folk-laws-4272.html | nhà nước
+@ K27 | Vietnam Law Magazine: Ơ Đu | https://vietnamlawmagazine.vn/o-du-ethnos-its-customs-practices-and-folk-laws-4255.html | nhà nước
+@ K28 | Vietnam Law Magazine: lễ hội mùa xuân của các dân tộc | https://vietnamlawmagazine.vn/spring-festivals-of-ethnic-minority-groups-27600.html | nhà nước
+@ K29 | Vietnam Law Magazine: Lào | https://vietnamlawmagazine.vn/lao-ethnic-minority-in-vietnam-4318.html | nhà nước
+# Tín ngưỡng Việt Nam
+## Tín ngưỡng của 54 dân tộc (bổ sung) |  | thần, thầy cúng, lễ, tục và kiêng kỵ của từng dân tộc | K3,K28
+### Hrê |  |  | K1,K18,K28
+- Yang |  | thần chi phối mùa màng, bệnh tật, đời sống | K1
+- Thần Lúa | Yeang Sarì | gắn với lễ nông nghiệp quan trọng nhất | K1
+- Làng của người chết | goong kieesk chók | nơi hồn người chết ở | K1,K18
+- Thờ tổ tiên | vaha |  | K1
+- Tết H'tend | H'Tend, htend | Tết năm mới | K1,K28
+-- Cây nêu |  | dựng ngày Tết | K28
+-- Lễ tẩy uế nhà và làng |  |  | K28
+-- Lễ cúng trâu |  |  | K28
+- Lễ mừng thu hoạch |  |  | K1
+- Lễ đặt tên |  | khi trẻ đầy tháng | K18
+- Buộc chỉ cổ tay cô dâu chú rể |  | trong lễ cưới | K18
+- Cúng bánh nếp cho người chết |  |  | K18
+- Thầy cúng địa phương |  |  | K18
+- Chết xấu chôn xa làng |  | người chết do tai nạn | K18
+- Kiêng thăm mộ sau lễ hậu tang |  | trừ khi thầy cúng gọi | K18
+### Thổ |  |  | K12,K13
+- Thần Đất |  |  | K13
+- Thần Sông |  |  | K13
+- Hồn lúa |  |  | K13
+- Vía trâu |  | nguồn gọi là thần trâu | K13
+- Lễ gieo hạt |  |  | K13
+- Lễ cúng hồn lúa trước khi gặt |  |  | K13
+- Lễ tạ ơn |  |  | K13
+- Lễ cơm mới |  |  | K12,K13
+- Lễ cúng vía trâu |  |  | K13
+- Thầy cúng của làng |  |  | K13
+- Gieo đồng tiền |  | bói vụ mùa năm sau | K13
+- Kiêng gieo hạt ngày gà, ngày chuột |  |  | K13
+- Kiêng ăn gạo mới trước khi cúng tổ tiên |  |  | K13
+- Quàn người chết nhiều tuần, nhiều tháng |  | có làm cỗ, mổ trâu | K12
+### La Chí |  |  | K11
+- Nữ thần của trẻ sơ sinh | mieng pho |  | K11
+- Ma đói |  | ám người sắp chết | K11
+- Lễ cúng trâu cho người chết | ni khung | 7 tháng hoặc 1 năm sau khi mất | K11
+- Dắt trâu quanh mộ ngày thứ 13 |  |  | K11
+- Người giữ trống chiêng dòng họ | Po mia nhu | trông việc cúng của dòng họ | K11
+- Bàn thờ ba bậc và hai bậc |  |  | K11
+- Cúng dòng họ có trống chiêng |  |  | K11
+- Lễ đặt tên |  |  | K11
+- Bói gạo và trứng |  | để đặt tên | K11
+- Chọn bố mẹ nuôi bằng chỉ đỏ |  | đặt chỉ đỏ trên bát nước | K11
+- Gọi hồn cho trẻ sơ sinh hay khóc |  |  | K11
+- Buộc chỉ cổ tay trẻ sơ sinh |  |  | K11
+- Thầy bói |  | xem bệnh do ma nào ám | K11
+- Lễ tháng Bảy |  | lễ lớn nhất trong năm | K11
+- Kiêng người goá vợ cúng bàn thờ |  |  | K11
+- Kiêng để quan tài gần nhà có người ốm |  |  | K11
+### Pà Thẻn |  |  | K9,K10,K28
+- Thần cao nhất trên trời | Po di pa |  | K10
+- Ngọc Hoàng |  |  | K10
+- Long Vương |  |  | K10
+- Thần Đất và thần Rừng |  |  | K10
+- Thần Mặt trời |  |  | K10
+- Thần Lửa |  | cúng trong lễ Nhảy lửa | K28
+- Thần Lúa, thần Mưa |  |  | K9
+- Ma sâu bọ |  |  | K10
+- Mười hai hồn |  |  | K9
+- Lính địa ngục |  |  | K9
+- Thầy cúng cao tay | Tao | thầy có nhiều kinh nghiệm | K10
+- Cúng ma sâu bọ | i po le |  | K10
+- Lễ cơm mới | no xi |  | K10
+- Lễ chọn đất làm nương |  | dựa vào điềm và giấc mơ | K10
+- Lễ gieo hạt |  |  | K10
+- Lễ cầu mưa |  |  | K10
+- Tranh giấy màu để thờ | do quo |  | K9
+- Cúng nhà mới và nhóm lửa đầu |  |  | K9
+- Lễ đặt tên con trai |  |  | K9
+- Cây đuổi sâu bọ | con loong ca | cây thuốc trồng ở nương | K10
+- Kiêng bắt cua, rùa |  | coi là hiện thân của Long Vương | K10
+- Kiêng gieo ngày chuột, ngày hổ, ngày mèo |  | cũng tránh ngày giỗ | K10
+- Điềm xấu khi đi chọn nương |  | gặp rắn, chim, gà hay lợn chết | K10
+- Mộng xấu khi chọn đất |  | thấy gạo trắng, khói, nước mắt | K10
+### Ngái |  |  | K5
+- Táo quân |  | tiễn 23 tháng Chạp, đón đêm giao thừa | K5
+- Lễ Kỳ yên | Ky Yen | cầu mưa thuận, mùa tốt, yên lành | K5
+- Hoá vàng |  | mùng 3 hoặc 4 Tết, tiễn tổ tiên | K5
+- Cây nêu |  | dựng ở sân ngày Tết | K5
+- Lễ mừng nhà mới |  | rước bát hương, mời tổ tiên | K5
+- Xông đất |  | người khách đầu năm mang may mắn | K5
+- Thầy cúng |  | làm lễ nhà mới | K5
+- Lễ đặt tên |  | ông nội hoặc bà đặt | K5
+- Xem tuổi vợ chồng chọn đất, hướng nhà |  |  | K5
+- Chọn ngày động thổ |  |  | K5
+- Chôn nhau thai trong ống tre |  |  | K5
+- Cành lá xanh treo cửa sau sinh |  | bảy ngày con trai, chín ngày con gái | K5
+- Kiêng của người mang thai |  | tránh một số món ăn và việc làm | K5
+-- Không bước qua sừng trâu, không vào chuồng trâu |  |  | K5
+-- Không đi cửa chính, không ngồi trên củi |  |  | K5
+-- Không ăn thịt trâu, chó, dê, ốc, cá không vảy |  |  | K5
+- Kiêng ngày mùng một Tết |  | không sát sinh, quét nhà, xin lửa, xin nước | K5
+### Si La |  |  | K4
+- Trưởng họ hành lễ | A Lu Lu Co i Ai | lo cúng tổ tiên, cưới, tang | K4
+- Thầy cúng bản | Mu phe | dân bản cử, chọn ngày cúng bản | K4
+- Ba thần bếp |  | ba hòn đá kê bếp chính | K4
+- Lễ cơm mới |  | trưởng họ cúng | K4
+- Cúng Tết của trưởng họ |  | tháng Chạp | K4
+- Ngày kiêng của bản | mia lo lo | tháng Hai, trước khi gieo hạt | K4
+-- Cấm người lạ vào bản, vào nhà |  |  | K4
+-- Cấm nấu sóc, chim, cá trên bếp |  | chỉ nướng trong ống tre hoặc lá | K4
+- Tiễn hồn về Mường U |  | đất tổ ở Thượng Lào | K4
+- Gọi hồn người sống sau khi chôn |  | sợ hồn đi theo người chết | K4
+- Hình nhân đan tre để ở nghĩa địa |  |  | K4
+- Chiếu tang bảy ngày, chín ngày |  | nam bảy, nữ chín | K4
+- Thay lửa bếp |  | tắt bếp, bỏ tro, nhóm lửa mới | K4
+- Cúng trưởng họ đã mất ba năm liền |  | người kế nhiệm cúng | K4
+- Lễ vật thịt sóc, cua, cá bống, khoai sọ |  |  | K4
+### Rơ Măm |  |  | K7,K19
+- Hồn của mọi sinh vật | Jang | hồn còn ở trong thân thì khoẻ | K19
+- Giàng |  | thần được cúng ở nhà rông | K7
+- Hồn lúa |  | được rước về nhà | K7,K19
+- Ma dữ bắt hồn |  | bắt Jang của người chết | K19
+- Nghi thức trong lễ mở cửa kho lúa |  |  | K7,K19
+-- Hạ Giàng |  |  | K7
+-- Rửa Giàng |  | rửa vật thiêng bằng rượu pha lá rừng | K7
+-- Ngọn lửa thần trên miệng ghè |  | lấy lửa về từng bếp | K7
+-- Bắc cầu cho hồn lúa |  | cầu tượng trưng | K19
+-- Dựng ba cây nêu |  | dài ngắn theo con vật hiến sinh | K7
+-- Đâm trâu |  |  | K19
+-- Rước đầu trâu vào nhà rông |  |  | K19
+-- Té nước |  |  | K19
+-- Ngày ăn đầu trâu |  | ngày cuối lễ | K7
+- Gọi hồn về |  | khi hồn lìa người | K19
+- Lễ công nhận trẻ một tháng tuổi |  |  | K19
+- Cà răng | cưa răng | lễ trưởng thành, nay đã bỏ | K19
+- Lễ bỏ mả |  |  | K7
+- Mừng nhà rông mới |  |  | K7
+- Lễ trỉa lúa |  |  | K7
+- Già làng chủ tế |  |  | K7,K19
+- Kiêng đặt tên trùng người trong làng |  |  | K19
+- Kiêng lập nghĩa địa phía đông |  |  | K19
+- Kiêng chôn người chết quay mặt vào làng |  |  | K19
+- Kiêng sinh con trong nhà |  |  | K19
+- Kiêng của người mang thai |  | không vào rừng, qua nghĩa địa, dự tang | K19
+### Mạ |  |  | K22
+- Chủ gia đình lớn lo nghi lễ | Po hiu |  | K22
+- Trưởng làng | Knang bon |  | K22
+- Người chủ rừng | Tom bri |  | K22
+- Lễ tạ tội thần linh |  | khi có ngoại tình | K22
+- Cấm lấy người cùng huyết thống | nao |  | K22
+### Lự |  |  | K21
+- Ma bản | phi ban |  | K21
+- Ma mường | phi muong |  | K21
+- Ma nhà | phi huon |  | K21
+- Lễ xin thần tha lỗi và phù hộ |  |  | K21
+- Tang lễ tiễn hồn về cõi vĩnh hằng |  |  | K21
+- Đổi tên sau bệnh nặng hoặc tai nạn |  |  | K21
+### Lô Lô |  |  | K20,K28
+- Tổ tiên gần | duy khe | ba đến năm đời | K20
+- Tổ tiên xa | po xi | trên bốn, năm đời | K20
+- Ma nhà |  | chỉ gia trưởng được cúng | K20
+- Thần ở rừng và vườn quanh nhà |  |  | K20
+- Bàn thờ người chết vì tai nạn | khoan ly | chỉ chủ nhà được lau dọn | K20
+- Trưởng chi họ chủ lễ | thau chu | người cao tuổi | K20
+- Cúng duy khe khi ốm đau, tai nạn |  |  | K20
+- Rằm tháng Bảy |  | ngày của người chết | K20
+- Múa tang ba đến năm ngày |  |  | K20
+- Con rể đeo túi vải đựng sọ gỗ |  | trong đám tang | K20
+- Con rể ném nắm đất đầu tiên |  |  | K20
+- Lễ mừng nhà mới |  | thầy cúng khấn, đập và nấu quả bầu | K28
+### Pu Péo |  |  | K8
+- Lễ cơm mới |  |  | K8
+- Lễ xin dâu lần đầu | xe tham pu | đi thăm cô dâu | K8
+- Lễ đính hôn | kham chung |  | K8
+- Lễ báo trước khi đón dâu | xe xa |  | K8
+- Tên lúc sơ sinh | ni lac |  | K8
+- Tên thứ hai khi lớn | ni su |  | K8
+- Lễ đặt tên |  |  | K8
+- Bài khấn tiễn hồn |  | thầy đọc trong tang lễ | K8
+- Ba hòn đá đặt trên mộ |  |  | K8
+- Rửa bằng lửa và nước khi đưa tang về |  |  | K8
+- Cất dụng cụ đào huyệt ba ngày ở chuồng gia súc |  | rồi mới đem vào nhà | K8
+- Chôn nhau thai dưới giường hoặc treo trong rừng |  |  | K8
+- Kiêng đặt tên trẻ trùng người trong họ |  |  | K8
+- Kiêng cưới trong ba năm tang cha mẹ |  |  | K8
+### Sán Dìu |  | theo nghiên cứu ở Đồng Hỷ, Thái Nguyên | K6
+- Ma lành | hén cúi |  | K6
+- Bà mụ | nam mu |  | K6
+- Thần cửa | sẩn món |  | K6
+- Thổ địa |  |  | K6
+- Táo quân | chạo kun |  | K6
+- Phật Bà Quan Âm |  |  | K6
+- Tam Bảo |  | Phật, Pháp, Tăng | K6
+- Tam Thanh |  | Thượng Thanh, Thái Thanh, Ngọc Thanh | K6
+- Tổ sư |  |  | K6
+- Lưu Thiện đại vương |  |  | K6
+- Bà chúa Sơn Lâm |  |  | K6
+- Miếu Bạc đại vương |  |  | K6
+- Xuất Thành đại vương |  |  | K6
+- Quý Minh đại vương |  |  | K6
+- Lính Binh đại vương |  |  | K6
+- Hà Bá |  |  | K6
+- Ngọc Hoàng |  |  | K6
+- Sơn thần |  |  | K6
+- Ma gia trạch |  | ma tổ tiên từ đời thứ năm | K6
+- Thầy cúng |  |  | K6
+-- Tù và |  | đồ hành nghề | K6
+-- Ấn tín |  | đồ hành nghề | K6
+-- Lềnh pài |  | đồ hành nghề | K6
+-- Thẻ xin âm dương |  | đồ hành nghề | K6
+-- Não bạt |  | đồ hành nghề | K6
+- Ông chủ nhang |  |  | K6
+- Cúng mụ |  | cha mẹ, người trông trẻ không ăn mâm cúng | K6
+- Lễ đầy tháng |  |  | K6
+- Lễ ra đồng |  | chưa làm lễ thì không xuống đồng | K6
+- Lễ hạ điền |  |  | K6
+- Lễ thượng điền |  |  | K6
+- Lễ cơm mới |  | kiêng chan canh khi ăn | K6
+- Cắm cờ ngũ sắc |  |  | K6
+- Lễ kỳ yên |  |  | K6
+- Lễ giải hạn |  |  | K6
+- Lễ tạ lỗi Táo quân |  |  | K6
+- Yểm bùa, niệm thần chú |  |  | K6
+- Xin sỏi đá của Hà Bá |  |  | K6
+- Gõ chuồng gọi tên vật nuôi |  |  | K6
+- Thanh minh | Sênh minh triệt | kiêng lấy nước giếng | K6
+- Sinh nhật trâu |  | mồng 8 tháng Tư | K6
+- Đoan ngọ | Ngủ nhọt triệt |  | K6
+- Vu lan | Shiết nhọt sịp slị triệt | kiêng ra đồng | K6
+- Đông chí |  |  | K6
+- Sinh dữ, tử lành | Slang slộc slỉ hảo | nhà mới sinh không dự bữa cơm mới | K6
+- Kiêng ăn thịt trâu |  |  | K6
+- Kiêng nấu thịt chó ở bếp thờ ông Táo |  |  | K6
+- Con rể thờ bố mẹ vợ |  |  | K6
+### Xtiêng |  |  | K23
+- Yang Lieng |  |  | K23
+- Thần Mặt trời, Mặt trăng |  |  | K23
+- Thần Gió, Mưa, Sấm, Chớp |  |  | K23
+- Thần Núi |  |  | K23
+- Anh hùng tổ tiên Dieng |  | nhân vật truyền thuyết | K23
+- Thầy pháp của làng | prak | Bù Đek thường là nữ, Bù Lơ là nam | K23
+- Lễ chọn đất làm rẫy | pol-nong |  | K23
+- Lễ cầu mùa | broh-ba |  | K23
+- Lễ cơm mới | pu ba khieu |  | K23
+- Quay đầu trâu |  | nghi thức trong lễ đâm trâu | K23
+- Lễ vòng đời |  | sinh, đầy tháng, đầy năm, đặt tên | K23
+### Giáy |  |  | K24,K28
+- Bà mụ |  | nữ thần nặn hình và che chở trẻ | K24
+- Ngọc Hoàng và các tiên |  | gắn với hội Roóng poọc | K28
+- Cúng bà mụ trước khi sinh |  |  | K24
+- Lễ đầy tháng |  | khấn tổ tiên, đặt tên | K24
+- Tang lễ năm đến bảy ngày |  |  | K24
+- Kiêng khi chịu tang |  | không vui chơi, ăn quá no, nằm giường | K24
+- Kiêng của người mang thai |  | nhất là lần đầu | K24
+- Người hành lễ |  |  | K24
+-- Thầy cúng |  |  | K24,K28
+-- Bà đồng, ông đồng |  |  | K24
+-- Thầy bói |  |  | K24
+- Ném còn qua vòng |  | trong hội Roóng poọc | K28
+### Cơ Tu |  |  | K17
+- Ma lúa, hồn lúa |  |  | K17
+- Ma làng |  |  | K17
+- Mẹ lúa |  | vợ chủ nhà, lo việc cúng lúa | K17
+- Già làng |  |  | K17
+- Lễ mở đầu vụ rẫy |  |  | K17
+- Lễ thu hoạch |  |  | K17
+- Lễ mở kho lúa |  |  | K17
+- Cúng ma lúa bằng gà, nước, cành quả rừng |  |  | K17
+- Lễ chung của làng ở gươl | guol | nhà chung của làng | K17
+- Đâm trâu trước gươl |  |  | K17
+- Lễ xin trời đất tha tội ngoại tình |  |  | K17
+- Lễ cầu yên cho làng |  | sau khi có ngoại tình | K17
+- Bôi máu lợn lên trán |  |  | K17
+- Kiêng theo dòng họ |  |  | K17
+-- Họ Zo-ram |  | không ăn thịt chó | K17
+-- Họ Ara |  | không ăn thịt gấu | K17
+-- Họ A lang |  | không ăn cây rừng ha-lang | K17
+- Kiêng tiếp khách mùa gặt |  | ba đến sáu ngày | K17
+- Kiêng ăn thịt lợn rừng mùa gặt |  |  | K17
+- Kiêng ngủ quay đầu về bếp |  |  | K17
+- Kiêng lên rẫy ngay sau ngày lễ thu hoạch |  |  | K17
+### Gié Triêng |  |  | K15
+- Lễ cưới nắm gà | Bla | cô dâu chú rể đặt tay lên con gà | K15
+- Lễ cưới lần hai | Tava | chia thịt lợn | K15
+- Lễ ra mắt họ hàng | Talu |  | K15
+- Lễ củi của cô dâu | loong | phun rượu lên củi, cầu sức khoẻ | K15
+- Lễ rời nhà rông | Cheo Yeng | đôi vợ chồng về ở với cha mẹ | K15
+- Lễ nhận trẻ vào dòng họ | wieuli |  | K15
+- Mổ trâu xin thần tha tội |  | khi con sinh sớm hơn chín tháng | K15
+- Tục săn đầu | tuc san dau | tục xưa đã bỏ, có nơi thay bằng tượng gỗ | K15
+### Chơ Ro |  |  | K16
+- Thần Rừng | Cho Yang bri |  | K16
+- Thần Lúa | Yang pa |  | K16
+- Trưởng làng chủ lễ | Kuang Nomtom bri |  | K16
+- Lễ tạ tội thần linh |  | người phạm lỗi dâng lễ | K16
+- Kiêng lời nói, việc làm xúc phạm thần |  |  | K16
+### Tà Ôi |  |  | K14
+- Lễ Pay Ploh | Pay Ploh |  | K14
+- Lễ nhóm bếp của nàng dâu |  | sau lễ mới được làm việc nhà chồng | K14
+- Cưa sáu răng cửa |  | lễ trưởng thành | K14
+- Xâu tai |  |  | K14
+- Xăm mình |  |  | K14
+- Cải táng về khu mộ chung | Trap Cunui |  | K14
+- Thầy cúng |  | giao tiếp với thần, chữa bệnh, đuổi ma | K14
+### Lào |  |  | K29
+- Ông mon | ong mon | chữa theo tín ngưỡng | K29
+- Tổ nghề của ông mon | phi mot |  | K29
+- Lễ Kin Pang | Kin pang | ông mon cúng tổ nghề, tháng Ba hoặc Tư | K29
+- Múa vòng | lam vong | múa trong Kin Pang | K29
+- Nhà sư làm lễ hoả táng | chau hua |  | K29
+- Trưởng bản lo việc tâm linh | chau ban |  | K29
+- Lễ hoả táng trưởng bản |  |  | K29
+- Nhà tạm trước khi về nhà mới | phan | giữ lửa đêm đầu | K29
+- Lễ cúng ở chùa |  | cầu mùa, cầu yên | K29
+- Kiêng kỵ riêng của từng họ |  |  | K29
+### Phù Lá |  |  | K26
+- Thầy cúng đại diện bản | Apo | cũng phân xử theo luật tục | K26
+- Lễ tiễn hồn sau tang 13 ngày |  |  | K26
+- Tảo mộ Tết năm thứ ba |  |  | K26
+- Ngành nhỏ cúng thịt chua, ngành lớn cúng thịt tươi |  |  | K26
+- Lễ tạ lỗi bằng gà hoặc lợn và rượu |  |  | K26
+### La Hủ |  |  | K25
+- Thần Đất |  | cúng trong lễ bản | K25
+- Mười hai hồn |  |  | K25
+- Cúng bản ngày hổ tháng Tư |  |  | K25
+- Gọi hồn cho người ốm |  |  | K25
+- Lễ dạm ngõ | Na Nhi |  | K25
+- Lễ đính hôn | Da mi do do |  | K25
+- Lễ cưới | da ma xi |  | K25
+- Bắn súng đuổi tà trong đám tang |  |  | K25
+- Người khiêng quan tài bước qua lửa |  |  | K25
+- Kiêng chôn ngày hổ, giờ trưa |  |  | K25
+- Kiêng hát trong đám tang |  |  | K25
+- Kiêng rượu, thịt trên mâm cúng |  | nhóm La Hủ trắng | K25
+### Ơ Đu |  |  | K27
+- Hồn gốc | mee dlung | ở đỉnh đầu | K27
+- Hồn thứ hai | mee neo | ở thân xác và nghĩa địa | K27
+- Ma nhà | bua ding | ở bàn thờ ma nhà | K27
+- Cúng trời đất |  | bằng trâu và lợn | K27
+- Lễ đón tiếng sấm | Cham phtroong tr'may | ngày sấm đầu năm | K27
+- Lễ ghép vía đôi vợ chồng |  | trước bàn thờ ma nhà | K27
+- Lăn xôi lên tóc, buộc chỉ cổ tay |  | cho vợ chồng mới | K27
+- Lễ đặt tên |  | sau khi trẻ tròn một tuổi | K27
+### Brâu |  |  | K2
+- Thần Trời | A Răk Kre | người Kinh gọi là Pa Xây | K2
+- Thần Nước | A Răk Đạc | cúng bằng gà, hoặc bè nứa và heo | K2
+- Thần Núi | A răk Vôi |  | K2
+- Thần Đèo | Pôi Pum |  | K2
+- Thần Đất | Pibre |  | K2
+- Thần Mưa | Kre Mưr |  | K2
+- Thần Gió | Kà jưu |  | K2
+- Thần chiêng Tha | Har dzư |  | K2
+- Ma ngoài đường | Kết briềng | người chết xấu | K2
+- Ma chết đường chết chợ | Kết mì mị |  | K2
+- Ma nghĩa địa | Mường kdoọc |  | K2
+- Ma bến nước |  |  | K2
+- Ma hòn đá |  |  | K2
+- Ma rừng |  |  | K2
+- Ma nhà |  |  | K2
+- Ma ông bà cố |  |  | K2
+- Chiêng Tha |  |  | K2
+- Chiêng Goong |  |  | K2
+- Gậy cấm kỵ | ka chooay |  | K2
+- Mâm cúng | Ktộ |  | K2
+- Thầy cúng |  |  | K2
+- Thầy bói |  |  | K2
+- Cúng chữa bệnh | Hà noi |  | K2
+- Cúng Bò púc | Bò púc |  | K2
+- Lễ cầu may |  |  | K2
+- Lễ cầu con |  |  | K2
+- Lễ nhập làng |  |  | K2
+- Lễ mừng nhà rông mới |  |  | K2
+- Chọn đất lập làng |  |  | K2
+- Lễ đâm trâu |  | trả nợ Yang | K2
+- Bài khóc thương trâu |  |  | K2
+- Cúng đuổi bệnh dịch |  | có cổng chào riêng | K2
+- Đuổi ma bằng gà đen, chó đen |  |  | K2
+- Gọi hồn người ốm bằng tổ kiến |  |  | K2
+- Buộc vải đỏ cho người bệnh |  |  | K2
+- Mộng báo điềm |  |  | K2
+- Kiêng làng |  | đóng cổng làng | K2
+- Bỏ làng, đốt nhà khi có chết xấu |  |  | K2
+- Kiêng ớt, rượu, muối trước khi gieo trỉa |  |  | K2
+- Kiêng phát rẫy khi nghe chim kêu krúc krúc |  |  | K2
+- Kiêng phát rẫy nơi dây rừng quấn thân cây |  |  | K2
+- Kiêng luân canh ngược dòng suối |  |  | K2
+### Kháng |  |  | K3
+- Kiêng ăn thịt hổ, mèo |  | họ Quàng | K3
+- Kiêng ăn thịt dúi |  | họ Coong | K3
+- Kiêng ăn thịt chim yểng |  | họ Yoong | K3
+- Kiêng ăn rau p'ac cút |  | họ Cút | K3
+- Kiêng gõ, đập lên đầu |  | nơi hồn ở | K3
+- Lễ gọi hồn |  |  | K3
+### Ba Na, Gia Rai, Ê Đê, Xơ Đăng, Mnông |  | nguồn nói chung năm dân tộc | K28
+- Thần Lúa |  | cúng trong lễ cơm mới mùa xuân | K28
+- Thần Nước |  | cúng cầu nguồn nước trong sạch | K28
+? Ra Glai, Chu Ru, Co, Bru - Vân Kiều, Chứt, Bố Y, Cống, Xinh Mun, La Ha | chưa mở trang riêng nên chưa bổ sung; có địa chỉ sẵn trên vietnamlawmagazine.vn cho Chu Ru 4207 và 4300, Cống 4201, Xinh Mun 4274 và 4222, La Ha 4204, Bố Y 4176, Chứt 4313
+? da-ah, kun trung, gumbrung, grung, huntre | loại kiêng kỵ trong K2 dẫn Baird, chưa rõ có đúng của người Brâu và nghĩa là gì
+? Haambung, Haambing, Kđoođinh, Kđoođaa, Thao Pratii | tên trong K2, chưa rõ là thần hay nhân vật
+? Soók rook sơng cà dọc, Bờm Sook rook, Brăk Can Thôông | tên lễ trong K2, chưa rõ nghĩa
+! https://vjol.info.vn/TCKH-DHH/article/view/49560 | lỗi máy chủ khi mở (lễ cúng trâu, cúng bến nước của người Hrê)

@@ -1,0 +1,8 @@
+// node soi.js <k> [thư mục ra]: xuất mọi hình svg của bộ <k> ra png, báo chữ tràn khung (ước lượng)
+const fs=require("fs"),cp=require("child_process"),path=require("path");const D=path.join(__dirname,"..");const {nap}=require("../../kiem-bai.js");
+const k=process.argv[2],o=process.argv[3]||"/tmp/soi-"+k;fs.mkdirSync(o,{recursive:true});const r=nap(D,k);let n=0;const S=[];
+(function di(x,p){if(typeof x==="string"){if(/^\s*<svg/.test(x)&&!S.some(s=>s[1]===x))S.push([p,x])}else if(x&&typeof x==="object")for(const q in x)di(x[q],p+"."+q)})(r.w.BAI,"b");
+for(const [p,s] of S){n++;const vb=s.match(/viewBox=["\x27]([\d.\- ]+)/)[1].split(" ").map(Number);const f=o+"/"+n+".svg";fs.writeFileSync(f,s.includes("xmlns=")?s:s.replace("<svg","<svg xmlns=\"http://www.w3.org/2000/svg\""));
+for(const m of s.matchAll(/<tspan x="([\d.]+)"[^>]*>([^<]*)</g)){const t=s.slice(0,m.index).match(/<text[^>]*>(?![\s\S]*<text)/);if(!t)continue;const fs2=+(t[0].match(/font-size="([\d.]+)/)||[0,11])[1],w=m[2].length*fs2*0.54,a=(t[0].match(/text-anchor="(\w+)/)||[0,"start"])[1],x=+m[1],l=a=="middle"?x-w/2:a=="end"?x-w:x,e=l+w;if(l<vb[0]-2||e>vb[0]+vb[2]+2)console.log("CÓ THỂ TRÀN hình",n,m[2].slice(0,50))}
+try{cp.execFileSync("python3",["-c","import cairosvg,sys;cairosvg.svg2png(url=sys.argv[1],write_to=sys.argv[2],output_width=620,background_color='white')",f,o+"/"+n+".png"],{stdio:"pipe"})}catch(e){console.log("LỖI SVG",n,String(e.stderr).split("\n").slice(-2).join(" "))}}
+if(n)cp.execSync("convert "+Array.from({length:n},(_,i)=>o+"/"+(i+1)+".png").join(" ")+" -append -resize 460x -quality 80 "+o+"/tat-ca.jpg 2>/dev/null; cd "+o+" && convert tat-ca.jpg -crop 460x1500 +repage trang-%d.jpg");console.log(n,"hình →",o,"xem trang-*.jpg");

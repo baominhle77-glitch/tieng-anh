@@ -1,0 +1,882 @@
+URL https://en.wikipedia.org/wiki/List_of_Sufi_orders
+TÊN TRANG Danh sách dòng Sufi
+Qadiriyya
+Qadiri-Barkati
+Razawiyya = Razawiyyah
+Qadiri-Mukhtari
+Sarwari Qadiri
+Kasnazani
+Qudusiyah
+Rifa'i
+Badawiyya = Badawiyyah
+Alwaniyya
+Suhrawardiyya
+Makhdumiyya
+Zayniyya
+Jalali
+Ziya'iyya
+Chishtiyya
+Chishti Nizami = Chishtiyya-Nizamiyya
+Chishti Sabiri = Chishtiyya-Sabiriyya
+Chishti Khizri = Chishtiyya-Khizriya
+Kubrawiyya
+Firdawsiyya
+Ashrafiyya
+Ya'qubiyah
+Hamadhaniyya
+Noorbakshia
+Naqshbandiyya
+Mujaddidiyya = Naqshbandiyya-Mujaddidiyya
+Khalidiyya = Naqshbandiyya-Khalidiyya
+Abul Ulai = Naqshbandiyya-Abul Ulai
+Saifia
+Haqqaniyya
+İsmailağa
+Süleymancılar
+Khwajagan
+Khufiyya
+Jahriyya
+Shadhiliyya
+Darqawiyya
+Wafa'iyya
+Dasuqiya-Burhaniya
+Zarruqiyya
+Arusiyya
+Alawiyya (Bắc Phi) = Alawiyya
+Isawiyya
+Nasiriyya
+Hansaliyya
+Karzaziyya
+Karkariya
+Hazmiriyya
+Jilala
+Madyaniyya
+Maryamiyya
+Murabitun
+Tijaniyya
+Hamallayya
+Sanusiyya
+Khalwatiyya
+Gulshani
+Jerrahi
+Nur Ashki Jerrahi
+Nasuhi
+Rahmaniyya
+Sunbuli
+Ussaki
+Sammaniyya
+Jelveti
+Bayramiye
+Zahediyya
+Yasawiyya = Yasawiyyah
+Mevlevi
+Bektashi
+Hurufiyya
+Ba 'Alawiyya
+Amoudiyya
+Ni'matullahi = Nimatullahi
+Safaviyya
+Mouride = Muridiyya
+Layene
+Galibi = Galibi Order
+Idrisiyya
+Salihiyya
+Khatmiyya
+Marufi
+Madariyya
+Maizbhandari = Maizbhandaria
+Malamatiyya
+Rishi = Rishi order
+Shattariyya
+Uwaisi
+Zahabiya
+Akbariyya
+Azeemiyya
+Fultali
+Jaririya
+Roshani = Roshani movement
+Adawiyya
+Qalandariyya
+Dar-ul-Ehsan
+Dòng Inayati = Inayati Order
+Sufi Ruhaniat Quốc tế = Sufi Ruhaniat International
+Sufi Tái định hướng = Sufism Reoriented
+Đường Sufi = The Sufi Way
+Trường Beshara (Chisholme) = Chisholme Institute
+Bawa Muhaiyaddeen = Bawa Muhaiyaddeen Fellowship
+Quỹ Idries Shah = The Idries Shah Foundation
+Qadiriyya = Qadiriyya
+Qadiri-Barkati = Qadiri-Barkati
+Qadiri-Mukhtari = Qadiri-Mukhtari
+Sarwari Qadiri = Sarwari Qadiri
+Naqshbandiyya = Naqshbandiyya
+Mujaddidiyya = Mujaddidiyya
+Khalidiyya = Khalidiyya
+Haqqaniyya = Haqqaniyya
+Süleymancılar = Süleymancılar
+İsmailağa = İsmailağa
+Jahriyya = Jahriyya
+Khufiyya = Khufiyya
+Khwajagan = Khwajagan
+Chishtiyya = Chishtiyya
+Nizamiyya = Chishti-Nizami
+Sabiriyya = Chishti-Sabiri
+Suhrawardiyya = Suhrawardiyya
+Shadhiliyya = Shadhiliyya
+Darqawiyya = Darqawiyya
+Alawiyya = Alawiyya
+Wafa'iyya = Wafa'iyya
+Zarruqiyya = Zarruqiyya
+Maryamiyya = Maryamiyya
+Rifa'iyya = Rifa'iyya
+Kubrawiyya = Kubrawiyya
+Firdawsiyya = Firdawsiyya
+Hamadaniyya = Hamadaniyya
+Noorbakshia = Noorbakshia
+Khalwatiyya = Khalwatiyya
+Jerrahi = Jerrahi
+Sunbuli = Sunbuli
+Ussaki = Ussaki
+Gulshani = Gulshani
+Rahmaniyya = Rahmaniyya
+Sammaniyya = Sammaniyya
+Mevlevi = Mevlevi
+Bektashi = Bektashiyya
+Yasaviyya = Yasaviyya
+Tijaniyya = Tijaniyya
+Sanusiyya = Sanusiyya
+Mouride = Muridiyya
+Layene = Layene
+Ni'matullahi = Nimatullahi
+Safaviyya = Safaviyya
+Dahabiyya = Zahabiya
+Badawiyya = Badawiyyah
+Burhaniyya = Dasuqiya-Burhaniya
+Ba 'Alawiyya = Ba 'Alawiyya
+Shattariyya = Shattariyya
+Madariyya = Madariyya
+Maizbhandaria = Maizbhandaria
+Isawiyya = Aissawa
+Idrisiyya = Idrisiyya
+Khatmiyya = Khatmiyya
+Salihiyya = Salihiyya
+Bayramiye = Bayramiye
+Jelveti = Jelveti
+Galibi = Galibi Order
+Kasnazani = Kasnazani
+Akbariyya = Akbariyya
+Uwaisi = Uwaisi
+Azeemiyya = Azeemiyya
+Rishi = Rishi order
+Roshani = Roshani movement
+Qalandariyya = Qalandariyya
+Malamatiyya = Malamatiyya
+Dòng Inayati = Inayati Order
+Sufi Ruhaniat = Sufi Ruhaniat International
+Sufism Reoriented = Sufism Reoriented
+Con đường Sufi = The Sufi Way
+Trường Beshara = Chisholme Institute, Beshara School
+Quỹ Idries Shah = The Idries Shah Foundation
+Murabitun = Murabitun
+Bawa Muhaiyaddeen = Bawa Muhaiyaddeen Fellowship
+Subud = Subud
+Hahiya = Hahiya
+Jilvatiyya = Jilvatiyya
+Haqqani Anjuman = Haqqani Anjuman
+
+URL https://en.wikipedia.org/wiki/Shinto_sects_and_schools
+TÊN TRANG Shinto sects and schools
+Lưỡng Bộ Thần đạo = Ryōbu Shintō
+Sơn Vương Thần đạo = Sannō Shintō
+Tam Luân lưu Thần đạo = Miwa-ryū Shintō
+Ngự Lưu Thần đạo = Goryū Shintō
+Vân Truyền Thần đạo = Unden Shintō
+Pháp Hoa Thần đạo = Hokke Shintō
+Thái Tử lưu Thần đạo = Taishi-ryū Shintō
+Linh Tông Thần đạo = Reisō Shintō
+Canh Thân (Koshin) = Kōshin
+Bạch Xuyên Thần đạo = Hakke (Shirakawa) Shintō
+Y Thế Thần đạo = Ise (Watarai) Shintō
+Cát Điền Thần đạo = Yoshida Shintō
+Thổ Ngự Môn Thần đạo = Tsuchimikado Shintō
+Kỵ Bộ Thần đạo = Inbe Shintō
+Quất gia Thần đạo = Kikke Shintō
+Vật Bộ Thần đạo = Mononobe Shintō
+Đối Mã Thần đạo = Tsushima Shintō
+Ô Truyền Thần đạo = Uden Shintō
+Sơn Ấm Thần đạo = Yamakage Shintō
+Gia truyền Thần đạo = Kaden Shintō
+Thùy Gia Thần đạo = Suika Shintō
+Lý Đương Tâm Địa Thần đạo = Ritō Shinchi Shintō
+Chính Thân Đinh Thần đạo = Ōgimachi Shintō
+Cát Xuyên Thần đạo = Yoshikawa Shintō
+Hắc Trụ giáo = Kurozumikyō
+Kim Quang giáo = Konkōkyō
+Thiên Lý giáo = Tenrikyō
+Phù Tang giáo = Fuso-kyo
+Thực Hành giáo = Jikkō kyō
+Ngự Nhạc giáo = Ontakekyō
+Xuất Vân Đại Xã giáo = Izumo Ōyashirokyō
+Khế giáo = Misogikyō
+Thần Lý giáo = Shinrikyo
+Thần Tập giáo = Shinshūkyō
+Thần đạo Tu Thành phái = Shinto Shusei-ha
+Thần đạo Đại giáo = Shintō Taikyō
+Thần đạo Đại Thành giáo = Shintō Taiseikyō
+Ananai giáo = Ananaikyō
+Bạch Quang Chân Hoành hội = Byakkō Shinkōkai
+Sinh Trưởng chi Gia = Seichō no Ie
+Thế giới Cứu Thế giáo = Sekai Kyūseikyō
+Thần Từ Tú Minh hội = Shinji Shūmeikai
+Thế giới Chân Quang = Sekai Mahikari Bunmei Kyōdan
+Sùng giáo Chân Quang = Sūkyō Mahikari
+Sinh Minh giáo = Seimeikyō
+Cứu Thế Chủ giáo = Kyūseishukyō
+Tự Vi Đường = Jieidō
+Cứu chi Quang = Sukui no Hikari Kyōdan
+Honmichi
+Honbushin
+Ōkanmichi
+Kami Ichijōkyō
+PL Giáo đoàn = PL Kyōdan
+Thiên Chiếu Hoàng Đại Thần Cung giáo = Tenshō Kōtai Jingūkyō
+Thiện Lân giáo = Zenrinkyō
+World Mate
+Thần Linh giáo = Shinreikyō
+Viên Ứng giáo = Ennōkyō
+Hoàn Sơn giáo = Maruyamakyō
+Liên Môn giáo = Renmonkyō
+Thái Linh Đạo = Taireidō
+Đại Hòa giáo = Yamatokyō
+Thái Hòa giáo đoàn = Taiwa Kyōdan
+Đức Quang giáo = Tokumitsukyō
+Chân chi Đạo = Makoto no Michi
+Thần Minh Ái Tâm hội = Shinmei Aishinkai
+Tu Dưỡng đoàn Phụng Thành hội = Shūyōdan Hōseikai
+Linh Ba chi Quang = Reiha no Hikari Kyōkai
+Tùng Lục Thần đạo Đại Hòa Sơn = Shōroku Shintō Yamatoyama
+Tamamitsu = Tamamitsu Jinja
+Chūshinkai
+Daihizenkyō
+Hikari Kyōkai
+Hizuki no Miya
+Izumokyō
+Jingūkyō
+Kannagarakyō
+Kuzuryū Taisha
+Mitamakyō
+Miyaji Shinsendō
+Nikkōkyō
+Ōmiwakyō
+Ōyamanezu no Mikoto = Ōyamanezu no Mikoto Shinji Kyōkai
+Samuhara = Samuhara Jinja
+Sekai Shindōkyō
+Shindō Tenkōkyo
+Shinreikai = Shinreikai Kyōdan
+Soshindō
+Subikari Kōha = Subikari Kōha Sekai Shindan
+Sumerakyō
+Ten'onkyo
+Tenchikyō
+Tengenkyō
+Tenjōkyō
+Tenkōkyō
+Tenshōkyō
+Tenshūkyō
+Tenshindō = Tenshindō Kyōdan
+Amatsukyō = Kōso Kōtai Jingū Amatsukyō
+Koshintō Senpōkyō
+Tensenku Monkyō
+Chikakusan Minshukyō Kyōdan = Chikakusan Minshukyō Kyōdan
+Hachidai Ryūō Daishizen Aishinkyōdan = Hachidai Ryūō Daishizen Aishinkyōdan
+Hachidai Ryūōjin Hakkō Seidan = Hachidai Ryūōjin Hakkō Seidan
+Hachirakukai Kyōdan = Hachirakukai Kyōdan
+Hi no Oshie = Hi no Oshie
+Ishinkyō = Ishinkyō
+Izumo Shin'yū Kyōkai = Izumo Shin'yū Kyōkai
+Kakushin Shūkyō Nipponkyō = Kakushin Shūkyō Nipponkyō
+Kikueikai Kyōdan = Kikueikai Kyōdan
+Kogi Shintō = Kogi Shintō
+Makoto no Michikyō = Makoto no Michikyō
+Misogikyō Shinpa = Misogikyō Shinpa
+Nihon Jingū Honchō = Nihon Jingū Honchō
+Nihon Seidō Kyōdan = Nihon Seidō Kyōdan
+Ōmiwakyō (Sako) = Ōmiwakyō (Sako)
+Ōmiwakyō (Kojima) = Ōmiwakyō (Kojima)
+Đại Bản Quang chi Đạo = Ōmoto Hikari no Michi
+Renshindō Kyōdan = Renshindō Kyōdan
+Seikōkyō = Seikōkyō
+Seishin Myōjōkai = Seishin Myōjōkai
+Tứ Đại Đạo = Shidaidō
+Shikō Gakuen = Shikō Gakuen
+Chân Lý Thực Hành giáo = Shinri Jikkō no Oshie
+Shinsei Tengan Manaita no Kai = Shinsei Tengan Manaita no Kai
+Shintō Shinkyō = Shintō Shinkyō
+Shintō Shinshinkyō = Shintō Shinshinkyō
+Shizensha = Shizensha
+Tenjōkyō Hon'in = Tenjōkyō Hon'in
+Tensei Shinbikai = Tensei Shinbikai
+Tensha Tsuchimikado Shintō Honchō = Tensha Tsuchimikado Shintō Honchō
+Tenshin Seikyō = Tenshin Seikyō
+Tenshinkyō Shin'yūden Kyōkai = Tenshinkyō Shin'yūden Kyōkai
+Lưỡng Bộ Thần đạo = Ryōbu Shintō
+Miwa-ryū = Miwa-ryū Shintō
+Goryū = Goryū Shintō
+Unden = Unden Shintō
+Sơn Vương Thần đạo = Sannō Shintō
+Pháp Hoa Thần đạo = Hokke Shintō
+Canh Thân = Kōshin
+Y Thế Thần đạo = Ise Shintō, Watarai
+Cát Điền Thần đạo = Yoshida Shintō
+Bá gia Thần đạo = Hakke Shintō
+Inbe = Inbe Shintō
+Kikke = Kikke Shintō
+Mononobe = Mononobe Shintō
+Thổ Ngự Môn Thần đạo = Tsuchimikado Shintō
+Tsushima = Tsushima Shintō
+Ritō Shinchi = Ritō Shinchi Shintō
+Suika = Suika Shintō
+Yoshikawa = Yoshikawa Shintō
+Yamakage = Yamakage Shintō
+Izumo Ōyashirokyō = Izumo Ōyashirokyō
+Phù Tang giáo = Fusōkyō
+Thực Hành giáo = Jikkōkyō
+Ngự Nhạc giáo = Ontakekyō
+Hắc Trú giáo = Kurozumikyō
+Kim Quang giáo = Konkōkyō
+Misogikyō = Misogikyō
+Thần Lý giáo = Shinrikyō
+Thần Tập giáo = Shinshūkyō
+Shintō Shūseiha = Shintō Shūseiha
+Shintō Taikyō = Shintō Taikyō
+Shintō Taiseikyō = Shintō Taiseikyō
+Thiên Lý giáo = Tenrikyō
+Đại Bản giáo = Ōmoto
+Ananaikyō = Ananaikyō
+Byakkō Shinkōkai = Byakkō Shinkōkai
+Seichō no Ie = Seichō no Ie
+Cứu Thế giáo = Sekai Kyūseikyō
+Mahikari = Sekai Mahikari Bunmei Kyōdan, Sūkyō Mahikari
+Shinji Shūmeikai = Shinji Shūmeikai
+PL Kyōdan = PL Kyōdan
+World Mate = World Mate
+Honmichi = Honmichi
+Tenshō Kōtai Jingūkyō = Tenshō Kōtai Jingūkyō
+Maruyamakyō = Maruyamakyō
+Ennōkyō = Ennōkyō
+Shinreikyō = Shinreikyō
+Zenrinkyō = Zenrinkyō
+
+URL https://en.wikipedia.org/wiki/List_of_ghosts
+TÊN TRANG List of ghosts
+Adze
+Amadlozi
+Asanbosam
+Egbere
+Kishi
+Cô Koi Koi = Madam Koi Koi
+Mbwiri
+Aavi
+Brahmarakshasa
+Bhakolwa
+Baak
+Chetkin
+Chedipe
+Chir batti
+Churail
+Chhallava
+Dakini
+Daayan
+Ded futiya
+Jokkho
+Nishi daak
+Naagin
+Nale Ba
+Pūtam
+Shakhchunni
+Shakini
+Skandhakata
+Vetala
+Yakshini
+A-tu-la = Asura
+Bodilima
+Chim quỷ = Devil Bird
+Gara yaka
+Holnab
+Kalu Kumara
+Kola Sanni Yaka
+Kumbanda
+Maha Sohona
+Mala preta
+Ma vương = Mara
+Riri yaka
+Suniyam yaka
+Dạ-xoa = Yaksha
+Banjhakri và Banjhakrini
+Kichkandi
+Raakebhoot
+Tiếng gọi đêm = Nishi Dak
+Kana Bhola
+Doityo
+Bhrohmo Doityo
+Rakkhosh, Khokkosh
+Daini, Dainiburi
+Mecho Bhoot
+Mamdo Bhoot
+Gecho Bhoot
+Boba Bhoot
+Pret
+Aleya
+Petni, Shakchunni
+Pishach
+Nag, Nagin
+Betal
+Babi Ngepet
+Banaspati
+Begu Ganjang
+Brerong
+Celuluk
+Genderuwo
+Ma gù = Hantu Bongkok
+Hantu Raya
+Ma cao = Hantu Tinggi
+Jenglot
+Kuntilanak
+Kuyang
+Langsuyar
+Leyak
+Người ẩn = Orang Bunian
+Người dầu = Orang Minyak
+Pelesit
+Penanggalan
+Pocong
+Rangda
+Suanggi
+Sundel bolong
+Suster Ngesot
+Toyol
+Wewe Gombel
+Kỵ sĩ không đầu = Headless Horseman
+Cuộc săn hoang dã = Wild Hunt
+Bà Áo Trắng = White Lady
+Cỗ xe máu = Bloedkoets
+Kludde
+Nekker
+Witte Wieven
+Hắc Kỵ Sĩ = Black Knight
+Bà Áo Xanh = Blue Lady
+Bà Áo Xám Fort St Angelo = Grey Lady
+Katarina
+Hồn ma Catalina Lercaro
+Santa Compaña
+Iele
+Moroi
+Mẹ Rừng = Muma Pădurii
+Pricolici
+Samca
+Spiriduş
+Stafie
+Strigoi
+Vâlvă
+Vântoase
+Zmeu
+Kỵ sĩ Ålleberg = Knights of Ålleberg
+Myling
+Baba Yaga
+Nữ bá tước Báthory = Countess Báthory
+Dhampir
+Dvorovoi
+Dziwożona
+Kikimora
+Sava Savanović
+Upiór
+Agnes Sampson
+Bloody Mary
+Bà Áo Nâu = Brown Lady
+Hồn ma Cock Lane = Cock Lane ghost
+Người đánh trống Tedworth = Drummer of Tedworth
+Dullahan
+Nữ tu Borley = Borley Rectory nun
+Hồn ma Anne Boleyn
+Bà Áo Xám Glamis = Grey Lady of Glamis
+Người Áo Xám = Man in Grey
+Maria Marten
+Hồn ma Nan Tuck = Nan Tuck's Ghost
+Hồn ma Sweet William = Sweet William's Ghost
+Sophia Shaw
+Alexander Keith
+Ann Crosby Currier
+Charles Melville Hays
+Dungarvon Whooper
+Emily Carr
+Francis Nicholson Darke
+Nữ tu không đầu = Headless Nun
+Bà Áo Đỏ = Lady in Red
+Minnie Hopkins
+Nils von Schoultz
+Phù thuỷ Bell = Bell Witch
+Emily ở cầu Stowe = Emily
+Joe Bush
+Resurrection Mary
+Nữ hoàng Esther = Ghost of Queen Esther
+Ma lính Nội chiến = Ghosts of the American Civil War
+Hồn ma Greenbrier = Greenbrier Ghost
+Kate Morgan
+Minnie Quay
+Old Book
+Pedro Benedit Horruytiner
+Hồn ma Abraham Lincoln
+Bà Áo Đỏ Huntingdon = Red Lady of Huntingdon College
+Hồn ma Ridgeway = Ridgeway Ghost
+Slag Pile Annie
+Wizard Clip
+Người xin đi nhờ biến mất = Vanishing hitchhiker
+Douen
+Duppy
+Hupia
+Jumbee
+Lwa
+Phantome
+Soucouyant
+Người đàn bà khóc = La Llorona
+Sihuanaba
+Linh mục không đầu = Headless priest
+Sayona
+Kẻ Huýt Sáo = El Silbón
+Hồn ma Fisher = Fisher's ghost
+Hồn ma ga Flinders = Flinders Street Station Ghost
+Frederick Federici
+
+URL https://en.wikipedia.org/wiki/List_of_Roman_deities
+TÊN TRANG List of Roman deities
+Jupiter
+Juno
+Minerva
+Mars
+Venus
+Neptune
+Mercury
+Apollo
+Diana
+Vulcan
+Vesta
+Ceres
+Bacchus
+Saturn
+Janus
+Quirinus
+Pluto
+Proserpina
+Cupid
+Aesculapius
+Sol = Sol Invictus
+Luna
+Aurora
+Bellona
+Cybele = Magna Mater
+Mithras
+Fortuna
+Victoria
+Caelus
+Terra Mater = Tellus
+Lares
+Penates
+Manes
+Lemures
+Cardea
+Portunus
+Terminus
+Stata Mater
+Fornax
+Lucina
+Carmenta
+Carmentes
+Nixi
+Intercidona
+Pilumnus
+Picumnus
+Levana
+Vagitanus
+Rumina
+Nascio
+Deverra
+Mena
+Mana Genita
+Postverta
+Juventas
+Bona Dea
+Faunus
+Silvanus
+Flora
+Pomona
+Vertumnus
+Pales
+Bubona
+Mellona
+Consus
+Robigo = Robigus
+Sterquilinus
+Annona
+Dea Dia
+Liber
+Libera
+Lupercus
+Inuus
+Faustitas
+Verminus
+Molae
+Priapus
+Picus
+Feronia
+Vacuna
+Abundantia
+Fontus = Fons
+Juturna
+Tiberinus
+Volturnus
+Salacia
+Venilia
+Lympha
+Egeria
+Camenae
+Tempestas
+Fulgora
+Summanus
+Venti
+Mefitis
+Cloacina
+Parcae
+Nona
+Decima
+Morta
+Dis Pater
+Di inferi
+Libitina
+Mors
+Viduus
+Naenia
+Necessitas
+Dea Tacita
+Soranus
+Trivia
+Somnus
+Nox
+Scotus
+Senectus
+Aequitas
+Aeternitas
+Clementia
+Concordia
+Discordia
+Disciplina
+Fama
+Felicitas
+Fides
+Justitia
+Libertas
+Liberalitas
+Invidia
+Pax
+Pietas
+Providentia
+Pudicitia
+Salus
+Securitas
+Spes
+Suadela
+Veritas
+Virtus
+Voluptas
+Roma
+Cura
+Febris
+Dea Tertiana, Dea Quartana
+Carna
+Meditrina
+Angerona
+Angitia
+Laverna
+Fascinus
+Averruncus
+Aius Locutius
+Anna Perenna
+Antevorta
+Sancus
+Dius Fidius
+Moneta
+Lua
+Nerio
+Vica Pota
+Talasius
+Agenoria
+Nemesis
+Vediovus = Veiovis
+Virbius
+Epona
+Februus
+Mantus
+Mania
+Nortia
+
+URL https://en.wikipedia.org/wiki/List_of_legendary_creatures_by_type
+TÊN TRANG List of legendary creatures by type
+Phượng hoàng Hy Lạp = Phoenix
+Simurgh
+Garuda
+Chim Roc = Roc
+Chim Sấm = Thunderbird
+Chim Lửa = Firebird
+Phượng Hoàng = Fenghuang
+Anzû
+Chim Stymphalos = Stymphalian birds
+Chim Bằng = Peng
+Tinh Vệ = Jingwei
+Huma
+Adarna
+Alicanto
+Caladrius
+Chu Tước = Vermilion Bird
+Bennu
+Minokawa
+Turul
+Griffin
+Hippogriff
+Ziz
+Shahbaz
+Hræsvelgr
+Poukai
+Strix
+Chickcharney
+Gullinkambi
+Víðópnir
+Cockatrice
+Gà Barcelos = Rooster of Barcelos
+Huginn và Muninn
+Yatagarasu
+Nachtkrapp
+Kutkh
+Harpy
+Siren
+Khẩn-na-la = Kinnara
+Ca-lăng-tần-già = Kalavinka
+Lamassu
+Alkonost
+Sirin
+Gamayun
+Inmyeonjo
+Abaia
+Bahamut
+Cetus
+Aspidochelone
+Makara
+Người hải cẩu = Selkie
+Kraken
+Hippocampus
+Gurangatch
+Encantado
+Bakunawa
+Kelpie
+Each-uisge
+Nuckelavee
+Ceffyl Dŵr
+Morvarc'h
+Nixie
+Tangie
+Nuggle
+Enbarr
+Glashtyn
+Cerberus
+Orthrus
+Fenrir
+Amarok
+Akhlut
+Black Shuck
+Quái thú Gévaudan = Beast of Gévaudan
+Cu Sith
+Chó địa ngục = Hellhound
+Ma sói = Werewolf
+Gelert
+Aralez
+Asena
+Psoglav
+Hoạ Đẩu = Huodou
+Adlet
+Cath Palug
+Cat-sìth
+Wampus
+Ammit
+Nian
+Chimera
+Barong
+Tỳ Hưu = Pixiu
+Manticore
+Nhân sư = Sphinx
+Questing Beast
+Yali
+Nai Ceryneia = Ceryneian Hind
+Eikþyrnir
+Người đàn bà nai = Deer Woman
+Kỳ Lân = Qilin
+Jackalope
+Dahu
+Kỳ lân một sừng = Unicorn
+Pegasus
+Nhân mã = Centaur
+Minotaur
+Satyr
+Faun
+Sleipnir
+Buraq
+Tikbalang
+Basilisk
+Rồng = Dragon
+Jörmungandr
+Naga
+Hydra
+Typhon
+Yamata no Orochi
+Apep
+Tiamat
+Echidna
+Gorgon
+Wyvern
+Tsuchinoko
+Lindworm
+Bạch Xà = Madame White Snake
+Arachne
+Anansi
+Iktomi
+Bà Nhện = Spider Grandmother
+Khepri
+Tsuchigumo
+Myrmecoleon
+Kaggen
+Ītzpāpālōtl
+Balayang
+Leutogi
+Bugbear
+Bjarndyrakongur
+Dryad
+Leshy
+Người Xanh = Green Man
+Ghillie Dhu
+Alraune
+Mandrake
+Bành Hầu = Penghou
+Spriggan
+Golem
+Tulpa
+Tupilaq
+Galatea
+Người lùn trong bình = Homunculus
+Tokeloshe
+Shabti, Ushabti
+Blodeuwedd
+Đầu đồng = Brazen head
+Tilberi
+Banshee
+Yurei
+Ma trơi = Will-o'-the-wisp
+Drekavac
+Wraith
+Người chết trở về = Revenant

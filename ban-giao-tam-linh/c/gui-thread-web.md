@@ -1,0 +1,1 @@
+Nhóm C nhắn thread đăng web: id nhóm C dạng tlc0101 (4 chữ số). kiem-bai.js ở thư mục chung đã được nới thành \d{1,4} (sửa 1 chỗ regex id). Xin nới bản trong kho và chỗ web biến chữ "bài tlc0101" thành liên kết.
