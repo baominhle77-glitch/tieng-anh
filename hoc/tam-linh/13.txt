@@ -1,0 +1,731 @@
+@ C1 | Ban Tôn giáo Chính phủ: Tôn giáo và chính sách tôn giáo ở Việt Nam (12/2022) | https://cms.btgcp.gov.vn/upload/documents/25_08_2023/-2023-08-25-18-52-04.pdf | nhà nước
+@ C5 | Wikipedia: Vietnamese folk religion | https://en.wikipedia.org/wiki/Vietnamese_folk_religion | Wikipedia
+@ C23 | Nhịp cầu Tâm giao: Các tông phái Phật giáo tại Việt Nam | https://nhipcautamgiao.net/cac-tong-phai-phat-giao-tai-viet-nam | tổ chức
+@ C63 | Thư viện Phật Quang: Thiền phái Trúc Lâm Yên Tử và Thiền phái Liễu Quán (tên bài) | https://thuvienphatquang.com/thien-phai-truc-lam-yen-tu-va-thien-phai-lieu-quan-nhung-net-tuong-dong/ | tổ chức
+@ C56 | Giác Ngộ: Thiền Trúc Lâm Yên Tử, dòng thiền Việt Nam (tên bài) | https://giacngo.vn/thien-truc-lam-yen-tu-dong-thien-viet-nam-post27245.html | tổ chức
+@ C24 | Tạp chí Khoa học ĐH Cần Thơ: Lễ hội truyền thống của người Khmer Nam Bộ | https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/7876/5015 | học thuật
+@ C28 | Tổng giáo phận Sài Gòn: Danh sách trang web các dòng tu và tu hội tại Việt Nam | https://tgpsaigon.net/bai-viet/danh-sach-trang-web-va-mang-xa-hoi-chinh-thuc-cua-cac-dong-tu-va-tu-hoi-tai-viet-nam-87719 | tổ chức
+@ C25 | Đặng Thế Đại: Mấy nét đặc sắc của tín ngưỡng dân gian Nam Bộ | https://hcmussh.edu.vn/static/document/MaynetdacsaccuaTNDGNB.pdf | học thuật
+@ C3 | Nguyễn Ngọc Quỳnh, Nguyễn Thị Quế Hương: Các hiện tượng tôn giáo mới tại một số tỉnh, thành phố ở Việt Nam hiện nay | https://vjol.info.vn/index.php/ssir/article/download/73842/62697/ | học thuật
+@ C4 | Lê Tâm Đắc: Mấy đặc điểm về các hiện tượng tôn giáo mới ở miền Bắc hiện nay | https://thuvienhoasen.org/images/file/8UIEDicJ1QgQANx5/may-dac-diem-ve-cac-hien-tuong-ton-giao-moi-o-mien-bac-hien-nay.pdf | học thuật
+@ C19 | Phạm Quỳnh Phương: Sự biến đổi tâm thức tôn giáo truyền thống của người Tây Nguyên | https://vjol.info.vn/rsr/article/download/24318/20768 | học thuật
+@ C6 | Wikipedia: Four Palaces | https://en.wikipedia.org/wiki/Four_Palaces | Wikipedia
+@ C8 | Luật Minh Khuê: Hệ thống Tứ phủ | https://luatminhkhue.vn/he-thong-tu-phu-thien-dia-thoai-nhac-la-gi.aspx | tổ chức
+@ C20 | Chốn Thiêng: Hệ thống thần linh Tứ Phủ | https://chonthieng.com/tu-lieu/he-thong-than-linh-tu-phu-tu-phu-van-linh/ | tổ chức
+@ C9 | Phạm Thị Thơm: Chầu Bát - Đông Nhung Đại tướng trong tín ngưỡng thờ Mẫu | https://vjol.info.vn/rsr/article/download/86221/73364 | học thuật
+@ C7 | Nguyễn Hữu Phúc: Tín ngưỡng thờ Mẫu Tứ phủ ở Thừa Thiên Huế | https://vjol.info.vn/rsr/article/download/86176/73318 | học thuật
+@ C29 | Nhật Nguyệt: Phong tục Việt (lễ cúng, ngày giờ) | https://nhatnguyet.org/phong-tuc-viet | tổ chức
+@ C10 | Quyết định 266/QĐ-BVHTTDL công bố di sản phi vật thể quốc gia (LuatVietnam) | https://luatvietnam.vn/van-hoa/quyet-dinh-266-qd-bvhttdl-cua-bo-van-hoa-the-thao-va-du-lich-cong-bo-danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-393925-d1.html | nhà nước
+@ C64 | Wikipedia: Tục thờ Hổ ở Việt Nam (tên bài) | https://vi.wikipedia.org/wiki/T%E1%BB%A5c_th%E1%BB%9D_H%E1%BB%95_%E1%BB%9F_Vi%E1%BB%87t_Nam | Wikipedia
+@ C52 | VnExpress: Người Việt xưa đã thờ chó đá (tên bài) | https://vnexpress.net/nguoi-viet-xua-da-tho-cho-da-3035161.html | tổ chức
+@ C53 | Báo Pháp luật: Tập tục thờ đá (tên bài) | https://baophapluat.vn/tap-tuc-tho-da-net-tin-nguong-co-doc-dao-post413489.html | nhà nước
+@ C50 | VOV: Lễ hội Linh tinh tình phộc ở Phú Thọ (tên bài) | https://vov.vn/van-hoa/di-san/giam-doc-so-van-hoa-phu-tho-noi-ve-le-hoi-linh-tinh-tinh-phoc-post1000429.vov | nhà nước
+@ C51 | Mia: Khám phá lễ hội Ná Nhèm Lạng Sơn (tên bài) | https://mia.vn/cam-nang-du-lich/kham-pha-le-hoi-na-nhem-lang-son-20864 | tổ chức
+@ C57 | Báo Pháp luật: Lễ mật (tên bài) | https://baophapluat.vn/do-mat-chung-kien-tan-mat-cap-doi-tinh-phoc-trong-le-mat-post238659.html | nhà nước
+@ C11 | Cổng thông tin Chính phủ: danh sách xét tặng Nghệ nhân nhân dân, Nghệ nhân ưu tú (9/2026) | https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang9/dang-ds-xet-tang-nnnd-nnut.pdf | nhà nước
+@ C21 | VTC2: Lễ hội các dân tộc Việt Nam | https://vtc2.vn/index.php/le-hoi-cac-dan-toc-viet-nam-563.html | tổ chức
+@ C45 | UBND tỉnh An Giang: Lễ hội Vía Bà Chúa Xứ núi Sam là di sản đại diện của nhân loại (tên bài) | https://angiang.gov.vn/vi/di-san-le-hoi-ba-chua-xu-nui-sam-la-di-san-van-hoa-phi-vat-dai-dien-cua-nhan-loai | nhà nước
+@ C46 | Tiền Phong: Mo Mường vào danh sách di sản cần bảo vệ khẩn cấp (tên bài) | https://tienphong.vn/mo-muong-vao-danh-sach-di-san-can-bao-ve-khan-cap-post1899031.tpo | tổ chức
+@ C47 | Báo Quốc tế: Thực hành Then được ghi danh di sản đại diện của nhân loại (tên bài) | https://baoquocte.vn/thuc-hanh-then-duoc-ghi-danh-la-di-san-van-hoa-phi-vat-the-dai-dien-cua-nhan-loai-106086.html | nhà nước
+@ C48 | Báo Pháp luật: Chùa Hương, Yên Tử vào mùa lễ hội (tên bài) | https://baophapluat.vn/chua-huong-yen-tu-vao-mua-le-hoi-post129198.html | nhà nước
+@ C54 | Nhân Dân: Nghi thức rước trong Lễ hội Tứ trấn Thăng Long (tên bài) | https://nhandan.vn/ocop/nghi-thuc-ruoc-trong-le-hoi-tu-tran-thang-long-ha-noi-post559557.html | nhà nước
+@ C55 | Danang FantastiCity: Lễ hội Quán Thế Âm Ngũ Hành Sơn (địa chỉ bài) | https://danangfantasticity.com/en/le-hoi-truyen-thong/le-hoi-quan-the-am-ngu-hanh-son | nhà nước
+@ C49 | Báo Đầu tư: Tổ chức Lễ hội Nghinh Ông - Cần Giờ (tên bài) | https://baodautu.vn/to-chuc-le-hoi-nghinh-ong---can-gio-d87940.html | nhà nước
+@ C2 | Cộng đồng các dân tộc Việt Nam (tài liệu trên SlideShare, vần B đến Cơ) | https://www.slideshare.net/slideshow/cong-dong-cac-dan-toc-viet-nam/61129011 | tổ chức
+@ C30 | Thư viện Phạm Ngọc Thạch: Dân tộc Kháng, La Ha, Lào, Khơ Mú, Xinh Mun | https://thuvienphamngocthach.wordpress.com/2013/01/26/dan-toc-khang/ | tổ chức
+## Các tổ chức tôn giáo được công nhận hoặc cấp đăng ký |  | Danh sách theo tài liệu của Ban Tôn giáo Chính phủ, tháng 12/2022 | C1
+### Phật giáo |  |  | C1
+- Giáo hội Phật giáo Việt Nam |  |  | C1
+### Công giáo |  |  | C1
+- Giáo hội Công giáo Việt Nam |  |  | C1
+- Hội đồng Giám mục Việt Nam |  |  | C1
+- Liên hiệp Bề trên thượng cấp Việt Nam |  | đầu mối của các dòng tu | C1
+### Đạo Tin Lành |  |  | C1
+- Hội thánh Tin Lành Việt Nam (miền Bắc) |  |  | C1
+- Hội thánh Tin Lành Việt Nam (miền Nam) |  |  | C1
+- Hội Truyền giáo Cơ đốc Việt Nam |  |  | C1
+- Tổng hội Báp-tít Việt Nam |  |  | C1
+- Giáo hội Báp-tít Việt Nam |  |  | C1
+- Hội thánh Tin Lành Trưởng lão Việt Nam |  |  | C1
+- Hội thánh Men-nô-nai Việt Nam |  |  | C1
+- Hội thánh Liên hữu Cơ đốc Việt Nam |  |  | C1
+- Giáo hội Phúc âm Ngũ tuần Việt Nam |  |  | C1
+- Hội thánh Phúc âm Toàn vẹn Việt Nam |  |  | C1
+- Hội thánh Tin Lành Liên hiệp Truyền giáo Việt Nam |  |  | C1
+### Đạo Cao Đài | Đại Đạo Tam Kỳ Phổ Độ |  | C1,C5
+- Hội thánh Cao Đài Toà thánh Tây Ninh |  |  | C1
+- Hội thánh Cao Đài Tiên Thiên |  |  | C1
+- Hội thánh Cao Đài Minh Chơn đạo |  |  | C1
+- Hội thánh Cao Đài Chiếu Minh Long Châu |  |  | C1
+- Hội thánh Truyền giáo Cao Đài |  |  | C1
+- Hội thánh Cao Đài Ban Chỉnh đạo |  |  | C1
+- Hội thánh Cao Đài Bạch Y Liên đoàn Chơn lý |  |  | C1
+- Hội thánh Cao Đài Chơn Lý |  |  | C1
+- Hội thánh Cao Đài Cầu Kho - Tam Quan |  |  | C1
+- Giáo hội Cao Đài Việt Nam (Bình Đức) |  |  | C1
+- Pháp môn Cao Đài Chiếu Minh Tam Thanh Vô Vi |  |  | C1
+### Phật giáo Hoà Hảo |  | Huỳnh Phú Sổ khai đạo năm 1939 | C1,C23
+- Giáo hội Phật giáo Hoà Hảo |  |  | C1
+### Hồi giáo | Islam và Bàni |  | C1
+- Ban Đại diện Cộng đồng Hồi giáo (Islam) TP. Hồ Chí Minh |  |  | C1
+- Cộng đồng Hồi giáo (Islam) tỉnh An Giang |  |  | C1
+- Cộng đồng Hồi giáo (Islam) tỉnh Tây Ninh |  |  | C1
+- Cộng đồng Hồi giáo (Islam) tỉnh Ninh Thuận |  |  | C1
+- Hội đồng Sư cả Hồi giáo Bàni tỉnh Ninh Thuận |  |  | C1
+- Hội đồng Sư cả Hồi giáo Bàni tỉnh Bình Thuận |  |  | C1
+### Bà-la-môn giáo |  | đạo của một bộ phận người Chăm | C1
+- Hội đồng Chức sắc Chăm Bà-la-môn tỉnh Ninh Thuận |  |  | C1
+- Hội đồng Chức sắc Bà-la-môn giáo tỉnh Bình Thuận |  |  | C1
+### Tôn giáo Baha'i |  |  | C1
+- Cộng đồng tôn giáo Baha'i Việt Nam |  |  | C1
+### Tịnh độ Cư sĩ Phật hội Việt Nam |  |  | C1
+- Giáo hội Tịnh độ Cư sĩ Phật hội Việt Nam |  |  | C1
+### Cơ đốc Phục lâm |  |  | C1
+- Giáo hội Cơ đốc Phục lâm Việt Nam |  |  | C1
+### Phật giáo Tứ Ân Hiếu Nghĩa |  |  | C1
+- Phật hội Tứ Ân Hiếu Nghĩa |  |  | C1
+### Minh Sư đạo |  |  | C1
+- Giáo hội Phật đường Nam tông Minh Sư đạo |  |  | C1
+### Minh Lý đạo - Tam Tông miếu |  |  | C1
+- Hội thánh Minh Lý đạo - Tam Tông miếu |  |  | C1
+### Giáo hội Các Thánh hữu Ngày sau của Chúa Giê-su Ky-tô | LDS |  | C1
+- Giáo hội Các Thánh hữu Ngày sau của Chúa Giê-su Ky-tô Việt Nam |  |  | C1
+### Đạo Bửu Sơn Kỳ Hương |  | Không lập tổ chức giáo hội | C1
+- Chùa Bửu Sơn Kỳ Hương |  | cơ sở thờ tự được cấp chứng nhận | C1
+### Phật giáo Hiếu nghĩa Tà Lơn |  |  | C1
+- Tổ chức Phật giáo Hiếu nghĩa Tà Lơn |  |  | C1
+## Hệ phái, tông phái Phật giáo ở Việt Nam |  | Các dòng thiền, tịnh, mật, nguyên thuỷ, khất sĩ đã có ở nước ta | C23
+### Thiền tông |  | tu bằng thiền định | C23
+- Phái thiền Tỳ Ni Đa Lưu Chi |  |  | C23
+- Phái thiền Vô Ngôn Thông |  | năm 820 | C23
+- Phái thiền Thảo Đường |  | ở Thăng Long, sau năm 1069 | C23
+- Dòng Lâm Tế |  | Nguyên Thiều truyền ở Đồng Nai, Bình Định, Huế | C23
+- Lâm Tế Chúc Thánh |  |  | C23
+- Dòng tu Tiếp Hiện |  | Nhất Hạnh lập, thập niên 60 | C23
+- Thiền Tổ sư của Thanh Từ |  | các tu viện Chơn Không, Thường Chiếu, Linh Chiếu | C23
+- Thiên Thai Thiền Giáo Tông |  |  | C23
+- Thiền phái Liễu Quán |  |  | C63
+- Thiền phái Trúc Lâm Yên Tử |  | dòng thiền Việt Nam | C56,C63
+### Tịnh độ tông |  | niệm Phật cầu vãng sinh | C23
+- Giáo Hội Tịnh Độ Tông Việt Nam |  | Đoàn Trung Còn, Sài Gòn | C23
+- Pháp môn Niệm Phật |  | Nhất Nguyên Bửu Tự, Bình Dương | C23
+- Tịnh Độ Cư Sĩ Phật Hội Việt Nam |  | Minh Trí lập, Sài Gòn | C23
+- Bạch Liên Xã |  | gốc Lư Sơn, Trung Hoa | C23
+### Mật tông | Chơn Ngôn tông |  | C23
+- Mật tông Nhẫn Tế |  | Tây Tạng tự, Bình Dương | C23
+- Mật tông lưu truyền ở Huế |  |  | C23
+### Phật giáo Nguyên thuỷ (Nam tông) | Theravada |  | C23,C24
+- Giáo Hội Phật Giáo Nguyên Thủy |  |  | C23
+- Hội Phật giáo Nguyên Thủy |  | năm 1958 | C23
+- Kỳ Viên Tự |  | cơ sở của Hộ Tông, Sài Gòn | C23
+- Phật giáo Nam tông của người Khmer |  |  | C24
+### Hệ phái Khất sĩ |  | Minh Đăng Quang lập | C23
+- Giáo Hội Tăng Già Khất Sĩ Việt Nam |  | năm 1966 | C23
+- Giáo Hội Tăng Già Khất Sĩ Thế Giới |  | Giác Nhiên, ở hải ngoại | C23
+- Pháp viện Minh Đăng Quang |  |  | C23
+### Các hệ phái và giáo hội khác |  |  | C23
+- Hệ phái Non Bồng |  | Linh Sơn Cổ Tự, Bà Rịa | C23
+- Tu viện Quan Âm |  | Huệ Giác, Biên Hoà | C23
+- Như Lai sứ giả |  |  | C23
+- Giáo Hội Tăng Già Nam Việt |  |  | C23
+- Giáo Hội Phật Giáo Việt Nam Thống Nhất |  |  | C23
+## Dòng tu, tu hội Công giáo ở Việt Nam |  | Theo danh sách của Tổng giáo phận Sài Gòn, chỉ gồm nơi có trang mạng | C28
+### Dòng tu quốc tế và tỉnh dòng |  |  | C28
+- Dòng Chúa Giêsu | Dòng Tên |  | C28
+- Tỉnh dòng Thừa sai Đức tin Việt Nam | M.F. |  | C28
+- Hội dòng Anh em Bác ái |  |  | C28
+- Dòng Trợ thế Thánh Gioan Thiên Chúa |  |  | C28
+- Tỉnh dòng Phaolô Đà Nẵng |  |  | C28
+- Hội dòng Chúa Quan Phòng Portieux - Tỉnh dòng Tây Nguyên |  |  | C28
+- Hội dòng Chúa Quan Phòng Portieux - Tỉnh dòng Cần Thơ |  |  | C28
+- Tỉnh dòng Chúa Quan Phòng Cù Lao Giêng |  |  | C28
+- Dòng Đức Bà - Nữ Kinh sĩ Thánh Âutinh |  |  | C28
+- Dòng Nữ tu Đức Bà |  |  | C28
+- Dòng Chúa Giêsu Hài Đồng |  |  | C28
+- Hội dòng Đức Mẹ Hiệp Nhất |  |  | C28
+- Dòng Salêdiêng Bosco Việt Nam |  |  | C28
+- Dòng Thánh Thể |  |  | C28
+- Dòng Mẹ Chúa Cứu Chuộc |  |  | C28
+### Dòng Mến Thánh giá |  | các hội dòng nữ theo giáo phận | C28
+- Mến Thánh giá Phát Diệm |  |  | C28
+- Mến Thánh giá Thủ Thiêm |  |  | C28
+- Mến Thánh giá Nha Trang |  |  | C28
+- Mến Thánh giá Bà Rịa |  |  | C28
+- Mến Thánh giá Huế |  |  | C28
+- Mến Thánh giá Cái Nhum |  |  | C28
+- Mến Thánh giá Tân Lập |  |  | C28
+- Mến Thánh giá Gò Vấp |  |  | C28
+### Dòng nữ Đa Minh |  |  | C28
+- Nữ Đa Minh Đức Maria Vô Nhiễm (Bà Rịa) |  |  | C28
+- Nữ Đa Minh Thái Bình |  |  | C28
+- Đa Minh Tam Hiệp |  |  | C28
+### Các dòng Đức Mẹ |  |  | C28
+- Hội dòng Con Đức Mẹ Phú Cường |  |  | C28
+- Dòng Con Đức Mẹ Vô Nhiễm |  |  | C28
+- Dòng Con Đức Mẹ Mân Côi Chí Hoà |  |  | C28
+- Dòng Đức Maria Nữ Vương Hoà Bình |  |  | C28
+- Dòng Con Đức Mẹ Đi Viếng Huế |  |  | C28
+### Tu hội, tu đoàn |  |  | C28
+- Tu đoàn Thiên Phúc |  |  | C28
+- Nữ Tu hội Nhập thể - Tận hiến - Truyền giáo | ICM |  | C28
+- Tu hội Thánh Ý Chúa | Voluntas Dei |  | C28
+- Tu hội Truyền giáo |  |  | C28
+- Hội Thừa sai Thánh Luca Hwang Sok-tu |  |  | C28
+- Tu hội Nữ tử Bác ái Thánh Vinh Sơn Phaolô |  |  | C28
+### Đan viện |  | nơi tu kín, chuyên cầu nguyện | C28
+- Đan viện Xitô Thánh Mẫu An Phước |  |  | C28
+- Đan viện Thánh Mẫu Khiết Tâm Phước Lý |  |  | C28
+- Đan viện Xitô Thánh Mẫu Phước Hải |  |  | C28
+- Dòng Kín Cát Minh |  | Đan viện Cát Minh Sài Gòn | C28
+## Các đạo nội sinh và nhóm đạo Minh |  | Đạo ra đời hoặc lan truyền trong dân gian Việt Nam | C5
+### Nhóm đạo Minh |  |  | C5
+- Minh Sư Đạo |  |  | C5
+- Minh Lý Đạo |  |  | C5
+- Minh Đường Đạo |  |  | C5
+- Minh Thiện Đạo |  |  | C5
+- Minh Tân Đạo |  |  | C5
+- Minh Đường Trung Tân |  |  | C5
+- Tiên Thiên Đạo |  |  | C5
+- Khánh Vân Nam Viện |  |  | C5
+### Đạo nội sinh khác |  |  | C5
+- Đạo Bửu Sơn Kỳ Hương |  | Đoàn Minh Huyên khai sáng | C5
+- Đạo Tứ Ân Hiếu Nghĩa |  |  | C5
+- Đạo Hiếu Nghĩa |  |  | C5
+- Đạo Ông Trần |  |  | C5
+- Thiên Tiên Thánh Giáo |  | thờ Mẫu có tổ chức ở Huế | C5
+- Đạo Trần Long Hải |  |  | C25
+## Hiện tượng tôn giáo mới |  | Tên các nhóm được hai bài nghiên cứu khảo sát; ghi lại trung lập, không đánh giá | C3,C4
+### Nhóm gắn với thờ Chủ tịch Hồ Chí Minh |  | theo C3, C4 | C3,C4
+- Ngọc Phật Hồ Chí Minh |  |  | C3,C4
+- Đạo Luật Ơn Nghĩa và Nhân Nghĩa |  |  | C3,C4
+- Đạo Bác Hồ |  |  | C3,C4
+- Đường Lối Tâm Linh Hồ Chí Minh |  |  | C3,C4
+- Tâm Linh Hồ Chí Minh |  |  | C3,C4
+- Đạo Ngọc Hồ Chí Minh |  |  | C3,C4
+- Quang Minh Hồ Chí Minh |  |  | C3
+- Thánh Minh Vì Tình Dân Tộc |  |  | C3
+- Văn hoá tâm linh vô sản Hồ Chí Minh |  | Tuyên Quang | C3
+- Thờ Chủ tịch Hồ Chí Minh ở Cần Thơ |  |  | C3
+- Thanh Minh Vì Tình Dân Tộc |  |  | C4
+- Đạo Bác Hồ Ban |  |  | C4
+- Đạo Tâm Linh Bác Hồ |  |  | C4
+- Đạo Tâm Linh Đặc Biệt |  |  | C4
+- Thiên Cơ Vận Hội Ngọc Phật Hồ Chí Minh |  | Thái Bình | C4
+- Hội Nhất Tâm Đền Ơn Đáp Nghĩa Ngọc Phật Hồ Chí Minh |  |  | C4
+- Đoàn Từ Thiện Tâm Đạo Hồ Chí Minh |  |  | C4
+### Nhóm Long Hoa Di Lặc |  | theo C3, C4 | C3,C4
+- Long Hoa Di Lặc |  |  | C3,C4
+- Long Hoa Chính Pháp |  |  | C3,C4
+- Long Hoa Tam Muội |  |  | C3,C4
+- Long Hoa Tam Hội |  |  | C3,C4
+- Hội Phật Tiên Long Hoa Di Lặc |  |  | C3,C4
+- Pháp Tạng Long Hoa Hội Thượng |  |  | C3
+- Tam Hoa Di Lặc |  |  | C4
+- Hội Long Hoa |  |  | C4
+- Hội Long Vân |  |  | C4
+### Nhóm nội sinh khác ở miền Bắc |  |  | C3,C4
+- Đạo Trời Nước Việt |  | Hải Dương | C3,C4
+- Hoàng Thiên Long |  | còn gọi Đạo Bà Điền | C3,C4
+- Đoàn 18 Phú Thọ |  |  | C3,C4
+- Đạo Trời Tâm Linh Nước Việt |  |  | C4
+- Đạo Thần Nước Việt Đặc Biệt Cho Đời |  |  | C4
+- Đại Pháp Đoàn Tràng Tu Gia |  |  | C4
+- Hội Thượng Nguyên Công Lý |  |  | C4
+- Đoàn Tâm Linh Số 1 |  |  | C4
+- Hội Đồng Tín Ngưỡng Phú Thọ |  |  | C4
+- Đoàn Vua Hùng Tự Sinh |  |  | C4
+- Chân Không |  | Hà Tĩnh | C4
+- Siêu Hoá |  |  | C4
+- Tắm Pháp |  |  | C4
+- Trường Ngoại Cảm Tố Dương |  | Hà Nội | C4
+- Mẫu Hội |  | Thái Bình | C4
+- Đạo Bà Cấm |  | Quảng Ninh | C4
+- Đạo Bà Ân |  | Quảng Ninh | C4
+- Đạo Thiên Cơ |  | Thái Bình | C4
+- Hội Phật Mẫu |  | Hải Dương | C4
+- Hội Thuyền Phái Trúc Lâm Yên Tử Tại Gia |  |  | C4
+- Hội Tiên Rồng |  |  | C4
+- Đạo Hiền |  |  | C4
+### Nhóm ở vùng dân tộc thiểu số |  |  | C3,C4
+- Dương Văn Mình |  | Tuyên Quang | C3,C4
+- Giê Sùa |  |  | C3
+- Bà Cô Dợ |  |  | C3
+- Tín ngưỡng Xè A |  | Lai Châu | C3
+- Amí Sara |  | Đắk Lắk, năm 2003 | C3
+- Chữ thập vải đỏ |  |  | C3
+- Đạo Vàng Chứ |  |  | C4
+- Đạo Phạ Tốc |  |  | C4
+- Đạo Hà Mòn |  | Kon Tum | C4,C19
+### Nhóm ở miền Trung và miền Nam |  |  | C3
+- Tổ tiên chính giáo |  | Đà Nẵng | C3
+- Minh Trang gia tự |  | Đà Nẵng | C3
+- Pháp Tạng Phật giáo |  | Đà Nẵng | C3
+- Pháp môn Làng Mai |  | khảo sát ở Đà Nẵng | C3
+- Pháp môn Diệu Âm |  |  | C3
+- Thiên đạo |  | Đắk Lắk | C3
+- Bửu Sơn Kỳ Hương Phật |  |  | C3
+- Tứ Ân Hiếu Nghĩa Phật đạo |  | Kiên Giang | C3
+- Việt Nam Thích giáo |  | Kiên Giang | C3
+- Phật đường Huỳnh đạo |  |  | C3
+- Thiên khai Huỳnh đạo |  | TP. HCM, tách từ Cao Đài Bạch Y | C3
+- Thờ Trần Điều |  | Cần Thơ | C3
+- Thờ Sư Vãi bán khoai |  | Cần Thơ | C3
+- Vi diệu pháp hành thiền |  | Cần Thơ | C3
+- Đạo Tràng Thiện Thọ |  | Cần Thơ | C3
+- Tam cấp |  |  | C3
+- Nhóm Hộ Niệm |  | Đồng Nai | C3
+- Niệm Phật Vãng Sinh |  | Tây Nguyên | C19
+### Nhóm Vô Vi |  |  | C3,C4
+- Vô Vi Khoa Học Huyền Bí Phật Pháp |  |  | C3,C4
+- Vô Vi pháp |  | còn gọi Thiền Vô Vi, Pháp lý Vô Vi | C3
+- Pháp Lý Vô Vi Khoa Học Huyền Bí |  | Đỗ Thuần Hậu | C4
+### Nhóm từ nước ngoài vào |  |  | C3,C4
+- Thanh Hải Vô Thượng Sư |  | Đài Loan | C3,C4
+- Pháp Luân Công |  | Trung Quốc | C3,C4
+- Nhất Quán Đạo |  |  | C3,C4
+- Hội thánh Đức Chúa Trời Mẹ |  |  | C3
+- Giáo phái Moon |  | Hàn Quốc | C3
+- Soka Gakkai |  | Nhật Bản | C3
+- Ngôi đền của nhân dân |  | Mỹ | C3
+### Nhóm gốc Tin Lành, Công giáo |  | trong danh sách khảo sát C3, C4 | C3,C4
+- Canh Tân Đặc Sủng |  |  | C4,C19
+- Hội thân hữu Brunô |  | Vĩnh Phúc | C3
+- Giám lý liên hiệp |  |  | C3
+- Tin Lành Đấng Christ |  |  | C3
+- Tin Lành Lutheran Việt Nam - Hoa Kỳ |  |  | C3
+- Tin Lành ân điển cứu rỗi |  |  | C3
+## Đạo Mẫu, thờ Mẫu Tam phủ, Tứ phủ |  | Thờ các nữ thần cai quản trời, rừng, nước, đất, có hầu đồng | C6,C8,C20
+### Vua cha và Thánh Mẫu |  |  | C6,C8,C20
+- Vua Cha Thiên Phủ | Ngọc Hoàng Thượng Đế |  | C20
+- Vua Cha Thuỷ Phủ | Bát Hải Động Đình |  | C20
+- Vua Cha Nhạc Phủ | Tản Viên |  | C20
+- Vua Cha Địa Phủ |  |  | C20
+- Quỳnh Hoa Công Chúa |  | hầu Mẫu Thượng Thiên | C20
+- Quế Hoa Công Chúa |  | hầu Mẫu Thượng Thiên | C20
+- Mẫu Đệ Nhất Thượng Thiên | Thanh Vân Công Chúa | trông coi miền trời | C8,C20
+- Mẫu Đệ Nhị Thượng Ngàn | La Bình / Sơn Lâm Công Chúa | trông coi rừng núi | C8,C20
+- Mẫu Đệ Tam Thoải Phủ | Xích Lân Công Chúa | trông coi sông nước | C8,C20
+- Mẫu Địa Phủ |  | trông coi đất | C8,C20
+- Thánh Mẫu Liễu Hạnh |  |  | C8,C20
+- Mẫu Cửu Trùng Thiên |  |  | C8
+### Quan lớn | Ngũ vị Tôn Quan và các quan khác |  | C8,C20
+- Quan Lớn Đệ Nhất Thượng Thiên |  |  | C8,C20
+- Quan Lớn Đệ Nhị Thượng Ngàn | Quan Giám Sát |  | C8,C20
+- Quan Lớn Đệ Tam Thoải Phủ |  |  | C8,C20
+- Quan Lớn Đệ Tứ Khâm Sai |  |  | C8,C20
+- Quan Lớn Đệ Ngũ Tuần Tranh |  |  | C8,C20
+- Quan Lớn Đệ Lục |  |  | C20
+- Quan Lớn Đệ Thất | Quan Điều Thất |  | C20
+- Quan Lớn Đệ Bát |  |  | C20
+- Quan Lớn Đệ Thập | Quan Hoàng Triệu Tường |  | C20
+- Quan Nam Tào |  |  | C20
+- Quan Bắc Đẩu |  |  | C20
+### Chầu bà | Thập nhị vị Chầu Bà | mười hai vị | C20
+- Chầu Đệ Nhất Thượng Thiên |  |  | C20
+- Chầu Đệ Nhị Thượng Ngàn |  |  | C20
+- Chầu Đệ Tam Thoải Phủ |  |  | C20
+- Chầu Đệ Tứ Khâm Sai | Chiêu Dung Công Chúa |  | C20
+- Chầu Năm Suối Lân |  |  | C20
+- Chầu Lục Cung Nương |  |  | C20
+- Chầu Mười Đồng Mỏ |  | nữ tướng ở Chi Lăng | C20
+- Chầu Bản Đền | Thủ Điện Công Chúa |  | C20
+- Chầu Bảy Kim Giao |  |  | C9,C20
+- Chầu Tám Bát Nàn | Đông Nhung Đại tướng | thờ ở đền Tiên La | C9,C20
+- Chầu Chín Cửu Tỉnh |  |  | C9,C20
+- Chầu Bé Bắc Lệ |  |  | C9,C20
+### Ông Hoàng | Thập vị Ông Hoàng |  | C20
+- Ông Hoàng Cả | Ông Hoàng Quận |  | C9,C20
+- Ông Hoàng Bơ |  | cõi nước | C9,C20
+- Ông Hoàng Bảy | Ông Bảo Hà |  | C9,C20
+- Ông Hoàng Mười |  | Nghệ An | C9,C20
+- Ông Hoàng Đôi |  |  | C20
+- Ông Hoàng Tư Khâm Sai |  |  | C20
+- Ông Hoàng Năm |  |  | C20
+- Ông Hoàng Lục |  |  | C20
+- Ông Hoàng Bát | Bắc Quốc, Bát Nùng |  | C20
+- Ông Hoàng Chín Cờn Môn |  |  | C20
+- Ông Chín Thượng Ngàn |  |  | C20
+- Ông Hoàng Báo Đông Cuông |  |  | C20
+### Thánh Cô |  | mười hai cô | C20
+- Cô Đệ Nhất Thượng Thiên |  |  | C20
+- Cô Đôi Thượng Ngàn |  |  | C20
+- Cô Bơ Bông | Cô Bơ Hàn Sơn |  | C20
+- Cô Tư Tây Hồ |  |  | C20
+- Cô Năm Suối Lân |  |  | C20
+- Cô Sáu Sơn Trang |  |  | C20
+- Cô Bảy Kim Giao |  |  | C20
+- Cô Tám Đồi Chè |  |  | C20
+- Cô Mười Đồng Mỏ | Cô Mười Mỏ Ba |  | C20
+- Cô Bé Đông Cuông |  |  | C20
+- Cô Bé Thoải Phủ |  |  | C20
+- Cô Chín Sòng Sơn |  |  | C8,C20
+- Cô Bé Thượng Ngàn |  |  | C8,C20
+### Cô bản đền, bản cảnh |  | các cô thờ riêng từng đền | C20
+- Cô Nhất Vân Đình |  | Ứng Hoà | C20
+- Cô Cả Bắc Ninh |  |  | C20
+- Cô Đôi Cam Đường |  |  | C20
+- Cô Bé Sapa |  |  | C20
+- Cô Bé Minh Lương |  |  | C20
+- Cô Bé Thạch Bàn |  |  | C20
+- Cô Bé Chín Tư |  |  | C20
+- Cô Bé Lục Cung |  |  | C20
+- Cô Bé Cây Xanh |  |  | C20
+- Cô Bé Tân An |  |  | C20
+- Cô Bé Xương Rồng |  | Thái Nguyên | C20
+- Cô Bé Cấm Sơn |  |  | C20
+- Cô Bé Bắc Nga |  |  | C20
+- Cô Bé Mỏ Than |  |  | C20
+- Cô Bé Đen |  |  | C20
+- Cô Bé Đèo Kẻng |  |  | C20
+- Cô Bé Nguyệt Hồ |  |  | C20
+- Cô Bé Đồng Đăng |  |  | C20
+### Mười hai cô Sơn Trang |  | các cô hầu Mẫu Thượng Ngàn | C20
+- Cô Cả Núi Dùm |  |  | C20
+- Cô Đôi Bắc Lệ |  |  | C20
+- Cô Bơ Thượng Ngàn |  |  | C20
+- Cô Tư Ỷ La |  |  | C20
+- Cô Năm Đồng Tiền |  |  | C20
+- Cô Sáu Đồi Ngang |  |  | C20
+- Cô Bảy Tuyên Quang |  |  | C20
+- Cô Tám Thượng Ngàn |  |  | C20
+- Cô Chín Thượng Ngàn |  |  | C20
+- Cô Mười Suối Ngang |  |  | C20
+- Cô Mười Một Đồng Nhân |  |  | C20
+- Cô Mười Hai Thượng Ngàn |  |  | C20
+- Bát Bộ Sơn Trang |  | tám vị tướng Sơn Trang | C20
+### Thánh Cậu |  |  | C20
+- Cậu Hoàng Cả |  |  | C20
+- Cậu Hoàng Đôi |  |  | C20
+- Cậu Hoàng Bơ | Cậu Bơ Thoải Cung |  | C20
+- Cậu Hoàng Tư |  |  | C20
+- Cậu Quận Đồi Ngang |  |  | C20
+- Cậu Bé Bản Đền |  |  | C20
+- Cậu Bé |  |  | C20
+### Hạ ban và Chúa bói |  |  | C20
+- Quan Ngũ Hổ |  | năm ông hổ, thờ dưới ban | C20
+- Xà Thần | Thanh Xà, Bạch Xà |  | C20
+- Chúa Đệ Nhất Tây Thiên |  |  | C20
+- Chúa Đệ Nhị Nguyệt Hồ |  |  | C20
+- Chúa Đệ Tam Lâm Thao |  |  | C20
+- Chúa Thác Bờ |  | Hoà Bình | C20
+- Chúa Long Giao |  |  | C20
+- Bà Chúa Cà Phê |  |  | C20
+- Chúa Ba Nàng |  |  | C20
+- Bà Chúa Tộc Mọi |  | giữ đúng tên trong nguồn | C20
+- Chúa Bà Ngũ Phương | Bạch Hoa Công Chúa |  | C20
+- Bà lớn Tuần | Lẫm Sơn Công Chúa |  | C20
+- Bà Chúa Lộc |  |  | C20
+- Bà Chúa Vực |  |  | C20
+### Thần điện Mẫu ở Huế | Thiên Tiên Thánh giáo |  | C7
+- Thiên Y A Na Thánh Mẫu |  | thần chủ | C7
+- Vân Hương Thánh Mẫu |  |  | C7
+- Mẫu Trung Thiên |  |  | C7
+- Ngũ vị Thánh Bà |  | năm bà Ngũ Hành | C7
+- Bô Bô chúa động |  |  | C7
+- Thuỷ tinh thánh nữ |  |  | C7
+- Thập vị Quan Hoàng |  | mười ông Hoàng | C7
+- Thập vị Thuỷ tế Tôn ông |  |  | C7
+- Ông Chiêm Thành |  |  | C7
+- Bà Chiêm Thành |  |  | C7
+- Thập nhị Cô Chư tiên |  |  | C7
+- Thập nhị Cậu ngoại |  |  | C7
+- Cô Ba Ngoại cảnh |  |  | C7
+- Cậu Ba Thuỷ phủ |  |  | C7
+- Thập Điện Minh Vương |  |  | C7
+- Thiên Tào bổn mạng |  |  | C7
+### Nghi lễ thờ Mẫu |  |  | C7,C9
+- Hầu đồng | lên đồng, hầu bóng |  | C7,C9
+- Hát chầu văn |  |  | C7,C9
+- Trình đồng |  | lễ quy y Thánh Mẫu | C7
+- Khai bàn |  | mồng 9 tháng Giêng | C7
+- Khai ấn |  |  | C7
+- Tạ bàn |  |  | C7
+- Lễ Thành |  |  | C7
+- Lễ vía Mẫu tháng Ba |  |  | C7
+- Lễ thu tế điện Huệ Nam |  | tháng Bảy | C7
+- Cung nghinh Thánh Mẫu |  | rước Mẫu ở Huế | C7
+- Cắt duyên âm |  |  | C7
+- Trả mã bốn phủ |  |  | C9
+- Cắt giải tiền duyên |  |  | C9
+- Tiễn căn |  |  | C9
+- Trình đồng mở phủ |  |  | C29
+- Lễ tôn nhang bản mệnh |  |  | C29
+### Đền phủ thờ Mẫu có tên |  |  | C9
+- Phủ Dầy |  |  | C9
+- Đền Tiên La |  | Thái Bình | C9
+- Đền Đồng Bằng |  | Thái Bình | C9
+- Đền Bảo Hà |  | Lào Cai | C9
+- Đền Quan lớn Tuần Tranh |  | Hải Dương | C9
+- Đền Chầu Tám Đồng Mỏ |  | Lạng Sơn | C9
+- Phủ Tiên La |  |  | C9
+- Phủ Bùi |  |  | C9
+- Phủ Nguyễn |  |  | C9
+- Phủ Nguộn |  |  | C9
+- Phủ Me |  |  | C9
+- Phủ Cửa Luộc |  |  | C9
+## Tín ngưỡng thờ Đức Thánh Trần |  | Thờ Trần Hưng Đạo cùng gia tộc, tướng lĩnh nhà Trần | C5,C20
+### Các vị trong Công đồng Trần Triều |  |  | C20
+- Hưng Đạo Đại Vương Trần Quốc Tuấn |  |  | C20
+- Vương Phụ An Sinh Vương Trần Liễu |  |  | C20
+- Vương Mẫu Thuận Thiên Hoàng Hậu |  |  | C20
+- Thiên Thành Công Chúa | Nguyên Từ Quốc Mẫu |  | C20
+- Đức Thánh Cả |  |  | C20
+- Đức Thánh Phó |  |  | C20
+- Đức Thánh Tam | Đức Ông Đệ Tam |  | C20
+- Đức Thánh Tứ |  |  | C20
+- Vương Cô Đệ Nhất |  |  | C20
+- Vương Cô Đệ Nhị |  |  | C20
+- Phạm Ngũ Lão |  |  | C20
+- Yết Kiêu |  |  | C20
+- Dã Tượng |  |  | C20
+- Nghĩa Xuyên tướng quân |  |  | C20
+- Hùng Thắng tướng quân |  |  | C20
+- Huyền Quang tướng quân |  |  | C20
+- Cô Bé Cửa Suốt |  |  | C20
+- Cậu Bé Cửa Đông |  |  | C20
+## Tín ngưỡng dân gian người Việt (Kinh) |  | Các vị thần và tục thờ phổ biến, có khác nhau theo miền | C5
+### Thờ tổ tiên và người khai mở |  |  | C29
+- Thờ gia tiên trong nhà |  |  | C29
+- Giỗ tổ dòng họ |  | tế ở nhà thờ họ | C29
+- Cúng Bà Cô Tổ, Ông Mãnh |  |  | C29
+- Cúng việc lề |  |  | C29
+- Cúng giỗ hậu |  |  | C29
+- Cúng Tiền chủ, Hậu chủ |  |  | C29
+- Thờ Tiền Hiền, Hậu Hiền |  | Nam Bộ | C25
+- Lạc Long Quân |  |  | C5
+- Âu Cơ |  |  | C5
+### Tứ bất tử |  | bốn vị thánh bất tử | C5
+- Tản Viên Sơn Thánh | Sơn Tinh |  | C5
+- Thánh Gióng |  |  | C5
+- Chử Đồng Tử |  |  | C5
+- Liễu Hạnh |  |  | C5
+### Thần trong nhà |  |  | C29
+- Thổ Công |  |  | C29
+- Ông Công ông Táo | Táo quân |  | C29
+- Thần Tài, Thổ Địa |  |  | C29
+- Bàn thờ thiên ngoài trời | cây hương |  | C29
+- Bà Mụ |  | các bà lo việc sinh nở | C5
+- Thổ Thần |  |  | C7
+### Thành hoàng và thần làng |  |  | C25,C29
+- Thành hoàng Bản cảnh |  | đình làng Nam Bộ | C25
+- Thành hoàng làng |  |  | C29
+- Thờ Văn Thánh, Võ Thánh của làng |  |  | C29
+- Rước sắc, mừng sắc phong |  | đón giấy vua phong thần | C29
+- Tế âm linh |  | cúng âm hồn | C29
+- Tục thờ Tản Viên Sơn Thánh |  | Hà Nội, di sản quốc gia | C10
+### Trời, đất và thần cao nhất |  |  | C5,C7
+- Ngọc Hoàng Thượng Đế |  |  | C5,C7
+- Thuỷ Tinh |  | thần nước | C5
+- Kim Quy |  | rùa vàng | C5
+- Diêu Trì Kim Mẫu |  |  | C5
+- Tây Vương Mẫu |  |  | C5
+- Nam Tào |  |  | C7
+- Bắc Đẩu |  |  | C7
+- Cửu Thiên Huyền Nữ |  |  | C29
+### Nam thần, nhân thần có tên |  |  | C20
+- Thần Bạch Hạc |  |  | C20
+- Thần Độc Cước |  |  | C20
+- Linh Lang Đại Vương |  |  | C20
+- Thần Long Đỗ |  |  | C20
+- Huyền Thiên Trấn Vũ |  |  | C20
+- Hoả Thần |  |  | C20
+- Ông Bảy Đá Thiên |  |  | C20
+- Nguyễn Bỉnh Khiêm |  |  | C5
+- Nguyễn Bá Linh |  |  | C5
+- Nguyễn Trung Trực |  | Cần Thơ | C3
+- Châu Văn Tiếp |  | Cần Thơ | C3
+- Vua Minh Mạng |  | Cần Thơ | C3
+### Nữ thần miền Bắc |  |  | C20
+- Bà Chúa Kho |  |  | C20
+- Tứ vị Thánh Nương | Tứ Vị Vua Bà |  | C20
+- Nữ tướng Lê Chân |  |  | C20
+- Công chúa Ngọc Hân |  |  | C20
+- Nguyên phi Ỷ Lan |  |  | C20
+- Lộc Hoa Công Chúa |  |  | C20
+- Quế Nương và Thị Nương |  |  | C20
+- Thiều Dương Thánh Mẫu |  |  | C5
+### Nữ thần miền Trung, miền Nam |  |  | C5,C25
+- Bà Chúa Xứ |  | núi Sam, An Giang | C5,C25
+- Bà Đen | Linh Sơn Thánh Mẫu | Tây Ninh | C5,C25
+- Thiên Y A Na | Bà Chúa Ngọc, Po Nagar |  | C5,C25
+- Ngũ Hành Nương Nương |  | năm bà Kim, Mộc, Thuỷ, Hoả, Thổ | C25
+- Chủ Ngu Ma Nương |  | chủ đất cũ | C25
+### Thờ con vật, đá, thần sông biển |  |  | C5
+- Cá Ông |  | cá voi, ngư dân thờ | C5,C29
+- Ông Tà |  | thần đá ở Nam Bộ | C5,C25
+- Tục thờ hổ |  |  | C64
+- Tục thờ chó đá |  |  | C52
+- Tục thờ đá | Thạch thần |  | C53,C25
+- Hà Bá Thuỷ quan |  | thần sông | C7
+- Thờ núi |  |  | C25
+### Tín ngưỡng phồn thực |  | cầu sinh sôi, mùa màng | C50,C51
+- Lễ hội Linh tinh tình phộc |  | Phú Thọ | C50
+- Lễ mật |  |  | C57
+- Lễ hội Ná Nhèm |  | Lạng Sơn | C51
+### Người hành lễ, phép pháp thuật Nam Bộ |  | theo nghiên cứu C25 | C25
+- Đồng cốt |  |  | C25
+- Bùa ngải |  |  | C25
+- Thư yểm |  |  | C25
+- Ếm trù |  |  | C25
+- Luyện gồng |  |  | C25
+- Xin nước phép |  |  | C25
+- Xin xăm |  |  | C25
+- Bóng rỗi |  | hát múa tế Bà | C25
+- Múa dâng bông |  |  | C25
+- Vay tiền Bà, trả nợ Bà |  |  | C25
+### Cô hồn |  | hồn không người thờ | C29
+- Cúng cô hồn |  |  | C29
+- Cúng thí thực | Mông Sơn thí thực |  | C29
+- Cúng mùng 2 và 16 hằng tháng |  |  | C29
+### Tổ nghề |  | người khởi dựng nghề | C29
+- Lễ cúng tổ nghề |  |  | C29
+## Lễ hội và di sản |  | Lễ hội tiêu biểu có tên trong nguồn đã đọc | C10,C11,C21
+### Di sản liên quan UNESCO |  |  | C45,C46,C47
+- Lễ hội Vía Bà Chúa Xứ núi Sam |  | di sản đại diện của nhân loại | C45
+- Thực hành Then của người Tày, Nùng, Thái |  | di sản đại diện của nhân loại | C47
+- Mo Mường |  | danh sách cần bảo vệ khẩn cấp | C46
+### Lễ hội miền Bắc |  |  | C10,C11
+- Lễ hội Bơi Đăm |  | Hà Nội | C10
+- Lễ hội Phài Lừa |  | Lạng Sơn | C10
+- Lễ hội đình Phương Độ |  | Thái Nguyên | C10
+- Lễ hội đền Ngự Dội |  | Vĩnh Phúc | C10
+- Lễ hội đình Trường Lâm |  | Hà Nội | C10,C11
+- Hội diều làng Bá Dương Nội |  | Hà Nội | C11
+- Hội hát chèo tàu Tổng Gối |  | Hà Nội | C11
+- Hội kén rể Đường Yên |  | Hà Nội | C11
+- Lễ hội làng Triều Khúc |  | Hà Nội | C11
+- Lễ hội làng Chử Xá |  | Hà Nội | C11
+- Nghi lễ và trò chơi kéo co |  | Hà Nội | C11
+- Lễ hội làng Thượng Liệt |  | Hưng Yên | C11
+- Lễ hội chùa Hương |  |  | C48
+- Lễ hội Yên Tử |  |  | C48
+- Lễ hội Tứ trấn Thăng Long |  |  | C54
+### Lễ hội miền Trung |  |  | C11
+- Lễ hội Cầu ngư |  | ngư dân ven biển | C11
+- Lễ hội đền Mưng |  | Thanh Hoá | C11
+- Khao lề thế lính Hoàng Sa |  |  | C29
+- Lễ hội Quán Thế Âm Ngũ Hành Sơn |  | Đà Nẵng | C55
+### Lễ hội miền Nam |  |  | C10,C11,C25
+- Kỳ yên đình Bình Thuỷ |  | Cần Thơ | C10
+- Kỳ yên đình Dĩ An |  | TP. Hồ Chí Minh | C11
+- Nghinh Ông Cần Giờ |  |  | C49
+- Vía Bà Đen |  | mùng 4 đến 6 tháng Năm | C25
+- Vía Thiên Hậu |  | 23 tháng Ba âm lịch | C25
+- Vía Ngũ Hành Nương Nương |  | 19 tháng Ba âm lịch | C25
+## Phép thực hành tâm linh của người Việt |  | Các lễ cúng, tục lệ trong năm, trong nhà, trong đời người | C29
+### Cúng theo ngày trong năm |  |  | C29
+- Cúng mùng một và ngày rằm |  |  | C29
+- Cúng ông Công ông Táo |  |  | C29
+- Tất niên |  |  | C29
+- Dựng nêu |  |  | C29
+- Giao thừa ngoài trời và trong nhà |  |  | C29
+- Hoá vàng |  |  | C29
+- Khai xuân, mở hàng |  |  | C29
+- Xuất hành đầu năm |  |  | C29
+- Xông đất |  |  | C29
+- Cúng sao hội |  | mùng 8 tháng Giêng | C29
+- Vía Ngọc Hoàng |  | mùng 9 tháng Giêng | C29
+- Vía Thần Tài |  | mùng 10 tháng Giêng | C29
+- Rằm tháng Giêng |  |  | C29
+- Tiết Lập xuân |  |  | C29
+- Hàn thực |  |  | C29
+- Thanh minh, tảo mộ |  |  | C29
+- Phật đản |  | rằm tháng Tư | C29
+- Đoan ngọ |  |  | C29
+- Rằm tháng Bảy |  |  | C29
+- Trung thu |  |  | C29
+- Tết Trùng cửu, Trùng thập |  |  | C29
+- Hạ nguyên |  | rằm tháng Mười | C29
+- Vía Quán Thế Âm |  | 19 các tháng Hai, Sáu, Chín | C29
+- Giỗ Tổ Hùng Vương tại nhà |  |  | C29
+- Tạ mộ cuối năm |  |  | C29
+- Bao sái bàn thờ |  |  | C29
+- Rằm tháng Chạp |  |  | C29
+### Nhà cửa, đất đai, làm ăn |  |  | C29
+- Động thổ |  |  | C29
+- Đổ móng, cất nóc |  |  | C29
+- Nhập trạch |  |  | C29
+- Tân gia |  |  | C29
+- Tạ đất |  |  | C29
+- Trấn trạch, mát nhà |  |  | C29
+- Bồi hoàn địa mạch |  |  | C29
+- Bốc bát hương |  |  | C29
+- Chuyển bàn thờ |  |  | C29
+- Cúng sửa nhà, sửa bếp |  |  | C29
+- Khai trương |  |  | C29
+- Cúng xe |  |  | C29
+- Cúng giếng đầu năm |  |  | C29
+- Hạ thuỷ tàu thuyền |  |  | C29
+- Khởi công công trình |  |  | C29
+### Vòng đời: sinh, cưới, thọ |  |  | C29
+- Cầu tự |  |  | C29
+- Đón trẻ sơ sinh về nhà |  |  | C29
+- Cúng Mụ đầy cữ, đầy tháng |  |  | C29
+- Thôi nôi |  |  | C29
+- Cúng căn 3, 6, 9, 12 tuổi |  |  | C29
+- Khai tâm cho trẻ |  |  | C29
+- Chạm ngõ |  |  | C29
+- Ăn hỏi |  |  | C29
+- Cáo gia tiên khi cưới |  |  | C29
+- Tơ hồng, hợp cẩn |  |  | C29
+- Mừng thọ |  |  | C29
+### Tang ma và người đã khuất |  |  | C29
+- Nhập quan |  |  | C29
+- Thiết linh |  |  | C29
+- Thành phục |  |  | C29
+- Chúc thực |  | cúng cơm người mới mất | C29
+- Cáo Long thần trước khi đào huyệt |  |  | C29
+- Thành phần |  |  | C29
+- Hồi linh |  |  | C29
+- Chầu tổ |  |  | C29
+- Tế ngu, mở cửa mả |  |  | C29
+- Cúng 49 ngày |  |  | C29
+- Cúng 100 ngày |  |  | C29
+- Giỗ đầu | Tiểu tường |  | C29
+- Giỗ hết | Đại tường |  | C29
+- Đàm tế |  | hết tang | C29
+- Rước linh vị vào chính điện |  |  | C29
+- Cải táng, bốc mộ |  |  | C29
+- Giải trùng tang |  |  | C29
+- Cầu siêu |  |  | C29
+- Cầu siêu cho thai nhi |  |  | C29
+- Gửi tro cốt vào chùa |  |  | C29
+- Tiên thường |  | cáo giỗ trước một ngày | C29
+### Giải hạn, cầu xin |  |  | C29
+- Dâng sao giải hạn |  |  | C9,C29
+- Cắt tiền duyên |  |  | C9,C29
+- Thờ cúng thần sao tại gia |  |  | C29
+- Giải hạn Tam Tai |  |  | C29
+- Trả nợ Tào quan |  |  | C29
+- Cầu an đầu năm |  |  | C29
+- Cầu duyên |  |  | C29
+- Cầu tài, cầu lộc |  |  | C29
+- Cầu thi cử, công danh |  |  | C29
+- Cầu sức khoẻ |  |  | C29
+- Sám hối |  |  | C29
+- Phóng sinh |  |  | C29
+### Lễ của làng |  |  | C29
+- Hạ điền, thượng điền |  |  | C29
+- Cầu mưa, tạ mưa, cầu tạnh |  |  | C29
+- Cúng xóm |  |  | C29
+- Cầu an trừ dịch |  |  | C29
+- Cúng liệt sĩ 27 tháng 7 |  |  | C29
+- Cúng cá Ông, cầu ngư |  |  | C29
+### Xem ngày, xem tuổi |  |  | C29
+- Giờ hoàng đạo |  |  | C29
+- Xem ngày theo việc |  |  | C29
+- Xem ngày cưới |  |  | C29
+- Xem tuổi xông đất |  |  | C29
+- Xem tuổi làm nhà |  |  | C29
+- Xem hướng nhà đất |  |  | C29
+- Thước Lỗ Ban |  |  | C29
+- Tuổi hợp theo dân gian |  |  | C29
+### Kiêng kỵ có trong nguồn các dân tộc |  |  | C2,C30
+- Kiêng đặt tên trùng người đã khuất |  | Bru - Vân Kiều | C2
+- Kiêng bà bầu ăn thịt con vật sa bẫy |  | Bru - Vân Kiều | C2
+- Ngày xấu 30 và mùng 1 |  | Bru - Vân Kiều | C2
+- Cấm người lạ vào bản ngày cúng |  | Cống | C2
+- Kiêng cưới trong thời gian để tang |  | Bố Y | C2
+- Kiêng giẫm củi đang cháy, thành bếp |  | Tày | C30
+- Sản phụ không đến chỗ thờ tổ tiên |  | Tày | C30
+- Khách không ngồi giường trước bàn thờ |  | Tày | C30

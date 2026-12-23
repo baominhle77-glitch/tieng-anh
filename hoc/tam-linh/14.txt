@@ -1,0 +1,547 @@
+@ C2 | Cộng đồng các dân tộc Việt Nam (tài liệu trên SlideShare, vần B đến Cơ) | https://www.slideshare.net/slideshow/cong-dong-cac-dan-toc-viet-nam/61129011 | tổ chức
+@ C17 | Trịnh Thị Lan: Một số sinh hoạt tín ngưỡng của các dân tộc thiểu số phía Bắc | https://vjol.info.vn/tapchiviendantochoc/article/download/125573/103167/ | học thuật
+@ C21 | VTC2: Lễ hội các dân tộc Việt Nam | https://vtc2.vn/index.php/le-hoi-cac-dan-toc-viet-nam-563.html | tổ chức
+@ C11 | Cổng thông tin Chính phủ: danh sách xét tặng Nghệ nhân nhân dân, Nghệ nhân ưu tú (9/2026) | https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang9/dang-ds-xet-tang-nnnd-nnut.pdf | nhà nước
+@ C19 | Phạm Quỳnh Phương: Sự biến đổi tâm thức tôn giáo truyền thống của người Tây Nguyên | https://vjol.info.vn/rsr/article/download/24318/20768 | học thuật
+@ C15 | Văn hoá Việt Nam: Văn hoá các cư dân nhóm ngôn ngữ Tày - Thái (blog) | https://vanhoanvietnam.blogspot.com/2016/04/van-hoa-cac-cu-dan-toc-nhom-ngon-ngu.html | tổ chức
+@ C10 | Quyết định 266/QĐ-BVHTTDL công bố di sản phi vật thể quốc gia (LuatVietnam) | https://luatvietnam.vn/van-hoa/quyet-dinh-266-qd-bvhttdl-cua-bo-van-hoa-the-thao-va-du-lich-cong-bo-danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-393925-d1.html | nhà nước
+@ C58 | Nhân Dân: Tục thờ chó đá (Ma Hin) của người Tày (tên bài) | https://nhandan.vn/tuc-tho-cho-da-ma-hin-cua-nguoi-tay-post943704.html | nhà nước
+@ C29 | Nhật Nguyệt: Phong tục Việt (lễ cúng, ngày giờ) | https://nhatnguyet.org/phong-tuc-viet | tổ chức
+@ C60 | Nhân Dân: Lễ hội Khai hạ dân tộc Mường 2026 (tên bài) | https://nhandan.vn/an-tuong-le-hoi-khai-ha-dan-toc-muong-tinh-phu-tho-2026-post944469.html | nhà nước
+@ C26 | Huỳnh Thiệu Phong: Văn hoá tộc người Hoa ở Nam Bộ nhìn từ tín ngưỡng | https://thanhdiavietnamhoc.com/vai-net-ve-van-hoa-toc-nguoi-hoa-o-nam-bo-nhin-tu-khia-canh-tin-nguong/ | học thuật
+@ C25 | Đặng Thế Đại: Mấy nét đặc sắc của tín ngưỡng dân gian Nam Bộ | https://hcmussh.edu.vn/static/document/MaynetdacsaccuaTNDGNB.pdf | học thuật
+@ C24 | Tạp chí Khoa học ĐH Cần Thơ: Lễ hội truyền thống của người Khmer Nam Bộ | https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/7876/5015 | học thuật
+@ C12 | Trần Thị Hồng Yến: Tín ngưỡng truyền thống vùng biên giới Việt - Trung (Hà Giang) | https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/266786/1/85462-37-191243-1-10-20231028.pdf | học thuật
+@ C18 | Vũ Thị Thanh Tâm: Thờ cúng tổ tiên của người Dao Đỏ và Dao Áo dài ở Hà Giang | https://www.vjol.info.vn/index.php/rsr/article/download/85509/72688/ | học thuật
+@ C62 | Dân tộc và Miền núi: Lễ cấp sắc 12 đèn của người Dao Đỏ (tên bài) | https://dantocmiennui.baotintuc.vn/le-cap-sac-12-den-di-san-tin-nguong-cua-nguoi-dao-do-post1410148.html | nhà nước
+@ C61 | Nhân Dân: Lễ Tủ cải của người Dao đầu bằng (tên bài) | https://nhandan.vn/le-tu-cai-cua-nguoi-dao-dau-bang-o-tam-duong-dau-moc-truong-thanh-va-ban-sac-van-hoa-post891001.html | nhà nước
+@ C16 | Trung Thị Thu Thủy: Lễ hội truyền thống, đời sống tín ngưỡng các dân tộc thiểu số Tây Nguyên | https://vjol.info.vn/rsr/article/download/6772/6434 | học thuật
+@ C22 | VOV: Sắc màu văn hoá trong lễ hội truyền thống các dân tộc Tây Nguyên | https://vov.gov.vn/sac-mau-van-hoa-trong-le-hoi-truyen-thong-cac-dan-toc-thieu-so-tay-nguyen-dtnew-598303 | nhà nước
+@ C43 | Báo An Giang: Tín ngưỡng thờ Thành hoàng của người Sán Dìu (tên bài) | https://baoangiang.com.vn/tin-nguong-tho-thanh-hoang-cua-nguoi-san-diu-a313682.html | nhà nước
+@ C44 | Báo Bắc Ninh: Tục thờ Thần Nông của người Sán Dìu (tên bài) | https://baomoi.com/tuc-tho-than-nong-cua-nguoi-san-diu-c54508470.epi | nhà nước
+@ C31 | Dân tộc và Miền núi: Lễ cúng bến nước của người Hrê (đọc tên bài trong kết quả tìm kiếm) | https://dantocmiennui.baotintuc.vn/le-cung-ben-nuoc-cua-nguoi-hre-post1313252.html | nhà nước
+@ C42 | Du lịch Việt Nam: Lễ bốc Mó của dân tộc Thổ tỉnh Nghệ An (tên bài) | https://www.dulichvn.org.vn/index.php/item/31821 | nhà nước
+@ C30 | Thư viện Phạm Ngọc Thạch: Dân tộc Kháng, La Ha, Lào, Khơ Mú, Xinh Mun | https://thuvienphamngocthach.wordpress.com/2013/01/26/dan-toc-khang/ | tổ chức
+@ C35 | Nhân Dân: Tái hiện lễ hội cúng thần núi của đồng bào Cơ Tu (tên bài) | https://nhandan.vn/tai-hien-le-hoi-cung-than-nui-cua-dong-bao-co-tu-post822032.html | nhà nước
+@ C36 | Báo Dân tộc: Cúng đất lập làng của người Cơ Tu (tên bài) | https://baodantoc.vn/cung-dat-lap-lang-nghi-le-dac-biet-cua-nguoi-co-tu-1712010455795.htm | nhà nước
+@ C32 | Nhân Dân: Lễ hội Cha Kchiah của người Giẻ Triêng (tên bài) | https://nhandan.vn/le-hoi-cha-kchiah-cua-nguoi-gie-trieng-post827361.html | nhà nước
+@ C33 | Dân tộc và Miền núi: Lễ ăn than của người Giẻ - Triêng (tên bài) | https://dantocmiennui.baotintuc.vn/gin-giu-gia-tri-van-hoa-le-an-than-cua-nguoi-gie-trieng-post1411289.html | nhà nước
+@ C66 | Nhân Dân: Lễ hội Ăn mừng lúa mới của đồng bào Giẻ Triêng (tên bài) | https://nhandan.vn/tai-hien-le-hoi-an-mung-lua-moi-cua-dong-bao-gie-trieng-tai-ha-noi-post989771.html | nhà nước
+@ C39 | Báo Tin tức: Lễ hội AZa Koonh của dân tộc Tà Ôi (tên bài) | https://baotintuc.vn/le-hoi-aza-koonh-cua-dan-toc-ta-oi-post757563.html | nhà nước
+@ C65 | Thế giới Di sản: Lễ hội Acha Aza của người Tà Ôi (tên bài) | http://thegioidisan.vn/vi/le-hoi-acha-aza-cua-nguoi-ta-oi.html | nhà nước
+@ C34 | Nhân Dân: Lễ cúng thần rừng của người Mạ (tên bài) | https://nhandan.vn/le-cung-than-rung-cua-nguoi-ma-post823193.html | nhà nước
+@ C59 | Nhân Dân: Lễ hội Té nước của dân tộc Lào xã Núa Ngam (tên bài) | https://nhandan.vn/dac-sac-le-hoi-te-nuoc-cua-dan-toc-lao-xa-nua-ngam-post953156.html | nhà nước
+@ C38 | Báo Dân tộc: Lễ hội Khu Cù Tê của người La Chí ở Bắc Hà (tên bài) | https://baodantoc.vn/tung-bung-le-hoi-khu-cu-te-cua-nguoi-la-chi-o-bac-ha-1690386514188.htm | nhà nước
+@ C14 | Báo Nhân Dân: Dân tộc La Hủ | https://nhandan.vn/dan-toc-la-hu-post723937.html | nhà nước
+@ C41 | Dân tộc và Miền núi: Lễ cúng hồn trâu của người Lự (tên bài) | https://dantocmiennui.baotintuc.vn/doc-dao-le-cung-hon-trau-cua-nguoi-lu-post1395463.html | nhà nước
+@ C13 | Báo ảnh Dân tộc và Miền núi (TTXVN): Người Mảng | https://dantocmiennui.baotintuc.vn/nguoi-mang-post1313251.html | nhà nước
+@ C40 | Tiền Phong: Lễ cúng bản của người Si La (tên bài) | https://tamviet.tienphong.vn/doc-dao-le-cung-ban-cua-nguoi-si-la-post1390683.tpo | tổ chức
+@ C37 | Báo Dân tộc: Lễ cúng trỉa lúa của người Brâu (tên bài) | https://baodantoc.vn/doc-dao-le-cung-tria-lua-cua-nguoi-brau-1717588042047.htm | nhà nước
+@ C27 | Báo Nhân Dân: Dân tộc Ơ Đu | https://nhandan.vn/dan-toc-o-du-post723945.html | nhà nước
+## Tín ngưỡng của 54 dân tộc |  | Mỗi dân tộc một nhánh: thần, hồn, thầy cúng, lễ có tên trong nguồn đã đọc | C2,C17,C21
+### 1. Kinh (Việt) |  | xem kỹ ở các môn khác | C11,C19
+- Thờ Mẫu Tam phủ |  |  | C11
+- Lễ hội Gióng |  | đền Phù Đổng, đền Sóc | C11
+- Thờ Đức Thánh Trần |  |  | C19
+- Thờ Mẹ Âu Cơ |  |  | C19
+### 2. Tày |  |  | C15,C17
+- Then |  | nghi lễ có hát, đàn, giao tiếp thần linh | C17
+- Ông Then, bà Then |  |  | C17
+- Tướng Hiển | Tướng Hoả thang |  | C17
+- Tướng Hổ |  |  | C17
+- Thánh Cá |  |  | C17
+- Thiên tướng |  |  | C17
+- Âm binh |  |  | C17
+- Lễ chuộc binh |  |  | C17
+- Lễ nhập Then |  |  | C17
+- Lễ nâng sắc |  |  | C17
+- Lồng tồng | hội xuống đồng |  | C15,C17
+- Thầy Tào |  |  | C15
+- Thầy Mo |  |  | C15
+- Pựt |  |  | C15
+- Lẩu then |  |  | C15
+- Tung còn |  |  | C15
+- Phá ngục |  |  | C15
+- Thập Điện Diêm Vương |  |  | C15
+- Tam Thanh |  |  | C15
+- Thần Nông |  |  | C15
+- Lẩu Pụt |  | lễ cấp sắc Pụt, Bắc Kạn | C10
+- Nàng Hai |  |  | C21
+- Rước Đất, rước Nước |  |  | C21
+- Thờ chó đá | Ma Hin |  | C58
+- Cúng hồn trâu |  |  | C29
+### 3. Thái |  |  | C11,C17,C21
+- Thầy Mo |  |  | C17
+- Cúng hồn lúa |  |  | C17
+- Đánh thức hồn lúa |  | khi có sấm đầu mùa | C17
+- Kin Pang Then | Kin Phang Then | Then của Thái trắng | C11
+- Kin Chiêng Boọc Mạy |  | hát múa dưới cây bông, Thanh Hoá | C11
+- Xăng Khan |  | Nghệ An | C11
+- Hết Chá |  | Sơn La | C11
+- Lễ hội Nàng Han |  | Thanh Hoá | C11
+- Sết Boóc Mạy |  | Thanh Hoá | C11
+- Xên bản, Xên mường |  | cúng bản, cúng mường | C21
+- Cầu mưa Xến Xó Phốn |  |  | C21
+- Lễ gội đầu |  |  | C21
+- Xíp xí |  |  | C21
+- Hạn Khuống |  |  | C21
+- Hoa Ban | Xên Mường |  | C21
+- Xoè chiêng |  |  | C21
+- Lễ cơm mới |  |  | C21
+### 4. Mường |  |  | C17,C21
+- Mo Mường |  | thầy mo đọc mo trong tang lễ, làm vía | C11,C17
+- Khổng lồ Tùng |  | nhân thần | C17
+- Thánh Tản Viên |  |  | C17
+- Ải Lý, Ải Lo |  | nhân thần | C17
+- Thần thổ công |  |  | C17
+- Thờ cây si |  |  | C17
+- Cây chu đồng |  | cây trong tín ngưỡng Mường | C17
+- Vật tổ dòng họ |  |  | C17
+- Đâm đuống |  |  | C21
+- Đoọc moong |  |  | C21
+- Pôồn Pôông |  |  | C21
+- Lễ hội Khai hạ |  | đầu xuân | C60
+### 5. Hoa |  |  | C26
+- Thiên Hậu Thánh Mẫu | Lâm Mặc Nương |  | C25,C26
+- Quan Thánh Đế Quân | Quan Công |  | C25,C26
+- Quan Bình |  |  | C25,C26
+- Châu Thương |  |  | C25,C26
+- Ông Bổn | Phúc Đức Chính Thần |  | C25,C26
+- Thờ Trời | Thiên Quan Tứ Phước |  | C26
+- Khổng Tử |  |  | C26
+- Định Phúc Táo Quân |  |  | C26
+- Thổ Địa, Thần Tài |  |  | C26
+- Vía Bà Thiên Hậu |  |  | C26
+- Vía Quan Công |  | 24 tháng Sáu âm lịch | C26
+- Cúng Ông |  | rằm tháng Giêng | C26
+- Giỗ tổ họ ở từ đường |  |  | C26
+- Tuệ Thành Hội Quán |  | Chùa Bà, TP. HCM | C26
+- Nghĩa An Hội Quán |  |  | C26
+- Miếu Nhị Phủ |  |  | C26
+- Thất Phủ Miếu |  | Biên Hoà | C26
+- Vạn Niên Phong Cung |  |  | C26
+- Thuận Phong Nhĩ |  | thần hầu Thiên Hậu | C25
+- Vương Linh Quan |  |  | C25
+- Trương Tiên |  |  | C25
+- Rước Thiên Hậu du xuân |  |  | C25
+- Múa hẩu |  |  | C25
+- Nghinh Ông Quan Thánh Đế Quân |  | Phan Thiết | C21
+### 6. Khmer |  |  | C24
+- Chôl Chnăm Thmây |  | Tết năm mới | C24
+- Sen Đôn Ta |  | báo hiếu ông bà | C24
+- Ok Om Bok |  | cúng trăng | C24
+- Dâng y Kathina |  |  | C24
+- Lễ Nhập hạ |  |  | C24
+- Lễ Xuất hạ |  |  | C24
+- Rước Đại lịch |  |  | C24
+- Tắm Phật |  |  | C24
+- Cúng Bân | Bai Bân |  | C24
+- Đắp núi cát |  |  | C24
+- Thả đèn nước |  |  | C24
+- Thả đèn gió |  |  | C24
+- Đua ghe Ngo |  |  | C24
+- Đua bò |  |  | C24
+- Lễ xuất gia |  |  | C24
+- Thần Mặt Trăng |  |  | C24
+- Thần Lúa |  |  | C24
+- Thần Nước |  |  | C24
+- Thần Bốn Mặt |  |  | C24
+- Têvađa |  | chư thiên | C24
+- Chêt Đây |  |  | C24
+- Neak Ta |  | thần giữ đất, giữ sóc | C24,C25
+- Arak |  | thần dòng họ | C24,C25
+- Khlang Meoun |  |  | C25
+- Néang Khmau |  |  | C25
+- Krou |  | thầy pháp | C25
+- Rup |  | người lên đồng | C25
+- Thmup |  |  | C25
+- Acha |  | người dẫn lễ trong sóc | C25
+### 7. Nùng |  |  | C11,C15,C21
+- Thầy Tào Nùng Phàn Slình |  |  | C15
+- Mo |  |  | C15
+- Then |  |  | C15
+- Pựt |  |  | C15
+- Lẩu then |  |  | C15
+- Phá ngục |  |  | C15
+- Mười Diêm Vương | Thập Điện |  | C15
+- Chó gỗ | chó trời |  | C15
+- Dấu ấn Tam bảo |  |  | C15
+- Thẻ âm dương |  |  | C15
+- Lồng tồng |  |  | C15
+- Tung còn |  |  | C15
+- Cúng rừng | Mo Đổng Trư |  | C11
+- Oóc Pò |  |  | C21
+- Cúng thổ công |  | Lạng Sơn | C21
+- Cúng thần rừng |  |  | C21
+- Lễ giải hạn đầu năm |  |  | C29
+### 8. Mông | Hmông |  | C12,C17
+- Thổ địa | thủ ti |  | C12
+- Hoàng Sín Dần |  |  | C12
+- Giàng Chỉn Hùng |  |  | C12
+- Nào sồng |  |  | C12
+- Lễ dựng ma cửa |  |  | C12
+- Treo trống tang |  |  | C12
+- Lễ chỉ đường | Kruôz cê | chỉ đường cho người chết | C12
+- Cúng ma bò |  |  | C12
+- Cúng ma lợn |  |  | C12
+- Lễ nhập dâu |  |  | C12
+- Lùng thầu |  | người hành lễ | C12
+- Ma tươi, ma khô |  |  | C12
+- Đuổi giặc Hán |  | nghi thức trong tang lễ | C12
+- Ma nhà | xử ca |  | C12,C17
+- Ma cửa | xìa mềnh |  | C12,C17
+- Ma cột chính |  |  | C12,C17
+- Ma bếp |  |  | C12,C17
+- Ma buồng | đa trùng |  | C12,C17
+- Ua nềnh |  | lễ shaman | C17
+- Trí nềnh |  | thầy cúng | C17
+- Pli |  | hồn | C17
+- Ma thầy thuốc |  |  | C17
+- Lễ gọi hồn |  |  | C17
+- Lễ đặt tên |  |  | C17
+- Gầu Tào |  |  | C12,C21
+- Trống trong nghi lễ |  |  | C10
+- Khèn trong nghi lễ |  |  | C10
+- Nào Cống |  | chung với người Dao, Giáy | C21
+### 9. Dao |  |  | C12,C17,C18
+- Bàn Vương | Bàn Hồ | thuỷ tổ người Dao | C12,C17
+- Lễ cấp sắc |  |  | C12,C17
+- Cúng cơm mới |  |  | C12,C17
+- Quá tang |  | bậc cấp sắc | C12
+- Tẩu slai |  |  | C12
+- Cấp ba đèn |  |  | C12
+- Cấp bảy đèn |  |  | C12
+- Chẩu đàng |  |  | C12
+- Cúng ma bản |  |  | C12
+- Chẩu mo |  | thầy mo cả | C12
+- Ma chay |  |  | C12
+- Cấp sắc 12 đèn |  | Dao Đỏ | C62
+- Tủ cải |  | Dao đầu bằng, Lai Châu | C61
+- Tết nhảy | Nhiang chầm đao |  | C11,C12
+- Quỹa hiéng |  | lễ qua năm, Dao Đỏ | C11,C18
+- Nhảy lửa của Dao Đỏ |  |  | C11,C21
+- Cầu làng | Áy lay | Dao Họ | C10
+- Hồng lầu |  | bàn thờ chung dòng họ | C17
+- Tam Thanh |  |  | C17
+- Tam Nguyên |  |  | C17
+- Long khuyển ngũ sắc |  | vật tổ | C17
+- Kiêng ăn thịt chó |  |  | C17
+- Cúng hồn lúa |  |  | C17
+- Nhảy bói |  | Dao Áo dài | C18
+- Ghìn dù |  | lễ cuối năm, Dao Áo dài | C18
+- Lễ cúng sửa mộ |  |  | C18
+- Lễ tiễn ma |  |  | C18
+- Lễ cúng sức khoẻ |  |  | C18
+- Chảy triâu |  |  | C18
+- Sài tía |  |  | C18
+- Bứa hiéng |  |  | C18
+- Lập tịch |  |  | C21
+- Cầu mùa |  |  | C21
+### 10. Gia Rai |  |  | C16,C19
+- Yang | Giàng | thần linh | C19
+- Chiêng Arap |  |  | C19
+- Cúng bến nước |  |  | C19
+- Cầu mưa |  |  | C19
+- Lễ bỏ mả | Pơ thi |  | C16,C19
+- Cúng thần rừng |  |  | C21
+- Cúng giọt nước |  |  | C22
+### 11. Ê Đê |  |  | C16,C19
+- M'gat, m'ngah |  | các loại linh hồn | C16
+- Tleng hea |  | hồn chim | C16
+- Yang |  |  | C19
+- Thổi tai đặt tên | bhur băng knga |  | C19
+- Un tlâo, kpiê tlâo |  | lễ ba con gà, ba ché rượu | C19
+- Cúng mừng sức khoẻ | ngă yang asei mlei |  | C19
+- Cúng cầu an | duh asei mlei |  | C19
+- Ruêhh yun |  |  | C19
+- Giải xui ở bờ suối |  |  | C19
+- Cầu mưa | kăm djir |  | C19
+- Cúng khi buôn có bệnh | kăm jhat |  | C19
+- Chiêng Knă |  |  | C19
+- Chiêng Kram |  | chiêng tre | C19
+- Cúng bến nước |  |  | C19
+- Lễ bỏ mả |  |  | C19
+- Cúng trưởng thành |  |  | C22
+- Kơ Pan |  |  | C21
+### 12. Ba Na |  |  | C16
+- Ba hồn |  |  | C16
+- Thần Lúa |  |  | C16
+- Thần Sấm Sét |  |  | C16
+- Lễ ăn trâu |  |  | C16
+- Khánh thành nhà Rông |  |  | C16
+- Đâm trâu |  |  | C21
+- Puh Hơ Drih |  |  | C21
+- Bỏ mả | Pơ thi |  | C29
+### 13. Sán Chay | Cao Lan - Sán Chỉ |  | C10,C11
+- Lễ hội Cầu mùa |  | Thái Nguyên | C10
+- Xuống đồng Cao Lan |  | Phú Thọ | C11
+- Tang sành |  | trống dùng trong lễ | C15
+- Thầy Tào |  |  | C15
+- Phá ngục |  |  | C15
+### 14. Chăm |  |  | C2,C11,C21
+- Bà-la-môn giáo |  |  | C2
+- Chăm Bàni | Hồi giáo truyền thống |  | C2
+- Hồi giáo mới | Islam |  | C2
+- Khai mương đắp đập |  |  | C2
+- Lễ hạ điền |  |  | C2
+- Mừng lúa con |  |  | C2
+- Mừng lúa ra đòng |  |  | C2
+- Lễ đón cây |  |  | C2
+- Lễ phạt mộc |  | khởi công nhà | C2
+- Hoả táng |  | nhóm Bà-la-môn | C2
+- Thị tộc Cau và Dừa |  |  | C2
+- Katê | Mbang Katê |  | C2,C11,C21
+- Ramưwan |  |  | C21
+- Roya Phik Trok |  |  | C21
+- Lễ hội Tháp Bà Ponagar |  |  | C21
+- Cầu mưa |  |  | C21
+- Lễ Đầu năm ở làng Bình Nghĩa |  | Khánh Hoà | C11
+- Po Yang Inư Nagar |  | mẹ xứ sở | C25
+### 15. Xơ Đăng |  |  | C16
+- Sáu linh hồn |  |  | C16
+- Thần Lúa |  | hình cóc hoặc bà già | C16
+- Lễ khai tâm |  |  | C16
+- Phép thử đầu rắn hổ mang khô |  | trong luật tục | C19
+- Ká pêê nau |  | nhóm Ca Dong | C21
+### 16. Sán Dìu |  |  | C11,C21
+- Đại phan |  |  | C11,C21
+- Thờ Thành hoàng |  |  | C43
+- Thờ Thần Nông |  |  | C44
+### 17. Hrê |  |  | C31
+- Cúng bến nước |  |  | C31
+### 18. Cơ Ho |  |  | C2,C19
+- Yang |  | thần lành | C2
+- Chà |  | ma quỷ | C2
+- Lễ gieo lúa |  |  | C2
+- Lễ lúa trổ bông |  |  | C2
+- Lễ đạp lúa |  |  | C2
+- Lễ cho lúa vào kho |  |  | C2
+- Bàn thờ nao |  |  | C2
+- Lễ đâm trâu |  |  | C2,C19
+- Cúng chiêng |  | nhóm Srê | C22
+### 19. Ra Glai |  |  | C11
+- Lễ bỏ mả |  |  | C11
+- Ăn mừng đầu lúa mới |  |  | C11
+### 20. Mnông |  |  | C16,C19
+- Heeng |  | hồn, mỗi người nhiều hồn | C16
+- Gieo trỉa rẫy thiêng |  |  | C16
+- Ma lai | chiak |  | C19
+- Cúng mừng sức khoẻ |  |  | C19
+- Lễ đặt tên |  |  | C19
+- Đâm trâu |  |  | C21
+- Mừng mùa |  |  | C22
+### 21. Thổ |  |  | C42
+- Lễ bốc Mó |  | Nghệ An | C42
+### 22. Xtiêng |  |  | C21
+- Cầu mưa |  |  | C21
+- Đâm trâu |  |  | C21
+- Hao Trol Va |  |  | C21
+### 23. Khơ Mú |  |  | C21,C30
+- Ma trời |  |  | C30
+- Ông sét |  |  | C30
+- Ma đất |  |  | C30
+- Ma rừng |  |  | C30
+- Ma nương |  |  | C30
+- Ma bản, ma mường |  |  | C30
+- Xin lửa với hồn bếp | Palr hmal phlưa |  | C30
+- Mah Quai |  | dâng cơm và lúa non | C30
+- Mẹ lúa | Ma ngọ |  | C30
+- Vật tổ dòng họ |  |  | C30
+- Mah Grợ |  |  | C21,C30
+- Pa Sưm |  | cầu mùa | C21
+### 24. Bru - Vân Kiều |  |  | C2
+- Yang |  | thần linh | C2
+- Thần Lúa |  |  | C2
+- Thần Bếp lửa |  |  | C2
+- Yang cu gia |  | ma nhà vợ, con rể thờ | C2
+- Thần bản mệnh |  |  | C2
+- Lễ đâm trâu |  |  | C2
+- Lễ Khơi |  | cưới lần hai | C2
+- Tết sau tuốt lúa |  |  | C2
+- Chọn đất mộ bằng trứng gà |  |  | C2
+- Lễ hội trỉa lúa |  | Quảng Trị | C11
+- Đập trống |  | nhóm Ma Coong | C21
+### 25. Giáy |  |  | C21
+- Roóng poọc |  |  | C21
+- Nào Cống |  |  | C21
+- Lễ hội năm mới |  |  | C11
+### 26. Cơ Tu |  |  | C11,C35,C36
+- Bhuôih Tơme |  | mừng lúa mới | C11
+- Cúng thần núi |  |  | C35
+- Cúng đất lập làng |  |  | C36
+### 27. Gié Triêng |  |  | C32,C33
+- Cha Kchiah |  |  | C32
+- Lễ ăn than |  |  | C33
+- Ăn mừng lúa mới |  |  | C66
+### 28. Tà Ôi |  | gồm cả nhóm Pa Cô | C11,C21,C39
+- Aza Koonh | Ada Koonh | mừng lúa mới | C11,C39
+- Ariêu Piing |  | Quảng Trị | C11
+- Acha Aza |  |  | C65
+- Cầu mùa |  |  | C21
+### 29. Mạ |  |  | C21,C34
+- Cúng thần rừng |  |  | C34
+- Đâm trâu |  |  | C21
+### 30. Co |  |  | C2
+- Núi Ông, núi Bà |  | nơi thần ở | C2
+- Ma quế |  |  | C2
+- Ma cây đa |  |  | C2
+- Ma nước |  |  | C2
+- Thần bếp lửa |  |  | C2
+- Đâm trâu tế thần |  |  | C2
+- Cột phướn và laval |  |  | C2
+- Chia của cho người chết |  |  | C2
+- Tết sau mùa rẫy |  |  | C2
+### 31. Chơ Ro |  |  | C2,C21
+- Cúng Thần Lúa | Sayangva |  | C2,C21
+- Cúng Thần Rừng |  | ba năm một lần | C2
+- Lễ mở cửa mả |  | sau 100 ngày | C2
+### 32. Hà Nhì |  |  | C17
+- Xula |  | hồn | C17
+- Khô già già |  | cầu mùa | C17
+- Rước hồn lúa |  |  | C17
+- Cơm mới | hồ sụ già |  | C17
+- Gieo lúa tượng trưng |  |  | C17
+- Đi tìm đất làm ruộng |  |  | C17
+- Thần rừng |  |  | C17
+- Thần thổ ty |  |  | C17
+- Thần nước |  |  | C17
+- Chuộc hồn |  |  | C17
+- Lễ hội Trùm chăn |  | Hà Nhì đen | C21
+### 33. Xinh Mun |  |  | C21,C30
+- Thờ tổ tiên hai đời |  |  | C30
+- Ma bản |  |  | C30
+- Cúng cơm mới |  |  | C30
+- Bắn súng báo tang |  |  | C30
+- Ksaisatíp |  |  | C21
+- Mạ Ma |  |  | C21
+### 34. Chu Ru |  |  | C2
+- Thần Đập nước |  |  | C2
+- Thần Mương nước |  |  | C2
+- Thần Lúa |  |  | C2
+- Lễ Bơnung |  | tháng Hai âm lịch | C2
+- Cúng cây đại thụ Yang Wer |  |  | C2
+- Ăn mừng lúa mới |  |  | C2
+### 35. Lào |  |  | C30,C59
+- Đạo Phật |  |  | C30
+- Thờ tổ tiên |  |  | C30
+- Mo Lăm |  | người giữ truyện cổ, dân ca | C30
+- Lễ hội Té nước |  | Điện Biên | C59
+### 36. La Chí |  |  | C38
+- Tết Khu Cù Tê |  |  | C38
+### 37. Phù Lá |  |  | C17
+- Vật tổ trâu |  | họ Nhơ hà | C17
+- Vật tổ chó |  | họ À sí | C17
+- Lễ tra hạt |  |  | C17
+- Cúng thần sâu |  |  | C17
+### 38. La Hủ |  |  | C14
+- Nhi chê chê |  | Tết truyền thống tháng 11 | C14
+- Nhi chê khó |  | tết con trai | C14
+- Tết cơm mới |  |  | C14
+- Thờ ma nhà một đời |  |  | C14
+### 39. Kháng |  |  | C17,C30
+- Man |  | hồn | C17
+- Me pảu |  | hồn cả | C17
+- Ngặt nha |  | nơi thờ tổ tiên | C17
+- Ma thầy cúng |  |  | C17
+- Vật tổ chim Thuốc cá |  |  | C17
+- Năm hồn |  |  | C30
+- Cúng ma trời, ma đất |  |  | C30
+- Nhà mồ có cột chim gỗ |  |  | C30
+- Xen Pang Ả |  |  | C21
+- Xíp xí |  |  | C21
+### 40. Lự |  |  | C21,C41
+- Căm Mường |  | cúng mường | C21
+- Cúng hồn trâu |  |  | C41
+### 41. Pà Thẻn |  |  | C11
+- Lễ hội Nhảy lửa |  |  | C11
+### 42. Lô Lô |  |  | C11,C21
+- Lễ cúng tổ tiên |  |  | C11
+- Cầu mưa |  |  | C21
+### 43. Chứt |  |  | C2
+- Ma làng |  |  | C2
+- Ma rừng |  |  | C2
+- Ma suối |  |  | C2
+- Ma bếp |  |  | C2
+- Thổ công |  |  | C2
+- Pừ cà vên |  | người đứng đầu làng lo việc cúng | C2
+- Lễ xuống giống |  |  | C2
+- Cúng hồn lúa |  |  | C2
+### 44. Mảng |  |  | C13
+- Trời |  | đấng sáng tạo | C13
+- Ma nhà |  |  | C13
+- Ma Đẳm |  | tổ tiên, dòng họ | C13
+- Ma bản |  |  | C13
+- Thuồng luồng |  | loài ở cõi nước | C13
+- Người lùn |  | ở dưới lòng đất | C13
+- Cúng mẹ lúa |  |  | C13
+- Tết cơm mới |  |  | C13
+- Mừng nhà mới |  |  | C13
+- Vật tổ của năm dòng họ |  |  | C13
+### 45. Cờ Lao |  |  | C2
+- Ba hồn |  |  | C2
+- Hồn lúa bố mẹ, vợ chồng |  |  | C2
+- Thần Đất |  |  | C2
+- Ghi Trếnh |  | thần giữ trẻ | C2
+- Chan San |  | nơi hồn trở về | C2
+- Lễ làm chay |  |  | C2
+- Xếp đá quanh mộ |  |  | C2
+- Đốt nhau thai |  |  | C2
+### 46. Bố Y |  |  | C2,C11
+- Sử giề pà |  | tạ ơn trâu | C11
+- Thờ trời, Táo quân, tổ tiên |  | ba bát hương | C2
+- Cúng mụ |  |  | C2
+- Bố nuôi giữ vía |  |  | C2
+- Mùng 6 tháng 6 |  |  | C2
+### 47. La Ha |  |  | C10,C30
+- Pang A |  | cầu an | C10,C11
+- Tám hồn |  |  | C30
+- Ma rừng, ma nước, ma nương |  |  | C30
+- Tạ ơn cha mẹ mùa hoa ban |  |  | C30
+- Dâng hoa măng |  |  | C21
+### 48. Cống |  |  | C2
+- Cúng bản |  | tháng Ba âm lịch | C2,C21
+- Cúng nương sau tra hạt |  |  | C2
+- Tục kiêng vật tổ |  |  | C2
+- Thầy mo đưa hồn về tổ tiên |  |  | C2
+- Nhảy múa trước khi chôn |  |  | C2
+### 49. Ngái |  |  | C21
+- Đại phan |  | chung với người Sán Dìu | C21
+### 50. Si La |  |  | C40
+- Lễ cúng bản |  |  | C40
+### 51. Pu Péo |  |  | C10,C11
+- Ra đồng | Pặt Oong |  | C10
+- Cúng thần rừng |  |  | C11,C21
+### 52. Rơ Măm |  |  | C22
+- Mở cửa kho lúa |  |  | C22
+### 53. Brâu |  |  | C2,C37
+- Pa Xây |  | thần sáng tạo | C2
+- Un cha đắc lếp |  | truyện hồng thuỷ | C2
+- Lễ lên nhà mới |  |  | C2
+- Mừng cơm mới |  |  | C2
+- Nhà mồ đập đồ tuỳ táng |  |  | C2
+- Cà răng |  |  | C2
+- Cúng trỉa lúa |  |  | C37
+### 54. Ơ Đu |  |  | C27
+- Đón tiếng sấm |  | ngày hội lớn nhất năm | C27
+- Thờ ma nhà |  |  | C27
+- Tiễn ma nhà về tổ tiên |  |  | C27
+- Tết cơm mới |  |  | C27
+### Lễ chung của các dân tộc Tây Nguyên |  | nguồn không nói riêng dân tộc nào | C16
+- Pơjâu |  | thầy cúng | C16
+- Rước hồn lúa |  |  | C16
+- Chọn mẹ Lúa |  |  | C16
+- Đóng cửa kho lúa |  |  | C16
+- Ăn lúa giống |  |  | C16
+- Bôi máu cho lúa |  |  | C16
+- Cúng lúa đang thì |  |  | C16
+- Đưa lúa lên chòi |  |  | C16
+- Máng nước |  |  | C16
+- Lễ làm đường |  |  | C16
+- Thổi tai |  |  | C16
+- Trưởng thành |  |  | C16
+- Gọi hồn |  |  | C16
+- Thần nhà Rông |  |  | C16
+- Thần bến nước |  |  | C16
+- Thần Lửa |  |  | C16
+- Thần Nước |  |  | C16
+- Không gian văn hoá Cồng chiêng |  |  | C11
