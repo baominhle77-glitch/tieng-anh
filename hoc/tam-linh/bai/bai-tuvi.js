@@ -3226,7 +3226,7 @@ window.BAI=(window.BAI||[]).concat([
       ],
       [
        "Nô bộc, Ngọ",
-       "Liêm Trinh bình, Thiên Tướng miếu, Văn Xương",
+       "Liêm Trinh bình, Thiên Tướng miếu, Văn Xương hãm",
        "Về sau mới có người giúp"
       ],
       [
@@ -3246,7 +3246,7 @@ window.BAI=(window.BAI||[]).concat([
       ],
       [
        "Phụ mẫu, Dần",
-       "Tử Vi, Thiên Phủ miếu",
+       "Tử Vi vượng, Thiên Phủ miếu",
        "Cha mẹ không bị khắc"
       ]
      ]
@@ -3270,10 +3270,11 @@ window.BAI=(window.BAI||[]).concat([
   ],
   [
    "BC",
-   "Có bao nhiêu lá số. Đầu vào có 60 năm, 12 tháng, 30 ngày, 12 giờ, 2 giới, nhân lại được 518.400 tổ hợp. Chạy máy hết mọi tổ hợp, riêng 14 chính tinh so với Mệnh chỉ có 144 cách xếp, và 24 trong số đó để cung Mệnh trống. Kể thêm phụ tinh chính và can năm thì được 34.560 bàn sao. Con số lớn nhất cũng nhỏ hơn dân số một tỉnh.",
+   "Có bao nhiêu lá số. Đầu vào có 60 năm, 12 tháng, 30 ngày, 12 giờ, 2 giới, nhân lại được 518.400 tổ hợp. Chạy máy hết mọi tổ hợp, riêng 14 chính tinh so với Mệnh chỉ có 144 cách xếp, và 24 trong số đó để cung Mệnh trống. Kể thêm phụ tinh chính và can năm thì được 34.560 bàn sao. Con số lớn nhất, 518.400, chưa bằng một nửa số bé Việt Nam đăng ký khai sinh trong năm 2025.",
    [
     "tuvi_iztro",
-    "tuvi_toanthu"
+    "tuvi_toanthu",
+    "tuvi_nso2025"
    ],
    {
     "svg": H.demlaso
@@ -3289,7 +3290,7 @@ window.BAI=(window.BAI||[]).concat([
   ],
   [
    "BC",
-   "Nghiên cứu người sinh gần như cùng lúc. Dean và Kelly phân tích 2.101 người sinh ở London từ 3 tới 9/3/1958, trung bình cách nhau 4,8 phút, với 110 chỉ số như IQ, lo âu, nghề, hôn nhân đo ở tuổi 11, 16 và 23. Tương quan trung bình giữa hai người sinh kề nhau là âm 0,003, tức bằng không. Nghiên cứu nhắm vào chiêm tinh phương Tây, nhưng hai người sinh cách nhau vài phút cũng thường chung lá số tử vi. Nếu giờ sinh định hình đời người thì số đó phải dương rõ rệt.",
+   "Nghiên cứu người sinh gần như cùng lúc. Dean và Kelly phân tích 2.101 người sinh ở London từ 3 tới 9/3/1958, trung bình cách nhau 4,8 phút, với 110 chỉ số như IQ, lo âu, nghề, hôn nhân đo ở tuổi 11, 16 và 23. Tương quan trung bình giữa hai người sinh kề nhau là âm 0,003, tức bằng không. Vì thiếu số liệu, mỗi chỉ số trung bình chỉ tính được trên 1.393 người. Nghiên cứu nhắm vào chiêm tinh phương Tây, nhưng hai người sinh cách nhau vài phút cũng thường chung lá số tử vi. Nếu giờ sinh định hình đời người thì số đó phải dương rõ rệt.",
    [
     "tuvi_dean"
    ]
