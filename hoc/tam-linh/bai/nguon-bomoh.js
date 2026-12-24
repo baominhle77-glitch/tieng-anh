@@ -1,0 +1,12 @@
+/* Đã mở và đọc 25/12/2026 */
+Object.assign(window.NGUON,{"bomoh_1989":{"t":"The consultation of traditional healers by Malay patients. Mohd. Razali Salleh, Medical Journal of Malaysia 44(1), 1989. Hỏi 104 người bệnh tâm thần ở Kelantan và một nhóm so sánh. Đã đọc các phần chính trong bản đầy đủ.","u":"https://mail.e-mjm.org/1989/v44n1/traditional-healers.pdf"},
+"bomoh_2000":{"t":"Help-Seeking Pathways Among Malay Psychiatric Patients. Razali và Najib, International Journal of Social Psychiatry 46(4), 2000. Hỏi 134 người bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.1177/002076400004600405"},
+"bomoh_dongkinh":{"t":"The Pathways to Health Care: A Comparison Between Psychotic Illness and Epilepsy. Mohd Azhar bin Mohd Yasin, luận văn Universiti Sains Malaysia, 2006. Đã đọc phần kết quả.","u":"https://core.ac.uk/download/334608499.pdf"},
+"bomoh_wiki":{"t":"Bomoh. Wikipedia tiếng Anh, có dẫn nguồn. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Bomoh"},
+"bomoh_gio":{"t":"Main Peteri: The Physical Movement of Tok 'Teri Pak Mat Jedok. International Journal of the Malay World and Civilisation 12(2), 2024. Đã đọc các phần chính trong bản đầy đủ.","u":"https://ukm.my/jatma/wp-content/uploads/makalah//jatma-2024-1202-07.pdf"},
+"bomoh_laderman":{"t":"Taming the Wind of Desire. Carol Laderman, Nhà xuất bản Đại học California, 1993. Đã đọc phần giới thiệu sách.","u":"https://www.ucpress.edu/books/taming-the-wind-of-desire/paper"},
+"bomoh_nong":{"t":"Pengurusan Humoral dan Hubungkaitnya dengan Etiologi Sakit Demam dalam Sistem Perubatan Tradisional Melayu di Kelantan. Điền dã 2011–2012. Đã đọc các phần chính trong bản tiếng Mã Lai.","u":"https://core.ac.uk/download/153212096.pdf"},
+"bomoh_mona":{"t":"Dukun Mona Fandey and a politician's gruesome murder. Free Malaysia Today, 18/6/2023. Đã đọc bài báo.","u":"https://www.freemalaysiatoday.com/category/nation/2023/06/18/dukun-mona-fandey-and-a-politicians-gruesome-murder"},
+"bomoh_monaw":{"t":"Mona Fandey. Wikipedia tiếng Anh, phần xét xử và thi hành án. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Mona_Fandey"},
+"bomoh_raja":{"t":"Raja Bomoh says sorry, admits wrongdoing in fake rituals. Malay Mail, 25/4/2017. Đã đọc bài báo.","u":"https://www.malaymail.com/news/malaysia/2017/04/25/raja-bomoh-says-sorry-admits-wrongdoing-in-fake-rituals/1363783"},
+"bomoh_mh370":{"t":"Missing MH370: Bomoh back with ‘magic carpet’ at KLIA. The Star, 13/3/2014. Đã đọc bài báo.","u":"https://www.thestar.com.my/news/nation/2014/03/13/bomoh-back-with-magic-carpet-at-klia"}});

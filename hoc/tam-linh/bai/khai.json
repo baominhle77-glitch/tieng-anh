@@ -2,7 +2,8 @@
  "11": [
   "thien",
   "thientong",
-  "tubi"
+  "tubi",
+  "kitogiao"
  ],
  "13": [
   "totien",
@@ -52,7 +53,8 @@
   "tuvi",
   "battru",
   "battudoc",
-  "xemtuoi"
+  "xemtuoi",
+  "thaiat"
  ],
  "03": [
   "kinhdich"
@@ -64,7 +66,8 @@
   "maudong",
   "goihon",
   "thaydung",
-  "tukiemle"
+  "tukiemle",
+  "hatvan"
  ],
  "08": [
   "buangai",
@@ -72,6 +75,7 @@
   "buaphat",
   "dukun",
   "kuman",
-  "kulam"
+  "kulam",
+  "bomoh"
  ]
 }
