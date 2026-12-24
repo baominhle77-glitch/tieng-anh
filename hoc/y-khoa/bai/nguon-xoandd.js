@@ -1,0 +1,25 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+xoandd_nhunhi:{"t":"The conservative approach for infantile gastric volvulus. Pediatric surgery international, 2025. 13 trẻ nhũ nhi. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s00383-025-06007-9"},
+xoandd_baoton:{"t":"Indications and Limitations of Conservative Treatment for Chronic Gastric Volvulus in Children. Preprint, 2025. 51 trẻ, bản thảo chưa qua phản biện. Đã đọc tóm tắt.","u":"https://doi.org/10.21203/rs.3.rs-8027209/v1"},
+xoandd_phapy:{"t":"Fatal gastric volvulus: forensic pathology considerations and postmortem CT findings. Forensic science, medicine, and pathology, 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s12024-023-00642-1"},
+xoandd_tongquan:{"t":"Acute paraesophageal hernia with gastric volvulus. Results of surgical treatment: a systematic review and meta-analysis. World journal of emergency surgery : WJES, 2025. 171 nghiên cứu. Đã đọc tóm tắt.","u":"https://doi.org/10.1186/s13017-025-00617-3"},
+xoandd_nhidong:{"t":"XOẮN DẠ DÀY Ở TRẺ EM ĐẶC ĐIỂM LÂM SÀNG VÀ SIÊU ÂM. Vietnamese Journal of Radiology and Nuclear Medicine, 2022. Bệnh viện Nhi Đồng 1, 13 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.55046/vjrnm.12.325.2013"},
+xoandd_thoatvi:{"t":"ĐẶC ĐIỂM THOÁT VỊ HOÀNH TRÊN BỆNH NHÂN CÓ BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN. Tạp chí Y học Việt Nam, 2025. 175 người bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v546i1.12571"},
+xoandd_thoidiem:{"t":"Acute gastric volvulus: optimal timing for repair?. Surgical endoscopy, 2026. 81 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s00464-026-13168-8"},
+xoandd_chuongtrinh:{"t":"Paraesophageal Hernia Repair Outcomes in Elective, Urgent, and Emergent Patient Populations. Journal of the American College of Surgeons, 2026. 645 ca mổ. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/xcs.0000000000001753"},
+xoandd_mohinh:{"t":"Updated Markov Model to Determine Optimal Management Strategy for Patients with Paraesophageal Hernia and Symptoms, Cameron Ulcer, or Comorbid Conditions. Journal of the American College of Surgeons, 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/xcs.0000000000001040"},
+xoandd_tam:{"t":"Paraesophageal hernia repair is associated with similar safety and efficacy results in octogenarians as compared to younger patients. Surgical endoscopy, 2026. 2.517 ca mổ. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s00464-026-12944-w"},
+xoandd_noisoi:{"t":"Video-Laparoscopic Treatment of Intrathoracic Gastric Volvulus. JSLS : Journal of the Society of Laparoendoscopic Surgeons, 2020. 34 ca mổ. Đã đọc tóm tắt.","u":"https://doi.org/10.4293/jsls.2020.00061"},
+xoandd_dinhda:{"t":"Laparoscopic Assisted Percutaneous Anterior Gastropexy for the Management of Acute and Chronic Gastric Volvulus in Infants. Children (Basel, Switzerland), 2022. 13 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/children9091275"},
+xoandd_lach:{"t":"Patients with gastric volvulus recurrence have high incidence of wandering spleen requiring laparoscopic gastropexy and splenopexy. Pediatric surgery international, 2022. 8 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s00383-022-05125-y"},
+xoandd_ct:{"t":"CT of Gastric Volvulus: Interobserver Reliability, Radiologists' Accuracy, and Imaging Findings. AJR. American journal of roentgenology, 2019. 61 người. Đã đọc tóm tắt.","u":"https://doi.org/10.2214/ajr.18.20033"},
+xoandd_quaylai:{"t":"'Back-and-Forth Stomach' CT Imaging Findings of a Pathophysiologic Entity Causing Acute Gastric Volvulus. Tomography (Ann Arbor, Mich.), 2022. 7 người. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/tomography8010019"},
+xoandd_timphoi:{"t":"Intrathoracic Gastric Volvulus Mimicking a Cardiopulmonary Emergency: An Unusual but Fatal Diagnostic Pitfall in Critical Care. Cureus, 2026. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.7759/cureus.105496"},
+xoandd_tuky:{"t":"Spleen-Preserving Repair of Acute Gastric Volvulus With Wandering Spleen: Anterior Gastropexy and Splenopexy in a 20-Year-Old Man. Cureus, 2026. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.7759/cureus.115898"},
+xoandd_thieumau:{"t":"Hiatal hernia and anemia: a single-center experience. Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract, 2026. 448 ca mổ. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.gassur.2026.102333"},
+xoandd_nga:{"t":"[Cameron lesions and iron-deficiency anemia in patients with hiatal hernia]. Khirurgiia, 2026. 42 người. Đã đọc tóm tắt.","u":"https://doi.org/10.17116/hirurgia202609113"},
+xoandd_sieuam:{"t":"Diagnostic performance of ultrasound for gastric volvulus in pediatric patients. Journal of ultrasound, 2026. 37 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s40477-026-01233-w"},
+xoandd_nhshoanh:{"t":"Hiatus hernia. NHS, bản rà soát 08/05/2024.","u":"https://www.nhs.uk/conditions/hiatus-hernia/"},
+xoandd_nhstre:{"t":"Reflux in babies. NHS, bản rà soát 10/06/2025.","u":"https://www.nhs.uk/conditions/reflux-in-babies/"}
+});
