@@ -1,0 +1,26 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+yang_plos:{"t":"Trần và cộng sự, nghiên cứu về tín ngưỡng Yang và cách người Ba Na nhìn rừng núi ở làng Kon K’tu, PLOS ONE, 2026. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.1371/journal.pone.0354453"},
+yang_unesco:{"t":"L’espace de la culture des gongs, trang di sản của UNESCO. Đã đọc.","u":"https://ich.unesco.org/fr/RL/l-espace-de-la-culture-des-gongs-00120"},
+yang_lua:{"t":"Nguyễn Hoài Bão, Trần Hằng, Ấm áp bếp lửa người Ê Đê, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/am-ap-bep-lua-nguoi-e-de-post959470.html"},
+yang_ma:{"t":"Bếp lửa trong đời sống người Mạ, Báo Lâm Đồng. Đã đọc.","u":"https://baolamdong.vn/bep-lua-trong-doi-song-nguoi-ma-394279.html"},
+yang_daingan:{"t":"Lửa thiêng đại ngàn, Báo Nhân Dân. Đã đọc phần về rượu cần, thần Nhím và bếp chính.","u":"https://nhandan.vn/lua-thieng-dai-ngan-post734491.html"},
+yang_ruoucan:{"t":"Nguyễn Công Lý, Nét đẹp văn hóa rượu cần, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/net-dep-van-hoa-ruou-can-post798014.html"},
+yang_che:{"t":"Nguyễn Hoài Bão, Ché thiêng của người Ê Đê, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/che-thieng-cua-nguoi-e-de-post931352.html"},
+yang_ben1:{"t":"Lễ cúng bến nước của người Ê Đê, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/le-cung-ben-nuoc-cua-nguoi-e-de-post748468.html"},
+yang_ben2:{"t":"Nét đẹp văn hóa trong lễ cúng bến nước của người Ê Đê, VnBusiness. Đã đọc.","u":"https://vnbusiness.vn/net-dep-van-hoa-trong-le-cung-ben-nuoc-cua-nguoi-e-de.html"},
+yang_ben3:{"t":"Nghi lễ của người Ê Đê, Báo Đại Đoàn Kết. Đã đọc phần cúng bến nước.","u":"https://daidoanket.vn/nghi-le-cua-nguoi-e-de-10022422.html"},
+yang_mnonggar:{"t":"Lễ cúng bến nước của người M’nông Gar, Báo Tiền Phong, 2025. Đã đọc.","u":"https://tienphong.vn/le-cung-ben-nuoc-cua-nguoi-mnong-gar-post1723707.tpo"},
+yang_klia:{"t":"The sacred spring that never runs dry beneath an Ede forest, VietNamNet, 7/8/2026. Đã đọc.","u":"https://vietnamnet.vn/en/the-sacred-spring-that-never-runs-dry-beneath-an-ede-forest-2542674.html"},
+yang_nharong:{"t":"Phan Hòa, Lễ cúng nhà rông, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/le-cung-nha-rong-post771167.html"},
+yang_nhondah:{"t":"Lễ cầu mùa của người M’Nông, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/ocop/le-cau-mua-cua-nguoi-mnong-post938656.html"},
+yang_sre:{"t":"Độc đáo nghi lễ của người Cơ Ho Srê, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/ocop/doc-dao-nghi-le-cua-nguoi-co-ho-sre-post921265.html"},
+yang_giarai:{"t":"Lễ mừng lúa mới của đồng bào Gia Rai, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/le-mung-lua-moi-cua-dong-bao-gia-rai-post953203.html"},
+yang_vanhoa:{"t":"Phan Hiếu, Lời tri ân đất trời, sợi dây kết nối cộng đồng, Báo Văn Hóa, 29/10/2025. Đã đọc.","u":"https://baovanhoa.vn/dan-toc-ton-giao/loi-tri-an-dat-troi-soi-day-ket-noi-cong-dong-177693.html"},
+yang_xodang:{"t":"My Anh, Lễ mừng lúa mới của đồng bào Xơ Đăng, Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/le-mung-lua-moi-cua-dong-bao-xo-dang-post771235.html"},
+yang_men:{"t":"Các loài thực vật làm rượu cần ở Lâm Đồng, Tạp chí Khoa học Đại học Đà Lạt, 2013. Đã đọc tóm tắt.","u":"https://doi.org/10.37569/dalatuniversity.3.1.229(2013)"},
+yang_banhmen:{"t":"Wikipedia tiếng Anh, Rice wine. Đã đọc phần bánh men biến tinh bột thành đường rồi thành rượu.","u":"https://en.wikipedia.org/wiki/Rice_wine"},
+yang_nghile:{"t":"Ritual, authority, and community transformation in Vietnam’s central highlands, bản thảo chưa bình duyệt trên Research Square, 2026. Đã đọc tóm tắt và phần mở đầu.","u":"https://doi.org/10.21203/rs.3.rs-8976796/v1"},
+yang_gong:{"t":"Hoai Tran, Doing “Gong Culture”. Heritage Politics and Performances in the Central Highlands of Vietnam, 2021. Đã đọc phần giới thiệu sách.","u":"https://doi.org/10.52038/9783643914064"},
+yang_conggiao:{"t":"Catholicism as a Cultural Resource, nghiên cứu về người Ba Na và Gia Rai ở giáo phận Kon Tum, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.24833/2541-8831-2026-4-40-44-64"}
+});
