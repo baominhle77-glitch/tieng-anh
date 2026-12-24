@@ -7,7 +7,7 @@ Object.assign(window.NGUON,{"weikza_wiki":{"t":"Weizza. Wikipedia tiếng Anh, c
 "weikza_reading":{"t":"Điểm sách The Buddha's Wizards. Trent Walker, Reading Religion, 14/11/2019. Đã đọc bài điểm sách.","u":"https://readingreligion.org/9780231187602/"},
 "weikza_bobo":{"t":"Bo Bo Aung. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Bo_Bo_Aung"},
 "weikza_min":{"t":"Bo Min Gaung. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Bo_Min_Gaung"},
-"weikza_eco":{"t":"A wizard wheeze. The Economist, mục Asia, về phong trào weizza trở lại. Đã đọc bài báo.","u":"https://econ.st/3e9tLKf"},
+"weikza_eco":{"t":"A wizard wheeze. The Economist, mục Asia, về phong trào weizza trở lại. Đã đọc bài báo. Lần soát 25/12/2026 không mở lại được trang gốc; nội dung theo lần đọc trước.","u":"https://econ.st/3e9tLKf"},
 "weikza_dem":{"t":"A night with Myanmar's wizards. Ali Fowle, Al Jazeera, 6/6/2022. Đã đọc bài phóng sự.","u":"https://www.aljazeera.com/features/2022/6/6/a-night-with-myanmars-wizards"},
 "weikza_epa":{"t":"What to Do if a Mercury Thermometer Breaks. Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA). Đã đọc trang hướng dẫn.","u":"https://19january2021snapshot.epa.gov/mercury/what-do-if-mercury-thermometer-breaks_.html"},
 "weikza_who":{"t":"Mercury and health. Trang thông tin của Tổ chức Y tế Thế giới. Đã đọc.","u":"https://www.who.int/news-room/fact-sheets/detail/mercury-and-health"}});
