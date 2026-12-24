@@ -572,14 +572,14 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wedding_planning_in_Vietnam_01.jpg/960px-Wedding_planning_in_Vietnam_01.jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:Wedding_planning_in_Vietnam_01.jpg",
-   "t": "Một đám cưới ở Việt Nam.",
+   "t": "Bàn tiệc cưới ở Việt Nam.",
    "tg": "Blissful plans123",
    "gp": "CC0"
   },
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/February_2008,_wedding_goods_in_Vietnam_3.jpg/960px-February_2008,_wedding_goods_in_Vietnam_3.jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:February_2008,_wedding_goods_in_Vietnam_3.jpg",
-   "t": "Đồ cưới bày bán ở Việt Nam, tháng 2/2008.",
+   "t": "Giỏ hoa quả cho lễ cưới ở Việt Nam, tháng 2/2008.",
    "tg": "Syced",
    "gp": "CC0"
   }

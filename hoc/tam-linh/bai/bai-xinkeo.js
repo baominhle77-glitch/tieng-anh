@@ -528,14 +528,14 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Bowl_and_jiaobei,_Yueh_Hai_Ching_Temple.jpg/960px-Bowl_and_jiaobei,_Yueh_Hai_Ching_Temple.jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:Bowl_and_jiaobei,_Yueh_Hai_Ching_Temple.jpg",
-   "t": "Đôi keo đặt cạnh bát ở miếu Việt Hải Thanh, Singapore.",
+   "t": "Nhiều miếng keo nằm trên bàn, cạnh một cái bát, ở miếu Việt Hải Thanh, Singapore.",
    "tg": "Jnzl's Public Domain Photos",
    "gp": "CC BY 2.0"
   },
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%E6%93%B2%E7%AD%8A_(4684775644).jpg/960px-%E6%93%B2%E7%AD%8A_(4684775644).jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:%E6%93%B2%E7%AD%8A_(4684775644).jpg",
-   "t": "Gieo keo ở Đài Loan.",
+   "t": "Mấy miếng keo gỗ xếp chồng, cái mới đỏ tươi, cái cũ đã mòn sơn.",
    "tg": "Hsiung (Đài Nam)",
    "gp": "CC BY 2.0"
   }

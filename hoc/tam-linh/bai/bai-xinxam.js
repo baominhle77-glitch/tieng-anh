@@ -541,7 +541,7 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Interior_of_Tin_Hau_Temple,_Lok_Fu_20.jpg/960px-Interior_of_Tin_Hau_Temple,_Lok_Fu_20.jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:Interior_of_Tin_Hau_Temple,_Lok_Fu_20.jpg",
-   "t": "Bên trong miếu Thiên Hậu ở Lok Fu, Hồng Kông, nơi có đồ xin xăm, xin keo.",
+   "t": "Ống thẻ xăm và mấy đôi keo để trong khay ở miếu Thiên Hậu, Lok Fu, Hồng Kông.",
    "tg": "Underwaterbuffalo",
    "gp": "CC BY-SA 4.0"
   }

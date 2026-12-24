@@ -540,7 +540,7 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bleigie%C3%9Fen_-_Lustige_Bl%C3%A4tter_01.1900.png",
    "trang": "https://commons.wikimedia.org/wiki/File:Bleigie%C3%9Fen_-_Lustige_Bl%C3%A4tter_01.1900.png",
-   "t": "Tranh báo Đức đầu năm 1900 vẽ trò đổ chì đoán năm mới.",
+   "t": "Tranh biếm hoạ trên báo Đức, 1/1900: một bà hoàng đổ chì đoán tương lai, bị chì bắn vào mặt.",
    "tg": "Feodor Czabran",
    "gp": "Phạm vi công cộng"
   }
