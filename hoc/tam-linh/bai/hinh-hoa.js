@@ -16,7 +16,7 @@ function di(t,ds,chan){var h=36+ds.length*32+(chan?22:4);return svg(h,dau(t)+"<p
 window.HINH_HOA={
 dem:thanh('Vị thờ chính ở 202 cơ sở, Nam Bộ',[['Quan Công',51,'51 nơi'],['Thiên Hậu',46,'46 nơi'],['Quan Âm',15,'15 nơi'],['Phúc Đức Chính Thần',10,'10 nơi']],'còn lại là nhiều vị khác'),
 mieu:tang('Đọc ngôi miếu từ trên xuống',[['Nóc','mặt trời, mặt trăng, tượng gốm'],['Cửa','lân: nữ thần, sư tử: nam thần'],['Giếng trời','khói lên, nắng xuống'],['Trong cùng','vị chính, hai bên khách quen']]),
-dang:o('Nhìn dáng, đoán nhóm',3,[['Phúc Kiến','mái như thuyền'],['Quảng Đông','gốm trên nóc'],['Triều Châu','đầu hồi cầu kỳ']],'đoán xong đọc biển để kiểm'),
+dang:o('Nhìn dáng, đoán nhóm',2,[['Phúc Kiến','mái như thuyền'],['Quảng Đông','gốm trên nóc']],'đoán xong đọc biển để kiểm'),
 vay:di('Vay lộc rồi trả lộc',['Dịp vía, Tết, rằm tháng Giêng','Xin vay một ít, ghi tên vào sổ','Cả năm làm ăn đàng hoàng','Năm sau quay lại, trả hơn'],'cái được vay là lời hẹn'),
 di:di('Thăm hội quán trong 20 phút',['Nhìn nóc, đoán nhóm','Nhìn đôi vật trước cửa','Đứng ở giếng trời một phút','Tìm vị chính, chép một tên lạ','Đọc bảng công đức'])
 };})();
