@@ -1,0 +1,16 @@
+/* Đã mở và đọc 25/12/2026 */
+Object.assign(window.NGUON,{"buayeu_quangngai":{"t":"Đẩy lùi nạn nghi kỵ cầm đồ thuốc độc ở miền núi Quảng Ngãi. Báo Văn Hoá, 4/6/2024. Đã đọc bài báo.","u":"https://baovanhoa.vn/dan-toc-ton-giao/day-lui-nan-nghi-ky-cam-do-thuoc-doc-o-mien-nui-quang-ngai-95641.html"},
+"buayeu_trabong":{"t":"Xoá bỏ hủ tục nghi kỵ “cầm đồ thuốc độc”. Báo Văn Hoá, 28/12/2022. Đã đọc bài báo.","u":"https://baovanhoa.vn/xa-hoi/xoa-bo-hu-tuc-nghi-ky-cam-do-thuoc-doc-41126.html"},
+"buayeu_malai":{"t":"Sự thật thảm án Ma lai giữa đại ngàn Tây Nguyên. Báo Tiền Phong, 24/7/2013. Đã đọc bài báo.","u":"https://tienphong.vn/xa-hoi/638164/Su-that-tham-an-Ma-lai-giua-dai-ngan-Tay-Nguyen-tpp.html"},
+"buayeu_thanhtra":{"t":"Bi kịch mang tên ma lai. Báo Thanh Tra, 4/6/2013. Đã đọc bài báo.","u":"https://thanhtra.com.vn/xa-hoi-C5ACF42DB/bi-kich-mang-ten-ma-lai-1292C410.html"},
+"buayeu_hanam":{"t":"Bắt nhóm người “sản xuất” hàng ngàn túi bùa yêu. Báo Tuổi Trẻ, 5/12/2024. Đã đọc bài báo.","u":"https://tuoitre.vn/bat-nhom-nguoi-san-xuat-hang-ngan-tui-bua-yeu-20241205132422282.htm"},
+"buayeu_phutho":{"t":"Hơn 100 người sập bẫy khi mua bùa yêu, bùa làm ăn. Báo Tiền Phong, 18/10/2025. Đã đọc bài báo.","u":"https://tienphong.vn/hon-100-nguoi-sap-bay-khi-mua-bua-yeu-bua-lam-an-post1787943.html"},
+"buayeu_dot":{"t":"Bùa yêu, biến thái và lừa đảo: Đốt tiền để làm bùa yêu kỳ dị. Báo Tuổi Trẻ, 18/5/2025. Đã đọc bài báo.","u":"https://tuoitre.vn/bua-yeu-bien-thai-va-lua-dao-dot-tien-de-lam-bua-yeu-ky-di-20250518011428126.htm"},
+"buayeu_nguoiviec":{"t":"Loạt bài điều tra Bùa yêu, biến thái và lừa đảo, kỳ về “cắt duyên âm”. Báo Tuổi Trẻ, 16/5/2025. Đã đọc bài báo.","u":"https://tuoitre.vn/bua-yeu-bien-thai-va-lua-dao-cho-thay-lam-tinh-cat-duyen-am-con-ma-20250516095854574.htm"},
+"buayeu_daklak":{"t":"Giả danh thầy bùa, lừa phụ nữ rồi tống tiền. Báo Tiền Phong, tháng 7/2025. Đã đọc bài báo.","u":"https://tienphong.vn/post-1763771.html"},
+"buayeu_hoabinh":{"t":"Giả danh thầy mo giải bùa yêu, cắt vong, chiếm đoạt 50–70 triệu đồng/tháng. Báo Lào Cai, 17/3/2025. Đã đọc bài báo.","u":"https://baolaocai.vn/gia-danh-thay-mo-giai-bua-yeu-cat-vong-chiem-doat-50-70-trieu-dongthang-post398889.html"},
+"buayeu_thai":{"t":"Hình thức ma thuật trong đời sống tín ngưỡng dân tộc Thái vùng Thanh – Nghệ. Lê Hải Đăng, Khoa học xã hội Việt Nam số 3 (112), 2017. Đã đọc các phần chính trong bản đầy đủ.","u":"https://vjol.info.vn/khxhvn/article/download/28716/24462"},
+"buayeu_giai":{"t":"Đi tìm lời giải “bùa yêu”. Báo Pháp Luật Việt Nam, 4/4/2021. Các chuyện trong bài là lời kể. Đã đọc bài báo.","u":"https://baophapluat.vn/di-tim-loi-giai-bua-yeu-post387785.html"},
+"buayeu_fisher":{"t":"Bản tin về nghiên cứu Reward, addiction, and emotion regulation systems associated with rejection in love (Fisher và cộng sự, Journal of Neurophysiology, 2010). ScienceDaily. Đã đọc bản tin.","u":"https://www.sciencedaily.com/releases/2010/07/100706150611.htm"},
+"buayeu_cannon":{"t":"“Voodoo” Death. Walter B. Cannon, 1942, in lại trên American Journal of Public Health 92(10), 2002. Đã đọc các phần chính trong bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC1447285"},
+"buayeu_hekint":{"t":"Death by voodoo: truth or tale? Judith N. Wagner, Hektoen International. Đã đọc bài.","u":"https://hekint.org/2017/01/27/death-by-voodoo-truth-or-tale/"}});
