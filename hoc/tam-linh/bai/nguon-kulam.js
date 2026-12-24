@@ -1,0 +1,17 @@
+/* Đã mở và đọc 25/12/2026 */
+Object.assign(window.NGUON,{"kulam_siquijor":{"t":"Sorcery in the Framework of Folk Medicine on Siquijor Island. Ponteñila và Reynolds, Silliman Journal, đăng mạng 2024. Hỏi 133 người chọn ngẫu nhiên theo nhóm. Đã đọc tóm tắt.","u":"https://sillimanjournal.su.edu.ph/index.php/sj/article/view/565"},
+"kulam_cerio":{"t":"Albularyo Folk Healing: Cultural Beliefs on Healthcare Management in Partido District, Camarines Sur, Philippines. Calyd T. Cerio, JATI 25(1), 2020. Hỏi 100 thầy chữa. Đã đọc các phần chính trong bản đầy đủ.","u":"https://jrmg.um.edu.my/index.php/jati/article/download/23377/11788"},
+"kulam_partido":{"t":"Medical Pluralism, Traditional Healing Practices, and the Partido Albularyo. Open Journal of Social Sciences, 2020. Phỏng vấn sâu 10 thầy chữa. Đã đọc các phần chính.","u":"https://doi.org/10.4236/jss.2020.86007"},
+"kulam_mananambal":{"t":"Mananambal: The Cebuano Folk Medical System. Jordan Clark, The Aswang Project, 2020, tóm lại sách Cebuano Sorcery của Richard Lieban (1967). Đã đọc bài.","u":"https://aswangproject.com/mananambal"},
+"kulam_wiki":{"t":"Witchcraft in the Philippines. Wikipedia tiếng Anh, có dẫn Lieban và các nhà nghiên cứu khác. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Witchcraft_in_the_Philippines"},
+"kulam_inq":{"t":"The potions of Siquijor. Philippine Daily Inquirer, 9/4/2017. Đã đọc bài báo.","u":"https://newsinfo.inquirer.net/887715/the-potions-of-siquijor"},
+"kulam_gma":{"t":"Thầy chữa ở Siquijor chuẩn bị thuốc Tuần Thánh. GMA News, 5/4/2026. Đã đọc bài báo.","u":"https://www.gmanetwork.com/news/topstories/regions/982626/siquijor-healers-holy-week/story/"},
+"kulam_malabon":{"t":"Man stabbed dead over ‘kulam’. The Philippine Star, 28/8/2022. Đã đọc bài báo.","u":"https://philstar.com/nation/2022/08/28/2205627/man-stabbed-dead-over-kulam"},
+"kulam_bukidnon":{"t":"Woman accused of being a witch burned to death. GMA Regional TV, 29/7/2025. Đã đọc bài báo.","u":"https://www.gmanetwork.com/regionaltv/news/109401/woman-accused-of-being-a-witch-burned-to-death/story"},
+"kulam_can":{"t":"The evaluation of Animal Bite Treatment Centers in the Philippines from a patient perspective. PLoS ONE 13(7), 2018. Khảo sát 3.537 hộ. Đã đọc các bảng số trong bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6062032"},
+"kulam_tandok":{"t":"To tandok or not? In treating rabies, tradition vs. science. MindaNews, tháng 5/2025. Đã đọc bài phóng sự.","u":"https://mindanews.com/special-reports/2025/05/special-report-to-tandok-or-not-in-treating-rabies-tradition-vs-science/"},
+"kulam_quiapo":{"t":"Folk Medicine in the Philippines: A Phenomenological Study of Health-Seeking Individuals. International Journal of Medical Students 9(1), 2021. Hỏi 7 người mua ở Quiapo. Đã đọc tóm tắt và phần mẫu.","u":"https://doi.org/10.5195/ijms.2021.849"},
+"kulam_who":{"t":"Rabies. Trang thông tin của Tổ chức Y tế Thế giới. Đã đọc.","u":"https://www.who.int/news-room/fact-sheets/detail/rabies"},
+"kulam_vn":{"t":"Thắc mắc thường gặp về bệnh dại. VnExpress, 19/3/2024, dẫn khuyến cáo của Cục Y tế Dự phòng. Đã đọc bài báo.","u":"https://vnexpress.net/thac-mac-thuong-gap-ve-benh-dai-4722056.html"},
+"kulam_alb":{"t":"Albularyo. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Albularyo"},
+"kulam_benh":{"t":"Do you believe in ‘kulam’? Lifestyle Inquirer, 27/10/2022. Đã đọc bài báo.","u":"https://lifestyle.inquirer.net/?p=343297"}});
