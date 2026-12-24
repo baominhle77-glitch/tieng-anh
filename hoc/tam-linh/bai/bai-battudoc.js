@@ -547,7 +547,7 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Wuhan_-_fortune-teller_with_a_magic_turtle_-_P1040870.JPG/960px-Wuhan_-_fortune-teller_with_a_magic_turtle_-_P1040870.JPG",
    "trang": "https://commons.wikimedia.org/wiki/File:Wuhan_-_fortune-teller_with_a_magic_turtle_-_P1040870.JPG",
-   "t": "Một người xem số ngồi vỉa hè ở Vũ Hán, Trung Quốc.",
+   "t": "Con rùa đồ nghề của người xem bói vỉa hè ở Vũ Hán, Trung Quốc.",
    "tg": "Vmenkov",
    "gp": "CC BY-SA 3.0"
   },

@@ -515,7 +515,7 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Tale_of_Kieu_1902.png/960px-The_Tale_of_Kieu_1902.png",
    "trang": "https://commons.wikimedia.org/wiki/File:The_Tale_of_Kieu_1902.png",
-   "t": "Bản Truyện Kiều in năm 1902.",
+   "t": "Mấy câu đầu Truyện Kiều theo bản năm 1902: chữ Nôm được gõ lại, chữ quốc ngữ màu đỏ ở bên.",
    "tg": "Lachy70",
    "gp": "CC BY-SA 4.0"
   }

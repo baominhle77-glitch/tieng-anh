@@ -534,14 +534,14 @@ window.BAI=(window.BAI||[]).concat([{
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E5%A4%A7%E5%AE%89%E5%90%89%E6%97%A5_(20219712085).jpg/960px-%E5%A4%A7%E5%AE%89%E5%90%89%E6%97%A5_(20219712085).jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%AE%89%E5%90%89%E6%97%A5_(20219712085).jpg",
-   "t": "Tấm bảng ghi bốn chữ “Đại An cát nhật”, ngày lành theo lục diệu, ở Nhật.",
+   "t": "Quầy vé số ngoài phố ở Nhật. Người chụp đặt tên ảnh là “Đại An cát nhật”, tên ngày lành nhất trong lục diệu.",
    "tg": "Antonio Rubio",
    "gp": "CC BY 2.0"
   },
   {
    "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/2014%E5%B9%B4%E3%81%AE%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC_(11751395856).jpg/960px-2014%E5%B9%B4%E3%81%AE%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC_(11751395856).jpg",
    "trang": "https://commons.wikimedia.org/wiki/File:2014%E5%B9%B4%E3%81%AE%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC_(11751395856).jpg",
-   "t": "Lịch Nhật năm 2014.",
+   "t": "Lịch treo tường Nhật tháng 1/2014. Dưới mỗi ngày có in ngày âm và tên lục diệu.",
    "tg": "uka0310",
    "gp": "CC BY 2.0"
   }
