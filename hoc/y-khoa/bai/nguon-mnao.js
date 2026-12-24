@@ -1,0 +1,27 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+mnao_nhs:{"t":"NHS. Meningitis.","u":"https://www.nhs.uk/conditions/meningitis/"},
+mnao_who:{"t":"Tổ chức Y tế Thế giới. Meningitis, fact sheet.","u":"https://www.who.int/news-room/fact-sheets/detail/meningitis"},
+mnao_dauhieu:{"t":"Clinical features suggestive of meningitis in children: a systematic review of prospective data. Pediatrics, 2010. Gom 10 nghiên cứu. Đã đọc tóm tắt.","u":"https://doi.org/10.1542/peds.2010-0277"},
+mnao_hue:{"t":"Main Clinical and Laboratory Features of Children with Bacterial Meningitis: Experience from a Tertiary Paediatric Centre in Central Vietnam. Pediatric health, medicine and therapeutics, 2022. 33 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.2147/phmt.s371914"},
+mnao_miennam:{"t":"Clinical features and antibiotic resistance in pediatric pneumococcal meningitis in Southern Vietnam, 2012-2023: A multicenter retrospective study. Journal of infection and public health, 2025. 155 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.jiph.2025.102797"},
+mnao_vn102:{"t":"Clinical, cerebrospinal fluid, and microbiological characteristics of childhood purulent meningitis at a tertiary pediatric hospital in Vietnam: a retrospective study. 2026. 102 trẻ, bản thảo chưa qua phản biện. Đã đọc tóm tắt.","u":"https://doi.org/10.21203/rs.3.rs-9613579/v1"},
+mnao_sosinh:{"t":"ĐẶC ĐIỂM LÂM SÀNG, CẬN LÂM SÀNG CỦA VIÊM MÀNG NÃO NHIỄM KHUẨN Ở TRẺ SƠ SINH. Tạp chí Nhi khoa, 2021. 133 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.52724/tcnk.v14i2.51"},
+mnao_sosinhtuvong:{"t":"ĐÁNH GIÁ MỘT SỐ YẾU TỐ TIÊN LƯỢNG TỬ VONG Ở TRẺ SƠ SINH VIÊM MÀNG NÃO DO VI KHUẨN. Tạp chí Y học Việt Nam, 2025. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v546i1.12488"},
+mnao_sosinhdichung:{"t":"ĐÁNH GIÁ SỰ PHÁT TRIỂN THẦN KINH Ở TRẺ SƠ SINH VIÊM MÀNG NÃO NHIỄM KHUẨN BẰNG THANG ĐIỂM BINS. Tạp chí Y học Việt Nam, 2025. 67 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v546i2.12656"},
+mnao_nhidong:{"t":"ĐẶC ĐIỂM LÂM SÀNG, CẬN LÂM SÀNG VÀ  CÁC YẾU TỐ TIÊN LƯỢNG BIẾN CHỨNG THẦN KINH CẤP TÍNH Ở TRẺ EM MẮC VIÊM MÀNG NÃO MỦ TẠI  BỆNH VIỆN NHI ĐỒNG 1. Tạp chí Y học Việt Nam, 2026. 80 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v563i1.18916"},
+mnao_laomang:{"t":"CÁC YẾU TỐ TIÊN LƯỢNG BỆNH LAO MÀNG NÃO TRẺ EM TẠI BỆNH VIỆN NHI TRUNG ƯƠNG. Tạp chí Y học Việt Nam, 2022. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v509i2.1828"},
+mnao_bachmai:{"t":"ĐẶC ĐIỂM VIÊM NÃO - MÀNG NÃO Ở TRẺ EM TẠI TRUNG TÂM NHI KHOA BỆNH VIỆN BẠCH MAI. Tạp chí Y học Cộng đồng, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.52163/yhc.v67i3.4626"},
+mnao_nhatban:{"t":"ĐẶC ĐIỂM LÂM SÀNG, CẬN LÂM SÀNG VÀ KẾT QUẢ ĐIỀU TRỊ VIÊM NÃO NHẬT BẢN Ở TRẺ EM TẠI BỆNH VIỆN NHI TW. Tạp chí Y học Việt Nam, 2025. 260 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v554i1.15546"},
+mnao_nhatbandc:{"t":"Đánh giá di chứng lâu dài ở trẻ mắc viêm não Nhật Bản điều trị tại bệnh viện Nhi Trung ương, 2017 - 2023. Tạp chí Y học Dự phòng, 2024. 360 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.51403/0868-2836/2024/1858"},
+mnao_oc:{"t":"ĐẶC ĐIỂM DỊCH TỄ VIÊM MÀNG NÃO TĂNG BẠCH CẦU ÁI TOAN DO ANGIOSTRONGYLUS CANTONENSIS TẠI BỆNH VIỆN NHI ĐỒNG 1. Tạp chí Y học Việt Nam, 2023. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v520i2.4133"},
+mnao_gio:{"t":"Antibiotic treatment delay and outcome in acute bacterial meningitis. The Journal of infection, 2008. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.jinf.2008.09.033"},
+mnao_corticoid:{"t":"Corticosteroids for acute bacterial meningitis. The Cochrane database of systematic reviews, 2015. Đã đọc tóm tắt.","u":"https://doi.org/10.1002/14651858.cd004405.pub5"},
+mnao_tai:{"t":"Chiến lược bảo vệ thính lực ở trẻ em sau viêm màng não nhiễm khuẩn. Tạp chí Nghiên cứu Y học, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.52852/tcncyh.v198i1.4272"},
+mnao_taivirus:{"t":"Good hearing outcome in children recovering from non-polio enteroviral meningitis. Journal of paediatrics and child health, 2021. 179 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/jpc.15505"},
+mnao_tuchoi:{"t":"Factors affecting parental refusal of lumbar puncture in Iraqi children in COVID-19 era: a cross-sectional study. JPMA. The Journal of the Pakistan Medical Association, 2024. 128 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.47391/jpma-bagh-16-49"},
+mnao_phecau:{"t":"Tình trạng sử dụng vắc xin phế cầu ở trẻ em dưới 5 tuổi và các yếu tố liên quan trước khi đưa vắc xin phế cầu vào Chương trình Tiêm chủng Mở rộng tại khu vực phía Nam Việt Nam, 2021-2025. Tạp chí Y học Dự phòng, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.51403/0868-2836/2026/3570"},
+mnao_banxuathuyet:{"t":"Diagnostic and treatment dilemmas in well children with petechial rash in the emergency department. Emergency nurse : the journal of the RCN Accident and Emergency Nursing Association, 2022. Đã đọc tóm tắt.","u":"https://doi.org/10.7748/en.2022.e2138"},
+mnao_dichung:{"t":"Neurological sequelae after childhood bacterial meningitis. European journal of pediatrics, 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s00431-024-05788-w"},
+mnao_khoi:{"t":"Second hand smoke exposure and the risk of invasive meningococcal disease in children: systematic review and meta-analysis. BMC public health, 2012. Đã đọc tóm tắt.","u":"https://doi.org/10.1186/1471-2458-12-1062"}
+});
