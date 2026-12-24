@@ -1,0 +1,26 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+taobonlon_toancau:{"t":"Global Prevalence of Functional Constipation Across All Age Groups According to Rome II-IV Criteria, 1999-2025: A Systematic Review and Meta-Analysis. Clinical and Translational Gastroenterology, 2026. 459.061 người. Đã đọc tóm tắt.","d":"10.14309/ctg.0000000000001029"},
+taobonlon_niddk:{"t":"NIDDK (Mỹ). Symptoms & Causes of Constipation.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes"},
+taobonlon_niddkchua:{"t":"NIDDK (Mỹ). Treatment for Constipation.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/treatment"},
+taobonlon_ruot:{"t":"NIDDK (Mỹ). Your Digestive System & How it Works. Dùng cho việc hút nước của ruột già.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"},
+taobonlon_nhs:{"t":"NHS (Anh). Constipation.","u":"https://www.nhs.uk/conditions/constipation/"},
+taobonlon_xo:{"t":"The Effect of Fiber Supplementation on Chronic Constipation in Adults: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials. American Journal of Clinical Nutrition, 2022. Đã đọc tóm tắt.","d":"10.1093/ajcn/nqac184"},
+taobonlon_nuoc:{"t":"Water supplementation enhances the effect of high-fiber diet on stool frequency and laxative consumption in adult patients with functional constipation. Hepato-Gastroenterology, 1998. Đã đọc tóm tắt.","u":"https://pubmed.ncbi.nlm.nih.gov/9684123/"},
+taobonlon_kechan:{"t":"Implementation of a Defecation Posture Modification Device: Impact on Bowel Movement Patterns in Healthy Subjects. Journal of Clinical Gastroenterology, 2019. 52 người. Đã đọc tóm tắt.","d":"10.1097/mcg.0000000000001143"},
+taobonlon_dienthoai:{"t":"Smartphone use on the toilet and the risk of hemorrhoids. PLoS One, 2025. Đã đọc tóm tắt.","d":"10.1371/journal.pone.0329983"},
+taobonlon_crc:{"t":"Association between constipation and colorectal cancer: systematic review and meta-analysis of observational studies. American Journal of Gastroenterology, 2013. Đã đọc tóm tắt.","d":"10.1038/ajg.2013.52"},
+taobonlon_gop:{"t":"Comorbidities and complications of constipation: an umbrella review and meta-analysis. Frontiers in Medicine, 2026. Đã đọc tóm tắt.","d":"10.3389/fmed.2026.2039878"},
+taobonlon_tapco:{"t":"Efficacy of biofeedback therapy for chronic constipation in adults: a systematic review and meta-analysis of randomized controlled trials. Frontiers in Medicine, 2026. Đã đọc tóm tắt.","d":"10.3389/fmed.2026.1759161"},
+taobonlon_doco:{"t":"Anorectal Manometry and Balloon Expulsion Testing in Chronic Constipation: Concordance, Manometric Predictors of Dyssynergic Defecation, and Implications for Biofeedback Referral. Neurogastroenterology and Motility, 2026. Đã đọc tóm tắt.","d":"10.1111/nmo.70485"},
+taobonlon_ruotcham:{"t":"Diagnosis and treatment of slow-transit constipation. BMC Gastroenterology, 2026. Đã đọc tóm tắt.","d":"10.1186/s12876-026-04784-8"},
+taobonlon_ketphan:{"t":"Ultrasonographic Diagnosis and Conservative Management of Fecal Impaction. Cureus, 2026. Đã đọc tóm tắt.","d":"10.7759/cureus.100552"},
+taobonlon_ketphan2:{"t":"Urinary Obstruction Secondary to Fecal Impaction: An Unusual Presentation of Stercoral Colitis. Cureus, 2026. Đã đọc tóm tắt.","d":"10.7759/cureus.108795"},
+taobonlon_ketphan3:{"t":"Stercoral Ulcer-related Lower Rectal Perforation Associated with Persistent Rectal Fecal Impaction: Three Case Reports and Clinical Implications. Internal Medicine, 2026. Đã đọc tóm tắt.","d":"10.2169/internalmedicine.8261-26"},
+taobonlon_aga:{"t":"American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation. American Journal of Gastroenterology, 2023. Đã đọc tóm tắt.","d":"10.14309/ajg.0000000000002227"},
+taobonlon_senna:{"t":"Senna Versus Magnesium Oxide for the Treatment of Chronic Constipation: A Randomized, Placebo-Controlled Trial. American Journal of Gastroenterology, 2021. 90 người. Đã đọc tóm tắt.","d":"10.14309/ajg.0000000000000942"},
+taobonlon_magie:{"t":"Magnesium Oxide in Constipation. Nutrients, 2021. Đã đọc tóm tắt.","d":"10.3390/nu13020421"},
+taobonlon_opioid:{"t":"Opioid-Induced Constipation in the Cancer Patient. Current Gastroenterology Reports, 2026. Đã đọc tóm tắt.","d":"10.1007/s11894-026-01068-9"},
+taobonlon_viet:{"t":"Fiber-rich snacks improved constipation in Vietnamese elderly. Asia Pacific Journal of Clinical Nutrition, 2026. 20 cụ ở viện dưỡng lão Tuyết Thái. Đã đọc tóm tắt.","d":"10.6133/apjcn.202608_35(4).0009"},
+taobonlon_vandong:{"t":"Exercise therapy in patients with constipation: a systematic review and meta-analysis of randomized controlled trials. Scandinavian Journal of Gastroenterology, 2019. Đã đọc tóm tắt.","d":"10.1080/00365521.2019.1568544"}
+});
