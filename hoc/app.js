@@ -15,7 +15,7 @@ var TLI={},TLB={};(window.TL_BAI||[]).concat(window.YK_BAI||[]).forEach(function
 function mucT(k){return /^\d/.test(k)?{h:'tamlinh',t:'Tâm linh'}:{h:'ykhoa',t:'Y khoa'}}
 function tlMon(k){var o=mucT(k).t;(window.TL_MON||[]).concat(window.YK_MON||[]).forEach(function(x){if(x.id===k)o=x.t});return o}
 function tlDs(k){return TLB[k].bai.map(function(b){return byId[b.id]}).filter(Boolean)}
-function tlNap(k,xong,loi){var x=TLB[k];if(x.ok)return xong();var i=0;(function tiep(){if(i>=x.tep.length){(window.BAI||[]).forEach(function(b){if(TLI[b.id]&&!byId[b.id]){b.tl=TLI[b.id].tl;byId[b.id]=b}});x.ok=1;return xong()}var c=document.createElement('script');c.src=(/^\d/.test(k)?'tam-linh':'y-khoa')+'/bai/'+x.tep[i];c.onload=function(){i++;tiep()};c.onerror=loi;document.head.appendChild(c)})()}
+function tlNap(k,xong,loi){var x=TLB[k];if(x.ok)return xong();if(x.cho){x.cho.push([xong,loi]);return}x.cho=[[xong,loi]];var con=x.tep.length,hong=0;function het(){var c=x.cho;x.cho=null;if(!hong){(window.BAI||[]).forEach(function(b){if(TLI[b.id]&&!byId[b.id]){b.tl=TLI[b.id].tl;byId[b.id]=b}});x.ok=1}c.forEach(function(f){f[hong?1:0]()})}if(!con)return het();x.tep.forEach(function(t){var c=document.createElement('script');c.async=false;c.src=(/^\d/.test(k)?'tam-linh':'y-khoa')+'/bai/'+t;c.onload=function(){if(!--con)het()};c.onerror=function(){hong=1;if(!--con)het()};document.head.appendChild(c)})}
 function bk(id){return byId[id]||TLI[id]}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function bo(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase()}
