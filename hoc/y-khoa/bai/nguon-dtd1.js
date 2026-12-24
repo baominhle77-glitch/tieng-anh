@@ -1,0 +1,28 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+dtd1_medline:{"t":"MedlinePlus. Type 1 diabetes. Đã đọc phần liên quan.","u":"https://medlineplus.gov/ency/article/000305.htm"},
+dtd1_niddk:{"t":"NIDDK. Type 1 diabetes. Đã đọc phần liên quan.","u":"https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"},
+dtd1_toan:{"t":"NHS. Diabetic ketoacidosis. Đã đọc phần liên quan.","u":"https://www.nhs.uk/conditions/diabetic-ketoacidosis/"},
+dtd1_thap:{"t":"MedlinePlus. Low blood sugar – self-care. Đã đọc phần liên quan.","u":"https://medlineplus.gov/ency/patientinstructions/000085.htm"},
+dtd1_om:{"t":"MedlinePlus. Diabetes – when you are sick. Đã đọc phần liên quan.","u":"https://medlineplus.gov/ency/patientinstructions/000079.htm"},
+dtd1_dauhieu:{"t":"NHS. Symptoms of type 1 diabetes and how it's diagnosed. Đã đọc phần liên quan.","u":"https://www.nhs.uk/conditions/type-1-diabetes/symptoms/"},
+dtd1_dieutri:{"t":"NHS. Treatment for type 1 diabetes. Đã đọc phần liên quan.","u":"https://www.nhs.uk/conditions/type-1-diabetes/treatment/"},
+dtd1_anvat:{"t":"MedlinePlus. Snacking when you have diabetes. Đã đọc phần liên quan.","u":"https://medlineplus.gov/ency/patientinstructions/000322.htm"},
+dtd1_hanoi:{"t":"Incidence rate and characteristics of newly diagnosed type 1 diabetes in a Vietnamese tertiary pediatric center: challenges in early detection. Annals of pediatric endocrinology & metabolism, 2025. 64 trẻ Bệnh viện Nhi Trung ương. Đã đọc tóm tắt.","u":"https://doi.org/10.6065/apem.2448282.141"},
+dtd1_kiemsoat:{"t":"Glycaemic control in children with neonatal diabetes and type 1 diabetes in Vietnam. International health, 2011. Trẻ em Việt Nam. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.inhe.2011.03.008"},
+dtd1_miennam:{"t":"The Distribution of Autoantibodies by Age Group in Children with Type 1 Diabetes versus Type 2 Diabetes in Southern Vietnam. Journal of clinical medicine, 2023. Trẻ em miền Nam Việt Nam. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/jcm12041420"},
+dtd1_italia:{"t":"Diabetic ketoacidosis at the onset of disease during a national awareness campaign: a 2-year observational study in children aged 0-18 years. Archives of disease in childhood, 2020. Đã đọc tóm tắt.","u":"https://doi.org/10.1136/archdischild-2019-316903"},
+dtd1_parma:{"t":"Diabetic ketoacidosis at the onset of Type 1 diabetes in young children Is it time to launch a tailored campaign for DKA prevention in children <5 years?. Acta bio-medica : Atenei Parmensis, 2018. Đã đọc tóm tắt.","u":"https://doi.org/10.23750/abm.v89i1.6936"},
+dtd1_nham:{"t":"Misdiagnosis and Diabetic Ketoacidosis at Diagnosis of Type 1 Diabetes: Patient and Caregiver Perspectives. Clinical diabetes : a publication of the American Diabetes Association, 2019. Khảo sát trên mạng. Đã đọc tóm tắt.","u":"https://doi.org/10.2337/cd18-0088"},
+dtd1_tepli:{"t":"An Anti-CD3 Antibody, Teplizumab, in Relatives at Risk for Type 1 Diabetes. The New England journal of medicine, 2019. 76 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1056/nejmoa1902226"},
+dtd1_thutu:{"t":"The influence of food order on postprandial glucose levels in children with type 1 diabetes. Pediatric diabetes, 2018. 20 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/pedi.12640"},
+dtd1_keto:{"t":"Ketogenic Diet in Children with Type 1 Diabetes: Parental Motivations and Potential Risks for Metabolic Health and Development. Nutrients, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/nu18081244"},
+dtd1_ittinhbot:{"t":"Low-carbohydrate diet in children and young people with type 1 diabetes: A randomized controlled trial with cross-over design. Diabetes research and clinical practice, 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.diabres.2024.111844"},
+dtd1_vandong:{"t":"A Systematic Review of Physical Activity and Exercise on Physiological and Biochemical Outcomes in Children and Adolescents With Type 1 Diabetes. Journal of nursing scholarship : an official publication of Sigma Theta Tau International Honor Society of Nursing, 2019. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/jnu.12472"},
+dtd1_demtap:{"t":"Factors Associated With Nocturnal Hypoglycemia After Exercise in the Type 1 Diabetes and Exercise Initiative (T1DEXI). Diabetes care, 2026. Người lớn. Đã đọc tóm tắt.","u":"https://doi.org/10.2337/dc26-0381"},
+dtd1_chumdat:{"t":"Efficacy of alternative cooling devices used for insulin storage without refrigeration under hot-humid environment. Annals of medicine, 2022. Đo tại Narathiwat, Thái Lan. Đã đọc tóm tắt.","u":"https://doi.org/10.1080/07853890.2022.2067355"},
+dtd1_vienduong:{"t":"Dietary sugars versus glucose tablets for first-aid treatment of symptomatic hypoglycaemia in awake patients with diabetes: a systematic review and meta-analysis. Emergency medicine journal : EMJ, 2017. Đã đọc tóm tắt.","u":"https://doi.org/10.1136/emermed-2015-205637"},
+dtd1_ando:{"t":"Practice of complementary and alternative medicine use in North Indian children with type 1 diabetes: an exploratory study. Diabetology international, 2024. 183 gia đình. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s13340-023-00663-9"},
+dtd1_suame:{"t":"Infant Feeding and Timing of Complementary Foods in the Development of Type 1 Diabetes. Current diabetes reports, 2015. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s11892-015-0628-z"},
+dtd1_giacngu:{"t":"Pilot Trial of a Sleep-Promoting Intervention for Children With Type 1 Diabetes. Journal of pediatric psychology, 2021. Thử nghiệm thăm dò. Đã đọc tóm tắt.","u":"https://doi.org/10.1093/jpepsy/jsaa105"}
+});
