@@ -1,0 +1,27 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+biengan_phutho:{"t":"Association Between Picky Eating and Stunting Among Ethnic Minority Children Aged 12-35 Months in a Mountainous Area of Northern Vietnam: A Cross-Sectional Study. Diseases (Basel, Switzerland), 2026. 341 trẻ. Đọc thêm phần kết quả. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/diseases14060183"},
+biengan_tongquan:{"t":"Beyond \"It's Just a Phase\": A Review of Picky Eating in Children. Nutrients, 2026. Đọc thêm phần phân bậc. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/nu18081247"},
+biengan_ep:{"t":"Associations Between Caregiver Feeding Practices and Food Neophobia in Children: A Systematic Review and Meta-Analysis Guided by the Vaughn Conceptual Framework. Nutrition reviews, 2026. 17 nghiên cứu, 10.102 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1093/nutrit/nuag067"},
+biengan_cannang:{"t":"Association Between Picky Eating, Weight Status, Vegetable, and Fruit Intake in Children and Adolescents: Systematic Review and Meta-Analysis. Childhood obesity (Print), 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1089/chi.2023.0196"},
+biengan_who:{"t":"Malnutrition. Tổ chức Y tế Thế giới. Đã đọc.","u":"https://www.who.int/news-room/fact-sheets/detail/malnutrition"},
+biengan_whoan:{"t":"Infant and young child feeding. Tổ chức Y tế Thế giới. Đã đọc.","u":"https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"},
+biengan_nhs:{"t":"Fussy eaters. NHS, 2023. Đã đọc.","u":"https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/"},
+biengan_medline:{"t":"Faltering weight. MedlinePlus, 2026. Đã đọc.","u":"https://medlineplus.gov/ency/article/000991.htm"},
+biengan_viendd:{"t":"Cảnh báo mất cân đối dinh dưỡng. Tiền Phong, dẫn số liệu 2025 của Viện Dinh dưỡng. Đã đọc.","u":"https://tienphong.vn/canh-bao-mat-can-doi-dinh-duong-post1886811.tpo"},
+biengan_laplai:{"t":"Optimising Repeated Exposure: Determining Optimal Exposure Frequency for Introducing a Novel Vegetable among Children. Foods (Basel, Switzerland), 2021. 159 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/foods10050913"},
+biengan_cucai:{"t":"The effects of taste sensitivity and repeated taste exposure on children's intake and liking of turnip (Brassica rapa subsp. rapa); a bitter Brassica vegetable. Appetite, 2021. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.appet.2020.104991"},
+biengan_lammau:{"t":"Repeated exposure to models' positive facial expressions whilst eating a raw vegetable increases children's consumption of the modelled vegetable. Eating behaviors, 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.eatbeh.2024.101872"},
+biengan_tivi:{"t":"Watching Television While Eating Increases Food Intake: A Systematic Review and Meta-Analysis of Experimental Studies. Nutrients, 2025. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/nu17010166"},
+biengan_sualoang:{"t":"Effect of oral nutritional supplements administration on the management of children with picky eating and underweight: A systematic review and meta-analysis. Clinical nutrition ESPEN, 2025. 5 thử nghiệm, 874 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.clnesp.2025.03.039"},
+biengan_dau:{"t":"Ophthalmic complications of dental anesthesia: three new cases. Journal of neuro-ophthalmology : the official journal of the North American Neuro-Ophthalmology Society, 2005. Theo dõi ngắn. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/01.wno.0000161659.83648.7f"},
+biengan_trung:{"t":"Egg consumption and growth in children: a meta-analysis of interventional trials. Frontiers in nutrition, 2023. 3.575 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.3389/fnut.2023.1278753"},
+biengan_trungbang:{"t":"An Egg Intervention Improves Ponderal But Not Linear Growth Among Infants 6-12 mo of Age in Rural Bangladesh. The Journal of nutrition, 2024. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.tjnut.2024.05.006"},
+biengan_trungmaya:{"t":"Effect of eggs on Maya child development and growth: the Saqmolo' Project randomized clinical trial. Lancet regional health. Americas, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.lana.2025.101339"},
+biengan_sua:{"t":"The Effects of Dairy Product Supplementation on Bone Health Indices in Children Aged 3 to 18 Years: A Meta-Analysis of Randomized Controlled Trials. Advances in nutrition (Bethesda, Md.), 2023. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.advnut.2023.06.010"},
+biengan_cypro:{"t":"Comparison of the Effects of Low-Dose Versus Standard-Dose Cyproheptadine on BMI Increase in Children and Assessment of its Adverse Drug Reactions: A Randomized Clinical Trial. Current drug safety, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.2174/0115748863470780260417103722"},
+biengan_cypan:{"t":"Safety of Cyproheptadine, an Orexigenic Drug. Analysis of the French National Pharmacovigilance Data-Base and Systematic Review. Frontiers in pediatrics, 2021. Đã đọc tóm tắt.","u":"https://doi.org/10.3389/fped.2021.712413"},
+biengan_chi:{"t":"Uống “thuốc cam”, máu nhiễm chì. Tuổi Trẻ, 12/04/2012. Đã đọc.","u":"https://tuoitre.vn/uong-thuoc-cam-mau-nhiem-chi-486640.htm"},
+biengan_chibao:{"t":"98% mẫu thuốc cam chứa chì cao. VietNamNet, 19/04/2012. Đã đọc.","u":"https://vietnamnet.vn/98-mau-thuoc-cam-chua-chi-cao-68947.html"},
+biengan_chimo:{"t":"Dùng thuốc cam để kích thích trẻ ăn: chưa tăng cân đã nhập viện. Sức khỏe và Đời sống. Đã đọc.","u":"https://suckhoedoisong.vn/dung-thuoc-cam-de-kich-thich-tre-an-chua-tang-can-da-nhap-vien-16987927.htm"}
+});
