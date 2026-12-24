@@ -6,6 +6,7 @@ disan_maps:{"t":"Management of epithelial precancerous conditions and early neop
 disan_vn295:{"t":"The Predictive Value of the EGGIM Score for Extensive and Incomplete Gastric Intestinal Metaplasia. Digestive Diseases and Sciences, 2026. 295 bệnh nhân Việt Nam. Đã đọc tóm tắt.","d":"10.1007/s10620-025-09634-3"},
 disan_eggim:{"t":"Diagnostic accuracy of the Endoscopic Grading of Gastric Intestinal Metaplasia: a systematic review and meta-analysis. Gastrointestinal Endoscopy, 2026. 1.143 người. Đã đọc tóm tắt.","d":"10.1016/j.gie.2026.08.036"},
 disan_hp10:{"t":"Helicobacter pylori eradication therapy to prevent gastric cancer: systematic review and meta-analysis. Gut, 2020. 10 thử nghiệm. Đã đọc tóm tắt.","d":"10.1136/gutjnl-2020-320839"},
+disan_b12:{"t":"MedlinePlus. Pernicious anemia.","u":"https://medlineplus.gov/ency/article/000569.htm"},
 disan_han:{"t":"Helicobacter pylori Therapy for the Prevention of Metachronous Gastric Cancer. New England Journal of Medicine, 2018. 470 người ở Hàn Quốc từng cắt ung thư dạ dày sớm hoặc u tuyến nặng. Đã đọc tóm tắt.","d":"10.1056/nejmoa1708423"},
 disan_tongquan:{"t":"Gastric intestinal metaplasia: Management and surveillance strategies. World Journal of Gastrointestinal Pathophysiology, 2026. Đã đọc nhiều phần.","d":"10.4291/wjgp.v17.i1.118156"},
 disan_nguoc:{"t":"Gastric Intestinal Metaplasia After Helicobacter pylori Eradication: Reframing the Reversibility Controversy. Digestive Diseases and Sciences, 2026. Đã đọc tóm tắt.","d":"10.1007/s10620-026-10272-6"},
