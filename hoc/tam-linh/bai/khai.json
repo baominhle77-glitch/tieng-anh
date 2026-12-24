@@ -32,7 +32,9 @@
   "pathen",
   "giarai",
   "ede",
-  "lolo"
+  "lolo",
+  "trau",
+  "lachi"
  ],
  "16": [
   "mieuthai",
@@ -80,7 +82,9 @@
   "xinkeo",
   "boikieu",
   "xuonggan",
-  "chimthu"
+  "chimthu",
+  "conlac",
+  "mayrui"
  ],
  "04": [
   "tarot"
@@ -94,7 +98,8 @@
   "candong",
   "thanhtran",
   "honchen",
-  "bongroi"
+  "bongroi",
+  "shaman"
  ],
  "08": [
   "buangai",
@@ -108,12 +113,16 @@
   "hilot",
   "thatson",
   "buayeu",
-  "hoithay"
+  "hoithay",
+  "khmerbua"
  ],
  "05": [
   "phongthuy"
  ],
  "06": [
   "xemtuong"
+ ],
+ "07": [
+  "giaimong"
  ]
 }
