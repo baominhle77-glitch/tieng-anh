@@ -1,0 +1,14 @@
+/* Đã mở và đọc 25/12/2026 */
+Object.assign(window.NGUON,{
+tubi_vism:{"t":"Ñāṇamoli Thera. The Practice of Loving-Kindness (Mettā) as Taught by the Buddha in the Pali Canon. Wheel 7. Gồm kinh Tâm Từ, trích Thanh Tịnh Đạo, kinh Tăng Chi 11.16 và 5.161, ví dụ cái cưa. Đã đọc các phần chính.","u":"https://accesstoinsight.org/lib/authors/nanamoli/wheel007"},
+tubi_budd:{"t":"Acharya Buddharakkhita. Metta: The Philosophy and Practice of Universal Love. Wheel 365. Đã đọc phần chuyện mở đầu bài kinh và cách rải tâm từ.","u":"https://accesstoinsight.org/lib/authors/buddharakkhita/wheel365"},
+tubi_hue:{"t":"Huệ Đức. Nuôi lớn lòng từ qua lời dạy trong kinh Tâm Từ. Tạp chí Nghiên cứu Phật học. Đã đọc phần nội dung kinh, ví dụ người mẹ, cách rải tâm từ.","u":"https://www.tapchinghiencuuphathoc.vn/2pdf/nuoi-lon-long-tu-qua-loi-day-trong-kinh-tam-tu"},
+tubi_fred:{"t":"Fredrickson, B. L., và cộng sự (2008). Open Hearts Build Lives. Journal of Personality and Social Psychology. Đã đọc phương pháp, kết quả, phân tích cả người bỏ dở.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3156028/"},
+tubi_zeng:{"t":"Zeng, X., và cộng sự (2015). The effect of loving-kindness meditation on positive emotions: a meta-analytic review. Frontiers in Psychology. Đã đọc kết quả và giới hạn.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4630307"},
+tubi_kear:{"t":"Kearney, D. J., và cộng sự (2021). Loving-Kindness Meditation vs Cognitive Processing Therapy for PTSD Among Veterans. JAMA Network Open. Đã đọc phương pháp, kết quả, biến cố.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8052593"},
+tubi_krep:{"t":"Kreplin, U., Farias, M., & Brazil, I. A. (2018). The limited prosocial effects of meditation. Scientific Reports. Đã đọc kết quả, phần người dạy và chất lượng.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5799363"},
+tubi_kang:{"t":"Kang, Y., Gray, J. R., & Dovidio, J. F. (2014). The nondiscriminating heart. Journal of Experimental Psychology: General. Đã đọc tóm tắt ở thư viện Đại học Virginia.","u":"https://sources.mandala.library.virginia.edu/node/114531"},
+tubi_klim:{"t":"When Empathy Hurts, Compassion Can Heal. Tạp chí Greater Good, Đại học California, Berkeley. Bài giới thiệu nghiên cứu của Olga Klimecki trên Cerebral Cortex. Đã đọc toàn bài.","u":"https://greatergood.berkeley.edu/article/item/when_empathy_hurts_compassion_can_heal"},
+tubi_back:{"t":"Bài tổng quan về “backdraft” khi tập thương mình. Mindfulness, 2024. Đã đọc phần khái niệm và phần dẫn nghiên cứu Britton 2021.","u":"https://link.springer.com/article/10.1007/s12671-024-02324-7"},
+tubi_svvn:{"t":"Bùi Hồng Quân, & Huỳnh Mẫn Nhật (2025). Thực trạng lòng tự trắc ẩn của sinh viên. Tạp chí Khoa học Trường Đại học Sư phạm TP.HCM, 22(12), 2212–2221. Đã đọc phương pháp, kết quả, giới hạn.","u":"https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/5219/3845/21481"}
+});
