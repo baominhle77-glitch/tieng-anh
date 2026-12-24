@@ -1,0 +1,20 @@
+/* Hình tự vẽ cho tla54 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function hop(x,y,w,h,n,ds,v){ds=[].concat(ds);var H=ds.length*15;return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='7' fill='"+n+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>"+ds.map(function(d,i){return c(x+w/2,y+h/2-H/2+12+i*15,d,{a:'middle',b:i==0?1:0,s:i==0?12:11})}).join('');}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,k,x,y,w,m){var r="";for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%k)*w)+"' y='"+(y+Math.floor(i/k)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+m(i)+"'/>";}return r;}
+function thanh(y,t,v,max,mau,nh){return c(12,y+11,t,{s:11})+"<rect x='130' y='"+y+"' width='"+(150*v/max)+"' height='14' rx='3' fill='"+mau+"'/>"+c(136+150*v/max,y+11,nh||v,{s:11,b:1});}
+function T(s){return c(170,20,s,{a:'middle',b:1,s:14});}
+function gach(x1,y1,x2,y2,m,w){return "<line x1='"+x1+"' y1='"+y1+"' x2='"+x2+"' y2='"+y2+"' stroke='"+(m||'#888')+"' stroke-width='"+(w||1.5)+"'/>";}
+window.HINH_XUONGGAN={
+
+sotay:svg(150,T('Một mảnh xương ghi gì')+[['Ngày hỏi','thường có','#c8e6c9'],['Người bói','thường có','#c8e6c9'],['Việc hỏi','thường có','#c8e6c9'],['Kết quả','rất hiếm','#ffcdd2']].map(function(d,i){return "<rect x='30' y='"+(32+i*28)+"' width='280' height='24' rx='5' fill='"+d[2]+"'/>"+c(44,48+i*28,d[0],{b:1})+c(296,48+i*28,d[1],{a:'end'})}).join('')),
+vetnut:svg(170,T('Từ hố khoan tới vết nứt')+[[60,'1. Khoan hố'],[170,'2. Áp que nóng'],[280,'3. Đọc vết nứt']].map(function(d,i){return "<rect x='"+(d[0]-42)+"' y='36' width='84' height='96' rx='14' fill='#fff3e0' stroke='#8d6e63'/>"+(i<2?"<ellipse cx='"+d[0]+"' cy='84' rx='7' ry='13' fill='#8d6e63'/>":gach(d[0],58,d[0],112,'#3e2723',2.5)+gach(d[0],82,d[0]+22,74,'#3e2723',2.5))+(i==1?gach(d[0]+30,44,d[0]+5,80,'#d32f2f',5):'')+c(d[0],152,d[1],{a:'middle',b:1,s:11})}).join('')),
+ngaysinh:svg(130,T('Vua đoán ngày sinh, tuần mười ngày')+[1,2,3,4,5,6,7,8,9,10].map(function(n,i){var k=i==3||i==6,s=i==8;return hop(12+i*32,40,29,36,k?'#a5d6a7':s?'#ef9a9a':'#eceff1',''+n)}).join('')+c(170,100,'Xanh: hai ngày vua bảo là tốt',{a:'middle'})+c(170,119,'Đỏ: ngày sinh thật, minh hoạ một trong 8 ngày kia',{a:'middle',s:11})),
+conggan:svg(130,T('Tính một lá gan')+hop(14,36,96,42,'#c8e6c9',['Dấu tốt','cộng 1'])+hop(122,36,96,42,'#ffcdd2',['Dấu xấu','trừ 1'])+hop(230,36,96,42,'#fff59d',['Dấu lạ','lật hoặc huỷ'])+c(170,102,'Một bản ghi: 0 tốt, 5 xấu',{a:'middle'})+c(170,120,'Phán: không thuận',{a:'middle',b:1,f:'#b71c1c'})),
+gandong:svg(170,T('Lá gan đồng Piacenza')+"<path d='M60 100 Q70 40 170 42 Q280 44 282 104 Q270 150 170 150 Q70 150 60 100 Z' fill='#d7b46a' stroke='#6d4c41' stroke-width='2'/>"+[0,1,2,3,4,5,6,7].map(function(i){return gach(170,98,(170+104*Math.cos(i*Math.PI/4+.4)).toFixed(0),(98+50*Math.sin(i*Math.PI/4+.4)).toFixed(0),'#6d4c41',1)}).join('')+"<ellipse cx='170' cy='98' rx='50' ry='22' fill='#f3e0b0' stroke='#6d4c41'/>"+c(170,102,'tên các thần',{a:'middle',b:1})+c(170,166,'Dài 12,6 cm. Vành ngoài thật có 16 ô',{a:'middle',s:11})),
+tuanloc:svg(110,T('Khi nào người Naskapi hỏi xương')+hop(16,34,145,44,'#ffcdd2',['Đói, không thấy thú','ba, bốn ngày hỏi một lần'])+hop(179,34,145,44,'#c8e6c9',['No đủ','ít dùng'])+c(170,100,'Hỏi nhiều nhất lúc lo nhất',{a:'middle',b:1})),
+kiemmoore:svg(150,T('Đem giả thuyết của Moore đi kiểm')+cot(32,'#e3f2fd','#1565c0','195 xã hội chọn ngẫu nhiên',['7 nơi dùng vật ngẫu nhiên tìm thú','0 nơi thật sự săn ngẫu nhiên'])+c(170,118,'34 ca Naskapi: chỉ 1 ca hơi khớp',{a:'middle'})+c(170,138,'Dữ liệu không ủng hộ',{a:'middle',b:1,f:'#b71c1c'}))
+};})();
