@@ -17,7 +17,7 @@ window.HINH_PATHEN={
 le:di('Đêm nhảy lửa',['Bày lễ, thắp hương, khấn mời','Gõ đàn 20 tới 30 phút','Người ngồi chờ rung lắc','Nhảy vào than, bới than, tung than','Lửa tàn, thầy tiễn thần, cảm ơn'],'cả buổi chừng 2 tới 3 tiếng'),
 khay:o('Cùng trong một lò nóng',3,[['Không khí','chịu được'],['Ruột bánh','chạm nhanh thì được'],['Khay kim loại','bỏng ngay','#ef9a9a']],'than củi giống ruột bánh hơn là giống khay'),
 bong:o('Năm điều biến lửa thành tai nạn',2,[['Đứng lại','nhiệt vào sâu'],['Lún sâu','than trùm mu chân'],['Than ẩm','đưa nhiệt nhanh hơn'],['Có sắt, đinh','bỏng tức thì'],['Chân ướt','than dính vào da']],'xem thì được, đừng thử'),
-so:thanh('Người thiểu số theo Tin Lành, miền núi phía Bắc',[['Năm 2005',110,'110.000'],['Năm 2015',205,'205.000'],['Năm 2019',235.6,'235.643']],'năm 2019: cứ 100 người thì 93 là người Mông'),
+so:thanh('Người theo Tin Lành, miền núi phía Bắc',[['Năm 2005',110,'110.000'],['Năm 2015',205,'205.000'],['Năm 2019',235.6,'235.643']],'năm 2019: cứ 100 người thì 93 là người Mông'),
 tang:o('Đám tang ở Điện Biên, hai lý',2,[['Lý cũ','khoảng 40 triệu'],['Lý mới','khoảng một nửa'],['Hát chỉ đường, khèn','về với tổ tiên'],['Thánh ca, cầu nguyện','lên thiên đàng']],'cả hai đều là lời tiễn'),
 thia:o('Một cốc nước ấm, hai cái thìa',2,[['Thìa kim loại','đưa nhiệt nhanh: nóng'],['Thìa gỗ','đưa nhiệt chậm: âm ấm']],'than củi giống thìa nào?')
 };})();
