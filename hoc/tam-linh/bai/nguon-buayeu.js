@@ -13,4 +13,5 @@ Object.assign(window.NGUON,{"buayeu_quangngai":{"t":"Đẩy lùi nạn nghi kỵ
 "buayeu_giai":{"t":"Đi tìm lời giải “bùa yêu”. Báo Pháp Luật Việt Nam, 4/4/2021. Các chuyện trong bài là lời kể. Đã đọc bài báo.","u":"https://baophapluat.vn/di-tim-loi-giai-bua-yeu-post387785.html"},
 "buayeu_fisher":{"t":"Bản tin về nghiên cứu Reward, addiction, and emotion regulation systems associated with rejection in love (Fisher và cộng sự, Journal of Neurophysiology, 2010). ScienceDaily. Đã đọc bản tin.","u":"https://www.sciencedaily.com/releases/2010/07/100706150611.htm"},
 "buayeu_cannon":{"t":"“Voodoo” Death. Walter B. Cannon, 1942, in lại trên American Journal of Public Health 92(10), 2002. Đã đọc các phần chính trong bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC1447285"},
+"buayeu_111":{"t":"Tổng đài miễn phí bảo vệ trẻ em 111 hoạt động 24/7. VietTimes, 7/12/2017. Đã đọc bài báo.","u":"https://viettimes.vn/tong-dai-mien-phi-bao-ve-tre-em-111-hoat-dong-247-post65407.html"},
 "buayeu_hekint":{"t":"Death by voodoo: truth or tale? Judith N. Wagner, Hektoen International. Đã đọc bài.","u":"https://hekint.org/2017/01/27/death-by-voodoo-truth-or-tale/"}});
