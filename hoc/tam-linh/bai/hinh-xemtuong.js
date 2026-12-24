@@ -1,0 +1,19 @@
+/* Hình tự vẽ cho tla39 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function m(x,y,s,o){return c(x,y,s,Object.assign({a:"middle"},o||{}));}
+function d(s){return m(170,20,s,{b:1,s:14});}
+function hop(x,y,w,h,f,v){return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='8' fill='"+f+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>";}
+function mt(x1,y1,x2,y2,k){k=k||"#607d8b";var a=Math.atan2(y2-y1,x2-x1),p=function(t){return (x2-8*Math.cos(a+t)).toFixed(1)+" "+(y2-8*Math.sin(a+t)).toFixed(1)};return "<path d='M"+x1+" "+y1+" L"+x2+" "+y2+"' stroke='"+k+"' stroke-width='2' fill='none'/><path d='M"+x2+" "+y2+" L"+p(.5)+" L"+p(-.5)+" Z' fill='"+k+"'/>";}
+function ng(x,y,k){return "<circle cx='"+x+"' cy='"+y+"' r='9' fill='"+k+"'/><path d='M"+(x-14)+" "+(y+32)+" Q"+x+" "+(y+4)+" "+(x+14)+" "+(y+32)+" Z' fill='"+k+"'/>";}
+function cot(y,ds,k){return ds.map(function(r,i){var Y=y+i*34;return c(8,Y+15,r[0],{s:11.5})+"<rect x='"+k.x+"' y='"+Y+"' width='"+(r[1]*k.w).toFixed(1)+"' height='21' rx='4' fill='"+(r[3]||"#4db6ac")+"'/>"+c(k.x+5+r[1]*k.w,Y+15,r[2],{b:1,s:12});}).join('');}
+function mat(x,y,k){return "<ellipse cx='"+x+"' cy='"+y+"' rx='"+(k||40)+"' ry='52' fill='#ffe0b2' stroke='#8d6e63' stroke-width='2'/><path d='M"+(x-24)+" "+(y-14)+" q8 -7 16 0 M"+(x+8)+" "+(y-14)+" q8 -7 16 0' stroke='#4e342e' stroke-width='3' fill='none'/><circle cx='"+(x-16)+"' cy='"+(y-5)+"' r='3'/><circle cx='"+(x+16)+"' cy='"+(y-5)+"' r='3'/><path d='M"+x+" "+(y-2)+" l-5 14 h10' stroke='#8d6e63' fill='none' stroke-width='2'/><path d='M"+(x-12)+" "+(y+26)+" q12 8 24 0' stroke='#c62828' stroke-width='3' fill='none'/>"}
+window.HINH_XEMTUONG={
+nhanh:svg(150,d("Mặt lạ: một phần mười giây")+mat(60,88)+mt(108,88,138,88)+hop(142,44,190,26,"#fff9c4")+m(237,61,"0,1 giây: tin hay ngại?",{b:1,s:12})+hop(142,76,190,26,"#e1f5fe")+m(237,93,"nhiều người chấm giống nhau",{s:11.5})+hop(142,108,190,26,"#ffcdd2")+m(237,125,"giống nhau chưa phải là đúng",{s:11.5})),
+ba:svg(170,d("Ba thứ người xem tướng nhìn")+mat(70,100)+c(130,52,"1. Hình: trán, mũi, cằm",{b:1})+c(130,72,"hợp với hành và con vật nào",{s:11.5})+c(130,98,"2. Thần: mắt sáng hay đờ",{b:1})+c(130,118,"tinh thần hiện ra ngoài",{s:11.5})+c(130,144,"3. Sắc: hồng, tái, vàng",{b:1})+c(130,162,"đổi theo ngày, theo bệnh",{s:11.5})),
+tam:svg(170,d("Ba khoảng trên mặt, theo sách tướng")+mat(76,102,46)+"<path d='M20 82 H140 M20 114 H140' stroke='#1565c0' stroke-dasharray='5 4'/>"+c(150,68,"trên: tuổi trẻ",{b:1})+c(150,102,"giữa: trung niên",{b:1})+c(150,136,"dưới: về già",{b:1})+c(150,156,"quy ước, chưa ai kiểm ra",{s:11.5})),
+xoay:svg(150,d("Tin vào mặt có thể tự tạo ra kết quả")+hop(110,32,120,28,"#fff9c4")+m(170,50,"mặt trông khó tin",{s:12})+hop(224,86,108,28,"#ffcdd2")+m(278,104,"bị dè, bị từ chối",{s:11.5})+hop(8,86,108,28,"#e1bee7")+m(62,104,"cáu, thu mình",{s:12})+mt(224,56,272,84)+mt(222,100,120,100)+mt(64,84,116,54)+m(170,138,"rồi người ta bảo: thấy chưa",{b:1,s:12})),
+r11:svg(150,d("Tương quan 0,11 trông thế nào")+(function(){var r="",i;for(i=0;i<100;i++){r+="<circle cx='"+(24+(i%20)*15.3)+"' cy='"+(42+Math.floor(i/20)*15)+"' r='5' fill='"+(i<1?"#c62828":"#cfd8dc")+"'/>"}return r})()+m(170,124,"0,11 × 0,11 ≈ 1 phần trong 100",{b:1})+m(170,142,"99 phần còn lại do chuyện khác",{s:12})),
+de:svg(140,d("Một nét, hai lời phán")+hop(110,34,120,28,"#fff9c4")+m(170,52,"môi mỏng",{b:1})+mt(130,64,84,84)+mt(210,64,256,84)+hop(8,88,150,34,"#ffcdd2")+hop(182,88,150,34,"#c8e6c9")+m(83,109,"ở nữ: chua ngoa",{s:12})+m(257,109,"ở nam: khôn khéo",{s:12}))
+};})();

@@ -29,7 +29,10 @@
   "mong",
   "dao",
   "hoa",
-  "pathen"
+  "pathen",
+  "giarai",
+  "ede",
+  "lolo"
  ],
  "16": [
   "mieuthai",
@@ -53,7 +56,8 @@
   "munda",
   "santal",
   "oraon",
-  "kharia"
+  "kharia",
+  "yoruba"
  ],
  "20": [
   "ranhgioi"
@@ -75,7 +79,8 @@
   "xinxam",
   "xinkeo",
   "boikieu",
-  "xuonggan"
+  "xuonggan",
+  "chimthu"
  ],
  "04": [
   "tarot"
@@ -102,9 +107,13 @@
   "weikza",
   "hilot",
   "thatson",
-  "buayeu"
+  "buayeu",
+  "hoithay"
  ],
  "05": [
   "phongthuy"
+ ],
+ "06": [
+  "xemtuong"
  ]
 }
