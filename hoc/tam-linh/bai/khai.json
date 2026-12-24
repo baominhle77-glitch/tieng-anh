@@ -6,7 +6,11 @@
   "kitogiao",
   "anthien",
   "dothien",
-  "batdoan"
+  "batdoan",
+  "khisu"
+ ],
+ "12": [
+  "reiki"
  ],
  "13": [
   "totien",
@@ -67,7 +71,9 @@
  ],
  "03": [
   "kinhdich",
-  "xinxam"
+  "xinxam",
+  "xinkeo",
+  "boikieu"
  ],
  "04": [
   "tarot"
@@ -92,6 +98,11 @@
   "kulam",
   "bomoh",
   "weikza",
-  "hilot"
+  "hilot",
+  "thatson",
+  "buayeu"
+ ],
+ "05": [
+  "phongthuy"
  ]
 }
