@@ -1,0 +1,25 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+ntro_nhs:{"t":"NHS. Reflux in babies.","u":"https://www.nhs.uk/conditions/reflux-in-babies/"},
+ntro_niddk:{"t":"Symptoms & Causes of GER & GERD in Infants. Viện Tiêu hoá Quốc gia Mỹ (NIDDK).","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-infants/symptoms-causes"},
+ntro_niddkchua:{"t":"Treatment for GER & GERD in Infants. Viện Tiêu hoá Quốc gia Mỹ (NIDDK).","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-infants/treatment"},
+ntro_niddkgap:{"t":"Definition & Facts for GER & GERD in Infants. Viện Tiêu hoá Quốc gia Mỹ (NIDDK).","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-infants/definition-facts"},
+ntro_indonesia:{"t":"Investigation of regurgitation and other symptoms of gastroesophageal reflux in Indonesian infants. World journal of gastroenterology, 2004. 138 bà mẹ ở Jakarta. Đã đọc tóm tắt.","u":"https://doi.org/10.3748/wjg.v10.i12.1795"},
+ntro_mottuoi:{"t":"Natural evolution of regurgitation in healthy infants. Acta paediatrica (Oslo, Norway : 1992), 2009. 130 trẻ theo dõi một năm. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/j.1651-2227.2009.01306.x"},
+ntro_vnkhai:{"t":"TIẾP CẬN NÔN TRỚ Ở TRẺ SƠ SINH. Tạp chí Nhi khoa, 2021. Đã đọc tóm tắt.","u":"https://doi.org/10.52724/tcnk.v14i2.53"},
+ntro_vnme:{"t":"Kiến thức, thái độ phòng ngừa nôn trớ ở trẻ em của các bà mẹ sinh con  tại Bệnh viện Đa khoa Nông Nghiệp. Tạp chí Khoa học Điều dưỡng, 2023. 252 bà mẹ. Đã đọc tóm tắt.","u":"https://doi.org/10.54436/jns.2023.06.741"},
+ntro_vnmonvi:{"t":"ĐẶC ĐIỂM LÂM SÀNG, CẬN LÂM SÀNG CỦA TRẺ HẸP PHÌ ĐẠI MÔN VỊ ĐIỀU TRỊ TẠI VIỆN NHI TRUNG ƯƠNG GIAI ĐOẠN 2018 – 2023. Tạp chí Y học Việt Nam, 2025. 46 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v550i3.14302"},
+ntro_vnnonthang:{"t":"HẸP PHÌ ĐẠI CƠ MÔN VỊ Ở TRẺ SƠ SINH NON THÁNG: BÁO CÁO CA BỆNH. Tạp chí Y học Việt Nam, 2022. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.51298/vmj.v509i2.1865"},
+ntro_medmonvi:{"t":"MedlinePlus. Pyloric stenosis in infants.","u":"https://medlineplus.gov/ency/article/000970.htm"},
+ntro_matxanh:{"t":"How Should the Neonatal Retrieval Team Respond to the Neonate Referred With Bilious Vomiting: Mark II. Journal of paediatrics and child health, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/jpc.70582"},
+ntro_luongsua:{"t":"Effect of feeding volume on early postcibal gastroesophageal reflux in infants. Journal of pediatric gastroenterology and nutrition, 1988. 50 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/00005176-198803000-00005"},
+ntro_bucham:{"t":"Impact of feeding strategies on the frequency and clearance of acid and nonacid gastroesophageal reflux events in dysphagic neonates. JPEN. Journal of parenteral and enteral nutrition, 2012. Đã đọc tóm tắt.","u":"https://doi.org/10.1177/0148607111415980"},
+ntro_phang:{"t":"Pilot Study of Inclined Position and Infant Gastroesophageal Reflux Indicators. JPGN reports, 2023. 35 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/pg9.0000000000000312"},
+ntro_y:{"t":"Guidelines on diagnosis and management of gastroesophageal reflux disease in infants, children and adolescents: a joint consensus from Italian pediatric societies (SIP and SIGENP) -Part II: management. Italian journal of pediatrics, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.1186/s13052-026-02255-0"},
+ntro_newzealand:{"t":"National Study of Off-label Proton Pump Inhibitor Use Among New Zealand Infants in the First Year of Life (2005-2012). Journal of pediatric gastroenterology and nutrition, 2017. 22.643 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/mpg.0000000000001596"},
+ntro_thuocaxit:{"t":"The efficacy and safety of proton pump inhibitors in infants with reflux. Ugeskrift for Læger, 2022. Đã đọc tóm tắt.","u":"https://pubmed.ncbi.nlm.nih.gov/35410647/"},
+ntro_suabo:{"t":"Cow's Milk Allergy or Gastroesophageal Reflux Disease-Can We Solve the Dilemma in Infants?. Nutrients, 2021. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/nu13020297"},
+ntro_thuocla:{"t":"Effects of Smoking Exposure in Infants on Gastroesophageal Reflux as a Function of the Sleep-Wakefulness State. The Journal of pediatrics, 2018. 31 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.jpeds.2018.05.057"},
+ntro_ngungua:{"t":"NHS. Reduce the risk of sudden infant death syndrome.","u":"https://www.nhs.uk/conditions/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/"},
+ntro_ngungtho:{"t":"Gastroesophageal reflux medications in the treatment of apnea in premature infants. The Journal of pediatrics, 2001. Đã đọc tóm tắt.","u":"https://doi.org/10.1067/mpd.2001.111324"}
+});
