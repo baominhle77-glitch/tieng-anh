@@ -1,0 +1,23 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+nonck_trieuchung:{"t":"NIDDK. Symptoms and causes of cyclic vomiting syndrome. Đã đọc phần liên quan.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"},
+nonck_chandoan:{"t":"NIDDK. Diagnosis of cyclic vomiting syndrome. Đã đọc phần liên quan.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"},
+nonck_dieutri:{"t":"NIDDK. Treatment of cyclic vomiting syndrome. Đã đọc phần liên quan.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/treatment"},
+nonck_anuong:{"t":"NIDDK. Eating, diet and nutrition for cyclic vomiting syndrome. Đã đọc phần liên quan.","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/eating-diet-nutrition"},
+nonck_nhs:{"t":"NHS. Cyclical vomiting syndrome. Đã đọc phần liên quan.","u":"https://www.nhs.uk/conditions/cyclical-vomiting-syndrome/"},
+nonck_gen:{"t":"MedlinePlus Genetics. Cyclic vomiting syndrome. Đã đọc phần liên quan.","u":"https://medlineplus.gov/genetics/condition/cyclic-vomiting-syndrome/"},
+nonck_vinmec:{"t":"Vinmec. Hội chứng nôn chu kỳ ở trẻ em. Đã đọc phần liên quan.","u":"https://www.vinmec.com/vie/bai-viet/hoi-chung-non-chu-ky-o-tre-em-vi"},
+nonck_tamanh:{"t":"Bệnh viện Tâm Anh. Hội chứng nôn ói chu kỳ. Đã đọc phần liên quan.","u":"https://tamanhhospital.vn/benh/hoi-chung-non-oi-chu-ky/"},
+nonck_huongdanchua:{"t":"Clinical guidelines highlight for the hospitalist: Management of cyclic vomiting syndrome in children. Journal of hospital medicine, 2026. Tóm lược hướng dẫn điều trị 2025 của Bắc Mỹ. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.1002/jhm.70190"},
+nonck_huongdanthu:{"t":"North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition 2025 guidelines on the diagnosis of cyclic vomiting syndrome in children. Journal of pediatric gastroenterology and nutrition, 2025. Đã đọc tóm tắt.","u":"https://doi.org/10.1002/jpn3.70193"},
+nonck_nguyennhan:{"t":"Etiologies of Cyclic Vomiting Syndrome in Children: A Systematic Review of 1,373 Patients. Pediatric gastroenterology, hepatology & nutrition, 2026. 1.375 trẻ, 17 nghiên cứu. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.5223/pghn.2026.29.1.62"},
+nonck_singapore:{"t":"Disease characteristics and long-term outcomes of cyclic vomiting syndrome in Singaporean children. World journal of gastrointestinal pharmacology and therapeutics, 2025. 32 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.4292/wjgpt.v16.i2.103971"},
+nonck_trungquoc:{"t":"[Clinical characteristics of cyclic vomiting syndrome and the therapeutic efficacy of chlorpromazine combined with promethazine]. Zhonghua er ke za zhi = Chinese journal of pediatrics, 2026. 110 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.3760/cma.j.cn112140-20250601-00467"},
+nonck_ireland:{"t":"The incidence of cyclic vomiting syndrome in children: population-based study. The American journal of gastroenterology, 2008. 41 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/j.1572-0241.2007.01668.x"},
+nonck_tienluong:{"t":"The prognosis of cyclical vomiting syndrome. Archives of disease in childhood, 2001. 26 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1136/adc.84.1.55"},
+nonck_ando:{"t":"Clinical features, response to therapy and outcome in pediatric cyclical vomiting syndrome: Experience from the developing world. Indian journal of gastroenterology : official journal of the Indian Society of Gastroenterology, 2026. 71 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s12664-026-01998-2"},
+nonck_tamly:{"t":"Psychiatric management of pediatric cyclic vomiting syndrome using nonpharmacological interventions from a gut-brain perspective: a case report. Journal of medical case reports, 2026. Một ca. Đã đọc tóm tắt.","u":"https://doi.org/10.1186/s13256-026-06287-2"},
+nonck_tim:{"t":"Stress-Induced Cardiomyopathy as the Initial Presentation of Sato-Variant Cyclic Vomiting Syndrome in a Child. JACC. Case reports, 2026. Một ca. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.jaccas.2026.111562"},
+nonck_canxa:{"t":"Cannabinoid Hyperemesis Syndrome in Adolescents: A Narrative Review. Pediatric reports, 2025. Đã đọc tóm tắt.","u":"https://doi.org/10.3390/pediatric17040075"},
+nonck_tamnong:{"t":"Successful Management of Refractory Cannabinoid Hyperemesis Syndrome With Topical Capsaicin: A Case Report With Proposed Mechanism of Action and Literature Review. Clinical medicine insights. Case reports, 2026. Một ca và phần xem lại y văn. Đã đọc tóm tắt.","u":"https://doi.org/10.1177/11795476261470568"}
+});
