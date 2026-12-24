@@ -14,7 +14,9 @@
   "chambani",
   "dtkhmer",
   "chamislam",
-  "momuong"
+  "momuong",
+  "thentay",
+  "thai"
  ],
  "16": [
   "mieuthai",
@@ -49,7 +51,8 @@
  "01": [
   "tuvi",
   "battru",
-  "battudoc"
+  "battudoc",
+  "xemtuoi"
  ],
  "03": [
   "kinhdich"
@@ -68,6 +71,7 @@
   "sakyant",
   "buaphat",
   "dukun",
-  "kuman"
+  "kuman",
+  "kulam"
  ]
 }
