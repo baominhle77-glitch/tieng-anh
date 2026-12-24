@@ -1,0 +1,22 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+dieulafoy_tongquan:{"t":"Dieulafoy lesion of the gastrointestinal tract: what's new? A narrative review. European journal of gastroenterology & hepatology, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/meg.0000000000003144"},
+dieulafoy_bodao:{"t":"Dieulafoy Lesion: Predictive Factors of Early Relapse and Long-Term Follow-Up. GE Portuguese journal of gastroenterology, 2020. 73 người. Đã đọc toàn văn phần kết quả.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7383276/"},
+dieulafoy_haimuoinam:{"t":"Mortality and rebleeding rate of Dieulafoy lesions throughout the gastrointestinal tract. Acta gastro-enterologica Belgica, 2025. 39 người. Đã đọc tóm tắt.","u":"https://doi.org/10.51821/88.1.13762"},
+dieulafoy_viemtuy:{"t":"A gastric dieulafoy lesion presenting with life-threatening upper gastrointestinal hemorrhage during recovery from hypertriglyceridemic acute pancreatitis: a case report. Frontiers in medicine, 2026. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.3389/fmed.2026.1949159"},
+dieulafoy_soimai:{"t":"Dieulafoy Lesion: Scope it Until You Find it. Cureus, 2023. Đã đọc phần bàn luận.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10097443/"},
+dieulafoy_phapy:{"t":"Fatal exulceratio simplex (dieulafoy lesion) - a case report and review. Forensic science, medicine, and pathology, 2025. Một ca giám định. Đã đọc tóm tắt.","u":"https://doi.org/10.1007/s12024-024-00895-4"},
+dieulafoy_treem:{"t":"A Pediatric Gastric Dieulafoy Lesion: A Case Report and Literature Review. Cureus, 2024. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.7759/cureus.55376"},
+dieulafoy_ruotnon:{"t":"Diagnosis and Definitive Management of a Distal Ileal Dieulafoy Lesion Using Laparoscopy-Assisted Intraoperative Enteroscopy. ACG case reports journal, 2026. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.14309/crj.0000000000002427"},
+dieulafoy_daitrang:{"t":"Rare Colonic Dieulafoy Lesions: A Case Series. Cureus, 2024. Loạt ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.7759/cureus.62446"},
+dieulafoy_kepdien:{"t":"Endoscopic Hemostatic Forceps High-Frequency Electrocoagulation on Peptic Ulcers and Dieulafoy. JSLS : Journal of the Society of Laparoendoscopic Surgeons, 2025. 84 người. Đã đọc tóm tắt.","u":"https://doi.org/10.4293/jsls.2025.00030"},
+dieulafoy_dongmachchu:{"t":"Diagnosis of Aortoenteric Fistula in a 65-Year-Old Male With Recently Discovered Dieulafoy Lesion-A Case Report. Case reports in critical care, 2026. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.1155/crcc/1513556"},
+dieulafoy_vietnam:{"t":"NỘI SOI CAN THIỆP ĐIỀU TRỊ CHẢY MÁU TIÊU HÓA TRÊN DO TỔN THƯƠNG DIEULAFOY: BÁO CÁO TRƯỜNG HỢP VÀ TỔNG QUAN Y VĂN. Tạp chí Y Dược Thực hành 175, 2024. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.59354/ydth175.2024.247"},
+dieulafoy_truyenmau:{"t":"Transfusion strategies for acute upper gastrointestinal bleeding. The New England journal of medicine, 2013. 921 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1056/nejmoa1211801"},
+dieulafoy_gionoisoi:{"t":"Timing of Endoscopy for Acute Upper Gastrointestinal Bleeding. The New England journal of medicine, 2020. 516 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1056/nejmoa1912484"},
+dieulafoy_tranexamic:{"t":"Effects of a high-dose 24-h infusion of tranexamic acid on death and thromboembolic events in patients with acute gastrointestinal bleeding (HALT-IT): an international randomised, double-blind, placebo-controlled trial. Lancet (London, England), 2020. Khoảng 12.000 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/s0140-6736(20)30848-5"},
+dieulafoy_aspirin:{"t":"Continuation of low-dose aspirin therapy in peptic ulcer bleeding: a randomized trial. Annals of internal medicine, 2010. 156 người. Đã đọc tóm tắt.","u":"https://doi.org/10.7326/0003-4819-152-1-201001050-00179"},
+dieulafoy_banhquy:{"t":"Dietary mimicry of melena following chocolate cookie ingestion in a patient with colostomy: a case report. Journal of medical case reports, 2026. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.1186/s13256-026-06172-y"},
+dieulafoy_niddk:{"t":"Symptoms & Causes of GI Bleeding. Viện Tiêu hoá Quốc gia Mỹ (NIDDK).","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/symptoms-causes"},
+dieulafoy_niddkchua:{"t":"Treatment for GI Bleeding. Viện Tiêu hoá Quốc gia Mỹ (NIDDK).","u":"https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/treatment"}
+});
