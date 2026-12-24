@@ -1,0 +1,25 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+bong_uc:{"t":"Cool Running Water First Aid Decreases Skin Grafting Requirements in Pediatric Burns: A Cohort Study of Two Thousand Four Hundred Ninety-five Children. Annals of emergency medicine, 2020. 2.495 trẻ, Úc. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.annemergmed.2019.06.028"},
+bong_gop:{"t":"The effect of 20 minutes of cool running water first aid within three hours of thermal burn injury on patient outcomes: A systematic review and meta-analysis. Australasian emergency care, 2022. Gộp 7 nghiên cứu. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.auec.2022.05.004"},
+bong_viet:{"t":"Epidemiology, Outcomes, and Prognostic Score Performance in 12,203 Burn Patients at Vietnam's National Burn Referral Hospital: A Five-Year Retrospective Cohort Study (2021-2025). European burn journal, 2026. 12.203 người bệnh, Việt Nam, 2021–2025. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.3390/ebj7040056"},
+bong_docto:{"t":"Toxic Shock Syndrome as an Unexpected Complication in Outpatient Pediatric Burn Treatment: A Chart Review. Plastic surgery (Oakville, Ont.), 2025. 3.706 ca bỏng nhẹ, 6 ca sốc độc tố. Đã đọc tóm tắt.","u":"https://doi.org/10.1177/22925503241249758"},
+bong_docto40:{"t":"Pediatric Toxic Shock Syndrome After a 7% Burn: A Case Study and Systematic Literature Review. Annals of plastic surgery, 2020. 40 ca. Đã đọc tóm tắt.","u":"https://doi.org/10.1097/sap.0000000000001990"},
+bong_xong:{"t":"Upper respiratory tract infections and scald burns: Risks and insights on home remedies. Burns : journal of the International Society for Burn Injuries, 2026. 308 ca, Úc. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.burns.2026.108070"},
+bong_bac:{"t":"Efficacy and Safety of Silver Sulfadiazine Dressings and Nanocrystalline Silver Dressings on Burns: A Systematic Review and Meta-Analysis. Journal of clinical nursing, 2026. Gộp 8 thử nghiệm, 724 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/jocn.70300"},
+bong_sili:{"t":"Effectiveness of topical silicone gel and pressure garment therapy for burn scar prevention and management in children 12-months postburn: A parallel group randomised controlled trial. Clinical rehabilitation, 2021. 153 trẻ. Đã đọc tóm tắt.","u":"https://doi.org/10.1177/02692155211020351"},
+bong_aoep:{"t":"Pressure-garment therapy for preventing hypertrophic scarring after burn injury. The Cochrane database of systematic reviews, 2024. Tổng quan Cochrane, 15 nghiên cứu. Đã đọc tóm tắt.","u":"https://doi.org/10.1002/14651858.cd013530.pub2"},
+bong_kinh:{"t":"Virtual reality as a pain reduction method in burn and wound healing: a systematic review and meta-analysis. Burns & trauma, 2026. Gộp 11 thử nghiệm, 936 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1093/burnst/tkaf061"},
+bong_dalanh:{"t":"Frostbite at the gym: a case report of an ice pack burn. British journal of sports medicine, 1999. Báo cáo ca. Đã đọc tóm tắt.","u":"https://doi.org/10.1136/bjsm.33.4.278"},
+bong_nhs:{"t":"NHS. Burns and scalds. Đã đọc phần liên quan.","u":"https://www.nhs.uk/conditions/burns-and-scalds/"},
+bong_who:{"t":"Tổ chức Y tế Thế giới. Burns, tờ thông tin 21/10/2026. Đã đọc phần liên quan.","u":"https://www.who.int/news-room/fact-sheets/detail/burns"},
+bong_tama:{"t":"Bệnh viện Đa khoa Tâm Anh. Trẻ bị bỏng. Đã đọc phần liên quan.","u":"https://tamanhhospital.vn/tre-bi-bong/"},
+bong_tamb:{"t":"Bệnh viện Đa khoa Tâm Anh. Bỏng. Đã đọc phần liên quan.","u":"https://tamanhhospital.vn/bong/"},
+bong_msd:{"t":"Cẩm nang MSD, bản tiếng Việt cho nhân viên y tế. Bỏng. Đã đọc phần liên quan.","u":"https://www.msdmanuals.com/vi/professional/ch%E1%BA%A5n-th%C6%B0%C6%A1ng-ng%E1%BB%99-%C4%91%E1%BB%99c/b%E1%BB%8Fng/b%E1%BB%8Fng"},
+bong_besau:{"t":"VnExpress. Em bé bị nhiễm trùng do bỏng. Đã đọc phần liên quan.","u":"https://vnexpress.net/em-be-bi-nhiem-trung-do-bong-4434419.html"},
+bong_canh:{"t":"VTC News. Bé ngã vào bát canh nóng, bôi mỡ trăn khiến bỏng càng nặng. 16/8/2024. Đã đọc phần liên quan.","u":"https://vtcnews.vn/be-nga-vao-bat-canh-nong-boi-mo-tran-khien-bong-cang-nang-bac-si-canh-bao-ar889843.html"},
+bong_vov:{"t":"VOV. Bác sĩ cảnh báo gì khi bị bỏng? Đã đọc phần liên quan.","u":"https://vov.vn/suc-khoe/bac-si-canh-bao-gi-khi-bi-bong-819151.vov"},
+bong_ngonchan:{"t":"VnExpress. Vết bỏng nhẹ trở nặng vì xử trí sai cách. Đã đọc phần liên quan.","u":"https://vnexpress.net/vet-bong-nhe-tro-nang-vi-xu-tri-sai-cach-4396148.html"},
+bong_dapla:{"t":"Znews. Trẻ một tuổi bị hoại tử vết bỏng sau khi đắp thuốc. Đã đọc phần liên quan.","u":"https://znews.vn/tre-mot-tuoi-bi-hoai-tu-vet-bong-sau-khi-dap-thuoc-post1152701.html"},
+bong_quangninh:{"t":"Đại biểu Nhân dân. Bé gái 13 tháng tuổi bỏng nặng do nước sôi. Đã đọc phần liên quan.","u":"https://daibieunhandan.vn/be-gai-13-thang-tuoi-bong-nang-do-nuoc-soi-bac-si-canh-bao-nguy-co-tai-nan-tai-nha-10400037.html"}
+});
