@@ -1,0 +1,36 @@
+/* Hình tự vẽ cho tlc4118 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,cotSo,x,y,w,mau){var r='';for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%cotSo)*w)+"' y='"+(y+Math.floor(i/cotSo)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+mau(i)+"'/>";}return r;}
+window.HINH_KHASI={
+noi:svg(170,c(170,20,'Họ hàng xa trong tiếng nói',{a:'middle',b:1,s:14})
+ +"<path d='M170 44 V70 M170 70 H60 V92 M170 70 V92 M170 70 H280 V92' stroke='#8d6e63' stroke-width='4' fill='none'/><rect x='14' y='92' width='92' height='34' rx='9' fill='#ffe082'/><rect x='124' y='92' width='92' height='34' rx='9' fill='#c5e1a5'/><rect x='234' y='92' width='92' height='34' rx='9' fill='#b3e5fc'/>"
+ +c(170,40,'ngữ hệ Nam Á',{a:'middle',s:13})+c(60,114,'Khasi',{a:'middle',b:1,s:13})+c(170,114,'Khmer',{a:'middle',b:1,s:13})+c(280,114,'Việt',{a:'middle',b:1,s:13})+c(170,152,'Cùng gốc rất xa, nay nghe không hiểu nhau',{a:'middle',s:12})),
+ga:svg(170,c(170,20,'Con gà đứng ở giữa',{a:'middle',b:1,s:14})
+ +"<circle cx='52' cy='78' r='26' fill='#fff59d' stroke='#f9a825' stroke-width='3'/><path d='M136 100 q-4 -34 26 -34 q6 -16 18 -8 l8 6 l-8 5 q10 32 -20 34Z' fill='#d84315'/><path d='M136 90 q-16 -22 -6 -34 q8 16 18 20Z' fill='#5d4037'/><path d='M154 102 v12 M166 102 v12' stroke='#f9a825' stroke-width='4'/><circle cx='286' cy='64' r='12' fill='#8d6e63'/><path d='M264 106 q22 -46 44 0Z' fill='#8d6e63'/><path d='M232 84 h-32 M116 84 h-30' stroke='#555' stroke-width='3' stroke-dasharray='6 4'/>"
+ +c(52,128,'Trời',{a:'middle',b:1,s:13})+c(164,134,'gà chịu lỗi thay',{a:'middle',s:12})+c(286,128,'người',{a:'middle',b:1,s:13})+c(170,160,'“Tôi là người, tôi có lỗi”',{a:'middle',s:13})),
+ho:svg(200,c(170,20,'Con thuộc họ của mẹ',{a:'middle',b:1,s:14})
+ +"<path d='M170 58 V84 M170 84 H70 V104 M170 84 V104 M170 84 H270 V104 M270 134 V156' stroke='#ad1457' stroke-width='4' fill='none'/><rect x='126' y='32' width='88' height='28' rx='9' fill='#f8bbd0'/><rect x='26' y='104' width='88' height='30' rx='9' fill='#bbdefb'/><rect x='126' y='104' width='88' height='30' rx='9' fill='#f8bbd0'/><rect x='226' y='104' width='88' height='30' rx='9' fill='#f48fb1' stroke='#ad1457' stroke-width='3'/><rect x='226' y='156' width='88' height='26' rx='9' fill='#fce4ec'/>"
+ +c(170,51,'bà ngoại',{a:'middle',s:13})+c(70,124,'cậu',{a:'middle',s:13})+c(170,124,'chị cả',{a:'middle',s:13})+c(270,124,'cô út',{a:'middle',b:1,s:13})+c(270,174,'các con',{a:'middle',s:13})+c(70,154,'lo việc nhà mẹ',{a:'middle',s:12})+c(120,190,'Cô út giữ bàn thờ và nhà',{a:'middle',s:12})),
+trung:svg(200,c(170,20,'Tấm ván đập trứng',{a:'middle',b:1,s:14})
+ +"<path d='M80 44 h180 q20 54 0 108 h-180 q-20 -54 0 -108Z' fill='#d7a86e' stroke='#8d6e63' stroke-width='3'/><path d='M144 96 q26 30 52 0 q-4 -18 -26 -18 q-22 0 -26 18Z' fill='#fffde7' stroke='#8d6e63' stroke-width='2'/><g fill='#fffde7' stroke='#8d6e63'><path d='M100 74 q9 -11 18 0Z'/><path d='M96 116 q9 -11 18 0Z'/><path d='M224 74 q9 -11 18 0Z'/></g><path d='M222 112 q10 12 20 0Z' fill='#ffab91' stroke='#bf360c'/>"
+ +c(170,142,'con thuyền',{a:'middle',b:1,s:12})+c(38,80,'úp:',{a:'middle',s:12})+c(38,96,'thường tốt',{a:'middle',s:12})+c(302,112,'ngửa:',{a:'middle',s:12})+c(302,128,'có chuyện',{a:'middle',s:12})+c(170,176,'Mảnh xếp thành hàng dài là điềm rất xấu',{a:'middle',s:12})+c(170,193,'Úp hết: trứng chưa trả lời',{a:'middle',s:12})),
+xuong:svg(170,c(170,20,'Đường về ngôi nhà chung',{a:'middle',b:1,s:14})
+ +"<path d='M24 104 l16 -26 l16 26Z' fill='#ef9a9a'/><path d='M96 104 q14 -24 28 0Z' fill='#bdbdbd'/><path d='M178 60 q10 30 0 60' stroke='#4fc3f7' stroke-width='14' fill='none'/><path d='M160 78 H206' stroke='#5d4037' stroke-width='2'/><path d='M246 108 V72 h70 V108Z' fill='#9e9e9e'/><path d='M238 72 h86 l-12 -14 h-62Z' fill='#757575'/><rect x='270' y='84' width='22' height='24' fill='#424242'/><path d='M62 96 h28 M130 96 h24 M212 96 h26' stroke='#555' stroke-width='3' stroke-dasharray='5 4'/>"
+ +c(40,126,'giàn thiêu',{a:'middle',s:12})+c(110,126,'đá nhỏ',{a:'middle',s:12})+c(184,140,'sợi chỉ qua suối',{a:'middle',s:12})+c(282,126,'mộ chung',{a:'middle',b:1,s:12})+c(170,163,'Điều kiện: cả họ đã hết giận nhau',{a:'middle',s:13})),
+da:svg(190,c(170,20,'Hàng đá nhớ',{a:'middle',b:1,s:14})
+ +"<path d='M88 140 V84 q12 -14 24 0 V140Z' fill='#90a4ae'/><path d='M154 140 V50 q16 -16 32 0 V140Z' fill='#607d8b'/><path d='M228 140 V84 q12 -14 24 0 V140Z' fill='#90a4ae'/><rect x='112' y='140' width='116' height='12' rx='4' fill='#b0bec5' stroke='#607d8b'/><path d='M124 152 v12 M216 152 v12' stroke='#607d8b' stroke-width='8'/><path d='M40 165 h260' stroke='#7cb342' stroke-width='5'/>"
+ +c(262,54,'cột giữa: ông cậu',{a:'middle',s:12})+c(48,110,'số lẻ',{a:'middle',s:12})+c(286,146,'đá nằm: bà tổ',{a:'middle',s:12})+c(170,184,'Dưới đá không có xương',{a:'middle',b:1,s:13})),
+rung:svg(170,c(170,20,'Số loài cây ghi được',{a:'middle',b:1,s:14})
+ +"<rect x='110' y='36' width='190' height='26' rx='5' fill='#a5d6a7'/><rect x='110' y='74' width='158' height='26' rx='5' fill='#2e7d32'/><rect x='110' y='112' width='126' height='26' rx='5' fill='#c5e1a5'/>"
+ +c(56,54,'rừng nhà nước',{a:'middle',s:12})+c(56,92,'rừng thiêng',{a:'middle',b:1,s:12})+c(56,130,'rừng làng',{a:'middle',s:12})+c(205,54,'1.190',{a:'middle',b:1,s:13})+c(320,92,'987',{a:'middle',b:1,s:13})+c(173,130,'786',{a:'middle',b:1,s:13})+c(170,160,'Khảo sát 87 khu rừng ở vùng đồi Khasi',{a:'middle',s:12})),
+ran:svg(180,c(170,20,'Vòng xoáy trong chuyện U Thlen',{a:'middle',b:1,s:14})
+ +"<g fill='#fff3e0' stroke='#fb8c00' stroke-width='2'><rect x='10' y='44' width='94' height='40' rx='9'/><rect x='123' y='44' width='94' height='40' rx='9'/><rect x='236' y='44' width='94' height='40' rx='9'/></g><path d='M104 64 h17 M217 64 h17' stroke='#555' stroke-width='3'/><path d='M283 86 q0 40 -113 40 q-113 0 -113 -40' fill='none' stroke='#c62828' stroke-width='3' stroke-dasharray='6 4'/>"
+ +c(57,68,'giữ lại miếng',{a:'middle',s:12})+c(170,68,'bỗng giàu',{a:'middle',s:12})+c(283,68,'phải trả giá',{a:'middle',s:12})+c(170,118,'sợ mất của, trả tiếp',{a:'middle',s:12})+c(170,152,'Trong chuyện: con rắn.',{a:'middle',s:13})+c(170,170,'Ngoài đời: tin đồn làm hại người.',{a:'middle',b:1,s:13})),
+dao:svg(150,c(170,20,'Trong 100 người Khasi ở Meghalaya, 2011',{a:'middle',b:1,s:13})
+ +"<rect x='20' y='46' width='249' height='34' fill='#90caf9'/><rect x='269' y='46' width='46' height='34' fill='#ffb74d'/><rect x='315' y='46' width='6' height='34' fill='#bdbdbd'/>"
+ +c(144,68,'83 theo Kitô giáo',{a:'middle',b:1,s:13})+c(292,68,'15',{a:'middle',b:1,s:13})+c(262,102,'15 người giữ Niam Khasi',{a:'middle',s:12})+c(170,132,'Phần còn lại theo đạo khác hoặc không theo đạo',{a:'middle',s:12}))
+};
+})();
