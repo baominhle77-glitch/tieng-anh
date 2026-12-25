@@ -1,0 +1,26 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+khomu_kho:{"t":"Người Khơ Mú, trang giới thiệu của Cổng thông tin Uỷ ban Dân tộc, đăng lại trên Vietnam.vn. Đã đọc.","u":"https://www.vietnam.vn/nguoi-kho-mu"},
+khomu_xinh:{"t":"Người Xinh Mun, trang giới thiệu của Cổng thông tin Uỷ ban Dân tộc, đăng lại trên Vietnam.vn. Đã đọc.","u":"https://www.vietnam.vn/nguoi-xinh-mun"},
+khomu_khang:{"t":"Người Kháng, trang giới thiệu của Cổng thông tin Uỷ ban Dân tộc, đăng lại trên Vietnam.vn. Đã đọc.","u":"https://www.vietnam.vn/nguoi-khang"},
+khomu_ndkho:{"t":"Dân tộc Khơ Mú, chuyên trang 54 dân tộc của Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/dan-toc/kho-mu/88.html"},
+khomu_ndxinh:{"t":"Dân tộc Xinh Mun, chuyên trang 54 dân tộc của Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/dan-toc/xinh-mun/97.html"},
+khomu_ndkhang:{"t":"Dân tộc Kháng, chuyên trang 54 dân tộc của Báo Nhân Dân. Đã đọc.","u":"https://nhandan.vn/dan-toc/khang/102.html"},
+khomu_special:{"t":"Kho Mu ethnic minority group, chuyên trang của Báo Nhân Dân. Đã đọc phần nguồn gốc và tên gọi.","u":"https://special.nhandan.vn/kho-mu-ethnic-minority-group/index.html"},
+khomu_thuto:{"t":"Bùi Xuân Đính, Totems of the Kho-mu, Vietnam Law Magazine, 25/5/2009. Đã đọc.","u":"https://vietnamlawmagazine.vn/totems-of-the-kho-mu-4322.html"},
+khomu_nongle:{"t":"Tạ Thị Tâm (Viện Dân tộc học), Farming rituals of the Kho Mu, Vietnam Law Magazine, 31/10/2013. Đã đọc.","u":"https://vietnamlawmagazine.vn/farming-rituals-of-the-kho-mu-4155.html"},
+khomu_bep:{"t":"Hữu Vi, Đào Thọ, loạt bài văn hoá Khơ Mú, bài 2: khách không được vào bếp, Báo Nghệ An, 2/7/2015, bản tiếng Anh. Đã đọc.","u":"https://baonghean.vn/en/print/10076920.html"},
+khomu_rungma:{"t":"Hữu Vi, Đào Thọ, loạt bài văn hoá Khơ Mú, bài cuối: khi con người về với rừng ma, Báo Nghệ An, 30/7/2015, bản tiếng Anh. Đã đọc.","u":"https://baonghean.vn/en/print/10078310.html"},
+khomu_via:{"t":"Hữu Vi, Đào Thọ, Người Khơ Mú ở Nghệ An cúng hồn vía cầu bình an, may mắn, Báo Nghệ An, 8/8/2019, bản tiếng Anh. Đã đọc.","u":"https://baonghean.vn/en/print/10202605.html"},
+khomu_xehre:{"t":"Loạt bài văn hoá Khơ Mú, bài 5: làm vui lòng ma rẫy, Báo Nghệ An, 24/7/2015, bản tiếng Anh. Đã đọc.","u":"https://baonghean.vn/en/print/10083874.html"},
+khomu_xencung:{"t":"Xen Cung: The sacred celebration of the Kho Mu, VietNamNet, 19/7/2025. Đã đọc.","u":"https://vietnamnet.vn/en/xen-cung-the-sacred-celebration-of-the-kho-mu-2422672.html"},
+khomu_nhalao:{"t":"Rosalie Stolz, Vie et mort des maisons khmu dans le Nord-Laos, tạp chí Gradhiva. Đã đọc phần mở đầu, phần đời ngôi nhà và phần cột cũ.","u":"https://doi.org/10.4000/gradhiva.6838"},
+khomu_lua:{"t":"The Kho Mu group, VOV5, đăng trên VOV. Đã đọc.","u":"https://english.vov.vn/en/your-vietnam/the-kho-mu-group-338191.vov"},
+khomu_satip:{"t":"Xinh Mun people celebrate traditional festival, Việt Nam News, đăng trên VietNamNet, 21/3/2024. Đã đọc.","u":"https://vietnamnet.vn/en/xinh-mun-people-celebrate-traditional-festival-2260772.html"},
+khomu_dinh:{"t":"Bùi Xuân Đính, Community spirit high among the Xinh-mun, Vietnam Law Magazine, 1/12/2008. Đã đọc.","u":"https://vietnamlawmagazine.vn/community-spirit-high-among-the-xinh-mun-4222.html"},
+khomu_puoc:{"t":"Xà na, tư liệu quý về văn hóa một số tộc người ở Lào và người Xinh Mun Nghẹt ở Việt Nam, Tạp chí Khoa học Đại học Tân Trào, 2018. Đã đọc tóm tắt.","u":"https://doi.org/10.51453/2354-1431/2018/253"},
+khomu_pang1:{"t":"Lễ Pang Phoóng của người Kháng là Di sản văn hóa phi vật thể quốc gia, Báo Đại Đoàn Kết, 21/5/2021. Đã đọc.","u":"https://daidoanket.vn/le-pang-phoong-cua-nguoi-khang-la-di-san-van-hoa-phi-vat-the-quoc-gia-10189734.html"},
+khomu_pang2:{"t":"Chuyện tình chàng trai con Tạo bản và lễ hội Pang Phoóng, Báo Thanh tra. Đã đọc.","u":"https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/chuyen-tinh-chang-trai-con-tao-ban-va-le-hoi-pang-phoong-08A5EA3C.html"},
+khomu_pang3:{"t":"Độc đáo lễ hội Pang Phoóng của dân tộc Kháng, VnBusiness. Đã đọc.","u":"https://vnbusiness.vn/doc-dao-le-hoi-pang-phoong-cua-dan-toc-khang.html"},
+khomu_pang4:{"t":"Special thanksgiving ceremony of Khang ethnic minority group, Báo Quân đội nhân dân, 19/2/2023. Đã đọc.","u":"https://en.qdnd.vn/culture-sports/culture/special-thanksgiving-ceremony-of-khang-ethnic-minority-group-549527"}
+});
