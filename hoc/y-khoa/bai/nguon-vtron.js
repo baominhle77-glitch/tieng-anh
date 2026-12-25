@@ -1,0 +1,19 @@
+/* Đã mở và đọc 24/12/2026 */
+Object.assign(window.NGUON,{
+vtron_vnx:{"t":"VnExpress. Lưu ý khi bé bị thoát vị rốn. Đã đọc phần liên quan.","u":"https://vnexpress.net/luu-y-khi-be-bi-thoat-vi-ron-3094855.html"},
+vtron_vnxb:{"t":"VnExpress, 26/10/2023. Thoát vị rốn. Tư vấn: PGS.TS Nguyễn Anh Tuấn, Bệnh viện Trung ương Quân đội 108. Đã đọc phần liên quan.","u":"https://vnexpress.net/thoat-vi-ron-4668373.html"},
+vtron_vinmec:{"t":"Vinmec. Thoát vị rốn ở trẻ em: những điều cần biết. Đã đọc phần liên quan.","u":"https://www.vinmec.com/vie/bai-viet/thoat-vi-ron-o-tre-em-nhung-dieu-can-biet-vi"},
+vtron_nhs:{"t":"NHS, Anh. Umbilical hernia. Đã đọc phần liên quan.","u":"https://www.nhs.uk/conditions/umbilical-hernia-repair/"},
+vtron_bang:{"t":"Efficacy of adhesive strapping on umbilical hernia in children: a systematic review and meta-analysis of cohort studies. World journal of pediatric surgery, 2023. 10 nghiên cứu. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.1136/wjps-2023-000633"},
+vtron_bangb:{"t":"Nonoperative management for umbilical hernia in infants using adhesive strapping. Pediatrics international : official journal of the Japan Pediatric Society, 2021. 117 trẻ, Nhật Bản. Đã đọc tóm tắt.","u":"https://doi.org/10.1111/ped.14466"},
+vtron_canada:{"t":"Predictors of spontaneous resolution of umbilical hernia in children. World journal of pediatric surgery, 2021. 2.621 trẻ, Canada. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.1136/wjps-2021-000287"},
+vtron_senegal:{"t":"Management of Umbilical Hernia in African Children: The Experience of 2146 Cases. Journal of Indian Association of Pediatric Surgeons, 2023. 2.146 ca, Senegal. Đã đọc tóm tắt.","u":"https://doi.org/10.4103/jiaps.jiaps_115_22"},
+vtron_buc:{"t":"Spontaneous evisceration of infantile umbilical hernia. International journal of surgery case reports, 2023. Một ca bệnh. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.1016/j.ijscr.2023.108352"},
+vtron_hat:{"t":"Foreign body causing obstructed umbilical hernia in a 2-year-old girl; A case report. International journal of surgery case reports, 2025. Một ca bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.ijscr.2025.111156"},
+vtron_manhtrang:{"t":"Obstructed Umbilical Hernia with Cecal Perforation and Omphalitis: A Unique Case in an Infant. Journal of Indian Association of Pediatric Surgeons, 2025. Một ca bệnh. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.4103/jiaps.jiaps_61_25"},
+vtron_mytuoi:{"t":"Impact of consensus guideline publication on the timing of elective pediatric umbilical hernia repair. Surgery, 2023. 16.544 trẻ, Mỹ. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.surg.2023.07.024"},
+vtron_khaosat:{"t":"Primary care drivers of early pediatric umbilical hernia referral: Opportunities for surgeon-led referral stewardship. Journal of pediatric surgery, 2026. 244 người trả lời, Mỹ. Đã đọc tóm tắt.","u":"https://doi.org/10.1016/j.jpedsurg.2026.163557"},
+vtron_uhat:{"t":"Efficacy and Safety of Common Salt and other Topical Agents in the Treatment of Umbilical Granuloma in Neonates and Infants: A Systematic Review and Meta-analysis. Journal of Indian Association of Pediatric Surgeons, 2025. Gộp các thử nghiệm chia nhóm ngẫu nhiên. Đã đọc tóm tắt.","u":"https://doi.org/10.4103/jiaps.jiaps_29_25"},
+vtron_thoiquen:{"t":"The prevalence of harmful traditional umbilical cord care practices and associated factors in newborns: a systematic review and meta-analysis. Maternal health, neonatology and perinatology, 2026. 15 nghiên cứu, 15.368 người. Đã đọc tóm tắt.","u":"https://doi.org/10.1186/s40748-026-00307-1"},
+vtron_xoabung:{"t":"Abdominal massage as an adjunctive therapy for pediatric functional constipation: a randomized controlled trial. The Turkish journal of pediatrics, 2025. 61 trẻ 4 tới 10 tuổi. Đã đọc tóm tắt.","u":"https://doi.org/10.24953/turkjpediatr.2025.6367"}
+});
