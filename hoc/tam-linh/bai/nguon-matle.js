@@ -1,0 +1,17 @@
+/* Đã mở và đọc 26/12/2026 */
+Object.assign(window.NGUON,{"matle_ency":{"t":"Ceremonial Magic. Encyclopedia of Occultism and Parapsychology, bản trên Encyclopedia.com. Đã đọc mục từ.","u":"https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ceremonial-magic"},
+"matle_hutton":{"t":"The Western Magical Tradition. Ronald Hutton, bài giảng ở Gresham College, 24/4/2024. Đã đọc các phần chính của bản chép lời.","u":"https://www.gresham.ac.uk/node/15702"},
+"matle_wiki":{"t":"Ceremonial magic. Wikipedia tiếng Anh. Đã đọc phần lớn bài.","u":"https://en.wikipedia.org/wiki/Ceremonial_magic"},
+"matle_kieck":{"t":"Magic in the Middle Ages, phần trích mở đầu. Richard Kieckhefer, Cambridge University Press. Đã đọc bản trích.","u":"https://assets.cambridge.org/97811084/94717/excerpt/9781108494717_excerpt.pdf"},
+"matle_munich":{"t":"Bài điểm sách Forbidden Rites: A Necromancer’s Manual of the Fifteenth Century (Kieckhefer). The Medieval Review. Đã đọc bài điểm sách.","u":"https://scholarworks.iu.edu/journals/index.php/tmr/article/view/14789"},
+"matle_salisbury":{"t":"Necromancy in the clerical underworld, chương sách của Richard Kieckhefer trong Magic in the Middle Ages. Cambridge. Đã đọc phần giới thiệu chương.","u":"https://cambridge.org/core/books/magic-in-the-middle-ages/necromancy-in-the-clerical-underworld/E6B78B4B269F00B0156E9D18DCB0AF8C"},
+"matle_pap":{"t":"Papyrus 121, sổ tay phép thuật thế kỷ 4. Mục lục bản thảo của Thư viện Anh (British Library). Đã đọc mục mô tả.","u":"https://searcharchives.bl.uk/catalog/040-002104501"},
+"matle_mich":{"t":"Traditions of Magic in Late Antiquity: Recipe Books. Trưng bày của Thư viện Đại học Michigan. Đã đọc trang trưng bày.","u":"https://apps.lib.umich.edu/files/exhibits/pap-/magic/rb.display.html"},
+"matle_agrippa":{"t":"Heinrich Cornelius Agrippa von Nettesheim. Stanford Encyclopedia of Philosophy, bản 2021. Đã đọc các phần chính.","u":"https://plato.stanford.edu/archives/sum2021/entries/agrippa-nettesheim/"},
+"matle_magus":{"t":"The Magus, or Celestial Intelligencer, Francis Barrett, 1801. Bộ sưu tập số của Science History Institute. Đã đọc trang mô tả.","u":"https://digital.sciencehistory.org/works/mnmbdim"},
+"matle_levi":{"t":"Dogme et Rituel de la Haute Magie. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Dogme_et_Rituel_de_la_Haute_Magie"},
+"matle_branch":{"t":"The Hermetic Order of the Golden Dawn, 1888–1901. Dennis Denisoff, BRANCH. Đã đọc các phần chính.","u":"https://branchcollective.org/?p=1987"},
+"matle_kirkus":{"t":"Bài điểm sách Persuasions of the Witch’s Craft: Ritual Magic in Contemporary England của T. M. Luhrmann. Kirkus Reviews, 1989. Đã đọc bài.","u":"https://www.kirkusreviews.com/book-reviews/a/tm-luhrmann-2/persuasions-of-the-witchs-craft-ritual-magic-in-2"},
+"matle_drift":{"t":"Persuasions of the Witch’s Craft. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Persuasions_of_the_Witch%27s_Craft"},
+"matle_mauri":{"t":"The role of ritual behaviour in anxiety reduction: an investigation of Marathi religious practices in Mauritius. Lang, Krátký, Xygalatas, Philosophical Transactions of the Royal Society B, 2020. Đã đọc các phần chính trong bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7423266/"},
+"matle_uconn":{"t":"Life-hack: Rituals Spell Anxiety Relief. UConn Today, 6/2020. Đã đọc bản tin.","u":"https://today.uconn.edu/2020/06/life-hack-rituals-spell-anxiety-relief/"}});
