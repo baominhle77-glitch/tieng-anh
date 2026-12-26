@@ -1,0 +1,16 @@
+/* Đã mở và đọc 26/12/2026 */
+Object.assign(window.NGUON,{
+hieunghia_coso:{"t":"Nguyễn Phong Vũ. Cơ sở thờ tự và đối tượng thờ phụng của đạo Tứ Ân Hiếu Nghĩa ở huyện Tri Tôn, tỉnh An Giang. Nghiên cứu Tôn giáo số 3, 2021. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/85713/72914"},
+hieunghia_nghile:{"t":"Nguyễn Phong Vũ. Đặc điểm nghi lễ tôn giáo tại tư gia của tín đồ Đạo Tứ Ân Hiếu Nghĩa ở huyện Tri Tôn. Nghiên cứu Tôn giáo số 4, 2024. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/126305/103645"},
+hieunghia_nghithuc:{"t":"Nguyễn Phong Vũ. Nghi thức cúng ông bà tổ tiên của tín đồ theo đạo Tứ Ân Hiếu Nghĩa ở huyện Tri Tôn. Nghiên cứu Tôn giáo số 12, 2015. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/31994/27188/"},
+hieunghia_bdtc:{"t":"Nguyễn Phong Vũ. Biến đổi trong thờ cúng của đạo Tứ Ân Hiếu Nghĩa ở huyện Tri Tôn. Nghiên cứu Tôn giáo số 10, 2018. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/50803/41663"},
+hieunghia_daoism:{"t":"Daoist Thought through Symbols Observed in the Architecture of Tu An Hieu Nghia Pagodas and Temples from the Tri Tôn District. Journal of Daesoon Thought and the Religions of East Asia 2(2), 2023. Đã đọc các phần chính.","u":"https://www.accesson.kr/jdtrea/v.2/2/101/30676?view=pubreader"},
+hieunghia_ngmai:{"t":"Nguyễn Ngọc Mai. Sứ mệnh những năm đầu thành lập của một số tôn giáo nội sinh ở Nam Bộ. Nghiên cứu Tôn giáo số 8, 2020. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/85448/72631"},
+hieunghia_vt:{"t":"Vũ Thanh Bằng. Biến đổi của đạo Bửu Sơn Kỳ Hương: từ nhận thức tôn giáo đến thực hành nghi lễ. Nghiên cứu Tôn giáo số 9, 2020. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/85488/72667"},
+hieunghia_thu:{"t":"Huỳnh Ngọc Thu. Tôn giáo bản địa trong đời sống văn hoá của cư dân người Việt ở Nam Bộ. Hội thảo Đại học Quốc gia Thành Công, 2023. Đã đọc phần số liệu và nghi lễ.","u":"https://cvs.twl.ncku.edu.tw/conf/2023/HUYNH_Ngoc_Thu.pdf"},
+hieunghia_bachuc:{"t":"Ba Chúc massacre, Wikipedia tiếng Anh. Đã đọc.","u":"https://en.wikipedia.org/wiki/Ba_Ch%C3%BAc_massacre"},
+hieunghia_bien:{"t":"Nguyễn Thị Quế Hương. Một số đặc điểm của tôn giáo nội sinh ở vùng biên giới đất liền Việt Nam. Tạp chí Dân tộc học và Tôn giáo học số 2, 2025. Đã đọc phần Hiếu Nghĩa Tà Lơn.","u":"https://vjol.info.vn/tcdantochocvatongiaohoc/article/download/131018/107561"},
+hieunghia_taiton:{"t":"Nguyen Phuoc Tai, Tran Thi Kim Hoang. Nghiên cứu tôn giáo mới ở tỉnh Kiên Giang: trường hợp Phật giáo Hiếu Nghĩa Tà Lơn. Journal of East Asian Religions and Cultures 1(1), 2023. Đã đọc phần tóm tắt và người lập đạo.","u":"https://www.accesson.kr/jearc/assets/pdf/43273/journal-1-1-113.pdf"},
+hieunghia_ongdao:{"t":"Nguyễn Xuân Hậu. Các Ông Đạo khai lập Phật giáo Hiếu Nghĩa Tà Lơn. Nghiên cứu Tôn giáo số 8, 2018. Đã đọc tóm tắt.","u":"https://vjol.info.vn/rsr/article/view/50632"},
+hieunghia_kinhsach:{"t":"Nguyễn Xuân Hậu. Tìm hiểu đặc điểm kinh sách, giáo lý Phật giáo Hiếu Nghĩa Tà Lơn ở Đồng bằng sông Cửu Long. Nghiên cứu Tôn giáo số 11, 2018. Đã đọc tóm tắt.","u":"https://vjol.info.vn/rsr/article/view/51066"}
+});
