@@ -11,6 +11,6 @@ Object.assign(window.NGUON,{"vobua_blog":{"t":"Lược khảo về các hệ ph�
 "vobua_daily":{"t":"The Fading Tradition of Khmer Magical Tattoos. The Cambodia Daily, 1/7/2008. Đã đọc bài báo.","u":"https://english.cambodiadaily.com/?p=301"},
 "vobua_dinh":{"t":"Bed of nails. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Bed_of_nails"},
 "vobua_ucla":{"t":"Bed of Nails. Trang thí nghiệm vật lý của Đại học California, Los Angeles. Đã đọc trang.","u":"https://demoweb.physics.ucla.edu/content/10-bed-nails"},
-"vobua_harvard":{"t":"Karate Blow. Trang thí nghiệm khoa học của Đại học Harvard. Đã đọc trang. Lần soát 25/12/2026 không mở lại được trang gốc; nội dung theo lần đọc trước.","u":"https://sciencedemonstrations.fas.harvard.edu/presentations/karate-blow"},
+"vobua_harvard":{"t":"Karate Blow. Trang thí nghiệm khoa học của Đại học Harvard. Đã đọc trang.","u":"https://sciencedemonstrations.fas.harvard.edu/presentations/karate-blow"},
 "vobua_cat":{"t":"Math explains chef’s intuition: vì sao lưỡi dao kéo thì cắt dễ hơn ấn. Trường Kỹ thuật Harvard, 1/2013. Đã đọc bài.","u":"https://seas.harvard.edu/news/math-explains-chefs-intuition"},
 "vobua_huston":{"t":"Martial arts stunts, phần 7. Peter Huston. Ý kiến một người viết về võ. Đã đọc bài.","u":"https://peterhuston.substack.com/p/part-seven-martial-arts-stunts"}});
