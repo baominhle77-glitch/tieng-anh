@@ -1,0 +1,17 @@
+/* Đã mở và đọc 26/12/2026 */
+Object.assign(window.NGUON,{"sanphuthuy_leeson":{"t":"Witch Trials. Peter T. Leeson, Jacob W. Russ, The Economic Journal 128, 2018, tr. 2066–2105. Đã đọc các phần chính trong bản đầy đủ.","u":"https://www.peterleeson.com/witch_trials.pdf"},
+"sanphuthuy_inan":{"t":"Bản tin Viện Santa Fe về nghiên cứu của Kerice Doten-Snitker và cộng sự trên Theory and Society, 27/9/2024. Đã đọc bản tin.","u":"https://www.eurekalert.org/news-releases/1060611"},
+"sanphuthuy_scotland":{"t":"The Survey of Scottish Witchcraft: câu hỏi thường gặp. Đại học Edinburgh. Đã đọc trang.","u":"https://ssw.mdss-preproduction.efi.ed.ac.uk/faq/"},
+"sanphuthuy_nannhan":{"t":"Searching for the Victims of the Early Modern European Witch-Hunt, c.1450–1750. Joe W.E. Chaplin, Essex Student Journal 10(1), 2019. Đã đọc các phần chính.","u":"https://publications.essex.ac.uk/esj/article/id/12/"},
+"sanphuthuy_spee":{"t":"Cautio Criminalis, 1631, trích đoạn. Friedrich von Spee, bản dịch của Marcus Hellyer, German History in Documents. Đã đọc trích đoạn.","u":"https://germanhistorydocs.ghi-dc.org/pdf/eng/82_Spee_ENG.pdf"},
+"sanphuthuy_junius":{"t":"The Witch Hunts at Bamberg: biên bản và thư Johannes Junius gửi con gái, 1628. Hanover College. Đã đọc trích đoạn.","u":"https://history.hanover.edu/courses/excerpts/244bamb.html"},
+"sanphuthuy_salazar":{"t":"Spanish Witch Trials: trích báo cáo của Alonso de Salazar. Đại học Washington. Đã đọc trang.","u":"https://courses.washington.edu/hsteu205/Spanish%20witch%20trials.htm"},
+"sanphuthuy_basque":{"t":"Basque witch trials. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Basque_witch_trials"},
+"sanphuthuy_hopkins":{"t":"Matthew Hopkins. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Matthew_Hopkins"},
+"sanphuthuy_thoitiet":{"t":"Medieval Witch Hunts Influenced by Climate Change. Blog của Scientific American. Đã đọc bài.","u":"https://www.scientificamerican.com/blog/history-of-geology/medieval-witch-hunts-influenced-by-climate-change/"},
+"sanphuthuy_dummy":{"t":"The Sible Hedingham Witchcraft Case. Bảo tàng Cảnh sát Essex. Đã đọc bài.","u":"https://essexpolicemuseum.substack.com/p/hn-10-the-sible-hedingham-witchcraft"},
+"sanphuthuy_goldi":{"t":"“Last witch in Europe” cleared. Swissinfo. Đã đọc bài báo.","u":"https://www.swissinfo.ch/eng/culture/last-witch-in-europe-cleared/662078"},
+"sanphuthuy_minhoan":{"t":"Pardoning “witches” of the Middle Ages: A symbol for our times? JusticeInfo. Đã đọc bài báo.","u":"https://www.justiceinfo.net/en/87454-pardoning-witches-middle-ages-symbol-our-times.html"},
+"sanphuthuy_luatanh":{"t":"Cunning-Folk in England and Wales during the Eighteenth and Nineteenth Centuries. Owen Davies, tạp chí Rural History. Đã đọc các phần chính trong bản đầy đủ.","u":"https://uhra.herts.ac.uk/id/eprint/3510/1/906673.pdf"},
+"sanphuthuy_lhq":{"t":"Báo cáo A/HRC/52/47 của Văn phòng Cao uỷ Nhân quyền Liên Hợp Quốc về các vụ buộc tội phù thuỷ, 1/2/2023. Đã đọc các phần chính.","u":"https://static1.squarespace.com/static/636a707e71e94d4e82623edb/t/640af5d6aec9b87f874dc17f/1727226202720/G2300784.pdf"},
+"sanphuthuy_malai":{"t":"Sự thật thảm án Ma lai giữa đại ngàn Tây Nguyên. Báo Tiền Phong, 24/7/2013. Đã đọc bài báo.","u":"https://tienphong.vn/xa-hoi/638164/Su-that-tham-an-Ma-lai-giua-dai-ngan-Tay-Nguyen-tpp.html"}});
