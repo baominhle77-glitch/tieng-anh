@@ -8,7 +8,9 @@
   "dothien",
   "batdoan",
   "khisu",
-  "yogagoc"
+  "yogagoc",
+  "yogasutra",
+  "hathaco"
  ],
  "12": [
   "reiki",
@@ -23,7 +25,9 @@
   "dichua",
   "causieu",
   "cgvao",
-  "thanhle"
+  "thanhle",
+  "bitich",
+  "lavang"
  ],
  "14": [
   "chamkate",
@@ -152,5 +156,8 @@
  "07": [
   "giaimong",
   "nhatkymo"
+ ],
+ "02": [
+  "taychiem"
  ]
 }
