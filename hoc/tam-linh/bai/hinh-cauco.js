@@ -1,0 +1,18 @@
+/* Hình tự vẽ */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function m(x,y,s,o){return c(x,y,s,Object.assign({a:"middle"},o||{}));}
+function d(s){return m(170,20,s,{b:1,s:14});}
+function hop(x,y,w,h,f,v){return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='8' fill='"+f+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>";}
+function mt(x1,y1,x2,y2,k){k=k||"#607d8b";var a=Math.atan2(y2-y1,x2-x1),p=function(t){return (x2-8*Math.cos(a+t)).toFixed(1)+" "+(y2-8*Math.sin(a+t)).toFixed(1)};return "<path d='M"+x1+" "+y1+" L"+x2+" "+y2+"' stroke='"+k+"' stroke-width='2' fill='none'/><path d='M"+x2+" "+y2+" L"+p(.5)+" L"+p(-.5)+" Z' fill='"+k+"'/>";}
+function ng(x,y,k){return "<circle cx='"+x+"' cy='"+y+"' r='9' fill='"+k+"'/><path d='M"+(x-14)+" "+(y+32)+" Q"+x+" "+(y+4)+" "+(x+14)+" "+(y+32)+" Z' fill='"+k+"'/>";}
+function cot(y,ds,k){return ds.map(function(r,i){var Y=y+i*34;return c(8,Y+15,r[0],{s:11.5})+"<rect x='"+k.x+"' y='"+Y+"' width='"+(r[1]*k.w).toFixed(1)+"' height='21' rx='4' fill='"+(r[3]||"#4db6ac")+"'/>"+c(k.x+5+r[1]*k.w,Y+15,r[2],{b:1,s:12});}).join('');}
+
+window.HINH_CAUCO={
+ban:svg(176,d("Bàn cầu cơ có gì")+hop(20,32,300,130,"#efdcc3","#8d6e63")+c(34,54,"CÓ",{b:1,s:13})+c(270,54,"KHÔNG",{b:1,s:12})+m(170,82,"A Ă Â B C D Đ E Ê G H I K",{s:14})+m(170,104,"L M N O P Q R S T U V X Y",{s:14})+m(170,150,"1 2 3 4 5 6 7 8 9 0",{s:13})+"<path d='M170 60 C196 52 206 78 170 96 C134 78 144 52 170 60 Z' fill='#ffcc80' stroke='#6d4c41' stroke-width='2' opacity='.9'/>"+"<circle cx='170' cy='74' r='6' fill='#fff' stroke='#6d4c41'/>"+m(170,126,"miếng cơ: chạm nhẹ là trượt",{s:11.5,f:"#5d4037"})),
+faraday:svg(182,d("Thử của Faraday: tay hay bàn đi trước?")+hop(8,34,156,92,"#ffebee")+hop(176,34,156,92,"#e8f5e9")+m(86,54,"Nếu bàn kéo tay",{b:1})+"<rect x='50' y='92' width='90' height='14' fill='#8d6e63'/><rect x='30' y='76' width='60' height='12' fill='#ffcc80'/>"+m(86,121,"bàn lệch trước",{s:11.5})+m(254,54,"Nếu tay đẩy bàn",{b:1})+"<rect x='190' y='92' width='90' height='14' fill='#8d6e63'/><rect x='250' y='76' width='60' height='12' fill='#ffcc80'/>"+m(254,121,"giấy dưới tay lệch trước",{s:11.5})+m(170,150,"Kết quả: giấy dưới tay lệch trước, bàn theo sau.",{s:12,b:1})+m(170,170,"Cho nhìn thấy kim chỉ thì bàn đứng yên.",{s:12})),
+diem:svg(142,d("Câu mà người ta tưởng mình đoán bừa")+cot(36,[["Trả lời miệng",.5,"50%","#90a4ae"],["Qua bàn cơ",.65,"65%","#4db6ac"]],{x:110,w:260})+m(170,122,"50% là đúng như tung đồng xu.",{s:12})+m(170,137,"Tay lộ ra điều óc quên là mình biết.",{s:12,b:1})),
+vong:svg(196,d("Một chữ thành cả câu thế nào")+[["Tay run, cơ trượt tới chữ M","#e3f2fd"],["Mỗi người thầm đoán: “Mẹ?”","#fff9c4"],["Tay ai cũng hơi nghiêng về chữ E","#ffe0b2"],["Hiện chữ ME. Cả bàn lạnh gáy","#ffcdd2"]].map(function(r,i){var y=32+i*37;return hop(30,y,280,27,r[0+1])+m(170,y+18,r[0],{s:12.5})+(i<3?mt(170,y+27,170,y+36):"")}).join("")+m(170,190,"Càng nhiều chữ, càng dễ đoán chữ sau.",{s:12,b:1})),
+lay:svg(166,d("Cơn ngất lan trong lớp học")+[["Một bạn ngất","#ffcdd2"],["Tin đồn “có ma”","#fff9c4"],["Cả lớp sợ, thở gấp","#ffe0b2"],["Thêm bạn ngất","#ffcdd2"]].map(function(r,i){var x=8+(i%2)*170,y=34+Math.floor(i/2)*52;return hop(x,y,154,32,r[1])+m(x+77,y+21,r[0],{s:12.5,b:1})}).join("")+mt(163,50,177,50)+mt(255,67,255,84)+hop(8,132,324,28,"#c8e6c9")+m(170,151,"Cắt vòng: tách ra, yên tĩnh, không quay phim, gọi thầy cô",{s:11}))
+};})();
