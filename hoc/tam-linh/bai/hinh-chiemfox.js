@@ -1,0 +1,18 @@
+/* Hình tự vẽ */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function m(x,y,s,o){return c(x,y,s,Object.assign({a:"middle"},o||{}));}
+function d(s){return m(170,20,s,{b:1,s:14});}
+function hop(x,y,w,h,f,v){return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='8' fill='"+f+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>";}
+function mt(x1,y1,x2,y2,k){k=k||"#607d8b";var a=Math.atan2(y2-y1,x2-x1),p=function(t){return (x2-8*Math.cos(a+t)).toFixed(1)+" "+(y2-8*Math.sin(a+t)).toFixed(1)};return "<path d='M"+x1+" "+y1+" L"+x2+" "+y2+"' stroke='"+k+"' stroke-width='2' fill='none'/><path d='M"+x2+" "+y2+" L"+p(.5)+" L"+p(-.5)+" Z' fill='"+k+"'/>";}
+function ng(x,y,k){return "<circle cx='"+x+"' cy='"+y+"' r='9' fill='"+k+"'/><path d='M"+(x-14)+" "+(y+32)+" Q"+x+" "+(y+4)+" "+(x+14)+" "+(y+32)+" Z' fill='"+k+"'/>";}
+function cot(y,ds,k){return ds.map(function(r,i){var Y=y+i*34;return c(8,Y+15,r[0],{s:11.5})+"<rect x='"+k.x+"' y='"+Y+"' width='"+(r[1]*k.w).toFixed(1)+"' height='21' rx='4' fill='"+(r[3]||"#4db6ac")+"'/>"+c(k.x+5+r[1]*k.w,Y+15,r[2],{b:1,s:12});}).join('');}
+
+window.HINH_CHIEMFOX={
+moc:svg(224,d("Bốn mươi năm của một tiếng gõ")+"<path d='M62 36 V214' stroke='#90a4ae' stroke-width='3'/>"+[["1848","tiếng gõ ở Hydesville"],["1849","bán vé ở Corinthian Hall"],["1851","bác sĩ Buffalo: khớp gối"],["1857","Kardec in Sách Các Hồn"],["1888","Maggie thú nhận: ngón chân"],["1889","Maggie rút lời thú nhận"]].map(function(r,i){var y=46+i*32;return "<circle cx='62' cy='"+y+"' r='6' fill='"+(i>3?"#e53935":"#5e35b1")+"'/>"+c(12,y+4,r[0],{b:1,s:13})+c(78,y+4,r[1],{s:13})}).join("")),
+ngon:svg(170,d("Tiếng gõ đi từ đâu tới tai")+hop(10,34,100,60,"#ffe0b2")+m(60,58,"Khớp ngón",{b:1})+m(60,76,"chân cái bật",{b:1})+mt(112,64,132,64)+hop(136,34,90,60,"#d7ccc8")+m(181,58,"Sàn gỗ",{b:1})+m(181,76,"vang to lên",{s:12})+mt(228,64,246,64)+hop(250,34,82,60,"#e1bee7")+m(291,58,"Tai nghe",{b:1})+m(291,76,"“ở khắp nơi”",{s:11})+m(170,120,"Giữ chặt chân thì hết gõ.",{s:13,b:1})+m(170,142,"Tiếng trầm trong phòng kín",{s:12})+m(170,158,"khó đoán nó phát ra từ chỗ nào.",{s:12})),
+lua:svg(190,d("Vì sao đốm lửa nhỏ thành đám cháy")+[["Tang tóc: trẻ nhỏ chết nhiều, chiến tranh","#ffcdd2"],["Điện tín: tin nhắn bay qua dây","#bbdefb"],["Phong trào cải cách, phụ nữ được nói","#e1bee7"],["Báo chí, bán vé, bà đồng đi diễn","#fff9c4"]].map(function(r,i){var y=32+i*36;return hop(14,y,312,28,r[1])+m(170,y+19,r[0],{s:12.5})}).join("")+m(170,184,"Thiếu củi thì một trò đùa tắt sau một tuần.",{s:12,b:1})),
+hai:svg(176,d("Hai nhánh, một chỗ khác nhau")+hop(8,34,156,126,"#e3f2fd")+hop(176,34,156,126,"#f3e5f5")+m(86,54,"Anh, Mỹ",{b:1})+m(254,54,"Pháp: Kardec",{b:1})+[["Spiritualism",74],["gốc: chị em Fox",94],["hồn sang thế giới",114],["bên kia rồi ở đó",130]].map(function(r){return m(86,r[1],r[0],{s:12})}).join("")+[["Spiritisme",74],["gốc: sách 1857",94],["hồn đầu thai nhiều",114],["lần để hoàn thiện",130]].map(function(r){return m(254,r[1],r[0],{s:12})}).join("")+m(254,152,"tới Brazil, Sài Gòn",{s:11.5,b:1})),
+kiem:svg(150,d("Kiểm người gõ, kiểm từng khâu")+[["Giữ chân, giữ gối","còn gõ không?"],["Đặt câu hỏi kín","ai biết đáp án?"],["Ghi lời đoán trước","mới mở phong bì"]].map(function(r,i){var y=34+i*38;return hop(8,y,154,30,"#e8f5e9")+m(85,y+20,r[0],{b:1})+mt(166,y+15,184,y+15)+hop(188,y,144,30,"#fffde7")+m(260,y+20,r[1])}).join(""))
+};})();
