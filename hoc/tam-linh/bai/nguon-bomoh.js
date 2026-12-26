@@ -1,6 +1,5 @@
 /* Đã mở và đọc 25/12/2026 */
 Object.assign(window.NGUON,{"bomoh_1989":{"t":"The consultation of traditional healers by Malay patients. Mohd. Razali Salleh, Medical Journal of Malaysia 44(1), 1989. Hỏi 104 người bệnh tâm thần ở Kelantan và một nhóm so sánh. Đã đọc các phần chính trong bản đầy đủ.","u":"https://mail.e-mjm.org/1989/v44n1/traditional-healers.pdf"},
-"bomoh_2000":{"t":"Help-Seeking Pathways Among Malay Psychiatric Patients. Razali và Najib, International Journal of Social Psychiatry 46(4), 2000. Hỏi 134 người bệnh. Đã đọc tóm tắt.","u":"https://doi.org/10.1177/002076400004600405"},
 "bomoh_dongkinh":{"t":"The Pathways to Health Care: A Comparison Between Psychotic Illness and Epilepsy. Mohd Azhar bin Mohd Yasin, luận văn Universiti Sains Malaysia, 2006. Đã đọc phần kết quả.","u":"https://core.ac.uk/download/334608499.pdf"},
 "bomoh_wiki":{"t":"Bomoh. Wikipedia tiếng Anh, có dẫn nguồn. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Bomoh"},
 "bomoh_gio":{"t":"Main Peteri: The Physical Movement of Tok 'Teri Pak Mat Jedok. International Journal of the Malay World and Civilisation 12(2), 2024. Đã đọc các phần chính trong bản đầy đủ.","u":"https://ukm.my/jatma/wp-content/uploads/makalah//jatma-2024-1202-07.pdf"},
