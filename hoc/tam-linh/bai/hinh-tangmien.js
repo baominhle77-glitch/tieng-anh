@@ -1,0 +1,25 @@
+/* Hình tự vẽ cho tla47 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function hop(x,y,w,h,n,ds,v){ds=[].concat(ds);var H=ds.length*15;return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='7' fill='"+n+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>"+ds.map(function(d,i){return c(x+w/2,y+h/2-H/2+12+i*15,d,{a:'middle',b:i==0?1:0,s:i==0?12:11})}).join('');}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,k,x,y,w,m){var r="";for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%k)*w)+"' y='"+(y+Math.floor(i/k)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+m(i)+"'/>";}return r;}
+function thanh(y,t,v,max,mau,nh){return c(12,y+11,t,{s:11})+"<rect x='130' y='"+y+"' width='"+(150*v/max)+"' height='14' rx='3' fill='"+mau+"'/>"+c(136+150*v/max,y+11,nh||v,{s:11,b:1});}
+function T(s){return c(170,20,s,{a:'middle',b:1,s:14});}
+function gach(x1,y1,x2,y2,m,w){return "<line x1='"+x1+"' y1='"+y1+"' x2='"+x2+"' y2='"+y2+"' stroke='"+(m||'#888')+"' stroke-width='"+(w||1.5)+"'/>";}
+window.HINH_TANGMIEN={
+
+haisong:svg(130,T('Hai dòng nhập một')+hop(8,34,110,40,'#ffe0b2',['Ấn Độ','cung sao, nhà trăng'])+hop(222,34,110,40,'#ffcdd2',['Trung Hoa','con vật, năm hành'])+hop(104,90,132,34,'#bbdefb',['Lịch Tây Tạng'])+gach(63,74,130,90)+gach(277,74,210,90)),
+hanhcon:svg(110,T('Mỗi hành ở lại hai năm')+[['Thổ','Rồng, đực'],['Thổ','Rắn, cái'],['Kim','Ngựa, đực'],['Kim','Cừu, cái']].map(function(d,i){return hop(6+i*83,38,78,44,i<2?'#d7ccc8':'#eceff1',d)}).join('')+c(170,104,'Con vật nhích mỗi năm một nấc',{a:'middle',s:11})),
+haivong:svg(120,T('Hai cái đồng hồ')+gach(20,70,320,70,'#90a4ae',3)+hop(30,36,110,28,'#ffcdd2',['1024 kiểu Hoa'])+hop(150,78,110,28,'#ffe0b2',['1027 kiểu Ấn'])+c(270,56,'cùng dài 60 năm',{s:11,a:'middle'})),
+ngaymat:svg(110,T('Mồng mấy nhảy cóc')+[['Thứ Hai','mồng 1'],['Thứ Ba','mồng 3'],['Thứ Tư','mồng 4']].map(function(d,i){return hop(8+i*110,38,104,44,i==1?'#ffe082':'#eceff1',d)}).join('')+c(170,102,'Mồng 2 bị bỏ, thứ thì không',{a:'middle',b:1})),
+nhatrang:svg(110,T('Chia đường trăng')+c(12,48,'Ấn Độ nay',{s:11})+[0,1,2,3,4,5,6,7].map(function(i){return "<rect x='"+(90+i*30)+"' y='36' width='28' height='18' fill='#c8e6c9'/>"}).join('')+c(12,80,'Miến Điện',{s:11})+[[90,36],[126,20],[146,32],[178,24],[202,28],[230,10],[240,54]].map(function(d){return "<rect x='"+d[0]+"' y='68' width='"+(d[1]-2)+"' height='18' fill='#ffcc80'/>"}).join('')+c(170,104,'Bảy nhà đầu: 18, 10, 16, 12, 14, 5, 27 độ',{a:'middle',s:11})),
+thutu:svg(110,T('Thứ Tư là hai ngày')+hop(14,36,150,46,'#fff59d',['Buổi sáng','voi có ngà, hướng nam'])+hop(176,36,150,46,'#5c6bc0',['Chiều tối','voi không ngà, tây bắc'])+c(170,102,'7 ngày + 1 = 8 hướng',{a:'middle',b:1})),
+tamcon:svg(170,T('Tám ô của Miến Điện')+[['Chủ nhật','Garuda'],['Thứ Hai','Hổ'],['Thứ Ba','Sư tử'],['Sáng thứ Tư','Voi có ngà'],['Chiều thứ Tư','Voi không ngà'],['Thứ Năm','Chuột'],['Thứ Sáu','Chuột lang'],['Thứ Bảy','Rồng rắn']].map(function(d,i){return hop(6+(i%4)*83,36+Math.floor(i/4)*64,79,54,['#ffe082','#e1bee7','#ffab91','#c8e6c9'][i%4],d)}).join('')),
+rotnuoc:svg(130,T('Một góc ở Shwedagon')+hop(100,30,140,26,'#fff59d',['Tượng Phật nhỏ'])+hop(100,60,140,26,'#ffe0b2',['Con vật của ngày'])+hop(100,90,140,26,'#b3e5fc',['Bể nước và chén'])+c(50,76,'Thần canh',{a:'middle',s:11})+c(50,90,'phía sau',{a:'middle',s:11})+c(290,106,'Rót nước',{a:'middle',b:1})),
+chino:svg(150,T('Chín ô, ô giữa là Ketu')+['Rahu','Kim','Mặt Trời','Mộc','Ketu','Mặt Trăng','Thổ','Thuỷ','Hoả'].map(function(d,i){return hop(50+(i%3)*82,32+Math.floor(i/3)*38,78,34,i==4?'#ffd54f':'#eceff1',[d])}).join('')),
+banuoc:svg(150,T('Cùng ngày, khác con')+[['','Miến Điện','Sri Lanka','Thái Lan'],['Thứ Hai','hổ','voi','ngựa'],['Thứ Ba','sư tử','công','trâu'],['Thứ Bảy','rồng rắn','quạ','hổ']].map(function(r,i){return r.map(function(d,j){return "<rect x='"+(6+j*83)+"' y='"+(32+i*28)+"' width='79' height='24' rx='4' fill='"+(i==0||j==0?'#cfd8dc':'#fff8e1')+"'/>"+c(45+j*83,48+i*28,d,{a:'middle',b:i==0||j==0,s:11})}).join('')}).join('')),
+banco:svg(150,T('Bàn cờ tám hướng')+['Chiều T4','Thứ Sáu','Chủ nhật','Thứ Năm','','Thứ Hai','Thứ Bảy','Sáng T4','Thứ Ba'].map(function(d,i){return hop(50+(i%3)*82,32+Math.floor(i/3)*38,78,34,i==4?'#ffffff':'#e3f2fd',[d])}).join('')),
+gocnha:svg(110,T('Góc nhỏ của mình')+hop(20,40,90,40,'#c8e6c9',['Chậu cây'])+hop(125,40,90,40,'#b3e5fc',['Một chén nước'])+hop(230,40,90,40,'#fff59d',['Năm hơi thở'])+c(170,102,'Mỗi sáng, năm phút',{a:'middle',b:1}))
+};})();
