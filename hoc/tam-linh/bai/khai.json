@@ -14,7 +14,10 @@
   "ngucam",
   "thaicuc",
   "pranayama",
-  "yogakhoe"
+  "yogakhoe",
+  "yoganay",
+  "chaomat",
+  "phatkhi"
  ],
  "12": [
   "reiki",
@@ -35,7 +38,9 @@
   "tinlanh",
   "khaidao",
   "toathanh",
-  "tuthoi"
+  "tuthoi",
+  "buuson",
+  "hoahao"
  ],
  "14": [
   "chamkate",
@@ -139,7 +144,9 @@
   "bongroi",
   "shaman",
   "thaymong",
-  "cauco"
+  "cauco",
+  "chiemfox",
+  "nhapbenh"
  ],
  "08": [
   "buangai",
@@ -175,6 +182,8 @@
   "taykiem",
   "anchiem",
   "andung",
-  "ankiem"
+  "ankiem",
+  "congiap",
+  "tangmien"
  ]
 }
