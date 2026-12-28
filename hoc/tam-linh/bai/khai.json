@@ -1,4 +1,13 @@
 {
+ "10": [
+  "giakimhylap",
+  "giakimhoigiao",
+  "ngoaidan",
+  "giakimchauau",
+  "giakimjung",
+  "rasashastra",
+  "spagyric"
+ ],
  "11": [
   "thien",
   "thientong",
@@ -18,7 +27,16 @@
   "yoganay",
   "chaomat",
   "phatkhi",
-  "khinay"
+  "khinay",
+  "thanchu",
+  "chuviet",
+  "omgaya",
+  "tungniem",
+  "doctuong",
+  "anyoga",
+  "mattong",
+  "cuutu",
+  "anquyet"
  ],
  "12": [
   "reiki",
@@ -44,7 +62,13 @@
   "hoahao",
   "tugia",
   "hieunghia",
-  "daomau"
+  "daomau",
+  "bandomau",
+  "lieuhanh",
+  "dilephu",
+  "kiepbac",
+  "daominh",
+  "cusi"
  ],
  "14": [
   "chamkate",
@@ -107,7 +131,8 @@
  "22": [
   "thansogoc",
   "thansotinh",
-  "thansohekhac"
+  "thansohekhac",
+  "thansokiem"
  ],
  "01": [
   "tuvi",
