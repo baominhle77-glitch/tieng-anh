@@ -1,0 +1,12 @@
+/* Đã mở và đọc 28/12/2026 */
+Object.assign(window.NGUON,{"phuviet_groot":{"t":"The Religious System of China, tập 6, chương XII: Spells and Charms. J. J. M. de Groot, 1910. Đã đọc các phần chính của chương trên bản quét.","u":"https://archive.org/details/in.ernet.dli.2015.69783"},
+"phuviet_dore":{"t":"Researches into Chinese Superstitions, phần 1 tập 2. Henry Doré, bản tiếng Anh 1915. Đã đọc phần mở đầu và xem các bản hình.","u":"https://archive.org/details/researches-into-chinese-superstitions-1.2-1915.-en"},
+"phuviet_dore3":{"t":"Researches into Chinese Superstitions, phần 1 tập 3. Henry Doré, bản tiếng Anh 1916. Đã đọc mục “Các phần chính của một lá bùa”.","u":"https://archive.org/details/researches-into-chinese-superstitions-1.3-1916.-en"},
+"phuviet_yan":{"t":"Divine Talisman Writing: A Study on the Spiritual Power Sources of Daoist Fulu Writing. Zhilong Yan, Manyi Pei, Arts 15(3), 2026. Đã đọc các phần chính trong bản đầy đủ.","u":"https://www.mdpi.com/2076-0752/15/3/59"},
+"phuviet_steavu":{"t":"Paratextuality, Materiality, and Corporeality in Medieval Chinese Religions. Dominic Steavu, 2019. Đã đọc các phần chính.","u":"https://eastasian.ucsb.edu/wp-content/uploads/2020/04/Steavu.Paratexts.Talismans.fu_.Diagrams.tu_.pdf"},
+"phuviet_much":{"t":"The history of zhuyou healing practices. Joanna Muchowska, UR Journal of Humanities and Social Sciences, 2025. Đã đọc các phần chính.","u":"https://journals.ur.edu.pl/jhss/article/download/11099/10035/22164"},
+"phuviet_thuat":{"t":"Amulets and the Marketplace. Vũ Hồng Thuật, Asian Ethnology 67(2), 2008. Đã đọc các phần chính.","u":"https://asianethnology.org/article/373/download"},
+"phuviet_chi":{"t":"A Case of Lead Poisoning due to a Mixture of Talisman Ash. Han Hui Ye và cộng sự, Annals of Occupational and Environmental Medicine, 2013. Đã đọc các phần chính trong bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3923338"},
+"phuviet_kapt":{"t":"Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome. Ted Kaptchuk và cộng sự, PLoS ONE, 2010. Đã đọc các phần chính trong bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3008733/"},
+"phuviet_robson":{"t":"Signs of Power: Talismanic Writing in Chinese Buddhism. James Robson, History of Religions, 2008. Đã đọc các phần chính.","u":"https://dash.harvard.edu/server/api/core/bitstreams/7312037c-f5c1-6bd4-e053-0100007fdf3b/content"},
+"phuviet_wiki":{"t":"Fulu. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Fulu"}});
