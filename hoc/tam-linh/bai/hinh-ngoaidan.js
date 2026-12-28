@@ -1,0 +1,31 @@
+/* Hình tự vẽ cho tlb75 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function hop(x,y,w,h,n,ds,v){ds=[].concat(ds);var H=ds.length*15;return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='7' fill='"+n+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>"+ds.map(function(d,i){return c(x+w/2,y+h/2-H/2+12+i*15,d,{a:'middle',b:i==0?1:0,s:i==0?12:11})}).join('');}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,k,x,y,w,m){var r="";for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%k)*w)+"' y='"+(y+Math.floor(i/k)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+m(i)+"'/>";}return r;}
+function thanh(y,t,v,max,mau,nh){return c(12,y+11,t,{s:11})+"<rect x='130' y='"+y+"' width='"+(150*v/max)+"' height='14' rx='3' fill='"+mau+"'/>"+c(136+150*v/max,y+11,nh||v,{s:11,b:1});}
+function T(s){return c(170,20,s,{a:'middle',b:1,s:14});}
+function gach(x1,y1,x2,y2,m,w){return "<line x1='"+x1+"' y1='"+y1+"' x2='"+x2+"' y2='"+y2+"' stroke='"+(m||'#888')+"' stroke-width='"+(w||1.5)+"'/>";}
+window.HINH_NGOAIDAN={
+
+trongngoai:svg(120,T('Hai cái bếp')+hop(12,36,152,52,'#ffccbc',['Ngoại đan','nấu trong lò'])+hop(176,36,152,52,'#c8e6c9',['Nội đan','luyện trong thân'])+c(170,108,'Cùng chữ, khác chỗ nhóm lửa',{a:'middle',s:11})),
+vong:svg(130,T('Trò biến màu của chu sa')+hop(8,40,96,44,'#ef9a9a',['Đá đỏ','chu sa'])+c(113,66,'→',{a:'middle'})+hop(122,40,96,44,'#cfd8dc',['Bạc lỏng','thuỷ ngân'])+c(227,66,'→',{a:'middle'})+hop(236,40,96,44,'#ef9a9a',['Lại đỏ','thêm lưu huỳnh'])+c(170,112,'Đẹp, và hơi bốc lên rất độc',{a:'middle',b:1,f:'#c62828'})),
+moc:svg(150,T('Mấy cái mốc')+[['144 trước CN','luật phạt làm vàng giả'],['133 trước CN','Lý Thiếu Quân khuyên vua'],['Cuối thế kỷ 2','sách Thái Thanh'],['Thế kỷ 7 tới 10','đời Đường, lúc rộ nhất']].map(function(d,i){return hop(10,30+i*29,112,24,'#fff59d',[d[0]])+c(132,46+i*29,d[1],{s:12})}).join('')),
+giaochi:svg(120,T('Vì sao nhìn về phương nam')+hop(10,38,140,46,'#bbdefb',['Cát Hồng','cần chu sa'])+c(170,64,'→',{a:'middle'})+hop(190,38,140,46,'#ffe0b2',['Giao Chỉ','nghe nói có chu sa'])+c(170,106,'Đời Đường cũng coi trọng Giao Châu',{a:'middle',s:11})),
+lo:svg(170,T('Bình kín đặt trên bếp')+"<path d='M110 70 Q170 28 230 70 Z' fill='#d7ccc8' stroke='#6d4c41' stroke-width='2'/><path d='M110 74 Q170 118 230 74 Z' fill='#d7ccc8' stroke='#6d4c41' stroke-width='2'/><rect x='104' y='68' width='132' height='8' rx='4' fill='#8d6e63'/>"+gach(130,102,118,136,'#5d4037',4)+gach(210,102,222,136,'#5d4037',4)+gach(170,106,170,136,'#5d4037',4)+"<path d='M150 140 Q158 118 166 140 Q174 116 182 140 Z' fill='#ff7043'/>"+c(244,76,'bùn trét kín',{s:11})+c(242,54,'hai bát úp nhau',{s:11})+c(170,160,'Nồi, chân đỡ, lửa liu riu nhiều ngày',{a:'middle',s:11})),
+doi:svg(110,T('Cặp đôi chủ lực')+hop(20,36,130,46,'#b0bec5',['Chì','hại não, máu'])+c(170,63,'+',{a:'middle',b:1})+hop(190,36,130,46,'#cfd8dc',['Thuỷ ngân','hại não, thận'])+c(170,102,'Đẹp trong sách, độc trong người',{a:'middle',s:11})),
+chotrang:svg(150,T('Phép thử của Nguỵ Bá Dương')+hop(100,30,140,30,'#fff',['Cho chó uống'],'#888')+hop(14,76,146,40,'#c8e6c9',['Chó bay','người uống được'])+hop(180,76,146,40,'#ffcdd2',['Chó chết','không được uống'])+gach(140,60,90,76)+gach(200,60,250,76)+c(170,138,'Chó chết. Thầy vẫn uống.',{a:'middle',b:1})),
+aide:svg(100,T('Tấn Ai Đế')+hop(20,34,300,36,'#ffe0b2',['Trị vì 361 tới 365, mất lúc 25 tuổi'])+c(170,88,'vì muốn khỏi già',{a:'middle',s:12})),
+duong:svg(170,T('Nối ngôi, nối thuốc')+[['Hiến Tông','820'],['Mục Tông','824'],['Vũ Tông','846'],['Tuyên Tông','859']].map(function(d,i){return hop(50,30+i*33,150,27,'#ffcc80',[d[0]])+c(214,48+i*33,'mất năm '+d[1])}).join('')),
+tile:svg(140,T('100 hoàng đế, mất vì gì?')+thanh(32,'Bệnh tự nhiên',66.4,66.4,'#90caf9','66,4')+thanh(56,'Bị giết',28.2,66.4,'#ef9a9a','28,2')+thanh(80,'Thuốc độc hại',3.3,66.4,'#ffb74d','3,3')+thanh(104,'Tự tử',2.1,66.4,'#b0bec5','2,1')+c(170,134,'Nghiên cứu năm 2006',{a:'middle',s:11})),
+docnguoc:svg(150,T('Cùng triệu chứng, hai cách đọc')+cot(28,'#ffebee','#c62828','Sách đan',['Ngứa, phù, nôn: thuốc đang xua bệnh'])+cot(84,'#e3f2fd','#1565c0','Bác sĩ hôm nay',['Ngứa, phù, nôn: ngộ độc, ngừng ngay'])),
+moi:svg(130,T('Miếng mồi tuần đầu')+"<path d='M30 90 Q80 30 130 50 Q200 80 310 112' fill='none' stroke='#e65100' stroke-width='3'/>"+gach(30,90,310,90,'#bbb',1)+c(96,34,'thấy bừng bừng',{a:'middle',s:11})+c(292,86,'mức cũ',{a:'middle',s:11})+c(190,120,'rồi đi xuống',{a:'middle',s:11})),
+thuocno:svg(120,T('Công thức cháy nhà')+['Lưu huỳnh','Hùng hoàng','Diêm tiêu','Mật'].map(function(d,i){return hop(8+i*82,34,78,30,'#fff176',[d])}).join('')+c(170,84,'↓',{a:'middle'})+c(170,106,'khói, lửa, cháy tay, cháy mặt, cháy nhà',{a:'middle',b:1,f:'#c62828'})),
+noidan:svg(110,T('Chữ giữ, nồi cất')+hop(10,36,140,44,'#ffccbc',['Lò, đỉnh, lửa','thật'])+c(170,62,'→',{a:'middle'})+hop(190,36,140,44,'#c8e6c9',['Lò, đỉnh, lửa','ví về hơi thở'])),
+lacduong:svg(130,T('Bình đồng Lạc Dương')+"<path d='M60 50 L100 50 L96 62 Q124 82 104 110 L56 110 Q36 82 64 62 Z' fill='#a5d6a7' stroke='#2e7d32' stroke-width='2'/>"+c(140,58,'khoảng 3,5 lít')+c(140,78,'mùi như rượu')+c(140,98,'diêm tiêu và phèn đá',{b:1})),
+chi100:svg(110,T('Chì trong máu (microgam/dl)')+thanh(36,'Mức chấp nhận',10,100,'#a5d6a7','dưới 10')+thanh(64,'Bé 3 tuổi',100,100,'#e57373','trên 100')+c(170,100,'Bệnh viện Nhi trung ương, tháng 4/2024',{a:'middle',s:11})),
+b1:svg(120,T('Nhãn cần có gì')+hop(90,30,160,76,'#fff',['Tên thuốc','thành phần','số đăng ký','nơi sản xuất'],'#2e7d32')),
+b2:svg(120,T('Câu trả lời đáng ngại')+hop(20,34,300,30,'#e3f2fd',['Uống vào mệt thì sao?'])+hop(20,74,300,30,'#ffcdd2',['“Mệt là thuốc đang ngấm.”']))
+};})();
