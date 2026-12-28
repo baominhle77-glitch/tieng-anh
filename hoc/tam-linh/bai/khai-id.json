@@ -637,5 +637,62 @@
  ],
  "loban": [
   "tlm43"
+ ],
+ "trabaton": [
+  "tlc0903"
+ ],
+ "nangluong": [
+  "tlb44"
+ ],
+ "gohuyet": [
+  "tlb47"
+ ],
+ "phale": [
+  "tlb48"
+ ],
+ "nhandien": [
+  "tlb49"
+ ],
+ "namcham": [
+  "tlm22"
+ ],
+ "noidan": [
+  "tlb69"
+ ],
+ "thantrong": [
+  "tlb70"
+ ],
+ "giaidoan": [
+  "tlb71"
+ ],
+ "tgmoi": [
+  "tlc1001"
+ ],
+ "noisinh": [
+  "tlc1002"
+ ],
+ "sieunhan": [
+  "tlm25"
+ ],
+ "traoluu": [
+  "tlm26"
+ ],
+ "tungoai": [
+  "tlc1003"
+ ],
+ "thaotung": [
+  "tlc1004"
+ ],
+ "sachphep": [
+  "tlk5"
+ ],
+ "solomon": [
+  "tlk6"
+ ],
+ "necro": [
+  "tlk7"
+ ],
+ "dungcu": [
+  "tlm52"
  ]
 }
