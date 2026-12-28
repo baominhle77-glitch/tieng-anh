@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Có người viết sẵn công thức làm nhẫn đồng giả vàng, dặn rõ là thợ cũng không nhận ra. Vì sao vài thế kỷ sau chuyện ấy thành đạo?",
  "noi": "Đây là bài đầu của môn giả kim thuật. Ta bắt đầu ở nơi còn giữ được giấy tờ: Ai Cập, thời người ở đó viết tiếng Hy Lạp.",
  "sau": "Khi các xưởng ở Ai Cập im dần, người Ả Rập dịch lại sách, cãi nhau dữ dội và đặt cho nó cái tên ta dùng tới nay. Đó là bài sau.",
- "tom": "Hai cuộn giấy cói, hơn 250 công thức, một bà thầy tên Maria với chiếc nồi cách thuỷ, một người đàn ông mơ thấy thầy tế bị luộc trong bàn thờ hình cái bát. Bài này đi từ xưởng nhuộm tới giấc mơ, chỉ ra chỗ nào là nghề, chỗ nào là niềm tin, và thử lại hôm nay thì cái gì chạy, cái gì không.",
+ "tom": "Hai cuộn giấy cói, hơn 250 công thức, một bà thầy tên Maria với chiếc nồi cách thuỷ, một người đàn ông mơ thấy thầy tế đứng trên bàn thờ hình cái bát. Bài này đi từ xưởng nhuộm tới giấc mơ, chỉ ra chỗ nào là nghề, chỗ nào là niềm tin, và thử lại hôm nay thì cái gì chạy, cái gì không.",
  "gap": [
   "Công thức ghi thẳng: để người ta không phát hiện ra.",
   "Một thứ nước đỏ như máu làm bạc hoá màu vàng.",
