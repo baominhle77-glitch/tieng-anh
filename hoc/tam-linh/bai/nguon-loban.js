@@ -1,0 +1,16 @@
+/* Đã mở và đọc 28/12/2026 */
+Object.assign(window.NGUON,{"loban_rowe":{"t":"Fengshui in the Lu Ban Jing ‘Divine Carpenter’s Classic’. Tyler J. Rowe. Đã đọc các phần chính.","u":"https://www.antique-chinese-furniture.com/blog/reasearchpdf/fengshui-in-the-lubanjing-divine-carpenters-classic/"},
+"loban_ruit":{"t":"Carpentry and Building in Late Imperial China: A Study of the Fifteenth-Century Carpenter’s Manual Lu Ban jing. Klaas Ruitenbeek, Brill. Mới đọc phần giới thiệu sách của nhà xuất bản.","u":"https://www.degruyterbrill.com/document/isbn/9789004487970/html"},
+"loban_groot":{"t":"The Religious System of China, tập 5, mục Sorcery by means of images. J. J. M. de Groot, 1907. Đã đọc tr. 908–910 trên bản quét.","u":"https://archive.org/details/in.ernet.dli.2015.69782"},
+"loban_dore5":{"t":"Researches into Chinese Superstitions, tập 5. Henry Doré. Đã đọc đoạn về Lỗ Ban và lễ thượng lương trên bản quét.","u":"https://archive.org/details/researchesintoch05dor"},
+"loban_dore2":{"t":"Researches into Chinese Superstitions, phần 1 tập 2. Henry Doré, bản tiếng Anh 1915. Đã xem mục lục và các bản hình.","u":"https://archive.org/details/researches-into-chinese-superstitions-1.2-1915.-en"},
+"loban_staro":{"t":"The Prince’s Wings: Possible Origin of the Tale Type and Its Early Chinese Variants. Aglaia Starostina, Journal of Ethnology and Folkloristics 15(1), 2021. Đã đọc các phần chính.","u":"https://ojs.utlib.ee/index.php/JEF/article/download/18838/13522/21968"},
+"loban_wiki":{"t":"Lu Ban. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Lu_Ban"},
+"loban_so":{"t":"Chinese sorcery scares. Wikipedia tiếng Anh, dựa nhiều vào sách Soulstealers của Philip Kuhn. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Chinese_sorcery_scares"},
+"loban_ren":{"t":"Construction of Chuandou Timber Houses in Southwest China: Technology and Community. Ren Congcong, Bian Ruchen, Li Simiao. Đã đọc các phần chính.","u":"https://dergipark.org.tr/en/download/article-file/1174511"},
+"loban_dong":{"t":"A human measure: structure, meaning and operation of the ‘Lu Ban’ foot-rule of the Dong carpenters. Kendra Schank Smith và cộng sự, Architectural Research Quarterly, 2013. Đã đọc tóm tắt.","u":"https://www.cambridge.org/core/journals/arq-architectural-research-quarterly/article/abs/human-measure-structure-meaning-and-operation-of-the-lu-ban-footrule-of-the-dong-carpenters/906BEC27C94AA7AE0A8BB79AE3D4947B"},
+"loban_thuoc":{"t":"Lu Ban’s Ruler. Bảo tàng Đồ gỗ Truyền thống Trấn Tĩnh, Thượng Hải, trên Google Arts & Culture. Đã đọc trang mô tả.","u":"https://artsandculture.google.com/asset/lu-ban-s-ruler-unknown/CQFb3G5U4umHNg"},
+"loban_dautu":{"t":"Nguồn gốc, ý nghĩa và cách sử dụng thước Lỗ Ban. Báo Đầu tư. Đã đọc bài.","u":"https://baodautu.vn/batdongsan/nguon-goc-y-nghia-va-cach-su-dung-thuoc-lo-ban-d45868.html"},
+"loban_qtm":{"t":"Thước Lỗ Ban là gì? Quantrimang.com. Đã đọc bài.","u":"https://quantrimang.com/cuoc-song/thuoc-lo-ban-175844"},
+"loban_thuat":{"t":"Amulets and the Marketplace. Vũ Hồng Thuật, Asian Ethnology 67(2), 2008. Đã đọc các phần chính.","u":"https://asianethnology.org/article/373/download"},
+"loban_toanthu":{"t":"Lỗ Ban toàn thư, bản in năm 1997, bản quét trên Internet Archive. Đã xem trang bìa, trang ghi nhà xuất bản và mục lục.","u":"https://archive.org/details/20260605_20260605_0631"}});
