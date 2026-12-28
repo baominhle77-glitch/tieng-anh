@@ -1,0 +1,31 @@
+/* Hình tự vẽ cho tla33 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function hop(x,y,w,h,n,ds,v){ds=[].concat(ds);var H=ds.length*15;return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='7' fill='"+n+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>"+ds.map(function(d,i){return c(x+w/2,y+h/2-H/2+12+i*15,d,{a:'middle',b:i==0?1:0,s:i==0?12:11})}).join('');}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,k,x,y,w,m){var r="";for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%k)*w)+"' y='"+(y+Math.floor(i/k)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+m(i)+"'/>";}return r;}
+function thanh(y,t,v,max,mau,nh){return c(12,y+11,t,{s:11})+"<rect x='130' y='"+y+"' width='"+(150*v/max)+"' height='14' rx='3' fill='"+mau+"'/>"+c(136+150*v/max,y+11,nh||v,{s:11,b:1});}
+function T(s){return c(170,20,s,{a:'middle',b:1,s:14});}
+function gach(x1,y1,x2,y2,m,w){return "<line x1='"+x1+"' y1='"+y1+"' x2='"+x2+"' y2='"+y2+"' stroke='"+(m||'#888')+"' stroke-width='"+(w||1.5)+"'/>";}
+window.HINH_THANSOKIEM={
+
+cach:svg(150,T('Phép thử năm 2017')+hop(20,32,300,30,'#bbdefb',['Danh sách Nobel 1901 tới 2010'])+c(170,76,'↓',{a:'middle'})+hop(20,80,300,30,'#fff59d',['Bỏ tổ chức, bỏ người đoạt hơn một giải'])+c(170,124,'↓',{a:'middle'})+c(170,143,'Còn 806 người, cộng ngày sinh',{a:'middle',b:1})),
+nobel:svg(200,T('806 người chia về chín số')+[92,75,98,82,89,98,90,88,94].map(function(v,i){return "<rect x='"+(18+i*35)+"' y='"+(165-v*1.2)+"' width='26' height='"+(v*1.2)+"' rx='3' fill='#90caf9'/>"+c(31+i*35,160-v*1.2,v,{a:'middle',s:11})+c(31+i*35,180,'số '+(i+1),{a:'middle',s:11})}).join('')+gach(12,165-89.56*1.2,328,165-89.56*1.2,'#c62828',1)+c(170,196,'Vạch đỏ: chia đều, 89,6 người',{a:'middle',s:11,f:'#c62828'})),
+nganh:svg(150,T('Sáu ngành, không ngành nào nghiêng')+[['Y',196],['Vật lý',186],['Hoá',155],['Văn',107],['Hoà bình',95],['Kinh tế',67]].map(function(d,i){return thanh(32+i*19,d[0],d[1],196,'#a5d6a7',d[1]+' người')}).join('')),
+israel:svg(130,T('81 người, đoán ai thuộc nhóm nào')+hop(14,36,150,44,'#ffccbc',['39 người','đã có chẩn đoán'])+hop(176,36,150,44,'#c8e6c9',['42 người','không có'])+c(170,104,'Đoán bằng số: ngang đoán bừa',{a:'middle',b:1,f:'#c62828'})),
+so7:svg(100,T('Số 7 đứng thứ mấy?')+[1,2,3,4,5,6,7,8,9].map(function(i){return hop(12+(i-1)*35,38,31,32,i==7?'#ef9a9a':'#eceff1',[i+''])}).join('')+c(237,88,'thứ bảy trên chín',{a:'middle',s:11,b:1})),
+haicach:svg(140,T('Sinh ngày 9/9/2009')+hop(10,34,156,60,'#fff59d',['Cộng từng chữ số','9+9+2+0+0+9 = 29','2+9 = 11'])+hop(174,34,156,60,'#bbdefb',['Rút năm trước','2009 → 11 → 2','9+9+2 = 20 → 2'])+c(170,118,'Cùng một em bé, hai con số',{a:'middle',b:1})),
+forer:svg(130,T('39 người, một tờ giấy')+hop(12,40,90,46,'#fff59d',['Một tờ','ở sạp báo'])+c(120,67,'→',{a:'middle'})+hop(138,40,90,46,'#bbdefb',['39 người','“riêng bạn”'])+c(246,67,'→',{a:'middle'})+hop(262,40,68,46,'#c8e6c9',['4,3 / 5','rất đúng'])+c(170,112,'Mỗi người tưởng tờ của mình là duy nhất',{a:'middle',s:11})),
+coluc:svg(110,T('Câu nào có thể sai?')+hop(10,34,156,48,'#ffccbc',['“Có lúc bạn dè dặt”','ai cũng đúng'])+hop(174,34,156,48,'#c8e6c9',['“Bạn sợ độ cao”','kiểm được'])+c(170,102,'Câu không thể sai thì cũng chẳng nói gì',{a:'middle',s:11})),
+bathu:svg(130,T('Ba thứ làm ta gật')+[['1','Viết riêng cho bạn'],['2','Người nói có thẩm quyền'],['3','Phần lớn là khen']].map(function(d,i){return hop(40,32+i*31,28,26,'#ce93d8',[d[0]])+hop(74,32+i*31,226,26,'#f3e5f5',[d[1]])}).join('')),
+hoi:svg(120,T('Hai cách hỏi')+hop(10,34,156,54,'#ffccbc',['Hỏi để được gật','“Con thích đi','chơi đúng không?”'])+hop(174,34,156,54,'#c8e6c9',['Hỏi để biết','“Con thích gì','nhất?”'])+c(170,108,'Cách bên trái luôn “trúng”',{a:'middle',s:11})),
+trunghop:svg(130,T('23 người trong một phòng')+o(23,12,53,34,20,function(i){return i==4||i==17?'#ef5350':'#90caf9'})+c(170,96,'Khoảng một nửa khả năng',{a:'middle',b:1})+c(170,114,'có hai người trùng ngày sinh',{a:'middle'})),
+nha:svg(130,T('Số nhà và giá bán')+hop(14,36,146,50,'#ffcdd2',['Tận cùng số 4','rẻ hơn 2,2%'])+hop(180,36,146,50,'#c8e6c9',['Tận cùng số 8','mắc hơn 2,5%'])+c(170,110,'Vancouver, khu đông cư dân gốc Hoa',{a:'middle',s:11})),
+tennghe:svg(120,T('Còn đang cãi nhau')+gach(20,60,320,60,'#888',3)+[['2002','có'],['2011','do yếu tố khác'],['2015','vẫn có']].map(function(d,i){return hop(8+i*110,40,104,42,['#c8e6c9','#ffcdd2','#c8e6c9'][i],d)}).join('')+c(170,106,'Tên giống nghề: có kéo thật không?',{a:'middle',s:11})),
+chonnganh:svg(130,T('Một lựa chọn bốn năm')+hop(20,34,300,30,'#e1bee7',['Phân vân: luật hay sư phạm?'])+hop(20,70,144,42,'#fff59d',['Hỏi con số','vài chục nghìn'])+hop(176,70,144,42,'#c8e6c9',['Đi học thử','một buổi'])),
+doichung:svg(130,T('Thiếu một nhóm thì chưa kiểm được')+hop(14,36,150,50,'#c8e6c9',['Nhóm đưa đúng số','thấy đúng?'])+hop(176,36,150,50,'#eceff1',['Nhóm đưa nhầm số','thấy đúng?'],'#c62828')+c(170,110,'Hai bên khen như nhau: số không góp gì',{a:'middle',s:11})),
+bangan:svg(120,T('Xếp đúng ngăn')+hop(8,36,104,50,'#c8e6c9',['Trò chơi','được'])+hop(118,36,104,50,'#c8e6c9',['Mở lời','được'])+hop(228,36,104,50,'#ffcdd2',['Quyết định','chưa có căn cứ'])+c(170,108,'Nghề, cưới, bệnh, tuyển người: ngăn thứ ba',{a:'middle',s:11})),
+b1:svg(110,T('Che số, đánh chữ')+['A','B','C','D','E','F','G','H','I'].map(function(d,i){return hop(12+i*35,38,31,40,'#fff59d',[d])}).join('')+c(170,98,'Một người giữ bảng đáp án',{a:'middle',s:11})),
+b2:svg(130,T('9 người chơi, đoán bừa trúng mấy?')+thanh(34,'0 người',34.6,39,'#b0bec5','35%')+thanh(54,'1 người',39,39,'#b0bec5','39%')+thanh(74,'2 hoặc 3 người',25.2,39,'#b0bec5','25%')+thanh(94,'4 trở lên',1.2,39,'#ef5350','khoảng 1%'))
+};})();

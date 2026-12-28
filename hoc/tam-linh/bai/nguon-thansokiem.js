@@ -1,0 +1,15 @@
+/* Đã mở và đọc 28/12/2026 */
+Object.assign(window.NGUON,{
+thansokiem_gen:{"t":"Genovese J. E. C. A Test of Numerology: Do Birth Numbers Predict Nobel Prize Winners? Journal of Articles in Support of the Null Hypothesis 13(2), 2017. Đã đọc phần mở đầu, cách làm, kết quả, bàn luận.","u":"https://www.jasnh.com/pdf/Vol13-No2-article2.pdf"},
+thansokiem_ske:{"t":"Skeptoid Podcast, tập 626 về thần số học. Đã đọc phần kể phép thử 2012 và 1993. Đây là nguồn kể lại, không phải báo cáo gốc của hai phép thử. Đọc qua bản trích, chưa đối chiếu từng chữ với trang gốc.","u":"https://skeptoid.com/episodes/626"},
+thansokiem_bar:{"t":"Barnum effect. Wikipedia tiếng Anh. Đã đọc toàn bài.","u":"https://en.wikipedia.org/wiki/Barnum_effect"},
+thansokiem_dic:{"t":"Dickson D. H., Kelly I. W. The “Barnum Effect” in Personality Assessment: A Review of the Literature. Psychological Reports 57, 1985. Đã đọc tóm tắt và vài đoạn. Đọc qua bản trích, chưa đối chiếu từng chữ với trang gốc.","u":"https://cortecs.org/wp-content/uploads/2014/12/the-barnum-effect-in-personality-assessment-a-review-of-the-literature.pdf"},
+thansokiem_sny:{"t":"Snyder M., Swann W. Hypothesis-testing processes in social interaction. Journal of Personality and Social Psychology, 1978. Mới đọc bản tóm tắt.","u":"https://experts.umn.edu/en/publications/hypothesis-testing-processes-in-social-interaction-2/"},
+thansokiem_dia:{"t":"Diaconis P., Mosteller F. Methods for Studying Coincidences. Journal of the American Statistical Association, 1989. Đã đọc các đoạn về mẫu lớn và ngày sinh. Đọc qua bản trích, chưa đối chiếu từng chữ với trang gốc.","u":"https://www.stat.berkeley.edu/users/aldous/157/Papers/diaconis_mosteller.pdf"},
+thansokiem_apo:{"t":"Apophenia. Wikipedia tiếng Anh. Đã đọc phần mở đầu.","u":"https://en.wikipedia.org/wiki/Apophenia"},
+thansokiem_ego:{"t":"Implicit egotism. Wikipedia tiếng Anh. Đã đọc toàn bài.","u":"https://en.wikipedia.org/wiki/Implicit_egotism"},
+thansokiem_sim:{"t":"Simonsohn U. Spurious? Name Similarity Effects (Implicit Egotism) in Marriage, Job, and Moving Decisions. Journal of Personality and Social Psychology 101(1), 2011. Mới đọc bản tóm tắt.","u":"https://repository.upenn.edu/oid_papers/233"},
+thansokiem_for:{"t":"Fortin N. M., Hill A. J., Huang J. Superstition in the Housing Market. Đại học British Columbia. Mới đọc bản tóm tắt.","u":"https://econ.cms.arts.ubc.ca/wp-content/uploads/sites/38/2013/05/pdf_paper_nicole-fortin-supersitition-housing-market.pdf"},
+thansokiem_tt:{"t":"Trọng Nhân, Ngọc Lân. Quá lo vì giới trẻ chọn ngành nghề theo... bói bài, thần số học. Tuổi Trẻ, 01/07/2024. Đã đọc toàn bài.","u":"https://tuoitre.vn/qua-lo-vi-gioi-tre-chon-nganh-nghe-theo-boi-bai-than-so-hoc-20240701092327235.htm"},
+thansokiem_gd:{"t":"Giải mã và thay đổi cuộc sống với nhân số học. Giáo dục Việt Nam, 04/11/2020. Đã đọc đoạn về sách và 500 trường hợp. Bài mang giọng giới thiệu sách. Đọc qua bản trích, chưa đối chiếu từng chữ với trang gốc.","u":"https://giaoduc.net.vn/giai-ma-va-thay-doi-cuoc-song-voi-nhan-so-hoc-post213442.gd"}
+});

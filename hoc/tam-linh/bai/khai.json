@@ -1,4 +1,8 @@
 {
+ "10": [
+  "giakimhylap",
+  "giakimhoigiao"
+ ],
  "11": [
   "thien",
   "thientong",
@@ -107,7 +111,8 @@
  "22": [
   "thansogoc",
   "thansotinh",
-  "thansohekhac"
+  "thansohekhac",
+  "thansokiem"
  ],
  "01": [
   "tuvi",
