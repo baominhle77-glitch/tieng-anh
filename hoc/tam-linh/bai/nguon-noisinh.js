@@ -1,0 +1,10 @@
+/* Đã mở và đọc 28/12/2026 */
+Object.assign(window.NGUON,{
+noisinh_huong25:{"t":"Đỗ Thị Thanh Hương. Hiện tượng thờ cúng Hồ Chí Minh: nhận diện và một vài nhận định. Nghiên cứu Tôn giáo số 2, 2025. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/126475/103808"},
+noisinh_mai25:{"t":"Nguyễn Ngọc Mai. Hiện tượng thờ Hồ Chí Minh ở Việt Nam hiện nay và vấn đề đặt ra. Nghiên cứu Tôn giáo số 2, 2025. Khảo sát 12 điện tại gia. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/126472/103806"},
+noisinh_hoang:{"t":"Chung Van Hoang. Following Uncle Hồ to save the nation: Empowerment, legitimacy, and nationalistic aspirations in a Vietnamese new religious movement. Journal of Southeast Asian Studies 47(2), 2016. Mới đọc bản tóm tắt.","u":"https://cambridge.org/core/journals/journal-of-southeast-asian-studies/article/following-uncle-ho-to-save-the-nation-empowerment-legitimacy-and-nationalistic-aspirations-in-a-vietnamese-new-religious-movement/B1877DEC1386B264F25042A0FBBEAC94"},
+noisinh_dac:{"t":"Lê Tâm Đắc. Mấy đặc điểm về các hiện tượng tôn giáo mới ở miền Bắc hiện nay. Nghiên cứu Tôn giáo số 4, 2015. Đã đọc các phần chính.","u":"https://thuvienhoasen.org/images/file/8UIEDicJ1QgQANx5/may-dac-diem-ve-cac-hien-tuong-ton-giao-moi-o-mien-bac-hien-nay.pdf"},
+noisinh_hai:{"t":"Đinh Hồng Hải. Maitreya Symbol in the New Religious Movements of East Asia: Long Hoa Di Lạc in Vietnam and Daesoon Jinrihoe in Korea. Journal of Daesoon Thought and the Religions of East Asia 4(2), 2025. Đã đọc các phần chính.","u":"https://www.accesson.kr/jdtrea/assets/pdf/55336/journal-4-2-13.pdf"},
+noisinh_loi:{"t":"Nguyễn Phú Lợi. Research on the Phenomenon of Dương Văn Mình. Religious Studies số 3 và 4, 2020. Đã đọc các phần chính.","u":"https://vjol.info.vn/nctg/article/download/86288/73417/"},
+noisinh_rfa:{"t":"Đài Á Châu Tự Do, 28/1/2022. Đạo Dương Văn Mình có là tà đạo như tuyên truyền của chính quyền? Nguồn mang góc nhìn phê phán nhà nước.","u":"https://www.rfa.org/vietnamese/in_depth/is-duong-van-minh-a-false-religion-like-the-government-s-propaganda-01282022141835.html"}
+});
