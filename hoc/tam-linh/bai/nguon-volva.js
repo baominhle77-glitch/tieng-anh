@@ -1,0 +1,7 @@
+/* Đã mở và đọc 28/12/2026 */
+Object.assign(window.NGUON,{"volva_erik":{"t":"Truyện Erik Đỏ, đoạn bà Thorbjörg, trong The Finding of Wineland the Good. Arthur Middleton Reeves dịch, 1895. Đã đọc đoạn này và chú thích trên bản quét.","u":"https://archive.org/details/findingwineland00reevgoog"},
+"volva_fyrkat":{"t":"A seeress from Fyrkat? Bảo tàng Quốc gia Đan Mạch. Đã đọc trang.","u":"https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/a-seeress-from-fyrkat"},
+"volva_gay":{"t":"The magic staffs of the Viking seeresses? Bảo tàng Quốc gia Đan Mạch. Đã đọc trang.","u":"https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-magic-staffs-of-the-seeresses/"},
+"volva_seidr":{"t":"Seiðr. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Sei%C3%B0r"},
+"volva_edda":{"t":"The Poetic Edda, Hávamál, phần các bài phép. Bản dịch và chú giải của Henry Adams Bellows. Đã đọc đoạn này trên bản quét.","u":"https://archive.org/details/the-poetic-edda"},
+"volva_nghile":{"t":"The role of ritual behaviour in anxiety reduction: Marathi religious practices in Mauritius. Lang, Krátký, Xygalatas, Philosophical Transactions of the Royal Society B, 2020. Đã đọc các phần chính.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7423266/"}});
