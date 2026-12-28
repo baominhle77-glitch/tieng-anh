@@ -1,0 +1,28 @@
+/* Hình tự vẽ cho tlb47 */
+(function(){
+function svg(h,b){return "<svg viewBox='0 0 340 "+h+"' xmlns='http://www.w3.org/2000/svg'><rect width='340' height='"+h+"' fill='#fff'/>"+b+"</svg>";}
+function c(x,y,s,o){o=o||{};return "<text x='"+x+"' y='"+y+"' font-size='"+(o.s||12)+"' fill='"+(o.f||"#222")+"' font-family='sans-serif'"+(o.a?" text-anchor='"+o.a+"'":"")+(o.b?" font-weight='bold'":"")+">"+s+"</text>";}
+function hop(x,y,w,h,n,ds,v){ds=[].concat(ds);var H=ds.length*15;return "<rect x='"+x+"' y='"+y+"' width='"+w+"' height='"+h+"' rx='7' fill='"+n+"'"+(v?" stroke='"+v+"' stroke-width='1.5'":"")+"/>"+ds.map(function(d,i){return c(x+w/2,y+h/2-H/2+12+i*15,d,{a:'middle',b:i==0?1:0,s:i==0?12:11})}).join('');}
+function cot(y,nen,vien,t,ds){return "<rect x='10' y='"+y+"' width='320' height='"+(26+ds.length*18)+"' rx='8' fill='"+nen+"' stroke='"+vien+"' stroke-width='1.5'/>"+c(20,y+18,t,{b:1,f:vien})+ds.map(function(d,i){return c(20,y+37+i*18,d)}).join('');}
+function o(n,k,x,y,w,m){var r="";for(var i=0;i<n;i++){r+="<rect x='"+(x+(i%k)*w)+"' y='"+(y+Math.floor(i/k)*w)+"' width='"+(w-2)+"' height='"+(w-2)+"' rx='1' fill='"+m(i)+"'/>";}return r;}
+function thanh(y,t,v,max,mau,nh){return c(12,y+11,t,{s:11})+"<rect x='130' y='"+y+"' width='"+(150*v/max)+"' height='14' rx='3' fill='"+mau+"'/>"+c(136+150*v/max,y+11,nh||v,{s:11,b:1});}
+function T(s){return c(170,20,s,{a:'middle',b:1,s:14});}
+function gach(x1,y1,x2,y2,m,w){return "<line x1='"+x1+"' y1='"+y1+"' x2='"+x2+"' y2='"+y2+"' stroke='"+(m||'#888')+"' stroke-width='"+(w||1.5)+"'/>";}
+window.HINH_GOHUYET={
+
+mary:svg(110,T('Một buổi, một câu chuyện')+hop(10,38,96,46,'#bbdefb',['Sợ nước','rất nặng'])+c(116,64,'→',{a:'middle'})+hop(126,38,88,46,'#fff59d',['Gõ dưới','mắt'])+c(224,64,'→',{a:'middle'})+hop(234,38,98,46,'#c8e6c9',['Hết sợ','theo lời kể'])),
+tft:svg(142,T('TFT: mỗi chuyện một mật khẩu')+[['Sợ độ cao','1, 5, 3, 8'],['Giận','4, 2, 7'],['Buồn','6, 1, 2, 5']].map(function(d,i){return hop(14,32+i*31,130,25,'#e1bee7',[d[0]])+c(160,49+i*31,'gõ theo thứ tự '+d[1])}).join('')+c(170,134,'số trong hình chỉ để ví dụ',{a:'middle',s:11})),
+gia:svg(110,T('Học phí bậc cao nhất')+thanh(36,'Năm 2000',100,105,'#ef9a9a','100.000 $')+thanh(64,'Về sau',5,105,'#ffcc80','5.000 $')+c(170,100,'kèm giấy cam kết giữ bí mật',{a:'middle',s:11})),
+craig:svg(110,T('Craig làm gọn')+hop(12,36,150,46,'#e1bee7',['TFT','mỗi chuyện một chuỗi'])+c(170,62,'→',{a:'middle'})+hop(180,36,150,46,'#c8e6c9',['EFT','một bài cho mọi chuyện'])),
+buoc:svg(130,T('Một vòng EFT')+['Chọn chuyện','Chấm 0–10','Nói, gõ','Chấm lại'].map(function(d,i){return hop(6+i*84,38,78,36,'#ffe0b2',[d])}).join('')+"<path d='M296 78 Q296 104 240 104 Q212 104 212 80' fill='none' stroke='#e65100' stroke-width='2'/>"+c(110,108,'còn cao thì làm thêm vòng nữa',{a:'middle',s:11})),
+cau:svg(130,T('Câu nói làm hai việc')+hop(20,32,300,32,'#fff59d',['“Dù tôi đang sợ chuyện này…”'])+hop(20,78,300,32,'#c8e6c9',['“…tôi vẫn chấp nhận mình.”'])+c(170,74,'gọi tên',{a:'middle',s:10})+c(170,122,'thôi mắng',{a:'middle',s:10})),
+hieuung:svg(140,T('Hiệu ứng theo phe ủng hộ')+thanh(32,'Mức “lớn”',0.8,3,'#b0bec5','0,8')+thanh(56,'Lo âu',1.23,3,'#90caf9','1,23')+thanh(80,'Trầm cảm',1.31,3,'#a5d6a7','1,31')+thanh(104,'Sang chấn',2.98,3,'#ffab91','2,98')+c(170,134,'2,98 lớn đến mức cần đo lại',{a:'middle',s:11})),
+bon:svg(150,T('119 sinh viên, bốn nhóm')+[['Gõ kiểu EFT','bớt sợ','#c8e6c9'],['Gõ giả','bớt sợ','#c8e6c9'],['Làm mẫu theo người khác','bớt sợ','#c8e6c9'],['Không làm gì','không bớt','#ffcdd2']].map(function(d,i){return hop(14,30+i*29,190,24,d[2],[d[0]])+c(216,46+i*29,d[1],{b:1})}).join('')),
+go:svg(120,T('Phần gõ thêm được bao nhiêu?')+gach(40,70,300,70,'#999',1.5)+gach(60,44,60,86,'#c62828',2)+c(60,102,'0: không có gì',{s:11,a:'middle'})+gach(60,58,286,58,'#1565c0',4)+"<circle cx='173' cy='58' r='7' fill='#1565c0'/>"+c(173,44,'0,47',{a:'middle',b:1})+c(286,84,'0,94',{a:'middle',s:11})),
+soai:svg(120,T('Thắng ai?')+hop(14,36,150,46,'#c8e6c9',['So với ngồi chờ','dễ thắng'])+hop(176,36,150,46,'#ffcc80',['So với cách khác','khó hơn nhiều'])+c(170,106,'Hỏi luôn: thắng ai?',{a:'middle',b:1})),
+phoinhiem:svg(120,T('Nhúng chân từng chút')+[1,2,3,4].map(function(n){return "<rect x='"+(30+(n-1)*72)+"' y='"+(90-n*13)+"' width='66' height='"+(n*13)+"' fill='"+['#e3f2fd','#bbdefb','#90caf9','#64b5f6'][n-1]+"'/>"}).join('')+c(170,110,'nghĩ tới nỗi sợ, ở nơi an toàn, từng chút',{a:'middle',s:11})),
+bantay:svg(110,T('Đầu và tay chia việc')+hop(14,36,150,46,'#ffcdd2',['Đầu','giữ chuyện đang sợ'])+hop(176,36,150,46,'#c8e6c9',['Tay','lo gõ đúng nhịp'])+c(170,102,'suy luận, chưa thử tách riêng',{a:'middle',s:11})),
+chuong:svg(120,T('Tắt chuông hay tắt lửa?')+hop(14,36,150,48,'#fff59d',['Nỗi lo','là cái chuông'])+hop(176,36,150,48,'#ffccbc',['Cục u, cơn đau ngực','là đám cháy'])+c(170,108,'Khám trước, trấn an sau',{a:'middle',b:1})),
+b1:svg(170,T('Các điểm hay gõ')+"<circle cx='110' cy='76' r='40' fill='#ffe0b2'/><rect x='80' y='116' width='60' height='44' rx='10' fill='#ffcc80'/>"+[[110,38],[98,64],[136,72],[122,82],[110,96],[110,110],[96,124],[78,146]].map(function(p,i){return "<circle cx='"+p[0]+"' cy='"+p[1]+"' r='7' fill='#c62828'/>"+c(p[0],p[1]+4,i+1,{a:'middle',s:9,f:'#fff',b:1})}).join('')+['1 đỉnh đầu','2 đầu lông mày','3 đuôi mắt','4 dưới mắt','5 dưới mũi','6 cằm','7 xương đòn','8 dưới nách'].map(function(d,i){return c(200,44+i*16,d,{s:11})}).join('')),
+b2:svg(110,T('Hai vòng để so')+hop(14,36,150,46,'#ffe0b2',['Vòng A','nói và gõ'])+hop(176,36,150,46,'#e3f2fd',['Vòng B','nói, tay để yên'])+c(170,102,'chấm trước và sau, cả hai lần',{a:'middle',s:11}))
+};})();
