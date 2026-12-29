@@ -1,0 +1,18 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+cungsao_dn1:{"t":"Kinh Phạm võng (Trường bộ 1), phần giới, đoạn kể các nghề đoán điềm. Trong: Dialogues of the Buddha, phần I, bản dịch T. W. Rhys Davids, 1899. Đã đọc nguyên văn bản dịch đoạn này.","u":"https://archive.org/details/in.ernet.dli.2015.148612"},
+cungsao_ja49:{"t":"Nakkhatta Jātaka (Chuyện tiền thân 49). Ancient Buddhist Texts. Đọc bằng công cụ đọc web.","u":"https://ancient-buddhist-texts.net/English-Texts/Jataka/049.htm"},
+cungsao_ds:{"t":"Kinh Dược Sư (Taishō 450), bản Hán của Huyền Trang, bản dịch tiếng Anh trên trang Lotus Underground. Đọc bằng công cụ đọc web, chưa so với chữ Hán.","u":"https://lotus-underground.super.site/resources/library/sutras/ratna-pitaka/medicine-buddha-sutra"},
+cungsao_ko5:{"t":"Kotyk, J. (2017). Buddhist Astrology and Astral Magic in the Tang Dynasty, chương 5. Luận án tiến sĩ, Đại học Leiden. Đọc bằng công cụ đọc web, phần lớn chương.","u":"https://scholarlypublications.universiteitleiden.nl/access/item%3A2942699/view"},
+cungsao_ko6:{"t":"Kotyk, J. (2017). Buddhist Astrology and Astral Magic in the Tang Dynasty, chương 6. Luận án tiến sĩ, Đại học Leiden. Đọc bằng công cụ đọc web.","u":"https://scholarlypublications.universiteitleiden.nl/access/item%3A2942700/download"},
+cungsao_bvh:{"t":"Báo Văn Hoá (17/2/2019). Biến tướng tục cúng sao giải hạn.","u":"https://baovanhoa.vn/doi-song-van-hoa/bien-tuong-tuc-cung-sao-giai-han-8850.html"},
+cungsao_gd14:{"t":"Giáo dục Việt Nam (14/2/2019). Làm điều ác sẽ gặp quả báo, giáo lý nhà Phật không cúng sao giải hạn.","u":"https://giaoduc.net.vn/van-hoa/lam-dieu-ac-se-gap-qua-bao-giao-ly-nha-phat-khong-cung-sao-giai-han-post195620.gd"},
+cungsao_cv33:{"t":"Giáo dục Việt Nam (2/2019). Giáo hội Phật giáo Việt Nam thông báo chính thức về việc “dâng sao giải hạn” (công văn 033/CV-HĐTS ngày 20/2/2019).","u":"https://giaoduc.net.vn/gdvn-post195837.gd"},
+cungsao_kp7:{"t":"Kệ Ngoài vách, Tirokuṭṭa (Tiểu tụng 7). Bản dịch tiếng Anh của Bhikkhu Sujato, SuttaCentral. Đọc bằng công cụ đọc web, lấy ý chính, chưa so từng chữ với bản Pāli.","u":"https://suttacentral.net/kp7/en/sujato"},
+cungsao_an10177:{"t":"Kinh Jāṇussoṇi (Tăng chi 10.177). Bản dịch tiếng Anh của Bhikkhu Sujato, SuttaCentral. Đọc bằng công cụ đọc web, lấy ý chính, chưa so từng chữ với bản Pāli.","u":"https://suttacentral.net/an10.177/en/sujato"},
+cungsao_nd:{"t":"Báo Nhân Dân (3/2019). Trụ trì chùa Ba Vàng đã vi phạm Hiến chương Giáo hội Phật giáo Việt Nam (thông báo 066/TB-HĐTS).","u":"https://nhandan.vn/ocop/tru-tri-chua-ba-vang-da-vi-pham-hien-chuong-giao-hoi-phat-giao-viet-nam-post353638.html"},
+cungsao_tt:{"t":"Tuổi Trẻ (27/3/2019). Sư Thích Trúc Thái Minh và chùa Ba Vàng làm tổn thương giáo hội, tăng đoàn.","u":"https://tuoitre.vn/su-thich-truc-thai-minh-va-chua-ba-vang-lam-ton-thuong-giao-hoi-tang-doan-20190327082302046.htm"},
+cungsao_cv16:{"t":"Tiền Phong (8/1/2020). Giáo hội khuyến cáo không dùng từ “dâng sao giải hạn”, “cắt oan gia trái chủ” (công văn 016/CV-HĐTS ngày 6/1/2020).","u":"https://tienphong.vn/giao-hoi-khuyen-cao-khong-dung-tu-dang-sao-giai-han-cat-oan-gia-trai-chu-post1162046.tpo"},
+cungsao_ks5:{"t":"Kinh Chuyển pháp luân (Tương ưng 56.11) và kinh Phân tích tám nhánh (Tương ưng 45.8). Trong: The Book of the Kindred Sayings, tập V, bản dịch F. L. Woodward, Pali Text Society. Đã đọc nguyên văn bản dịch hai bài này.","u":"https://archive.org/details/in.ernet.dli.2015.188923"},
+cungsao_plo:{"t":"Pháp Luật TP.HCM (2020). Dâng sao giải hạn: Đừng rơi vào “bẫy” mê tín.","u":"https://plo.vn/dang-sao-giai-han-dung-roi-vao-bay-me-tin-post558982.html"}
+});
