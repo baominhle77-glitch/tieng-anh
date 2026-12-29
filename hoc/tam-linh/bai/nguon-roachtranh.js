@@ -1,7 +1,7 @@
 /* Đã mở và đọc 29/12/2026 */
 Object.assign(window.NGUON,{
 roachtranh_hat:{"t":"Harrison, P. (2006). Vajracchedikā Prajñāpāramitā: A New English Translation. Đọc qua công cụ đọc web: lời dẫn, các mục 2–14, 26, 32.","u":"https://static1.squarespace.com/static/5c03ced75ffd204418037b7a/t/5c5306ce575d1f9230da8a6a/1548945103490/Diamond+Sutra-Paul+Harrison+tr.pdf"},
-roachtranh_wr:{"t":"Michael Roach. Wikipedia tiếng Anh, bản lưu 11/2026, kèm các báo mà trang ấy dẫn (New York Times 2008, 2012; Toronto Star 2011). Mới đọc trang Wikipedia, chưa mở từng bài báo.","u":"https://en.wikipedia.org/wiki/Michael_Roach"},
+roachtranh_wr:{"t":"Michael Roach. Wikipedia tiếng Anh, bản lưu 11/2026, kèm các báo mà trang ấy dẫn (New York Times 2008, 2012; Toronto Star 2011). Các trang New York Times và Toronto Star chặn công cụ đọc; đã đối chiếu thêm với NBC News, Rolling Stone, báo Princeton và thư của chính ông.","u":"https://en.wikipedia.org/wiki/Michael_Roach"},
 roachtranh_lar:{"t":"Larkin, G. (2000). Điểm sách The Diamond Cutter. Tạp chí Tricycle, số thu 2000. Đọc phần mở trên web.","u":"https://tricycle.org/magazine/diamond-cutter-0/"},
 roachtranh_bel:{"t":"Beliefnet (2000). Điểm sách The Diamond Cutter. Đã đọc.","u":"https://www.beliefnet.com/entertainment/2000/02/the-diamond-cutter-the-buddha-on-strategies-for-managing-your-business-and-your-life-by-michael-roac.aspx"},
 roachtranh_sob:{"t":"SoBrief. The Diamond Cutter: tóm tắt sách. Nguồn thứ cấp, đọc để biết các bài tập và lời chê của độc giả.","u":"https://sobrief-staging.onrender.com/books/the-diamond-cutter"},
@@ -11,5 +11,13 @@ roachtranh_lama:{"t":"Diamond Mountain (28/3/2003). Lamas’ Replies: thư trả
 roachtranh_cha:{"t":"Chapman, D. (6/7/2013). Getting tantra wrong: the Roach/McNally fiasco. Bài phê bình trên trang riêng của tác giả. Đã đọc.","u":"https://vividness.live/getting-tantra-wrong-the-roachmcnally-fiasco"},
 roachtranh_npr:{"t":"NPR (29/3/2015). Understanding the dark side of enlightenment on Diamond Mountain. Phỏng vấn nhà báo Scott Carney. Đã đọc.","u":"https://www.npr.org/2015/03/29/395849232/understanding-the-dark-side-of-enlightenment-on-diamond-mountain"},
 roachtranh_tuc:{"t":"Messina, I. (9/10/2003). The Buddha within. Tucson Weekly, phỏng vấn Michael Roach. Đã đọc.","u":"https://www.tucsonweekly.com/newsopinion/the-buddha-within-1074318/"},
-roachtranh_vns:{"t":"Viet Nam News Bizhub (13/6/2019). American leads relationship-building course in Ha Noi. Đã đọc.","u":"https://bizhub.vietnamnews.vn/american-leads-relationship-building-course-in-ha-noi-post306488.html"}
+roachtranh_vns:{"t":"Viet Nam News Bizhub (13/6/2019). American leads relationship-building course in Ha Noi. Đã đọc.","u":"https://bizhub.vietnamnews.vn/american-leads-relationship-building-course-in-ha-noi-post306488.html"},
+roachtranh_nbc:{"t":"NBC News (6/2012). Cult or spiritual retreat? Desert death deepens mystery. Đọc qua công cụ đọc web.","u":"https://www.nbcnews.com/id/wbna47701100"},
+roachtranh_roll:{"t":"Burleigh, N. (6/6/2013). Sex and Death on the Road to Nirvana. Rolling Stone. Đọc qua công cụ đọc web.","u":"https://www.rollingstone.com/culture/news/sex-and-death-on-the-road-to-nirvana-20130606"},
+roachtranh_pri:{"t":"The Daily Princetonian (10/2012). Roach ’75 runs Buddhist retreat in desert. Đọc qua công cụ đọc web.","u":"https://www.dailyprincetonian.com/article/2012/10/roach-75-runs-buddhist-retreat-in-desert"},
+roachtranh_ngo:{"t":"Roach, M. (26/4/2012). An Open Letter from Geshe Michael. Thư ngỏ của chính ông, bản chụp trên info-buddhism.com. Đọc qua công cụ đọc web.","u":"https://info-buddhism.com/PDF/An-Open-Letter-from-Geshe-Michael-Diamond-Mountain.pdf"},
+roachtranh_pvm:{"t":"Monkyi, T. (2003). Phỏng vấn Geshe Michael Roach và Christie McNally cho một tạp chí Phật giáo. Bản chụp trên info-buddhism.com. Đọc qua công cụ đọc web.","u":"https://www.info-buddhism.com/Geshe-Michael-Magazine-Interview.pdf"},
+roachtranh_ele:{"t":"Roach, M. (6/6/2012). Essays to answer questions from my friends. Elephant Journal. Lời của chính ông về việc học và thọ giới. Đọc qua công cụ đọc web.","u":"https://www.elephantjournal.com/2012/06/essays-to-answer-questions-from-my-friends-geshe-michael-roach/"},
+roachtranh_pw:{"t":"Publishers Weekly (31/1/2000). Điểm sách The Diamond Cutter. Đã đọc.","u":"https://publishersweekly.com/9780385497909"},
+roachtranh_spp:{"t":"Brussat, F. và M. A. Điểm sách The Diamond Cutter. Spirituality & Practice. Đã đọc.","u":"https://www.spiritualityandpractice.com/book-reviews/view/2161/the-diamond-cutter"}
 });
