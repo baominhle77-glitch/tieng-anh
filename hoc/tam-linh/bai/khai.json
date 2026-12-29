@@ -39,7 +39,10 @@
   "anquyet",
   "noidan",
   "thantrong",
-  "giaidoan"
+  "giaidoan",
+  "thienviet",
+  "langmai",
+  "mbsr"
  ],
  "12": [
   "reiki",
@@ -86,7 +89,8 @@
   "thaotung",
   "lehoi",
   "gioto",
-  "giong"
+  "giong",
+  "giaihan"
  ],
  "14": [
   "chamkate",
@@ -186,7 +190,9 @@
   "bahe",
   "pgvn",
   "nhantong",
-  "chanhung"
+  "chanhung",
+  "bangchung",
+  "hiendai"
  ],
  "19": [
   "matgiao",
@@ -253,7 +259,8 @@
   "chiemfox",
   "nhapbenh",
   "dongcotlab",
-  "banxoay"
+  "banxoay",
+  "truta"
  ],
  "08": [
   "buangai",
