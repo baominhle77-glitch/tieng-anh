@@ -1,0 +1,15 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+truta_dn32:{"t":"Kinh Āṭānāṭiya (Trường bộ 32). Trong: Dialogues of the Buddha, phần III, bản dịch T. W. và C. A. F. Rhys Davids, 1921. Đã đọc nguyên văn bản dịch, trừ phần kệ tên các vị thần.","u":"https://archive.org/details/DialoguesOfTheBuddha-Part3"},
+truta_kari:{"t":"Kariyawasam, A. G. S. Buddhist Ceremonies and Rituals of Sri Lanka. The Wheel 402, Buddhist Publication Society. Đã đọc nguyên văn các đoạn về tụng hộ trì, cúng đèn, lễ trừ tà.","u":"https://archive.org/download/bpscom/BPS%20COM.rar/BPS%20COM%2FWH%20WHEELS%2Fwh402_Kariawasam_Buddhist-Ceremonies-Rituals-Sri-Lanka.pdf"},
+truta_sanni:{"t":"Sanni Yakuma. Wikipedia tiếng Anh. Đọc bằng công cụ đọc web: mười tám quỷ bệnh, trình tự lễ, cách giải thích của các học giả. Nguồn tham khảo phụ.","u":"https://en.wikipedia.org/wiki/Sanni_Yakuma"},
+truta_sl3:{"t":"Religious Beliefs, Possession States, and Spirits: Three Case Studies from Sri Lanka (2012). Case Reports in Psychiatry. Đọc bằng công cụ đọc web: ba ca và kết luận.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3437272"},
+truta_chod:{"t":"Chöd. Wikipedia tiếng Anh. Đọc bằng công cụ đọc web: lời Machig Labdrön về quỷ và chấp ngã, dụng cụ. Nguồn tham khảo phụ.","u":"https://en.wikipedia.org/wiki/Ch%C3%B6d"},
+truta_kitsu:{"t":"Kitsunetsuki. Wikipedia tiếng Anh. Đọc bằng công cụ đọc web: triệu chứng, nghi lễ, các mốc, tổn thương do trừ tà, cách nhìn của thầy thuốc. Nguồn tham khảo phụ.","u":"https://en.wikipedia.org/wiki/Kitsunetsuki"},
+truta_iga:{"t":"Igarashi, K. J. (2012). The Development of Kaji Kito in Nichiren Shu Buddhism. Khoá luận danh dự, Wellesley College. Đọc bằng công cụ đọc web, phần lớn bài.","u":"https://www.500yojanas.org/The_Development_of_Kaji_Kito_in_Nichiren_Shu_Buddhism.pdf"},
+truta_pob:{"t":"Neurotic and psychotic states attributed to Thai “Phii Pob” spirit possession (1976). Australian and New Zealand Journal of Psychiatry 10(1A): 119–123. Chỉ đọc bản tóm tắt.","u":"https://pubmed.ncbi.nlm.nih.gov/7225/"},
+truta_ngh14:{"t":"Nguyen, H. (2014). Buddhism-based exorcism and spirit-calling as a form of healing for mental problems: Stories from Vietnam. Journal of Religion and Spirituality in Social Work 33(1): 33–48. Chỉ đọc bản tóm tắt.","u":"https://experts.umn.edu/en/publications/buddhism-based-exorcism-and-spirit-calling-as-a-form-of-healing-f/"},
+truta_sggp:{"t":"Sài Gòn Giải Phóng (22/3/2019). Việc “bắt ma” tại chùa Ba Vàng từng được báo cáo từ năm 2015. Đọc bằng công cụ đọc web.","u":"https://www.sggp.org.vn/viec-bat-ma-tai-chua-ba-vang-tung-duoc-bao-cao-tu-nam-2015-post512474.html"},
+truta_tt:{"t":"Tuổi Trẻ (27/3/2019). Sư Thích Trúc Thái Minh và chùa Ba Vàng làm tổn thương giáo hội, tăng đoàn.","u":"https://tuoitre.vn/su-thich-truc-thai-minh-va-chua-ba-vang-lam-ton-thuong-giao-hoi-tang-doan-20190327082302046.htm"},
+truta_nd:{"t":"Báo Nhân Dân (3/2019). Trụ trì chùa Ba Vàng đã vi phạm Hiến chương Giáo hội Phật giáo Việt Nam (thông báo 066/TB-HĐTS).","u":"https://nhandan.vn/ocop/tru-tri-chua-ba-vang-da-vi-pham-hien-chuong-giao-hoi-phat-giao-viet-nam-post353638.html"}
+});
