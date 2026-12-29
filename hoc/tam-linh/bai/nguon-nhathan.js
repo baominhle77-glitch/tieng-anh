@@ -1,0 +1,17 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+nhathan_shin:{"t":"Jōdo Shinshū. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: đời Thân Loan, tha lực, niệm Phật là tạ ơn, Liên Như, Bản Nguyện tự tách đôi.","u":"https://en.wikipedia.org/wiki/J%C5%8Ddo_Shinsh%C5%AB"},
+nhathan_nichi:{"t":"Nichiren. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: các mốc đời, Lập chính an quốc luận, hai lần lưu đày, lời công kích các tông.","u":"https://en.wikipedia.org/wiki/Nichiren"},
+nhathan_dogen:{"t":"Dōgen. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: các mốc đời, câu hỏi về bản giác, Như Tịnh, chỉ quán đả toạ, tu chứng nhất như.","u":"https://en.wikipedia.org/wiki/D%C5%8Dgen"},
+nhathan_tanni:{"t":"Tannishō. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: tác giả, thời điểm, câu nói về người ác, lời dặn của Liên Như.","u":"https://en.wikipedia.org/wiki/Tannish%C5%8D"},
+nhathan_nhat:{"t":"Buddhism in Japan. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: thời điểm truyền vào, Nại Lương, Tối Trừng, chế độ đàn gia, phá Phật thời Minh Trị, sư có vợ, tang lễ.","u":"https://en.wikipedia.org/wiki/Buddhism_in_Japan"},
+nhathan_han:{"t":"Korean Buddhism. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: truyền vào ba nước, Nguyên Hiểu, Tri Nột, Triều Tiên đàn áp, thời Nhật chiếm.","u":"https://en.wikipedia.org/wiki/Korean_Buddhism"},
+nhathan_seon:{"t":"Korean Seon. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: đốn ngộ tiệm tu, thoại đầu, Tính Triệt phản biện.","u":"https://en.wikipedia.org/wiki/Korean_Seon"},
+nhathan_jinul:{"t":"Jinul. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: năm sinh mất, hội Định Tuệ, chùa Tùng Quảng.","u":"https://en.wikipedia.org/wiki/Jinul"},
+nhathan_taego:{"t":"Taego Order. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: thành lập năm 1970, sư có vợ, ni.","u":"https://en.wikipedia.org/wiki/Taego_Order"},
+nhathan_jogye:{"t":"Jogye Order. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: các mốc 1941, 1954, 1962, 1970, số chùa, các vụ bê bối.","u":"https://en.wikipedia.org/wiki/Jogye_Order"},
+nhathan_tamtang:{"t":"Tripitaka Koreana. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: số ván, số chữ, niên đại khắc, chùa Hải Ấn, lỗi khắc.","u":"https://en.wikipedia.org/wiki/Tripitaka_Koreana"},
+nhathan_tgh:{"t":"Religion in South Korea. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: số liệu điều tra dân số 2005 và 2015.","u":"https://en.wikipedia.org/wiki/Religion_in_South_Korea"},
+nhathan_pew:{"t":"Pew Research Center (17/6/2024). Religion and Spirituality in East Asian Societies. Khảo sát 2023. Đã đọc qua công cụ đọc web có trích số.","u":"https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/"},
+nhathan_nip:{"t":"Nippon.com (2018). Japan’s Buddhist temples và Believe It or Not: Religious Adherents Outnumber People in Japan. Số của Cục Văn hoá Nhật, ngày 31/12/2016. Đã đọc qua công cụ đọc web có trích số.","u":"https://www.nippon.com/en/articles/-/17293"}
+});
