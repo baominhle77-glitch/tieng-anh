@@ -1,0 +1,18 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+roachkiem_con:{"t":"Conze, E. (1958). Buddhist Wisdom Books: The Diamond Sutra and the Heart Sutra. Đọc thẳng chữ quét của sách: lời dẫn, các mục 1–32 dùng trong bài và lời giải bài kệ cuối.","u":"https://archive.org/details/buddhist-wisdom-books-2"},
+roachkiem_buoc:{"t":"The Knowledge Base. The Four Steps to Make a Karmic Seed More Powerful (bài giảng Moscow, 2012). Đã đọc bài viết đi kèm.","u":"https://theknowledgebase.com/?p=3708"},
+roachkiem_bay:{"t":"7 principles of karma explained by Geshe Michael Roach. Trang quảng bá, đọc bản lưu; tên miền nay đã hết hạn.","u":"https://geshemichaelroach.info/7-principles-of-karma-explained-by-geshe-michael-roach-which-will-make-you-omnipotent/"},
+roachkiem_lar:{"t":"Larkin, G. (2000). Điểm sách The Diamond Cutter. Tạp chí Tricycle, số thu 2000. Đọc phần mở trên web.","u":"https://tricycle.org/magazine/diamond-cutter-0/"},
+roachkiem_sas:{"t":"Simon & Schuster. Diamond Cutter, 20th Anniversary Edition (2023). Lời giới thiệu của nhà xuất bản. Đã đọc.","u":"https://www.simonandschuster.ca/books/Diamond-Cutter-20th-Anniversary-Edition/Geshe-Michael-Roach/9781937114411"},
+roachkiem_vns:{"t":"Viet Nam News Bizhub (13/6/2019). American leads relationship-building course in Ha Noi. Đã đọc.","u":"https://bizhub.vietnamnews.vn/american-leads-relationship-building-course-in-ha-noi-post306488.html"},
+roachkiem_w19:{"t":"White, C., Norenzayan, A., Schaller, M. (2019). The Content and Correlates of Belief in Karma Across Cultures. Personality and Social Psychology Bulletin 45(8). Đọc qua công cụ đọc web.","u":"https://www2.psych.ubc.ca/~schaller/WhiteNorenzayanSchaller2019.pdf"},
+roachkiem_wn:{"t":"White, C., Norenzayan, A. Belief in Karma. Advances in Experimental Social Psychology. Đọc phần lớn bản thảo qua công cụ đọc web.","u":"https://www2.psych.ubc.ca/~ara/Manuscripts/White%20Norenzayan%20(forthcoming)%20Advances%20in%20Experimental%20Social%20Psychology.pdf"},
+roachkiem_ww:{"t":"PsyPost. How belief in karma shapes whom we choose to help. Tóm tắt nghiên cứu của C. White và A. Willard, Personality and Social Psychology Bulletin. Mới đọc bài tóm tắt.","u":"https://www.psypost.org/how-belief-in-karma-shapes-whom-we-choose-to-help/"},
+roachkiem_hk16:{"t":"Harkin, B. và cs. (2016). Does Monitoring Goal Progress Promote Goal Attainment? A Meta-Analysis of the Experimental Evidence. Mới đọc tóm tắt.","u":"https://eprints.whiterose.ac.uk/id/eprint/87431/"},
+roachkiem_fly:{"t":"Flynn, F. (2003). How Much Should I Help and How Often? Academy of Management Journal 46(5). Mới đọc tóm tắt trên trang Đại học Stanford.","u":"https://www.gsb.stanford.edu/index%2ephp/node/361336"},
+roachkiem_gra:{"t":"Grant, A. (2013). In the Company of Givers and Takers. Harvard Business Review. Đọc qua công cụ đọc web.","u":"https://www.jeffreydonenfeld.com/wp-content/uploads/2016/04/In-the-Company-of-Givers-and-Takers.pdf"},
+roachkiem_wkb:{"t":"Karma in Buddhism. Wikipedia tiếng Anh, bản lưu 12/2026. Đã đọc phần ý chí là nghiệp, kinh Sīvaka, các bộ phái, tranh luận hiện đại.","u":"https://en.wikipedia.org/wiki/Karma_in_Buddhism"},
+roachkiem_siv:{"t":"Sīvaka Sutta, Tương Ưng Bộ 36.21, bản dịch Thanissaro. Access to Insight.","u":"https://accesstoinsight.org/tipitaka/sn/sn36/sn36.021.than.html"},
+roachkiem_akn:{"t":"Aknin, L., Dunn, E., Whillans, A. (2022). The Emotional Rewards of Prosocial Spending Are Robust and Replicable in Large Samples. Current Directions in Psychological Science 31(6). Mới đọc tóm tắt.","u":"https://www.psychologicalscience.org/journals/current-directions/09637214221121100/"}
+});

@@ -1,0 +1,10 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+kimcang_con:{"t":"Conze, E. (1958). Buddhist Wisdom Books: The Diamond Sutra and the Heart Sutra. Đọc thẳng chữ quét của sách: lời dẫn, các mục 1–32 dùng trong bài và lời giải bài kệ cuối.","u":"https://archive.org/details/buddhist-wisdom-books-2"},
+kimcang_hat:{"t":"Harrison, P. (2006). Vajracchedikā Prajñāpāramitā: A New English Translation. Đọc qua công cụ đọc web: lời dẫn, các mục 2–14, 26, 32.","u":"https://static1.squarespace.com/static/5c03ced75ffd204418037b7a/t/5c5306ce575d1f9230da8a6a/1548945103490/Diamond+Sutra-Paul+Harrison+tr.pdf"},
+kimcang_tri:{"t":"Tricycle (27/8/2009). New Translation of the Diamond Sutra. Lời Paul Harrison về lỗi dịch chữ “không”. Đã đọc.","u":"https://tricycle.org/article/new-translation-diamond-sutra/"},
+kimcang_wds:{"t":"Diamond Sutra. Wikipedia tiếng Anh, bản lưu 12/2026. Đã đọc phần bản dịch, bản in năm 868, chú giải.","u":"https://en.wikipedia.org/wiki/Diamond_Sutra"},
+kimcang_tq:{"t":"Thích Trí Quang dịch giải. Kinh Kim Cương. Đọc phần đầu qua công cụ đọc web: tên kinh, các bản Hán, lối nói “tức phi, thị danh”.","u":"https://www.niemphat.vn/downloads/giang-kinh/kinh-kim-cang/kinh-kim-cuong-ht-tri-quang-dich.pdf"},
+kimcang_th:{"t":"Thích Thái Hòa. Kinh Kim Cang trong dòng lịch sử. Đọc phần đầu qua công cụ đọc web: các nhà chú giải, kinh ở Việt Nam.","u":"https://www.dieungu.org/images/file/kdRhc51G0QgQAFor/kinh-kim-cang-trong-dong-lich-su-thich-thai-hoa.pdf"},
+kimcang_prh:{"t":"Penguin Random House. The Diamond Cutter. Lời giới thiệu của nhà xuất bản. Đã đọc.","u":"https://penguinrandomhouse.com/books/155432/the-diamond-cutter-by-geshe-michael-roach-and-lama-christie-mcnally"}
+});
