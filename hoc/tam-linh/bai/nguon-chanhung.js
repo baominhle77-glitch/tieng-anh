@@ -1,0 +1,10 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+chanhung_sinh22:{"t":"Ninh Thị Sinh (2022). Phong trào chấn hưng Phật giáo ở Việt Nam giai đoạn nửa đầu thế kỷ XX: so sánh ba hội. Tạp chí Phát triển KH&CN, KHXH&NV 6(3). Đã đọc qua công cụ đọc web.","u":"https://ssh.vnuhcmjournal.com.vn/index.php/ssh/article/download/763/1169"},
+chanhung_cung20:{"t":"Lê Cung (2020). Hội An Nam Phật học và vị trí của Huế trong phong trào chấn hưng Phật giáo ở Việt Nam thế kỷ 20. Nghiên cứu Tôn giáo, số 10. Đã đọc qua công cụ đọc web.","u":"https://vjol.info.vn/rsr/article/download/85489/72669"},
+chanhung_mung23:{"t":"Dương Thanh Mừng (2023). Hoà thượng Trang Quảng Hưng với quá trình vận động, chấn hưng Phật giáo miền Trung. Nghiên cứu Tôn giáo, số 3, tr. 77–99. Đã đọc qua công cụ đọc web.","u":"https://vjol.info.vn/rsr/article/download/126037/103429"},
+chanhung_cris:{"t":"Buddhist crisis. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: lệnh cấm cờ, 8/5, năm yêu cầu, 3/6, 11/6, 16/6, 21/8, 1/11, phái đoàn Liên Hợp Quốc, các cách hiểu trái nhau.","u":"https://en.wikipedia.org/wiki/Buddhist_crisis"},
+chanhung_hue63:{"t":"Huế Phật Đản shootings. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: số người chết, chuyện cờ, hai giả thuyết về vụ nổ, phiên toà Đặng Sỹ.","u":"https://en.wikipedia.org/wiki/Hu%E1%BA%BF_Ph%E1%BA%ADt_%C4%90%E1%BA%A3n_shootings"},
+chanhung_tqd:{"t":"Thích Quảng Đức. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: năm sinh, đoàn 350 tăng ni, lá thư, trái tim ở chùa Xá Lợi, ảnh của Malcolm Browne.","u":"https://en.wikipedia.org/wiki/Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c"},
+chanhung_vnw:{"t":"Buddhism in Vietnam. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: các dòng thiền, các triều đại, phê bình Thiền uyển tập anh, chấn hưng, số liệu 2019 và Sách trắng, tu nhiều pháp.","u":"https://en.wikipedia.org/wiki/Buddhism_in_Vietnam"}
+});
