@@ -1006,5 +1006,20 @@
  ],
  "pmot": [
   "tls4"
+ ],
+ "phaia": [
+  "tls5"
+ ],
+ "phaib": [
+  "tls6"
+ ],
+ "phbabon": [
+  "tls7"
+ ],
+ "phnam": [
+  "tls8"
+ ],
+ "phsau": [
+  "tls9"
  ]
 }
