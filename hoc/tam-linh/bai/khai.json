@@ -45,7 +45,13 @@
   "mbsr",
   "truongsinh",
   "tmthien",
-  "thienan"
+  "thienan",
+  "thienjain",
+  "thiendao",
+  "thiendothai",
+  "dhikr",
+  "dichcankinh",
+  "luctu"
  ],
  "12": [
   "reiki",
@@ -97,7 +103,11 @@
   "viaba",
   "tranhcai",
   "amlich",
-  "tetta"
+  "tetta",
+  "viagieng",
+  "tetnho",
+  "vulan",
+  "cungmu"
  ],
  "14": [
   "chamkate",
@@ -158,6 +168,17 @@
   "kharia",
   "yoruba"
  ],
+ "17": [
+  "tuongmoi",
+  "neville",
+  "viet369",
+  "scripting",
+  "bangtamnhin",
+  "khangdinh",
+  "seed",
+  "woop",
+  "sosanh"
+ ],
  "18": [
   "duythuc",
   "nhanminh",
@@ -199,7 +220,11 @@
   "nhantong",
   "chanhung",
   "bangchung",
-  "hiendai"
+  "hiendai",
+  "haidieu",
+  "botdoi",
+  "gthieu",
+  "pmot"
  ],
  "19": [
   "matgiao",
@@ -207,7 +232,8 @@
   "mattongvn"
  ],
  "20": [
-  "ranhgioi"
+  "ranhgioi",
+  "luathapdan"
  ],
  "21": [
   "luanchung"
@@ -312,7 +338,12 @@
   "vodou",
   "aicap",
   "luongha",
-  "hyla"
+  "hyla",
+  "sihr",
+  "wafq",
+  "jinn",
+  "batchu",
+  "golem"
  ],
  "05": [
   "phongthuy"
