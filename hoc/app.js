@@ -33,7 +33,7 @@ document.getElementById('bA').onclick=function(){setFs(fs-1)};document.getElemen
 /* xáo thứ tự phương án cố định theo mã câu, để đáp án đúng không dồn một chỗ */
 function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=(h*16777619)>>>0}return h}
 function perm(key,n){var a=[],i;for(i=0;i<n;i++)a.push(i);var h=hash(key);for(i=n-1;i>0;i--){h=(h*1103515245+12345)>>>0;var j=h%(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
-function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';h+='<a href="#chuyende" class="'+(cur==='cd'?'on':'')+'">Chuyên đề</a>';h+='<a href="#tamlinh" class="'+(cur==='tamlinh'?'on':'')+'">Tâm linh</a><a href="#ykhoa" class="'+(cur==='ykhoa'?'on':'')+'">Y khoa</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#luyen/all" class="'+(cur==='luyen'?'on':'')+'">Luyện tập</a><a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
+function navHtml(cur){var h='<a href="#" class="'+(cur==='home'?'on':'')+'">Trang đầu</a>';h+='<a href="#tusach" class="'+(cur==='tusach'?'on':'')+'">Tủ sách</a>';h+='<a href="#chuyende" class="'+(cur==='cd'?'on':'')+'">Chuyên đề</a>';h+='<a href="#tamlinh" class="'+(cur==='tamlinh'?'on':'')+'">Tâm linh</a><a href="#ykhoa" class="'+(cur==='ykhoa'?'on':'')+'">Y khoa</a>';for(var k in MANG)h+='<a href="#mang/'+k+'" class="'+(cur===k?'on':'')+'">'+MANG[k]+'</a>';h+='<a href="#luyen/all" class="'+(cur==='luyen'?'on':'')+'">Luyện tập</a><a href="#nguon" class="'+(cur==='nguon'?'on':'')+'">Nguồn</a>';nav.innerHTML=h}
 function card(b){var r=readSet(),d=diem()[b.id];return '<a class="card" href="#bai/'+b.id+'"><b><span class="tag">'+(b.tl?mucT(b.tl).t:MANG[b.m])+'</span>'+esc(b.t)+(r[b.id]?'<span class="done"> ✓ đã đọc</span>':'')+(d&&b.lt?'<span class="sc"> · luyện tập '+d+'/'+b.lt.length+'</span>':'')+'</b><span>'+esc(b.tom||b.hoi||'')+'</span></a>'}
 function home(){navHtml('home');var r=readSet(),dm=diem(),nr=0,nd=0;B.forEach(function(b){if(r[b.id])nr++;if(dm[b.id]!=null)nd++});
 var h='<h1>Góc tự học của Nhi Đồng Nát: hệ thống, tâm lý, xã hội, triết học</h1>'+
@@ -41,7 +41,7 @@ var h='<h1>Góc tự học của Nhi Đồng Nát: hệ thống, tâm lý, xã h
 '<p class="mut">Bạn đã đọc '+nr+' bài và đã làm luyện tập '+nd+' bài trên máy này.</p>'+
 '<h2>Các mảng</h2>';
 for(var k in MANG){var bs=B.filter(function(b){return b.m===k});var c=bs.filter(function(b){return r[b.id]}).length;h+='<a class="card" href="#mang/'+k+'"><b class="big">'+MANG[k]+'</b><span>'+bs.length+' bài, đã đọc '+c+' bài</span></a>'}
-h+='<h2>Tâm linh</h2>'+TAMLINH.the()+'<h2>Y khoa</h2>'+YKHOA.the();
+h+='<h2>Tủ sách</h2>'+TUSACH.the()+'<h2>Tâm linh</h2>'+TAMLINH.the()+'<h2>Y khoa</h2>'+YKHOA.the();
 h+='<h2>Chuyên đề</h2><p class="mut">Mỗi chuyên đề là một chuỗi bài đọc theo thứ tự. Bấm vào để xem mục lục.</p>';CD.forEach(function(c){h+=cdCard(c)});
 h+='<h2>Luyện tập tổng hợp</h2><p>Mỗi lượt lấy ngẫu nhiên 10 câu hỏi trắc nghiệm từ các bài, làm xong được chấm điểm và xem giải thích.</p><div class="row"><a class="btn pri" href="#luyen/all">Trộn cả 4 mảng</a>';for(k in MANG)h+='<a class="btn" href="#luyen/'+k+'">'+MANG[k]+'</a>';h+='</div>'+
 '<h2>Cách đọc nhãn</h2>'+
@@ -173,7 +173,7 @@ bam=true;location.hash=chaVe(location.hash)}
 document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href^="#"]'):null;if(!a||a.getAttribute('data-n')||a.getAttribute('data-to'))return;if(a.getAttribute('href')===(location.hash||'#'))return;bam=true;clearTimeout(bamT);bamT=setTimeout(function(){bam=false},1500)},true);
 try{history.scrollRestoration='manual'}catch(e){}
 function route(){var h=hkey(location.hash);if(q.value&&h)q.value='';var p=h.split('/');
-if(p[0]==='bai')bai(p[1],p[2]);else if(p[0]==='tamlinh'){navHtml('tamlinh');TAMLINH.trang(m,p[1],p.slice(2).join('/'))}else if(p[0]==='ykhoa'){navHtml('ykhoa');YKHOA.trang(m,p[1])}else if(p[0]==='chuyende')chuyende();else if(p[0]==='cd')cdTrang(p[1]);else if(p[0]==='mang'&&MANG[p[1]])mang(p[1]);else if(p[0]==='luyen'&&(MANG[p[1]]||p[1]==='all'))luyen(p[1]);else if(p[0]==='nguon')nguon();else home()}
+if(p[0]==='bai')bai(p[1],p[2]);else if(p[0]==='tusach'){navHtml('tusach');TUSACH.trang(m)}else if(p[0]==='tamlinh'){navHtml('tamlinh');TAMLINH.trang(m,p[1],p.slice(2).join('/'))}else if(p[0]==='ykhoa'){navHtml('ykhoa');YKHOA.trang(m,p[1])}else if(p[0]==='chuyende')chuyende();else if(p[0]==='cd')cdTrang(p[1]);else if(p[0]==='mang'&&MANG[p[1]])mang(p[1]);else if(p[0]==='luyen'&&(MANG[p[1]]||p[1]==='all'))luyen(p[1]);else if(p[0]==='nguon')nguon();else home()}
 window.addEventListener('hashchange',function(e){var old=hkey((e.oldURL||'').split('#')[1]||''),cur=hkey(location.hash);POS[old]=window.scrollY||0;
 if(bam){ST.push(old);if(ST.length>200)ST=ST.slice(-200)}else{var i=ST.lastIndexOf(cur);if(i>=0)ST=ST.slice(0,i)}
 ssSet('hoc_st',ST);ssSet('hoc_pos',POS);var dung=bam;bam=false;route();window.scrollTo(0,dung?0:(POS[cur]||0))});
