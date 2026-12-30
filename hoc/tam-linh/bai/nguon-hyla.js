@@ -1,0 +1,15 @@
+/* Đã mở và đọc 31/12/2026 */
+Object.assign(window.NGUON,{"hyla_bangchi":{"t":"Curse tablet. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Curse_tablet"},
+"hyla_tomlin":{"t":"A prayer to the goddess. Phần dẫn luận Tabellae Sulis của R. S. O. Tomlin, trang Roman Inscriptions of Britain. Đọc qua các đoạn trích chính.","u":"https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess"},
+"hyla_mullen":{"t":"Cursing and curse tablets in the Roman West. Alex Mullen, The Journal of Roman Studies 116, 2026. Bài điểm ba cuốn sách mới. Đã đọc phần lớn bài.","u":"https://www.cambridge.org/core/product/F6EB452071D0E962A93611DD4305193B/core-reader"},
+"hyla_bath":{"t":"Bath curse tablets. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Bath_curse_tablets"},
+"hyla_basilia":{"t":"Tab.Sulis 97, bảng chì của Basilia. Roman Inscriptions of Britain. Đã đọc bản dịch và chú giải.","u":"https://romaninscriptionsofbritain.org/inscriptions/TabSulis97"},
+"hyla_docimedis":{"t":"Tab.Sulis 5, bảng chì của Docimedis. Roman Inscriptions of Britain. Đã đọc bản dịch và chú giải.","u":"https://romaninscriptionsofbritain.org/inscriptions/TabSulis5"},
+"hyla_pgm":{"t":"Greek Magical Papyri. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Greek_Magical_Papyri"},
+"hyla_louvre":{"t":"A Cursed Figurine. Brent Nongbri, 2023, về bộ hiện vật Louvre E 27145. Đã đọc bài.","u":"https://brentnongbri.com/2023/01/07/a-cursed-figurine/"},
+"hyla_magos":{"t":"Magic in the Greco-Roman world. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Magic_in_the_Greco-Roman_world"},
+"hyla_theoris":{"t":"Theoris of Lemnos. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Theoris_of_Lemnos"},
+"hyla_apuleius":{"t":"Apologia, bài tự bào chữa của Apuleius, bản dịch tiếng Anh, trang khoa Triết, Đại học Massachusetts Boston. Đã đọc phần lớn.","u":"https://www.faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Neoplatonism/Apologia%20Apuleii2.htm"},
+"hyla_sot":{"t":"Brit. 51.18, bùa chữ chống sốt cách nhật. Roman Inscriptions of Britain. Đã đọc bản dịch và chú giải.","u":"https://romaninscriptionsofbritain.org/inscriptions/Brit.51.18"},
+"hyla_abracadabra":{"t":"Abracadabra. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Abracadabra"},
+"hyla_abraxas":{"t":"Abraxas. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Abraxas"}});
