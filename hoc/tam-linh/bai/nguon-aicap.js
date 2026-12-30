@@ -1,0 +1,15 @@
+/* Đã mở và đọc 31/12/2026 */
+Object.assign(window.NGUON,{"aicap_bachkhoa":{"t":"Magic, Pharaonic Egypt. Mục từ bách khoa, kho lưu trữ Đại học Wales Trinity Saint David. Đọc qua các đoạn trích chính.","u":"https://repository.uwtsd.ac.uk/570/1/Magic%2C%20Pharaonic%20Egypt.pdf"},
+"aicap_heka":{"t":"Heka (god). Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Heka_(god)"},
+"aicap_metternich":{"t":"Magical Stela with Horus the Child (bia Metternich). Bảo tàng Metropolitan, hiện vật 546037. Đã đọc trang hiện vật.","u":"https://www.metmuseum.org/art/collection/search/546037"},
+"aicap_cippus":{"t":"Magical stela or cippus of Horus. Bảo tàng Metropolitan, hiện vật 545766. Đã đọc trang hiện vật.","u":"https://www.metmuseum.org/art/collection/search/545766"},
+"aicap_liverpool":{"t":"Horus cippi. Khoa Khảo cổ, Cổ điển và Ai Cập học, Đại học Liverpool, 2022. Đã đọc bài.","u":"https://liverpool.ac.uk/archaeology-classics-and-egyptology/blog/2022/horus-cippi"},
+"aicap_execration":{"t":"Execration texts. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Execration_texts"},
+"aicap_bua":{"t":"Ancient Egyptian Amulets. Bài tổng quan của Bảo tàng Metropolitan. Đọc qua các đoạn trích chính.","u":"https://www.metmuseum.org/essays/egyptian-amulets"},
+"aicap_isisra":{"t":"Isis and Ra. Digital Egypt, Đại học London (UCL): bản dịch truyện trên giấy cói Turin 1993. Đã đọc trang.","u":"https://www.ucl.ac.uk/museums-static/digitalegypt/literature/isisandra.html"},
+"aicap_haucung":{"t":"Harem conspiracy. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Harem_conspiracy"},
+"aicap_rollin":{"t":"Bản dịch giấy cói xử án Turin, Rollin và Lee, đăng lại trên trang khoa Triết, Đại học Massachusetts Boston. Đọc qua các đoạn trích chính.","u":"https://www.faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Neoplatonism/judicial_turin_papyrus.htm"},
+"aicap_ebers":{"t":"Ebers Papyrus. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Ebers_Papyrus"},
+"aicap_smith":{"t":"Edwin Smith Papyrus. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"},
+"aicap_luxor":{"t":"Toxicological and epidemiological studies of scorpion sting cases… in Luxor, Egypt. Abd El-Aziz và cộng sự, Toxicology Reports, 2019. Đã đọc phần kết quả; bài gốc có vài số trong bảng không khớp nhau.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6479097"},
+"aicap_hail":{"t":"Scorpion sting syndrome: epidemiology, clinical presentation and management of 2240 cases. Eastern Mediterranean Health Journal, WHO, 1997. Đã đọc phần kết quả.","u":"https://www.emro.who.int/emhj-volume-3-1997/volume-3-issue-1/article10.html"}});
