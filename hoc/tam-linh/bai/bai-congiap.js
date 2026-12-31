@@ -164,20 +164,14 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Người Trung Hoa xưa ngó lên trời thấy gì? Họ thấy bốn con thú khổng lồ nằm vòng quanh. Rồng xanh ở phương đông, Chim đỏ ở phương nam, Hổ trắng ở phương tây, Rùa đen quấn rắn ở phương bắc. Mỗi con canh một hướng, một mùa, một màu. Đình chùa, lăng mộ nhiều nơi vẫn chạm bốn con ấy. Đứng giữa sân mà biết hướng nào có con gì canh, đêm đi ngoài đồng chắc cũng bớt sợ.",
-   [
-    "congiap_tuong"
-   ],
+   "Người Trung Hoa xưa ngó lên trời thấy gì? Họ thấy bốn con thú khổng lồ nằm vòng quanh. Rồng xanh ở phương đông, Chim đỏ ở phương nam, Hổ trắng ở phương tây, Rùa đen quấn rắn ở phương bắc. Mỗi con canh một hướng, một mùa, một màu. Đình chùa, lăng mộ nhiều nơi vẫn chạm bốn con ấy. Đứng giữa sân mà biết hướng nào có con gì canh, đêm đi ngoài đồng chắc cũng bớt sợ.",["congiap_xuj","congiap_tuong"],
    {
     "svg": H.bonthu
    }
   ],
   [
    "BC",
-   "28 ngôi sao là gì? Là 28 trạm nghỉ của Mặt Trăng. Trăng đi trọn một vòng qua nền sao hết 27,32 ngày, nên chia đường ra 28 quãng thì mỗi đêm trăng ngủ chừng một quãng. Bốn con thú, mỗi con ôm bảy trạm. Bên Ấn cũng có 27 nhà trăng tương tự. Khác cung hoàng đạo Tây ở chỗ: cung Tây đo bước đi của Mặt Trời trong năm, 28 trạm đo bước của Mặt Trăng trong tháng.",
-   [
-    "congiap_tu"
-   ],
+   "28 ngôi sao là gì? Là 28 trạm nghỉ của Mặt Trăng. Trăng đi trọn một vòng qua nền sao hết 27,32 ngày, nên chia đường ra 28 quãng thì mỗi đêm trăng ngủ chừng một quãng. Bốn con thú, mỗi con ôm bảy trạm. Bên Ấn cũng có 27 nhà trăng tương tự. Khác cung hoàng đạo Tây ở chỗ: cung Tây đo bước đi của Mặt Trời trong năm, 28 trạm đo bước của Mặt Trăng trong tháng.",["congiap_xuj","congiap_tu"],
    {
     "svg": H.ngutram
    }
@@ -194,21 +188,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Con giáp thì từ đâu? Nhiều nguồn nối nó với Sao Mộc. Sao Mộc đi một vòng trời gần 12 năm, mỗi năm một quãng. Người xưa đặt tên 12 quãng ấy là Tý, Sửu, Dần, Mão. Rồi họ tưởng tượng một ngôi sao đứng đối diện Sao Mộc, gọi là Thái Tuế. Câu “năm nay phạm Thái Tuế” các bà hay nói là từ đó. Thành ra con giáp là cái đồng hồ 12 vạch, kim là hành tinh to nhất.",
-   [
-    "congiap_thaitue",
-    "congiap_canchi"
-   ],
+   "Con giáp thì từ đâu? Nhiều nguồn nối nó với Sao Mộc. Sao Mộc đi một vòng trời gần 12 năm, mỗi năm một quãng. Người xưa đặt tên 12 quãng ấy là Tý, Sửu, Dần, Mão. Rồi họ tưởng tượng một ngôi sao đứng đối diện Sao Mộc, gọi là Thái Tuế. Câu “năm nay phạm Thái Tuế” các bà hay nói là từ đó. Thành ra con giáp là cái đồng hồ 12 vạch, kim là hành tinh to nhất.",["congiap_loc","congiap_ngz","congiap_thaitue","congiap_canchi"],
    {
     "svg": H.saomoc
    }
   ],
   [
    "BC",
-   "Còn Giáp, Ất, Bính, Đinh? Đó là 10 can. Can và chi cùng bước, mỗi năm mỗi bên nhích một nấc. Giáp Tý, Ất Sửu, Bính Dần, cứ thế 60 năm mới gặp lại đúng cặp. Cách đếm này đã có trên xương bói thời Thương hơn ba nghìn năm trước, lúc đầu để đếm ngày. Dùng đếm năm thì muộn hơn, khoảng giữa thế kỷ 3 trước Công nguyên. Nạn đói Ất Dậu, Tết Mậu Thân, sử nhà mình cũng gọi tên bằng vòng ấy.",
-   [
-    "congiap_canchi"
-   ],
+   "Còn Giáp, Ất, Bính, Đinh? Đó là 10 can. Can và chi cùng bước, mỗi năm mỗi bên nhích một nấc. Giáp Tý, Ất Sửu, Bính Dần, cứ thế 60 năm mới gặp lại đúng cặp. Cách đếm này đã có trên xương bói thời Thương hơn ba nghìn năm trước, lúc đầu để đếm ngày. Dùng đếm năm thì muộn hơn, khoảng giữa thế kỷ 3 trước Công nguyên. Nạn đói Ất Dậu, Tết Mậu Thân, sử nhà mình cũng gọi tên bằng vòng ấy.",["congiap_bol","congiap_canchi"],
    {
     "svg": H.sauchuc
    }
@@ -225,40 +212,28 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sinh tháng Giêng dương lịch thì tuổi gì? Chỗ này hay cãi nhau. Có hai phe. Một phe đổi con giáp vào mùng một Tết. Phe kia đổi vào tiết Lập xuân, khoảng 4 tháng 2. Em bé sinh giữa hai mốc ấy thì tuổi theo phe này một con, theo phe kia một con. Nhà bạn gọi sao thì cứ gọi vậy. Đứa nhỏ vẫn bú sữa đúng giờ, bất kể người lớn đang bàn nó là Rắn hay Ngựa.",
-   [
-    "congiap_giap"
-   ],
+   "Sinh tháng Giêng dương lịch thì tuổi gì? Chỗ này hay cãi nhau. Có hai phe. Một phe đổi con giáp vào mùng một Tết. Phe kia đổi vào tiết Lập xuân, khoảng 4 tháng 2. Em bé sinh giữa hai mốc ấy thì tuổi theo phe này một con, theo phe kia một con. Nhà bạn gọi sao thì cứ gọi vậy. Đứa nhỏ vẫn bú sữa đúng giờ, bất kể người lớn đang bàn nó là Rắn hay Ngựa.",["congiap_pap","congiap_giap"],
    {
     "svg": H.haimoc
    }
   ],
   [
    "BC",
-   "Sao lại là chuột đứng đầu? Chuyện kể Ngọc Hoàng mở cuộc đua sang sông. Chuột ngồi nhờ lưng trâu, tới bờ nhảy xuống về nhất. Rồng về thứ năm vì dừng lại làm mưa cho một làng, rồi thổi hơi đẩy con thỏ vào bờ. Heo về chót vì đói bụng, ăn xong ngủ quên. Sử thì khô hơn: 12 chi có trước, con vật gán vào sau cho dễ nhớ. Nhưng con rồng về trễ vì lo cho người khác thì đáng thương hơn cả con về nhất.",
-   [
-    "congiap_giap"
-   ],
+   "Sao lại là chuột đứng đầu? Chuyện kể Ngọc Hoàng mở cuộc đua sang sông. Chuột ngồi nhờ lưng trâu, tới bờ nhảy xuống về nhất. Rồng về thứ năm vì dừng lại làm mưa cho một làng, rồi thổi hơi đẩy con thỏ vào bờ. Heo về chót vì đói bụng, ăn xong ngủ quên. Sử thì khô hơn: 12 chi có trước, con vật gán vào sau cho dễ nhớ. Nhưng con rồng về trễ vì lo cho người khác thì đáng thương hơn cả con về nhất.",["congiap_ngz","congiap_bol","congiap_giap"],
    {
     "svg": H.duasong
    }
   ],
   [
    "BC",
-   "Sao mình có mèo mà Trung Hoa có thỏ? Việt Nam thay thỏ bằng mèo, thay bò bằng trâu. Một cách giải thích hay được nhắc: chữ Mão đọc gần giống “mèo”. Cách khác: nhà nông quý con mèo giữ lúa. Người soạn chưa thấy bằng chứng chốt được cách nào. Có điều chắc là: một em bé sinh năm 2023 ở Hà Nội cầm tinh con mèo, sinh cùng giờ ở Bắc Kinh thì cầm tinh con thỏ. Tính nết em theo bản nào?",
-   [
-    "congiap_giap"
-   ],
+   "Sao mình có mèo mà Trung Hoa có thỏ? Việt Nam thay thỏ bằng mèo, thay bò bằng trâu. Một cách giải thích hay được nhắc: chữ Mão đọc gần giống “mèo”. Cách khác: nhà nông quý con mèo giữ lúa. Người soạn chưa thấy bằng chứng chốt được cách nào. Có điều chắc là: một em bé sinh năm 2023 ở Hà Nội cầm tinh con mèo, sinh cùng giờ ở Bắc Kinh thì cầm tinh con thỏ. Tính nết em theo bản nào?",["congiap_npr","congiap_giap"],
    {
     "svg": H.meotho
    }
   ],
   [
    "BC",
-   "Nước khác còn đổi gì nữa? Nhiều lắm. Kazakhstan thay rồng bằng ốc sên, và cũng có mèo thay thỏ như mình. Miền bắc Thái Lan xưa thay heo bằng voi. Người Mã Lai thay thỏ bằng con cheo cheo, thay heo bằng rùa. Người Mông Cổ xưa có con báo, con cá sấu. Mỗi nơi nhìn quanh nhà mình có con gì thì mời con nấy vào. Nhìn vậy mới thấy bầy thú kia kể về cánh đồng, thảo nguyên, bờ sông của người ta, nhiều hơn là kể về bầu trời.",
-   [
-    "congiap_giap"
-   ]
+   "Nước khác còn đổi gì nữa? Nhiều lắm. Kazakhstan thay rồng bằng ốc sên, và cũng có mèo thay thỏ như mình. Miền bắc Thái Lan xưa thay heo bằng voi. Người Mã Lai thay thỏ bằng con cheo cheo, thay heo bằng rùa. Người Mông Cổ xưa có con báo, con cá sấu. Mỗi nơi nhìn quanh nhà mình có con gì thì mời con nấy vào. Nhìn vậy mới thấy bầy thú kia kể về cánh đồng, thảo nguyên, bờ sông của người ta, nhiều hơn là kể về bầu trời.",["congiap_vam","congiap_giap"]
   ],
   [
    "BC",
@@ -430,17 +405,11 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "28 trạm sao theo vòng trăng 27,32 ngày, chia cho bốn con thú.",
-   [
-    "congiap_tu"
-   ]
+   "28 trạm sao theo vòng trăng 27,32 ngày, chia cho bốn con thú.",["congiap_xuj","congiap_tu"]
   ],
   [
    "BC",
-   "12 con giáp dựa trên vòng gần 12 năm của Sao Mộc.",
-   [
-    "congiap_thaitue"
-   ]
+   "12 con giáp dựa trên vòng gần 12 năm của Sao Mộc.",["congiap_ngz","congiap_thaitue"]
   ],
   [
    "BC",
