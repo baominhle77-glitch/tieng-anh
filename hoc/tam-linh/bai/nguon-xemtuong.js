@@ -1,8 +1,8 @@
 /* Đã mở và đọc 25/12/2026 */
 window.NGUON=window.NGUON||{};
 Object.assign(window.NGUON,{
-xemtuong_kohn:{"t":"Kohn, L. (1986). A Textbook of Physiognomy: The Tradition of the Shenxiang quanbian. Asian Folklore Studies, 45, 227–258. Đã đọc các phần chính.","u":"https://asianethnology.org/article/1431/download"},
-xemtuong_kohn2:{"t":"Kohn, L. (1988). Mirror of Auras: Chen Tuan on Physiognomy. Asian Folklore Studies, 47, 215–256. Đã đọc các phần chính.","u":"https://asianethnology.org/article/1317/download"},
+xemtuong_kohn:{"t":"Kohn, L. (1986). A Textbook of Physiognomy: The Tradition of the Shenxiang quanbian. Asian Folklore Studies, 45, 227–258. Đã đọc các phần chính.","u":"https://web.archive.org/web/20251206120702/https://asianethnology.org/article/1431/download"},
+xemtuong_kohn2:{"t":"Kohn, L. (1988). Mirror of Auras: Chen Tuan on Physiognomy. Asian Folklore Studies, 47, 215–256. Đã đọc các phần chính.","u":"https://web.archive.org/web/20251206082934/https://asianethnology.org/article/1317/download"},
 xemtuong_todorov:{"t":"Todorov, A. (2022). Why Reading Faces Is a Dangerous Game. Chicago Booth Review, 20/10/2022. Đã đọc cả bài.","u":"https://chicagobooth.edu/review/why-reading-faces-is-dangerous-game"},
 xemtuong_zeb:{"t":"Zebrowitz, L. A. (2017). First Impressions From Faces. Current Directions in Psychological Science, 26(3), 237–242. Đã đọc bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5473630"},
 xemtuong_over:{"t":"Over, H. và Cook, R. (2026). Understanding the role of cultural learning in the emergence of first impressions from facial appearance. European Review of Social Psychology. Đã đọc phần lớn bản thảo được nhận đăng.","u":"https://eprints.whiterose.ac.uk/id/eprint/235504/1/Over_and_Cook_ERSP_in_press.pdf"},

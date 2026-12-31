@@ -10,6 +10,6 @@ phongthuy_khanh:{"t":"Nguyễn Quốc Khánh (2025). Yếu tố phong thủy tro
 phongthuy_nhi:{"t":"Trần Thanh Nhị (2017). Kiểu nhân vật thầy địa lý trong văn xuôi tự sự trung đại Việt Nam. Tạp chí Khoa học Đại học Huế, 126(6A), 63–72. Đã đọc các phần chính trong bản đầy đủ.","u":"https://jos.hueuni.edu.vn/index.php/hujos-ssh/article/download/3743/131/11046"},
 phongthuy_taao:{"t":"Tả Ao. Wikipedia tiếng Việt. Đã đọc phần tiểu sử, tên thật và sách được gán cho ông.","u":"https://wikiwand.com/vi/articles/T%E1%BA%A3_Ao"},
 phongthuy_ngubinh:{"t":"Mount Ngự Bình. Wikipedia tiếng Anh. Đã đọc cả trang.","u":"https://en.wikipedia.org/wiki/Mount_Ng%E1%BB%B1_B%C3%ACnh"},
-phongthuy_iza:{"t":"Fortin, N., Hill, A. và Huang, J. (2013). How superstition affects house prices. Viện IZA. Khoảng 117.000 lượt bán nhà quanh Vancouver. Đã đọc bản tóm lược.","u":"https://newsroom.iza.org/en/archive/research/how-superstition-affects-house-prices"},
+phongthuy_iza:{"t":"Fortin, N., Hill, A. và Huang, J. (2013). How superstition affects house prices. Viện IZA. Khoảng 117.000 lượt bán nhà quanh Vancouver. Đã đọc bản tóm lược.","u":"https://web.archive.org/web/20251214041631/https://newsroom.iza.org/en/archive/research/how-superstition-affects-house-prices/"},
 phongthuy_stress:{"t":"Can feng shui lower stress? What the research on clutter actually shows. Bài báo tóm các nghiên cứu về nhà bừa bộn, hướng giường và một thử nghiệm phòng bệnh ảo năm 2024. Đã đọc cả bài.","u":"https://www.wsbtv.com/news/can-feng-shui-lower/IPIY6OU5J46TBAFD7ZOGXPNWJI/?outputType=amp"}
 });

@@ -535,7 +535,7 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Thập Dực biến sách bói thành sách tư tưởng. Thập Dực nghĩa là mười chiếc cánh, tức mười phần giải thích gắn thêm vào sách. Bách khoa Stanford xếp các phần này vào khoảng thế kỷ 5 đến thế kỷ 2 trước Công nguyên, và cho biết đến năm 135 trước Công nguyên chúng đã được gộp với phần kinh. Từ đây một quẻ không chỉ báo tốt xấu mà còn nói về trật tự của trời đất và con người. Truyền thống gán mười phần này cho Khổng Tử.",
+    "Thập Dực biến sách bói thành sách tư tưởng. Thập Dực nghĩa là mười chiếc cánh, tức mười phần giải thích gắn thêm vào sách. Bách khoa Stanford xếp các phần này vào khoảng thế kỷ 5 đến thế kỷ 2 trước Công nguyên, và cho biết đến năm 135 trước Công nguyên chúng đã được gộp với phần kinh. Từ đây một quẻ vừa báo tốt xấu vừa nói về trật tự của trời đất và con người. Truyền thống gán mười phần này cho Khổng Tử.",
     [
      "kinhdich_sep",
      "kinhdich_kinhvan"
@@ -3277,7 +3277,7 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Bước 10: đoán ngày ứng. Sách không chỉ nói được hay mất mà còn nói ngày. Vạch tĩnh thường ứng vào ngày cùng chi hoặc ngày xung với nó. Vạch động ứng vào ngày cùng chi hoặc ngày hợp. Vạch đang không thì ứng khi ra khỏi tuần, hoặc khi bị xung. Riêng chương về ngày ứng tôi đếm được hơn mười quy tắc như vậy, mỗi quy tắc mở thêm hai hay ba ngày có thể nhận là đúng.",
+    "Bước 10: đoán ngày ứng. Sách nói được hay mất, và nói cả ngày. Vạch tĩnh thường ứng vào ngày cùng chi hoặc ngày xung với nó. Vạch động ứng vào ngày cùng chi hoặc ngày hợp. Vạch đang không thì ứng khi ra khỏi tuần, hoặc khi bị xung. Riêng chương về ngày ứng tôi đếm được hơn mười quy tắc như vậy, mỗi quy tắc mở thêm hai hay ba ngày có thể nhận là đúng.",
     [
      "kinhdich_tangsan"
     ]

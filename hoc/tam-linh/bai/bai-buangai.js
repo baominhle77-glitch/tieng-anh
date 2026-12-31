@@ -246,7 +246,7 @@ t:"Ngải: cây thật là cây gì, lời đồn nói gì, thực vật học t
 hoi:"Những tên như ngải tượng, ngải hùm, ngải tím, nàng Quạt chỉ cây nào, và cây đó làm được gì thật?",
 noi:"Bài tlb7 đã thấy từ điển năm 1895 gọi ngải là “loại giống như nghệ”. Bài này lần theo từng tên để tìm cây.",
 sau:"Nhóm bài tiếp theo của môn này nói về bùa ngải Nam Bộ, bùa yêu và cách tự bảo vệ mình.",
-tom:"“Ngải” không phải một loài mà là một cái nhãn dán lên nhiều cây thuộc nhiều họ khác nhau: như họ Gừng, họ Thuỷ tiên, họ Tiết dê. Vài cây là vị thuốc dân gian, vài cây có chất độc. Phép lạ của chúng chưa ai chứng minh, còn chất độc thì đo được.",
+tom:"“Ngải” là một cái nhãn chung dán lên nhiều cây thuộc nhiều họ khác nhau: như họ Gừng, họ Thuỷ tiên, họ Tiết dê. Vài cây là vị thuốc dân gian, vài cây có chất độc. Phép lạ của chúng chưa ai chứng minh, còn chất độc thì đo được.",
 nhanh:["Ngải là cây có thật, bạn có thể đã trồng một hai cây trong vườn mà không biết.","Nhiều cây ngải là anh em của gừng và nghệ, có củ thơm.","Một số cây khác cũng bị gọi là ngải nhưng củ có chất độc, ăn vào nôn mửa.","Cùng một cây, đổi tên là được kể một phép khác, nên phép nằm trong lời kể chứ không nằm trong củ.","Thấy củ lạ được gọi là ngải thì chụp ảnh, tra cứu, và tuyệt đối không nếm thử."],
 sd:{g:"Ngải và cây thật",n:[
 {t:"Là gì",m:"giai:0",c:["Loại giống như nghệ",["Khác với ngải cứu","giai:1"]]},

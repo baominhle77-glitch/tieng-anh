@@ -1,7 +1,7 @@
 /* Đã mở và đọc 25/12/2026 */
 window.NGUON=window.NGUON||{};
 Object.assign(window.NGUON,{
-shaman_singh:{"t":"Singh, M. (2018). The cultural evolution of shamanism. Behavioral and Brain Sciences. Đã đọc phần lớn bản đầy đủ.","u":"https://coevolution.fas.harvard.edu/sites/projects.iq.harvard.edu/files/culture_cognition_coevol_lab/files/singh_-_2018_-_the_cultural_evolution_of_shamanism.pdf"},
+shaman_singh:{"t":"Singh, M. (2018). The cultural evolution of shamanism. Behavioral and Brain Sciences. Đã đọc phần lớn bản đầy đủ.","u":"https://doi.org/10.1017/S0140525X17001893"},
 shaman_hraf:{"t":"Vadala, J. (2019). Cross-Culturally Exploring the Concept of Shamanism. HRAF, Đại học Yale. Đã đọc cả bài.","u":"https://hraf.yale.edu/cross-culturally-exploring-the-concept-of-shamanism/"},
 shaman_wiki:{"t":"Shamanism. Wikipedia tiếng Anh. Đã đọc các mục gốc chữ, lịch sử tên gọi, định nghĩa và phê bình.","u":"https://en.wikipedia.org/wiki/Shamanism"},
 shaman_hove:{"t":"Hove, M. J. và cộng sự (2016). Brain Network Reconfiguration and Perceptual Decoupling During an Absorptive State of Consciousness. Cerebral Cortex. Đã đọc bản đầy đủ.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4898667"},
