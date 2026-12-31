@@ -20,7 +20,7 @@ thuoc:di('Một buổi sáng ở phòng thuốc Nam',['Phơi lá, chặt rễ','
 conso:thanh('Tịnh độ Cư sĩ, năm 2020',[['Lượt người bệnh',3.36,'3,36 triệu'],['Thang thuốc',14.0,'14 triệu']],'số do hội báo cáo, nhóm nghiên cứu dẫn lại'),
 ongtran:di('Đường ông Trần tới Long Sơn',['1885: theo thầy Ngô Lợi ở An Giang','1891: vượt biển, chừng 20 người','Khoảng 1900: tới đảo Long Sơn','1910 tới 1929: dựng Nhà Lớn','1935: ông mất']),
 tang:o('Cưới, tang ở Long Sơn',2,[['Cưới','mùng 1 hoặc 16 âm lịch'],['Tang','chôn trong 24 giờ'],['Xem ngày','không'],['Áo quan','một kiểu cho mọi nhà']],'đỡ tốn, đỡ so bì'),
-odd:di('Đời ông Đạo Dừa',['1910: sinh ở Bến Tre','1928 tới 1935: học hoá ở Pháp','1958: gửi thư phản đối, bị bắt','1963: lập đạo ở cồn Phụng','1971: ghi tên tranh cử','1990: mất']),
+odd:di('Đời ông Đạo Dừa',['1910: sinh ở Bến Tre','1928 tới 1935: học hoá ở Pháp','1958: gửi thư phản đối, bị bắt','1963: lập đạo ở cồn Phụng','Thời chiến: ghi tên tranh cử','1990: mất']),
 con:svg(180,dau('Sân chín rồng trên cồn Phụng')+"<ellipse cx='170' cy='105' rx='158' ry='56' fill='#bbdefb'/><ellipse cx='170' cy='105' rx='132' ry='40' fill='#dcedc8'/>"+[0,1,2,3,4,5,6,7,8].map(function(i){var x=58+i*28;return r(x-5,72,10,44,'#ffcc80','#ef6c00')+"<path d='M"+(x-5)+" 110 Q"+(x+9)+" 100 "+(x-5)+" 92 Q"+(x+9)+" 84 "+x+" 74' stroke='#c62828' stroke-width='2.5' fill='none'/>"}).join('')+c(170,136,'cồn giữa sông Tiền',{a:'middle',s:11})+c(170,174,'hình vẽ phác: chín cột, chín con rồng',{a:'middle',s:12})),
 bacau:o('Ba câu hỏi cho một nhóm',3,[['Việc chung?','làm mỗi ngày'],['Người thay?','khi trưởng nghỉ'],['Luật ngắn?','nói được ba câu']])
 };})();
