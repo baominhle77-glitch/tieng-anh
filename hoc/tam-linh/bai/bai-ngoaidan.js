@@ -172,10 +172,7 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Ngoại đan là gì? Là nấu khoáng vật, kim loại và vài thứ tự nhiên khác trong một cái nồi trét kín, mong ra viên thuốc uống vào thì không chết. Chữ ngoại là ở ngoài: ngoài thân mình, trong lò. Nó khác nội đan, tức luyện hơi thở, ý nghĩ ở trong người. Gọi cho dễ nhớ: ngoại đan cần bếp, nội đan cần chỗ ngồi. Một bên lỡ tay thì cháy nồi. Bên kia lỡ tay thì ngủ gật.",
-   [
-    "ngoaidan_wai"
-   ],
+   "Ngoại đan là gì? Là nấu khoáng vật, kim loại và vài thứ tự nhiên khác trong một cái nồi trét kín, mong ra viên thuốc uống vào thì không chết. Chữ ngoại là ở ngoài: ngoài thân mình, trong lò. Nó khác nội đan, tức luyện hơi thở, ý nghĩ ở trong người. Gọi cho dễ nhớ: ngoại đan cần bếp, nội đan cần chỗ ngồi. Một bên lỡ tay thì cháy nồi. Bên kia lỡ tay thì ngủ gật.",["ngoaidan_anu","ngoaidan_liu","ngoaidan_wai"],
    {
     "svg": H.trongngoai
    }
@@ -201,10 +198,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Chuyện này có từ khi nào? Lần đầu được sử sách ghi khá chắc là khoảng năm 133 trước Công nguyên. Lý Thiếu Quân khuyên Hán Vũ Đế làm vàng bằng giả kim. Điều hay là vàng ấy không để uống, mà để đúc chén đĩa. Ăn bằng bát đẹp thì sống lâu. Trước đó, năm 144 trước Công nguyên, triều đình đã có luật xử nặng việc đúc tiền trộm và làm vàng giả. Luật ra đời trước cả thuốc tiên, đủ biết ai là người tới trước.",
-   [
-    "ngoaidan_wai"
-   ],
+   "Chuyện này có từ khi nào? Lần đầu được sử sách ghi khá chắc là khoảng năm 133 trước Công nguyên. Lý Thiếu Quân khuyên Hán Vũ Đế làm vàng bằng giả kim. Điều hay là vàng ấy không để uống, mà để đúc chén đĩa. Ăn bằng bát đẹp thì sống lâu. Trước đó, năm 144 trước Công nguyên, triều đình đã có luật xử nặng việc đúc tiền trộm và làm vàng giả. Luật ra đời trước cả thuốc tiên, đủ biết ai là người tới trước.",["ngoaidan_hed","ngoaidan_wai"],
    {
     "svg": H.moc
    }
@@ -219,12 +213,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cát Hồng là ai mà bài nào cũng nhắc? Ông sinh năm 283, viết sách Bão Phác Tử, có hai chương về ngoại đan. Nhà sa sút, ông đi bán củi lấy tiền mua giấy bút chép sách. Trong sách có liệt kê 56 bài thuốc khoáng, trong đó 8 bài ghi là độc. Tức là ông biết có chất độc. Ông chỉ tin 48 bài còn lại hiền. Nhiều người giỏi vấp đúng chỗ ấy: thấy được cái nguy bên cạnh, không thấy cái nguy trên tay.",
-   [
-    "ngoaidan_geh",
-    "ngoaidan_wai",
-    "ngoaidan_ela"
-   ]
+   "Cát Hồng là ai mà bài nào cũng nhắc? Ông sinh năm 283, viết sách Bão Phác Tử, có hai chương về ngoại đan. Nhà sa sút, ông đi bán củi lấy tiền mua giấy bút chép sách. Trong sách có liệt kê 56 bài thuốc khoáng, trong đó 8 bài ghi là độc. Tức là ông biết có chất độc. Ông chỉ tin 48 bài còn lại hiền. Nhiều người giỏi vấp đúng chỗ ấy: thấy được cái nguy bên cạnh, không thấy cái nguy trên tay.",["ngoaidan_pre","ngoaidan_geh","ngoaidan_wai","ngoaidan_ela"]
   ],
   [
    "BC",
@@ -269,30 +258,21 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có ai thử thuốc trước khi uống không? Truyện về Nguỵ Bá Dương kể ông đưa viên thuốc cho con chó trắng, bảo: nó bay được thì người uống được, nó chết thì thôi. Chó chết. Ông vẫn uống, chết theo. Một học trò tin thầy, uống nốt. Hai người còn lại bỏ về. Truyện kể rằng sau đó thầy, trò và chó sống lại thành tiên. Chú ý chỗ này: phép thử đã nói không, nhưng câu chuyện được viết tiếp cho tới khi thành có.",
-   [
-    "ngoaidan_ela"
-   ],
+   "Có ai thử thuốc trước khi uống không? Truyện về Nguỵ Bá Dương kể ông đưa viên thuốc cho con chó trắng, bảo: nó bay được thì người uống được, nó chết thì thôi. Chó chết. Ông vẫn uống, chết theo. Một học trò tin thầy, uống nốt. Hai người còn lại bỏ về. Truyện kể rằng sau đó thầy, trò và chó sống lại thành tiên. Chú ý chỗ này: phép thử đã nói không, nhưng câu chuyện được viết tiếp cho tới khi thành có.",["ngoaidan_wby","ngoaidan_ela"],
    {
     "svg": H.chotrang
    }
   ],
   [
-   "BC",
-   "Vị vua nào mất sớm nhất vì thuốc này? Trong số được ghi rõ, có Tấn Ai Đế, trị vì năm 361 tới 365. Ông mất lúc hai mươi lăm tuổi, vì muốn khỏi già. Sách Tấn thư chép ông uống quá liều, rồi không còn biết chuyện gì quanh mình. Tần Thuỷ Hoàng, mất năm 210 trước Công nguyên, hay bị coi là người đầu tiên, nhưng đó là suy đoán về sau. Hai mươi lăm tuổi mà lo già thì thương hơn là đáng cười.",
-   [
-    "ngoaidan_ela"
-   ],
+   "GT",
+   "Vị vua nào mất sớm nhất vì thuốc này? Trong số được ghi rõ, có Tấn Ai Đế, trị vì năm 361 tới 365. Ông mất lúc hai mươi lăm tuổi, vì muốn khỏi già. Sách Tấn thư chép ông uống quá liều, rồi không còn biết chuyện gì quanh mình. Tần Thuỷ Hoàng, mất năm 210 trước Công nguyên, hay bị coi là người đầu tiên, nhưng đó là suy đoán về sau. Hai mươi lăm tuổi mà lo già thì thương hơn là đáng cười.",["ngoaidan_ela"],
    {
     "svg": H.aide
    }
   ],
   [
-   "BC",
-   "Có vua nào cẩn thận hơn không? Đạo Vũ Đế nhà Bắc Nguỵ cẩn thận theo kiểu của ông: bắt tử tù uống thử. Sách Nguỵ thư ghi nhiều người chết mà vẫn không có kết luận. Đây là điều rất nặng, và cần nói thẳng: người ta không được chọn. Thử thuốc ngày nay phải có người tự nguyện, có giải thích rủi ro, có người giám sát, chính vì lịch sử đầy những căn phòng như vậy. Không phải thủ tục rườm rà. Đó là lời xin lỗi được viết thành luật.",
-   [
-    "ngoaidan_ela"
-   ]
+   "GT",
+   "Có vua nào cẩn thận hơn không? Đạo Vũ Đế nhà Bắc Nguỵ cẩn thận theo kiểu của ông: bắt tử tù uống thử. Sách Nguỵ thư ghi nhiều người chết mà vẫn không có kết luận. Đây là điều rất nặng, và cần nói thẳng: người ta không được chọn. Thử thuốc ngày nay phải có người tự nguyện, có giải thích rủi ro, có người giám sát, chính vì lịch sử đầy những căn phòng như vậy. Không phải thủ tục rườm rà. Đó là lời xin lỗi được viết thành luật.",["ngoaidan_ela"]
   ],
   [
    "BC",
@@ -313,48 +293,33 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Vậy vua nào cũng chết vì tiên đan sao? Không. Một nghiên cứu năm 2006 tính các hoàng đế Trung Hoa thọ trung bình 41,3 tuổi. Nguyên nhân: bệnh tự nhiên 66,4 phần trăm, bị giết 28,2, thuốc độc hại 3,3, tự tử 2,1. Tức là cứ một trăm vua thì khoảng ba người. Bị giết còn nhiều gấp tám lần. Kể chuyện tiên đan thì hay, nhưng nghề làm vua nguy nhất vẫn là vì người thân. Cùng bảng ấy, nhà sư thọ trung bình 66,9.",
-   [
-    "ngoaidan_ela"
-   ],
+   "GT",
+   "Vậy vua nào cũng chết vì tiên đan sao? Không. Một nghiên cứu năm 2006 tính các hoàng đế Trung Hoa thọ trung bình 41,3 tuổi. Nguyên nhân: bệnh tự nhiên 66,4 phần trăm, bị giết 28,2, thuốc độc hại 3,3, tự tử 2,1. Tức là cứ một trăm vua thì khoảng ba người. Bị giết còn nhiều gấp tám lần. Kể chuyện tiên đan thì hay, nhưng nghề làm vua nguy nhất vẫn là vì người thân. Cùng bảng ấy, nhà sư thọ trung bình 66,9.",["ngoaidan_ela"],
    {
     "svg": H.tile
    }
   ],
   [
    "BC",
-   "Đau thế, sao không ai dừng? Vì sách bảo đau là tốt. Một sách đan tả: thấy ngứa như côn trùng bò, tay chân phù, ngửi đồ ăn là nôn, đi ngoài liên tục, đầu bụng đau dữ. Rồi kết luận: tất cả chỉ là bằng chứng thuốc đang xua bệnh ngầm. Nếu khó chịu quá thì tắm nóng, tắm lạnh, uống nước hành với tương. Đọc tới món hành với tương thì buồn cười. Đọc lại đoạn triệu chứng thì hết buồn cười.",
-   [
-    "ngoaidan_ela"
-   ],
+   "Đau thế, sao không ai dừng? Vì sách bảo đau là tốt. Một sách đan tả: thấy ngứa như côn trùng bò, tay chân phù, ngửi đồ ăn là nôn, đi ngoài liên tục, đầu bụng đau dữ. Rồi kết luận: tất cả chỉ là bằng chứng thuốc đang xua bệnh ngầm. Nếu khó chịu quá thì tắm nóng, tắm lạnh, uống nước hành với tương. Đọc tới món hành với tương thì buồn cười. Đọc lại đoạn triệu chứng thì hết buồn cười.",["ngoaidan_liu","ngoaidan_ela"],
    {
     "svg": H.docnguoc
    }
   ],
   [
    "BC",
-   "Có lúc nào thuốc làm người ta khoẻ thật không? Có thể có, lúc đầu. Các nhà nghiên cứu cho rằng vài chất như thạch tín, liều nhỏ, gây cảm giác bừng bừng, thèm ăn, ham muốn. Một người nuốt viên đầu tiên thấy phấn chấn thì đâu còn nghe ai can. Tác dụng ấy thành miếng mồi. Rất nhiều thứ có hại đi vào nhà ta theo cửa này: tuần đầu dễ chịu, và người bán luôn chụp ảnh ở tuần đầu.",
-   [
-    "ngoaidan_ela"
-   ],
+   "Có lúc nào thuốc làm người ta khoẻ thật không? Có thể có, lúc đầu. Các nhà nghiên cứu cho rằng vài chất như thạch tín, liều nhỏ, gây cảm giác bừng bừng, thèm ăn, ham muốn. Một người nuốt viên đầu tiên thấy phấn chấn thì đâu còn nghe ai can. Tác dụng ấy thành miếng mồi. Rất nhiều thứ có hại đi vào nhà ta theo cửa này: tuần đầu dễ chịu, và người bán luôn chụp ảnh ở tuần đầu.",["ngoaidan_liu","ngoaidan_ela"],
    {
     "svg": H.moi
    }
   ],
   [
-   "BC",
-   "Còn chuyện chết rồi mà xác không rữa? Người xưa coi đó là dấu đã thành tiên. Bà Đại phu nhân ở mộ Mã Vương Đôi, khai quật xong nhìn như mới mất một hai tuần, và trong người có lượng thuỷ ngân, chì cao bất thường. Nhưng mộ ấy cũng được chôn rất kín. Xác giữ được lâu là do cách chôn, có thể thêm chất độc, không phải người ấy còn sống ở đâu. Đẹp như ngủ và đang ngủ là hai việc.",
-   [
-    "ngoaidan_ela"
-   ]
+   "GT",
+   "Còn chuyện chết rồi mà xác không rữa? Người xưa coi đó là dấu đã thành tiên. Bà Đại phu nhân ở mộ Mã Vương Đôi, khai quật xong nhìn như mới mất một hai tuần, và trong người có lượng thuỷ ngân, chì cao bất thường. Nhưng mộ ấy cũng được chôn rất kín. Xác giữ được lâu là do cách chôn, có thể thêm chất độc, không phải người ấy còn sống ở đâu. Đẹp như ngủ và đang ngủ là hai việc.",["ngoaidan_ela"]
   ],
   [
    "BC",
-   "Có ích gì từ mấy cái lò ấy không? Có một thứ làm rung thế giới. Một sách đan, thường ghi khoảng năm 950, cảnh báo: có người nung lưu huỳnh, hùng hoàng, diêm tiêu với mật, khói lửa bùng lên, cháy tay, cháy mặt, cháy cả nhà. Đó là một trong những lời tả sớm về hỗn hợp kiểu thuốc nổ. Đi tìm thuốc không chết mà gặp thuốc nổ. Nhà văn mà bịa cốt truyện vậy, biên tập viên sẽ bảo lộ liễu quá.",
-   [
-    "ngoaidan_zhe"
-   ],
+   "Có ích gì từ mấy cái lò ấy không? Có một thứ làm rung thế giới. Một sách đan, có nơi ghi giữa thế kỷ 9, có nơi ghi khoảng năm 950, cảnh báo: có người nung lưu huỳnh, hùng hoàng, diêm tiêu với mật, khói lửa bùng lên, cháy tay, cháy mặt, cháy cả nhà. Đó là một trong những lời tả sớm về hỗn hợp kiểu thuốc nổ. Đi tìm thuốc không chết mà gặp thuốc nổ. Nhà văn mà bịa cốt truyện vậy, biên tập viên sẽ bảo lộ liễu quá.",["ngoaidan_mac","ngoaidan_zhe"],
    {
     "svg": H.thuocno
    }
@@ -488,31 +453,19 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Ngoại đan nấu khoáng vật để cầu trường sinh, mốc sử khá chắc đầu tiên khoảng năm 133 trước Công nguyên.",
-   [
-    "ngoaidan_wai"
-   ]
+   "Ngoại đan nấu khoáng vật để cầu trường sinh, mốc sử khá chắc đầu tiên khoảng năm 133 trước Công nguyên.",["ngoaidan_hed","ngoaidan_wai"]
   ],
   [
    "BC",
-   "Nhà Đường có ít nhất năm hoàng đế suy kiệt rồi mất vì thuốc này.",
-   [
-    "ngoaidan_ela"
-   ]
+   "Nhà Đường có ít nhất năm hoàng đế suy kiệt rồi mất vì thuốc này.",["ngoaidan_anu","ngoaidan_ela"]
   ],
   [
    "BC",
-   "Sách đan dạy đọc triệu chứng ngộ độc thành dấu hiệu hiệu nghiệm.",
-   [
-    "ngoaidan_ela"
-   ]
+   "Sách đan dạy đọc triệu chứng ngộ độc thành dấu hiệu hiệu nghiệm.",["ngoaidan_liu","ngoaidan_ela"]
   ],
   [
-   "BC",
-   "Tính trên mọi hoàng đế, chết vì thuốc chỉ khoảng 3,3 phần trăm.",
-   [
-    "ngoaidan_ela"
-   ]
+   "GT",
+   "Tính trên mọi hoàng đế, chết vì thuốc chỉ khoảng 3,3 phần trăm.",["ngoaidan_ela"]
   ],
   [
    "BC",
@@ -617,17 +570,11 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Sách đan coi cả triệu chứng nặng là bằng chứng thuốc tốt.",
-    [
-     "ngoaidan_ela"
-    ]
+    "Sách đan coi cả triệu chứng nặng là bằng chứng thuốc tốt.",["ngoaidan_liu","ngoaidan_ela"]
    ],
    [
     "BC",
-    "Chu sa, chì, thạch tín là chất độc, và triệu chứng tả trong sách khớp với ngộ độc các chất ấy.",
-    [
-     "ngoaidan_ela"
-    ]
+    "Chu sa, chì, thạch tín là chất độc, và triệu chứng tả trong sách khớp với ngộ độc các chất ấy.",["ngoaidan_liu","ngoaidan_ela"]
    ],
    [
     "BC",
@@ -646,10 +593,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Ở đây khoẻ lên thì tin, đau đi cũng tin.",
-    [
-     "ngoaidan_ela"
-    ]
+    "Ở đây khoẻ lên thì tin, đau đi cũng tin.",["ngoaidan_liu","ngoaidan_ela"]
    ],
    [
     "GT",
@@ -688,10 +632,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Lịch sử đã chạy phép thử này nhiều lần: các hoàng đế uống đan không ai sống mãi, nhiều người mất sớm.",
-    [
-     "ngoaidan_ela"
-    ]
+    "Lịch sử đã chạy phép thử này nhiều lần: các hoàng đế uống đan không ai sống mãi, nhiều người mất sớm.",["ngoaidan_anu","ngoaidan_ela"]
    ],
    [
     "BC",
@@ -714,7 +655,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ket": [
    [
     "GT",
-    "Ngoại đan không cho ai bất tử. Nó để lại kỹ thuật nung, chưng, lời cảnh báo sớm về thuốc nổ, và một bài học dùng được ngay hôm nay: khi mệt đi mà có người bảo đó là tốt, hãy ngừng và đi hỏi người thứ ba.",
+    "Ngoại đan không cho ai bất tử. Nó để lại kỹ thuật nung, chưng và lời cảnh báo sớm về thuốc nổ. Nó còn để lại một bài học dùng được ngay hôm nay: khi mệt đi mà có người bảo đó là tốt, hãy ngừng và đi hỏi người thứ ba.",
     [
      "ngoaidan_ela",
      "ngoaidan_zhe",
