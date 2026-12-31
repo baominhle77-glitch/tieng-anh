@@ -10,3 +10,7 @@ daithua_ze:{"t":"Nagatomo, S. Japanese Zen Buddhist Philosophy. Stanford Encyclo
 daithua_pu:{"t":"Müller, F. M. dịch (1894). The Larger Sukhâvatî-vyûha. Buddhist Mahâyâna Texts, Sacred Books of the East 49. Đọc bản quét.","u":"https://archive.org/details/buddhistmahy01asvauoft"},
 daithua_xz:{"t":"Wikipedia tiếng Anh. Xuanzang.","u":"https://en.wikipedia.org/wiki/Xuanzang"}
 });
+Object.assign(window.NGUON,{"daithua_jon":{"t":"Jones C. B. Mahāyāna. New Catholic Encyclopedia. Đã đối chiếu: nghĩa chiếc xe lớn, chữ xe nhỏ dùng để so sánh, thời gian đầu Công nguyên.","u":"https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mahayana"}});
+Object.assign(window.NGUON,{"daithua_cox":{"t":"Cox C. Mainstream Buddhist Schools. Encyclopedia of Buddhism. Đã đối chiếu: sư khác ý ở chung chùa, người theo Đại thừa dùng luật các phái cũ.","u":"https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mainstream-buddhist-schools"}});
+Object.assign(window.NGUON,{"daithua_iex":{"t":"Lee D. H. Xuanzang. Internet Encyclopedia of Philosophy. Đã đối chiếu: đi năm 629, về Trường An năm 645, mang 657 bộ.","u":"https://iep.utm.edu/xuanzang/"}});
+Object.assign(window.NGUON,{"daithua_pew":{"t":"Pew Research Center (2012). Global Religious Landscape: Buddhists. Đã đối chiếu: 488 triệu người năm 2010, Đại thừa đông nhất, Nam truyền thứ hai, Kim cương thừa ít nhất, không có số đếm chắc cho từng nhánh.","u":"https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-buddhist/"}});
