@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "“Sao Thuỷ lùi nên hỏng việc”. Một năm có mấy ngày Sao Thuỷ lùi?",
  "noi": "Bài trước đã dựng xong lá số bé Na. Giờ đọc nó, rồi cho các hành tinh chạy tiếp.",
  "sau": "Bài sau đặt cả môn lên bàn cân: người ta đã kiểm chiêm tinh bằng cách nào, kết quả ra sao.",
- "tom": "Bài dạy thứ tự đọc một lá số, cách xem quá cảnh, ý nghĩa của những lần “về chỗ cũ” như Thổ hồi vị ở tuổi 29, 30, chuyện Sao Thuỷ lùi kèm lịch thật năm 2027, và các nhánh khác: tiến trình, ghép đôi, chọn ngày, hỏi việc, xem bệnh. Mỗi chỗ đều chỉ ra câu nào kiểm được, câu nào không.",
+ "tom": "Bài dạy thứ tự đọc một lá số, cách xem quá cảnh, ý nghĩa của những lần “về chỗ cũ” như Thổ hồi vị ở tuổi 29, 30. Bài cũng nói chuyện Sao Thuỷ lùi kèm lịch thật năm 2027 và các nhánh khác: tiến trình, ghép đôi, chọn ngày, hỏi việc, xem bệnh. Mỗi chỗ đều chỉ ra câu nào kiểm được, câu nào không.",
  "gap": [
   "Năm 2027 Sao Thuỷ lùi ba lần, cộng lại chừng 67 ngày.",
   "Các hành tinh xa lùi tới hơn 40% thời gian.",
@@ -197,21 +197,15 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Quá cảnh là gì? Lá số thì đứng yên như tấm ảnh, còn hành tinh trên trời vẫn chạy. Quá cảnh là so vị trí hôm nay với tấm ảnh lúc sinh. Hôm nay Thổ đi ngang đúng chỗ Mặt Trăng của bạn thì gọi là Thổ quá cảnh Mặt Trăng. Người ta thường chỉ tính khi lệch không quá một độ. Đây là cách dự báo chính của chiêm tinh Tây, vì khỏi cần dựng lá số mới, chỉ cần lịch sao.",
-   [
-    "taydoc_tr"
-   ],
+   "GT",
+   "Quá cảnh là gì? Lá số thì đứng yên như tấm ảnh, còn hành tinh trên trời vẫn chạy. Quá cảnh là so vị trí hôm nay với tấm ảnh lúc sinh. Hôm nay Thổ đi ngang đúng chỗ Mặt Trăng của bạn thì gọi là Thổ quá cảnh Mặt Trăng. Người ta thường chỉ tính khi lệch không quá một độ. Đây là cách dự báo chính của chiêm tinh Tây, vì khỏi cần dựng lá số mới, chỉ cần lịch sao.",["taydoc_tr"],
    {
     "svg": H.quacanh
    }
   ],
   [
-   "BC",
-   "Hành tinh nào đáng để ý khi quá cảnh? Các vị chậm. Mặt Trăng lướt qua chỉ vài giờ, Mặt Trời, Thuỷ, Kim chừng một hai ngày, nhanh tới mức thầy sao thường bỏ qua. Mộc ở lại vài tháng. Thổ, Thiên Vương, Hải Vương, Diêm Vương có khi cả năm trở lên. Nghĩa thì gán sẵn: Mộc mở, Thổ siết, Thiên Vương đảo, Hải Vương mờ, Diêm Vương thay. Mộc là ông chú hào phóng, Thổ là cô giáo chủ nhiệm.",
-   [
-    "taydoc_tr"
-   ],
+   "GT",
+   "Hành tinh nào đáng để ý khi quá cảnh? Các vị chậm. Mặt Trăng lướt qua chỉ vài giờ, Mặt Trời, Thuỷ, Kim chừng một hai ngày, nhanh tới mức thầy sao thường bỏ qua. Mộc ở lại vài tháng. Thổ, Thiên Vương, Hải Vương, Diêm Vương có khi cả năm trở lên. Nghĩa thì gán sẵn: Mộc mở, Thổ siết, Thiên Vương đảo, Hải Vương mờ, Diêm Vương thay. Mộc là ông chú hào phóng, Thổ là cô giáo chủ nhiệm.",["taydoc_tr"],
    {
     "svg": H.nhanhcham2
    }
@@ -238,10 +232,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao Thuỷ lùi thật à? Không, nó vẫn chạy tới. Trái đất và Sao Thuỷ cùng chạy quanh Mặt Trời, vị trong chạy nhanh hơn. Lúc nó vượt mặt mình, mình thấy nó như trôi ngược trên nền sao. Giống khi ngồi tàu nhanh vượt tàu chậm, tàu kia trông như lùi. Các vị phía ngoài còn “lùi” hơn 40% thời gian. Nếu lùi là xui thì ngày nào cũng có vài vị đang xui giúp mình.",
-   [
-    "taydoc_tr"
-   ],
+   "Sao Thuỷ lùi thật à? Không, nó vẫn chạy tới. Trái đất và Sao Thuỷ cùng chạy quanh Mặt Trời, vị trong chạy nhanh hơn. Lúc nó vượt mặt mình, mình thấy nó như trôi ngược trên nền sao. Giống khi ngồi tàu nhanh vượt tàu chậm, tàu kia trông như lùi. Các vị phía ngoài còn “lùi” hơn 40% thời gian. Nếu lùi là xui thì ngày nào cũng có vài vị đang xui giúp mình.",["taydoc_pla","taydoc_tr"],
    {
     "svg": H.lui
    }
@@ -265,48 +256,27 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "“Một ngày bằng một năm” là nhánh nào? Là tiến trình. Muốn xem tuổi 30, người ta lấy bầu trời của ngày thứ 30 sau khi sinh. Một cách khác thì dịch cả lá số đi mỗi năm một độ. Vì sao một ngày lại bằng một năm? Không có phép đo nào nói thế, đó là ví von: trái đất quay một vòng thì giống Mặt Trời đi một vòng. Người ta bảo quá cảnh là chuyện bên ngoài ập tới, tiến trình là chuyện trong lòng chín dần.",
-   [
-    "taydoc_prog",
-    "taydoc_tr"
-   ]
+   "GT",
+   "“Một ngày bằng một năm” là nhánh nào? Là tiến trình. Muốn xem tuổi 30, người ta lấy bầu trời của ngày thứ 30 sau khi sinh. Một cách khác thì dịch cả lá số đi mỗi năm một độ. Vì sao một ngày lại bằng một năm? Không có phép đo nào nói thế, đó là ví von: trái đất quay một vòng thì giống Mặt Trời đi một vòng. Người ta bảo quá cảnh là chuyện bên ngoài ập tới, tiến trình là chuyện trong lòng chín dần.",["taydoc_prog","taydoc_tr"]
   ],
   [
    "BC",
-   "Ghép đôi thì xem gì? Chồng hai lá số lên nhau, kẻ góc giữa hành tinh của người này với người kia. Trăng của em cách Mặt Trời của anh 120 độ thì khen hợp. Cách khác là ghép hai lá số làm một, đọc như lá số của cuộc tình. Có người đã dò dữ liệu điều tra dân số của hơn 20 triệu người ở Anh và xứ Wales, xem cung nào hay cưới cung nào. Không thấy cặp nào nhiều hơn bình thường.",
-   [
-    "taydoc_hop",
-    "taydoc_hor",
-    "taydoc_sci"
-   ],
+   "Ghép đôi thì xem gì? Chồng hai lá số lên nhau, kẻ góc giữa hành tinh của người này với người kia. Trăng của em cách Mặt Trời của anh 120 độ thì khen hợp. Cách khác là ghép hai lá số làm một, đọc như lá số của cuộc tình. Có người đã dò dữ liệu điều tra dân số của hơn 20 triệu người ở Anh và xứ Wales, xem cung nào hay cưới cung nào. Không thấy cặp nào nhiều hơn bình thường.",["taydoc_voa","taydoc_hop","taydoc_hor","taydoc_sci"],
    {
     "svg": H.ghepdoi
    }
   ],
   [
    "BC",
-   "Còn chọn ngày và hỏi việc? Chọn ngày là tìm giờ trời đẹp để khởi sự: ngày xưa chủ yếu để ra trận, nay để cưới, để đi xa. Khá giống xem ngày của mình. Hỏi việc thì ngộ hơn: bạn hỏi “mèo tôi đi đâu”, thầy lập lá số cho đúng phút nghe câu hỏi rồi đọc trên đó. Khỏi cần giờ sinh. Cả hai nhánh có từ xưa, thời Trung cổ người ta dùng rất nhiều.",
-   [
-    "taydoc_chon",
-    "taydoc_hoi",
-    "taydoc_hist"
-   ]
+   "Còn chọn ngày và hỏi việc? Chọn ngày là tìm giờ trời đẹp để khởi sự: ngày xưa chủ yếu để ra trận, nay để cưới, để đi xa. Khá giống xem ngày của mình. Hỏi việc thì ngộ hơn: bạn hỏi “mèo tôi đi đâu”, thầy lập lá số cho đúng phút nghe câu hỏi rồi đọc trên đó. Khỏi cần giờ sinh. Cả hai nhánh có từ xưa, thời Trung cổ người ta dùng rất nhiều.",["taydoc_gal","taydoc_chon","taydoc_hoi","taydoc_hist"]
   ],
   [
    "BC",
-   "Có xem bệnh nữa hả? Có, từng rất thịnh. Mỗi cung giữ một phần thân: Bạch Dương ở đầu, Song Ngư ở bàn chân. Bác sĩ châu Âu xưa nhìn hình ấy cộng với Mặt Trăng để chọn ngày mổ, ngày trích máu. Sau thế kỷ 17 thì tàn. Trong lịch sử nó là bước đi của y học, còn bây giờ thì không có cơ sở nào. Đau thì đi khám, đừng chờ Trăng ra khỏi cung nào hết.",
-   [
-    "taydoc_yhoc",
-    "taydoc_hist"
-   ]
+   "Có xem bệnh nữa hả? Có, từng rất thịnh. Mỗi cung giữ một phần thân: Bạch Dương ở đầu, Song Ngư ở bàn chân. Bác sĩ châu Âu xưa nhìn hình ấy cộng với Mặt Trăng để chọn ngày mổ, ngày trích máu. Sau thế kỷ 17 thì tàn. Trong lịch sử nó là bước đi của y học, còn bây giờ thì không có cơ sở nào. Đau thì đi khám, đừng chờ Trăng ra khỏi cung nào hết.",["taydoc_cam","taydoc_gal","taydoc_yhoc","taydoc_hist"]
   ],
   [
    "BC",
-   "Thầy sao bây giờ có đoán sự việc không? Phần lớn nói không. Họ bảo chỉ báo xu hướng, còn lựa chọn là ở bạn. Nghe tử tế và khiêm tốn. Người phản biện thì chỉ ra mặt kia: nói xu hướng thì không bao giờ bị bắt lỗi. “Giai đoạn thử thách” hợp với người mất việc, cũng hợp với người mới được thăng chức. Cả hai đều có lý, nên mình phải biết mình đang mua gì: một cuộc trò chuyện, hay một lời báo trước.",
-   [
-    "taydoc_tr"
-   ],
+   "Thầy sao bây giờ có đoán sự việc không? Phần lớn nói không. Họ bảo chỉ báo xu hướng, còn lựa chọn là ở bạn. Nghe tử tế và khiêm tốn. Người phản biện thì chỉ ra mặt kia: nói xu hướng thì không bao giờ bị bắt lỗi. “Giai đoạn thử thách” hợp với người mất việc, cũng hợp với người mới được thăng chức. Cả hai đều có lý, nên mình phải biết mình đang mua gì: một cuộc trò chuyện, hay một lời báo trước.",["taydoc_gal","taydoc_tr"],
    {
     "svg": H.xuhuong
    }
@@ -430,18 +400,12 @@ window.BAI=(window.BAI||[]).concat([{
  ],
  "y": [
   [
-   "BC",
-   "Quá cảnh thường tính khi lệch không quá một độ, nhấn vào các hành tinh chậm.",
-   [
-    "taydoc_tr"
-   ]
+   "GT",
+   "Quá cảnh thường tính khi lệch không quá một độ, nhấn vào các hành tinh chậm.",["taydoc_tr"]
   ],
   [
-   "BC",
-   "Mộc về chỗ cũ mỗi chừng 12 năm, Thổ mỗi chừng 30 năm.",
-   [
-    "taydoc_tr"
-   ]
+   "GT",
+   "Mộc về chỗ cũ mỗi chừng 12 năm, Thổ mỗi chừng 30 năm.",["taydoc_tr"]
   ],
   [
    "BC",
@@ -453,17 +417,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Dữ liệu hơn 20 triệu người không cho thấy cung nào hay cưới cung nào.",
-   [
-    "taydoc_sci"
-   ]
+   "Dữ liệu hơn 20 triệu người không cho thấy cung nào hay cưới cung nào.",["taydoc_voa","taydoc_sci"]
   ],
   [
    "BC",
-   "Chiêm tinh hiện đại phần lớn chỉ nói xu hướng, nên khó kiểm.",
-   [
-    "taydoc_tr"
-   ]
+   "Chiêm tinh hiện đại phần lớn chỉ nói xu hướng, nên khó kiểm.",["taydoc_gal","taydoc_tr"]
   ]
  ],
  "vd": [
@@ -567,11 +525,8 @@ window.BAI=(window.BAI||[]).concat([{
   "nho": "Điều ai cũng gặp thì không cần ngôi sao riêng để giải thích.",
   "tiende": [
    [
-    "BC",
-    "Thổ hồi vị rơi vào khoảng tuổi 29 tới 30 của mọi người.",
-    [
-     "taydoc_tr"
-    ]
+    "GT",
+    "Thổ hồi vị rơi vào khoảng tuổi 29 tới 30 của mọi người.",["taydoc_tr"]
    ],
    [
     "GT",
@@ -604,10 +559,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Chỗ ghép cung đã được thử với hơn 20 triệu người, không thấy gì.",
-    [
-     "taydoc_sci"
-    ]
+    "Chỗ ghép cung đã được thử với hơn 20 triệu người, không thấy gì.",["taydoc_voa","taydoc_sci"]
    ]
   ],
   "loi": [

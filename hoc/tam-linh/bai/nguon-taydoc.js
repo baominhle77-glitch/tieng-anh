@@ -16,3 +16,7 @@ taydoc_das:{"t":"Das A, Sharma MK, Kashyap H, Gupta S. Fixating on the future: A
 taydoc_zn:{"t":"Thế hệ xem bản đồ sao để tìm việc. Tạp chí Tri thức, 25/8/2024. Đã đọc.","u":"https://znews.vn/the-he-xem-ban-do-sao-de-tim-viec-post1493879.html"},
 taydoc_tinh:{"t":"Ngày Sao Thuỷ đổi chiều, ngày Mộc và Thổ về chỗ cũ do người soạn tự tính bằng thư viện thiên văn PyEphem 4.2.1 (công cụ tính, không phải bài đọc).","u":"https://pypi.org/project/ephem/"}
 });
+Object.assign(window.NGUON,{"taydoc_pla":{"t":"The Planetary Society. What does “Mercury in retrograde” actually mean? Đã đối chiếu: chỉ là cách nhìn từ Trái đất, ba bốn lần mỗi năm, mỗi lần chừng ba tuần.","u":"https://www.planetary.org/articles/what-does-mercury-in-retrograde-actually-mean"}});
+Object.assign(window.NGUON,{"taydoc_cam":{"t":"Đại học Cambridge, Starry Messenger. Astrology. Đã đối chiếu: hình người mười hai cung, chọn lúc trích máu theo Mặt Trăng, sinh viên y Bologna học chiêm tinh.","u":"https://www.sites.hps.cam.ac.uk/starry/astrology.html"}});
+Object.assign(window.NGUON,{"taydoc_gal":{"t":"Encyclopedia.com. Astrology (Gale). Đã đối chiếu: hỏi việc theo giờ đặt câu hỏi, lá số chỉ xu hướng chứ không định số phận, phép nối thân người với các cung.","u":"https://www.encyclopedia.com/topic/astrology.aspx"}});
+Object.assign(window.NGUON,{"taydoc_voa":{"t":"Phys.org (3/2007). Nghiên cứu của David Voas, Đại học Manchester. Đã đối chiếu: 20 triệu người đã cưới, không thấy cung nào hợp cung nào.","u":"https://phys.org/news/2007-03-stars.pdf"}});

@@ -8,3 +8,5 @@ congan_pl:{"t":"Wikipedia tiếng Anh. Platform Sutra. Bản Đôn Hoàng, vô n
 congan_na:{"t":"Nagatomo, S. Japanese Zen Buddhist Philosophy. Stanford Encyclopedia of Philosophy.","u":"https://plato.stanford.edu/archives/sum2023/entries/japanese-zen/"},
 congan_hz:{"t":"Wikipedia tiếng Anh. Hongzhi Zhengjue. Thong Dung Lục.","u":"https://en.wikipedia.org/wiki/Hongzhi_Zhengjue"}
 });
+Object.assign(window.NGUON,{"congan_fou":{"t":"Foulk T. G. The Form and Function of Koan Literature. Đã đối chiếu: nghĩa hồ sơ quan, lời Trung Phong, công án là thể văn, lời bình đứng trên câu gốc, chữ then chốt của Đại Huệ.","u":"https://terebess.hu/zen/mesterek/Koan-Foulk.pdf"}});
+Object.assign(window.NGUON,{"congan_slu":{"t":"Schlütter M. Kōan. Encyclopedia of Buddhism. Đã đối chiếu: nghĩa chữ, các tập sách đời Tống, Đại Huệ và chữ Không, chương trình của Bạch Ẩn.","u":"https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/koan"}});

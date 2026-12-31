@@ -160,61 +160,42 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Người Nhật học âm dương ở đâu? Từ Trung Hoa và bán đảo Triều Tiên, khoảng thế kỷ 5, 6, đi cùng đạo Phật. Một nhà sư từ Bách Tế mang theo sách lịch, sách sao. Lúc đầu chỉ có sư và thầy thuốc đọc được chữ Hán nên họ ôm luôn việc xem điềm. Tới giữa thế kỷ 7 thì triều đình cần nhiều quá, người ngoài chùa cũng được học. Nghề nào cũng vậy, khách đông thì phải tuyển thêm người.",
-   [
-    "nhatsao_am"
-   ],
+   "Người Nhật học âm dương ở đâu? Từ Trung Hoa và bán đảo Triều Tiên, khoảng thế kỷ 5, 6, đi cùng đạo Phật. Một nhà sư từ Bách Tế mang theo sách lịch, sách sao. Lúc đầu chỉ có sư và thầy thuốc đọc được chữ Hán nên họ ôm luôn việc xem điềm. Tới giữa thế kỷ 7 thì triều đình cần nhiều quá, người ngoài chùa cũng được học. Nghề nào cũng vậy, khách đông thì phải tuyển thêm người.",["nhatsao_onm","nhatsao_am"],
    {
     "svg": H.tulucdia
    }
   ],
   [
    "BC",
-   "Thành chức quan thật à? Thật. Năm 701, bộ luật Taihō lập một ty riêng với chức onmyōji, dịch nôm là thầy âm dương. Việc trong ngày của họ khá đời: giữ lịch, xem sao, chọn đất dời đô, bói trước việc lớn. Lương nhà nước, có phẩm hàm. Tưởng tượng một sở ở thành phố bạn có phòng Chọn Ngày, sáng chấm công, chiều họp giao ban về một ngôi sao chổi. Ngày ấy là chuyện nghiêm túc.",
-   [
-    "nhatsao_am"
-   ],
+   "Thành chức quan thật à? Thật. Trong thế kỷ 7, triều đình lập một ty riêng với chức onmyōji, dịch nôm là thầy âm dương. Việc trong ngày của họ khá đời: giữ lịch, xem sao, chọn đất dời đô, bói trước việc lớn. Lương nhà nước, có phẩm hàm. Tưởng tượng một sở ở thành phố bạn có phòng Chọn Ngày, sáng chấm công, chiều họp giao ban về một ngôi sao chổi. Ngày ấy là chuyện nghiêm túc.",["nhatsao_onm","nhatsao_am"],
    {
     "svg": H.chucquan
    }
   ],
   [
    "BC",
-   "Abe no Seimei là ai? Người nổi nhất nghề, sinh năm 921, mất năm 1005, thọ 84 tuổi, hầu như không bệnh nặng, vì vậy người ta đồn có phép. Đời thật là một viên quan coi thiên văn, bày cho vua cách xử việc cho hợp lễ. Truyện thì thêm nào là sai khiến được thức thần, một loại quỷ giúp việc. Sau khi Seimei mất, vua cho dựng đền ngay trên nền nhà cũ ở Kyoto. Giờ đền vẫn đông khách, có cả người mê truyện tranh.",
-   [
-    "nhatsao_am",
-    "nhatsao_seimei"
-   ],
+   "Abe no Seimei là ai? Người nổi nhất nghề, theo một thuyết thì mất năm 1005, thọ 85 tuổi, hầu như không bệnh nặng, vì vậy người ta đồn có phép. Đời thật là một viên quan coi thiên văn, bày cho vua cách xử việc cho hợp lễ. Truyện thì thêm nào là sai khiến được thức thần, một loại quỷ giúp việc. Sau khi Seimei mất, vua cho dựng đền ngay trên nền nhà cũ ở Kyoto. Giờ đền vẫn đông khách, có cả người mê truyện tranh.",["nhatsao_sei","nhatsao_am","nhatsao_seimei"],
    {
     "svg": H.seimei
    }
   ],
   [
    "BC",
-   "Tránh hướng xấu là sao? Quý tộc thời Heian tin mỗi mùa, mỗi giờ có một hướng dữ. Lỡ nhà mình nằm đúng hướng ấy thì tối không về thẳng, mà ghé ngủ nhờ nơi khác, sáng đi vòng lại. Có người vì thế mà vắng chầu, bỏ cả lời mời của người quyền thế. Mệt thì có mệt. Nhưng thử nghĩ: mai mốt cần một cớ không đi nhậu, câu “hôm nay hướng ấy xấu” nghe lịch sự hơn nhiều câu khác.",
-   [
-    "nhatsao_am"
-   ],
+   "Tránh hướng xấu là sao? Quý tộc thời Heian tin mỗi mùa, mỗi giờ có một hướng dữ. Lỡ nhà mình nằm đúng hướng ấy thì tối không về thẳng, mà ghé ngủ nhờ nơi khác, sáng đi vòng lại. Có người vì thế mà vắng chầu, bỏ cả lời mời của người quyền thế. Mệt thì có mệt. Nhưng thử nghĩ: mai mốt cần một cớ không đi nhậu, câu “hôm nay hướng ấy xấu” nghe lịch sự hơn nhiều câu khác.",["nhatsao_gen","nhatsao_onm","nhatsao_am"],
    {
     "svg": H.tranhhuong
    }
   ],
   [
    "BC",
-   "Nghề ấy kết thúc ra sao? Triều đình suy thì lương cạn, thầy âm dương ra ngoài làm cho dân. Nhà Tsuchimikado giữ quyền tới giữa thế kỷ 19. Năm 1870, nhà nước mới cấm vì coi là mê tín. Sau năm 1945 có tự do tôn giáo, nghề được phép lại, và năm 1954 có một tổ chức mới lập nên. Từ công chức, thành thầy dạo, thành người bị cấm, rồi thành nhân vật truyện tranh. Một nghề đi hết ngần ấy vai.",
-   [
-    "nhatsao_am"
-   ],
+   "Nghề ấy kết thúc ra sao? Triều đình suy thì lương cạn, thầy âm dương ra ngoài làm cho dân. Nhà Tsuchimikado giữ quyền tới giữa thế kỷ 19. Năm 1870, nhà nước mới cấm vì coi là mê tín. Sau năm 1945 có tự do tôn giáo, nghề được phép lại, và năm 1954 có một tổ chức mới lập nên. Từ công chức, thành thầy dạo, thành người bị cấm, rồi thành nhân vật truyện tranh. Một nghề đi hết ngần ấy vai.",["nhatsao_nan","nhatsao_am"],
    {
     "svg": H.lenxuong
    }
   ],
   [
-   "BC",
-   "Cửu tinh khí học có cổ không? Nguyên liệu thì cổ, món ăn thì mới. Năm 1924, Shinjiro Sonoda gom mấy thứ của Trung Hoa lại: phong thuỷ phi tinh, bảng số Lạc Thư 3 x 3, tám quẻ. Rồi sắp thành hệ chín ngôi sao cho người bình thường dùng. Gọi là sao chứ không có ngôi sao nào trên trời ứng với nó, đó là chín con số. Tuổi đời của nó ngang bà cố nhà bạn. Quảng cáo nào ghi “bí truyền ngàn năm” thì bớt đi chừng chín trăm.",
-   [
-    "nhatsao_ki"
-   ],
+   "GT",
+   "Cửu tinh khí học có cổ không? Nguyên liệu thì cổ, món ăn thì mới. Năm 1924, Shinjiro Sonoda gom mấy thứ của Trung Hoa lại: phong thuỷ phi tinh, bảng số Lạc Thư 3 x 3, tám quẻ. Rồi sắp thành hệ chín ngôi sao cho người bình thường dùng. Gọi là sao chứ không có ngôi sao nào trên trời ứng với nó, đó là chín con số. Tuổi đời của nó ngang bà cố nhà bạn. Quảng cáo nào ghi “bí truyền ngàn năm” thì bớt đi chừng chín trăm.",["nhatsao_ki"],
    {
     "svg": H.chinsao
    }
@@ -230,41 +211,29 @@ window.BAI=(window.BAI||[]).concat([{
    }
   ],
   [
-   "BC",
-   "Con số nói gì? Mỗi số thuộc một hành. 1 là Thuỷ. 2, 5, 8 là Thổ. 3, 4 là Mộc. 6, 7 là Kim. 9 là Hoả. Có thêm số của tháng, và số thứ ba tính từ hai số kia nên thật ra chẳng thêm tin gì mới. Rồi so hợp nhau bằng vòng ngũ hành: Mộc nuôi Hoả, nên người số 9 gặp người số 3 thì bảo là thấy vui. Người số 9 gặp tô bún riêu cũng vui, khỏi cần tra bảng.",
-   [
-    "nhatsao_ki"
-   ],
+   "GT",
+   "Con số nói gì? Mỗi số thuộc một hành. 1 là Thuỷ. 2, 5, 8 là Thổ. 3, 4 là Mộc. 6, 7 là Kim. 9 là Hoả. Có thêm số của tháng, và số thứ ba tính từ hai số kia nên thật ra chẳng thêm tin gì mới. Rồi so hợp nhau bằng vòng ngũ hành: Mộc nuôi Hoả, nên người số 9 gặp người số 3 thì bảo là thấy vui. Người số 9 gặp tô bún riêu cũng vui, khỏi cần tra bảng.",["nhatsao_ki"],
    {
     "svg": H.docso
    }
   ],
   [
    "BC",
-   "Sáu ngày trên lịch Nhật là gì? Senshō: sáng tốt, chiều xấu. Tomobiki: kéo bạn theo, kiêng làm tang, nhiều lò thiêu nghỉ hôm ấy. Senbu: sáng xấu, chiều tốt. Butsumetsu: ngày Phật mất, tránh cưới. Taian: tốt cả ngày. Shakkō: chỉ được giữa trưa. Phần lớn người Nhật chẳng để ý trong việc thường, nhưng cưới hỏi, tang ma thì mở lịch. Giống mình: cả năm không nhớ, tới ngày rước dâu mới gọi cho bác Hai.",
-   [
-    "nhatsao_rokuyo"
-   ],
+   "Sáu ngày trên lịch Nhật là gì? Senshō: sáng tốt, chiều xấu. Tomobiki: kéo bạn theo, kiêng làm tang, nhiều lò thiêu nghỉ hôm ấy. Senbu: sáng xấu, chiều tốt. Butsumetsu: ngày Phật mất, tránh cưới. Taian: tốt cả ngày. Shakkō: chỉ được giữa trưa. Phần lớn người Nhật chẳng để ý trong việc thường, nhưng cưới hỏi, tang ma thì mở lịch. Giống mình: cả năm không nhớ, tới ngày rước dâu mới gọi cho bác Hai.",["nhatsao_nij","nhatsao_rokuyo"],
    {
     "svg": H.sauten
    }
   ],
   [
    "BC",
-   "Sáu ngày ấy tính bằng gì? Bằng ngày âm lịch, không liên quan ngôi sao nào. Mồng 1 tháng Giêng luôn là Senshō, hôm sau qua tên kế. Mồng 1 tháng Hai bắt đầu lại từ Tomobiki, cứ mỗi tháng dời một nấc. Vì vậy rằm tháng Tám, đêm trăng đẹp nhất năm, năm nào cũng rơi vào Butsumetsu, ngày bị coi là xấu nhất. Trẻ con vẫn rước đèn. Trăng thì không xem lịch treo tường.",
-   [
-    "nhatsao_rokuyo"
-   ],
+   "Sáu ngày ấy tính bằng gì? Bằng ngày âm lịch, không liên quan ngôi sao nào. Mồng 1 tháng Giêng luôn là Senshō, hôm sau qua tên kế. Mồng 1 tháng Hai bắt đầu lại từ Tomobiki, cứ mỗi tháng dời một nấc. Vì vậy rằm tháng Tám, đêm trăng đẹp nhất năm, năm nào cũng rơi vào Butsumetsu, ngày bị coi là xấu nhất. Trẻ con vẫn rước đèn. Trăng thì không xem lịch treo tường.",["nhatsao_uns","nhatsao_rokuyo"],
    {
     "svg": H.ramthang8
    }
   ],
   [
    "BC",
-   "Tuổi hạn thì sao? Người Nhật kiêng 25, 42, 61 cho nam và 19, 33, 37 cho nữ, tính theo tuổi mụ. Nặng nhất là 42 và 33. Nhiều người giải thích bằng cách đọc số: 42 đọc gần như “tới chết”, 33 đọc gần như “khổ sở”. Có học giả chê đó là cắt nghĩa sau, có người lại thấy hợp lý. Sách mỗi thời ghi một dãy tuổi khác nhau. Có sách ghi tận tuổi 99, lúc ấy thì xin cứ để cụ ăn bánh.",
-   [
-    "nhatsao_yaku"
-   ],
+   "Tuổi hạn thì sao? Người Nhật kiêng 25, 42, 61 cho nam và 19, 33, 37 cho nữ, tính theo tuổi mụ. Nặng nhất là 42 và 33. Nhiều người giải thích bằng cách đọc số: 42 đọc gần như “tới chết”, 33 đọc gần như “khổ sở”. Có học giả chê đó là cắt nghĩa sau, có người lại thấy hợp lý. Sách mỗi thời ghi một dãy tuổi khác nhau. Có sách ghi tận tuổi 99, lúc ấy thì xin cứ để cụ ăn bánh.",["nhatsao_yum","nhatsao_yaku"],
    {
     "svg": H.tuoihan
    }
@@ -413,31 +382,19 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Năm 701, bộ luật Taihō lập chức thầy âm dương trong triều.",
-   [
-    "nhatsao_am"
-   ]
+   "Trong thế kỷ 7, triều đình Nhật lập ty âm dương, có thầy âm dương ăn lương.",["nhatsao_onm","nhatsao_am"]
   ],
   [
    "BC",
-   "Âm Dương đạo bị cấm năm 1870, được phép lại sau 1945.",
-   [
-    "nhatsao_am"
-   ]
+   "Âm Dương đạo bị cấm năm 1870, được phép lại sau 1945.",["nhatsao_nan","nhatsao_am"]
+  ],
+  [
+   "GT",
+   "Cửu tinh khí học do Shinjiro Sonoda chỉnh lại năm 1924.",["nhatsao_ki"]
   ],
   [
    "BC",
-   "Cửu tinh khí học do Shinjiro Sonoda chỉnh lại năm 1924.",
-   [
-    "nhatsao_ki"
-   ]
-  ],
-  [
-   "BC",
-   "Rokuyō tính từ ngày âm lịch, rằm tháng Tám luôn là Butsumetsu.",
-   [
-    "nhatsao_rokuyo"
-   ]
+   "Rokuyō tính từ ngày âm lịch, rằm tháng Tám luôn là Butsumetsu.",["nhatsao_uns","nhatsao_rokuyo"]
   ],
   [
    "BC",
@@ -550,10 +507,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Nhãn sáu ngày tính máy móc từ ngày âm lịch.",
-    [
-     "nhatsao_rokuyo"
-    ]
+    "Nhãn sáu ngày tính máy móc từ ngày âm lịch.",["nhatsao_uns","nhatsao_rokuyo"]
    ],
    [
     "BC",
@@ -563,11 +517,8 @@ window.BAI=(window.BAI||[]).concat([{
     ]
    ],
    [
-    "BC",
-    "Số chính của Cửu tinh chỉ dựa vào năm sinh.",
-    [
-     "nhatsao_ki"
-    ]
+    "GT",
+    "Số chính của Cửu tinh chỉ dựa vào năm sinh.",["nhatsao_ki"]
    ]
   ],
   "chuoi": [
