@@ -164,96 +164,59 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Chiêm tinh là gì, nói một câu thôi? Là niềm tin rằng có mối dây giữa những gì thấy trên trời và những gì xảy ra dưới đất. Thiên văn thì đo và tính đường đi của sao. Chiêm tinh thì hỏi thêm: đường đi ấy có ý gì với mình? Suốt mấy nghìn năm hai việc này do cùng một người làm. Tách hẳn ra chỉ mới chừng ba, bốn trăm năm nay.",
-   [
-    "taychiem_hist",
-    "taychiem_sci"
-   ]
+   "Chiêm tinh là gì, nói một câu thôi? Là niềm tin rằng có mối dây giữa những gì thấy trên trời và những gì xảy ra dưới đất. Thiên văn thì đo và tính đường đi của sao. Chiêm tinh thì hỏi thêm: đường đi ấy có ý gì với mình? Suốt mấy nghìn năm hai việc này do cùng một người làm. Tách hẳn ra chỉ mới chừng ba, bốn trăm năm nay.",["taychiem_aro","taychiem_iep","taychiem_hist","taychiem_sci"]
   ],
   [
    "BC",
-   "Ai ghi chép đầu tiên thành hệ thống? Người Babylon, vùng Iraq ngày nay, từ thiên niên kỷ 2 trước Công nguyên. Tới thế kỷ 16 trước Công nguyên họ gom thành bộ sách Enuma Anu Enlil: 70 tấm đất sét, chừng 7.000 điềm trời. Hình dung như một cuốn sổ tra: trăng thế này thì mưa, sao kia mờ thì mất mùa. Sổ này chỉ lo thời tiết và việc nước, chưa có mục nào cho dân thường.",
-   [
-    "taychiem_hist"
-   ],
+   "Ai ghi chép đầu tiên thành hệ thống? Người Babylon, vùng Iraq ngày nay, từ thiên niên kỷ 2 trước Công nguyên. Tới thế kỷ 16 trước Công nguyên họ gom thành bộ sách Enuma Anu Enlil: 70 tấm đất sét, chừng 7.000 điềm trời. Hình dung như một cuốn sổ tra: trăng thế này thì mưa, sao kia mờ thì mất mùa. Sổ này chỉ lo thời tiết và việc nước, chưa có mục nào cho dân thường.",["taychiem_rob","taychiem_hist"],
    {
     "svg": H.sodiem
    }
   ],
   [
    "BC",
-   "Vua làm gì khi trời báo điềm xấu? Tìm cách cho điềm ứng vào chỗ khác. Có bức thư gửi vua Esarhaddon về lần nguyệt thực tháng 1 năm 673 trước Công nguyên. Điềm báo lũ sẽ phá đê. Người viết thư đề nghị: để tôi nửa đêm đi đục một con đê thay cho vua, không ai biết đâu. Điềm coi như đã ứng, vua bình yên. Đọc thấy buồn cười mà thương: họ tin điềm, nhưng không chịu ngồi yên chờ điềm.",
-   [
-    "taychiem_hist"
-   ]
+   "Vua làm gì khi trời báo điềm xấu? Tìm cách cho điềm ứng vào chỗ khác. Có bức thư gửi vua Esarhaddon về lần nguyệt thực tháng 1 năm 673 trước Công nguyên. Điềm báo lũ sẽ phá đê. Người viết thư đề nghị: để tôi nửa đêm đi đục một con đê thay cho vua, không ai biết đâu. Điềm coi như đã ứng, vua bình yên. Đọc thấy buồn cười mà thương: họ tin điềm, nhưng không chịu ngồi yên chờ điềm.",["taychiem_ora","taychiem_hist"]
   ],
   [
    "BC",
-   "Vậy từ khi nào sao nói chuyện của từng người? Từ khoảng thế kỷ 6 trước Công nguyên trở đi, lá số cho cá nhân mới dần xuất hiện. Muốn lập lá số phải tính được hành tinh ở đâu vào giờ sinh. Tới thế kỷ 4 trước Công nguyên, toán của người Babylon đã tính trước được vị trí hành tinh khá sát. Có toán rồi mới có lá số. Tài giỏi thật sự nằm ở phần tính, phần đoán thì đi nhờ xe.",
-   [
-    "taychiem_hist"
-   ],
+   "Vậy từ khi nào sao nói chuyện của từng người? Lá số cá nhân cổ nhất còn giữ được là của năm 410 trước Công nguyên, ở Babylon và Nippur. Muốn lập lá số phải tính được hành tinh ở đâu vào giờ sinh. Tới thế kỷ 4 trước Công nguyên, toán của người Babylon đã tính trước được vị trí hành tinh khá sát. Có toán rồi mới có lá số. Tài giỏi thật sự nằm ở phần tính, phần đoán thì đi nhờ xe.",["taychiem_rob","taychiem_hist"],
    {
     "svg": H.vuadan
    }
   ],
   [
    "BC",
-   "Người Hy Lạp thêm gì? Sau khi Alexander chiếm Ai Cập năm 332 trước Công nguyên, thành Alexandria thành nồi lẩu tri thức. Người ta bỏ vào đó mười hai cung của Babylon, 36 cung nhỏ mỗi cung mười độ của Ai Cập, rồi thần hành tinh và bốn nguyên tố lửa, đất, khí, nước của Hy Lạp. Món nấu ra là lá số có cung mọc, có nhà, có góc chiếu, gần như lá số bây giờ.",
-   [
-    "taychiem_hist"
-   ],
+   "Người Hy Lạp thêm gì? Sau khi Alexander chiếm Ai Cập năm 332 trước Công nguyên, thành Alexandria thành nồi lẩu tri thức. Người ta bỏ vào đó mười hai cung của Babylon, 36 cung nhỏ mỗi cung mười độ của Ai Cập, rồi thần hành tinh và bốn nguyên tố lửa, đất, khí, nước của Hy Lạp. Món nấu ra là lá số có cung mọc, có nhà, có góc chiếu, gần như lá số bây giờ.",["taychiem_iep","taychiem_hist"],
    {
     "svg": H.noilau
    }
   ],
   [
    "BC",
-   "Vì sao cái tên Ptolemy cứ được nhắc mãi? Vì ông viết cả hai cuốn gối đầu giường. Cuốn Almagest dạy tính sao, cuốn Tetrabiblos, nghĩa là bốn quyển, dạy đoán. Ông sống ở Alexandria thế kỷ 2. Hơn nghìn năm sau người ta vẫn coi Tetrabiblos gần như Kinh Thánh của nghề. Chính Ptolemy cũng nói phần tính sao chắc hơn phần đoán. Câu ấy người đời sau ít nhắc.",
-   [
-    "taychiem_hist",
-    "taychiem_tetra",
-    "taychiem_sci"
-   ]
+   "Vì sao cái tên Ptolemy cứ được nhắc mãi? Vì ông viết cả hai cuốn gối đầu giường. Cuốn Almagest dạy tính sao, cuốn Tetrabiblos, nghĩa là bốn quyển, dạy đoán. Ông sống ở Alexandria thế kỷ 2. Hơn nghìn năm sau người ta vẫn coi Tetrabiblos gần như Kinh Thánh của nghề. Chính Ptolemy cũng nói phần tính sao chắc hơn phần đoán. Câu ấy người đời sau ít nhắc.",["taychiem_iep","taychiem_hist","taychiem_tetra","taychiem_sci"]
   ],
   [
    "BC",
-   "Người Rome có tin không? Tin, và sợ. Năm 160 trước Công nguyên, Cato dặn quản lý nông trại đừng đi hỏi thầy sao. Hoàng đế Tiberius thì nuôi hẳn thầy sao trong cung. Tới thời Nero, một người tên Anteius bị ép tự kết liễu đời mình vì hỏi lá số của mình và của hoàng đế. Biết bao giờ vua mất thì gần như là mưu phản. Lá số lúc ấy là chuyện an ninh quốc gia.",
-   [
-    "taychiem_hist"
-   ]
+   "Người Rome có tin không? Tin, và sợ. Năm 160 trước Công nguyên, Cato dặn quản lý nông trại đừng đi hỏi thầy sao. Hoàng đế Tiberius thì nuôi hẳn thầy sao trong cung. Tới thời Nero, kẻ tố giác lấy trộm lá số của một người tên Anteius đem nộp, nói ông nhòm ngó ngôi vua. Ông mất mạng vì tờ giấy ấy. Biết bao giờ vua mất thì gần như là mưu phản. Lá số lúc ấy là chuyện an ninh quốc gia.",["taychiem_har","taychiem_iep","taychiem_hist"]
   ],
   [
    "BC",
-   "Khi Rome suy, sách đi đâu? Đi về phía đông. Ở Ba Tư, sách Hy Lạp được dịch chung với sách Ấn Độ. Thế kỷ 8, vua Al Mansur dựng thành Baghdad, có nhà dịch sách, và nhà chiêm tinh Mashallah góp tay chọn giờ khởi công. Tới thế kỷ 12, sách tiếng Ả Rập được dịch ngược sang tiếng Latin. Vậy chiêm tinh “phương Tây” thật ra là của chung: Iraq, Ai Cập, Hy Lạp, Ba Tư, Ấn Độ, Ả Rập.",
-   [
-    "taychiem_hist"
-   ],
+   "Khi Rome suy, sách đi đâu? Đi về phía đông. Ở Ba Tư, sách Hy Lạp được dịch chung với sách Ấn Độ. Thế kỷ 8, vua Al Mansur dựng thành Baghdad, có nhà dịch sách, và nhà chiêm tinh Mashallah góp tay chọn giờ khởi công. Tới thế kỷ 12, sách tiếng Ả Rập được dịch ngược sang tiếng Latin. Vậy chiêm tinh “phương Tây” thật ra là của chung: Iraq, Ai Cập, Hy Lạp, Ba Tư, Ấn Độ, Ả Rập.",["taychiem_bea","taychiem_hist"],
    {
     "svg": H.duongdi
    }
   ],
   [
    "BC",
-   "Thời Trung cổ ai dùng? Bác sĩ dùng hằng ngày. Từ thế kỷ 13 thầy thuốc châu Âu ghép y học Galen với sao trời. Cuối những năm 1500, luật còn bắt bác sĩ tính Mặt Trăng ở đâu rồi mới mổ hay trích máu. Dân thường cũng đi xem: sổ của Richard Trewythian ở nước Anh thế kỷ 15 ghi khách đủ mọi tầng lớp. Còn Dante thì xếp thầy sao Bonatti vào địa ngục, đầu bị vặn ngược ra sau.",
-   [
-    "taychiem_hist"
-   ]
+   "Thời Trung cổ ai dùng? Bác sĩ dùng hằng ngày. Từ thế kỷ 13 thầy thuốc châu Âu ghép y học Galen với sao trời. Cuối những năm 1500, luật còn bắt bác sĩ tính Mặt Trăng ở đâu rồi mới mổ hay trích máu. Dân thường cũng đi xem: sổ của Richard Trewythian ở nước Anh thế kỷ 15 ghi khách đủ mọi tầng lớp. Còn Dante thì xếp thầy sao Bonatti vào địa ngục, đầu bị vặn ngược ra sau.",["taychiem_yale","taychiem_hist"]
   ],
   [
    "BC",
-   "Kepler và Galileo mà cũng xem sao à? Có. Tycho Brahe, Galileo, Kepler đều làm chiêm tinh. Nhà chiêm tinh trong cung thời ấy vừa lập lá số vừa quan sát trời. Kepler từng lập lá số cho tướng Wallenstein, tờ giấy vẫn còn. Chuyện này không làm chiêm tinh đúng thêm chút nào. Nó chỉ nhắc mình: người rất giỏi vẫn sống trong niềm tin của thời mình, và chính họ tìm ra thứ thay thế nó.",
-   [
-    "taychiem_hist",
-    "taychiem_kep"
-   ]
+   "Kepler và Galileo mà cũng xem sao à? Có. Tycho Brahe, Galileo, Kepler đều làm chiêm tinh. Nhà chiêm tinh trong cung thời ấy vừa lập lá số vừa quan sát trời. Kepler từng lập lá số cho tướng Wallenstein, tờ giấy vẫn còn. Chuyện này không làm chiêm tinh đúng thêm chút nào. Nó chỉ nhắc mình: người rất giỏi vẫn sống trong niềm tin của thời mình, và chính họ tìm ra thứ thay thế nó.",["taychiem_aro","taychiem_hist","taychiem_kep"]
   ],
   [
    "BC",
-   "Điều gì làm chiêm tinh mất chỗ đứng? Không phải một lệnh cấm. Bức tranh về trời đổi hẳn. Ngày trước, trời là các tầng cao quý phủ lên cõi đất thấp hèn, trên truyền xuống dưới là hợp lý. Tới thế kỷ 16, 17, trái đất chỉ còn là một viên bi trong khoảng không mênh mông, cùng loại với các viên khác. Cái thang truyền ảnh hưởng gãy. Tới thế kỷ 18 giới học thuật gần như bỏ hẳn.",
-   [
-    "taychiem_hist"
-   ],
+   "Điều gì làm chiêm tinh mất chỗ đứng? Nhiều thứ cùng lúc: nhà nước cấm đoán, nhà thờ e ngại, giới thiên văn tự tách ra. Và bức tranh về trời đổi hẳn. Ngày trước, trời là các tầng cao quý phủ lên cõi đất thấp hèn, trên truyền xuống dưới là hợp lý. Tới thế kỷ 16, 17, trái đất chỉ còn là một viên bi trong khoảng không mênh mông, cùng loại với các viên khác. Cái thang truyền ảnh hưởng gãy. Tới thế kỷ 18 giới học thuật gần như bỏ hẳn.",["taychiem_aro","taychiem_hist"],
    {
     "svg": H.hainen
    }
@@ -271,27 +234,18 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao nó sống lại được? Nhờ một em bé. Tháng 8/1930, công chúa Margaret chào đời. Tờ Sunday Express muốn có lá số cho vui. Ông thầy nổi tiếng Cheiro bận, người phụ việc là R. H. Naylor viết thay. Bài hút khách. Tháng 9 Naylor viết rằng máy bay Anh sẽ gặp nguy trong tháng 10. Ngày 5/10 khinh khí cầu R101 rơi ở Pháp. Thế là ông có hẳn một cột báo hằng tuần.",
-   [
-    "taychiem_nay"
-   ]
+   "Sao nó sống lại được? Nhờ một em bé. Tháng 8/1930, công chúa Margaret chào đời. Tờ Sunday Express muốn có lá số cho vui. Ông thầy nổi tiếng Cheiro bận, người phụ việc là R. H. Naylor viết thay. Bài hút khách. Rồi Naylor viết rằng máy bay Anh sẽ gặp nguy từ ngày 8 tới 15/10. Ngày 5/10, sớm hơn hạn ông nêu, khinh khí cầu R101 rơi ở Pháp. Thế là ông có hẳn một cột báo hằng tuần.",["taychiem_smi","taychiem_nay"]
   ],
   [
    "BC",
-   "Vì sao trên báo chỉ có mười hai mẩu? Vì báo cần gọn. Lá số thật phải có giờ và nơi sinh, mỗi người một khác. Tới năm 1937 Naylor nghĩ ra cách chỉ dùng ngày sinh để xếp ai vào cung Mặt Trời nào, viết mười hai mẩu là đủ cho cả nước. Thử chia: nước mình hơn 100 triệu dân, mỗi mẩu phải đúng cho hơn 8 triệu người cùng một ngày. Muốn thế thì câu phải thật rộng.",
-   [
-    "taychiem_nay"
-   ],
+   "Vì sao trên báo chỉ có mười hai mẩu? Vì báo cần gọn. Lá số thật phải có giờ và nơi sinh, mỗi người một khác. Tới năm 1937 Naylor nghĩ ra cách chỉ dùng ngày sinh để xếp ai vào cung Mặt Trời nào, viết mười hai mẩu là đủ cho cả nước. Thử chia: nước mình hơn 100 triệu dân, mỗi mẩu phải đúng cho hơn 8 triệu người cùng một ngày. Muốn thế thì câu phải thật rộng.",["taychiem_smi","taychiem_nay"],
    {
     "svg": H.muoihai
    }
   ],
   [
-   "BC",
-   "Ông Naylor có đoán trúng mãi không? Không. Ngày 28/5/1939 ông viết rằng đừng nhìn châu Âu như nơi lửa bùng lên, chỗ nguy là Địa Trung Hải, Cận Đông và Ireland. Ba tháng sau, Thế chiến nổ ra ngay ở châu Âu. Câu trúng năm 1930 làm nên cột báo, câu trượt năm 1939 không làm cột báo đóng cửa. Người ta nhớ lần trúng lâu hơn lần trượt.",
-   [
-    "taychiem_nay"
-   ],
+   "GT",
+   "Ông Naylor có đoán trúng mãi không? Không. Ngày 28/5/1939 ông viết rằng đừng nhìn châu Âu như nơi lửa bùng lên, chỗ nguy là Địa Trung Hải, Cận Đông và Ireland. Ba tháng sau, Thế chiến nổ ra ngay ở châu Âu. Câu trúng năm 1930 làm nên cột báo, câu trượt năm 1939 không làm cột báo đóng cửa. Người ta nhớ lần trúng lâu hơn lần trượt.",["taychiem_nay"],
    {
     "svg": H.trungtruot
    }
@@ -416,39 +370,23 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Bộ Enuma Anu Enlil gồm 70 tấm đất sét, chừng 7.000 điềm trời, chỉ nói việc nước.",
-   [
-    "taychiem_hist"
-   ]
+   "Bộ Enuma Anu Enlil gồm 70 tấm đất sét, chừng 7.000 điềm trời, chỉ nói việc nước.",["taychiem_rob","taychiem_hist"]
   ],
   [
    "BC",
-   "Lá số cá nhân dần có từ thế kỷ 6 trước Công nguyên.",
-   [
-    "taychiem_hist"
-   ]
+   "Lá số cá nhân cổ nhất còn giữ được là của năm 410 trước Công nguyên.",["taychiem_rob","taychiem_hist"]
   ],
   [
    "BC",
-   "Tetrabiblos của Ptolemy ở thế kỷ 2 là khuôn của chiêm tinh phương Tây.",
-   [
-    "taychiem_tetra",
-    "taychiem_hist"
-   ]
+   "Tetrabiblos của Ptolemy ở thế kỷ 2 là khuôn của chiêm tinh phương Tây.",["taychiem_iep","taychiem_tetra","taychiem_hist"]
   ],
   [
    "BC",
-   "Cột chiêm tinh đều kỳ đầu tiên trên báo Anh ra đời sau tháng 10/1930.",
-   [
-    "taychiem_nay"
-   ]
+   "Cột chiêm tinh đều kỳ đầu tiên trên báo Anh ra đời sau tháng 10/1930.",["taychiem_smi","taychiem_nay"]
   ],
   [
    "BC",
-   "Trong hàng thế kỷ thử, dự đoán của chiêm tinh không hơn mức may rủi.",
-   [
-    "taychiem_sci"
-   ]
+   "Trong hàng thế kỷ thử, dự đoán của chiêm tinh không hơn mức may rủi.",["taychiem_smi","taychiem_sci"]
   ]
  ],
  "vd": [
@@ -554,17 +492,11 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Chiêm tinh có mặt gần bốn nghìn năm, qua nhiều đế chế và tôn giáo.",
-    [
-     "taychiem_hist"
-    ]
+    "Chiêm tinh có mặt gần bốn nghìn năm, qua nhiều đế chế và tôn giáo.",["taychiem_rob","taychiem_aro","taychiem_hist"]
    ],
    [
     "BC",
-    "Qua nhiều cuộc thử có kiểm soát, lời đoán không hơn may rủi.",
-    [
-     "taychiem_sci"
-    ]
+    "Qua nhiều cuộc thử có kiểm soát, lời đoán không hơn may rủi.",["taychiem_smi","taychiem_sci"]
    ],
    [
     "GT",
@@ -582,10 +514,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Phần đo của nghề, là vị trí hành tinh, thì ngày một chính xác và tách ra thành thiên văn.",
-    [
-     "taychiem_hist"
-    ]
+    "Phần đo của nghề, là vị trí hành tinh, thì ngày một chính xác và tách ra thành thiên văn.",["taychiem_rob","taychiem_aro","taychiem_hist"]
    ],
    [
     "GT",
@@ -593,11 +522,8 @@ window.BAI=(window.BAI||[]).concat([{
     []
    ],
    [
-    "BC",
-    "Cột báo 1930 cho thấy điều ấy rõ nhất: trượt lớn năm 1939 mà cột vẫn chạy tới năm 1942, và dừng dần khi khan giấy.",
-    [
-     "taychiem_nay"
-    ]
+    "GT",
+    "Cột báo 1930 cho thấy điều ấy rõ nhất. Nó trượt lớn năm 1939 mà vẫn chạy tới năm 1942, rồi dừng dần khi khan giấy.",["taychiem_nay"]
    ]
   ],
   "loi": [
@@ -626,10 +552,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Các thử nghiệm kiểu này đã làm nhiều lần: trong 10 nghiên cứu, người tham gia chọn lá số của chính mình không hơn may rủi.",
-    [
-     "taychiem_sci"
-    ]
+    "Các thử nghiệm kiểu này đã làm nhiều lần: trong 10 nghiên cứu, người tham gia chọn lá số của chính mình không hơn may rủi.",["taychiem_smi","taychiem_sci"]
    ]
   ],
   "khac": [

@@ -160,20 +160,14 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Lịch này chạy ra sao? Có hai bánh răng. Một bánh mang số 1 tới 13. Bánh kia mang 20 cái tên. Mỗi sáng cả hai cùng nhích một răng: 1 Imix, 2 Ik, 3 Akbal. Tới 13 thì số quay về 1, còn tên cứ đi tiếp. Vì 13 với 20 không có ước chung, phải 260 ngày cặp cũ mới gặp lại. Giống hai người bạn hẹn nhau, một người rảnh mỗi 13 ngày, một người rảnh mỗi 20 ngày. Tội nghiệp.",
-   [
-    "maya_tzol"
-   ],
+   "Lịch này chạy ra sao? Có hai bánh răng. Một bánh mang số 1 tới 13. Bánh kia mang 20 cái tên. Mỗi sáng cả hai cùng nhích một răng: 1 Imix, 2 Ik, 3 Akbal. Tới 13 thì số quay về 1, còn tên cứ đi tiếp. Vì 13 với 20 không có ước chung, phải 260 ngày cặp cũ mới gặp lại. Giống hai người bạn hẹn nhau, một người rảnh mỗi 13 ngày, một người rảnh mỗi 20 ngày. Tội nghiệp.",["maya_nma","maya_akk","maya_tzol"],
    {
     "svg": H.banhrang
    }
   ],
   [
    "BC",
-   "Hai mươi tên ấy là gì? Cá sấu, Gió, Nhà đêm, Ngô, Rắn, Chết, Hươu, Thỏ, Nước, Chó, Khỉ, Cỏ, Sậy, Báo đốm, Đại bàng, Cú, Động đất, Dao, Mưa, Chúa tể. Đọc lên nghe như đi bộ một vòng quanh khu rừng rồi về bếp. Chó dẫn mặt trời đêm đi qua cõi âm. Khỉ là thợ khéo, giữ nghề và chữ. Ngày Chết không đáng sợ như tên: có nơi coi là ngày tốt để thú lỗi và xin tha.",
-   [
-    "maya_tzol"
-   ],
+   "Hai mươi tên ấy là gì? Cá sấu, Gió, Nhà đêm, Ngô, Rắn, Chết, Hươu, Thỏ, Nước, Chó, Khỉ, Cỏ, Sậy, Báo đốm, Đại bàng, Cú, Động đất, Dao, Mưa, Chúa tể. Đọc lên nghe như đi bộ một vòng quanh khu rừng rồi về bếp. Chó dẫn mặt trời đêm đi qua cõi âm. Khỉ là thợ khéo, giữ nghề và chữ. Ngày Chết không đáng sợ như tên: có nơi coi là ngày tốt để thú lỗi và xin tha.",["maya_akk","maya_tzol"],
    {
     "svg": H.haimuoi
    }
@@ -191,10 +185,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cổ tới đâu? Dấu chữ chắc chắn sớm nhất là “7 Hươu”, vẽ trên tường ở San Bartolo, Guatemala, thế kỷ 3 trước Công nguyên. Còn có một dấu có thể là ngày trong hang Oxtotitlán, khoảng 800 tới 500 trước Công nguyên. Người ta đo hướng nhiều công trình ở bờ nam vịnh Mexico, thấy chúng nhắm mặt trời ở những ngày cách nhau bội số của 13 và 20. Tính theo đó, lịch đã có trước năm 1100 trước Công nguyên.",
-   [
-    "maya_tzol"
-   ],
+   "Cổ tới đâu? Dấu chữ chắc chắn sớm nhất là “7 Hươu”, vẽ trên tường ở San Bartolo, Guatemala, thế kỷ 3 trước Công nguyên. Còn có một dấu có thể là ngày trong hang Oxtotitlán, khoảng 800 tới 500 trước Công nguyên. Người ta đo hướng nhiều công trình ở bờ nam vịnh Mexico, thấy chúng nhắm mặt trời ở những ngày cách nhau bội số của 13 và 20. Tính theo đó, lịch đã có trước năm 1100 trước Công nguyên.",["maya_ute","maya_spr","maya_tzol"],
    {
     "svg": H.cotoidau
    }
@@ -211,88 +202,60 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Còn ai dùng không? Còn. Ở vùng núi Guatemala có những người giữ ngày, tiếng Kʼicheʼ gọi là Aj Kʼij. Họ học nghề khoảng chín tháng, tròn một vòng 260 ngày, rồi được coi như sinh ra lần nữa. Nhà nhân học Barbara Tedlock đã xin học như một học trò ở Momostenango và được nhận năm 1976. Bà kể lịch này gắn với chuyện dưới đất, chuyện con người mang thai, chứ không soi theo hành tinh nào.",
-   [
-    "maya_tzol"
-   ],
+   "Còn ai dùng không? Còn. Ở vùng núi Guatemala có những người giữ ngày, tiếng Kʼicheʼ gọi là Aj Kʼij. Họ học nghề khoảng chín tháng, tròn một vòng 260 ngày, rồi được coi như sinh ra lần nữa. Nhà nhân học Barbara Tedlock đã xin học như một học trò ở Momostenango và được nhận năm 1976. Bà kể lịch này gắn với chuyện dưới đất, chuyện con người mang thai, chứ không soi theo hành tinh nào.",["maya_akk","maya_tzol"],
    {
     "svg": H.giungay
    }
   ],
   [
    "BC",
-   "Ngày tốt ngày xấu thế nào? Mỗi ngày hợp một việc. Hươu: xin ơn, nhớ tổ tiên. Thỏ: cảm ơn mùa màng. Đại bàng: ngày đẹp nhất, xin tha thứ, chốt việc lớn. Ngày Bʼatzʼ số 8 có lễ lớn, nhận người giữ ngày mới. Có ngày dành cãi nhau, rồi thú lỗi. Nghĩ cũng hay: một cộng đồng xếp sẵn lịch cho việc xin lỗi. Nhiều nhà mình chờ tới giỗ mới nói với nhau được một câu.",
-   [
-    "maya_tzol"
-   ]
+   "Ngày tốt ngày xấu thế nào? Mỗi ngày hợp một việc. Hươu: xin ơn, nhớ tổ tiên. Thỏ: cảm ơn mùa màng. Đại bàng: ngày đẹp nhất, xin tha thứ, chốt việc lớn. Ngày Bʼatzʼ số 8 có lễ lớn, nhận người giữ ngày mới. Có ngày dành cãi nhau, rồi thú lỗi. Nghĩ cũng hay: một cộng đồng xếp sẵn lịch cho việc xin lỗi. Nhiều nhà mình chờ tới giỗ mới nói với nhau được một câu.",["maya_akk","maya_tzol"]
   ],
   [
    "BC",
-   "Thầy giữ ngày xem cho khách ra sao? Thầy gieo thăm, rồi đếm tới trên lịch từ ngày chủ của năm, dừng ở ngày nào thì đọc ngày đó. Trong lúc đếm, thầy để ý những cái giật nhẹ trong người mình, họ gọi là chớp trong máu. Người ta hỏi chuyện ruộng, chuyện bệnh, chuyện nhà. Kết quả đúng tới đâu thì người soạn chưa tìm thấy cuộc đếm nào. Điều đã được ghi lại là có người chịu ngồi, đếm từng ngày vì mình.",
-   [
-    "maya_tzol"
-   ],
+   "Thầy giữ ngày xem cho khách ra sao? Thầy gieo thăm, rồi đếm tới trên lịch từ ngày chủ của năm, dừng ở ngày nào thì đọc ngày đó. Trong lúc đếm, thầy để ý những cái giật nhẹ trong người mình, họ gọi là chớp trong máu. Người ta hỏi chuyện ruộng, chuyện bệnh, chuyện nhà. Kết quả đúng tới đâu thì người soạn chưa tìm thấy cuộc đếm nào. Điều đã được ghi lại là có người chịu ngồi, đếm từng ngày vì mình.",["maya_akk","maya_tzol"],
    {
     "svg": H.gieohat
    }
   ],
   [
    "BC",
-   "Ai cũng hiểu mỗi ngày giống nhau chứ? Không. Ngày Bʼatzʼ: có nguồn bảo xấu, gắn với tê liệt, nguồn khác bảo tốt, gắn với tổ tiên. Ngày Kame, tức ngày Chết: nguồn thế kỷ 19 ghi xấu, nguồn thế kỷ 20 ghi tốt. Ngày đầu tiên của lịch là ngày nào cũng không thống nhất. Vậy mà vẫn sống khoẻ mấy trăm năm. Cuốn lịch giữ được nhịp, còn lời nghĩa thì mỗi làng nói một kiểu.",
-   [
-    "maya_tzol"
-   ],
+   "Ai cũng hiểu mỗi ngày giống nhau chứ? Không. Ngày Bʼatzʼ: có nguồn bảo xấu, gắn với tê liệt, nguồn khác bảo tốt, gắn với tổ tiên. Ngày Kame, tức ngày Chết: nguồn thế kỷ 19 ghi xấu, nguồn thế kỷ 20 ghi tốt. Ngày đầu tiên của lịch là ngày nào cũng không thống nhất. Vậy mà vẫn sống khoẻ mấy trăm năm. Cuốn lịch giữ được nhịp, còn lời nghĩa thì mỗi làng nói một kiểu.",["maya_akk","maya_tzol"],
    {
     "svg": H.choinhau
    }
   ],
   [
    "BC",
-   "Thế còn vụ 2012? Đó là một lịch khác, gọi là đếm dài, giống đồng hồ cây số trên xe. 20 ngày thành một nấc, 360 ngày thành nấc nữa, lên tới 144.000 ngày, gần 394 năm, là một bʼakʼtun. Ngày 21/12/2012, đồng hồ nhảy tới 13.0.0.0.0, hết bʼakʼtun thứ 13 kể từ mốc năm 3114 trước Công nguyên. Hôm sau nó là 13.0.0.0.1. Xe bạn chạy tròn một trăm nghìn cây số thì đi thay nhớt, chứ xe đâu có nổ.",
-   [
-    "maya_hai"
-   ],
+   "Thế còn vụ 2012? Đó là một lịch khác, gọi là đếm dài, giống đồng hồ cây số trên xe. 20 ngày thành một nấc, 360 ngày thành nấc nữa, lên tới 144.000 ngày, gần 394 năm, là một bʼakʼtun. Ngày 21/12/2012, đồng hồ nhảy tới 13.0.0.0.0, hết bʼakʼtun thứ 13 kể từ mốc năm 3114 trước Công nguyên. Hôm sau nó là 13.0.0.0.1. Xe bạn chạy tròn một trăm nghìn cây số thì đi thay nhớt, chứ xe đâu có nổ.",["maya_nma","maya_npr","maya_hai"],
    {
     "svg": H.demdai
    }
   ],
   [
    "BC",
-   "Ai nói tận thế? Không phải người Maya xưa. Các nhà nghiên cứu nói chẳng có bản khắc cổ nào báo ngày tàn. Ý ấy lớn dần từ sách người phương Tây: năm 1966 một nhà khảo cổ viết câu gợi ý thế giới bị huỷ, từ 1975 các tác giả Thời đại mới nối vào, rồi mạng và phim năm 2009 thổi phồng. Một giám đốc quỹ nghiên cứu Trung Mỹ nói thẳng: bịa đặt hoàn toàn, và là dịp cho nhiều người hốt bạc.",
-   [
-    "maya_hai"
-   ],
+   "Ai nói tận thế? Không phải người Maya xưa. Các nhà nghiên cứu nói chẳng có bản khắc cổ nào báo ngày tàn. Ý ấy lớn dần từ sách người phương Tây. Năm 1966 một nhà khảo cổ viết câu gợi ý thế giới bị huỷ. Từ 1975 các tác giả Thời đại mới nối vào, rồi mạng và phim năm 2009 thổi phồng. Một giám đốc quỹ nghiên cứu Trung Mỹ nói thẳng: bịa đặt hoàn toàn, và là dịp cho nhiều người hốt bạc.",["maya_hoo","maya_npr","maya_hai"],
    {
     "svg": H.ainoi
    }
   ],
   [
    "BC",
-   "Có bằng chứng người Maya nghĩ còn ngày mai không? Có, khắc trên đá. Ở Palenque, vua Pakal lên ngôi năm 615. Người ta khắc một ngày kỷ niệm rơi vào 21/10/4772. Hơn bốn nghìn năm sau vẫn định ăn mừng. Ở Xultún, bảng thiên văn trên tường tính tới 17 bʼakʼtun. Một nhà khảo cổ nói gọn: ta cứ đi tìm đoạn kết, còn người Maya tìm lời bảo đảm rằng mọi thứ vẫn tiếp tục. Vua ấy chắc đặt bàn sớm nhất lịch sử.",
-   [
-    "maya_hai"
-   ],
+   "Có bằng chứng người Maya nghĩ còn ngày mai không? Có, khắc trên đá. Ở Palenque, vua Pakal lên ngôi năm 615. Người ta khắc một ngày kỷ niệm rơi vào 21/10/4772. Hơn bốn nghìn năm sau vẫn định ăn mừng. Ở Xultún, bảng thiên văn trên tường tính tới 17 bʼakʼtun. Một nhà khảo cổ nói gọn: ta cứ đi tìm đoạn kết, còn người Maya tìm lời bảo đảm rằng mọi thứ vẫn tiếp tục. Vua ấy chắc đặt bàn sớm nhất lịch sử.",["maya_nge","maya_npr","maya_hai"],
    {
     "svg": H.palenque
    }
   ],
   [
    "BC",
-   "Nỗi sợ ấy có hại ai không? Có. Một cuộc hỏi 16.000 người ở 21 nước, 8% từng lo sợ vì chuyện này. Cơ quan vũ trụ Mỹ nhận hơn 5.000 câu hỏi, có câu làm người đọc lặng đi. Có người đã mất vì sợ. Ở Điện Biên, tháng 5/2011, vài nghìn người Hmông tụ lại vì tin ngày tận thế, muốn được đưa đi. Nếu con bạn từng hỏi “mai có nổ không mẹ”, bạn biết câu trả lời cần một cái ôm trước, rồi mới tới phép tính.",
-   [
-    "maya_hai"
-   ],
+   "Nỗi sợ ấy có hại ai không? Có. Một cuộc hỏi 16.000 người ở 21 nước, 8% từng lo sợ vì chuyện này. Cơ quan vũ trụ Mỹ nhận hơn 5.000 câu hỏi, có câu làm người đọc lặng đi. Có người đã mất vì sợ. Ở Điện Biên, tháng 5/2011, vài nghìn người Hmông tụ lại vì tin ngày tận thế, muốn được đưa đi. Nếu con bạn từng hỏi “mai có nổ không mẹ”, bạn biết câu trả lời cần một cái ôm trước, rồi mới tới phép tính.",["maya_ips","maya_hai"],
    {
     "svg": H.noiso
    }
   ],
   [
    "BC",
-   "App nói tôi là “Gió Trắng, dấu số 2”, có phải Maya không? Thường là Dreamspell. José Argüelles, một người Mỹ, cùng vợ làm ra và phát hành năm 1990 dưới dạng trò chơi trên bàn. Chính ông nói đó là lịch mới, trộn nhiều nguồn. Muốn biết app theo bên nào thì thử ngày 21/12/2012: lịch Maya cho 4 Ahau. Ra khác là hàng mới. Chơi cũng được. Chỉ đừng gọi đó là lời người Maya, vì người Maya còn sống và họ có lịch của họ.",
-   [
-    "maya_tzol",
-    "maya_dream"
-   ],
+   "App nói tôi là “Gió Trắng, dấu số 2”, có phải Maya không? Thường là Dreamspell. José Argüelles, một người Mỹ, cùng vợ làm ra và phát hành năm 1990 dưới dạng trò chơi trên bàn. Chính ông nói đó là lịch mới, trộn nhiều nguồn. Muốn biết app theo bên nào thì thử ngày 21/12/2012: lịch Maya cho 4 Ahau. Ra khác là hàng mới. Chơi cũng được. Chỉ đừng gọi đó là lời người Maya, vì người Maya còn sống và họ có lịch của họ.",["maya_dav","maya_tzol","maya_dream"],
    {
     "svg": H.dreamspell
    }
@@ -414,39 +377,23 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Tzolkʼin gồm 13 số nhân 20 tên, thành 260 ngày.",
-   [
-    "maya_tzol"
-   ]
+   "Tzolkʼin gồm 13 số nhân 20 tên, thành 260 ngày.",["maya_nma","maya_tzol"]
   ],
   [
    "BC",
-   "Dấu chữ chắc chắn sớm nhất là 7 Hươu ở San Bartolo, thế kỷ 3 trước Công nguyên.",
-   [
-    "maya_tzol"
-   ]
+   "Dấu chữ chắc chắn sớm nhất là 7 Hươu ở San Bartolo, thế kỷ 3 trước Công nguyên.",["maya_ute","maya_tzol"]
   ],
   [
    "BC",
-   "21/12/2012 là 13.0.0.0.0 của đếm dài, không có bản cổ nào báo tận thế.",
-   [
-    "maya_hai"
-   ]
+   "21/12/2012 là 13.0.0.0.0 của đếm dài, không có bản cổ nào báo tận thế.",["maya_nma","maya_npr","maya_hai"]
+  ],
+  [
+   "GT",
+   "Bia ở Palenque ghi ngày kỷ niệm năm 4772.",["maya_hai"]
   ],
   [
    "BC",
-   "Bia ở Palenque ghi ngày kỷ niệm năm 4772.",
-   [
-    "maya_hai"
-   ]
-  ],
-  [
-   "BC",
-   "Dreamspell là lịch mới của José Argüelles.",
-   [
-    "maya_dream",
-    "maya_tzol"
-   ]
+   "Dreamspell là lịch mới của José Argüelles.",["maya_dav","maya_dream","maya_tzol"]
   ]
  ],
  "vd": [
@@ -544,24 +491,15 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Đếm dài là phép cộng dồn ngày, nấc nào đầy thì sang nấc trên.",
-    [
-     "maya_hai"
-    ]
+    "Đếm dài là phép cộng dồn ngày, nấc nào đầy thì sang nấc trên.",["maya_nma","maya_hai"]
    ],
    [
     "BC",
-    "Bản khắc Maya có ngày xa hơn 2012, như năm 4772.",
-    [
-     "maya_hai"
-    ]
+    "Bản khắc Maya có ngày xa hơn 2012, như năm 4772.",["maya_nge","maya_hai"]
    ],
    [
     "BC",
-    "Ý tận thế xuất hiện trong sách phương Tây thế kỷ 20.",
-    [
-     "maya_hai"
-    ]
+    "Ý tận thế xuất hiện trong sách phương Tây thế kỷ 20.",["maya_hoo","maya_hai"]
    ]
   ],
   "chuoi": [
@@ -572,10 +510,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Họ đã khắc, với mốc cách hơn bốn nghìn năm.",
-    [
-     "maya_hai"
-    ]
+    "Họ đã khắc, với mốc cách hơn bốn nghìn năm.",["maya_nge","maya_hai"]
    ],
    [
     "GT",
@@ -612,10 +547,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Lời đoán 2012 đã tự kiểm xong: ngày 21/12/2012 không có thiên tai toàn cầu, các lễ hội vẫn diễn ra.",
-    [
-     "maya_hai"
-    ]
+    "Lời đoán 2012 đã tự kiểm xong: ngày 21/12/2012 không có thiên tai toàn cầu, các lễ hội vẫn diễn ra.",["maya_npr","maya_hai"]
    ]
   ],
   "khac": [

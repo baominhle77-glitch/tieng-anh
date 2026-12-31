@@ -160,85 +160,57 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Chiêm tinh Tây Tạng từ đâu tới? Từ hai phía. Phía nam là Ấn Độ, mang lên cung sao, nhà trăng, cách tính nhật thực. Phía đông là Trung Hoa, đem tới 12 con vật và năm hành. Người Tây Tạng có hai tên gọi riêng cho hai môn ấy, rồi dệt chung với kinh Kalachakra, dịch sang tiếng Tạng cuối thế kỷ 11. Ở tuốt trên nóc nhà thế giới mà thư từ hai phía đều tới nơi, chắc người đưa thư khoẻ lắm.",
-   [
-    "tangmien_tang",
-    "tangmien_lich"
-   ],
+   "Chiêm tinh Tây Tạng từ đâu tới? Từ hai phía. Phía nam là Ấn Độ, mang lên cung sao, nhà trăng, cách tính nhật thực. Phía đông là Trung Hoa, đem tới 12 con vật và năm hành. Người Tây Tạng có hai tên gọi riêng cho hai môn ấy, rồi dệt chung với kinh Kalachakra, dịch sang tiếng Tạng cuối thế kỷ 11. Ở tuốt trên nóc nhà thế giới mà thư từ hai phía đều tới nơi, chắc người đưa thư khoẻ lắm.",["tangmien_ram","tangmien_ber","tangmien_tang","tangmien_lich"],
    {
     "svg": H.haisong
    }
   ],
   [
    "BC",
-   "Gọi tên năm ra sao? Ghép một hành với một con vật: Thổ Rồng, Thổ Rắn, Kim Ngựa, Kim Cừu. Mỗi hành ở lại hai năm, năm đầu tính là đực, năm sau là cái. Vậy nên không cần nói đực cái, nghe con vật là biết. So với mình: Giáp và Ất cùng là Mộc, Bính và Đinh cùng là Hoả. Năm 2026 mình gọi Bính Ngọ, họ gọi Hoả Ngựa. Hai cái tên, một nhịp đếm.",
-   [
-    "tangmien_lich"
-   ],
+   "Gọi tên năm ra sao? Ghép một hành với một con vật: Thổ Rồng, Thổ Rắn, Kim Ngựa, Kim Cừu. Mỗi hành ở lại hai năm, năm đầu tính là đực, năm sau là cái. Vậy nên không cần nói đực cái, nghe con vật là biết. So với mình: Giáp và Ất cùng là Mộc, Bính và Đinh cùng là Hoả. Năm 2026 mình gọi Bính Ngọ, họ gọi Hoả Ngựa. Hai cái tên, một nhịp đếm.",["tangmien_jan","tangmien_lich"],
    {
     "svg": H.hanhcon
    }
   ],
   [
    "BC",
-   "Sao có hai vòng 60 năm? Vì có hai thầy. Vòng theo kiểu Ấn vào Tây Tạng năm 1025, năm đầu của vòng thứ nhất là 1027, năm Hoả Thỏ. Vòng theo kiểu Trung Hoa bắt đầu từ năm Mộc Chuột, 1024. Hai vòng lệch nhau ba năm, chạy song song cả nghìn năm, giống nhà có hai đồng hồ của ông nội và ông ngoại. Chẳng ai nỡ tháo cái nào xuống.",
-   [
-    "tangmien_lich"
-   ],
+   "Sao có hai vòng 60 năm? Vì có hai thầy. Vòng theo kiểu Ấn lấy năm 1027, năm Hoả Thỏ, làm năm đầu của vòng thứ nhất. Vòng theo kiểu Trung Hoa bắt đầu từ năm Mộc Chuột, 1024. Hai vòng lệch nhau ba năm, chạy song song cả nghìn năm, giống nhà có hai đồng hồ của ông nội và ông ngoại. Chẳng ai nỡ tháo cái nào xuống.",["tangmien_jan","tangmien_lich"],
    {
     "svg": H.haivong
    }
   ],
   [
    "BC",
-   "Lịch Tây Tạng có ngày biến mất thật không? Thật. Ngày trăng của họ tính theo góc Mặt Trăng rời Mặt Trời thêm 12 độ, có khi dài hơn, có khi ngắn hơn ngày thường. Nên mồng 1 rơi thứ Hai, sang thứ Ba có thể nhảy thẳng lên mồng 3. Cũng có lúc hai ngày liền đều là mồng 1. Thứ trong tuần thì không mất ngày nào. Ai lỡ hẹn mồng 2 ở Tây Tạng, may ra còn có cớ.",
-   [
-    "tangmien_lich"
-   ],
+   "Lịch Tây Tạng có ngày biến mất thật không? Thật. Ngày trăng của họ tính theo góc Mặt Trăng rời Mặt Trời thêm 12 độ, có khi dài hơn, có khi ngắn hơn ngày thường. Nên mồng 1 rơi thứ Hai, sang thứ Ba có thể nhảy thẳng lên mồng 3. Cũng có lúc hai ngày liền đều là mồng 1. Thứ trong tuần thì không mất ngày nào. Ai lỡ hẹn mồng 2 ở Tây Tạng, may ra còn có cớ.",["tangmien_jan","tangmien_lich"],
    {
     "svg": H.ngaymat
    }
   ],
   [
    "BC",
-   "Người ta dùng nó làm gì? Chọn ngày, đoán năm, tìm lý do của bệnh. Mỗi con giáp có những thứ trong tuần được coi là tốt và một thứ nên tránh khi mở việc mới. Truyền thống y học và tu tập ở đây coi chiêm tinh là một công cụ, xếp vào mười môn học của người xưa. Đó là cách họ hiểu. Còn chuyện chọn thứ Ba thay vì thứ Tư có đổi được việc gì, người soạn chưa tìm thấy cuộc thử nào.",
-   [
-    "tangmien_tang"
-   ]
+   "Người ta dùng nó làm gì? Chọn ngày, đoán năm, tìm lý do của bệnh. Mỗi con giáp có những thứ trong tuần được coi là tốt và một thứ nên tránh khi mở việc mới. Truyền thống y học và tu tập ở đây coi chiêm tinh là một công cụ, xếp vào mười môn học của người xưa. Đó là cách họ hiểu. Còn chuyện chọn thứ Ba thay vì thứ Tư có đổi được việc gì, người soạn chưa tìm thấy cuộc thử nào.",["tangmien_ber","tangmien_tang"]
   ],
   [
    "BC",
-   "Có sách gốc không? Có cuốn Bạch Lưu Ly, một bộ sách vẽ tay lộng lẫy về bói theo sao. Mục lục nghe đã thấy lạ: “Các mặt của phép bói rùa”, “Những điểm ẩn”, “Các mặt của địa lý”, “Ba mươi bảng tính”, “Mười ba bảng”. Tức là nửa sách là tranh, nửa là toán. Người viết ra nó vừa cầm cọ vừa cầm bàn tính. Bạn không cần tin một dòng nào mà vẫn có thể ngồi ngắm cả buổi chiều.",
-   [
-    "tangmien_tang"
-   ]
+   "Có sách gốc không? Có cuốn Bạch Lưu Ly của Desi Sangye Gyatso, thế kỷ 17, một bộ sách vẽ tay lộng lẫy về bói theo sao. Mục lục nghe đã thấy lạ: “Các mặt của phép bói rùa”, “Những điểm ẩn”, “Các mặt của địa lý”, “Ba mươi bảng tính”, “Mười ba bảng”. Tức là nửa sách là tranh, nửa là toán. Người viết ra nó vừa cầm cọ vừa cầm bàn tính. Bạn không cần tin một dòng nào mà vẫn có thể ngồi ngắm cả buổi chiều.",["tangmien_ram","tangmien_ber","tangmien_tang"]
   ],
   [
-   "BC",
-   "Sang Miến Điện, họ xem sao kiểu gì? Gốc là Ấn Độ: 12 cung y như cung Tây, thêm 27 nhà trăng. Nhưng nhà trăng của họ cái to cái nhỏ, có cái chỉ 5 độ, có cái tới 27 độ, và khởi đầu ở 350 độ thay vì 0 độ. Bên Ấn Độ ngày nay thì chia đều tăm tắp, mỗi nhà 13 độ 20 phút. Cùng một bầu trời, một bên cắt bánh theo miếng tay, một bên lấy thước đo.",
-   [
-    "tangmien_mien"
-   ],
+   "GT",
+   "Sang Miến Điện, họ xem sao kiểu gì? Gốc là Ấn Độ: 12 cung y như cung Tây, thêm 27 nhà trăng. Nhưng nhà trăng của họ cái to cái nhỏ, có cái chỉ 5 độ, có cái tới 27 độ, và khởi đầu ở 350 độ thay vì 0 độ. Bên Ấn Độ ngày nay thì chia đều tăm tắp, mỗi nhà 13 độ 20 phút. Cùng một bầu trời, một bên cắt bánh theo miếng tay, một bên lấy thước đo.",["tangmien_mien"],
    {
     "svg": H.nhatrang
    }
   ],
   [
    "BC",
-   "Vì sao bảy ngày mà tám con vật? Vì tám hướng. Người Miến muốn mỗi hướng của la bàn có một chủ, mà tuần chỉ có bảy ngày. Họ cắt thứ Tư làm hai: buổi sáng là voi có ngà, chủ là Sao Thuỷ, hướng nam. Buổi chiều tối là voi không ngà, chủ là Rahu, hướng tây bắc. Thế là đủ tám. Lần sau có ai than thứ Tư dài quá, bạn có thể bảo đúng rồi, nó là hai ngày.",
-   [
-    "tangmien_mien"
-   ],
+   "Vì sao bảy ngày mà tám con vật? Vì tám hướng. Người Miến muốn mỗi hướng của la bàn có một chủ, mà tuần chỉ có bảy ngày. Họ cắt thứ Tư làm hai: buổi sáng là voi có ngà, chủ là Sao Thuỷ, hướng nam. Buổi chiều tối là voi không ngà, chủ là Rahu, hướng tây bắc. Thế là đủ tám. Lần sau có ai than thứ Tư dài quá, bạn có thể bảo đúng rồi, nó là hai ngày.",["tangmien_thg","tangmien_tha","tangmien_mien"],
    {
     "svg": H.thutu
    }
   ],
   [
    "BC",
-   "Đủ tám con là gì? Chủ nhật: chim thần Garuda, đông bắc. Thứ Hai: hổ, đông. Thứ Ba: sư tử, đông nam. Sáng thứ Tư: voi có ngà, nam. Chiều thứ Tư: voi không ngà, tây bắc. Thứ Năm: chuột, tây. Thứ Sáu: chuột lang, bắc. Thứ Bảy: rồng rắn Naga, tây nam. Môn này gọi là Mahabote. Bạn nào sinh thứ Năm thấy mình là chuột thì đừng buồn, chủ của chuột là Sao Mộc, to nhất nhà.",
-   [
-    "tangmien_mien"
-   ],
+   "Đủ tám con là gì? Chủ nhật: chim thần Garuda, đông bắc. Thứ Hai: hổ, đông. Thứ Ba: sư tử, đông nam. Sáng thứ Tư: voi có ngà, nam. Chiều thứ Tư: voi không ngà, tây bắc. Thứ Năm: chuột, tây. Thứ Sáu: chuột lang, bắc. Thứ Bảy: rồng rắn Naga, tây nam. Môn này gọi là Mahabote. Bạn nào sinh thứ Năm thấy mình là chuột thì đừng buồn, chủ của chuột là Sao Mộc, to nhất nhà.",["tangmien_tha","tangmien_thg","tangmien_mien"],
    {
     "svg": H.tamcon
    }
@@ -252,38 +224,25 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Lên chùa thì làm gì? Ở chùa Shwedagon tại Yangon, quanh tháp có tám góc, mỗi góc một tượng Phật nhỏ, sau lưng là vị thần canh hành tinh, bên dưới là con vật. Trước tượng có vòi nước, bể và mấy cái chén. Bạn tới góc của mình, múc nước rót lên tượng. Người đi làm ghé qua, bà cụ ghé qua, trẻ con cũng ghé. Giữa trưa nắng, tiếng nước chảy xuống nền đá nghe đã mát.",
-   [
-    "tangmien_trudo"
-   ],
+   "Lên chùa thì làm gì? Ở chùa Shwedagon tại Yangon, quanh tháp có tám góc, mỗi góc một tượng Phật nhỏ, sau lưng là vị thần canh hành tinh, bên dưới là con vật. Trước tượng có vòi nước, bể và mấy cái chén. Bạn tới góc của mình, múc nước rót lên tượng. Người đi làm ghé qua, bà cụ ghé qua, trẻ con cũng ghé. Giữa trưa nắng, tiếng nước chảy xuống nền đá nghe đã mát.",["tangmien_thg","tangmien_trudo"],
    {
     "svg": H.rotnuoc
    }
   ],
   [
    "BC",
-   "Tên người Miến có dính tới ngày sinh không? Có. Bảng chữ cái Miến được chia cho bảy ngày. Bé sinh ngày nào thì hay được đặt tên bắt đầu bằng chữ của ngày ấy. Người Tây Tạng cũng có nét tương tự: Nyima là Mặt Trời, tên thường gặp của người sinh Chủ nhật. Dawa là Mặt Trăng, thứ Hai. Lhakpa là Sao Thuỷ, thứ Tư. Mai mốt nghe tên một người leo núi Lhakpa, bạn biết mẹ người ấy trở dạ hôm nào.",
-   [
-    "tangmien_mien",
-    "tangmien_lich"
-   ]
+   "Tên người Miến có dính tới ngày sinh không? Có. Bảng chữ cái Miến được chia cho bảy ngày. Bé sinh ngày nào thì hay được đặt tên bắt đầu bằng chữ của ngày ấy. Người Tây Tạng cũng có nét tương tự: Nyima là Mặt Trời, tên thường gặp của người sinh Chủ nhật. Dawa là Mặt Trăng, thứ Hai. Lhakpa là Sao Thuỷ, thứ Tư. Mai mốt nghe tên một người leo núi Lhakpa, bạn biết mẹ người ấy trở dạ hôm nào.",["tangmien_thg","tangmien_mien","tangmien_lich"]
   ],
   [
-   "BC",
-   "Lễ Chín vị thần là gì? Khi trong nhà có người ốm, có nhà mời làm lễ. Người ta bày chín tượng hành tinh vào bàn cờ chín ô, tám ô tám hướng, ô giữa là Ketu, sau lưng tượng Phật. Ketu cưỡi con vật ghép năm nét đẹp: sừng hươu, vòi và ngà voi, bờm sư tử, thân rắn, đuôi cá. Lễ thì làm ở nhà cho ấm lòng. Còn người ốm sốt cao, khó thở thì đưa đi viện trước, bàn cờ chờ được.",
-   [
-    "tangmien_mien"
-   ],
+   "GT",
+   "Lễ Chín vị thần là gì? Khi trong nhà có người ốm, có nhà mời làm lễ. Người ta bày chín tượng hành tinh vào bàn cờ chín ô, tám ô tám hướng, ô giữa là Ketu, sau lưng tượng Phật. Ketu cưỡi con vật ghép năm nét đẹp: sừng hươu, vòi và ngà voi, bờm sư tử, thân rắn, đuôi cá. Lễ thì làm ở nhà cho ấm lòng. Còn người ốm sốt cao, khó thở thì đưa đi viện trước, bàn cờ chờ được.",["tangmien_mien"],
    {
     "svg": H.chino
    }
   ],
   [
-   "BC",
-   "Có cách nào thấy con vật là do người đặt không? Có, nhìn sang hàng xóm. Sri Lanka và Thái Lan có hệ thống cùng gốc. Người sinh thứ Hai ở Miến Điện là hổ, ở Sri Lanka là voi, ở Thái Lan là ngựa. Người sinh thứ Bảy lần lượt là rồng rắn, quạ, hổ. Nếu ngày sinh thật sự đóng một con vật lên người, thì qua biên giới con vật ấy phải theo cùng. Ở đây, tới cửa khẩu là nó đổi con khác.",
-   [
-    "tangmien_mien"
-   ],
+   "GT",
+   "Có cách nào thấy con vật là do người đặt không? Có, nhìn sang hàng xóm. Sri Lanka và Thái Lan có hệ thống cùng gốc. Người sinh thứ Hai ở Miến Điện là hổ, ở Sri Lanka là voi, ở Thái Lan là ngựa. Người sinh thứ Bảy lần lượt là rồng rắn, quạ, hổ. Nếu ngày sinh thật sự đóng một con vật lên người, thì qua biên giới con vật ấy phải theo cùng. Ở đây, tới cửa khẩu là nó đổi con khác.",["tangmien_mien"],
    {
     "svg": H.banuoc
    }
@@ -403,39 +362,23 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Chiêm tinh Tây Tạng gộp hệ Ấn Độ và hệ Trung Hoa.",
-   [
-    "tangmien_tang",
-    "tangmien_lich"
-   ]
+   "Chiêm tinh Tây Tạng gộp hệ Ấn Độ và hệ Trung Hoa.",["tangmien_ram","tangmien_ber","tangmien_tang","tangmien_lich"]
   ],
   [
    "BC",
-   "Lịch Tây Tạng có ngày số bị bỏ và ngày số lặp lại.",
-   [
-    "tangmien_lich"
-   ]
+   "Lịch Tây Tạng có ngày số bị bỏ và ngày số lặp lại.",["tangmien_jan","tangmien_lich"]
   ],
   [
    "BC",
-   "Miến Điện dùng tám ô theo thứ, thứ Tư chia sáng và chiều.",
-   [
-    "tangmien_mien"
-   ]
+   "Miến Điện dùng tám ô theo thứ, thứ Tư chia sáng và chiều.",["tangmien_thg","tangmien_tha","tangmien_mien"]
   ],
   [
    "BC",
-   "Quanh chùa Shwedagon có các góc theo ngày sinh để rót nước.",
-   [
-    "tangmien_trudo"
-   ]
+   "Quanh chùa Shwedagon có các góc theo ngày sinh để rót nước.",["tangmien_thg","tangmien_trudo"]
   ],
   [
-   "BC",
-   "Con vật của cùng một thứ khác nhau giữa Miến Điện, Sri Lanka và Thái Lan.",
-   [
-    "tangmien_mien"
-   ]
+   "GT",
+   "Con vật của cùng một thứ khác nhau giữa Miến Điện, Sri Lanka và Thái Lan.",["tangmien_mien"]
   ]
  ],
  "vd": [
@@ -546,26 +489,16 @@ window.BAI=(window.BAI||[]).concat([{
   "nho": "Con vật đổi khi qua biên giới, nên con vật ấy ở trong đầu người.",
   "tiende": [
    [
-    "BC",
-    "Miến Điện, Sri Lanka, Thái Lan có hệ con vật theo thứ trong tuần cùng họ.",
-    [
-     "tangmien_mien"
-    ]
+    "GT",
+    "Miến Điện, Sri Lanka, Thái Lan có hệ con vật theo thứ trong tuần cùng họ.",["tangmien_mien"]
+   ],
+   [
+    "GT",
+    "Ở ba nơi, cùng một thứ ứng với con vật khác nhau.",["tangmien_mien"]
    ],
    [
     "BC",
-    "Ở ba nơi, cùng một thứ ứng với con vật khác nhau.",
-    [
-     "tangmien_mien"
-    ]
-   ],
-   [
-    "BC",
-    "Hệ Tây Tạng gộp hai hệ có cách chia trời khác nhau.",
-    [
-     "tangmien_tang",
-     "tangmien_lich"
-    ]
+    "Hệ Tây Tạng gộp hai hệ có cách chia trời khác nhau.",["tangmien_ram","tangmien_ber","tangmien_tang","tangmien_lich"]
    ]
   ],
   "chuoi": [
@@ -575,11 +508,8 @@ window.BAI=(window.BAI||[]).concat([{
     []
    ],
    [
-    "BC",
-    "Thực tế: thứ Bảy là rồng rắn, là quạ, là hổ.",
-    [
-     "tangmien_mien"
-    ]
+    "GT",
+    "Thực tế: thứ Bảy là rồng rắn, là quạ, là hổ.",["tangmien_mien"]
    ],
    [
     "GT",

@@ -171,29 +171,18 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cái vòng tròn ấy vẽ gì? Vẽ đường Mặt Trời đi trong một năm nhìn từ trái đất, gọi là hoàng đạo, tròn 360 độ. Cắt mười hai khoanh, mỗi khoanh 30 độ, đó là mười hai cung. Khoanh số một, Bạch Dương, bắt đầu đúng ngày xuân phân, quãng 19 tới 21 tháng 3. Bởi vậy cung của phương Tây thật ra là lịch mùa: Bạch Dương là đầu xuân, Cự Giải đầu hè, Thiên Bình đầu thu, Ma Kết đầu đông.",
-   [
-    "taychu_cung"
-   ],
+   "Cái vòng tròn ấy vẽ gì? Vẽ đường Mặt Trời đi trong một năm nhìn từ trái đất, gọi là hoàng đạo, tròn 360 độ. Cắt mười hai khoanh, mỗi khoanh 30 độ, đó là mười hai cung. Khoanh số một, Bạch Dương, bắt đầu đúng ngày xuân phân, quãng 19 tới 21 tháng 3. Bởi vậy cung của phương Tây thật ra là lịch mùa: Bạch Dương là đầu xuân, Cự Giải đầu hè, Thiên Bình đầu thu, Ma Kết đầu đông.",["taychu_pto","taychu_cung"],
    {
     "svg": H.vong12
    }
   ],
   [
    "BC",
-   "Bốn nguyên tố là gì? Là lửa, đất, khí, nước, do triết gia Hy Lạp Empedocles nêu ra ở thế kỷ 5 trước Công nguyên. Trong chiêm tinh: lửa thì hăng, đất thì thực tế, khí thì hay nói, hay nghĩ, nước thì hay cảm. Mỗi nguyên tố có ba cung. Mẹo nhớ: xếp mười hai cung theo thứ tự rồi đọc vòng lửa, đất, khí, nước, lửa, đất, khí, nước, cứ thế quay ba vòng là hết.",
-   [
-    "taychu_cung",
-    "taychu_asc"
-   ]
+   "Bốn nguyên tố là gì? Là lửa, đất, khí, nước, do triết gia Hy Lạp Empedocles nêu ra ở thế kỷ 5 trước Công nguyên. Trong chiêm tinh: lửa thì hăng, đất thì thực tế, khí thì hay nói, hay nghĩ, nước thì hay cảm. Mỗi nguyên tố có ba cung. Mẹo nhớ: xếp mười hai cung theo thứ tự rồi đọc vòng lửa, đất, khí, nước, lửa, đất, khí, nước, cứ thế quay ba vòng là hết.",["taychu_pto","taychu_iep","taychu_cung","taychu_asc"]
   ],
   [
    "BC",
-   "Ba thể là gì? Là vị trí của cung trong mùa. Đầu mùa là thể khởi đầu: Bạch Dương, Cự Giải, Thiên Bình, Ma Kết. Giữa mùa là thể giữ vững: Kim Ngưu, Sư Tử, Bọ Cạp, Bảo Bình. Cuối mùa là thể chuyển đổi: Song Tử, Xử Nữ, Nhân Mã, Song Ngư. Trong nhà mình cũng có ba kiểu người như vậy: người bày việc ra, người giữ cho xong, người xoay xở khi hỏng kế hoạch.",
-   [
-    "taychu_cung",
-    "taychu_asc"
-   ]
+   "Ba thể là gì? Là vị trí của cung trong mùa. Đầu mùa là thể khởi đầu: Bạch Dương, Cự Giải, Thiên Bình, Ma Kết. Giữa mùa là thể giữ vững: Kim Ngưu, Sư Tử, Bọ Cạp, Bảo Bình. Cuối mùa là thể chuyển đổi: Song Tử, Xử Nữ, Nhân Mã, Song Ngư. Trong nhà mình cũng có ba kiểu người như vậy: người bày việc ra, người giữ cho xong, người xoay xở khi hỏng kế hoạch.",["taychu_pto","taychu_cung","taychu_asc"]
   ],
   [
    "GT",
@@ -207,84 +196,51 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cung nào “ngược” cung nào? Cung đứng đối diện trên vòng tròn, cách sáu ô. Bạch Dương đối Thiên Bình, Kim Ngưu đối Bọ Cạp, Song Tử đối Nhân Mã, Cự Giải đối Ma Kết, Sư Tử đối Bảo Bình, Xử Nữ đối Song Ngư. Để ý: cặp nào cũng cùng thể, và lửa luôn đối khí, đất luôn đối nước. Cả bảng này là hình học của số 12, xếp theo thứ tự là tự ra, không cần nhìn sao nào.",
-   [
-    "taychu_cung"
-   ]
+   "Cung nào “ngược” cung nào? Cung đứng đối diện trên vòng tròn, cách sáu ô. Bạch Dương đối Thiên Bình, Kim Ngưu đối Bọ Cạp, Song Tử đối Nhân Mã, Cự Giải đối Ma Kết, Sư Tử đối Bảo Bình, Xử Nữ đối Song Ngư. Để ý: cặp nào cũng cùng thể, và lửa luôn đối khí, đất luôn đối nước. Cả bảng này là hình học của số 12, xếp theo thứ tự là tự ra, không cần nhìn sao nào.",["taychu_pto","taychu_cung"]
   ],
   [
    "BC",
-   "Hành tinh gồm những vị nào? Người xưa đếm bảy vị thấy bằng mắt thường: Mặt Trời, Mặt Trăng, Thuỷ, Kim, Hoả, Mộc, Thổ. Mặt Trời và Mặt Trăng cũng bị gọi là hành tinh, vì chữ này gốc Hy Lạp nghĩa là kẻ lang thang. Mỗi vị lo một việc: Mặt Trời là sức sống, Mặt Trăng là tâm trạng, Thuỷ là lời nói, Kim là yêu và tiền, Hoả là sức đánh, Mộc là mở rộng, Thổ là giới hạn.",
-   [
-    "taychu_ht",
-    "taychu_tr"
-   ],
+   "Hành tinh gồm những vị nào? Người xưa đếm bảy vị thấy bằng mắt thường: Mặt Trời, Mặt Trăng, Thuỷ, Kim, Hoả, Mộc, Thổ. Mặt Trời và Mặt Trăng cũng bị gọi là hành tinh, vì chữ này gốc Hy Lạp nghĩa là kẻ lang thang. Mỗi vị lo một việc: Mặt Trời là sức sống, Mặt Trăng là tâm trạng, Thuỷ là lời nói, Kim là yêu và tiền, Hoả là sức đánh, Mộc là mở rộng, Thổ là giới hạn.",["taychu_pto","taychu_ht","taychu_tr"],
    {
     "svg": H.bayvi
    }
   ],
   [
-   "BC",
-   "Thiên Vương, Hải Vương, Diêm Vương thì sao? Phải có kính thiên văn mới biết, nên chiêm tinh cổ không có chỗ cho họ. Người đời sau ghép thêm nghĩa: Thiên Vương là đảo lộn, Hải Vương là mơ mộng và lẫn lộn, Diêm Vương là lột xác. Điều đáng nghĩ: chưa thầy sao nào nhìn lá số thấy lệch mà đoán ra còn hành tinh ẩn. Hải Vương được tìm ra nhờ phép tính lực hút của Newton.",
-   [
-    "taychu_tr",
-    "taychu_sci"
-   ]
+   "GT",
+   "Thiên Vương, Hải Vương, Diêm Vương thì sao? Phải có kính thiên văn mới biết, nên chiêm tinh cổ không có chỗ cho họ. Người đời sau ghép thêm nghĩa: Thiên Vương là đảo lộn, Hải Vương là mơ mộng và lẫn lộn, Diêm Vương là lột xác. Điều đáng nghĩ: chưa thầy sao nào nhìn lá số thấy lệch mà đoán ra còn hành tinh ẩn. Hải Vương được tìm ra nhờ phép tính lực hút của Newton.",["taychu_tr","taychu_sci"]
   ],
   [
    "BC",
-   "“Chủ cung” nghĩa là gì? Mỗi cung có một hành tinh làm chủ nhà. Bạch Dương: Hoả. Kim Ngưu, Thiên Bình: Kim. Song Tử, Xử Nữ: Thuỷ. Cự Giải: Mặt Trăng. Sư Tử: Mặt Trời. Nhân Mã: Mộc. Ma Kết: Thổ. Bọ Cạp, Bảo Bình, Song Ngư xưa thuộc Hoả, Thổ, Mộc, từ thế kỷ 20 nhiều người chuyển sang Diêm Vương, Thiên Vương, Hải Vương. Hành tinh về cung mình làm chủ thì coi như ngồi đúng ghế nhà mình.",
-   [
-    "taychu_cung"
-   ]
+   "“Chủ cung” nghĩa là gì? Mỗi cung có một hành tinh làm chủ nhà. Bạch Dương: Hoả. Kim Ngưu, Thiên Bình: Kim. Song Tử, Xử Nữ: Thuỷ. Cự Giải: Mặt Trăng. Sư Tử: Mặt Trời. Nhân Mã: Mộc. Ma Kết: Thổ. Bọ Cạp, Bảo Bình, Song Ngư xưa thuộc Hoả, Thổ, Mộc, từ thế kỷ 20 nhiều người chuyển sang Diêm Vương, Thiên Vương, Hải Vương. Hành tinh về cung mình làm chủ thì coi như ngồi đúng ghế nhà mình.",["taychu_pto","taychu_cung"]
   ],
   [
    "BC",
-   "Nhà là gì mà khác cung? Cung tính theo mùa trong năm, ai sinh cùng ngày cũng giống nhau. Nhà tính theo giờ và nơi sinh. Từ chân trời phía đông lúc em bé khóc, đếm mười hai khoang xuống dưới rồi vòng lên. Nhà 1 là bản thân, 2 tiền của, 3 anh em và học hành, 4 gia đình, 5 con cái và niềm vui, 6 sức khoẻ và việc hằng ngày, 7 vợ chồng, 8 mất mát và của chung, 9 đi xa, 10 sự nghiệp, 11 bạn bè, 12 phần kín.",
-   [
-    "taychu_nha"
-   ],
+   "Nhà là gì mà khác cung? Cung tính theo mùa trong năm, ai sinh cùng ngày cũng giống nhau. Nhà tính theo giờ và nơi sinh. Từ chân trời phía đông lúc em bé khóc, đếm mười hai khoang xuống dưới rồi vòng lên. Nhà 1 là bản thân, 2 tiền của, 3 anh em và học hành. Nhà 4 gia đình, 5 con cái và niềm vui, 6 sức khoẻ và việc hằng ngày. Nhà 7 vợ chồng, 8 mất mát và của chung, 9 đi xa. Nhà 10 sự nghiệp, 11 bạn bè, 12 phần kín.",["taychu_iep","taychu_gos","taychu_nha"],
    {
     "svg": H.nha12
    }
   ],
   [
-   "BC",
-   "Nhà nào được coi là mạnh? Bốn nhà góc: 1, 4, 7, 10. Hãy hình dung bốn cái cột của căn nhà. Sát sau mỗi cột là một nhà vừa: 2, 5, 8, 11. Còn lại 3, 6, 9, 12 bị coi là yếu, hành tinh ở đó khó làm việc. Nhớ mẹo: cột, sàn, hiên, cứ ba nhà một vòng. Nhà cũng có cặp nhìn nhau: bản thân đối vợ chồng, tiền mình đối tiền chung, gia đình đối sự nghiệp.",
-   [
-    "taychu_nha",
-    "taychu_cung"
-   ]
+   "GT",
+   "Nhà nào được coi là mạnh? Bốn nhà góc: 1, 4, 7, 10. Hãy hình dung bốn cái cột của căn nhà. Sát sau mỗi cột là một nhà vừa: 2, 5, 8, 11. Còn lại 3, 6, 9, 12 bị coi là yếu, hành tinh ở đó khó làm việc. Nhớ mẹo: cột, sàn, hiên, cứ ba nhà một vòng. Nhà cũng có cặp nhìn nhau: bản thân đối vợ chồng, tiền mình đối tiền chung, gia đình đối sự nghiệp.",["taychu_nha","taychu_cung"]
   ],
   [
    "BC",
-   "Vì sao hai trang mạng cho tôi hai nhà khác nhau? Vì có hơn mười cách chia. Cách xưa nhất lấy trọn mỗi cung làm một nhà. Cách phổ biến nay là Placidus, chia theo thời gian, nên nhà to nhà nhỏ, tới gần cực thì hỏng, không tính được. Mỗi cách một thoả hiệp, giới chiêm tinh vẫn cãi nhau cách nào đúng. Nên trước khi giật mình vì “Thổ rơi vào nhà 8”, hãy hỏi: theo cách chia nào?",
-   [
-    "taychu_nha"
-   ],
+   "Vì sao hai trang mạng cho tôi hai nhà khác nhau? Vì có hơn mười cách chia. Cách xưa nhất lấy trọn mỗi cung làm một nhà. Cách phổ biến nay là Placidus, chia theo thời gian, nên nhà to nhà nhỏ, tới gần cực thì hỏng, không tính được. Mỗi cách một thoả hiệp, giới chiêm tinh vẫn cãi nhau cách nào đúng. Nên trước khi giật mình vì “Thổ rơi vào nhà 8”, hãy hỏi: theo cách chia nào?",["taychu_gos","taychu_nha"],
    {
     "svg": H.haicach
    }
   ],
   [
    "BC",
-   "Góc chiếu là gì? Là khoảng cách tính bằng độ giữa hai hành tinh trên vòng tròn. Năm góc chính: 0 độ là hội, hai vị ngồi chung ghế. 60 độ là lục hợp, dễ giúp nhau. 90 độ là vuông, va nhau. 120 độ là tam hợp, chảy thuận. 180 độ là đối, kéo co hai đầu. Để ý phép nhân vừa học: cách 120 độ thì cùng nguyên tố, cách 90 độ thì cùng thể mà khác nguyên tố. Hèn gì bên thuận bên cãi.",
-   [
-    "taychu_goc",
-    "taychu_hor",
-    "taychu_cung"
-   ],
+   "Góc chiếu là gì? Là khoảng cách tính bằng độ giữa hai hành tinh trên vòng tròn. Năm góc chính: 0 độ là hội, hai vị ngồi chung ghế. 60 độ là lục hợp, dễ giúp nhau. 90 độ là vuông, va nhau. 120 độ là tam hợp, chảy thuận. 180 độ là đối, kéo co hai đầu. Để ý phép nhân vừa học: cách 120 độ thì cùng nguyên tố, cách 90 độ thì cùng thể mà khác nguyên tố. Hèn gì bên thuận bên cãi.",["taychu_pto","taychu_goc","taychu_hor","taychu_cung"],
    {
     "svg": H.namgoc
    }
   ],
   [
-   "BC",
-   "Hai hành tinh có cần cách đúng 90,00 độ không? Không, người ta cho lệch một chút, gọi là sai số. Ví dụ Hoả và Kim cách nhau 92 độ thì vẫn tính là vuông, lệch 2 độ. Càng sát càng được coi là mạnh. Với Mặt Trời, Mặt Trăng, nhiều người cho lệch tới 8 độ. Nới rộng thì lá số nào cũng đầy đường chiếu, siết lại thì thưa. Con số 8 ấy là thói quen của nghề, mỗi thầy một mức.",
-   [
-    "taychu_goc",
-    "taychu_hor"
-   ],
+   "GT",
+   "Hai hành tinh có cần cách đúng 90,00 độ không? Không, người ta cho lệch một chút, gọi là sai số. Ví dụ Hoả và Kim cách nhau 92 độ thì vẫn tính là vuông, lệch 2 độ. Càng sát càng được coi là mạnh. Với Mặt Trời, Mặt Trăng, nhiều người cho lệch tới 8 độ. Nới rộng thì lá số nào cũng đầy đường chiếu, siết lại thì thưa. Con số 8 ấy là thói quen của nghề, mỗi thầy một mức.",["taychu_goc","taychu_hor"],
    {
     "svg": H.saiso
    }
@@ -409,40 +365,23 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Mười hai cung là bốn nguyên tố nhân ba thể, xếp theo mùa từ xuân phân.",
-   [
-    "taychu_cung"
-   ]
+   "Mười hai cung là bốn nguyên tố nhân ba thể, xếp theo mùa từ xuân phân.",["taychu_pto","taychu_cung"]
   ],
   [
    "BC",
-   "Nhà phụ thuộc giờ và nơi sinh, cung thì phụ thuộc ngày.",
-   [
-    "taychu_nha"
-   ]
+   "Nhà phụ thuộc giờ và nơi sinh, cung thì phụ thuộc ngày.",["taychu_gos","taychu_iep","taychu_nha"]
   ],
   [
    "BC",
-   "Có hơn mười cách chia nhà, chưa ai chứng minh cách nào đúng hơn.",
-   [
-    "taychu_nha"
-   ]
+   "Có hơn mười cách chia nhà, chưa ai chứng minh cách nào đúng hơn.",["taychu_gos","taychu_nha"]
   ],
   [
    "BC",
-   "Góc chiếu chính gồm 0, 60, 90, 120, 180 độ, cho lệch vài độ.",
-   [
-    "taychu_hor",
-    "taychu_goc"
-   ]
+   "Góc chiếu chính gồm 0, 60, 90, 120, 180 độ, cho lệch vài độ.",["taychu_pto","taychu_hor","taychu_goc"]
   ],
   [
-   "BC",
-   "Nghĩa của ba hành tinh xa được thêm vào sau khi có kính thiên văn.",
-   [
-    "taychu_sci",
-    "taychu_tr"
-   ]
+   "GT",
+   "Nghĩa của ba hành tinh xa được thêm vào sau khi có kính thiên văn.",["taychu_sci","taychu_tr"]
   ]
  ],
  "vd": [
@@ -540,19 +479,11 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Vị trí hành tinh và góc giữa chúng tính được, ai tính cũng ra như nhau.",
-    [
-     "taychu_hor"
-    ]
+    "Vị trí hành tinh và góc giữa chúng tính được, ai tính cũng ra như nhau.",["taychu_pto","taychu_hor"]
    ],
    [
     "BC",
-    "Nghĩa gắn với hành tinh, cung, nhà thay đổi theo thời và theo trường phái.",
-    [
-     "taychu_nha",
-     "taychu_cung",
-     "taychu_sci"
-    ]
+    "Nghĩa gắn với hành tinh, cung, nhà thay đổi theo thời và theo trường phái.",["taychu_gos","taychu_pto","taychu_nha","taychu_cung","taychu_sci"]
    ],
    [
     "GT",
@@ -568,10 +499,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Mắt xích hai: chia nhà. Hơn mười cách, kết quả khác nhau cho cùng một người.",
-    [
-     "taychu_nha"
-    ]
+    "Mắt xích hai: chia nhà. Hơn mười cách, kết quả khác nhau cho cùng một người.",["taychu_gos","taychu_nha"]
    ],
    [
     "GT",
@@ -582,10 +510,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Đo độ đồng ý giữa các nhà chiêm tinh khi đọc cùng lá số, 25 nghiên cứu cho mức chừng 0,1 trên thang tới 1. Gần như mỗi người một phách.",
-    [
-     "taychu_sci"
-    ]
+    "Gộp hơn bốn mươi nghiên cứu có kiểm soát, nhà chiêm tinh đoán không hơn may rủi, cả với việc dễ như ai hướng ngoại.",["taychu_dea","taychu_sci"]
    ]
   ],
   "loi": [
@@ -614,10 +539,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Tổng hợp 25 nghiên cứu cho thấy độ đồng ý chỉ quanh 0,1.",
-    [
-     "taychu_sci"
-    ]
+    "Bản tổng hợp năm 2003, trên hơn bốn mươi nghiên cứu, thấy họ không làm được hơn may rủi.",["taychu_dea","taychu_sci"]
    ]
   ],
   "khac": [

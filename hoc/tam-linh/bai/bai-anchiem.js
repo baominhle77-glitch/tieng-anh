@@ -160,19 +160,11 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Jyotisha nghĩa là gì? Gốc từ là ánh sáng của mặt trời, mặt trăng, các vì sao. Nó là một trong sáu môn phụ trợ cho kinh Veda. Việc đầu tiên của môn này là làm lịch: cúng lễ phải đúng ngày, muốn đúng ngày phải biết trăng tới đâu. Sách cổ nhất còn lại, Vedanga Jyotisha, có một bản chỉ 36 câu thơ. Trong đó dạy đếm ngày, đo ngày dài ngày ngắn, không có câu nào đoán số ai.",
-   [
-    "anchiem_ved",
-    "anchiem_vj"
-   ]
+   "Jyotisha nghĩa là gì? Gốc từ là ánh sáng của mặt trời, mặt trăng, các vì sao. Nó là một trong sáu môn phụ trợ cho kinh Veda. Việc đầu tiên của môn này là làm lịch: cúng lễ phải đúng ngày, muốn đúng ngày phải biết trăng tới đâu. Sách cổ nhất còn lại, Vedanga Jyotisha, có một bản chỉ 36 câu thơ. Trong đó dạy đếm ngày, đo ngày dài ngày ngắn, không có câu nào đoán số ai.",["anchiem_mis","anchiem_mak","anchiem_ved","anchiem_vj"]
   ],
   [
    "BC",
-   "Vậy phần xem lá số từ đâu ra? Phần lớn học giả thấy có dấu Hy Lạp. Một cuốn sách tiếng Phạn tên Yavanajataka, nghĩa là “lá số theo người Hy Lạp”, là một trong những cuốn sớm nhất. Mười hai cung bắt đầu từ Bạch Dương và mười hai nhà tính từ cung mọc cũng vào Ấn theo đường này. Nghiên cứu mới thì nhắc: sách ấy có nhiều chất Ấn, và năm viết còn cãi nhau. Có người cho rằng Ấn Độ tự phát triển là chính.",
-   [
-    "anchiem_ved",
-    "anchiem_yav"
-   ],
+   "Vậy phần xem lá số từ đâu ra? Phần lớn học giả thấy có dấu Hy Lạp. Một cuốn sách tiếng Phạn tên Yavanajataka, nghĩa là “lá số theo người Hy Lạp”, là một trong những cuốn sớm nhất. Mười hai cung bắt đầu từ Bạch Dương và mười hai nhà tính từ cung mọc cũng vào Ấn theo đường này. Nghiên cứu mới thì nhắc: sách ấy có nhiều chất Ấn, và năm viết còn cãi nhau. Có người cho rằng Ấn Độ tự phát triển là chính.",["anchiem_mak","anchiem_ved","anchiem_yav"],
    {
     "svg": H.duongan
    }
@@ -187,21 +179,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Hai bên cùng 12 cung, sao lại khác nhau? Vì khác vạch xuất phát. Tây bắt đầu Bạch Dương ở ngày xuân phân, tức là theo mùa. Ấn bắt đầu theo sao cố định trên trời. Tưởng tượng hai người cùng chia một cái bánh tròn làm 12, nhưng một người cắt từ chỗ có trái anh đào, người kia cắt từ chỗ cái đĩa bị mẻ. Miếng nào cũng 30 độ, tên cũng giống, mà không chồng khít lên nhau.",
-   [
-    "anchiem_ved",
-    "anchiem_side"
-   ],
+   "Hai bên cùng 12 cung, sao lại khác nhau? Vì khác vạch xuất phát. Tây bắt đầu Bạch Dương ở ngày xuân phân, tức là theo mùa. Ấn bắt đầu theo sao cố định trên trời. Tưởng tượng hai người cùng chia một cái bánh tròn làm 12, nhưng một người cắt từ chỗ có trái anh đào, người kia cắt từ chỗ cái đĩa bị mẻ. Miếng nào cũng 30 độ, tên cũng giống, mà không chồng khít lên nhau.",["anchiem_mis","anchiem_koc","anchiem_ved","anchiem_side"],
    {
     "svg": H.haivach
    }
   ],
   [
    "BC",
-   "Vì sao hai vạch trôi xa nhau? Vì trục trái đất lắc như con quay, một độ mất chừng 72 năm. Khoảng 2.000 năm trước hai vạch trùng nhau. Tới nay đã trôi chừng 24 độ. Người Ấn có phép trừ riêng cho chuyện này, gọi là ayanamsa, tức phần trôi. Có vài cách tính phần trôi, chênh nhau chút ít, cách hay dùng nhất tên Lahiri. Tức là trong nhà Ấn cũng chưa hẳn thống nhất vạch bắt đầu nằm ở đâu.",
-   [
-    "anchiem_side"
-   ],
+   "Vì sao hai vạch trôi xa nhau? Vì trục trái đất lắc như con quay, một độ mất chừng 72 năm. Khoảng 1.500 tới 2.000 năm trước hai vạch gần như trùng nhau. Tới nay đã trôi từ 20 tới 24 độ, tuỳ cách tính. Người Ấn có phép trừ riêng cho chuyện này, gọi là ayanamsa, tức phần trôi. Có vài cách tính phần trôi, chênh nhau chút ít, cách hay dùng nhất tên Lahiri. Tức là trong nhà Ấn cũng chưa hẳn thống nhất vạch bắt đầu nằm ở đâu.",["anchiem_koc","anchiem_mis","anchiem_side"],
    {
     "svg": H.troi
    }
@@ -228,61 +213,39 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "27 nhà trăng là gì? Mặt Trăng đi hết một vòng trời trong hơn 27 ngày. Người Ấn chia vòng ấy thành 27 khoang bằng nhau, mỗi khoang 13 độ 20 phút, gọi là nakshatra. Đêm nay Trăng ngủ ở khoang này, đêm mai sang khoang kế. Mỗi khoang có một ngôi sao sáng làm bảng tên. Tính thử: 360 chia 27 đúng 13 độ 20 phút. Bản cũ có khi đếm 28. Trung Hoa cũng có 28 tú, bài sau sẽ gặp.",
-   [
-    "anchiem_ved",
-    "anchiem_nak"
-   ],
+   "27 nhà trăng là gì? Mặt Trăng đi hết một vòng trời trong hơn 27 ngày. Người Ấn chia vòng ấy thành 27 khoang bằng nhau, mỗi khoang 13 độ 20 phút, gọi là nakshatra. Đêm nay Trăng ngủ ở khoang này, đêm mai sang khoang kế. Mỗi khoang có một ngôi sao sáng làm bảng tên. Tính thử: 360 chia 27 đúng 13 độ 20 phút. Bản cũ có khi đếm 28. Trung Hoa cũng có 28 tú, bài sau sẽ gặp.",["anchiem_mis","anchiem_ved","anchiem_nak"],
    {
     "svg": H.haibay
    }
   ],
   [
-   "BC",
-   "Có truyện gì để dễ nhớ không? Có, truyện hay lắm. 27 khoang là 27 cô con gái của ông Daksha, đều gả cho thần Mặt Trăng Chandra. Chandra chỉ mê một mình Rohini, bỏ bê 26 cô kia. Bố vợ giận, nguyền cho anh hao mòn, thế là Trăng cứ tròn rồi khuyết mỗi tháng. Một câu chuyện dạy được ba thứ cùng lúc: Trăng đổi hình, có 27 chỗ ngủ, và đừng thiên vị.",
-   [
-    "anchiem_nak"
-   ]
+   "GT",
+   "Có truyện gì để dễ nhớ không? Có, truyện hay lắm. 27 khoang là 27 cô con gái của ông Daksha, đều gả cho thần Mặt Trăng Chandra. Chandra chỉ mê một mình Rohini, bỏ bê 26 cô kia. Bố vợ giận, nguyền cho anh hao mòn, thế là Trăng cứ tròn rồi khuyết mỗi tháng. Một câu chuyện dạy được ba thứ cùng lúc: Trăng đổi hình, có 27 chỗ ngủ, và đừng thiên vị.",["anchiem_nak"]
   ],
   [
    "BC",
-   "Mỗi nhà trăng chia nhỏ nữa không? Có, chia bốn bước, mỗi bước 3 độ 20 phút. 27 nhà nhân 4 được 108 bước, trùng số hạt trong tràng chuỗi mà nhiều người lần. Chia tới 108 thì cũng khớp 12 cung, mỗi cung chín bước. Con số chia đẹp như vậy nên người ta thích. Mặt Trăng của bạn đứng ở bước nào thì có nơi chọn âm đầu cho tên con theo bước đó.",
-   [
-    "anchiem_nak",
-    "anchiem_ved"
-   ],
+   "Mỗi nhà trăng chia nhỏ nữa không? Có, chia bốn bước, mỗi bước 3 độ 20 phút. 27 nhà nhân 4 được 108 bước, trùng số hạt trong tràng chuỗi mà nhiều người lần. Chia tới 108 thì cũng khớp 12 cung, mỗi cung chín bước. Con số chia đẹp như vậy nên người ta thích. Mặt Trăng của bạn đứng ở bước nào thì có nơi chọn âm đầu cho tên con theo bước đó.",["anchiem_mak","anchiem_nak","anchiem_ved"],
    {
     "svg": H.bonbuoc
    }
   ],
   [
    "BC",
-   "Hành tinh của Ấn có khác không? Có chín vị, gọi là navagraha. Bảy vị sáng giống bên Tây cổ: Mặt Trời, Mặt Trăng, Hoả, Thuỷ, Mộc, Kim, Thổ. Thêm hai vị bóng Rahu và Ketu. Không có Thiên Vương, Hải Vương, Diêm Vương. Bảy vị sáng cũng chính là tên bảy ngày trong tuần. Đền Hindu thường có góc thờ riêng chín vị. Ở Trà Kiệu, Quảng Nam, người Chăm thế kỷ 10 cũng tạc bệ đá chín vị, nay ở bảo tàng TP.HCM.",
-   [
-    "anchiem_nav",
-    "anchiem_ved",
-    "anchiem_cham"
-   ],
+   "Hành tinh của Ấn có khác không? Có chín vị, gọi là navagraha. Bảy vị sáng giống bên Tây cổ: Mặt Trời, Mặt Trăng, Hoả, Thuỷ, Mộc, Kim, Thổ. Thêm hai vị bóng Rahu và Ketu. Không có Thiên Vương, Hải Vương, Diêm Vương. Bảy vị sáng cũng chính là tên bảy ngày trong tuần. Đền Hindu thường có góc thờ riêng chín vị. Ở Trà Kiệu, Quảng Nam, người Chăm thế kỷ 10 cũng tạc bệ đá chín vị, nay ở bảo tàng TP.HCM.",["anchiem_lac","anchiem_mis","anchiem_nav","anchiem_ved","anchiem_cham"],
    {
     "svg": H.chinvi
    }
   ],
   [
    "BC",
-   "Rahu và Ketu là gì mà vô hình? Là hai điểm đường đi của Mặt Trăng cắt đường đi của Mặt Trời. Trăng non hay trăng tròn mà rơi đúng gần hai điểm này thì có nhật thực, nguyệt thực. Truyện kể: một con quỷ định nuốt mặt trời, bị thần Vishnu chém đứt đầu, đầu thành Rahu, thân thành Ketu. Phép tính sau câu chuyện là thật: biết hai điểm này thì đoán được ngày nhật thực. Chúng đi giật lùi, một vòng chừng 18 năm.",
-   [
-    "anchiem_ved"
-   ],
+   "Rahu và Ketu là gì mà vô hình? Là hai điểm đường đi của Mặt Trăng cắt đường đi của Mặt Trời. Trăng non hay trăng tròn mà rơi đúng gần hai điểm này thì có nhật thực, nguyệt thực. Truyện kể: một con quỷ định nuốt mặt trời, bị thần Vishnu chém đứt đầu, đầu thành Rahu, thân thành Ketu. Phép tính sau câu chuyện là thật: biết hai điểm này thì đoán được ngày nhật thực. Chúng đi giật lùi, một vòng chừng 18 năm.",["anchiem_lar","anchiem_mis","anchiem_ved"],
    {
     "svg": H.rahu
    }
   ],
   [
-   "BC",
-   "Góc chiếu của Ấn tính sao? Đếm nhà, không đo độ. Vị nào cũng nhìn sang nhà thứ bảy trước mặt mình. Riêng Hoả nhìn thêm nhà 4 và 8, Mộc thêm nhà 5 và 9, Thổ thêm nhà 3 và 10. Hình dung mỗi vị ngồi ở một phòng, thò đầu ra cửa sổ, có vị nhiều cửa sổ hơn. Vì đếm nhà nên khỏi lo lệch mấy độ, đơn giản hơn cách Tây.",
-   [
-    "anchiem_ved"
-   ],
+   "GT",
+   "Góc chiếu của Ấn tính sao? Đếm nhà, không đo độ. Vị nào cũng nhìn sang nhà thứ bảy trước mặt mình. Riêng Hoả nhìn thêm nhà 4 và 8, Mộc thêm nhà 5 và 9, Thổ thêm nhà 3 và 10. Hình dung mỗi vị ngồi ở một phòng, thò đầu ra cửa sổ, có vị nhiều cửa sổ hơn. Vì đếm nhà nên khỏi lo lệch mấy độ, đơn giản hơn cách Tây.",["anchiem_ved"],
    {
     "svg": H.anhnhin
    }
@@ -416,11 +379,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Jyotisha khởi đầu là môn làm lịch cho lễ cúng, bản cổ không nhắc bói toán.",
-   [
-    "anchiem_ved",
-    "anchiem_vj"
-   ]
+   "Jyotisha khởi đầu là môn làm lịch cho lễ cúng, bản cổ không nhắc bói toán.",["anchiem_mis","anchiem_mak","anchiem_ved","anchiem_vj"]
   ],
   [
    "BC",
@@ -432,18 +391,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "27 nhà trăng, mỗi nhà 13 độ 20 phút, chia bốn bước.",
-   [
-    "anchiem_ved",
-    "anchiem_nak"
-   ]
+   "27 nhà trăng, mỗi nhà 13 độ 20 phút, chia bốn bước.",["anchiem_mis","anchiem_mak","anchiem_ved","anchiem_nak"]
   ],
   [
    "BC",
-   "Rahu và Ketu là hai giao điểm, dùng để tính nhật thực, nguyệt thực.",
-   [
-    "anchiem_ved"
-   ]
+   "Rahu và Ketu là hai giao điểm, dùng để tính nhật thực, nguyệt thực.",["anchiem_mis","anchiem_lar","anchiem_ved"]
   ],
   [
    "BC",
@@ -556,18 +508,11 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Cung Ấn khớp với chòm sao trên trời hơn cung Tây.",
-    [
-     "anchiem_ved",
-     "anchiem_side"
-    ]
+    "Cung Ấn khớp với chòm sao trên trời hơn cung Tây.",["anchiem_koc","anchiem_mis","anchiem_ved","anchiem_side"]
    ],
    [
     "BC",
-    "Cả hai môn đều gán tính nết và số phận cho cung.",
-    [
-     "anchiem_ved"
-    ]
+    "Cả hai môn đều gán tính nết và số phận cho cung.",["anchiem_mak","anchiem_ved"]
    ],
    [
     "GT",
@@ -584,11 +529,8 @@ window.BAI=(window.BAI||[]).concat([{
     ]
    ],
    [
-    "BC",
-    "Thực tế người ta dễ gật với cả hai, vì mô tả đủ rộng. Cả lớp nhận cùng một bản mà chấm trung bình 4,2 trên 5.",
-    [
-     "anchiem_sci"
-    ]
+    "GT",
+    "Thực tế người ta dễ gật với cả hai, vì mô tả đủ rộng. Cả lớp nhận cùng một bản mà chấm trung bình 4,2 trên 5.",["anchiem_sci"]
    ],
    [
     "GT",
