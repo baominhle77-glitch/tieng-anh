@@ -12,5 +12,5 @@ lavang_qt:{"t":"Đoàn Triệu Long. Vài nét về Công giáo trên vùng đ�
 lavang_tamlinh:{"t":"Lê Cường. Địa danh tâm linh ở tỉnh Quảng Trị. Tạp chí Khoa học và Công nghệ, Trường Đại học Khoa học Huế 2(2), 2014. Đã đọc phần La Vang.","u":"https://jos.husc.edu.vn/UPLOADS/numbers/4/53_fulltext_1.1.%20Van%20-%20Le%20Cuong.pdf"},
 lavang_lv:{"t":"Our Lady of La Vang, Wikipedia tiếng Anh. Đã đọc.","u":"https://en.wikipedia.org/wiki/Our_Lady_of_La_Vang"},
 lavang_enc:{"t":"La Vang, Our Lady of. Encyclopedia.com. Đã đọc cả mục.","u":"https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/la-vang-our-lady"},
-lavang_sacred:{"t":"La Vang Marian Shrine. Sacred Sites. Đã đọc phần tên gọi.","u":"https://ftp.sacredsites.com/asia/vietnam/la_vang_marian_shrine.html"}
+lavang_sacred:{"t":"La Vang Marian Shrine. Sacred Sites. Đã đọc phần tên gọi.","u":"https://sacredsites.com/asia/vietnam/la_vang_marian_shrine.html"}
 });

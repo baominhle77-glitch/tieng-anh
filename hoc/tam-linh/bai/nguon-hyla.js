@@ -9,7 +9,7 @@ Object.assign(window.NGUON,{"hyla_bangchi":{"t":"Curse tablet. Wikipedia tiếng
 "hyla_louvre":{"t":"A Cursed Figurine. Brent Nongbri, 2023, về bộ hiện vật Louvre E 27145. Đã đọc bài.","u":"https://brentnongbri.com/2023/01/07/a-cursed-figurine/"},
 "hyla_magos":{"t":"Magic in the Greco-Roman world. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Magic_in_the_Greco-Roman_world"},
 "hyla_theoris":{"t":"Theoris of Lemnos. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Theoris_of_Lemnos"},
-"hyla_apuleius":{"t":"Apologia, bài tự bào chữa của Apuleius, bản dịch tiếng Anh, trang khoa Triết, Đại học Massachusetts Boston. Đã đọc phần lớn.","u":"https://www.faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Neoplatonism/Apologia%20Apuleii2.htm"},
+"hyla_apuleius":{"t":"Apologia, bài tự bào chữa của Apuleius, bản dịch tiếng Anh, trang khoa Triết, Đại học Massachusetts Boston. Đã đọc phần lớn.","u":"https://web.archive.org/web/20211115044744/https://faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Neoplatonism/Apologia%20Apuleii2.htm"},
 "hyla_sot":{"t":"Brit. 51.18, bùa chữ chống sốt cách nhật. Roman Inscriptions of Britain. Đã đọc bản dịch và chú giải.","u":"https://romaninscriptionsofbritain.org/inscriptions/Brit.51.18"},
 "hyla_abracadabra":{"t":"Abracadabra. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Abracadabra"},
 "hyla_abraxas":{"t":"Abraxas. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Abraxas"}});

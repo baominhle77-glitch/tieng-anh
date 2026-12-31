@@ -11,7 +11,7 @@ sosanh_bu:{"t":"BetterUp. Manifestation methods. Bài hướng dẫn phổ thôn
 sosanh_nv:{"t":"Wikipedia. Neville Goddard. Bài tổng hợp, đã đọc.","u":"https://en.wikipedia.org/wiki/Neville_Goddard"},
 sosanh_np:{"t":"Goddard, N. (1954). The Pruning Shears of Revision. Bài giảng ghi chữ, đọc phần cách làm.","u":"https://archive.org/details/NevilleGoddard003"},
 sosanh_ni:{"t":"Goddard, N. (14/7/1969). Imagination. Bài giảng ghi chữ, đọc đoạn kể chuyện rời quân ngũ.","u":"https://archive.org/details/NevilleGoddard001"},
-sosanh_pg:{"t":"Bản lưu bài Wikipedia Prosperity theology. Bài tổng hợp, đã đọc.","u":"https://bedwards.github.io/hex-index/wikipedia/prosperity-theology/index.html"},
+sosanh_pg:{"t":"Bài Wikipedia Prosperity theology. Bài tổng hợp, đã đọc.","u":"https://en.wikipedia.org/wiki/Prosperity_theology"},
 sosanh_or:{"t":"Oettingen, G., Reininger, K. M. (2016). The power of prospection: mental contrasting and behavior change. Đã đọc.","u":"https://www.psy.uni-hamburg.de/arbeitsbereiche/paedagogische-psychologie-und-motivation/personen/oettingen-gabriele/dokumente/oettingen-reininger-2016.pdf"},
 sosanh_mc:{"t":"Wang, G., Wang, Y., Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology. Đã đọc.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892"},
 sosanh_pt:{"t":"Pham, L. B., Taylor, S. E. (1999). From thought to action. Personality and Social Psychology Bulletin. Đọc tóm tắt.","u":"https://journals.sagepub.com/doi/10.1177/0146167299025002010"},

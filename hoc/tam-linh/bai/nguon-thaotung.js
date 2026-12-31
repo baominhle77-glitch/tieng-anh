@@ -1,7 +1,7 @@
 /* Đã mở và đọc 28/12/2026 */
 Object.assign(window.NGUON,{
 thaotung_phanloai:{"t":"Rodríguez-Carballeira và cộng sự. Group psychological abuse: Taxonomy and severity of its components. European Journal of Psychology Applied to Legal Context 7(1), 2015. 31 chuyên gia chấm.","u":"https://journals.copmadrid.org/ejpalc/art/j.ejpal.2014.11.001"},
-thaotung_lalich:{"t":"Janja Lalich. Characteristics Associated with Cultic Groups. Tài liệu nộp Nghị viện bang Victoria, Úc. Bài viết lại ý bằng lời riêng.","u":"https://www.parliament.vic.gov.au/4ab356/contentassets/111e29eeb560412093b92d71269764b5/lalich_hearing-document-1---cultic-characteristics.pdf"},
+thaotung_lalich:{"t":"Janja Lalich. Characteristics Associated with Cultic Groups. Tài liệu nộp Nghị viện bang Victoria, Úc. Bài viết lại ý bằng lời riêng.","u":"https://web.archive.org/web/20251126080921/https://www.parliament.vic.gov.au/4ab356/contentassets/111e29eeb560412093b92d71269764b5/lalich_hearing-document-1---cultic-characteristics.pdf"},
 thaotung_pt:{"t":"Psychiatric Times. Clinical Update on Cults. Bài tổng quan cho bác sĩ tâm thần, số liệu đã cũ.","u":"https://www.psychiatrictimes.com/view/clinical-update-cults"},
 thaotung_tt23:{"t":"Tuổi Trẻ, 31/5/2023. Bộ Công an: người dân cảnh giác với sự trở lại của Hội thánh Đức Chúa trời mẹ.","u":"https://tuoitre.vn/bo-cong-an-nguoi-dan-canh-giac-voi-su-tro-lai-cua-hoi-thanh-duc-chua-troi-me-20230531152540223.htm"},
 thaotung_barker:{"t":"Bách khoa Wikipedia tiếng Anh. The Making of a Moonie. Giới thiệu sách của Eileen Barker; chưa đọc cả cuốn.","u":"https://en.wikipedia.org/wiki/The_Making_of_a_Moonie"},

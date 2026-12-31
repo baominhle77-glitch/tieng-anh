@@ -275,7 +275,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Tôi học qua mạng thì sao? Coi chừng người đăng. Tháng 3 năm 2026, nhóm ở Đại học East Anglia tổng hợp các nghiên cứu về nội dung sức khoẻ tâm thần trên mạng. Trên TikTok, 52 phần trăm video về tăng động giảm chú ý và 41 phần trăm về tự kỷ có thông tin sai lệch. Người có chuyên môn y tế đăng thì chỉ 3 phần trăm sai, người khác thì 55. Vậy câu đầu tiên cần hỏi không phải video có hay không, mà là ai đang nói.",
+   "Tôi học qua mạng thì sao? Coi chừng người đăng. Tháng 3 năm 2026, nhóm ở Đại học East Anglia tổng hợp các nghiên cứu về nội dung sức khoẻ tâm thần trên mạng. Trên TikTok, 52 phần trăm video về tăng động giảm chú ý và 41 phần trăm về tự kỷ có thông tin sai lệch. Người có chuyên môn y tế đăng thì chỉ 3 phần trăm sai, người khác thì 55. Vậy câu đầu tiên cần hỏi là ai đang nói, rồi mới xét video hay dở.",
    [
     "traoluu_uea"
    ],

@@ -12,5 +12,5 @@ Object.assign(window.NGUON,{"loban_rowe":{"t":"Fengshui in the Lu Ban Jing ‘Di
 "loban_thuoc":{"t":"Lu Ban’s Ruler. Bảo tàng Đồ gỗ Truyền thống Trấn Tĩnh, Thượng Hải, trên Google Arts & Culture. Đã đọc trang mô tả.","u":"https://artsandculture.google.com/asset/lu-ban-s-ruler-unknown/CQFb3G5U4umHNg"},
 "loban_dautu":{"t":"Nguồn gốc, ý nghĩa và cách sử dụng thước Lỗ Ban. Báo Đầu tư. Đã đọc bài.","u":"https://baodautu.vn/batdongsan/nguon-goc-y-nghia-va-cach-su-dung-thuoc-lo-ban-d45868.html"},
 "loban_qtm":{"t":"Thước Lỗ Ban là gì? Quantrimang.com. Đã đọc bài.","u":"https://quantrimang.com/cuoc-song/thuoc-lo-ban-175844"},
-"loban_thuat":{"t":"Amulets and the Marketplace. Vũ Hồng Thuật, Asian Ethnology 67(2), 2008. Đã đọc các phần chính.","u":"https://asianethnology.org/article/373/download"},
+"loban_thuat":{"t":"Amulets and the Marketplace. Vũ Hồng Thuật, Asian Ethnology 67(2), 2008. Đã đọc các phần chính. Trang của riêng bài này đã đóng, link dẫn tới trang chủ nơi đăng.","u":"https://asianethnology.org/"},
 "loban_toanthu":{"t":"Lỗ Ban toàn thư, bản in năm 1997, bản quét trên Internet Archive. Đã xem trang bìa, trang ghi nhà xuất bản và mục lục.","u":"https://archive.org/details/20260605_20260605_0631"}});

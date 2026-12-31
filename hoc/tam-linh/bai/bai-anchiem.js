@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Bạn sinh mùng 1 tháng 4, bên Tây là Bạch Dương, bên Ấn là Song Ngư. Ai đúng?",
  "noi": "Mấy bài trước là chiêm tinh Tây, đếm cung theo mùa. Ấn Độ đếm theo sao.",
  "sau": "Bài sau dựng lá số Ấn cho bé Na và tính các “vận hành tinh” của bé.",
- "tom": "Chiêm tinh Ấn Độ, gọi là Jyotisha, nghĩa gốc là ánh sáng. Bài kể nó đi từ cuốn lịch cúng tế thành môn xem lá số, vì sao cung của Ấn lệch cung Tây chừng 24 độ, 27 nhà của Mặt Trăng là gì, hai “hành tinh bóng” Rahu và Ketu từ đâu ra, và vì sao Tết của người Thái, người Khmer rơi vào giữa tháng 4.",
+ "tom": "Chiêm tinh Ấn Độ, gọi là Jyotisha, nghĩa gốc là ánh sáng. Bài kể nó đi từ cuốn lịch cúng tế thành môn xem lá số, và vì sao cung của Ấn lệch cung Tây chừng 24 độ. Bạn cũng sẽ biết 27 nhà của Mặt Trăng là gì, hai “hành tinh bóng” Rahu và Ketu từ đâu ra, và vì sao Tết của người Thái, người Khmer rơi vào giữa tháng 4.",
  "gap": [
   "Jyotisha là một trong sáu môn phụ trợ cho kinh Veda, ban đầu để làm lịch.",
   "Hai môn cùng 12 cung mà lệch nhau chừng 24 độ, gần một cung.",

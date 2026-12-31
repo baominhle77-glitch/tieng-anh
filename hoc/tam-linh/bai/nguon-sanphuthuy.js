@@ -3,7 +3,7 @@ Object.assign(window.NGUON,{"sanphuthuy_leeson":{"t":"Witch Trials. Peter T. Lee
 "sanphuthuy_inan":{"t":"Bản tin Viện Santa Fe về nghiên cứu của Kerice Doten-Snitker và cộng sự trên Theory and Society, 27/9/2024. Đã đọc bản tin.","u":"https://www.eurekalert.org/news-releases/1060611"},
 "sanphuthuy_scotland":{"t":"The Survey of Scottish Witchcraft: câu hỏi thường gặp. Đại học Edinburgh. Đã đọc trang.","u":"https://ssw.mdss-preproduction.efi.ed.ac.uk/faq/"},
 "sanphuthuy_nannhan":{"t":"Searching for the Victims of the Early Modern European Witch-Hunt, c.1450–1750. Joe W.E. Chaplin, Essex Student Journal 10(1), 2019. Đã đọc các phần chính.","u":"https://publications.essex.ac.uk/esj/article/id/12/"},
-"sanphuthuy_spee":{"t":"Cautio Criminalis, 1631, trích đoạn. Friedrich von Spee, bản dịch của Marcus Hellyer, German History in Documents. Đã đọc trích đoạn.","u":"https://germanhistorydocs.ghi-dc.org/pdf/eng/82_Spee_ENG.pdf"},
+"sanphuthuy_spee":{"t":"Cautio Criminalis, 1631, trích đoạn. Friedrich von Spee, bản dịch của Marcus Hellyer, German History in Documents. Đã đọc trích đoạn.","u":"https://web.archive.org/web/20250710053548/https://germanhistorydocs.ghi-dc.org/pdf/eng/82_Spee_ENG.pdf"},
 "sanphuthuy_junius":{"t":"The Witch Hunts at Bamberg: biên bản và thư Johannes Junius gửi con gái, 1628. Hanover College. Đã đọc trích đoạn.","u":"https://history.hanover.edu/courses/excerpts/244bamb.html"},
 "sanphuthuy_salazar":{"t":"Spanish Witch Trials: trích báo cáo của Alonso de Salazar. Đại học Washington. Đã đọc trang.","u":"https://courses.washington.edu/hsteu205/Spanish%20witch%20trials.htm"},
 "sanphuthuy_basque":{"t":"Basque witch trials. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Basque_witch_trials"},

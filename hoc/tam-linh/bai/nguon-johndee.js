@@ -8,7 +8,7 @@ Object.assign(window.NGUON,{"johndee_antiquity":{"t":"The mirror, the magus and 
 "johndee_dsb":{"t":"Dee, John. Dictionary of Scientific Biography, bản trên trang MacTutor, Đại học St Andrews. Đã đọc mục từ.","u":"https://mathshistory.st-andrews.ac.uk/DSB/Dee.pdf"},
 "johndee_crystal":{"t":"John Dee’s crystal. Science Museum Group, Anh. Đã đọc trang hiện vật.","u":"https://collection.sciencemuseumgroup.org.uk/objects/co104490/john-dees-crystal-europe-1582"},
 "johndee_disc":{"t":"Magical disc, số 1942,0506.1. Bảo tàng Anh (British Museum). Đã đọc trang hiện vật.","u":"https://www.britishmuseum.org/collection/object/H_1942-0506-1"},
-"johndee_joh":{"t":"A true and faithful relation, 1659. Thư viện St John’s College, Cambridge. Đã đọc bài.","u":"https://www.joh.cam.ac.uk/node/2308"},
+"johndee_joh":{"t":"A true and faithful relation, 1659. Thư viện St John’s College, Cambridge. Đã đọc bài.","u":"https://web.archive.org/web/20230507041504/https://www.joh.cam.ac.uk/node/2308"},
 "johndee_face":{"t":"Strange face illusions: A systematic review and quality analysis. Mash, Jenkinson, Dean, Laws, Consciousness and Cognition 109, 2023. Đã đọc các phần chính trong bản đầy đủ.","u":"https://uhra.herts.ac.uk/id/eprint/10250/1/1_s2.0_S105381002300017X_main.pdf"},
 "johndee_sciam":{"t":"Locking Eyes with a Monster. Scientific American, chuyên mục Illusion Chasers. Đã đọc bài.","u":"https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/"},
 "johndee_zipf":{"t":"Zipf’s Law and Angelic Languages. Bài phân tích của một người viết tự do trên Medium, chưa qua bình duyệt. Đã đọc bài.","u":"https://medium.com/viridisgreen/zipfs-law-and-angelic-languages-96f05109e8f3"}});

@@ -2,7 +2,7 @@
 Object.assign(window.NGUON,{
 roachphap_buoc:{"t":"The Knowledge Base. The Four Steps to Make a Karmic Seed More Powerful (bài giảng Moscow, 2012). Đã đọc bài viết đi kèm.","u":"https://theknowledgebase.com/?p=3708"},
 roachphap_cafe:{"t":"The Knowledge Base. Coffee Meditation (bài giảng Oslo, 2013). Đã đọc bài viết đi kèm.","u":"https://www.theknowledgebase.com/?p=2514"},
-roachphap_bay:{"t":"7 principles of karma explained by Geshe Michael Roach. Trang quảng bá, đọc bản lưu; tên miền nay đã hết hạn.","u":"https://geshemichaelroach.info/7-principles-of-karma-explained-by-geshe-michael-roach-which-will-make-you-omnipotent/"},
+roachphap_bay:{"t":"7 principles of karma explained by Geshe Michael Roach. Trang quảng bá, đọc bản lưu; tên miền nay đã hết hạn.","u":"https://web.archive.org/web/20251106212403/https://geshemichaelroach.info/7-principles-of-karma-explained-by-geshe-michael-roach-which-will-make-you-omnipotent/"},
 roachphap_lar:{"t":"Larkin, G. (2000). Điểm sách The Diamond Cutter. Tạp chí Tricycle, số thu 2000. Đọc phần mở trên web.","u":"https://tricycle.org/magazine/diamond-cutter-0/"},
 roachphap_bel:{"t":"Beliefnet (2000). Điểm sách The Diamond Cutter. Đã đọc.","u":"https://www.beliefnet.com/entertainment/2000/02/the-diamond-cutter-the-buddha-on-strategies-for-managing-your-business-and-your-life-by-michael-roac.aspx"},
 roachphap_dc13:{"t":"Roach, M. (2013). 能断金刚:超凡的经营智慧 (The Diamond Cutter, theo bản 2008). Hạ Lý Dương, Điền Đa Đa và nhóm dịch. Nxb Nhân dân Giang Tây, 310 trang. Đã đọc trọn qua thư viện mượn online ngày 29/12/2026; số trang trong bài là số trang của bản này.","u":"https://archive.org/details/nengduanjingangc0000meil"},

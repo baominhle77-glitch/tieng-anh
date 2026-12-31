@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Lúc đầu sao chỉ nói chuyện của vua. Từ bao giờ sao nói chuyện của bạn?",
  "noi": "Môn mệnh lý đọc giờ sinh bằng can chi. Phương Tây cũng đọc giờ sinh, nhưng ngước lên trời để đọc.",
  "sau": "Bài sau mở hộp chữ cái của môn này: 12 cung, hành tinh, nhà và góc chiếu.",
- "tom": "Chiêm tinh phương Tây bắt đầu ở Babylon như một cuốn sổ điềm trời dành cho vua, gặp Ai Cập và Hy Lạp thì thành lá số cho từng người, đi qua Baghdad rồi quay lại châu Âu, mất chỗ đứng trong trường học khi thiên văn mới ra đời, và sống lại trên báo năm 1930. Bài kể bốn nghìn năm ấy theo đúng thứ tự, kèm cách đọc một mục cung hoàng đạo cho tỉnh.",
+ "tom": "Chiêm tinh phương Tây bắt đầu ở Babylon như một cuốn sổ điềm trời dành cho vua, gặp Ai Cập và Hy Lạp thì thành lá số cho từng người. Nó đi qua Baghdad rồi quay lại châu Âu, mất chỗ đứng trong trường học khi thiên văn mới ra đời, và sống lại trên báo năm 1930. Bài kể bốn nghìn năm ấy theo đúng thứ tự, kèm cách đọc một mục cung hoàng đạo cho tỉnh.",
  "gap": [
   "Sổ điềm trời của Babylon có 70 tấm đất sét, chừng 7.000 điềm.",
   "Lá số cho từng người chỉ xuất hiện dần từ thế kỷ 6 trước Công nguyên.",

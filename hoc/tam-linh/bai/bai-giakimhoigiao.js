@@ -243,7 +243,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Họ có trộn thử không? Có, và đây là chỗ đáng phục. Trong một cuốn mang tên Jabir có kể: trộn lưu huỳnh với thuỷ ngân thì ra thứ đá đỏ gọi là chu sa. Không ra vàng. Nhà nghiên cứu Holmyard kể tiếp rằng nhóm này đành nói lưu huỳnh và thuỷ ngân trong kim loại không phải hai chất thường gặp, mà là thứ tinh khiết hơn. Thử, thấy trật, rồi sửa định nghĩa cho khỏi trật. Ai từng nói anh ấy đâu phải người như vậy thì biết.",
+   "Họ có trộn thử không? Có, và đây là chỗ đáng phục. Trong một cuốn mang tên Jabir có kể: trộn lưu huỳnh với thuỷ ngân thì ra thứ đá đỏ gọi là chu sa. Không ra vàng. Nhà nghiên cứu Holmyard kể tiếp rằng nhóm này đành nói lưu huỳnh và thuỷ ngân trong kim loại tinh khiết hơn hai chất thường gặp. Thử, thấy trật, rồi sửa định nghĩa cho khỏi trật. Ai từng nói anh ấy đâu phải người như vậy thì biết.",
    [
     "giakimhoigiao_hol"
    ],

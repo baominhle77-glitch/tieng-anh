@@ -5,7 +5,7 @@ viaba_nd:{"t":"Báo Nhân Dân, 12/2024. UNESCO ghi danh Lễ hội Vía Bà Ch�
 viaba_tp:{"t":"Báo Tiền Phong. Bí ẩn tượng Bà Chúa Xứ: Tượng đàn ông hay đàn bà? Dẫn Malleret, Sơn Nam, Trần Văn Dũng.","u":"https://tienphong.vn/van-nghe/633492/Bi-an-tuong-Ba-Chua-Xu-Tuong-dan-ong-hay-dan-ba-tpol.html"},
 viaba_wk:{"t":"Wikipedia tiếng Anh. Bà Chúa Xứ. Dựa nhiều vào sách Goddess on the Rise của Philip Taylor (2004); bài này chưa đọc trực tiếp cuốn sách.","u":"https://en.wikipedia.org/wiki/B%C3%A0_Ch%C3%BAa_X%E1%BB%A9"},
 viaba_bv:{"t":"Báo Văn Hoá, 5/2025. Trang trọng tổ chức nghi lễ tắm Bà Chúa Xứ núi Sam.","u":"https://baovanhoa.vn/van-hoa/trang-trong-to-chuc-nghi-le-tam-ba-chua-xu-nui-sam-136130.html"},
-viaba_ag:{"t":"Cổng thông tin tỉnh An Giang. The Bathing Ceremony of the Lady of Mount Sam.","u":"https://angiang.gov.vn/wps/portal/chuyen-trang/en/detail/sa-tourism/the-bathing-ceremony-of-the-lady-of-mount-sam-a-distinctive-cultural-practice"},
+viaba_ag:{"t":"Cổng thông tin tỉnh An Giang. The Bathing Ceremony of the Lady of Mount Sam. Trang của riêng bài này đã đóng, link dẫn tới trang chủ nơi đăng.","u":"https://angiang.gov.vn/"},
 viaba_aj:{"t":"Al Jazeera, 10/5/2022. Vietnam's whale worshippers.","u":"https://www.aljazeera.com/features/longform/2022/5/10/vietnam-whale-worshippers"},
 viaba_cl:{"t":"Vũ Hồng Thuật. Tín ngưỡng, lễ hội thờ cúng Cá Ông của người Việt ở đảo Cù Lao Chàm. Nghiên cứu Tôn giáo số 7, 2022. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/86246/73382"},
 viaba_lo:{"t":"Nguyễn Thanh Lợi. Tín ngưỡng dân gian của cư dân ven biển Đông Nam Bộ. Nghiên cứu Tôn giáo số 2, 2023. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/126024/103422"},

@@ -1,7 +1,7 @@
 /* Đã mở và đọc 31/12/2026 */
 Object.assign(window.NGUON,{
 seed_tm:{"t":"Truth Magazine (18/6/1987). The “Miracle” of Seed-Faith. Bài phê bình có trích sách của Oral Roberts kèm số trang. Đã đọc.","u":"https://truthmagazine.com/?p=18861"},
-seed_pg:{"t":"Bản lưu bài Wikipedia Prosperity theology. Bài tổng hợp, đã đọc.","u":"https://bedwards.github.io/hex-index/wikipedia/prosperity-theology/index.html"},
+seed_pg:{"t":"Bài Wikipedia Prosperity theology. Bài tổng hợp, đã đọc.","u":"https://en.wikipedia.org/wiki/Prosperity_theology"},
 seed_nt:{"t":"Wikipedia. New Thought. Bài tổng hợp, đã đọc.","u":"https://en.wikipedia.org/wiki/New_Thought"},
 seed_ow:{"t":"Wikipedia. Oral Roberts. Bài tổng hợp, đã đọc.","u":"https://en.wikipedia.org/wiki/Oral_Roberts"},
 seed_la:{"t":"Nhóm Thần học Lausanne (12/2009). A Statement on the Prosperity Gospel. Christianity Today. Đã đọc.","u":"https://www.christianitytoday.com/ct/2009/decemberweb-only/gc-prosperitystatement.html"},
