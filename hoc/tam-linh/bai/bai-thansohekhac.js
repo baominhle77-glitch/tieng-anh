@@ -234,20 +234,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao người Do Thái thích số 18? Vì chữ “chai”, nghĩa là sống, gồm hai chữ cái mang số 10 và 8. Từ đó 18 thành con số may. Chuyện này dễ thương ở chỗ không đoán ai xấu ai tốt, chỉ là một lời chúc nằm gọn trong con số. Cũng như mình lì xì tờ tiền có đuôi đẹp. Người nhận đâu có lên máy tính cộng lại, chỉ thấy có người muốn mình sống khoẻ, sống lâu.",
-   [
-    "thansohekhac_gem"
-   ],
+   "Sao người Do Thái thích số 18? Vì chữ “chai”, nghĩa là sống, gồm hai chữ cái mang số 10 và 8. Từ đó 18 thành con số may. Chuyện này dễ thương ở chỗ không đoán ai xấu ai tốt, chỉ là một lời chúc nằm gọn trong con số. Cũng như mình lì xì tờ tiền có đuôi đẹp. Người nhận đâu có lên máy tính cộng lại, chỉ thấy có người muốn mình sống khoẻ, sống lâu.",["thansohekhac_mjl","thansohekhac_gem"],
    {
     "svg": H.so18
    }
   ],
   [
    "BC",
-   "Người Hy Lạp chơi chữ số tới mức nào? Tới mức làm thơ. Leonidas ở Alexandria, thế kỷ 1, viết thơ mà hai câu trước với hai câu sau cộng ra cùng một số, có bài mỗi cặp là 5699. Ở Sparta có bia cho một cậu bé thắng cuộc thi hát, dòng nào cộng lại cũng ra 2730, và khắc luôn tổng ở cuối dòng cho người đọc dò. Phụ huynh thời đó khoe con cũng công phu. Mình thì chỉ cần chụp bảng điểm.",
-   [
-    "thansohekhac_iso"
-   ],
+   "Người Hy Lạp chơi chữ số tới mức nào? Tới mức làm thơ. Leonidas ở Alexandria, thế kỷ 1, viết thơ mà hai câu trước với hai câu sau cộng ra cùng một số, có bài mỗi cặp là 5699. Ở Sparta có bia cho một cậu bé thắng cuộc thi hát, dòng nào cộng lại cũng ra 2730, và khắc luôn tổng ở cuối dòng cho người đọc dò. Phụ huynh thời đó khoe con cũng công phu. Mình thì chỉ cần chụp bảng điểm.",["thansohekhac_lev","thansohekhac_iso"],
    {
     "svg": H.tho
    }
@@ -265,20 +259,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Abjad là gì? Là hệ số bằng chữ Ả Rập, đủ 28 chữ. Chữ đầu là 1, lên tới 9, rồi hàng chục, hàng trăm, chữ cuối là 1000. Tên abjad ghép từ bốn chữ đầu, y như mình nói “a bê xê”. Người Ả Rập dùng từ trước thế kỷ 8, nhất là khi chưa quen chữ số mà cả thế giới dùng bây giờ. Tới nay họ vẫn dùng để đánh số mục, như mình ghi mục a, mục b. Tức là phần lớn thời gian nó đi làm công việc văn phòng.",
-   [
-    "thansohekhac_abj"
-   ],
+   "Abjad là gì? Là hệ số bằng chữ Ả Rập, đủ 28 chữ. Chữ đầu là 1, lên tới 9, rồi hàng chục, hàng trăm, chữ cuối là 1000. Tên abjad ghép từ bốn chữ đầu, y như mình nói “a bê xê”. Người Ả Rập dùng từ trước thế kỷ 8, nhất là khi chưa quen chữ số mà cả thế giới dùng bây giờ. Tới nay họ vẫn dùng để đánh số mục, như mình ghi mục a, mục b. Tức là phần lớn thời gian nó đi làm công việc văn phòng.",["thansohekhac_kro","thansohekhac_abj"],
    {
     "svg": H.abjad
    }
   ],
   [
-   "BC",
-   "786 nghĩa là gì? Câu mở đầu quen thuộc của người Hồi giáo, “Nhân danh Allah, đấng nhân từ, đấng thương xót”, cộng theo abjad ra 786. Riêng chữ Allah là 66: 1, 30, 30, 5. Vì vậy con số 786 có thể đứng thay cho câu kinh. Nếu một bạn học theo đạo Hồi ghi 786 đầu trang vở, đó là lời cầu nguyện của bạn ấy, giống mình ghi “cố lên” ở góc giấy trước giờ thi.",
-   [
-    "thansohekhac_abj"
-   ],
+   "GT",
+   "786 nghĩa là gì? Câu mở đầu quen thuộc của người Hồi giáo, “Nhân danh Allah, đấng nhân từ, đấng thương xót”, cộng theo abjad ra 786. Riêng chữ Allah là 66: 1, 30, 30, 5. Vì vậy con số 786 có thể đứng thay cho câu kinh. Nếu một bạn học theo đạo Hồi ghi 786 đầu trang vở, đó là lời cầu nguyện của bạn ấy, giống mình ghi “cố lên” ở góc giấy trước giờ thi.",["thansohekhac_abj"],
    {
     "svg": H.so786
    }
@@ -295,11 +283,8 @@ window.BAI=(window.BAI||[]).concat([{
    }
   ],
   [
-   "BC",
-   "Tiếng Anh cũng có bảng riêng à? Có nhiều. Nhà thơ John Skelton dùng một bảng năm 1523. Willis Whitehead tả một bảng khác năm 1899. James Lees tìm ra thêm một bảng năm 1976. Sau đó còn vài bảng nữa, có bảng gán chữ bằng số nguyên tố. Cứ vài chục năm lại có người thấy mấy bảng trước chưa đúng ý. Cái bếp nhà mình cũng vậy, mẹ xếp rồi, chị dâu về xếp lại.",
-   [
-    "thansohekhac_num"
-   ],
+   "GT",
+   "Tiếng Anh cũng có bảng riêng à? Có nhiều. Nhà thơ John Skelton dùng một bảng năm 1523. Willis Whitehead tả một bảng khác năm 1899. James Lees tìm ra thêm một bảng năm 1976. Sau đó còn vài bảng nữa, có bảng gán chữ bằng số nguyên tố. Cứ vài chục năm lại có người thấy mấy bảng trước chưa đúng ý. Cái bếp nhà mình cũng vậy, mẹ xếp rồi, chị dâu về xếp lại.",["thansohekhac_num"],
    {
     "svg": H.banganh
    }
@@ -427,25 +412,16 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "“Rượu” và “bí mật” trong tiếng Do Thái cùng bằng 70.",
-   [
-    "thansohekhac_gem"
-   ]
+   "GT",
+   "“Rượu” và “bí mật” trong tiếng Do Thái cùng bằng 70.",["thansohekhac_gem"]
   ],
   [
-   "BC",
-   "Câu Basmala bằng 786, chữ Allah bằng 66 theo abjad.",
-   [
-    "thansohekhac_abj"
-   ]
+   "GT",
+   "Câu Basmala bằng 786, chữ Allah bằng 66 theo abjad.",["thansohekhac_abj"]
   ],
   [
-   "BC",
-   "Bằng chứng sớm nhất về chữ Do Thái dùng làm số là năm 78 trước Công nguyên.",
-   [
-    "thansohekhac_gem"
-   ]
+   "GT",
+   "Bằng chứng sớm nhất về chữ Do Thái dùng làm số là năm 78 trước Công nguyên.",["thansohekhac_gem"]
   ],
   [
    "GT",

@@ -13,3 +13,6 @@ thansohekhac_abj:{"t":"Abjad numerals. Wikipedia tiếng Anh. Đã đọc toàn 
 thansohekhac_hur:{"t":"Hurufism. Wikipedia tiếng Anh. Đã đọc phần mở đầu.","u":"https://en.wikipedia.org/wiki/Hurufism"},
 thansohekhac_brow:{"t":"Browne E. G. Some Notes on the Literature and Doctrines of the Hurufi Sect. Journal of the Royal Asiatic Society, bản quét gồm hai bài 1898 và 1907. Đã đọc các đoạn về 28 và 32 chữ, năm 738.","u":"https://archive.org/details/Browne18981907JRASHurufis"}
 });
+Object.assign(window.NGUON,{"thansohekhac_mjl":{"t":"My Jewish Learning. Judaism & Numbers. Đã đối chiếu: chữ chai bằng 18 và tục mừng tiền theo bội số của 18.","u":"https://www.myjewishlearning.com/article/judaism-numbers/"}});
+Object.assign(window.NGUON,{"thansohekhac_lev":{"t":"Leventhal M. (2022). Leonides of Alexandria’s Isopsephic Epigrams. Cambridge University Press. Đã đối chiếu: thơ thế kỷ 1 hai cặp câu bằng nhau, tổng 5.699.","u":"https://www.cambridge.org/core/product/394194E47B42C3C3C669B82EBDEDE08B/core-reader"}});
+Object.assign(window.NGUON,{"thansohekhac_kro":{"t":"Krotkoff G. (1982). Abjad. Encyclopaedia Iranica. Đã đối chiếu: tên ghép từ bốn chữ đầu, dùng cho bảng sao, thơ ghi năm, nay đánh số trang mở đầu sách, trị số của tên.","u":"https://iranicaonline.org/articles/abjad"}});
