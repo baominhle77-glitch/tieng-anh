@@ -11,3 +11,4 @@ giakimhoigiao_uma:{"t":"Stapleton H. E., Lewis G. L., Taylor F. S. The Sayings o
 giakimhoigiao_wik:{"t":"Pseudo-Geber, và các bài Khalid ibn Yazid, Emerald Tablet. Wikipedia tiếng Anh. Đã đọc phần mở đầu.","u":"https://en.wikipedia.org/wiki/Pseudo-Geber"},
 giakimhoigiao_nit:{"t":"Nitric acid. Wikipedia tiếng Anh. Đã đọc phần lịch sử. Đọc qua bản trích, chưa đối chiếu từng chữ với trang gốc.","u":"https://en.wikipedia.org/wiki/Nitric_acid"}
 });
+Object.assign(window.NGUON,{"giakimhoigiao_ebj":{"t":"EBSCO Research Starters. Jābir ibn Ḥayyān. Đã đối chiếu: thuyết lưu huỳnh và thuỷ ngân, thuốc biến kim loại thành vàng, vàng trong lạnh khô ngoài nóng ẩm, ba nhóm chất, muối amoniac.","u":"https://www.ebsco.com/research-starters/biography/abu-musa-jabir-ibn-hayyan"}});

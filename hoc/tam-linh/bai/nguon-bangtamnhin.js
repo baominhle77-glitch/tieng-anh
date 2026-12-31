@@ -8,3 +8,4 @@ bangtamnhin_pt:{"t":"Pham, L. B., Taylor, S. E. (1999). From thought to action. 
 bangtamnhin_mc:{"t":"Wang, G., Wang, Y., Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology. Đã đọc.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892"},
 bangtamnhin_or:{"t":"Oettingen, G., Reininger, K. M. (2016). The power of prospection: mental contrasting and behavior change. Đã đọc.","u":"https://www.psy.uni-hamburg.de/arbeitsbereiche/paedagogische-psychologie-und-motivation/personen/oettingen-gabriele/dokumente/oettingen-reininger-2016.pdf"}
 });
+Object.assign(window.NGUON,{"bangtamnhin_fbk":{"t":"4biddenknowledge. Vision boards explained. Đã đối chiếu: định nghĩa, tên dream board, Oprah Winfrey và Steve Harvey khuyên làm, lời kể của John Assaraf.","u":"https://blog.4biddenknowledge.ai/vision-boards-explained-new-thought-roots-the-research-and-how-to-make-one-that-works"}});

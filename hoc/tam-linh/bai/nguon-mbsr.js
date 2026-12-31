@@ -7,3 +7,5 @@ mbsr_gal:{"t":"Galante, J. và cs. (2023). Systematic review and individual part
 mbsr_hoge:{"t":"Hoge, E. A. và cs. (2022). Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders. JAMA Psychiatry. Kết quả dùng lại từ bài “Khoa học đã đo được gì về thiền” trên web này.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/"},
 mbsr_loy:{"t":"Purser, R. và Loy, D. Beyond McMindfulness. Tạp chí Tikkun. Bài ý kiến, đọc bằng công cụ đọc web, có trích câu.","u":"https://tikkun.org/beyond-mcmindfulness"}
 });
+Object.assign(window.NGUON,{"mbsr_tmm":{"t":"TIME (2014). The Mindful Revolution. Đã đối chiếu: khoảng 1.000 người dạy có chứng nhận, hơn 30 nước, các công ty mở lớp, nghị sĩ Tim Ryan viết sách.","u":"https://time.com/1556/the-mindful-revolution/"}});
+Object.assign(window.NGUON,{"mbsr_par":{"t":"Parade. Meet Mr. Mindfulness. Đã đối chiếu: gần 1.000 người dạy ở Mỹ và chừng 30 nước, hơn 24.000 người đã học, cuốn sách đầu tiên năm 1991.","u":"https://parade.com/717983/parade/meet-mr-mindfulness-how-jon-kabat-zinn-brought-mindfulness-to-the-masses/"}});

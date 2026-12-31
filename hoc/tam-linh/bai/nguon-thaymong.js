@@ -14,3 +14,5 @@ thaymong_merced:{"t":"Bion, X. S. (2020). Hmong Community Planted Spiritual Root
 thaymong_lia:{"t":"The Spirit Catches You and You Fall Down. Wikipedia tiếng Anh, về cuốn sách của Anne Fadiman và bé Lia Lee. Đã đọc các phần chính.","u":"https://en.wikipedia.org/wiki/The_Spirit_Catches_You_and_You_Fall_Down"},
 thaymong_qnam:{"t":"Gia đình từ chối đi viện, hai trẻ 8 tuổi bị sốt tử vong. Báo Lao Động, 11/3/2025. Đã đọc cả bài, bản tiếng Anh của báo.","u":"https://news.laodong.vn/y-te/gia-dinh-tu-choi-di-vien-hai-tre-8-tuoi-bi-sot-tu-vong-1475020.ldo"}
 });
+Object.assign(window.NGUON,{"thaymong_kqe":{"t":"KQED. From heartbreaking miscomprehension comes new understanding. Đã đối chiếu: Lia Lee ở Merced, bị đưa khỏi nhà, cơn giật nặng, sống 26 năm sau đó, mất năm 30 tuổi.","u":"https://www.kqed.org/stateofhealth/8484/from-heartbreaking-miscomprehension-comes-new-understanding"}});
+Object.assign(window.NGUON,{"thaymong_med":{"t":"Medical Anthropology. Lia Lee story. Đã đối chiếu: cơn đầu tiên lúc mới vài tháng tuổi, chẩn đoán nhầm, thiếu phiên dịch, bị gửi nơi khác khoảng một năm.","u":"https://medanthropologyculturenhealthcar.weebly.com/lia-lee-story.html"}});

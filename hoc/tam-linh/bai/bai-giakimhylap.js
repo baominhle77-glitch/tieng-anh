@@ -497,10 +497,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Bản xưa nhất của Phiến ngọc lục bảo là tiếng Ả Rập, thế kỷ 8 tới 10.",
-   [
-    "giakimhylap_wik"
-   ]
+   "Bản xưa nhất của Phiến ngọc lục bảo là tiếng Ả Rập, thế kỷ 8 tới 10.",["giakimhylap_lin","giakimhylap_wik"]
   ],
   [
    "BC",

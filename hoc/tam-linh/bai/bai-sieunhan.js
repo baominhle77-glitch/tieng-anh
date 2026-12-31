@@ -176,7 +176,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ai dạy? Bài báo nhắc nhiều tới đại tá, bác sĩ Lương Đình Du, chủ nhiệm một bộ môn nhân điện, và dẫn chuyện Liên Xô: nhìn thấy trường khí lực từ năm 1939, lập trung tâm năng lượng sinh học năm 1982. Năm 1939 chính là năm Kirlian thấy quầng sáng quanh vật đặt trên điện cực. Bạn nhớ đồng xu ở bài trước chứ? Áo quân đội, bằng bác sĩ, tên Liên Xô: ba con dấu đáng nể. Con dấu còn thiếu là kết quả thử nghiệm.",
+   "Ai dạy? Bài báo nhắc nhiều tới đại tá, bác sĩ Lương Đình Du, chủ nhiệm một bộ môn nhân điện, và dẫn chuyện Liên Xô. Theo bài, bên ấy nhìn thấy trường khí lực từ năm 1939 và lập trung tâm năng lượng sinh học năm 1982. Năm 1939 chính là năm Kirlian thấy quầng sáng quanh vật đặt trên điện cực. Bạn nhớ đồng xu ở bài trước chứ? Áo quân đội, bằng bác sĩ, tên Liên Xô: ba con dấu đáng nể. Con dấu còn thiếu là kết quả thử nghiệm.",
    [
     "sieunhan_hnm",
     "sieunhan_kir"
@@ -191,20 +191,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Giờ tới trò dính đồ. Thìa, điện thoại dính lên ngực là thật hay giả? Dính thật. Có người dính được cả kính, gỗ, nhựa. Chính danh sách ấy tố cáo: nam châm đâu có hút gỗ. Người viết Benjamin Radford đưa la bàn lại gần một người nam châm, kim không nhích. Ông còn để ý họ thường có da nhẵn, ít lông, và hay ngả người ra sau. Bạn mà ngả lưng thì cái bát cơm cũng ở yên trên bụng, nhất là sau Tết.",
-   [
-    "sieunhan_hma"
-   ],
+   "Giờ tới trò dính đồ. Thìa, điện thoại dính lên ngực là thật hay giả? Dính thật. Có người dính được cả kính, gỗ, nhựa. Chính danh sách ấy tố cáo: nam châm đâu có hút gỗ. Người viết Benjamin Radford đưa la bàn lại gần một người nam châm, kim không nhích. Ông còn để ý họ thường có da nhẵn, ít lông, và hay ngả người ra sau. Bạn mà ngả lưng thì cái bát cơm cũng ở yên trên bụng, nhất là sau Tết.",["sieunhan_lsb","sieunhan_mcg","sieunhan_hma"],
    {
     "svg": H.dinh
    }
   ],
   [
    "BC",
-   "Vậy cái gì giữ đồ lại? Ma sát và làn da hơi dính: chút mồ hôi, chút dầu, áp vào bề mặt nhẵn. Nhà ảo thuật James Randi thử bằng phấn rôm: rắc lên người, năng lực biến mất. Phấn không chặn được từ trường, không chặn được linh khí, chỉ chặn được mồ hôi. Tôi thích phép thử này vì nó rẻ, và vì sau đó người ta thơm. Muốn thử tối nay thì cẩn thận cái điện thoại, nó không tin vào bạn đâu.",
-   [
-    "sieunhan_hma"
-   ],
+   "Vậy cái gì giữ đồ lại? Ma sát và làn da hơi dính: chút mồ hôi, chút dầu, áp vào bề mặt nhẵn. Nhà ảo thuật James Randi thử bằng phấn rôm: rắc lên người, năng lực biến mất. Phấn không chặn được từ trường, không chặn được linh khí, chỉ chặn được mồ hôi. Tôi thích phép thử này vì nó rẻ, và vì sau đó người ta thơm. Muốn thử tối nay thì cẩn thận cái điện thoại, nó không tin vào bạn đâu.",["sieunhan_lsb","sieunhan_mcg","sieunhan_hma"],
    {
     "svg": H.phan
    }
@@ -240,10 +234,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Đi trên than đỏ thì sao, nóng thật mà? Nóng thật, thường quanh 538 độ C. Nhưng than gỗ dẫn nhiệt rất kém, bàn chân nhiều nước và có máu mang nhiệt đi, mỗi bước chạm rất ngắn. Bạn thò tay vào lò nướng nóng thì chịu được một chút, chạm vào khay sắt trong đó thì la ngay: cùng nhiệt độ, khác cách truyền. Vật lý cho phép bạn đi qua. Nó không cần bạn tin.",
-   [
-    "sieunhan_fir"
-   ],
+   "Đi trên than đỏ thì sao, nóng thật mà? Nóng thật, thường quanh 538 độ C. Nhưng than gỗ dẫn nhiệt rất kém, bàn chân nhiều nước và có máu mang nhiệt đi, mỗi bước chạm rất ngắn. Bạn thò tay vào lò nướng nóng thì chịu được một chút, chạm vào khay sắt trong đó thì la ngay: cùng nhiệt độ, khác cách truyền. Vật lý cho phép bạn đi qua. Nó không cần bạn tin.",["sieunhan_lsf","sieunhan_wil","sieunhan_fir"],
    {
     "svg": H.than
    }
@@ -432,24 +423,15 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Đồ vật dính người do ma sát và da dính; phấn rôm làm mất.",
-   [
-    "sieunhan_hma"
-   ]
+   "Đồ vật dính người do ma sát và da dính; phấn rôm làm mất.",["sieunhan_lsb","sieunhan_hma"]
   ],
   [
    "BC",
-   "Con lắc quay do vận động ý niệm, tên đặt năm 1852.",
-   [
-    "sieunhan_ide"
-   ]
+   "Con lắc quay do vận động ý niệm, tên đặt năm 1852.",["sieunhan_skd","sieunhan_ide"]
   ],
   [
    "BC",
-   "Đi trên than nhờ than dẫn nhiệt kém và chạm nhanh, vẫn có người bỏng.",
-   [
-    "sieunhan_fir"
-   ]
+   "Đi trên than nhờ than dẫn nhiệt kém và chạm nhanh, vẫn có người bỏng.",["sieunhan_lsf","sieunhan_wil","sieunhan_fir"]
   ],
   [
    "BC",
@@ -561,12 +543,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Các màn dính đồ, quay con lắc, đi trên than có thật và có giải thích thường.",
-    [
-     "sieunhan_hma",
-     "sieunhan_ide",
-     "sieunhan_fir"
-    ]
+    "Các màn dính đồ, quay con lắc, đi trên than có thật và có giải thích thường.",["sieunhan_lsb","sieunhan_skd","sieunhan_lsf","sieunhan_hma","sieunhan_ide","sieunhan_fir"]
    ],
    [
     "BC",
@@ -592,10 +569,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Phấn rôm và la bàn cho thấy giải thích thường là đủ.",
-    [
-     "sieunhan_hma"
-    ]
+    "Phấn rôm và la bàn cho thấy giải thích thường là đủ.",["sieunhan_lsb","sieunhan_hma"]
    ],
    [
     "GT",
@@ -634,11 +608,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Với trò, phép thử đã làm và năng lực đặc biệt không cần tới nữa. Với chữa bệnh, bài này không tìm được phép thử nào của các lớp trong nước.",
-    [
-     "sieunhan_hma",
-     "sieunhan_ide"
-    ]
+    "Với trò, phép thử đã làm và năng lực đặc biệt không cần tới nữa. Với chữa bệnh, bài này không tìm được phép thử nào của các lớp trong nước.",["sieunhan_lsb","sieunhan_skd","sieunhan_hma","sieunhan_ide"]
    ]
   ],
   "khac": [

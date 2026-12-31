@@ -9,3 +9,4 @@ nhantong_trang24:{"t":"Nguyen, Trang T. D. (2024). (Re-)invented Chan Lineage, U
 nhantong_tntw:{"t":"Trần Nhân Tông. Wikipedia tiếng Anh, bản lưu cuối năm 2026. Đã đọc qua công cụ đọc web có trích câu: các mốc đời, hai cuộc chiến với quân Nguyên, chuyến đi Chiêm Thành, năm mất.","u":"https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng"},
 nhantong_hq14:{"t":"Nguyễn Công Lý (2014). Huyền Quang (1254–1334): Vị thi tăng tài hoa đời Trần. Tạp chí Khoa học ĐHSP TP.HCM, số 63. Đã đọc qua công cụ đọc web.","u":"https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/835/826"}
 });
+Object.assign(window.NGUON,{"nhantong_ght":{"t":"Giác Ngộ. Huyền Trân công chúa và vấn đề mở rộng lãnh thổ về phía Nam. Đã đối chiếu: chuyến đi năm 1301 chừng chín tháng, năm 1306, hai châu Ô, Lý.","u":"https://giacngo.vn/huyen-tran-cong-chua-va-van-de-mo-rong-lanh-tho-ve-phia-nam-cua-dai-viet-post80861.html"}});

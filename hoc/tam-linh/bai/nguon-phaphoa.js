@@ -6,3 +6,4 @@ phaphoa_ti:{"t":"Ziporyn, B. Tiantai Buddhism. Stanford Encyclopedia of Philosop
 phaphoa_al:{"t":"Allon, M. và Salomon, R. (2010). New Evidence for Mahayana in Early Gandhāra. The Eastern Buddhist 41(1). Đọc qua công cụ có trích câu.","u":"https://otani.repo.nii.ac.jp/record/8089/files/EB41-1_OCR_03.pdf"},
 phaphoa_wm:{"t":"Wikipedia tiếng Anh. Mahayana.","u":"https://en.wikipedia.org/wiki/Mahayana"}
 });
+Object.assign(window.NGUON,{"phaphoa_shi":{"t":"Shields J. M. The Lotus Sutra. Đại học Bucknell. Đã đối chiếu: bản Cưu-ma-la-thập năm 406, 28 phẩm, nhiều lớp soạn trong khoảng 100 trước Công nguyên tới 200 sau Công nguyên, phẩm 16 về tuổi thọ của Phật.","u":"https://digitalcommons.bucknell.edu/cgi/viewcontent.cgi?article=1238&context=fac_pubs"}});

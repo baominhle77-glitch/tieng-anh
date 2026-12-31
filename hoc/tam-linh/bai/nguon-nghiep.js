@@ -9,3 +9,6 @@ nghiep_siv:{"t":"Sīvaka Sutta, Tương Ưng Bộ 36.21, bản dịch Thanissaro
 nghiep_ber:{"t":"Bering, J. Ian Stevenson’s Case for the Afterlife. Blog trên Scientific American. Đã đọc.","u":"https://www.scientificamerican.com/blog/bering-in-mind/ian-stevensone28099s-case-for-the-afterlife-are-we-e28098skepticse28099-really-just-cynics/"},
 nghiep_psi:{"t":"Psi Encyclopedia. Reincarnation Case Studies: Criticisms. Trang của Hội Nghiên cứu Tâm linh Anh, nghiêng về phía ủng hộ. Đã đọc.","u":"https://web.archive.org/web/20221105111024/https://psi-encyclopedia.spr.ac.uk/sites/default/files/ebook/article/reincarnation_case_studies_criticisms-896.pdf"}
 });
+Object.assign(window.NGUON,{"nghiep_an3":{"t":"Kinh Tăng Chi, bài Hạt muối (AN 3.101), bản dịch Thanissaro. Đã đối chiếu: cục muối trong chén và trong sông Hằng, cùng một việc mà quả khác nhau tuỳ người.","u":"https://dhammatalks.org/suttas/AN/AN3_101.html"}});
+Object.assign(window.NGUON,{"nghiep_an4":{"t":"Kinh Tăng Chi, bài Bốn điều không nên cố nghĩ (AN 4.77), bản dịch Thanissaro. Đã đối chiếu: quả của nghiệp là một trong bốn điều.","u":"https://accesstoinsight.org/tipitaka/an/an04/an04.077.than"}});
+Object.assign(window.NGUON,{"nghiep_ank":{"t":"Access to Insight. Kamma, trích kinh AN 6.63. Đã đối chiếu: “Ta gọi ý định là nghiệp”.","u":"https://accesstoinsight.org/ptf/dhamma/sacca/sacca4/samma-ditthi/kamma"}});

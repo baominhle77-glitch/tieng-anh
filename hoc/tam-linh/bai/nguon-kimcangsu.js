@@ -11,3 +11,4 @@ kimcangsu_wang:{"t":"Wang, J. và Wang, N. (2025). Translation as Pedagogy: Dhar
 kimcangsu_prh:{"t":"Penguin Random House. The Diamond Cutter. Lời giới thiệu của nhà xuất bản. Đã đọc.","u":"https://penguinrandomhouse.com/books/155432/the-diamond-cutter-by-geshe-michael-roach-and-lama-christie-mcnally"},
 kimcangsu_idp:{"t":"International Dunhuang Programme, Thư viện Anh. Buddhist texts: the Diamond Sutra. Đã đọc.","u":"https://idp.bl.uk/exhibition/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra"}
 });
+Object.assign(window.NGUON,{"kimcangsu_lhl":{"t":"Thư viện Linda Hall. The Diamond Sutra. Đã đối chiếu: Vương Viên Lục mở hang khoảng năm 1900, Aurel Stein mua cuộn kinh năm 1907.","u":"https://www.lindahall.org/about/news/scientist-of-the-day/the-diamond-sutra/"}});

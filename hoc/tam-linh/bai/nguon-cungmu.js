@@ -9,3 +9,5 @@ cungmu_hb2:{"t":"Hello Bacsi, trang cộng đồng. Ý nghĩa đằng sau quan n
 cungmu_zz:{"t":"Wikipedia tiếng Anh. Zhuazhou.","u":"https://en.wikipedia.org/wiki/Zhuazhou"},
 cungmu_lm:{"t":"Luật Minh Khuê. Cúng căn là gì? Bài phổ thông.","u":"https://luatminhkhue.vn/cung-can-la-gi.aspx"}
 });
+Object.assign(window.NGUON,{"cungmu_bqt":{"t":"Báo Thế giới và Việt Nam. Tín ngưỡng về Bà Mụ. Đã đối chiếu: vì sao mười hai, việc của từng bà, lễ ba ngày theo Lê Quý Đôn, đầy tháng, 100 ngày, thôi nôi.","u":"https://baoquocte.vn/tin-nguong-ve-ba-mu-9479.html"}});
+Object.assign(window.NGUON,{"cungmu_ngt":{"t":"Nhan Chi Thôi. Nhan thị gia huấn, chương Phong thao. Bản chữ Hán, Project Gutenberg. Đã đối chiếu: đoạn tả tục bày đồ cho trẻ tròn năm bốc.","u":"https://www.gutenberg.org/cache/epub/7454/pg7454-images.html"}});

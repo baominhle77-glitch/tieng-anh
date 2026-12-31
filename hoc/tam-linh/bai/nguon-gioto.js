@@ -9,3 +9,5 @@ gioto_kk:{"t":"Báo cáo kiểm kê thờ cúng Hùng Vương ở Phú Thọ g�
 gioto_hk:{"t":"UNESCO. Worship of Hùng kings in Phú Thọ. Ghi danh 2012.","u":"https://ich.unesco.org/en/RL/worship-of-hung-kings-in-phu-tho-00735"},
 gioto_ht:{"t":"Báo Hà Tĩnh, 4/4/2024. Sáng tỏ lịch sử hình thành và ý nghĩa của tín ngưỡng thờ cúng Hùng Vương ở Việt Nam. Dẫn số của Cục Di sản văn hoá.","u":"https://baohatinh.vn/sang-to-lich-su-hinh-thanh-va-y-nghia-cua-tin-nguong-tho-cung-hung-vuong-o-viet-nam-post264239.html"}
 });
+Object.assign(window.NGUON,{"gioto_dvt":{"t":"Đinh Văn Tuấn. Tìm hiểu lại danh xưng “Lạc” vương và “Hùng” vương. Đã đối chiếu: sách thế kỷ 4 ghi vua Lạc, ý của Maspero, Nguyễn Văn Tố, và các ý phản đối.","u":"https://thanhdiavietnamhoc.com/tim-hieu-lai-danh-xung-lac-vuong-va-hung-vuong/"}});
+Object.assign(window.NGUON,{"gioto_kel":{"t":"Kelley L. Tai words and the place of the Tai in the Vietnamese past. Journal of the Siam Society. Đã đối chiếu: ông coi nước Văn Lang của các vua Hùng là truyền thống dựng nên thời trung đại.","u":"https://so06.tci-thaijo.org/index.php/pub_jss/article/download/158262/114648/433534"}});

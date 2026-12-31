@@ -233,10 +233,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Thuyết lưu huỳnh và thuỷ ngân nói gì? Rằng mọi kim loại sinh trong lòng đất từ hai thứ ấy trộn lại. Trộn thật tinh, thật cân thì thành vàng. Trộn vụng thì thành chì, thiếc, sắt. Ý này thấy lần đầu trong một cuốn tên Bí mật của Tạo hoá, cuối thế kỷ 8 hay đầu thế kỷ 9, rồi nhóm Jabir dùng, và người ta còn dùng tới thế kỷ 18. Nghe như công thức bánh: cùng bột với trứng, nhà này ra bánh bông lan, nhà kia ra cục gạch.",
-   [
-    "giakimhoigiao_jab"
-   ],
+   "Thuyết lưu huỳnh và thuỷ ngân nói gì? Rằng mọi kim loại sinh trong lòng đất từ hai thứ ấy trộn lại. Trộn thật tinh, thật cân thì thành vàng. Trộn vụng thì thành chì, thiếc, sắt. Sách mang tên Jabir dạy rằng mỗi kim loại chỉ khác nhau ở phần nhiều phần ít của hai thứ ấy. Nghe như công thức bánh: cùng bột với trứng, nhà này ra bánh bông lan, nhà kia ra cục gạch.",["giakimhoigiao_ebj","giakimhoigiao_jab"],
    {
     "svg": H.luuthuy
    }
@@ -253,10 +250,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Còn thuyết trong và ngoài? Nhóm Jabir cho rằng mỗi kim loại có lớp ngoài và lớp trong mang tính khác nhau. Chì thì ngoài lạnh khô, trong nóng ẩm. Vàng thì ngoài nóng ẩm, trong lạnh khô. Vậy lộn chì ra là có vàng. Thứ thuốc để lộn gọi là al-iksir, nay thành chữ elixir. Lập luận gọn như lộn áo mặc mặt trái. Đẹp, chỉ thiếu một điều: chưa ai mở được chì ra mà xem lớp trong.",
-   [
-    "giakimhoigiao_jab"
-   ],
+   "Còn thuyết trong và ngoài? Nhóm Jabir cho rằng mỗi kim loại có lớp ngoài và lớp trong mang tính khác nhau. Vàng thì ngoài nóng ẩm, trong lạnh khô. Vậy gặp thứ kim loại xếp ngược lại, cứ lộn nó ra là có vàng. Thứ thuốc để lộn gọi là al-iksir, nay thành chữ elixir. Lập luận gọn như lộn áo mặc mặt trái. Đẹp, chỉ thiếu một điều: chưa ai mở được cục kim loại ra mà xem lớp trong.",["giakimhoigiao_ebj","giakimhoigiao_jab"],
    {
     "svg": H.trongngoai
    }
@@ -284,10 +278,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy bộ sách này có gì mới thật? Có hai thứ lớn. Một là bảng phân loại các chất một cách có hệ thống, xưa nhất ta biết. Hai là cách lấy một chất vô cơ từ thứ sống: muối amoniac từ cây cỏ, máu và tóc, cũng là chỉ dẫn xưa nhất còn lại. Vàng không ra, nhưng một ngăn tủ hoá chất được sắp gọn thì ra. Nhiều nghề lớn bắt đầu từ chuyện có người chịu dọn tủ và dán nhãn.",
-   [
-    "giakimhoigiao_jab"
-   ],
+   "Vậy bộ sách này có gì mới thật? Có hai thứ lớn. Một là chia các chất thành ba nhóm: thứ đốt thì bay hết, thứ là kim loại, thứ giã được thành bột. Hai là đưa muối amoniac vào dùng, một chất người Hy Lạp xưa chưa biết. Vàng không ra, nhưng một ngăn tủ hoá chất được sắp gọn thì ra. Nhiều nghề lớn bắt đầu từ chuyện có người chịu dọn tủ và dán nhãn.",["giakimhoigiao_ebj","giakimhoigiao_jab"],
    {
     "svg": H.moi
    }
@@ -536,12 +527,8 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Acid khoáng thường được cho là ra đời ở châu Âu từ thế kỷ 13, tuy còn người cãi.",
-   [
-    "giakimhoigiao_nit",
-    "giakimhoigiao_wik"
-   ]
+   "GT",
+   "Acid khoáng thường được cho là ra đời ở châu Âu từ thế kỷ 13, tuy còn người cãi.",["giakimhoigiao_nit","giakimhoigiao_wik"]
   ]
  ],
  "vd": [
@@ -646,10 +633,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Họ có thuyết rõ: kim loại là lưu huỳnh với thuỷ ngân.",
-    [
-     "giakimhoigiao_jab"
-    ]
+    "Họ có thuyết rõ: kim loại là lưu huỳnh với thuỷ ngân.",["giakimhoigiao_ebj","giakimhoigiao_jab"]
    ],
    [
     "BC",

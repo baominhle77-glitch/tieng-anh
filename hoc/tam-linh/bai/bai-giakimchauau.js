@@ -189,10 +189,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Nhà thờ có cấm không? Năm 1317, giáo hoàng John XXII ra sắc lệnh. Ai làm, đặt làm, hay cố ý dùng vàng giả để trả nợ thì phải nộp phạt bằng đúng lượng vàng thật. Không có tiền thì có thể bị tù. Giáo sĩ thì mất luôn chức lợi. Luật nhắm vào chuyện gian dối, không nhắm vào mọi thí nghiệm. Tựa đề Latin mở đầu đại ý: họ hứa cái họ không có. Nghe như viết về quảng cáo thời nay.",
-   [
-    "giakimchauau_spo"
-   ],
+   "Nhà thờ có cấm không? Năm 1317, giáo hoàng John XXII ra sắc lệnh. Ai làm, đặt làm, hay cố ý dùng vàng giả để trả nợ thì phải nộp phạt bằng đúng lượng vàng thật. Không đủ tiền thì quan toà đổi sang hình phạt khác. Giáo sĩ thì mất luôn chức lợi. Luật nhắm vào chuyện gian dối, không nhắm vào mọi thí nghiệm. Tựa đề Latin mở đầu đại ý: họ hứa cái họ không có. Nghe như viết về quảng cáo thời nay.",["giakimchauau_bul","giakimchauau_spo"],
    {
     "svg": H.luat
    }
@@ -234,10 +231,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có ai bị đòi làm lại chưa? Có, James Price, hội viên Hội Hoàng gia Anh. Tháng 5 năm 1782 ông mở bảy buổi trình diễn, nói bột của mình biến thuỷ ngân thành vàng, bạc. Hội yêu cầu làm lại trước mặt hội viên. Ông bảo hết bột, bảo tốn kém, rồi phải nhận lời. Ông mất ngày 31 tháng 7 năm 1783, đúng dịp ấy, do tự mình chọn. Buồn lắm. Một lời nói quá đôi khi nặng hơn người nói tưởng, và lẽ ra lúc nào cũng có thể rút lại.",
-   [
-    "giakimchauau_jpr"
-   ]
+   "Có ai bị đòi làm lại chưa? Có, James Price, hội viên Hội Hoàng gia Anh. Tháng 5 năm 1782 ông mở bảy buổi trình diễn, nói bột của mình biến thuỷ ngân thành vàng, bạc. Hội yêu cầu làm lại trước mặt hội viên. Ông bảo hết bột, bảo tốn kém, rồi phải nhận lời. Ông mất mùa hè năm 1783, đúng dịp ấy, do tự mình chọn. Buồn lắm. Một lời nói quá đôi khi nặng hơn người nói tưởng, và lẽ ra lúc nào cũng có thể rút lại.",["giakimchauau_amu","giakimchauau_jpr"]
   ],
   [
    "BC",
@@ -251,10 +245,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Còn chuyện bị nhốt để làm vàng? Johann Böttger, thợ học việc ở nhà thuốc Berlin, khoe làm được bột tạo vàng. Vua Augustus II xứ Sachsen nghe tin, nhốt ông lại, bắt làm. Không có vàng. Năm 1704, học giả Tschirnhaus được cử giám sát, kéo ông sang nghiên cứu đồ sứ. Tháng 3 năm 1709 ông báo với vua: đã có sứ trắng cứng. Năm 1710 xưởng Meissen mở. Ông mất ở tuổi 37. Khoe ít đi một câu thì đời ông đã khác hẳn.",
-   [
-    "giakimchauau_bot"
-   ],
+   "Còn chuyện bị nhốt để làm vàng? Johann Böttger, thợ học việc ở nhà thuốc Berlin, khoe làm được bột tạo vàng. Vua Augustus II xứ Sachsen nghe tin, nhốt ông lại, bắt làm. Không có vàng. Vài năm sau, học giả Tschirnhaus kéo ông sang nghiên cứu đồ sứ. Tháng 3 năm 1709 ông báo với vua: đã có sứ trắng cứng. Năm 1710 xưởng Meissen mở. Ông mất ở tuổi 37. Khoe ít đi một câu thì đời ông đã khác hẳn.",["giakimchauau_arb","giakimchauau_ams","giakimchauau_bot"],
    {
     "svg": H.botger
    }
@@ -676,10 +667,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Lần gần nhất với phép kiểm đúng nghĩa là vụ Price: Hội Hoàng gia đòi làm lại và không ai thấy bột ấy chạy nữa.",
-    [
-     "giakimchauau_jpr"
-    ]
+    "Lần gần nhất với phép kiểm đúng nghĩa là vụ Price: Hội Hoàng gia đòi làm lại và không ai thấy bột ấy chạy nữa.",["giakimchauau_amu","giakimchauau_jpr"]
    ]
   ],
   "khac": [

@@ -13,7 +13,7 @@ window.BAI=(window.BAI||[]).concat([{
   "Paracelsus có lẽ đặt chữ spagyria theo tên một đồng xu.",
   "Lên men, chưng, đốt, trộn lại: bốn bước của một chai thuốc.",
   "Fulcanelli: ai cũng nghe tên, không ai chắc đã gặp.",
-  "Tausend gom chừng nửa triệu đô để làm vàng.",
+  "Tausend gom một hai triệu mark để làm vàng.",
   "Dược điển Đức có hẳn một mục về cách pha spagyric.",
   "Một bác sĩ tìm mãi không thấy nghiên cứu nào có nhóm đối chứng."
  ],
@@ -296,20 +296,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Thời nay có ai nói làm được vàng không? Có Franz Tausend, người Đức. Thập niên 1920 ông nói đã có cách lấy vàng từ kim loại thường. Tiền đổ vào khoảng nửa triệu đô la thời ấy, có cả người quen của Hitler, có cả người già về hưu ở làng ông, và nhiều người mất sạch tiền dành dụm. Ông bị bắt năm 1929, ra toà phải làm mẫu, rồi lãnh bốn năm tù. Năm 1937 lại bị bắt. Ông mất trong tù năm 1942.",
-   [
-    "spagyric_tau"
-   ],
+   "Thời nay có ai nói làm được vàng không? Có Franz Tausend, người Đức. Thập niên 1920 ông nói đã có cách lấy vàng từ kim loại thường. Tiền góp vào lên tới một hai triệu mark, có cả tiền của tướng Ludendorff và người quanh ông ta, và nhiều người mất sạch. Ông bị bắt năm 1929, phải làm mẫu trước người giám định, rồi năm 1931 lãnh hơn ba năm tù. Ra tù ông lại dính vài án nhỏ, và mất trong tù năm 1942.",["spagyric_zei","spagyric_hag","spagyric_tau"],
    {
     "svg": H.tausend
    }
   ],
   [
    "BC",
-   "Toà kết tội vì vàng giả à? Không hẳn. Theo bài viết về ông, ông bị kết án vì chiếm dụng vốn góp, không phải vì toà chứng minh cách làm vàng là giả. Chi tiết nhỏ mà đáng nhớ: những người theo ông vẫn có thể nói “toà đâu có bảo là không làm được”. Đúng về chữ, sai về ý. Không làm được thì đâu cần phải lấy tiền người khác mới giàu.",
-   [
-    "spagyric_tau"
-   ]
+   "Toà kết tội vì sao? Vì lừa đảo. Người giám định nói lý thuyết của ông không có cơ sở. Vàng nào tìm thấy trong mẻ thử thì hoặc đã có sẵn trong nguyên liệu, hoặc được bỏ thêm vào sau. Một nhà hoá học Ý còn khai đã thấy ông lén thả vàng. Nghĩ cho cùng, người làm được vàng thật thì đâu cần lấy tiền người khác mới giàu.",["spagyric_zei","spagyric_tau"]
   ],
   [
    "BC",
@@ -476,10 +470,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Tausend gom khoảng nửa triệu đô la nhờ lời hứa làm vàng, và nhiều người mất hết tiền.",
-   [
-    "spagyric_tau"
-   ]
+   "Tausend gom một hai triệu mark nhờ lời hứa làm vàng, và nhiều người mất hết tiền.",["spagyric_zei","spagyric_hag","spagyric_tau"]
   ]
  ],
  "vd": [
@@ -535,11 +526,11 @@ window.BAI=(window.BAI||[]).concat([{
    "c": [
     "Vì vẽ bùa",
     "Vì nấu rượu",
-    "Vì chiếm dụng vốn góp",
+    "Vì lừa đảo người góp tiền",
     "Vì chống Quốc xã"
    ],
    "d": 2,
-   "g": "Theo bài viết về ông, không phải vì toà chứng minh quy trình là giả."
+   "g": "Toà nghe người giám định: lý thuyết của ông không có cơ sở, vàng nếu có là đã sẵn hoặc bỏ thêm vào."
   }
  ],
  "vdg": [

@@ -190,10 +190,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Lá số Ấn sao toàn ô vuông? Vì người ta vẽ khung, không vẽ vòng tròn. Có ba kiểu: Nam Ấn, Bắc Ấn và Đông Ấn. Kiểu Nam Ấn dễ nhất cho người mới: mười hai ô chạy quanh một ô giữa trống, mỗi cung ở yên một chỗ, năm nào cũng vậy. Kiểu Bắc Ấn thì ngược lại, nhà ở yên, cung chạy. Cùng một dữ liệu, ba bản vẽ, như bản đồ xoay hướng khác nhau.",
-   [
-    "andung_kun"
-   ],
+   "Lá số Ấn sao toàn ô vuông? Vì người ta vẽ khung, không vẽ vòng tròn. Có ba kiểu: Nam Ấn, Bắc Ấn và Đông Ấn. Kiểu Nam Ấn dễ nhất cho người mới: mười hai ô chạy quanh một ô giữa trống, mỗi cung ở yên một chỗ, năm nào cũng vậy. Kiểu Bắc Ấn thì ngược lại, nhà ở yên, cung chạy. Cùng một dữ liệu, ba bản vẽ, như bản đồ xoay hướng khác nhau.",["andung_kdg","andung_kun"],
    {
     "svg": H.khungnam
    }
@@ -239,10 +236,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vận là gì, sao lại 120 năm? Người Ấn chia đời thành chín quãng, mỗi quãng một vị cầm lái. Bảng chia cố định: Ketu 7, Kim 20, Mặt Trời 6, Mặt Trăng 10, Hoả 7, Rahu 18, Mộc 16, Thổ 19, Thuỷ 17. Cộng lại đúng 120, coi như trọn đời dài nhất của người ta. Thứ tự không bao giờ đổi, hết Thuỷ thì quay về Ketu. Cách này tên Vimshottari, tiếng Phạn nghĩa là một trăm hai mươi.",
-   [
-    "andung_das"
-   ],
+   "Vận là gì, sao lại 120 năm? Người Ấn chia đời thành chín quãng, mỗi quãng một vị cầm lái. Bảng chia cố định: Ketu 7, Kim 20, Mặt Trời 6, Mặt Trăng 10, Hoả 7, Rahu 18, Mộc 16, Thổ 19, Thuỷ 17. Cộng lại đúng 120, coi như trọn đời dài nhất của người ta. Thứ tự không bao giờ đổi, hết Thuỷ thì quay về Ketu. Cách này tên Vimshottari, tiếng Phạn nghĩa là một trăm hai mươi.",["andung_sar","andung_das"],
    {
     "svg": H.tram20
    }
@@ -292,11 +286,8 @@ window.BAI=(window.BAI||[]).concat([{
    }
   ],
   [
-   "BC",
-   "Vì sao Kim 20 năm mà Mặt Trời chỉ 6? Hỏi hay lắm. Người viết về môn này thừa nhận: không biết cách này có từ bao giờ, và không biết vì sao mỗi vị được chừng ấy năm. Cũng không chỉ có một cách, sách kể ít nhất 43 kiểu chia vận khác nhau. Đổi kiểu thì 2041 thành năm khác. Chỗ yếu nhất của cả toà nhà nằm ở đây, ngay viên gạch đầu tiên, chứ không ở phép cộng.",
-   [
-    "andung_das"
-   ]
+   "GT",
+   "Vì sao Kim 20 năm mà Mặt Trời chỉ 6? Hỏi hay lắm. Người viết về môn này thừa nhận: không biết cách này có từ bao giờ, và không biết vì sao mỗi vị được chừng ấy năm. Cũng không chỉ có một cách, sách kể ít nhất 43 kiểu chia vận khác nhau. Đổi kiểu thì 2041 thành năm khác. Chỗ yếu nhất của cả toà nhà nằm ở đây, ngay viên gạch đầu tiên, chứ không ở phép cộng.",["andung_sar","andung_das"]
   ],
   [
    "GT",
@@ -415,39 +406,24 @@ window.BAI=(window.BAI||[]).concat([{
  ],
  "y": [
   [
-   "BC",
-   "Lá số Ấn chỉ là vị trí chín vị thật trên trời, xếp vào mười hai ô.",
-   [
-    "andung_kun"
-   ]
+   "GT",
+   "Lá số Ấn chỉ là vị trí chín vị thật trên trời, xếp vào mười hai ô.",["andung_kun"]
   ],
   [
    "BC",
-   "Vận Vimshottari gồm chín quãng cộng đúng 120 năm.",
-   [
-    "andung_das"
-   ]
+   "Vận Vimshottari gồm chín quãng cộng đúng 120 năm.",["andung_sar","andung_das"]
   ],
   [
    "BC",
-   "Nhà trăng lúc sinh quyết vị mở đầu và số năm còn lại của vận ấy.",
-   [
-    "andung_das"
-   ]
+   "Nhà trăng lúc sinh quyết vị mở đầu và số năm còn lại của vận ấy.",["andung_sar","andung_das"]
   ],
   [
-   "BC",
-   "Chia vận càng nhỏ, sai số do giờ sinh càng lớn.",
-   [
-    "andung_ved"
-   ]
+   "GT",
+   "Chia vận càng nhỏ, sai số do giờ sinh càng lớn.",["andung_ved"]
   ],
   [
-   "BC",
-   "Không rõ vì sao mỗi vị được số năm như vậy, và có ít nhất 43 cách chia.",
-   [
-    "andung_das"
-   ]
+   "GT",
+   "Không rõ vì sao mỗi vị được số năm như vậy, và có ít nhất 43 cách chia.",["andung_das"]
   ]
  ],
  "vd": [
@@ -545,17 +521,11 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Từ nhà trăng tới năm đổi vận chỉ có chia, nhân, cộng.",
-    [
-     "andung_das"
-    ]
+    "Từ nhà trăng tới năm đổi vận chỉ có chia, nhân, cộng.",["andung_sar","andung_das"]
    ],
    [
-    "BC",
-    "Bảng năm của chín vị không rõ gốc, và có ít nhất 43 bảng cách khác.",
-    [
-     "andung_das"
-    ]
+    "GT",
+    "Bảng năm của chín vị không rõ gốc, và có ít nhất 43 bảng cách khác.",["andung_das"]
    ],
    [
     "GT",
@@ -579,11 +549,8 @@ window.BAI=(window.BAI||[]).concat([{
     ]
    ],
    [
-    "BC",
-    "Bước ba: Thổ 19 năm, Kim 20 năm. Quy ước không rõ lý do, đổi cách chia là đổi năm.",
-    [
-     "andung_das"
-    ]
+    "GT",
+    "Bước ba: Thổ 19 năm, Kim 20 năm. Quy ước không rõ lý do, đổi cách chia là đổi năm.",["andung_sar","andung_das"]
    ],
    [
     "GT",

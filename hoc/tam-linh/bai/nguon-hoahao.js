@@ -7,3 +7,5 @@ hoahao_ctu:{"t":"Nguyễn Phước Tài. Mối quan hệ trong tư tưởng giá
 hoahao_hps:{"t":"Huỳnh Phú Sổ, Wikipedia tiếng Anh. Đã đọc.","u":"https://en.wikipedia.org/wiki/Hu%E1%BB%B3nh_Ph%C3%BA_S%E1%BB%95"},
 hoahao_thu:{"t":"Huỳnh Ngọc Thu. Tôn giáo bản địa trong đời sống văn hoá của cư dân người Việt ở Nam Bộ. Hội thảo Đại học Quốc gia Thành Công, 2023. Đã đọc phần số liệu và nghi lễ.","u":"https://cvs.twl.ncku.edu.tw/conf/2023/HUYNH_Ngoc_Thu.pdf"}
 });
+Object.assign(window.NGUON,{"hoahao_rsv":{"t":"The Religious of South Vietnam in Faith and Fact, chương Hoà Hảo. Tài liệu của Mỹ thập niên 1960, bản lưu Sacred Texts. Đã đối chiếu: lập đạo năm 1939, bị đưa vào nhà thương tâm thần, bác sĩ thành tín đồ, bị đày qua Bạc Liêu, người Nhật đem về tháng 10/1942, bị giết tháng 4/1947, tín đồ tin ông sẽ trở lại.","u":"https://sacred-texts.com/asia/rsv/rsv13.htm"}});
+Object.assign(window.NGUON,{"hoahao_uqa":{"t":"Đại học Québec ở Montréal. Từ điển chiến tranh Đông Dương, mục Huỳnh Phú Sổ. Đã đối chiếu: người Nhật đưa ra năm 1942, bị lực lượng Việt Minh giết tháng 4/1947.","u":"https://indochine.uqam.ca/vi/t-in-chin-tranh/652-hunh-phu-s-19201947.html"}});

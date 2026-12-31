@@ -12,3 +12,4 @@ nhandien_ja0:{"t":"Jain S., Mills P. J. Biofield Therapies: Helpful or Full of H
 nhandien_ja5:{"t":"Jain S. và cộng sự. Clinical Studies of Biofield Therapies, 2015. Phần nói chưa có thước đo đáng tin.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4654788"},
 nhandien_ema:{"t":"Rosa L., Rosa E., Sarner L., Barrett S. A Close Look at Therapeutic Touch. JAMA, 1998. Thí nghiệm đã kể kỹ ở bài Therapeutic touch và cô bé Emily của môn này.","u":"https://jhanley.biostat.mcgill.ca/c607/ch05/therapeutic_touch.pdf"}
 });
+Object.assign(window.NGUON,{"nhandien_skk":{"t":"The Skeptic’s Dictionary. Kirlian photography. Đã đối chiếu: Kirlian tình cờ gặp năm 1939, hình do hơi ẩm và khí bị ion hoá, trong chân không thì không có quầng.","u":"https://skepdic.com/kirlian.html"}});

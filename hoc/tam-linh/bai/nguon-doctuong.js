@@ -6,3 +6,4 @@ doctuong_pt:{"t":"Tạp chí Nghiên cứu Phật học. Tượng Phật chùa P
 doctuong_bt:{"t":"Tạp chí Nghiên cứu Phật học. Tượng Quan Thế Âm chùa Bút Tháp. Đã đọc phần năm tạc, người tạc, kích thước, thế tay.","u":"https://www.tapchinghiencuuphathoc.vn/2pdf/tuong-quan-the-am-chua-but-thap"},
 doctuong_kt:{"t":"Kiến Thức. Loạt tượng Phật nghìn mắt nghìn tay trăm tuổi đặc biệt nhất Việt Nam. Đã đọc phần Bút Tháp, Đào Xuyên, Hội Hạ.","u":"https://kienthuc.net.vn/di-san/loat-tuong-phat-nghin-mat-nghin-tay-tram-tuoi-dac-biet-nhat-viet-nam-2000294.html"}
 });
+Object.assign(window.NGUON,{"doctuong_hun":{"t":"Huntington J. C. Mudrā in Asian Buddhism. Đại học Chicago, kho tư liệu Nam Á. Đã đối chiếu: nghĩa con dấu, thế chạm đất, thiền định, chuyển pháp luân, ban cho.","u":"https://dsal.uchicago.edu/huntington/resources/downloads/webPresentations/mudraInAsianBuddhism.pdf"}});

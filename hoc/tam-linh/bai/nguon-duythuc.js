@@ -9,3 +9,4 @@ duythuc_tc:{"t":"Thích Hạnh Tuệ, Thích Nữ Trung Hiếu (18/01/2024). Ho�
 duythuc_be:{"t":"Beal, S. dịch. The Life of Hiuen-Tsiang (Tuệ Lập soạn). Đọc bản quét.","u":"https://archive.org/details/lifeofhuuentsian00sham"},
 duythuc_xz:{"t":"Wikipedia tiếng Anh. Xuanzang.","u":"https://en.wikipedia.org/wiki/Xuanzang"}
 });
+Object.assign(window.NGUON,{"duythuc_syo":{"t":"Yogācāra. Stanford Encyclopedia of Philosophy. Đã đối chiếu: tám thức, ba cách đọc: nhận biết, kinh nghiệm (Lusthaus), sự thật về vật (Schmithausen và nhiều người).","u":"https://plato.stanford.edu/entries/yogacara/"}});

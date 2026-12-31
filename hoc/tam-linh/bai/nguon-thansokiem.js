@@ -13,3 +13,5 @@ thansokiem_for:{"t":"Fortin N. M., Hill A. J., Huang J. Superstition in the Hous
 thansokiem_tt:{"t":"Trọng Nhân, Ngọc Lân. Quá lo vì giới trẻ chọn ngành nghề theo... bói bài, thần số học. Tuổi Trẻ, 01/07/2024. Đã đọc toàn bài.","u":"https://tuoitre.vn/qua-lo-vi-gioi-tre-chon-nganh-nghe-theo-boi-bai-than-so-hoc-20240701092327235.htm"},
 thansokiem_gd:{"t":"Giải mã và thay đổi cuộc sống với nhân số học. Giáo dục Việt Nam, 04/11/2020. Đã đọc đoạn về sách và 500 trường hợp. Bài mang giọng giới thiệu sách. Đọc qua bản trích, chưa đối chiếu từng chữ với trang gốc.","u":"https://giaoduc.net.vn/giai-ma-va-thay-doi-cuoc-song-voi-nhan-so-hoc-post213442.gd"}
 });
+Object.assign(window.NGUON,{"thansokiem_att":{"t":"Li A. The Barnum/Forer effect. Đã đối chiếu: 39 sinh viên năm 1948, cùng một tờ, trung bình 4,26 trên 5, chép từ sách chiêm tinh.","u":"https://atticusli.com/replication-crisis/forer-barnum-effect/"}});
+Object.assign(window.NGUON,{"thansokiem_nes":{"t":"Ness Labs. Apophenia. Đã đối chiếu: Klaus Conrad đặt chữ năm 1958 khi viết về tâm thần phân liệt.","u":"https://nesslabs.com/apophenia"}});

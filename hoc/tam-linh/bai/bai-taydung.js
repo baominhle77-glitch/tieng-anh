@@ -168,11 +168,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vì sao phải đổi giờ? Vì bảng sao trên thế giới dùng một chiếc đồng hồ chung, gọi là giờ quốc tế. Việt Nam đi trước bảy tiếng. Bé Na sinh 8 giờ sáng thì giờ quốc tế là 1 giờ sáng cùng ngày. Ai sinh trước 7 giờ sáng thì nhớ lùi cả ngày: 5 giờ sáng ngày 15 ở Hà Nội là 22 giờ ngày 14 giờ quốc tế. Đây là chỗ người mới sai nhiều nhất.",
-   [
-    "taydung_gio",
-    "taydung_hor"
-   ]
+   "Vì sao phải đổi giờ? Vì bảng sao trên thế giới dùng một chiếc đồng hồ chung, gọi là giờ quốc tế. Việt Nam đi trước bảy tiếng. Bé Na sinh 8 giờ sáng thì giờ quốc tế là 1 giờ sáng cùng ngày. Ai sinh trước 7 giờ sáng thì nhớ lùi cả ngày: 5 giờ sáng ngày 15 ở Hà Nội là 22 giờ ngày 14 giờ quốc tế. Đây là chỗ người mới sai nhiều nhất.",["taydung_tph","taydung_gio","taydung_hor"]
   ],
   [
    "BC",
@@ -187,11 +183,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vị trí hành tinh lấy ở đâu? Người xưa tra một quyển bảng dày gọi là lịch sao, ghi từng ngày Mặt Trời, Mặt Trăng, các hành tinh ở độ nào. Bây giờ phần mềm tính trong nháy mắt. Các phần mềm thiên văn đều dựa trên cơ học, nên hai chương trình tử tế cho ra số gần như trùng nhau. Nếu lệch cả độ, thường do gõ sai ngày, sai múi giờ, hoặc một bên dùng cung theo chòm sao của Ấn Độ.",
-   [
-    "taydung_hor",
-    "taydung_side"
-   ]
+   "Vị trí hành tinh lấy ở đâu? Người xưa tra một quyển bảng dày gọi là lịch sao, ghi từng ngày Mặt Trời, Mặt Trăng, các hành tinh ở độ nào. Bây giờ phần mềm tính trong nháy mắt. Các phần mềm thiên văn đều dựa trên cơ học, nên hai chương trình tử tế cho ra số gần như trùng nhau. Nếu lệch cả độ, thường do gõ sai ngày, sai múi giờ, hoặc một bên dùng cung theo chòm sao của Ấn Độ.",["taydung_tay","taydung_hor","taydung_side"]
   ],
   [
    "BC",
@@ -213,11 +205,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cung mọc là gì, tìm sao? Là điểm của hoàng đạo đang nhô lên ở chân trời đông đúng lúc em bé khóc. Trái đất quay một vòng một ngày nên cả mười hai cung lần lượt mọc, mỗi cung chừng hai giờ, mỗi độ chừng bốn, năm phút. Trên vòng lá số, điểm này đặt ở bên trái, chỗ 9 giờ của mặt đồng hồ. Người ta coi nó là cửa ra vào của cả lá số.",
-   [
-    "taydung_hor",
-    "taydung_asc"
-   ],
+   "Cung mọc là gì, tìm sao? Là điểm của hoàng đạo đang nhô lên ở chân trời đông đúng lúc em bé khóc. Trái đất quay một vòng một ngày nên cả mười hai cung lần lượt mọc, mỗi cung chừng hai giờ, mỗi độ chừng bốn, năm phút. Trên vòng lá số, điểm này đặt ở bên trái, chỗ 9 giờ của mặt đồng hồ. Người ta coi nó là cửa ra vào của cả lá số.",["taydung_tay","taydung_ast","taydung_hor","taydung_asc"],
    {
     "svg": H.cungmoc
    }
@@ -414,25 +402,15 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Cung mọc nhích chừng một độ mỗi bốn, năm phút, đổi cung sau chừng hai giờ.",
-   [
-    "taydung_hor",
-    "taydung_asc"
-   ]
+   "Cung mọc nhích chừng một độ mỗi bốn, năm phút, đổi cung sau chừng hai giờ.",["taydung_tay","taydung_ast","taydung_hor","taydung_asc"]
   ],
   [
    "BC",
-   "Miền Nam dùng giờ sớm hơn một tiếng từ hết năm 1959 tới 13/6/1975.",
-   [
-    "taydung_gio"
-   ]
+   "Miền Nam dùng giờ sớm hơn một tiếng từ hết năm 1959 tới 13/6/1975.",["taydung_tph","taydung_gio"]
   ],
   [
    "BC",
-   "Bình minh thì cung mọc trùng cung Mặt Trời.",
-   [
-    "taydung_hor"
-   ]
+   "Bình minh thì cung mọc trùng cung Mặt Trời.",["taydung_tay","taydung_hor"]
   ],
   [
    "BC",
@@ -442,11 +420,8 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Chia trọn cung được coi là cách chia nhà cổ nhất.",
-   [
-    "taydung_nha"
-   ]
+   "GT",
+   "Chia trọn cung được coi là cách chia nhà cổ nhất.",["taydung_nha"]
   ]
  ],
  "vd": [
@@ -553,10 +528,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Cung mọc nhích một độ chừng bốn tới năm phút.",
-    [
-     "taydung_hor"
-    ]
+    "Cung mọc nhích một độ chừng bốn tới năm phút.",["taydung_tay","taydung_hor"]
    ],
    [
     "GT",
@@ -585,11 +557,8 @@ window.BAI=(window.BAI||[]).concat([{
     []
    ],
    [
-    "BC",
-    "Các thử nghiệm cho người ta chọn giữa lá số thật và lá số của người khác cho kết quả ngang may rủi.",
-    [
-     "taydung_sci"
-    ]
+    "GT",
+    "Các thử nghiệm cho người ta chọn giữa lá số thật và lá số của người khác cho kết quả ngang may rủi.",["taydung_sci"]
    ]
   ],
   "loi": [
@@ -615,11 +584,8 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   "ketqua": [
    [
-    "BC",
-    "Trong 10 nghiên cứu cho người ta chọn lá số của chính mình, kết quả không hơn may rủi.",
-    [
-     "taydung_sci"
-    ]
+    "GT",
+    "Trong 10 nghiên cứu cho người ta chọn lá số của chính mình, kết quả không hơn may rủi.",["taydung_sci"]
    ]
   ],
   "khac": [

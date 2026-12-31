@@ -15,3 +15,5 @@ viaba_vjc:{"t":"Nguyễn Thái Hòa. Lễ hội Nghinh Ông Cần Giờ với ti
 viaba_nq:{"t":"Báo Nhân Dân, 3/2021. Trao bằng Di sản văn hoá phi vật thể quốc gia cho Lễ hội Quán Thế Âm Ngũ Hành Sơn.","u":"https://nhandan.vn/post-639670.html"},
 viaba_vn:{"t":"Viet Nam News, 23/2/2021. Buddhism festival recognised as National Intangible Heritage.","u":"https://vietnamnews.vn/life-style/886067/buddhism-festival-recognised-as-national-intangible-heritage.html"}
 });
+Object.assign(window.NGUON,{"viaba_mbx":{"t":"Miếu Bà Chúa Xứ Núi Sam. Vay lộc, trả lễ. Đã đối chiếu: vay lộc đầu năm, trả lễ, người làm ăn buôn bán hay vay.","u":"https://mieubachuaxunuisam.com/tin-tuc/vay-loc-tra-le-ba-chua-xu-hieu-dung"}});
+Object.assign(window.NGUON,{"viaba_dlu":{"t":"Đại học Đà Lạt. Giá trị văn hoá của tín ngưỡng thờ Bà Chúa Xứ núi Sam. Đã đối chiếu: khách vay tiền Bà về buôn bán, có vay thì phải trả và tạ lễ.","u":"https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/144267/1/CVv392S22021037.pdf"}});
