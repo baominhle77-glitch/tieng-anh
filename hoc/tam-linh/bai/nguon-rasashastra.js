@@ -8,3 +8,4 @@ rasashastra_sav:{"t":"Savrikar S. S., Ravishankar B. Introduction to Rasashaastr
 rasashastra_sap:{"t":"Saper R. B. và cộng sự. Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet. JAMA, 2008. Mới đọc bản tóm tắt.","u":"https://pubmed.ncbi.nlm.nih.gov/18728265"},
 rasashastra_tre:{"t":"Thêm trẻ ngộ độc chì, nguy kịch do “thuốc nam”. Báo Tuổi Trẻ, 25/4/2024. Đọc qua bản trích.","u":"https://tuoitre.vn/them-tre-ngo-doc-chi-nguy-kich-do-thuoc-nam-2024042509415757.htm"}
 });
+Object.assign(window.NGUON,{"rasashastra_ayh":{"t":"Ayurved Healing. Heavy metals in Ayurvedic products: testing standards. Đã đối chiếu: luật Ấn Độ về nhãn và nhà xưởng, giấy phép nhà xưởng không nói lên lượng kim loại trong từng lô.","u":"https://www.ayurvedhealing.com/heavy-metals-ayurvedic-products-testing-standards/"}});

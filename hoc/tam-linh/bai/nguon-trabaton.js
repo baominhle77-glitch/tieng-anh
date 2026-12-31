@@ -14,3 +14,7 @@ trabaton_nd:{"t":"Báo Nhân Dân, 5/6/2026. Một số chính sách, quy địn
 trabaton_cp:{"t":"Cổng thông tin Chính phủ. Bài giới thiệu Luật Tín ngưỡng, tôn giáo: Điều 7 về hành vi bị cấm, ngày hiệu lực.","u":"https://xaydungchinhsach.chinhphu.vn/luat-tin-nguong-ton-giao-119261129125625981.htm"},
 trabaton_vnp:{"t":"VietnamPlus, 15/7/2026. Việt Nam bảo đảm quyền tự do tôn giáo trong kỷ nguyên số.","u":"https://www.vietnamplus.vn/viet-nam-bao-dam-quyen-tu-do-ton-giao-trong-ky-nguyen-so-post1124321.vnp"}
 });
+Object.assign(window.NGUON,{"trabaton_wow":{"t":"Giáo hội các Thánh hữu Ngày Sau. Word of Wisdom (D&C 89). Đã đối chiếu: tránh rượu, thuốc lá, cà phê, trà.","u":"https://churchofjesuschrist.org/study/history/topics/word-of-wisdom-dc-89?lang=eng"}});
+Object.assign(window.NGUON,{"trabaton_mis":{"t":"Giáo hội các Thánh hữu Ngày Sau. Missionary program. Đã đối chiếu: nam thanh niên đi 24 tháng, không lương.","u":"https://newsroom.churchofjesuschrist.org/topic/missionary-program"}});
+Object.assign(window.NGUON,{"trabaton_tit":{"t":"Giáo hội các Thánh hữu Ngày Sau. Tithing. Đã đối chiếu: góp một phần mười thu nhập.","u":"https://www.churchofjesuschrist.org/study/manual/gospel-topics/tithing?lang=eng"}});
+Object.assign(window.NGUON,{"trabaton_jfs":{"t":"Giáo hội các Thánh hữu Ngày Sau. 1904 statement by Joseph F. Smith. Đã đối chiếu: tuyên bố lần hai năm 1904 về việc bỏ tục nhiều vợ.","u":"https://www.churchofjesuschrist.org/topics/plural-marriage-and-families-in-early-utah/joseph-f-smith-statement?lang=eng"}});

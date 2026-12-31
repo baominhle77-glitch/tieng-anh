@@ -8,3 +8,8 @@ sieunhan_fir:{"t":"Firewalking. Wikipedia tiếng Anh. Đọc qua bản trích p
 sieunhan_vnp:{"t":"Who is “Uncle Phuc”, who has spread dubious health cures among the public. VietNamNet Global, 18/6/2023. Đọc qua bản trích.","u":"https://vietnamnet.vn/en/who-is-uncle-phuc-who-has-spread-dubious-health-cures-among-the-public-2155675.html"},
 sieunhan_kir:{"t":"Kirlian photography. Wikipedia tiếng Anh. Đọc qua bản trích.","u":"https://en.wikipedia.org/wiki/Kirlian_photography"}
 });
+Object.assign(window.NGUON,{"sieunhan_lsb":{"t":"Live Science. Famed magnetic boy is probably just very sticky. Đã đối chiếu: thử bằng la bàn, dáng ngả lưng, da nhẵn ít lông, thử phấn rôm của James Randi.","u":"https://livescience.com/12986-magnetic-people-sticky-bogdan.html"}});
+Object.assign(window.NGUON,{"sieunhan_mcg":{"t":"Schwarcz J. Đại học McGill, văn phòng Khoa học và Xã hội. Bài về người nam châm. Đã đối chiếu: nhựa cũng dính, mặt nhẵn và da nhờn, phấn rôm làm mất.","u":"https://www.mcgill.ca/oss/node/8862"}});
+Object.assign(window.NGUON,{"sieunhan_skd":{"t":"The Skeptic’s Dictionary. Ideomotor effect. Đã đối chiếu: Carpenter đặt tên năm 1852, dùng cho con lắc và que dò.","u":"https://skepdic.com/ideomotor.html"}});
+Object.assign(window.NGUON,{"sieunhan_lsf":{"t":"Live Science. Firewalking and hot coals. Đã đối chiếu: than chừng 480 tới 538 độ C, dẫn nhiệt kém, chạm ngắn, 21 người bị bỏng ở San Jose.","u":"https://www.livescience.com/21835-firewalking-hot-coals.html"}});
+Object.assign(window.NGUON,{"sieunhan_wil":{"t":"Willey D. Firewalking: myth vs physics. Đại học Pittsburgh. Đã đối chiếu: than dẫn nhiệt rất kém, mỗi bước chạm dưới nửa giây.","u":"https://sites.pitt.edu/~dwilley/Fire/FireTxt/fire.html"}});

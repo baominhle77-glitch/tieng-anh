@@ -278,10 +278,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có ảnh chụp được hào quang mà? Ảnh Kirlian, do Semyon Kirlian tình cờ gặp năm 1939. Đặt bàn tay lên tấm điện cực có điện áp cao, quanh tay hiện quầng sáng tím. Đẹp mê. Nhưng đồng xu đặt lên cũng có quầng. Quầng ấy là không khí bị ion hoá, đổi theo độ ẩm: tay ra mồ hôi thì ảnh khác. Vậy thứ chụp được là mồ hôi và điện của cái máy. Bạn xem ảnh đồng xu ở cuối bài, rồi nghĩ thử đồng xu nào sống nội tâm.",
-   [
-    "nhandien_kir"
-   ],
+   "Có ảnh chụp được hào quang mà? Ảnh Kirlian, do Semyon Kirlian tình cờ gặp năm 1939. Đặt bàn tay lên tấm điện cực có điện áp cao, quanh tay hiện quầng sáng tím. Đẹp mê. Nhưng đồng xu đặt lên cũng có quầng. Quầng ấy là không khí bị ion hoá, đổi theo độ ẩm: tay ra mồ hôi thì ảnh khác. Vậy thứ chụp được là mồ hôi và điện của cái máy. Bạn xem ảnh đồng xu ở cuối bài, rồi nghĩ thử đồng xu nào sống nội tâm.",["nhandien_skk","nhandien_kir"],
    {
     "svg": H.kirlian
    }
@@ -448,10 +445,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ảnh Kirlian ghi không khí bị ion hoá, đồng xu cũng có quầng.",
-   [
-    "nhandien_kir"
-   ]
+   "Ảnh Kirlian ghi không khí bị ion hoá, đồng xu cũng có quầng.",["nhandien_skk","nhandien_kir"]
   ],
   [
    "BC",
@@ -579,10 +573,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Bằng chứng hay đưa ra, ảnh Kirlian, cũng có ở vật vô tri.",
-    [
-     "nhandien_kir"
-    ]
+    "Bằng chứng hay đưa ra, ảnh Kirlian, cũng có ở vật vô tri.",["nhandien_skk","nhandien_kir"]
    ]
   ],
   "chuoi": [
@@ -593,10 +584,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Đồng xu vẫn cho quầng sáng.",
-    [
-     "nhandien_kir"
-    ]
+    "Đồng xu vẫn cho quầng sáng.",["nhandien_skk","nhandien_kir"]
    ],
    [
     "GT",

@@ -14,3 +14,4 @@ hieunghia_taiton:{"t":"Nguyen Phuoc Tai, Tran Thi Kim Hoang. Nghiên cứu tôn 
 hieunghia_ongdao:{"t":"Nguyễn Xuân Hậu. Các Ông Đạo khai lập Phật giáo Hiếu Nghĩa Tà Lơn. Nghiên cứu Tôn giáo số 8, 2018. Đã đọc tóm tắt.","u":"https://vjol.info.vn/rsr/article/view/50632"},
 hieunghia_kinhsach:{"t":"Nguyễn Xuân Hậu. Tìm hiểu đặc điểm kinh sách, giáo lý Phật giáo Hiếu Nghĩa Tà Lơn ở Đồng bằng sông Cửu Long. Nghiên cứu Tôn giáo số 11, 2018. Đã đọc tóm tắt.","u":"https://vjol.info.vn/rsr/article/view/51066"}
 });
+Object.assign(window.NGUON,{"hieunghia_vnp":{"t":"VietnamPlus (2019). 40 năm chiến thắng chế độ Pol Pot: chứng tích đau thương. Đã đối chiếu: 18 tới 30/4/1978, 3.157 người, hơn 800 người ở chùa Tam Bửu, chùa Phi Lai, nhà mồ.","u":"https://www.vietnamplus.vn/40-nam-chien-thang-che-do-pol-pot-chung-tich-dau-thuong-post545289.vnp"}});

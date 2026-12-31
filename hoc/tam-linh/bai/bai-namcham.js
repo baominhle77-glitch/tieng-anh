@@ -188,17 +188,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Perkins tin thật hay lừa? Có vẻ ông tin. Năm 1799 New York có dịch sốt vàng. Ông mang thuốc riêng của mình, gồm giấm và muối, tới chữa cho người bệnh. Thuốc không công hiệu. Ông nhiễm bệnh rồi mất, thọ 58 tuổi. Kẻ lừa thì ở nhà đếm tiền. Người tin nhầm thì đi vào vùng dịch. Kể vậy để nhớ: sai không đồng nghĩa với xấu, và tốt bụng thì không làm cho hai que thép trở nên linh nghiệm.",
-   [
-    "namcham_per"
-   ]
+   "Perkins tin thật hay lừa? Có vẻ ông tin. Năm 1799 New York có dịch sốt vàng. Ông mang thuốc riêng của mình, gồm giấm và muối, tới chữa cho người bệnh. Thuốc không công hiệu. Ông nhiễm bệnh rồi mất, thọ 58 tuổi. Kẻ lừa thì ở nhà đếm tiền. Người tin nhầm thì đi vào vùng dịch. Kể vậy để nhớ: sai không đồng nghĩa với xấu, và tốt bụng thì không làm cho hai que thép trở nên linh nghiệm.",["namcham_hek","namcham_per"]
   ],
   [
    "BC",
-   "Que gỗ là chuyện gì? Cùng năm 1799, bác sĩ John Haygarth ở Anh làm hai que gỗ sơn cho giống hệt que Perkins. Ông rà cho năm người bị thấp khớp. Bốn người nói đỡ. Hôm sau rà bằng que kim loại thật, kết quả y như thế. Ông kết luận là do trí tưởng tượng. Phép thử ấy tốn hai khúc gỗ, một ít sơn, và một chút gan, vì phải nói với đồng nghiệp rằng cái họ vừa bán không hơn cây đũa.",
-   [
-    "namcham_per"
-   ],
+   "Que gỗ là chuyện gì? Cùng năm 1799, bác sĩ John Haygarth ở Anh làm hai que gỗ sơn cho giống hệt que Perkins. Ông rà cho năm người bị thấp khớp. Bốn người nói đỡ. Hôm sau rà bằng que kim loại thật, kết quả y như thế. Ông kết luận là do trí tưởng tượng. Phép thử ấy tốn hai khúc gỗ, một ít sơn, và một chút gan, vì phải nói với đồng nghiệp rằng cái họ vừa bán không hơn cây đũa.",["namcham_hek","namcham_per"],
    {
     "svg": H.haygarth
    }
@@ -212,10 +206,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Lời hứa hôm nay là gì? Hay nghe nhất: máu có sắt, nam châm kéo sắt, nên máu chạy nhanh hơn, đau tan. Nghe rất trơn. Nhưng sắt trong máu không ở dạng cục sắt. Nó nằm trong hồng cầu, và chỉ chịu từ trường rất yếu, có lúc còn bị đẩy nhẹ. Nếu nam châm hút được máu thì khi vào máy cộng hưởng từ, người ta đã dính lên trần. Một nghiên cứu năm 1991 thử tới 1 tesla trên người, không thấy lưu lượng máu đổi.",
-   [
-    "namcham_mag"
-   ],
+   "Lời hứa hôm nay là gì? Hay nghe nhất: máu có sắt, nam châm kéo sắt, nên máu chạy nhanh hơn, đau tan. Nghe rất trơn. Nhưng sắt trong máu không ở dạng cục sắt. Nó nằm trong hồng cầu, và chỉ chịu từ trường rất yếu, có lúc còn bị đẩy nhẹ. Nếu nam châm hút được máu thì khi vào máy cộng hưởng từ, người ta đã dính lên trần. Các bác sĩ soi chuyện này viết rằng nam châm bán ngoài chợ yếu hơn rất nhiều so với mức làm đổi dòng máu.",["namcham_lsm","namcham_sbm","namcham_mag"],
    {
     "svg": H.mau
    }
@@ -281,10 +272,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Bệnh viện cũng dùng từ để chữa mà? Đúng, và đừng nhầm. Máy kích thích từ xuyên sọ tạo từ trường mạnh, bật tắt rất nhanh, đủ sinh ra dòng điện nhỏ trong não, và là cách chữa có cơ sở khoa học, ví dụ với một số người trầm cảm. Vòng tay thì từ trường đứng yên. Khác nhau như cái quạt đang quay và cái quạt trong hình. Ai chỉ vào máy bệnh viện để bán vòng tay cho bạn, là đang cho bạn xem hình cái quạt.",
-   [
-    "namcham_mag"
-   ],
+   "Bệnh viện cũng dùng từ để chữa mà? Đúng, và đừng nhầm. Máy kích thích từ xuyên sọ tạo từ trường mạnh, bật tắt rất nhanh, đủ sinh ra dòng điện nhỏ trong não. Cách chữa này có cơ sở khoa học, ví dụ với một số người trầm cảm. Vòng tay thì từ trường đứng yên. Khác nhau như cái quạt đang quay và cái quạt trong hình. Ai chỉ vào máy bệnh viện để bán vòng tay cho bạn, là đang cho bạn xem hình cái quạt.",["namcham_sbm","namcham_mag"],
    {
     "svg": H.maybv
    }
@@ -406,10 +394,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Năm 1799, que gỗ của Haygarth làm bốn trên năm người đỡ đau, ngang que kim loại.",
-   [
-    "namcham_per"
-   ]
+   "Năm 1799, que gỗ của Haygarth làm bốn trên năm người đỡ đau, ngang que kim loại.",["namcham_hek","namcham_per"]
   ],
   [
    "BC",
@@ -427,10 +412,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Máy kích thích từ ở bệnh viện khác hẳn vòng tay nam châm.",
-   [
-    "namcham_mag"
-   ]
+   "Máy kích thích từ ở bệnh viện khác hẳn vòng tay nam châm.",["namcham_sbm","namcham_mag"]
   ],
   [
    "BC",
@@ -536,10 +518,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Que gỗ và que kim loại cho kết quả như nhau năm 1799.",
-    [
-     "namcham_per"
-    ]
+    "Que gỗ và que kim loại cho kết quả như nhau năm 1799.",["namcham_hek","namcham_per"]
    ],
    [
     "BC",
@@ -550,10 +529,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Từ trường đeo người quá yếu để đổi lưu lượng máu đo được.",
-    [
-     "namcham_mag"
-    ]
+    "Từ trường đeo người quá yếu để đổi lưu lượng máu đo được.",["namcham_sbm","namcham_mag"]
    ]
   ],
   "chuoi": [

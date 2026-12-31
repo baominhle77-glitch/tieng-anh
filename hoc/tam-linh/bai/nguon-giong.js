@@ -7,3 +7,5 @@ giong_tg:{"t":"Bách khoa Wikipedia tiếng Anh. Thánh Gióng. Dùng phần so 
 giong_ddk:{"t":"Báo Đại Đoàn Kết, 24/5/2026. Hội Gióng đền Phù Đổng: vai diễn ông Hiệu, linh hồn của lễ hội.","u":"https://daidoanket.vn/hoi-giong-den-phu-dong-vai-dien-ong-hieu-linh-hon-cua-le-hoi.html"},
 giong_soc:{"t":"Báo Đại Đoàn Kết, 17/1/2018. Lễ hội đền Sóc 2018: bỏ tục cướp lộc hoa tre.","u":"https://daidoanket.vn/le-hoi-den-soc-2018-bo-tuc-cuop-loc-hoa-tre-10093902.html"}
 });
+Object.assign(window.NGUON,{"giong_gng":{"t":"Giác Ngộ. Từ người anh hùng làng Gióng đến thần hộ quốc Sóc Thiên Vương. Đã đối chiếu: Việt điện u linh, Sóc Thiên Vương được coi là Tỳ Sa Môn, các vua Lê, Lý phong hiệu.","u":"https://giacngo.vn/tu-nguoi-anh-hung-lang-giong-den-than-ho-quoc-soc-thien-vuongty-sa-mon-thien-vuong-post26679.html"}});
+Object.assign(window.NGUON,{"giong_hnu":{"t":"Đại học Sư phạm Hà Nội, khoa Ngữ văn. Thánh Gióng: từ truyền thuyết đi vào lịch sử. Đã đối chiếu: giặc Ân, ngựa sắt trong Lĩnh Nam chích quái, bản của Ngô Sĩ Liên khác ra sao.","u":"https://nguvan.hnue.edu.vn/Nghi%C3%AAn-c%E1%BB%A9u/p/1773"}});

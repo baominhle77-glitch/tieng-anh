@@ -320,10 +320,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy sao tới nay vẫn cãi nhau? Bên bênh nói: ngộ độc là do làm sai cách cổ truyền, do sản xuất hàng loạt. Bên kia đáp: thuỷ ngân độc vì nó là thuỷ ngân, không phải vì nó bẩn. Tẩy sạch chỉ làm cho nó thành thuỷ ngân sạch. Cơ quan kiểm soát bệnh ở Mỹ đã ghi nhận các ca ngộ độc chì dính tới thuốc Ayurveda. Chỗ hai bên gặp nhau: thuốc không rõ nguồn, không đo, thì đừng uống.",
-   [
-    "rasashastra_wra"
-   ],
+   "Vậy sao tới nay vẫn cãi nhau? Bên bênh nói: ngộ độc là do làm sai cách cổ truyền, do sản xuất hàng loạt. Bên kia đáp: thuỷ ngân độc vì nó là thuỷ ngân, không phải vì nó bẩn. Tẩy sạch chỉ làm cho nó thành thuỷ ngân sạch. Từ năm 1978 đã có hơn 80 ca ngộ độc chì dính tới thuốc Ayurveda được báo cáo khắp thế giới. Chỗ hai bên gặp nhau: thuốc không rõ nguồn, không đo, thì đừng uống.",["rasashastra_sap","rasashastra_wra"],
    {
     "svg": H.cainhau
    }
@@ -340,10 +337,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ấn Độ bây giờ quản lý ra sao? Thuốc Ayurveda phải ghi thành phần kim loại trên nhãn. Nhưng bác sĩ M. S. Valiathan nhận xét rằng thiếu phòng kiểm nghiệm nên khó giữ chất lượng. Có luật mà ít cái cân thì luật cũng mỏi. Vì vậy người mua ở nước ngoài, mua qua mạng, mua của người quen xách tay về, thường là người biết ít nhất về viên thuốc của mình. Mà lại là người uống nó mỗi sáng.",
-   [
-    "rasashastra_wra"
-   ]
+   "Ấn Độ bây giờ quản lý ra sao? Luật có đòi ghi thành phần trên nhãn và đòi nhà xưởng đạt chuẩn. Nhưng tờ giấy phép của nhà xưởng không cho biết trong từng lô thuốc có bao nhiêu chì. Có luật mà ít cái cân thì luật cũng mỏi. Vì vậy người mua ở nước ngoài, mua qua mạng, mua của người quen xách tay về, thường là người biết ít nhất về viên thuốc của mình. Mà lại là người uống nó mỗi sáng.",["rasashastra_ayh","rasashastra_sap","rasashastra_wra"]
   ],
   [
    "BC",
@@ -581,11 +575,8 @@ window.BAI=(window.BAI||[]).concat([{
   "nho": "Đổi tên, đổi màu, đổi dạng, mà cân lại vẫn còn thì là vẫn còn.",
   "tiende": [
    [
-    "BC",
-    "Chì, thuỷ ngân, thạch tín là nguyên tố, nung không làm chúng thành thứ khác.",
-    [
-     "rasashastra_wra"
-    ]
+    "GT",
+    "Chì, thuỷ ngân, thạch tín là nguyên tố, nung không làm chúng thành thứ khác.",["rasashastra_wra"]
    ],
    [
     "BC",

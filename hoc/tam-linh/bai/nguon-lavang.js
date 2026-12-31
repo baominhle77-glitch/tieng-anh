@@ -14,3 +14,5 @@ lavang_lv:{"t":"Our Lady of La Vang, Wikipedia tiếng Anh. Đã đọc.","u":"h
 lavang_enc:{"t":"La Vang, Our Lady of. Encyclopedia.com. Đã đọc cả mục.","u":"https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/la-vang-our-lady"},
 lavang_sacred:{"t":"La Vang Marian Shrine. Sacred Sites. Đã đọc phần tên gọi.","u":"https://sacredsites.com/asia/vietnam/la_vang_marian_shrine.html"}
 });
+Object.assign(window.NGUON,{"lavang_lvg":{"t":"Trang La Vang. Vương cung thánh đường Đức Mẹ La Vang. Đã đối chiếu: tháp chuông còn lại sau năm 1972, ba cây đa, khởi công 15/8/2012.","u":"https://lavang.com.vn/vuong-cung-thanh-duong-duc-me-la-vang/"}});
+Object.assign(window.NGUON,{"lavang_mlv":{"t":"Mẹ La Vang. Thánh địa La Vang. Đã đối chiếu: thánh đường mới vẫn đang hoàn thiện khu mặt tiền.","u":"https://melavang.info/thanh-dia-la-vang/"}});

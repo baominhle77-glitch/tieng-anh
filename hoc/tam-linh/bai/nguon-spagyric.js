@@ -13,3 +13,5 @@ spagyric_tau:{"t":"Franz Tausend. Wikipedia tiếng Anh. Đọc qua bản trích
 spagyric_pr2:{"t":"Principe L. M. The Secrets of Alchemy. Distillations, Science History Institute, 2013. Đọc qua bản trích đoạn về Tiffereau.","u":"https://www.sciencehistory.org/distillations/the-secrets-of-alchemy"},
 spagyric_cer:{"t":"ALICE detects the conversion of lead into gold at the LHC. CERN, 2025. Đọc qua bản trích các câu có số liệu.","u":"https://home.cern/alice-detects-conversion-lead-gold-lhc/"}
 });
+Object.assign(window.NGUON,{"spagyric_zei":{"t":"Zeitreise Gilching. Goldmacher Tausend. Bài sử địa phương nơi ông sống. Đã đối chiếu: tiền góp, bị bắt năm 1929, phiên toà năm 1931, tội lừa đảo, 3 năm 2 tháng tù, mất trong tù năm 1942.","u":"https://www.zeitreise-gilching.de/zr_downloads/docs/goldmacher_tausend.pdf"}});
+Object.assign(window.NGUON,{"spagyric_hag":{"t":"Hagl S. Puzzling goldmakers. Đã đối chiếu: hội góp vốn, thiệt hại 1,37 tới 2,5 triệu mark, cuộc thử ở Munich, án tuyên 5/2/1931.","u":"https://www.siegfriedhagl.com/en/strange-stories/puzzling-goldmakers/"}});

@@ -8,3 +8,4 @@ ngucam_lu:{"t":"Luo, S. S. và cs. (2022). Effects of long-term Wuqinxi exercise
 ngucam_sh:{"t":"Shen, M. và cs. (2021). The Feasibility and Positive Effects of Wuqinxi Exercise on the Cognitive and Motor Functions of Patients with Parkinson’s Disease: A Pilot Study. Evidence-Based Complementary and Alternative Medicine 2021: 8833736. Đã đọc nguyên văn tóm tắt.","u":"https://doi.org/10.1155/2021/8833736"},
 ngucam_du:{"t":"China Educational Tours. Health Qigong Wu Qin Xi (Five Animals Qigong). Đã đọc phần nguồn gốc và cách làm mười động tác; đây là trang du lịch, dùng để biết tên và cách làm.","u":"https://www.chinaeducationaltours.com/guide/culture-qigong-wu-qin-xi.htm"}
 });
+Object.assign(window.NGUON,{"ngucam_cmc":{"t":"Hua Tuo’s Wu Qin Xi. Chinese Medicine and Culture (2019). Đã đối chiếu: lời dặn Ngô Phổ, ví dụ bản lề cửa, động nhưng đừng tới kiệt sức.","u":"https://www.qigong.rs/download/docs/Hua_Tuo_%20Wu_%20Qin_%20Xi.pdf"}});

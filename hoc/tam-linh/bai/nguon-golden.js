@@ -9,3 +9,4 @@ Object.assign(window.NGUON,{"golden_branch":{"t":"The Hermetic Order of the Gold
 "golden_va":{"t":"Tarot cards. Bảo tàng Victoria and Albert (V&A), London. Đã đọc bài.","u":"https://www.vam.ac.uk/articles/tarot-cards"},
 "golden_nli":{"t":"Is the order of R.R. & A.C. to remain a magical order? 1901. Mục lục Thư viện Quốc gia Ireland. Đã đọc mục mô tả.","u":"https://catalogue.nli.ie/Record/vtls000107662"},
 "golden_orlando":{"t":"Hermetic Order of the Golden Dawn. Orlando: Women’s Writing in the British Isles, Cambridge. Đã đọc trang mục lục.","u":"https://orlando.cambridge.org/organizations/16bf2418-c063-4aa4-9f10-bd5ac5936690"}});
+Object.assign(window.NGUON,{"golden_how":{"t":"The Golden Dawn Cypher Manuscript, bản in các tờ giấy mã, Archive.org. Đã đối chiếu: chừng 60 tờ, giấy có dấu chìm năm 1809, Westcott nhận tháng 8 năm 1887.","u":"https://archive.org/stream/EllicHowe-TheGoldenDawnCypherManuscrit/EllicHowe-TheGoldenDawnCypherManuscrit_djvu.txt"}});

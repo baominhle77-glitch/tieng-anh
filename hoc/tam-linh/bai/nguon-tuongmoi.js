@@ -13,3 +13,6 @@ tuongmoi_vn:{"t":"VnExpress International (23/6/2024). Young people turn to ‘l
 tuongmoi_dx:{"t":"Dixon, L. J., Hornsey, M. J., Hartley, N. (2023). “The Secret” to Success? The Psychology of Belief in Manifestation. Personality and Social Psychology Bulletin. Đã đọc phần lớn bài.","u":"https://journals.sagepub.com/doi/full/10.1177/01461672231181162"},
 tuongmoi_ph:{"t":"Phys.org / Đại học Queensland (9/2023). Belief in manifesting financial success is risky. Đã đọc.","u":"https://phys.org/news/2023-09-belief-manifesting-financial-success-risky.html"}
 });
+Object.assign(window.NGUON,{"tuongmoi_enn":{"t":"Encyclopedia.com. New Thought. Đã đối chiếu: định nghĩa, Quimby, Evans, Eddy, bản tuyên bố năm 1917.","u":"https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/new-thought"}});
+Object.assign(window.NGUON,{"tuongmoi_wrn":{"t":"World Religions and Spirituality Project. New Thought. Đã đối chiếu: Khoa học Thần thánh năm 1888, Unity năm 1889, bản tuyên bố năm 1917.","u":"https://wrldrels.org/?p=13604"}});
+Object.assign(window.NGUON,{"tuongmoi_har":{"t":"Trường Thần học Harvard (2026). New Thought. Đã đối chiếu: Trí Tuệ thiêng, bệnh là niềm tin sai, học trò của Emma Curtis Hopkins lập nhiều nhóm.","u":"https://cswr.hds.harvard.edu/news/2026/08/03/new-thought"}});

@@ -7,3 +7,4 @@ Object.assign(window.NGUON,{"jinn_pew":{"t":"The World's Muslims: Unity and Dive
 "jinn_ruqya":{"t":"Spirit possession and exorcism in Islam (Ruqya). Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Ruqya"},
 "jinn_met":{"t":"Amulets and Talismans from the Islamic World. Bài tổng quan của Bảo tàng Metropolitan. Đọc qua các đoạn trích chính.","u":"https://www.metmuseum.org/fr/essays/amulets-and-talismans-from-the-islamic-world"},
 "jinn_wiki":{"t":"Islam and magic. Wikipedia tiếng Anh. Đọc qua các đoạn trích chính.","u":"https://en.wikipedia.org/wiki/Islam_and_magic"}});
+Object.assign(window.NGUON,{"jinn_qur":{"t":"Quranica. Conditions for ruqyah. Đã đối chiếu: người đọc phải tin sức chữa là của Chúa, lời phải rõ nghĩa, không gọi jinn, giữ sạch sẽ, thành tâm.","u":"https://quranica.com/articles/conditions-for-ruqyah/"}});

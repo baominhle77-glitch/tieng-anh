@@ -12,3 +12,6 @@ thaotung_ou:{"t":"Suzanne Newcombe, Đại học Mở, Anh. How to get someone o
 thaotung_dac:{"t":"Lê Tâm Đắc. Mấy đặc điểm về các hiện tượng tôn giáo mới ở miền Bắc hiện nay. Nghiên cứu Tôn giáo số 4, 2015.","u":"https://thuvienhoasen.org/images/file/8UIEDicJ1QgQANx5/may-dac-diem-ve-cac-hien-tuong-ton-giao-moi-o-mien-bac-hien-nay.pdf"},
 thaotung_carer:{"t":"Almendros và cộng sự. Caring in the Shadows. Journal of Family Violence, 2025. 264 người thân, phần lớn ở Mỹ.","u":"https://link.springer.com/article/10.1007/s10896-025-00930-0"}
 });
+Object.assign(window.NGUON,{"thaotung_nov":{"t":"Novonon. Brainwashing and cults. Đã đối chiếu: số liệu của Barker: dưới 25% ở lại quá một tuần, khoảng 5% sau một năm.","u":"https://www.novonon.com/blog/2021/07/02/brainwashing-cults/"}});
+Object.assign(window.NGUON,{"thaotung_rev":{"t":"The Revealer. The Making of a Moonie. Đã đối chiếu: khoảng 90% người dự lớp không vào, phần lớn người vào tự bỏ đi trong hai năm.","u":"https://therevealer.org/the-last-twentieth-century-book-club-the-making-of-a-moonie/"}});
+Object.assign(window.NGUON,{"thaotung_his":{"t":"History.com. Jonestown. Đã đối chiếu: 18/11/1978, hơn 900 người chết, một phần ba là trẻ em, người gác có súng, loa phát lời Jones cả khu.","u":"https://www.history.com/articles/jonestown"}});

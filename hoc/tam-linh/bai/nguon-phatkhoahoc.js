@@ -8,3 +8,4 @@ phatkhoahoc_be:{"t":"Bernardi, L. và cs. (2001). Effect of rosary prayer and yo
 phatkhoahoc_sc:{"t":"Schneider, J. K. và cs. (2023). Mantram repetition and psychological distress: a systematic review and meta-analysis. Đọc tóm tắt.","u":"https://doi.org/10.1111/jpm.12886"},
 phatkhoahoc_va:{"t":"Gold, J. Vasubandhu. Stanford Encyclopedia of Philosophy.","u":"https://plato.stanford.edu/entries/vasubandhu/"}
 });
+Object.assign(window.NGUON,{"phatkhoahoc_bdk":{"t":"Bodhi. A look at the Kalama Sutta. Access to Insight. Đã đối chiếu: kinh nói với người chưa theo Phật, không gạt bỏ lòng tin, phép thử là khổ hay an.","u":"https://accesstoinsight.org/lib/authors/bodhi/bps-essay_09.html"}});

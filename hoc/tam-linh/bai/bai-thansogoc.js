@@ -13,7 +13,7 @@ window.BAI=(window.BAI||[]).concat([{
   "Vua Sargon II xây tường dài đúng bằng con số của tên mình.",
   "Pythagoras không để lại dòng chữ nào.",
   "Ở Pompeii có người viết: tôi yêu cô gái có số 545.",
-  "Chữ “numerology” trong tiếng Anh chỉ có từ khoảng năm 1907.",
+  "Chữ “numerology” với nghĩa bói bằng số chỉ có từ khoảng năm 1911.",
   "Sách của bà Balliett, bản quyền 1905, ghi là hệ số “do Pythagoras dạy”.",
   "Người nghĩ ra “số thiên thần” đã xin lỗi vì nghĩ ra nó."
  ],
@@ -160,7 +160,7 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Có phải nó cổ thật không? Phần “tên cũng là một con số” thì cổ. Thế kỷ 8 trước Công nguyên, vua Assyria Sargon II cho khắc rằng ông xây tường thành Khorsabad dài 16.283 cubit cho khớp với con số của tên mình. Người khác xây tường theo ngân sách, ông xây theo chữ ký. Tới giờ đây vẫn là dấu vết sớm nhất mà các sách trong bài này nhắc tới, nên nếu có ai nói “năm nghìn năm” thì cứ hỏi nhẹ: khắc ở đâu vậy anh?",
+   "Có phải nó cổ thật không? Phần “tên cũng là một con số” thì cổ. Thế kỷ 8 trước Công nguyên, vua Assyria Sargon II cho khắc rằng ông xây tường thành Khorsabad dài hơn 16.000 cubit cho khớp với con số của tên mình. Người khác xây tường theo ngân sách, ông xây theo chữ ký. Tới giờ đây vẫn là dấu vết sớm nhất mà các sách trong bài này nhắc tới, nên nếu có ai nói “năm nghìn năm” thì cứ hỏi nhẹ: khắc ở đâu vậy anh?",
    [
     "thansogoc_num",
     "thansogoc_hop"
@@ -182,20 +182,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Người thường có chơi không? Có, và chơi dễ thương. Trên vách ở Pompeii, khoảng năm 79, còn câu: “Tôi yêu người có con số 545.” Câu khác kể Amerimnus nhớ tới cô Harmonia, con số của cái tên đáng kính ấy là 45. Không ai viết hẳn tên người ta ra, viết con số thôi, để ai cần hiểu thì hiểu. Gần hai nghìn năm sau, mình vẫn làm y như thế với mấy dòng trạng thái lúc nửa đêm.",
-   [
-    "thansogoc_iso"
-   ],
+   "Người thường có chơi không? Có, và chơi dễ thương. Trên vách ở Pompeii, khoảng năm 79, còn câu: “Tôi yêu người có con số 545.” Câu khác kể Amerimnus nhớ tới cô Harmonia, con số của cái tên đáng kính ấy là 45. Không ai viết hẳn tên người ta ra, viết con số thôi, để ai cần hiểu thì hiểu. Gần hai nghìn năm sau, mình vẫn làm y như thế với mấy dòng trạng thái lúc nửa đêm.",["thansogoc_bod","thansogoc_iso"],
    {
     "svg": H.pompeii
    }
   ],
   [
    "BC",
-   "Vậy còn số 666? Sách Khải Huyền viết đó là con số của một người. Phần lớn học giả ngày nay cho rằng đó là cách tính số của hoàng đế Nero, kẻ bách hại người theo đạo. Bản chép tay cổ nhất còn giữ lại ghi 616 chứ không phải 666. Tức là con số đáng sợ nhất trong phim ảnh có lẽ vốn là một lời nói bóng, dành cho người biết cộng. Viết thẳng tên vua ra thì mất đầu, viết số thì chỉ mất công người đọc.",
-   [
-    "thansogoc_beast"
-   ],
+   "Vậy còn số 666? Sách Khải Huyền viết đó là con số của một người. Nhiều học giả ngày nay cho rằng đó là cách tính số của hoàng đế Nero, kẻ bách hại người theo đạo. Có bản chép tay cổ lại ghi 616, và tên Nero viết theo cách khác thì cộng ra đúng số ấy. Tức là con số đáng sợ nhất trong phim ảnh có lẽ vốn là một lời nói bóng, dành cho người biết cộng. Viết thẳng tên vua ra thì mất đầu, viết số thì chỉ mất công người đọc.",["thansogoc_bod","thansogoc_kiw","thansogoc_beast"],
    {
     "svg": H.so666
    }
@@ -242,10 +236,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Trước khi có chữ “thần số học” người ta gọi nó là gì? Tiếng Anh gọi là arithmancy, bói bằng số, chữ có từ thập niên 1570. Trong thế kỷ 16, Agrippa người Đức xếp bảng số cho chữ Latin. Bảng của ông thiếu hẳn J, U, W, vì hồi đó ba chữ ấy chưa được tính là chữ riêng. Còn “numerology” thì phải tới khoảng 1907 mới thấy ghi lại. Môn học trẻ hơn cả chiếc xe đạp, mà mặc áo thời Hy Lạp.",
-   [
-    "thansogoc_num"
-   ],
+   "Trước khi có chữ “thần số học” người ta gọi nó là gì? Tiếng Anh gọi là arithmancy, bói bằng số, chữ có từ thập niên 1570. Trong thế kỷ 16, Agrippa người Đức xếp bảng số cho chữ Latin. Bảng của ông thiếu hẳn J, U, W, vì hồi đó ba chữ ấy chưa được tính là chữ riêng. Còn “numerology” với nghĩa bói bằng số thì phải tới khoảng năm 1911 mới thấy ghi lại. Môn học trẻ hơn cả chiếc xe đạp, mà mặc áo thời Hy Lạp.",["thansogoc_et1","thansogoc_et2","thansogoc_num"],
    {
     "svg": H.tuoichu
    }
@@ -296,10 +287,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Còn “số thiên thần” 111, 444 trên mạng? Trẻ hơn nữa. Doreen Virtue và Lynnette Brown đặt ra năm 2004. Hai mươi năm sau, bà Virtue trả lời phỏng vấn, gọi nó là rác, nói bà hối hận và xin lỗi vì đã làm ra. Vậy mà đồng hồ chỉ 11:11 thì nhiều người vẫn chụp lại gửi nhau. Cũng dễ hiểu. Gửi giờ cho ai đó thật ra là cách nói “tao vừa nhớ mày”, khỏi cần thiên thần đứng giữa.",
-   [
-    "thansogoc_num"
-   ],
+   "Còn “số thiên thần” 111, 444 trên mạng? Trẻ hơn nữa. Người làm nó nổi tiếng là bà Doreen Virtue, tác giả sách về thiên thần. Năm 2017 bà theo đạo Tin Lành, huỷ hết sách cũ, rồi viết rằng mình từng là tiên tri giả và rất ân hận. Vậy mà đồng hồ chỉ 11:11 thì nhiều người vẫn chụp lại gửi nhau. Cũng dễ hiểu. Gửi giờ cho ai đó thật ra là cách nói “tao vừa nhớ mày”, khỏi cần thiên thần đứng giữa.",["thansogoc_wrv","thansogoc_num"],
    {
     "svg": H.thienthan
    }
@@ -383,7 +371,7 @@ window.BAI=(window.BAI||[]).concat([{
  "tukho": [
   [
    "Numerology",
-   "thần số học, chữ tiếng Anh có từ khoảng 1907",
+   "thần số học, chữ tiếng Anh, nghĩa này có từ khoảng 1911",
    "tên mới của trò cũ"
   ],
   [
@@ -420,10 +408,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Bia của Sargon II ghi tường Khorsabad dài 16.283 cubit theo số của tên vua.",
-   [
-    "thansogoc_num"
-   ]
+   "Bia của Sargon II ghi tường Khorsabad dài hơn 16.000 cubit, ứng với tên của vua.",["thansogoc_ora","thansogoc_num"]
   ],
   [
    "BC",
@@ -434,10 +419,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Chữ numerology được ghi nhận trong tiếng Anh từ khoảng năm 1907.",
-   [
-    "thansogoc_num"
-   ]
+   "Chữ numerology với nghĩa bói bằng số được ghi nhận từ khoảng năm 1911.",["thansogoc_et1","thansogoc_num"]
   ],
   [
    "BC",
@@ -567,17 +549,11 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Chữ Hy Lạp mang giá trị đơn vị, chục, trăm.",
-    [
-     "thansogoc_iso"
-    ]
+    "Chữ Hy Lạp mang giá trị đơn vị, chục, trăm.",["thansogoc_bod","thansogoc_iso"]
    ],
    [
-    "BC",
-    "Thế kỷ 16, J, U, W chưa thường được coi là chữ Latin riêng.",
-    [
-     "thansogoc_num"
-    ]
+    "GT",
+    "Thế kỷ 16, J, U, W chưa thường được coi là chữ Latin riêng.",["thansogoc_num"]
    ],
    [
     "BC",

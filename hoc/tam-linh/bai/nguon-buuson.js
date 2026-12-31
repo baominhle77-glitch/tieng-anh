@@ -8,3 +8,4 @@ buuson_en:{"t":"Đạo Bửu Sơn Kỳ Hương, Wikipedia tiếng Anh. Đã đ�
 buuson_thoi:{"t":"Vĩnh Thông. Nguyễn Văn Thới và tác phẩm Kim Cổ Kỳ Quan. Nghiên cứu Tôn giáo số 4, 2019. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/75053/63808"},
 buuson_thu:{"t":"Huỳnh Ngọc Thu. Tôn giáo bản địa trong đời sống văn hoá của cư dân người Việt ở Nam Bộ. Hội thảo Đại học Quốc gia Thành Công, 2023. Đã đọc phần số liệu và nghi lễ.","u":"https://cvs.twl.ncku.edu.tw/conf/2023/HUYNH_Ngoc_Thu.pdf"}
 });
+Object.assign(window.NGUON,{"buuson_bdn":{"t":"Báo Đà Nẵng. Đại dịch lệ khí năm 1849. Đã đối chiếu: 589.460 người chết trong cả nước, theo Bộ Hộ thời ấy.","u":"https://baodanang.vn/dai-dich-le-khi-nam-1849-3067071.html"}});

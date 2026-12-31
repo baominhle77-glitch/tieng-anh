@@ -247,11 +247,8 @@ window.BAI=(window.BAI||[]).concat([{
    }
   ],
   [
-   "BC",
-   "Đoán trượt thì có hại gì đâu? Có khi hại thật. Năm 2000, mấy hành tinh tụ lại gần nhau trên trời. Thầy sao báo thiên tai, núi lửa, sóng lớn. Một làng ven biển ở bang Gujarat hoảng quá, cả làng bỏ nhà chạy. Biển vẫn lặng. Trộm vào dọn sạch nhà trống. Lời đoán không gọi được sóng, nhưng gọi được người đi. Người nói xong về ngủ, người nghe thì mất nồi mất gạo.",
-   [
-    "ankiem_ved"
-   ],
+   "GT",
+   "Đoán trượt thì có hại gì đâu? Có khi hại thật. Năm 2000, mấy hành tinh tụ lại gần nhau trên trời. Thầy sao báo thiên tai, núi lửa, sóng lớn. Một làng ven biển ở bang Gujarat hoảng quá, cả làng bỏ nhà chạy. Biển vẫn lặng. Trộm vào dọn sạch nhà trống. Lời đoán không gọi được sóng, nhưng gọi được người đi. Người nói xong về ngủ, người nghe thì mất nồi mất gạo.",["ankiem_ved"],
    {
     "svg": H.langbien
    }
@@ -437,11 +434,8 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Năm 2000, một làng ở Gujarat bỏ nhà chạy vì lời đoán rồi bị trộm.",
-   [
-    "ankiem_ved"
-   ]
+   "GT",
+   "Năm 2000, một làng ở Gujarat bỏ nhà chạy vì lời đoán rồi bị trộm.",["ankiem_ved"]
   ]
  ],
  "vd": [

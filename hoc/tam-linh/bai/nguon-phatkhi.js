@@ -9,3 +9,4 @@ phatkhi_cs:{"t":"Beyerstein, B. L. và Sampson, W. (1996). Traditional Medicine 
 phatkhi_tk:{"t":"Touchless knockout. Wikipedia tiếng Anh, bản lưu 9/2026. Đã đọc toàn bài.","u":"https://en.wikipedia.org/wiki/Touchless_knockout"},
 phatkhi_bt:{"t":"Johnson, S. (4/2/2020). Bài về võ thuật giả và vì sao học trò tin. Big Think. Đã đọc toàn bài.","u":"https://bigthink.com/culture-religion/fake-martial-arts"}
 });
+Object.assign(window.NGUON,{"phatkhi_lis":{"t":"Listverse (2014). 10 people who claimed to hold the secret of the death touch. Đã đối chiếu: Dillman không hạ được nhà khoa học không tin, đổ cho lưỡi và ngón chân; Tom Cameron không hạ được phóng viên và học trò nhu thuật.","u":"https://listverse.com/2014/02/08/10-people-who-claimed-to-hold-the-secret-of-the-death-touch/"}});

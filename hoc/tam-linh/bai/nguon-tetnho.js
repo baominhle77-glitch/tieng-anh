@@ -12,3 +12,4 @@ tetnho_nds:{"t":"Báo Nhân Dân. Tết Trung thu: truyền thống, lịch sử
 tetnho_tt10:{"t":"VTC News, 18/11/2026. Tết Trùng Thập là ngày gì?","u":"https://vtcnews.vn/tet-trung-thap-la-ngay-gi-ar1051877.html"},
 tetnho_bp:{"t":"Báo Pháp luật Việt Nam, 4/12/2025. Rằm tháng Mười, rằm Hạ nguyên, Tết lúa mới.","u":"https://baophapluat.vn/ram-thang-muoi-ram-ha-nguyen-tet-lua-moi.html"}
 });
+Object.assign(window.NGUON,{"tetnho_fac":{"t":"Facts and Details. Qingming (Tomb-Sweeping Day). Đã đối chiếu: theo mặt trời, 15 ngày sau xuân phân, ngày 4, 5 hoặc 6 tháng tư.","u":"https://factsanddetails.com/china/cat4/sub17/entry-7479.html"}});

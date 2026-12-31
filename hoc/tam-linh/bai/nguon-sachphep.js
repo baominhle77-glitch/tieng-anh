@@ -10,3 +10,5 @@ Object.assign(window.NGUON,{"sachphep_wiki":{"t":"Grimoire. Wikipedia tiếng An
 "sachphep_magus":{"t":"The Magus, or Celestial Intelligencer, Francis Barrett, 1801. Bộ sưu tập số của Science History Institute. Đã đọc trang mô tả.","u":"https://digital.sciencehistory.org/works/mnmbdim"},
 "sachphep_lbtt":{"t":"Lỗ Ban toàn thư, bản in năm 1997, bản quét trên Internet Archive. Đã xem trang bìa, trang ghi nhà xuất bản và mục lục.","u":"https://archive.org/details/20260605_20260605_0631"},
 "sachphep_isaw":{"t":"The Necronomicon and the Misappropriation of Ancient Texts. Gabriel McKee, Thư viện ISAW, Đại học New York, 27/10/2015. Đã đọc bài.","u":"https://isaw.nyu.edu/library/blog/necronomicon"}});
+Object.assign(window.NGUON,{"sachphep_puc":{"t":"Puca A. The Grimoire Tradition. Đã đối chiếu: gốc chữ từ grammaire, nghĩa sách phép có từ khoảng thế kỷ 18, sách in rẻ đi tới tay người thường.","u":"https://drangelapuca.substack.com/p/the-grimoire-tradition"}});
+Object.assign(window.NGUON,{"sachphep_vam":{"t":"Vamzzz. Grimoires. Đã đối chiếu: gốc chữ, nghĩa “khó hiểu” trong tiếng Pháp, tiếng Anh mượn ở thế kỷ 19, sách in rẻ.","u":"https://vamzzz.com/blog/grimoires/"}});

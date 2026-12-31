@@ -10,3 +10,6 @@ taydung_side:{"t":"Sidereal and tropical astrology. Wikipedia tiếng Anh. Đã 
 taydung_sci:{"t":"Astrology and science. Wikipedia tiếng Anh. Đã đọc toàn bài.","u":"https://en.wikipedia.org/wiki/Astrology_and_science"},
 taydung_tinh:{"t":"Vị trí sao, giờ mặt trời mọc, cung mọc do người soạn tự tính bằng thư viện thiên văn PyEphem 4.2.1 và công thức cung mọc ở bài Ascendant (công cụ tính, không phải bài đọc).","u":"https://pypi.org/project/ephem/"}
 });
+Object.assign(window.NGUON,{"taydung_tph":{"t":"Tiền Phong. Trước năm 1975, Việt Nam sử dụng 2 múi giờ. Đã đối chiếu: miền Nam dùng giờ sớm hơn một tiếng từ 1/1/1960 tới 13/6/1975, nay cả nước múi giờ 7.","u":"https://tienphong.vn/xa-hoi/8102/Truoc-nam-1975-Viet-Nam-su-dung-2-mui-gio.html"}});
+Object.assign(window.NGUON,{"taydung_tay":{"t":"Ellis T. How ascendants are actually calculated. Đã đối chiếu: cung mọc đổi chừng hai giờ, chừng 12 độ mỗi giờ, lúc mặt trời mọc thì trùng cung Mặt Trời, vị trí hành tinh tra lịch sao.","u":"https://taylorellis.substack.com/p/how-ascendants-rising-signs-are-actually"}});
+Object.assign(window.NGUON,{"taydung_ast":{"t":"Astrodienst. First steps in astrology. Đã đối chiếu: cung mọc là cung ở chân trời đông lúc sinh, đổi chừng hai giờ.","u":"https://www.astro.com/cgi/xa.cgi/astrologia/in_kdsol_e.htm"}});

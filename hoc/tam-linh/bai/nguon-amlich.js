@@ -9,3 +9,4 @@ amlich_ac:{"t":"Access to Insight. Uposatha Observance Days.","u":"https://acces
 amlich_pew:{"t":"Pew Research Center, 17/6/2024. Ancestor veneration, funerals and afterlife beliefs.","u":"https://www.pewresearch.org/religion/2024/06/17/ancestor-veneration-funerals-and-afterlife-beliefs/"},
 amlich_ca:{"t":"VTC News, 2/2/2024. Công an khuyến cáo việc đốt vàng mã ngày ông Công ông Táo và dịp cuối năm.","u":"https://vtcnews.vn/cong-an-khuyen-cao-viec-dot-vang-ma-ngay-ong-cong-ong-tao-va-dip-cuoi-nam-ar851264.html"}
 });
+Object.assign(window.NGUON,{"amlich_hkl":{"t":"Lê Thành Lân. Lịch Hiệp Kỷ dưới triều Nguyễn (1802–1883). Đã đối chiếu: trước 1813 dùng lịch Vạn Toàn theo phép Đại Thống nhà Minh, từ 1813 dùng Hiệp Kỷ theo phép nhà Thanh.","u":"https://thanhdiavietnamhoc.com/lich-hiep-ky-duoi-trieu-nguyen-1802-1883/"}});

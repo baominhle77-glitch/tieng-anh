@@ -7,3 +7,4 @@ tugia_thu:{"t":"Huỳnh Ngọc Thu. Tôn giáo bản địa trong đời sống 
 tugia_bdtc:{"t":"Nguyễn Phong Vũ. Biến đổi trong thờ cúng của đạo Tứ Ân Hiếu Nghĩa ở huyện Tri Tôn, tỉnh An Giang. Nghiên cứu Tôn giáo số 10, 2018. Đã đọc các phần chính.","u":"https://vjol.info.vn/rsr/article/download/50803/41663"},
 tugia_tadp:{"t":"Nguyễn Trung Hiếu, Đặng Đăng Thư. Tứ Ân Đạo Phật, nhóm tôn giáo mới ở vùng Tây Nam Bộ. Nghiên cứu Tôn giáo số 6, 2022. Đã đọc phần nơi thờ.","u":"https://vjol.info.vn/rsr/article/download/86224/73368"}
 });
+Object.assign(window.NGUON,{"tugia_hho":{"t":"Sách Phật giáo Hoà Hảo. Cách thờ phượng. Đã đối chiếu: bàn thông thiên trước sân, chỉ cúng nước lạnh, hoa và nhang, lời nguyện hướng về Phật Trời. Trang này không ghi kích thước bàn.","u":"https://www.hoahao.org/a3735/i-cach-tho-phuong"}});

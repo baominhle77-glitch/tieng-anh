@@ -207,11 +207,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Một lượt EFT gồm những gì? Chọn một chuyện cụ thể đang làm mình khó chịu. Chấm mức khó chịu từ 0 tới 10. Vừa gõ cạnh bàn tay vừa nói một câu, rồi gõ nhẹ lần lượt đỉnh đầu, đầu lông mày, đuôi mắt, dưới mắt, dưới mũi, cằm, xương đòn, dưới nách, mỗi chỗ vài cái, miệng nhắc tên chuyện ấy. Thở. Chấm lại. Còn cao thì làm thêm vòng nữa. Cả lượt vài phút, không cần thay đồ.",
-   [
-    "gohuyet_eft",
-    "gohuyet_wsk"
-   ],
+   "Một lượt EFT gồm những gì? Chọn một chuyện cụ thể đang làm mình khó chịu. Chấm mức khó chịu từ 0 tới 10. Vừa gõ cạnh bàn tay vừa nói một câu, rồi gõ nhẹ lần lượt đỉnh đầu, đầu lông mày, đuôi mắt, dưới mắt, dưới mũi, cằm, xương đòn, dưới nách, mỗi chỗ vài cái, miệng nhắc tên chuyện ấy. Thở. Chấm lại. Còn cao thì làm thêm vòng nữa. Cả lượt vài phút, không cần thay đồ.",["gohuyet_cle","gohuyet_brk","gohuyet_eft","gohuyet_wsk"],
    {
     "svg": H.buoc
    }
@@ -286,11 +282,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Giới tâm lý nhìn EFT thế nào? Khá lạnh. Hội Tâm lý học Mỹ từng nói TFT thiếu cơ sở khoa học. Trong một cuộc thăm dò các nhà tâm lý về độ mất uy tín, thang từ 1 tới 5, EFT được 3,8, sát mức có lẽ đã mất uy tín. Năm 2024 ba tác giả gọi nó là giả khoa học và là con vịt cao su không chìm: nhấn xuống lại nổi lên. Người dùng EFT nghe vậy thì buồn. Nhưng con vịt cũng có mặt tốt, nó nổi vì có người thấy đỡ.",
-   [
-    "gohuyet_eft",
-    "gohuyet_tft"
-   ]
+   "Giới tâm lý nhìn EFT thế nào? Khá lạnh. Năm 2024 ba tác giả gọi nó là giả khoa học và là con vịt cao su không chìm: nhấn xuống lại nổi lên. Người dùng EFT nghe vậy thì buồn. Nhưng con vịt cũng có mặt tốt, nó nổi vì có người thấy đỡ.",["gohuyet_bon","gohuyet_eft","gohuyet_tft"]
   ],
   [
    "GT",
@@ -447,12 +439,8 @@ window.BAI=(window.BAI||[]).concat([{
  ],
  "y": [
   [
-   "BC",
-   "EFT sinh ra từ TFT của Callahan, bỏ đi chuỗi điểm riêng cho từng chuyện.",
-   [
-    "gohuyet_eft",
-    "gohuyet_tft"
-   ]
+   "GT",
+   "EFT sinh ra từ TFT của Callahan, bỏ đi chuỗi điểm riêng cho từng chuyện.",["gohuyet_eft","gohuyet_tft"]
   ],
   [
    "BC",

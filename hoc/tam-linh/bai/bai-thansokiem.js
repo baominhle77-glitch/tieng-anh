@@ -216,10 +216,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy sao đọc tờ giải số lại thấy trúng tim? Chuyện này được thử kỹ hơn cả thần số học. Năm 1948, thầy Bertram Forer cho 39 sinh viên làm bài trắc nghiệm. Một tuần sau, mỗi bạn nhận một tờ mô tả “riêng cho mình” và chấm xem đúng tới đâu. Trung bình được 4,3 trên 5. Rồi thầy cho cả lớp biết: 39 tờ y hệt nhau, chép từ một cuốn chiêm tinh mua ở sạp báo. Cả lớp chắc im lặng được vài giây, rồi quay sang nhìn nhau.",
-   [
-    "thansokiem_bar"
-   ],
+   "Vậy sao đọc tờ giải số lại thấy trúng tim? Chuyện này được thử kỹ hơn cả thần số học. Năm 1948, thầy Bertram Forer cho 39 sinh viên làm bài trắc nghiệm. Một tuần sau, mỗi bạn nhận một tờ mô tả “riêng cho mình” và chấm xem đúng tới đâu. Trung bình được 4,3 trên 5. Rồi thầy cho cả lớp biết: 39 tờ y hệt nhau, chép từ một cuốn chiêm tinh mua ở sạp báo. Cả lớp chắc im lặng được vài giây, rồi quay sang nhìn nhau.",["thansokiem_att","thansokiem_bar"],
    {
     "svg": H.forer
    }
@@ -276,10 +273,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Thích tìm ý nghĩa trong số thì có gì lạ không? Không lạ, có cả tên gọi: apophenia, xu hướng thấy mối nối giữa những thứ chẳng liên quan. Bác sĩ Klaus Conrad đặt chữ này năm 1958 khi viết về một bệnh nặng, nay người ta dùng cho cả chuyện thường ngày. Nhìn mây ra con thỏ, nhìn 11 giờ 11 thấy có người nhớ mình. Đầu óc giỏi nối thì cũng hay nối nhầm. Mà cũng nhờ vậy mình nhận ra tiếng xe của mẹ từ đầu ngõ.",
-   [
-    "thansokiem_apo"
-   ]
+   "Thích tìm ý nghĩa trong số thì có gì lạ không? Không lạ, có cả tên gọi: apophenia, xu hướng thấy mối nối giữa những thứ chẳng liên quan. Bác sĩ Klaus Conrad đặt chữ này năm 1958 khi viết về một bệnh nặng, nay người ta dùng cho cả chuyện thường ngày. Nhìn mây ra con thỏ, nhìn 11 giờ 11 thấy có người nhớ mình. Đầu óc giỏi nối thì cũng hay nối nhầm. Mà cũng nhờ vậy mình nhận ra tiếng xe của mẹ từ đầu ngõ.",["thansokiem_nes","thansokiem_apo"]
   ],
   [
    "BC",
@@ -451,10 +445,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "39 sinh viên chấm cùng một tờ mô tả 4,3 trên 5 điểm.",
-   [
-    "thansokiem_bar"
-   ]
+   "39 sinh viên chấm cùng một tờ mô tả 4,3 trên 5 điểm.",["thansokiem_att","thansokiem_bar"]
   ],
   [
    "BC",
@@ -590,10 +581,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Một tờ mô tả giống nhau vẫn được chấm 4,3 trên 5.",
-    [
-     "thansokiem_bar"
-    ]
+    "Một tờ mô tả giống nhau vẫn được chấm 4,3 trên 5.",["thansokiem_att","thansokiem_bar"]
    ]
   ],
   "chuoi": [
@@ -604,10 +592,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Nhưng tờ chép chung cho cả lớp vẫn nghe đúng.",
-    [
-     "thansokiem_bar"
-    ]
+    "Nhưng tờ chép chung cho cả lớp vẫn nghe đúng.",["thansokiem_att","thansokiem_bar"]
    ],
    [
     "GT",

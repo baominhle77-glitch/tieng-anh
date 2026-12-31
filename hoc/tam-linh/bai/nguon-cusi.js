@@ -9,3 +9,5 @@ cusi_nam:{"t":"Wikipedia tiếng Anh, mục Ông Đạo Dừa. Nhiều chi tiế
 cusi_coco:{"t":"Wikipedia tiếng Anh, mục Coconut Religion.","u":"https://en.wikipedia.org/wiki/Coconut_Religion"},
 cusi_vnn:{"t":"VietNamNet, bản tiếng Anh. Explore the strangest religious shrine in Vietnam.","u":"https://vietnamnet.vn/en/explore-the-strangest-religious-shrine-in-vietnam-E119821.html"}
 });
+Object.assign(window.NGUON,{"cusi_ddn":{"t":"Diễn Đàn. Ông Đạo Dừa, một thời cồn Phụng. Hồi ức của người từng gặp. Đã đối chiếu: năm sinh 1910, sang Pháp 1928, đi tu 1945, thư năm 1958, lập đạo 1963, sau 1975, cái chết năm 1990.","u":"https://www.diendan.org/nhung-con-nguoi/ong-dao-dua-mot-thoi-con-phung/Ong-Dao-Dua.pdf"}});
+Object.assign(window.NGUON,{"cusi_trd":{"t":"Tricycle. The Coconut Monk. Đã đối chiếu: áo tu và thánh giá, thư xin hoà bình, bị công an giữ nhiều lần.","u":"https://tricycle.org/magazine/coconut-monk/"}});

@@ -14,3 +14,5 @@ cauco_viwiki:{"t":"Cầu cơ. Wikipedia tiếng Việt. Đã đọc nửa đầu
 cauco_backan:{"t":"Tìm ra nguyên nhân khiến 9 học sinh lảm nhảm bất thường. Báo Pháp luật Việt Nam, 21/12/2017. Đã đọc cả bài.","u":"https://baophapluat.vn/tim-ra-nguyen-nhan-khien-9-hoc-sinh-lam-nham-bat-thuong-post265862.html"},
 cauco_phuyen:{"t":"Ma ám hay hội chứng thần kinh khiến hàng loạt nữ sinh bị ngất? Báo Pháp luật Việt Nam, 28/3/2012. Đã đọc cả bài.","u":"https://baophapluat.vn/ma-am-hay-hoi-chung-than-kinh-khien-hang-loat-nu-sinh-bi-ngat-post149599.html"}
 });
+Object.assign(window.NGUON,{"cauco_hhi":{"t":"History Hit. The strange history of the Ouija board. Đã đối chiếu: bảng chữ của người gọi hồn ở Ohio năm 1886, bút thần ở Trung Quốc quãng năm 1100.","u":"https://www.historyhit.com/the-strange-history-of-the-ouija-board/"}});
+Object.assign(window.NGUON,{"cauco_hhk":{"t":"Hà Hoàng Kiệm. Tìm hiểu về đạo Cao Đài. Đã đối chiếu: cơ bút là nền tảng của đạo, ảnh hưởng của Minh Sư đạo và của phong trào thông linh từ Pháp.","u":"https://hahoangkiem.com/tinh-hoa-nhan-loai/tim-hieu-ve-dao-cao-dai-1442.html"}});
