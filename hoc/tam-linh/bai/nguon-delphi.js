@@ -14,3 +14,5 @@ delphi_wiki:{"t":"Pythia. Wikipedia tiếng Anh. Đã đọc các phần lịch 
 delphi_pp:{"t":"Delphi method. Wikipedia tiếng Anh. Đã đọc phần giới thiệu, lịch sử và đặc điểm.","u":"https://en.wikipedia.org/wiki/Delphi_method"},
 delphi_trinh:{"t":"Sấm Trạng Trình. Wikipedia tiếng Việt. Đã đọc toàn bài.","u":"https://vi.wikipedia.org/wiki/S%E1%BA%A5m_Tr%E1%BA%A1ng_Tr%C3%ACnh"}
 });
+Object.assign(window.NGUON,{"delphi_whe":{"t":"World History Encyclopedia. Delphi: thành nơi thiêng khoảng năm 800 trước Công nguyên, suy tàn sau lệnh đóng đền năm 393 của Theodosius. Bản tóm của công cụ đọc web.","u":"https://www.worldhistory.org/delphi/.md"}});
+Object.assign(window.NGUON,{"delphi_dlp":{"t":"Use of Delphi in health sciences research: a narrative review. Tên lấy từ đền Delphi; hỏi kín, nhiều vòng, gửi lại bản tóm tắt. Bản tóm của công cụ đọc web.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9936053"}});

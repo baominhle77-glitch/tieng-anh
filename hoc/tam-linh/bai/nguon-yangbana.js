@@ -7,3 +7,4 @@ yangbana_boma:{"t":"Wikipedia tiếng Việt. Lễ bỏ mả. Đã đọc phần
 yangbana_nharong:{"t":"Wikipedia tiếng Việt. Nhà rông. Đã đọc phần kiến trúc và chức năng.","u":"https://vi.wikipedia.org/wiki/Nh%C3%A0_r%C3%B4ng"},
 yangbana_rung:{"t":"Analysis of in-situ biodiversity conservation in twenty-three selected Sacred Groves of Manipur. Bản thảo chưa qua bình duyệt, 2026. Đã đọc tóm tắt.","d":"10.32942/x2cd6f"}
 });
+Object.assign(window.NGUON,{"yangbana_nbn":{"t":"Nông Bằng Nguyên, & Hoàng Thị Thanh Hương (2021). Bài về tượng nhà mồ của người Ba Na và Gia Rai ở Gia Lai. Tạp chí Dân tộc học số 1: bỏ mả là lễ tang lớn nhất, tiễn linh hồn người chết. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/tapchiviendantochoc/article/download/108912/91434/"}});

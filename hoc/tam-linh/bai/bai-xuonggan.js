@@ -11,7 +11,7 @@ window.BAI=(window.BAI||[]).concat([{
  "tom": "Người đời Thương hơ nóng mai rùa, xương bò rồi đọc vết nứt. Người Lưỡng Hà, Etrusca đọc gan cừu như đọc bản đồ. Người Naskapi ở Canada đọc vết cháy trên xương tuần lộc để đi săn. Bài dạy từng cách, kể lần vua đoán ngày sinh con, và kể một giả thuyết rất đẹp về bói xương đã bị kiểm và không đứng vững.",
  "gap": [
   "Chữ Hán cổ nhất còn thấy nhiều nằm trên xương bói đời Thương.",
-  "Khoảng 13.000 xương, hơn 130.000 đoạn khắc đã được đếm.",
+  "Đã tìm được hơn 150.000 mảnh xương và mai cuối đời Thương.",
   "Vua thường ghi câu hỏi, rất ít khi ghi kết quả.",
   "Người Lưỡng Hà cộng dấu tốt, trừ dấu xấu trên lá gan.",
   "Lá gan đồng Piacenza là bản đồ các thần khắc trên gan cừu.",
@@ -161,10 +161,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có bao nhiêu mảnh? Một lần đếm gần đây cho khoảng 13.000 xương và mai, mang hơn 130.000 đoạn khắc, nằm rải ở Trung Quốc và chừng mười bốn nước khác. Người ta đo tuổi 26 mảnh thời vua Vũ Đinh, ra khoảng 1254 tới 1197 trước Công nguyên. Hơn ba nghìn năm trước, có người đã ghi ngày, ghi tên người bói, ghi câu hỏi cẩn thận như làm bệnh án.",
-   [
-    "xuonggan_wiki"
-   ],
+   "Có bao nhiêu mảnh? Tới nay người ta đã tìm được hơn 150.000 mảnh xương và mai cuối đời Thương. Người ta đo tuổi 25 mảnh thời vua Vũ Đinh, ra khoảng 1254 tới 1197 trước Công nguyên. Hơn ba nghìn năm trước, có người đã ghi ngày, ghi tên người bói, ghi câu hỏi cẩn thận như làm bệnh án.",["xuonggan_liu","xuonggan_wiki"],
    {
     "svg": H.sotay
    }
@@ -200,17 +197,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vì sao hồ sơ ít ghi kết quả? Phần lớn mảnh xương chỉ có ngày, tên người bói và việc hỏi. Ghi kết quả thì rất hiếm. Thử nghĩ tới một công ty có mười nghìn bản dự báo mà chỉ vài bản ghi chuyện gì đã xảy ra. Ta không thể tính công ty ấy giỏi hay dở. Với xương bói cũng vậy: số mảnh rất nhiều, số lần chấm điểm được rất ít.",
-   [
-    "xuonggan_wiki"
-   ]
+   "Vì sao hồ sơ ít ghi kết quả? Phần lớn mảnh xương chỉ có ngày, tên người bói và việc hỏi. Ghi kết quả thì rất hiếm. Thử nghĩ tới một công ty có mười nghìn bản dự báo mà chỉ vài bản ghi chuyện gì đã xảy ra. Ta không thể tính công ty ấy giỏi hay dở. Với xương bói cũng vậy: số mảnh rất nhiều, số lần chấm điểm được rất ít.",["xuonggan_kei","xuonggan_wiki"]
   ],
   [
    "BC",
-   "Sao người Lưỡng Hà lại chọn lá gan? Vì gan to, bóng, nhiều nếp, nhiều vết, mỗi con mỗi khác, nhìn như một tờ giấy đã có người viết. Bảo tàng Anh giữ một lá gan cừu bằng đất nung khoảng 1900–1600 trước Công nguyên, trên khắc chỉ dẫn từng vùng. Người Hittite ở Thổ Nhĩ Kỳ cũng học, để lại ít nhất 36 mẫu gan. Đó là giáo cụ dạy nghề của thầy bói.",
-   [
-    "xuonggan_haru"
-   ]
+   "Sao người Lưỡng Hà lại chọn lá gan? Vì gan to, bóng, nhiều nếp, nhiều vết, mỗi con mỗi khác, nhìn như một tờ giấy đã có người viết. Bảo tàng Anh giữ một lá gan cừu bằng đất nung khoảng bốn nghìn năm tuổi, trên khắc chỉ dẫn từng vùng. Ở Mari, nay thuộc Syria, người ta cũng tìm được nhiều mẫu gan như thế. Đó là giáo cụ dạy nghề của thầy bói.",["xuonggan_pmc","xuonggan_hek","xuonggan_haru"]
   ],
   [
    "BC",
@@ -224,20 +215,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Lá gan Piacenza là gì? Là mẫu gan cừu bằng đồng của người Etrusca ở Ý, dài hơn 12 cm, làm khoảng cuối thế kỷ 2 trước Công nguyên. Một nông dân cày ruộng nhặt được năm 1877. Mặt gan chia ô, mỗi ô khắc tên một vị thần; vành ngoài có 16 ô, ứng với cách chia bầu trời. Cầm nó như cầm cả trời trên tay. Lá gan thành bản đồ, thầy bói thành người chỉ đường.",
-   [
-    "xuonggan_piac"
-   ],
+   "Lá gan Piacenza là gì? Là mẫu gan cừu bằng đồng của người Etrusca ở Ý, dài hơn 12 cm, làm khoảng cuối thế kỷ 2 trước Công nguyên. Một nông dân cày ruộng nhặt được năm 1877. Mặt gan chia ô, mỗi ô khắc tên một vị thần; vành ngoài có 16 ô, ứng với cách chia bầu trời. Cầm nó như cầm cả trời trên tay. Lá gan thành bản đồ, thầy bói thành người chỉ đường.",["xuonggan_hek","xuonggan_cic","xuonggan_piac"],
    {
     "svg": H.gandong
    }
   ],
   [
    "BC",
-   "Người La Mã dùng phép này để đoán hay để làm gì khác? Theo cách họ giải thích, mục đích chính là giữ hoà thuận với các thần, chứ không hẳn để biết trước việc. Viện Nguyên lão còn cho con nhà quyền quý Etrusca đi học nghề. Tới giữa thế kỷ 1, hoàng đế Claudius phải tìm cách làm sống lại môn này vì nó sắp mai một. Nghi lễ lớn cũng có lúc hết người học.",
-   [
-    "xuonggan_haru"
-   ]
+   "Người La Mã dùng phép này để đoán hay để làm gì khác? Theo cách họ giải thích, mục đích chính là giữ hoà thuận với các thần, chứ không hẳn để biết trước việc. Cicero kể Viện Nguyên lão từng cử con các nhà quyền quý tới xứ Etrusca học nghề. Tới giữa thế kỷ 1, hoàng đế Claudius phải tìm cách làm sống lại môn này vì nó sắp mai một. Nghi lễ lớn cũng có lúc hết người học.",["xuonggan_cic","xuonggan_tac","xuonggan_haru"]
   ],
   [
    "BC",
@@ -401,17 +386,11 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Xương bói đời Thương có khoảng 13.000 mảnh, hơn 130.000 đoạn khắc.",
-   [
-    "xuonggan_wiki"
-   ]
+   "Đã tìm được hơn 150.000 mảnh xương bói cuối đời Thương.",["xuonggan_liu","xuonggan_wiki"]
   ],
   [
    "BC",
-   "Kết quả sau khi bói rất hiếm khi được ghi.",
-   [
-    "xuonggan_wiki"
-   ]
+   "Kết quả sau khi bói rất hiếm khi được ghi.",["xuonggan_kei","xuonggan_wiki"]
   ],
   [
    "BC",
@@ -422,10 +401,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Lá gan đồng Piacenza có tên các thần khắc trong từng ô.",
-   [
-    "xuonggan_piac"
-   ]
+   "Lá gan đồng Piacenza có tên các thần khắc trong từng ô.",["xuonggan_hek","xuonggan_piac"]
   ],
   [
    "BC",
@@ -551,10 +527,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Phần lớn xương không ghi kết quả.",
-    [
-     "xuonggan_wiki"
-    ]
+    "Phần lớn xương không ghi kết quả.",["xuonggan_kei","xuonggan_wiki"]
    ]
   ],
   "chuoi": [

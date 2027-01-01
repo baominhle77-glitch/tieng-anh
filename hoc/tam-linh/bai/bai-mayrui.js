@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Người Athens chọn quan toà bằng rút thăm. Họ mê tín, hay họ rất tỉnh?",
  "noi": "Bài con lắc nói về tay mình lén trả lời. Bài này thì tay hết cách xen vào: thăm trong hộp, xúc xắc trên bàn, trang sách mở hú hoạ.",
  "sau": "Đọc tiếp bài xin xăm và bói Kiều để thấy hai cách này đã thành nếp quen ở Việt Nam ra sao.",
- "tom": "Rút thăm, xúc xắc và mở sách đều giao câu trả lời cho may rủi, rồi con người đọc nghĩa. Bài kể tảng đá Hy Lạp có 56 lời đáp cho năm khúc xương, cuốn sách bói 216 ô bị giáo hội cấm, các hoàng đế mở thơ Virgil, và lý do rất tỉnh táo khiến Athens rút thăm chọn quan. Kèm cách tự làm một bảng xúc xắc để gỡ rối lúc bí.",
+ "tom": "Rút thăm, xúc xắc và mở sách đều giao câu trả lời cho may rủi, rồi con người đọc nghĩa. Bài kể tảng đá Hy Lạp có 56 lời đáp cho năm khúc xương, cuốn sách bói 216 ô bị giáo hội cấm, và các hoàng đế mở thơ Virgil. Rồi tới lý do rất tỉnh táo khiến Athens rút thăm chọn quan. Kèm cách tự làm một bảng xúc xắc để gỡ rối lúc bí.",
  "gap": [
   "Tảng đá ở Kibyra khắc đủ 56 lời đáp cho năm khúc xương.",
   "Ba lần gieo một con xúc xắc cho 216 kết quả.",
@@ -192,44 +192,29 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Người theo đạo Chúa có gieo không? Có. Một cuốn sách bói tên Sortes Sanctorum lưu hành từ khoảng thế kỷ 4 hoặc 5, gieo một con xúc xắc ba lần, có 216 lời đáp. Bản sau rút còn 56 lời, gieo ba con một lúc. Công đồng Vannes năm 465 ra lệnh cấm. Bản chép tay thì vẫn được sao đi sao lại cho tới thế kỷ 16.",
-   [
-    "mayrui_sanct"
-   ],
+   "Người theo đạo Chúa có gieo không? Có. Một cuốn sách bói tên Sortes Sanctorum lưu hành từ khoảng thế kỷ 4 hoặc 5, gieo một con xúc xắc ba lần, có 216 lời đáp. Bản sau rút còn 56 lời, gieo ba con một lúc. Một công đồng ở xứ Gaul, nay là Pháp, đã lên án cuốn này ngay trong thế kỷ 5. Bản chép tay thì vẫn được sao đi sao lại cho tới thế kỷ 16.",["mayrui_klin2","mayrui_klin","mayrui_sanct"],
    {
     "svg": H.sach
    }
   ],
   [
    "BC",
-   "Còn mở Kinh Thánh hú hoạ? Rất phổ biến đầu thời Trung cổ. Người ta mở đại một trang, chữ đầu tiên đập vào mắt là lời đáp. Giáo hội ở xứ Gaul cấm ba lần: năm 465, 506, 511. Phải cấm tới ba lần, đủ biết dân mê thế nào. Từ sau năm 1000 thì thưa dần. Mục sư John Wesley ở thế kỷ 18 vẫn coi trọng cách này.",
-   [
-    "mayrui_bibl"
-   ]
+   "Còn mở Kinh Thánh hú hoạ? Rất phổ biến đầu thời Trung cổ. Người ta mở đại một trang, chữ đầu tiên đập vào mắt là lời đáp. Giáo hội ở xứ Gaul ra lệnh cấm ở Vannes trong nửa sau thế kỷ 5, rồi chép lại lệnh ấy ở Agde năm 506. Phải cấm đi cấm lại, đủ biết dân mê thế nào. Từ sau năm 1000 thì thưa dần. Mục sư John Wesley ở thế kỷ 18 vẫn coi trọng cách này.",["mayrui_klin","mayrui_bibl"]
   ],
   [
    "BC",
-   "Có sách làm sẵn cho việc ấy không? Có. Một số bản chép Tin Mừng có ghi lời đoán ngay ở lề dưới. Bản Codex Bezae có 69 lời như thế, thêm vào khoảng thế kỷ 9 hoặc 10. Lời thì ngắn và mềm: hãy chờ phép lạ lớn, hãy tìm việc khác, mười ngày nữa sẽ thành. Đọc lên, ai đang chờ điều gì cũng thấy trúng một phần.",
-   [
-    "mayrui_bibl"
-   ]
+   "Có sách làm sẵn cho việc ấy không? Có. Một bản Tin Mừng Gioan tiếng Syria, chép khoảng 1.400 năm trước, ghi 308 lời đoán bằng mực đỏ. Một bản khác, tên Codex Bezae, có những câu ngắn do người sau viết thêm ở lề dưới. Lời thì ngắn và mềm: điều bạn chờ sẽ tới, đừng làm việc này, năm ngày nữa sẽ thành. Đọc lên, ai đang chờ điều gì cũng thấy trúng một phần.",["mayrui_div","mayrui_chil","mayrui_scri","mayrui_bibl"]
   ],
   [
    "BC",
-   "Vua chúa có mở sách không? Người La Mã mở thơ Virgil. Sử kể Hadrian mở trúng câu báo ông sẽ làm vua. Claudius II mở trúng câu hiểu là trị vì ba năm nữa, rồi chỉ được hai. Để ý chỗ này: khi lời đoán trượt, sách vẫn được khen, người đời chỉ sửa lại cách hiểu. Trúng thì thành giai thoại, trượt thì thành chú thích.",
-   [
-    "mayrui_verg"
-   ],
+   "Vua chúa có mở sách không? Người La Mã mở thơ Virgil. Sử kể Hadrian mở trúng câu báo ông sẽ làm vua. Claudius II mở trúng câu hiểu là trị vì ba năm nữa, rồi chỉ được hai. Để ý chỗ này: khi lời đoán trượt, sách vẫn được khen, người đời chỉ sửa lại cách hiểu. Trúng thì thành giai thoại, trượt thì thành chú thích.",["mayrui_sha","mayrui_verg"],
    {
     "svg": H.virgil
    }
   ],
   [
    "BC",
-   "Chuyện vua Charles I có thật không? Người ta kể ông cùng bạn là Falkland mở Virgil ở thư viện Oxford, gặp toàn câu buồn. Sau đó Falkland tử trận năm 1643, vua bị chém năm 1649. Nghe lạnh gáy. Nhưng người ghi lại là John Aubrey, viết năm 1686, 1687, chừng bốn mươi năm sau. Đã biết kết cục rồi mới kể thì câu thơ nào cũng dễ thành điềm.",
-   [
-    "mayrui_verg"
-   ]
+   "Chuyện vua Charles I có thật không? Người ta kể ông cùng bạn là Falkland mở Virgil ở thư viện Oxford, gặp toàn câu buồn. Sau đó Falkland tử trận năm 1643, vua bị chém năm 1649. Nghe lạnh gáy. Nhưng chuyện có nhiều bản kể khác nhau. Một người ghi lại là John Aubrey, viết chừng bốn mươi năm sau. Đã biết kết cục rồi mới kể thì câu thơ nào cũng dễ thành điềm.",["mayrui_cw","mayrui_verg"]
   ],
   [
    "GT",
@@ -259,27 +244,18 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy rút thăm có lúc nào thật khôn không? Có, và rất khôn. Athens chọn 500 người vào hội đồng bằng rút thăm trong các công dân. Toà án thường 501 người, cũng rút bằng một phiến đá có rãnh cắm thẻ tên. Riêng tướng quân thì bầu, vì đánh trận cần người giỏi. Họ phân biệt rõ việc nào giao cho may rủi, việc nào phải chọn tài.",
-   [
-    "mayrui_sort"
-   ],
+   "Vậy rút thăm có lúc nào thật khôn không? Có, và rất khôn. Athens chọn 500 người vào hội đồng bằng rút thăm trong các công dân. Toà án thường 501 người, cũng rút bằng một phiến đá có rãnh cắm thẻ tên. Riêng tướng quân thì bầu, vì đánh trận cần người giỏi. Họ phân biệt rõ việc nào giao cho may rủi, việc nào phải chọn tài.",["mayrui_ari","mayrui_head","mayrui_sort"],
    {
     "svg": H.athens
    }
   ],
   [
    "BC",
-   "Rút thăm được lợi gì? Người giàu không mua được ghế, vì chẳng ai biết ghế sẽ rơi vào đâu. Người Athens coi rút thăm là dân chủ, còn bầu cử thì nghiêng về nhà giàu. Họ vẫn có chốt chặn: rút xong phải qua sát hạch tư cách, hết nhiệm kỳ phải báo cáo. Socrates thì chê: ai lại rút thăm chọn người lái việc nước. Hai bên đều có lý.",
-   [
-    "mayrui_sort"
-   ]
+   "Rút thăm được lợi gì? Người giàu không mua được ghế, vì chẳng ai biết ghế sẽ rơi vào đâu. Người Athens coi rút thăm là dân chủ, còn bầu cử thì nghiêng về nhà giàu. Họ vẫn có chốt chặn: rút xong phải qua sát hạch tư cách, hết nhiệm kỳ phải báo cáo. Socrates thì chê: ai lại rút thăm chọn người lái việc nước. Hai bên đều có lý.",["mayrui_head","mayrui_sort"]
   ],
   [
    "BC",
-   "Ngày nay còn dùng không? Còn nhiều. Bồi thẩm đoàn ở một số nước, một phần thẻ xanh Mỹ, chỗ học ở trường đông người xin đều có rút thăm. Các hội đồng dân bàn chính sách chọn người bằng rút thăm, OECD đếm được gần 600 lần. May rủi ở đây làm trọng tài, không làm nhà tiên tri.",
-   [
-    "mayrui_sort"
-   ]
+   "Ngày nay còn dùng không? Còn nhiều. Bồi thẩm đoàn ở một số nước, một phần thẻ xanh Mỹ, chỗ học ở trường đông người xin đều có rút thăm. Các hội đồng dân bàn chính sách chọn người bằng rút thăm, tổ chức OECD gom được gần 300 lần như thế, tính tới năm 2020. May rủi ở đây làm trọng tài, không làm nhà tiên tri.",["mayrui_oecd","mayrui_sort"]
   ],
   [
    "GT",
@@ -414,31 +390,19 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Công đồng Vannes năm 465 cấm cuốn sách bói xúc xắc.",
-   [
-    "mayrui_sanct"
-   ]
+   "Một công đồng ở xứ Gaul thế kỷ 5 lên án cuốn sách bói xúc xắc.",["mayrui_klin2","mayrui_klin","mayrui_sanct"]
   ],
   [
    "BC",
-   "Riêng xứ Gaul có ba công đồng cấm mở Kinh Thánh để bói.",
-   [
-    "mayrui_bibl"
-   ]
+   "Các công đồng ở xứ Gaul cấm đi cấm lại chuyện bói bằng sách thánh.",["mayrui_klin","mayrui_bibl"]
   ],
   [
    "BC",
-   "Chuyện vua Charles I mở Virgil được ghi khoảng 40 năm sau sự việc.",
-   [
-    "mayrui_verg"
-   ]
+   "Chuyện vua Charles I mở Virgil có nhiều bản kể khác nhau.",["mayrui_cw","mayrui_verg"]
   ],
   [
    "BC",
-   "Athens rút thăm chọn hội đồng 500 người, còn tướng thì bầu.",
-   [
-    "mayrui_sort"
-   ]
+   "Athens rút thăm chọn hội đồng 500 người, còn tướng thì bầu.",["mayrui_ari","mayrui_head","mayrui_sort"]
   ]
  ],
  "vd": [
@@ -568,10 +532,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Lời trong sách rất rộng: “mười ngày nữa sẽ thành”, “hãy tìm việc khác”.",
-    [
-     "mayrui_bibl"
-    ]
+    "Lời trong sách rất rộng: “năm ngày nữa sẽ thành”, “điều bạn chờ sẽ tới”.",["mayrui_div","mayrui_chil","mayrui_bibl"]
    ],
    [
     "GT",

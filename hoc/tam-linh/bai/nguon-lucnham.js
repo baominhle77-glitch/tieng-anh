@@ -8,3 +8,5 @@ lucnham_bmj:{"t":"Influence of superstition on the date of hospital discharge an
 lucnham_ndl:{"t":"Trang về lục diệu trong triển lãm lịch Nhật. Thư viện Quốc hội Nhật Bản. Đã đọc.","u":"https://www.ndl.go.jp/koyomi/chapter3/s3.html"},
 lucnham_roku:{"t":"Rokuyō. Wikipedia tiếng Anh. Đã đọc.","u":"https://en.wikipedia.org/wiki/Rokuyo"}
 });
+Object.assign(window.NGUON,{"lucnham_mba":{"t":"Bảo tàng Mỹ thuật Montréal. Cosmic Board (Liuren shipan), bàn đồng thế kỷ 3 tới 7: đế vuông là đất, đĩa tròn xoay là trời, khắc 28 chòm sao, 36 con vật. Bản tóm của công cụ đọc web.","u":"https://www.mbam.qc.ca/en/collections/acquisitions/cosmic-board-liuren-shipan/"}});
+Object.assign(window.NGUON,{"lucnham_sdl":{"t":"Da Liu Ren. Tài liệu của thư viện lịch pháp stem-branch, dẫn Kalinowski, Harper, Ho Peng Yoke: sáu cặp can chi có chữ Nhâm; dấu vết sớm nhất là bàn gỗ sơn trong mộ năm 165 trước Công nguyên. Bản tóm của công cụ đọc web.","u":"https://h4x0r.github.io/stem-branch/da-liu-ren"}});

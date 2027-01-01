@@ -9,3 +9,4 @@ Object.assign(window.NGUON,{"bomoh_1989":{"t":"The consultation of traditional h
 "bomoh_monaw":{"t":"Mona Fandey. Wikipedia tiếng Anh, phần xét xử và thi hành án. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Mona_Fandey"},
 "bomoh_raja":{"t":"Raja Bomoh says sorry, admits wrongdoing in fake rituals. Malay Mail, 25/4/2017. Đã đọc bài báo.","u":"https://www.malaymail.com/news/malaysia/2017/04/25/raja-bomoh-says-sorry-admits-wrongdoing-in-fake-rituals/1363783"},
 "bomoh_mh370":{"t":"Missing MH370: Bomoh back with ‘magic carpet’ at KLIA. The Star, 13/3/2014. Đã đọc bài báo.","u":"https://www.thestar.com.my/news/nation/2014/03/13/bomoh-back-with-magic-carpet-at-klia"}});
+Object.assign(window.NGUON,{"bomoh_ske":{"t":"Skeat, W. W. (1900). Malay Magic. Đã dò chữ trong toàn văn: bomor lo chữa bệnh, pawang lo phép cho mùa màng, săn bắt; lớp Hindu và lớp Hồi giáo phủ lên niềm tin gốc Mã Lai.","u":"https://archive.org/details/malaymagicbeingi00skeauoft"}});

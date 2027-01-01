@@ -15,3 +15,4 @@ Object.assign(window.NGUON,{"kulam_siquijor":{"t":"Sorcery in the Framework of F
 "kulam_vn":{"t":"Thắc mắc thường gặp về bệnh dại. VnExpress, 19/3/2024, dẫn khuyến cáo của Cục Y tế Dự phòng. Đã đọc bài báo.","u":"https://vnexpress.net/thac-mac-thuong-gap-ve-benh-dai-4722056.html"},
 "kulam_alb":{"t":"Albularyo. Wikipedia tiếng Anh. Đã đọc bài.","u":"https://en.wikipedia.org/wiki/Albularyo"},
 "kulam_benh":{"t":"Do you believe in ‘kulam’? Lifestyle Inquirer, 27/10/2022. Đã đọc bài báo.","u":"https://lifestyle.inquirer.net/?p=343297"}});
+Object.assign(window.NGUON,{"kulam_lieb":{"t":"Lieban, R. W. (1967). Cebuano Sorcery: Malign Magic in the Philippines. Nhà xuất bản Đại học California. Sách không mở trọn; đọc qua bài điểm của Geronimo Cristobal: bùa yểm như một cách giữ trật tự, cho người yếu thế có vũ khí.","u":"https://counterarchive.org/2020/05/11/cebuano-sorcery-malign-magic-in-the-philippines-richard-q-lieban-1967/"}});

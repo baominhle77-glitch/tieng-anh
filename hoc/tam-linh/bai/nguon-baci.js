@@ -7,3 +7,4 @@ baci_terwiel:{"t":"Bài điểm sách The “Soul” of the Tai Re-Examined củ
 baci_cay:{"t":"Trees in Lao Myths and Beliefs: Roles and Symbolic Ecological Meanings through the Aspects of Folklore. Journal of Ecohumanism, 2024. Đã đọc các đoạn về quả bầu, cây và tổ tiên.","d":"10.62754/joe.v3i4.3590"},
 baci_wiki:{"t":"Wikipedia. Baci. Dùng cho cách bày mâm, cách buộc chỉ, bữa tiệc.","u":"https://en.wikipedia.org/wiki/Baci"}
 });
+Object.assign(window.NGUON,{"baci_niu":{"t":"SEAsite, Đại học Northern Illinois. Lao social conventions, soạn cho nhân viên Liên Hợp Quốc ở Lào: cách đưa tay nhận chỉ, giữ chỉ ít nhất ba ngày. Bản tóm của công cụ đọc web.","u":"https://seasite.niu.edu/lao/undp/socialconvention.htm"}});

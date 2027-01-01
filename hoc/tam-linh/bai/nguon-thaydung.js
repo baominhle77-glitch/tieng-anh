@@ -18,3 +18,4 @@ thaydung_pkb:{"t":"Phan Kế Bính (1913–1914). Việt Nam phong tục, phần
 thaydung_pannier:{"t":"Pannier, E. (2020). Bài điểm sách của Paul Sorrentino về nhập hồn ở Việt Nam. L’Homme, 233, 185–187. Đã đọc toàn bài điểm sách. Lần soát 24/12/2026 không mở lại được trang gốc; nội dung theo lần đọc trước.","u":"https://doi.org/10.4000/lhomme.36986"},
 thaydung_thanhhoa:{"t":"Báo Lào Cai (8/2/2025). Chiếm đoạt 1 tỷ đồng khi trục vong, giải hạn online. Báo, dẫn kết quả điều tra ban đầu của công an tỉnh Thanh Hoá.","u":"https://baolaocai.vn/chiem-doat-1-ty-dong-khi-truc-vong-giai-han-online-post397176.html"}
 });
+Object.assign(window.NGUON,{"thaydung_for49":{"t":"Forer, B. R. (1949). The fallacy of personal validation. Bài gốc: 39 sinh viên, điểm trung bình khoảng 4,3 trên 5, lời nhận xét lấy phần lớn từ sách chiêm tinh bán ở sạp báo. Bản tóm của công cụ đọc web.","u":"https://raggeduniversity.co.uk/wp-content/uploads/2025/01/10.1037_h0059240.pdf"}});

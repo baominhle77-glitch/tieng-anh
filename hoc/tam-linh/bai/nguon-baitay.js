@@ -15,3 +15,5 @@ baitay_plos:{"t":"Tan X, van Prooijen J-W, van Lange PAM. Positive fortune telli
 baitay_nghien:{"t":"Fortune telling addiction: Unfortunately a serious topic about a case report. Journal of Behavioral Addictions, 2015. Đã đọc tóm tắt.","u":"https://doi.org/10.1556/jba.4.2015.1.7"},
 baitay_luat:{"t":"Hành nghề mê tín dị đoan và các chế tài xử lý, Tạp chí Luật sư Việt Nam, 23/6/2026. Đã đọc đoạn dẫn Điều 20 Nghị định 87/2026/NĐ-CP và Điều 320 Bộ luật Hình sự.","u":"https://lsvn.vn/hanh-nghe-me-tin-di-doan-va-cac-che-tai-xu-ly-a174659.html"}
 });
+Object.assign(window.NGUON,{"baitay_muc":{"t":"Mucem, bảo tàng ở Marseille, trên Google Arts & Culture. Bộ bài Oracle, khoảng năm 1845, do thầy bói Edmond vẽ tay; về sau Belline chép và in lại. Bản tóm của công cụ đọc web.","u":"https://artsandculture.google.com/asset/oracle-cards/bwF8XUGIo_VrDw"}});
+Object.assign(window.NGUON,{"baitay_miq":{"t":"Miquel, F. (2024). L’Oracle de Belline, phần đọc thử của nhà xuất bản: 53 lá, bảy nhóm theo bảy hành tinh. Bản tóm của công cụ đọc web.","u":"https://editionsleduc.com/extract/10436"}});

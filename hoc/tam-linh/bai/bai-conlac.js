@@ -80,7 +80,7 @@ window.BAI=(window.BAI||[]).concat([{
       "giai:8"
      ],
      [
-      "Kassel 1990",
+      "Cuộc thử ở Kassel",
       "giai:9"
      ],
      [
@@ -190,27 +190,18 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy ai kéo sợi dây? Chính tay mình. Năm 1852, William Carpenter đặt tên cho hiện tượng này: ý nghĩ tự chuyển thành cử động cơ mà không qua ý muốn. Nghĩ tới vị chua thì nước miếng ứa ra; nghĩ tới vòng tròn thì ngón tay cũng nhích theo vòng tròn. Cử động nhỏ tới mức người cầm thề rằng tay mình đứng yên, và họ thề thật lòng.",
-   [
-    "conlac_idm"
-   ],
+   "Vậy ai kéo sợi dây? Chính tay mình. Năm 1852, William Carpenter đặt tên cho hiện tượng này: ý nghĩ tự chuyển thành cử động cơ mà không qua ý muốn. Nghĩ tới vị chua thì nước miếng ứa ra; nghĩ tới vòng tròn thì ngón tay cũng nhích theo vòng tròn. Cử động nhỏ tới mức người cầm thề rằng tay mình đứng yên, và họ thề thật lòng.",["conlac_si","conlac_idm"],
    {
     "svg": H.vandong
    }
   ],
   [
    "BC",
-   "Ai tìm ra trước? Nhà hoá học Pháp Michel Chevreul. Ông nghiên cứu trò con lắc cầm tay rồi viết thư ngỏ cho nhà vật lý Ampère, in năm 1833: con lắc động vì những cử động nhỏ của tay mà người cầm không hay. Hai mươi năm sau, Faraday làm việc tương tự với trò xoay bàn của giới gọi hồn, và cũng thấy tay người ngồi quanh bàn đẩy nó đi.",
-   [
-    "conlac_idm"
-   ]
+   "Ai tìm ra trước? Nhà hoá học Pháp Michel Chevreul. Ông thử trò con lắc cầm tay từ năm 1812, rồi viết thư ngỏ cho nhà vật lý Ampère, in năm 1833. Thư nói con lắc động vì những cử động nhỏ của tay mà người cầm không hay. Hai mươi năm sau, ông còn dự một ban của giới khoa học Pháp, xếp chung con lắc, que dò và trò xoay bàn gọi hồn vào một loại.",["conlac_si","conlac_idm"]
   ],
   [
    "BC",
-   "Tay nhích tí xíu sao con lắc đưa rộng thế? Giống đẩy xích đu: đẩy nhẹ mà đúng nhịp thì xích đu bay cao. Nghiên cứu ghi chuyển động bằng máy quay, in năm 2021, thấy con lắc đưa mạnh khi ngón tay rung gần đúng nhịp riêng của nó. Dây dài ba mươi phân có nhịp chừng 1,1 giây một vòng. Tay chỉ cần rung nhẹ theo nhịp đó.",
-   [
-    "conlac_idm"
-   ],
+   "Tay nhích tí xíu sao con lắc đưa rộng thế? Giống đẩy xích đu: đẩy nhẹ mà đúng nhịp thì xích đu bay cao. Nghiên cứu ghi chuyển động bằng máy quay, in năm 2021, thấy con lắc đưa mạnh khi ngón tay rung gần đúng nhịp riêng của nó. Dây dài bốn mươi phân dễ nhất: nó đưa chừng một lần mỗi giây, và sáu trên mười lượt thử thành công. Dây hai mươi phân thì chưa tới một trên mười.",["conlac_can","conlac_idm"],
    {
     "svg": H.xichdu
    }
@@ -247,10 +238,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có cuộc thử nào rõ hơn không? Ở Kassel năm 1990. Ống nhựa chôn sâu nửa mét, vạch màu chỉ rõ chỗ ống nằm. Người dò chỉ cần nói lúc này nước có chảy hay không. Khoảng ba mươi người thử trong ba ngày, có treo giải 10.000 đô. Chẳng ai lấy được giải: kết quả ngang tung đồng xu.",
-   [
-    "conlac_dow"
-   ]
+   "Có cuộc thử nào rõ hơn không? Ở Kassel, nước Đức, đầu những năm 1990. Ống nhựa chôn sâu nửa mét, vạch màu chỉ rõ chỗ ống nằm. Người dò chỉ cần nói lúc này nước có chảy hay không. Khoảng ba mươi người thử trong ba ngày. Kết quả ngang tung đồng xu.",["conlac_skd","conlac_dow"]
   ],
   [
    "BC",
@@ -261,20 +249,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có ai làm giàu từ trò này không? Có một vụ khủng khiếp. Máy ADE 651 là cái tay cầm gắn cần ăng ten xoay được, bán cho khoảng hai mươi nước để dò bom, giá có khi tới 60.000 đô một cái. Bên trong rỗng. Thẻ “lập trình” chỉ là con chip chống trộm siêu thị giá vài xu. Cần quay về phía nào là do cổ tay người lính.",
-   [
-    "conlac_ade"
-   ],
+   "Có ai làm giàu từ trò này không? Có một vụ khủng khiếp. Máy ADE 651 là cái tay cầm gắn cần ăng ten xoay được, bán cho Iraq và vài nước khác để dò bom. Toà án Anh ghi hơn 7.000 máy đã bán ra, giá từ 2.500 tới 30.000 đô một cái. Tiền làm ra mỗi máy chưa tới 50 đô: vài mảnh nhựa thô và một cần ăng ten không nối vào đâu. Cần quay về phía nào là do cổ tay người lính.",["conlac_toa","conlac_ade"],
    {
     "svg": H.ade
    }
   ],
   [
    "BC",
-   "Hậu quả ra sao? Ở Iraq, các chốt an ninh dùng nó để tìm bom xe. Một nhà báo Mỹ cùng tài xế chở hai khẩu súng đi qua chín chốt mà máy không báo. Bom vẫn qua chốt và nổ giữa phố. Người bán, James McCormick, bị kết án mười năm tù năm 2013. Thẩm phán nói vụ lừa này rất có thể đã góp phần gây ra cái chết của người vô tội.",
-   [
-    "conlac_ade"
-   ]
+   "Hậu quả ra sao? Ở Iraq, các chốt an ninh dùng nó để tìm bom xe. Toà kết luận máy dò không hơn gì đoán mò. Riêng Iraq đã trả hơn 38 triệu đô. Người bán, James McCormick, bị kết án mười năm tù năm 2013. Thẩm phán nói vụ lừa này rất có thể đã góp phần gây ra cái chết của người vô tội.",["conlac_toa","conlac_ade"]
   ],
   [
    "BC",
@@ -410,31 +392,19 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Ý nghĩ có thể làm tay nhúc nhích mà chủ nhân không hay, tên gọi có từ 1852.",
-   [
-    "conlac_idm"
-   ]
+   "Ý nghĩ có thể làm tay nhúc nhích mà chủ nhân không hay, tên gọi có từ 1852.",["conlac_si","conlac_idm"]
   ],
   [
    "BC",
-   "Người dò giỏi nhất ở Munich chỉ hơn đoán giữa đường 4 milimét trên 10 mét.",
-   [
-    "conlac_dow"
-   ]
+   "Người dò giỏi nhất ở Munich chỉ hơn đoán giữa đường 4 milimét trên 10 mét.",["conlac_mcg","conlac_dow"]
   ],
   [
    "BC",
-   "Ở Kassel 1990, không ai dò trúng hơn tung đồng xu.",
-   [
-    "conlac_dow"
-   ]
+   "Ở Kassel, người dò không trúng hơn tung đồng xu.",["conlac_skd","conlac_dow"]
   ],
   [
    "BC",
-   "Máy dò bom ADE 651 bên trong không có gì để dò.",
-   [
-    "conlac_ade"
-   ]
+   "Máy dò bom ADE 651 bên trong không có gì để dò.",["conlac_toa","conlac_ade"]
   ],
   [
    "BC",
@@ -547,10 +517,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Con lắc và que chuyển động thật khi người cầm thấy tay mình đứng yên.",
-    [
-     "conlac_idm"
-    ]
+    "Con lắc và que chuyển động thật khi người cầm thấy tay mình đứng yên.",["conlac_si","conlac_can","conlac_idm"]
    ],
    [
     "GT",
@@ -566,10 +533,7 @@ window.BAI=(window.BAI||[]).concat([{
   "chuoi": [
    [
     "BC",
-    "Ở Kassel, người dò không biết nước có chảy hay không: kết quả ngang đoán mò.",
-    [
-     "conlac_dow"
-    ]
+    "Ở Kassel, người dò không biết nước có chảy hay không: kết quả ngang đoán mò.",["conlac_skd","conlac_dow"]
    ],
    [
     "BC",
@@ -618,7 +582,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Kassel 1990: khoảng ba mươi người, ba ngày, không ai vượt mức đoán. Cơ quan địa chất Mỹ từ 1917 đã coi việc thử thêm là phí tiền công.",
+    "Ở Kassel: khoảng ba mươi người, ba ngày, không ai vượt mức đoán. Cơ quan địa chất Mỹ từ 1917 đã coi việc thử thêm là phí tiền công.",
     [
      "conlac_dow",
      "conlac_mcg"

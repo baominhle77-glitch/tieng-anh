@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Chim lợn kêu rồi xóm có người mất. Con chim biết trước, hay cái tai mình chọn đêm để nhớ?",
  "noi": "Bài trước đọc dấu trên xương, trên gan. Bài này nghe tiếng chim, nhìn con vật bước vào nhà.",
  "sau": "Bài sau trong nhóm này sẽ nói về bói lửa, nước, bã trà. Trong lúc chờ, hãy đọc bài Mai Hoa dịch số, cũng bắt đầu từ một dấu hiệu tình cờ.",
- "tom": "Người Việt có chim lợn, chim khách, chó mèo tới nhà. Người La Mã có hẳn một ban quan chức xem chim. Bài kể những điềm quen thuộc, trận thua nổi tiếng gắn với đàn gà không chịu ăn, tính thử vì sao chim lợn lúc nào cũng “linh”, xem hơn 700 báo cáo con vật trước động đất, rồi nói chuyện những con cú bị giết oan.",
+ "tom": "Người Việt có chim lợn, chim khách, chó mèo tới nhà. Người La Mã có hẳn một ban quan chức xem chim. Bài kể những điềm quen thuộc và trận thua nổi tiếng gắn với đàn gà không chịu ăn. Rồi bài tính thử vì sao chim lợn lúc nào cũng “linh”, và xem hơn 700 báo cáo con vật trước động đất. Cuối bài là chuyện những con cú bị giết oan.",
  "gap": [
   "Chim lợn là loài bắt chuột, có ích cho đồng ruộng.",
   "Cùng một con mèo, vùng này bảo xui, vùng kia bảo may.",
@@ -202,38 +202,25 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "La Mã xem chim kiểu gì? Có hẳn một ban gọi là các augur. Quan chức muốn họp dân, ra trận, làm việc lớn thì phải xem ý thần trước. Người xem vạch một khoảng trời, coi chim bay hướng nào, kêu ra sao, ăn thế nào. Chỉ cần augur báo có dấu lạ là cuộc họp dừng. Nhà hùng biện Cicero, chính ông cũng ở trong ban, nói quyền ấy thuộc hàng lớn nhất nước.",
-   [
-    "chimthu_augur"
-   ]
+   "La Mã xem chim kiểu gì? Có hẳn một ban gọi là các augur. Quan chức muốn họp dân, ra trận, làm việc lớn thì phải xem ý thần trước. Người xem vạch một khoảng trời, coi chim bay hướng nào, kêu ra sao, ăn thế nào. Chỉ cần augur báo có dấu lạ là cuộc họp dừng. Nhà hùng biện Cicero, chính ông cũng ở trong ban, nói quyền ấy thuộc hàng lớn nhất nước.",["chimthu_cic","chimthu_smi","chimthu_augur"]
   ],
   [
    "BC",
-   "Họ xem những dấu nào? Năm loại: sấm chớp; chim trời; gà thiêng ăn; thú bốn chân như chó, ngựa, sói, cáo; và những chuyện dị thường. Chim lại chia hai: loài xem đường bay và loài nghe tiếng. Dấu của đại bàng lấn át dấu của chim gõ kiến. Tóm lại là có bảng xếp hạng, có nhân viên, có quy trình, y như một cơ quan khí tượng.",
-   [
-    "chimthu_augur"
-   ],
+   "Họ xem những dấu nào? Năm loại: sấm chớp; chim trời; gà thiêng ăn; thú bốn chân như chó, ngựa, sói, cáo; và những chuyện dị thường. Chim lại chia hai: loài xem đường bay và loài nghe tiếng. Dấu của đại bàng lấn át dấu của chim gõ kiến. Tóm lại là có bảng xếp hạng, có nhân viên, có quy trình, y như một cơ quan khí tượng.",["chimthu_smi","chimthu_augur"],
    {
     "svg": H.namloai
    }
   ],
   [
    "BC",
-   "Chuyện gà không chịu ăn là chuyện nào? Năm 249 trước Công nguyên, tướng Claudius Pulcher sắp đánh hải quân Carthage ở Drepana. Đàn gà thiêng chê thóc, điềm rất xấu. Ông quăng cả đàn xuống biển, bảo không đói thì cho uống. Rồi ông thua đậm: 93 thuyền bị bắt, tới 20.000 người chết hoặc bị bắt. Chuyện được kể hai nghìn năm để dạy người đời đừng coi thường điềm.",
-   [
-    "chimthu_drep"
-   ],
+   "Chuyện gà không chịu ăn là chuyện nào? Năm 249 trước Công nguyên, tướng Claudius Pulcher sắp đánh hải quân Carthage ở Drepana. Đàn gà thiêng chê thóc, điềm rất xấu. Ông quăng cả đàn xuống biển, bảo không đói thì cho uống. Rồi ông thua đậm: 93 thuyền rơi vào tay địch cùng người trên thuyền, chỉ chừng ba mươi chiếc chạy thoát. Chuyện được kể hai nghìn năm để dạy người đời đừng coi thường điềm.",["chimthu_sue","chimthu_cic","chimthu_pol","chimthu_drep"],
    {
     "svg": H.drepana
    }
   ],
   [
    "BC",
-   "Chuyện ấy có thật không? Chưa chắc. Polybius, sử gia chính kể về trận này, không nhắc gì tới đàn gà. Một nhà nghiên cứu ngờ rằng chuyện do người ghét dòng họ Claudius thêm vào. Người ta cũng ghi lại rằng cuối thời Cộng hoà, xem sấm và xem gà lấn át các cách khác, một phần vì dễ bày trò. Con gà bị bỏ đói thì thóc nào chẳng mổ.",
-   [
-    "chimthu_drep",
-    "chimthu_augur"
-   ]
+   "Chuyện ấy có thật không? Chưa chắc. Polybius, sử gia chính kể về trận này, không nhắc gì tới đàn gà. Chuyện chỉ có trong sách của những người sống sau đó cả trăm năm. Chính Cicero, người trong ban xem chim, cũng chê cách xem gà: nhốt con gà trong lồng, để nó đói lả, thì thóc nào nó chẳng mổ.",["chimthu_pol","chimthu_cic","chimthu_drep","chimthu_augur"]
   ],
   [
    "GT",
@@ -427,17 +414,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ở La Mã, báo có dấu lạ là dừng được cả cuộc họp dân.",
-   [
-    "chimthu_augur"
-   ]
+   "Ở La Mã, báo có dấu lạ là dừng được cả cuộc họp dân.",["chimthu_smi","chimthu_cic","chimthu_augur"]
   ],
   [
    "BC",
-   "Chuyện đàn gà thiêng ở Drepana bị một số sử gia nghi ngờ.",
-   [
-    "chimthu_drep"
-   ]
+   "Polybius kể kỹ trận Drepana mà không nhắc gì tới đàn gà thiêng.",["chimthu_pol","chimthu_drep"]
   ],
   [
    "BC",

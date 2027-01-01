@@ -25,3 +25,4 @@ sanchay_boyv:{"t":"Người Bố Y, trang 54 dân tộc của vietnam.vn, dẫn 
 sanchay_boyn:{"t":"Agricultural rituals and wedding customs of the Bo Y ethnic people, VietNamNet. Đã đọc phần lễ cơm mới và lễ tháng 6.","u":"https://vietnamnet.vn/en/agricultural-rituals-and-wedding-customs-of-the-bo-y-ethnic-people-E215801.html"},
 sanchay_boyl:{"t":"“Bo Y” customary laws, Vietnam Law Magazine. Đã đọc.","u":"https://vietnamlawmagazine.vn/bo-y-customary-lawsnbsp-4176.html"}
 });
+Object.assign(window.NGUON,{"sanchay_vnt":{"t":"Cục Du lịch Quốc gia Việt Nam. Roong Pooc Festival of the Giay: cây nêu cao, vòng tròn một mặt là mặt trời, một mặt là mặt trăng, ném còn tới khi thủng. Bản tóm của công cụ đọc web.","u":"https://vietnamtourism.vn/en/index.php/news/items/4020"}});

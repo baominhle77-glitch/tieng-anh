@@ -11,3 +11,4 @@ santal_phuthuy:{"t":"Witch-Hunting Experiences in Jharkhand: Scope for Mental He
 santal_songsot:{"t":"Psychosocial Consequences Among Witch-hunting Survivors: A Qualitative Study from Jharkhand, India. Indian Journal of Psychological Medicine, 2026. Đã đọc lời kể của người sống sót.","u":"https://doi.org/10.1177/02537176241260846"},
 santal_thuoc:{"t":"Medicinal plants and formulations used by the Soren clan of the Santal tribe in Rajshahi district, Bangladesh. African Journal of Traditional, Complementary and Alternative Medicines, 2012. Đã đọc tóm tắt.","u":"https://doi.org/10.4314/ajtcam.v9i3.8"}
 });
+Object.assign(window.NGUON,{"santal_cen":{"t":"National Health Systems Resource Centre, Bộ Y tế Ấn Độ. Demographic Status of Scheduled Tribe Population, số dân từng dân tộc theo tổng điều tra 2001. Bản tóm của công cụ đọc web.","u":"https://www.nhsrcindia.org/sites/default/files/2021-05/Demographic%20Status%20of%20Scheduled%20Tribe%20Population%20-%20NHSRC.pdf"}});

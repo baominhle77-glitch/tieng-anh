@@ -11,3 +11,5 @@ reiki_jain:{"t":"Jain, S., & Mills, P. J. (2010). Biofield Therapies: Helpful or
 reiki_msd:{"t":"Reiki. Cẩm nang MSD, bản tiếng Việt dành cho người có chuyên môn. Đã đọc toàn mục.","u":"https://www.msdmanuals.com/vi/professional/đối-tượng-đặc-biệt/y-học-bổ-sung-và-thay-thế/reiki"},
 reiki_bo:{"t":"VnExpress. Trả giá bằng mạng sống bởi tự ý ngưng thuốc điều trị. Đã đọc hai ca bệnh và lời bác sĩ.","u":"https://vnexpress.net/tu-y-bo-thuoc-dua-voi-tu-than-4931068.html"}
 });
+Object.assign(window.NGUON,{"reiki_usc":{"t":"Uỷ ban Giáo lý, Hội đồng Giám mục Công giáo Hoa Kỳ (25/3/2009). Guidelines for Evaluating Reiki as an Alternative Therapy. Bản tóm của công cụ đọc web.","u":"https://www.usccb.org/resources/evaluation-guidelines-finaltext-2009-03_0.pdf"}});
+Object.assign(window.NGUON,{"reiki_reg":{"t":"Bài về Reiki trong bệnh viện Mỹ, PMC4034623, dẫn cơ quan NCCAM: không có giấy phép, chuẩn nghề hay quy định chung. Bản tóm của công cụ đọc web.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4034623"}});

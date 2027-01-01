@@ -75,3 +75,4 @@ dangian_thong2012:{t:"Nguyễn Hữu Thông (2012). “Dâm tục” và “dâm
 dangian_daothinh:{t:"Bảo tàng Lịch sử Quốc gia, Hà Nội. Thạp đồng Đào Thịnh, văn hoá Đông Sơn. Đã đọc: trang ảnh hiện vật trên Wikimedia Commons.",u:"https://commons.wikimedia.org/wiki/Special:Redirect/page/40515365"},
 dangian_amhon1894:{t:"Bộ Lễ triều Nguyễn (1894). Bản tấu ngày 10 tháng 5 năm Thành Thái thứ 6 về việc lập đàn và nghi thức lễ tế Âm hồn. Đã đọc: ảnh và lời giới thiệu trên Wikimedia Commons.",u:"https://commons.wikimedia.org/wiki/Special:Redirect/page/124714303"}
 });
+Object.assign(window.NGUON,{"dangian_kph":{"t":"Trung tâm Bảo tồn Di tích Cố đô Huế, trang Khám phá Huế. Đàn Âm hồn: kinh đô thất thủ ngày 23 tháng 5 âm lịch năm 1885, đàn lập năm 1894 thời Thành Thái. Bản tóm của công cụ đọc web.","u":"https://khamphahue.com.vn/en-us/Tourism/Detail/tid/Dan-Am-Hon-The-Soul-Altar.html/pid/15883/cid/485"}});

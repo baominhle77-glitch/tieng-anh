@@ -6,3 +6,5 @@ oraon_wiki:{"t":"Kurukh people. Wikipedia tiếng Anh. Đã đọc phần dân s
 oraon_dat:{"t":"Sirjana khīri: A Mythic Interpretation of Kurukh Creation Narratives. Oraon Meenz, International Journal for Multidisciplinary Research, 2025. Đã đọc tóm tắt.","u":"https://doi.org/10.36948/ijfmr.2025.v07i05.55460"},
 oraon_anh:{"t":"Ảnh và lời chú về hội Sarhul ở Ranchi. Wikimedia Commons. Đã xem trang mô tả ảnh.","u":"https://commons.wikimedia.org/wiki/File:Sarhul.jpg"}
 });
+Object.assign(window.NGUON,{"oraon_cen":{"t":"National Health Systems Resource Centre, Bộ Y tế Ấn Độ. Demographic Status of Scheduled Tribe Population, số dân từng dân tộc theo tổng điều tra 2001. Bản tóm của công cụ đọc web.","u":"https://www.nhsrcindia.org/sites/default/files/2021-05/Demographic%20Status%20of%20Scheduled%20Tribe%20Population%20-%20NHSRC.pdf"}});
+Object.assign(window.NGUON,{"oraon_uc":{"t":"Thư viện Đại học California ở Los Angeles (UCLA). A Brief Note on Kurukh: người Oraon tự gọi là Kurukh, nơi ở, số người nói tiếng này. Bản tóm của công cụ đọc web.","u":"https://meap.library.ucla.edu/about/news/a-brief-note-on-kurukh"}});

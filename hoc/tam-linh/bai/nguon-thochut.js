@@ -20,3 +20,5 @@ thochut_thocong:{"t":"Wikipedia tiếng Việt, Thổ Công. Đã đọc.","u":"
 thochut_daythang:{"t":"Wikipedia tiếng Việt, Đầy tháng. Đã đọc.","u":"https://vi.wikipedia.org/wiki/Đầy_tháng"},
 thochut_hse:{"t":"Nina Grigoreva, nghiên cứu so sánh mo Mường với Lĩnh Nam chích quái, Đại học HSE, 2015. Đã đọc tóm tắt và kết luận.","u":"https://www.hse.ru/data/2015/12/29/1136288715/118HUM2015.pdf"}
 });
+Object.assign(window.NGUON,{"thochut_sid":{"t":"Sidwell, P., & Alves, M. (2021). The Vietic Languages: a Phylogenetic Analysis. Journal of Language Relationship 19/3: hai giả thuyết về quê gốc, phía bắc và phía nam. Bản tóm của công cụ đọc web.","u":"https://cyberleninka.ru/article/n/the-vietic-languages-a-phylogenetic-analysis"}});
+Object.assign(window.NGUON,{"thochut_alv":{"t":"Alves, M. (2020). Historical Ethnolinguistic Notes on Proto-Austroasiatic and Proto-Vietic Vocabulary in Vietnamese. JSEALS 13.2: nhóm tiếng này tách riêng khoảng năm 1000 trước Công nguyên. Bản tóm của công cụ đọc web.","u":"https://core.ac.uk/download/361383092.pdf"}});

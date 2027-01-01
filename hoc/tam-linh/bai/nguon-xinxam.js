@@ -11,3 +11,7 @@ xinxam_may:{"t":"Giới trẻ xếp hàng xin xăm ở máy tự động, chùa 
 xinxam_hk:{"t":"Hong Kong Government Lunar New Year kau chim tradition. Wikipedia tiếng Anh, bảng số thẻ từng năm. Đã đọc.","u":"https://en.wikipedia.org/wiki/Hong_Kong_Government_Lunar_New_Year_kau_chim_tradition"},
 xinxam_scmp:{"t":"Unlucky stick bodes ill for HK’s year ahead. South China Morning Post, 2003. Đã đọc.","u":"https://www.scmp.com/article/405252/unlucky-stick-bodes-ill-hks-year-ahead"}
 });
+Object.assign(window.NGUON,{"xinxam_choi":{"t":"Choi, W. M. (2025). Divine Words for Mortal Warmth. Luận văn thạc sĩ, Đại học Tartu: gốc được cho là từ đời Hán, thành bộ thơ từ đời Đường, mỗi đền một bộ 60 tới 100 bài. Bản tóm của công cụ đọc web.","u":"https://dspace.ut.ee/bitstreams/9f9db07f-e21b-47a1-ba7b-3f2940deaf5c/download"}});
+Object.assign(window.NGUON,{"xinxam_hor":{"t":"Bảo tàng Horniman, London. Ba tờ xăm thuốc của đền thờ Cát Tiên Ông. Bản tóm của công cụ đọc web.","u":"https://www.horniman.ac.uk/object/nn11184"}});
+Object.assign(window.NGUON,{"xinxam_rth":{"t":"Đài RTHK, Hong Kong, 18/2/2026: xăm số 22, hạng giữa, rút ở miếu Xa Công. Bản tóm của công cụ đọc web.","u":"https://news.rthk.hk/rthk/en/component/k2/1844209-20260218.htm"}});
+Object.assign(window.NGUON,{"xinxam_scm":{"t":"South China Morning Post, năm 2003: xăm số 83, hạng xấu. Bản tóm của công cụ đọc web.","u":"https://www.scmp.com/article/405252/unlucky-stick-bodes-ill-hks-year-ahead"}});

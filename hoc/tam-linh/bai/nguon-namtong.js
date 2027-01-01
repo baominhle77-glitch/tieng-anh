@@ -21,3 +21,4 @@ namtong_baohieu:{"t":"Huỳnh Ngọc Thu, Báo hiếu trong hành vi tôn giáo 
 namtong_soctrang:{"t":"Huỳnh Hiếu Trung, Tục đi tu báo hiếu của người Khmer ở Sóc Trăng: giá trị và biến đổi, 2017. Đã đọc.","u":"https://stdjssh.scienceandtechnology.com.vn/index.php/stdjssh/article/download/444/839"},
 namtong_giacngo:{"t":"Đánh giá 19 năm Chính phủ hỗ trợ Phật giáo Nam tông Khmer, báo Giác Ngộ, 2023. Đã đọc phần số liệu.","u":"https://giacngo.vn/danh-gia-19-nam-chinh-phu-ho-tro-phat-giao-nam-tong-khmer-post66831.html"}
 });
+Object.assign(window.NGUON,{"namtong_ari5":{"t":"Bhikkhu Ariyesako. The Bhikkhus’ Rules: Devadatta xin cấm nhà sư ăn cá thịt, Phật không chịu. Bản tóm của công cụ đọc web.","u":"https://www.wisdomlib.org/buddhism/book/the-bhikkhus-rules/d/doc1757.html"}});
