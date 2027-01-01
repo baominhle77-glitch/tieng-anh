@@ -205,7 +205,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Chuyện này có dính gì tới vùng mình không? Có, và rất gần. Theo phép tính sao, Mặt Trời bước vào Bạch Dương kiểu Ấn khoảng 14/4. Đó đúng là lúc người Khmer Nam Bộ ăn Chôl Chnăm Thmây, người Thái té nước Songkran. Năm mới của họ tính theo cái vạch sao này. Còn vạch kiểu Tây rơi vào xuân phân 20, 21/3. Mỗi lần thấy bà con Sóc Trăng đắp núi cát, bạn đang thấy lịch sao Ấn còn sống.",
+   "Chuyện này có dính gì tới vùng mình không? Có, và rất gần. Theo phép tính sao, Mặt Trời bước vào Bạch Dương kiểu Ấn khoảng 14/4. Đó đúng là lúc người Khmer Nam Bộ ăn Chôl Chnăm Thmây, người Thái té nước Songkran. Năm mới của họ tính theo cái vạch sao này. Còn vạch kiểu Tây rơi vào xuân phân 20, 21/3. Mỗi lần thấy bà con Sóc Trăng (nay thuộc Cần Thơ) đắp núi cát, bạn đang thấy lịch sao Ấn còn sống.",
    [
     "anchiem_tinh",
     "anchiem_khm"
@@ -231,7 +231,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Hành tinh của Ấn có khác không? Có chín vị, gọi là navagraha. Bảy vị sáng giống bên Tây cổ: Mặt Trời, Mặt Trăng, Hoả, Thuỷ, Mộc, Kim, Thổ. Thêm hai vị bóng Rahu và Ketu. Không có Thiên Vương, Hải Vương, Diêm Vương. Bảy vị sáng cũng chính là tên bảy ngày trong tuần. Đền Hindu thường có góc thờ riêng chín vị. Ở Trà Kiệu, Quảng Nam, người Chăm thế kỷ 10 cũng tạc bệ đá chín vị, nay ở bảo tàng TP.HCM.",["anchiem_lac","anchiem_mis","anchiem_nav","anchiem_ved","anchiem_cham"],
+   "Hành tinh của Ấn có khác không? Có chín vị, gọi là navagraha. Bảy vị sáng giống bên Tây cổ: Mặt Trời, Mặt Trăng, Hoả, Thuỷ, Mộc, Kim, Thổ. Thêm hai vị bóng Rahu và Ketu. Không có Thiên Vương, Hải Vương, Diêm Vương. Bảy vị sáng cũng chính là tên bảy ngày trong tuần. Đền Hindu thường có góc thờ riêng chín vị. Ở Trà Kiệu, Quảng Nam (nay thuộc Đà Nẵng), người Chăm thế kỷ 10 cũng tạc bệ đá chín vị, nay ở bảo tàng TP.HCM.",["anchiem_lac","anchiem_mis","anchiem_nav","anchiem_ved","anchiem_cham"],
    {
     "svg": H.chinvi
    }

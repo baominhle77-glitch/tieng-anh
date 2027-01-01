@@ -518,7 +518,7 @@ window.BAI=(window.BAI||[]).concat([
        [
         "Vương Gia Đài",
         "Mộ thế kỷ 3 TCN",
-        "Không phải Chu Dịch mà là sách bói Quy Tàng"
+        "Sách bói Quy Tàng, khác với Chu Dịch"
        ]
       ]
      }
@@ -4623,7 +4623,7 @@ window.BAI=(window.BAI||[]).concat([
     da: "Trong truyện này quẻ trên và quẻ dưới lấy từ 1 và 5 tiếng gõ nên vẫn là Cấu. Tổng thành 17, chia 6 dư 5 nên hào động đổi từ 4 sang 5; quẻ biến thành Hỏa Phong Đỉnh thay vì Thuần Tốn."
    },
    {
-    q: "Vì sao chuyện 192 trên 384 không phải là lỗi của người dùng mà là lỗi của công thức?",
+    q: "Vì sao chuyện 192 trên 384 là lỗi của công thức, người dùng không có lỗi?",
     da: "Vì quẻ dưới và hào động cùng lấy từ một tổng. Số 8 và số 6 đều chẵn nên số dư giữ nguyên tính chẵn lẻ của tổng. Hai con số vì thế luôn cùng chẵn hoặc cùng lẻ, dù ngày giờ là gì."
    }
   ],
