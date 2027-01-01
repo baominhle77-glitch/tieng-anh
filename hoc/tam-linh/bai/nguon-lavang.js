@@ -16,3 +16,4 @@ lavang_sacred:{"t":"La Vang Marian Shrine. Sacred Sites. Đã đọc phần tên
 });
 Object.assign(window.NGUON,{"lavang_lvg":{"t":"Trang La Vang. Vương cung thánh đường Đức Mẹ La Vang. Đã đối chiếu: tháp chuông còn lại sau năm 1972, ba cây đa, khởi công 15/8/2012.","u":"https://lavang.com.vn/vuong-cung-thanh-duong-duc-me-la-vang/"}});
 Object.assign(window.NGUON,{"lavang_mlv":{"t":"Mẹ La Vang. Thánh địa La Vang. Đã đối chiếu: thánh đường mới vẫn đang hoàn thiện khu mặt tiền.","u":"https://melavang.info/thanh-dia-la-vang/"}});
+Object.assign(window.NGUON,{"lavang_asia":{"t":"The Shrine of Our Lady of La Vang. Hãng tin AsiaNews của Hội Giáo hoàng Truyền giáo Hải ngoại, 2020: tước hiệu vương cung thánh đường năm 1961. Bản tóm của công cụ đọc web.","u":"https://asianews.it/news-en/The-shrine-of-Our-Lady-of-La-Vang-49100.html"}});
