@@ -167,7 +167,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Thành chức quan thật à? Thật. Trong thế kỷ 7, triều đình lập một ty riêng với chức onmyōji, dịch nôm là thầy âm dương. Việc trong ngày của họ khá đời: giữ lịch, xem sao, chọn đất dời đô, bói trước việc lớn. Lương nhà nước, có phẩm hàm. Tưởng tượng một sở ở thành phố bạn có phòng Chọn Ngày, sáng chấm công, chiều họp giao ban về một ngôi sao chổi. Ngày ấy là chuyện nghiêm túc.",["nhatsao_hay","nhatsao_onm","nhatsao_am"],
+   "Thành chức quan thật à? Thật. Trong thế kỷ 7, triều đình lập một ty riêng với chức onmyōji, dịch nôm là thầy âm dương. Việc trong ngày của họ khá đời: giữ lịch, xem sao, chọn đất dời đô, bói trước việc lớn. Lương nhà nước, có phẩm hàm. Tưởng tượng một sở ở thành phố bạn có phòng Chọn Ngày, sáng chấm công, chiều họp giao ban về một ngôi sao chổi. Ngày ấy là chuyện nghiêm túc.",["nhatsao_mas","nhatsao_hay","nhatsao_onm","nhatsao_am"],
    {
     "svg": H.chucquan
    }
@@ -382,7 +382,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Trong thế kỷ 7, triều đình Nhật lập ty âm dương, có thầy âm dương ăn lương.",["nhatsao_onm","nhatsao_am"]
+   "Trong thế kỷ 7, triều đình Nhật lập ty âm dương, có thầy âm dương ăn lương.",["nhatsao_mas","nhatsao_onm","nhatsao_am"]
   ],
   [
    "BC",
