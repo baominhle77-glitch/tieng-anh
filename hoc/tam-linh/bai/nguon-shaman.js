@@ -13,3 +13,4 @@ shaman_npr:{"t":"Shamanism endures in both Koreas, but in the North, shamans ris
 });
 Object.assign(window.NGUON,{"shaman_ou":{"t":"Đại học Mở Anh, OpenLearn. Bài học về tranh “shaman Tungus” của Witsen năm 1692, dẫn Znamenski (2007): chữ gốc Evenki, móng vuốt do người châu Âu vẽ. Bản tóm của công cụ đọc web.","u":"https://www.open.edu/openlearn/history-the-arts/who-gets-be-human-religion-colonial-histories-and-indigenous-resistance/content-section-3.1"}});
 Object.assign(window.NGUON,{"shaman_hut":{"t":"Hutton, R. Điểm sách Shamans Through Time, Times Higher Education: chưa có bằng chứng tốt rằng các shaman khắp nơi chung một bộ niềm tin. Bản tóm của công cụ đọc web.","u":"https://www.timeshighereducation.com/node/86197"}});
+Object.assign(window.NGUON,{"shaman_irf":{"t":"Bộ Ngoại giao Mỹ, 2019. 2018 Report on International Religious Freedom: Democratic People’s Republic of Korea. Bản tóm của công cụ đọc web.","u":"https://www.ecoi.net/de/dokument/2011088.html"}});

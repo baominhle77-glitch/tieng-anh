@@ -20,3 +20,5 @@ mangodu_vanhoa:{"t":"Tìm lại văn hóa nguồn cội tộc người Ơ Đu, B
 mangodu_vns:{"t":"The rituals of the New Year Thunder Festival, Việt Nam News, 7/2025. Đã đọc.","u":"https://vietnamnews.vn/sunday/1721581/the-rituals-of-the-new-year-thunder-festival.html"},
 mangodu_ngonngu:{"t":"Bromham và cộng sự, Global predictors of language endangerment and the future of linguistic diversity, Nature Ecology & Evolution. Đã đọc tóm tắt.","u":"https://doi.org/10.1038/s41559-021-01604-y"}
 });
+Object.assign(window.NGUON,{"mangodu_tang":{"t":"Nguyễn Văn Thắng, 2012. Tang ma của người Mảng ở Lai Châu. Tạp chí Dân tộc học, số 4: tổ tiên nhận ra hồn nhờ vết xăm ở cằm. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/tapchiviendantochoc/article/download/127982/104984/"}});
+Object.assign(window.NGUON,{"mangodu_sinh":{"t":"Nguyễn Văn Thắng, 2013. Nghi lễ sinh đẻ và nuôi con nhỏ của người Mảng ở Việt Nam. Tạp chí Dân tộc học, số 3. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/tapchiviendantochoc/article/download/127665/104695/"}});

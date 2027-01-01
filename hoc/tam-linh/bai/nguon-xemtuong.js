@@ -14,3 +14,4 @@ xemtuong_thong:{"t":"Nguyễn Văn Thông (2007). Tìm hiểu quan niệm của 
 xemtuong_hoa:{"t":"Gặp họa bởi làm đẹp ‘giải hạn’. VnExpress, 30/1/2025, có lời bác sĩ Phan Sơn Long. Đã đọc cả bài.","u":"https://vnexpress.net/gap-hoa-boi-lam-dep-giai-han-4843496.html"},
 xemtuong_luat:{"t":"Khi nào xem bói bị coi là vi phạm pháp luật? Thư viện Pháp luật, 20/2/2023, dẫn Nghị định 38/2021. Đã đọc cả bài.","u":"https://thuvienphapluat.vn/banan/tin-tuc/khi-nao-xem-boi-bi-coi-la-vi-pham-phap-luat-6791.html"}
 });
+Object.assign(window.NGUON,{"xemtuong_rule":{"t":"John Paul Wilson, Nicholas O. Rule, 2015. Facial Trustworthiness Predicts Extreme Criminal-Sentencing Outcomes. Psychological Science 26(8). Đọc qua thông cáo của Hội Khoa học Tâm lý Mỹ. Bản tóm của công cụ đọc web.","u":"https://www.psychologicalscience.org/news/releases/the-trustworthiness-of-an-inmates-face-may-seal-his-fate.html"}});

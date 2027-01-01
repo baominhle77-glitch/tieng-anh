@@ -7,3 +7,4 @@ tamkinh_jay:{"t":"Attwood, J. (9/2024). What have we proven about the Heart Sutr
 tamkinh_at21:{"t":"Attwood, J. (2021). The Chinese Origins of the Heart Sutra Revisited. Journal of the International Association of Buddhist Studies 44. Đọc qua công cụ đọc web.","u":"https://philarchive.org/archive/ATTTCO-4"},
 tamkinh_nh:{"t":"Thích Nhất Hạnh (2014). Thư về bản dịch mới của Tâm kinh. Làng Mai. Đã đọc.","u":"https://plumvillage.org/news/thich-nhat-hanh-new-heart-sutra-translation/"}
 });
+Object.assign(window.NGUON,{"tamkinh_att":{"t":"Jayarava Attwood, 2020. The History of the Heart Sutra as a Palimpsest. Pacific World, loạt 4, số 1. Bản tóm của công cụ đọc web.","u":"https://www.shin-ibs.edu/documents/pwj4/1/4-9-Attwood.pdf"}});

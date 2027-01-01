@@ -268,7 +268,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Còn chọn ngày và hỏi việc? Chọn ngày là tìm giờ trời đẹp để khởi sự: ngày xưa chủ yếu để ra trận, nay để cưới, để đi xa. Khá giống xem ngày của mình. Hỏi việc thì ngộ hơn: bạn hỏi “mèo tôi đi đâu”, thầy lập lá số cho đúng phút nghe câu hỏi rồi đọc trên đó. Khỏi cần giờ sinh. Cả hai nhánh có từ xưa, thời Trung cổ người ta dùng rất nhiều.",["taydoc_gal","taydoc_chon","taydoc_hoi","taydoc_hist"]
+   "Còn chọn ngày và hỏi việc? Chọn ngày là tìm giờ trời đẹp để khởi sự: ngày xưa chủ yếu để ra trận, nay để cưới, để đi xa. Khá giống xem ngày của mình. Hỏi việc thì ngộ hơn: bạn hỏi “mèo tôi đi đâu”, thầy lập lá số cho đúng phút nghe câu hỏi rồi đọc trên đó. Khỏi cần giờ sinh. Cả hai nhánh có từ xưa, thời Trung cổ người ta dùng rất nhiều.",["taydoc_lil","taydoc_gal","taydoc_chon","taydoc_hoi","taydoc_hist"]
   ],
   [
    "BC",

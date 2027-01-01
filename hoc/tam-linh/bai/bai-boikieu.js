@@ -254,10 +254,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Nước nào cũng xông đất như mình? Người Scotland và đảo Man có tục gần y hệt. Sau giao thừa dương lịch, vị khách đầu tiên nên là đàn ông cao lớn, tóc đen, mang theo than, muối, bánh, rượu whisky và một đồng xu. Tóc vàng thì kém may, có người giải thích là do ký ức về những gã cầm rìu đến gây hoạ. Hai đầu trái đất cùng nghĩ ra một chuyện.",
-   [
-    "boikieu_ff"
-   ],
+   "Nước nào cũng xông đất như mình? Người Scotland và đảo Man có tục gần y hệt. Sau giao thừa dương lịch, vị khách đầu tiên nên là đàn ông cao lớn, tóc đen, mang theo than, muối, bánh, rượu whisky và một đồng xu. Tóc vàng thì kém may, có người giải thích là do ký ức về những gã cầm rìu đến gây hoạ. Hai đầu trái đất cùng nghĩ ra một chuyện.",["boikieu_ent","boikieu_qua","boikieu_ff"],
    {
     "svg": H.scot
    }
@@ -410,10 +407,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Scotland và đảo Man có tục khách đầu năm giống xông đất.",
-   [
-    "boikieu_ff"
-   ]
+   "Scotland và đảo Man có tục khách đầu năm giống xông đất.",["boikieu_ent","boikieu_qua","boikieu_ff"]
   ],
   [
    "GT",

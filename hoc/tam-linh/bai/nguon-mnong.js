@@ -29,3 +29,4 @@ mnong_saigon:{"t":"Di sản Châu Ro mở lối du lịch văn hóa, Báo Sài G
 mnong_dothi:{"t":"Changes in the Religious activities of the Cho Ro People in Dong Nai City under the impact of Urbanization, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.36099/ajahss8.7.5"},
 mnong_nghile:{"t":"Ritual, authority, and community transformation in Vietnam’s central highlands, bản thảo chưa bình duyệt trên Research Square, 2026. Đã đọc tóm tắt.","u":"https://doi.org/10.21203/rs.3.rs-8976796/v1"}
 });
+Object.assign(window.NGUON,{"mnong_tho2":{"t":"Triệu Văn Thịnh, 2025. Health Worship Ceremony for the Elderly of the Mnong Ethnic Group in Dak Nong Province: Tradition and Present. Chỉ đọc tóm tắt.","u":"https://vjol.vista.gov.vn/khxh/article/view/115608"}});

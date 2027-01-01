@@ -7,3 +7,4 @@ iban_vai:{"t":"Alexander Chelum và cộng sự. The Iban Textiles. Journal of B
 iban_wiki:{"t":"Wikipedia. Iban culture. Đã đọc phần điềm chim và lễ cúng.","u":"https://en.wikipedia.org/wiki/Iban_culture"},
 iban_gawai:{"t":"Wikipedia. Gawai Dayak. Đã đọc phần đuổi thần tham và lễ dâng.","u":"https://en.wikipedia.org/wiki/Gawai_Dayak"}
 });
+Object.assign(window.NGUON,{"iban_gra":{"t":"Penelope Graham, 1983. The Power of Transcendence: An Analysis of the Literature on Iban Shamanism. Luận văn, Đại học Quốc gia Úc: người xem điềm dẫn cả làng, nhất là việc trồng lúa; hồn người mất rồi cũng hoá vào cây lúa. Bản tóm của công cụ đọc web.","u":"https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/c0ba87bd-9bc2-41fe-9d32-cf6f097ff932/content"}});

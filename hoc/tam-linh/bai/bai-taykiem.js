@@ -174,7 +174,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cuộc thử nổi tiếng nhất là gì? Năm 1985, nhà vật lý Shawn Carlson đăng trên tạp chí Nature. 28 nhà chiêm tinh có tiếng ở châu Âu và Mỹ nhận hơn 100 lá số, ghép với bảng tính cách của người thật. Chính họ chọn loại trắc nghiệm, chính họ duyệt luật và nói thế là công bằng. Kết quả: ghép không hơn đoán mò. Những lần họ rất chắc tay cũng không trúng nhiều hơn những lần họ ngờ ngợ.",["taykiem_smi","taykiem_car","taykiem_sci"],
+   "Cuộc thử nổi tiếng nhất là gì? Năm 1985, nhà vật lý Shawn Carlson đăng trên tạp chí Nature. 28 nhà chiêm tinh có tiếng ở châu Âu và Mỹ nhận hơn 100 lá số, ghép với bảng tính cách của người thật. Chính họ chọn loại trắc nghiệm, chính họ duyệt luật và nói thế là công bằng. Kết quả: ghép không hơn đoán mò. Những lần họ rất chắc tay cũng không trúng nhiều hơn những lần họ ngờ ngợ.",["taykiem_c85","taykiem_car","taykiem_smi","taykiem_sci"],
    {
     "svg": H.carlson
    }
@@ -240,11 +240,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy tháng sinh hoàn toàn vô nghĩa à? Không, và chỗ này hay. Trẻ sinh đầu năm học thường học khá hơn bạn cùng lớp sinh cuối năm học, vì lớn hơn gần một tuổi. Vài bệnh có liên quan nhẹ với mùa sinh. Nhưng nguyên nhân là tuổi, thời tiết, không khí lúc mẹ mang thai. Cách phân biệt: sang Úc, mùa đảo ngược và lịch học khác, nếu do mùa thì tháng tốt sẽ đổi theo, nếu do cung thì phải giữ nguyên.",["taykiem_pag","taykiem_mua"]
+   "Vậy tháng sinh hoàn toàn vô nghĩa à? Không, và chỗ này hay. Trẻ sinh đầu năm học thường học khá hơn bạn cùng lớp sinh cuối năm học, vì lớn hơn gần một tuổi. Vài bệnh có liên quan nhẹ với mùa sinh. Nhưng nguyên nhân là tuổi, thời tiết, không khí lúc mẹ mang thai. Cách phân biệt: sang Úc, mùa đảo ngược và lịch học khác, nếu do mùa thì tháng tốt sẽ đổi theo, nếu do cung thì phải giữ nguyên.",["taykiem_ifs","taykiem_pag","taykiem_mua"]
   ],
   [
    "BC",
-   "Đã trượt nhiều thế sao mình vẫn thấy đúng? Vì câu chữ. Năm 1949, thầy Bertram Forer phát cho sinh viên mỗi người một bản mô tả tính cách “riêng”. Cả lớp chấm trung bình 4,26 trên 5. Thật ra ai cũng nhận cùng một tờ, chép từ sách chiêm tinh. Câu kiểu “bạn vui vẻ nhưng đôi khi hay lo” là chiếc áo thun rộng: ai mặc cũng vừa, và ai cũng tưởng may cho mình.",["taykiem_frr","taykiem_sci","taykiem_bar"],
+   "Đã trượt nhiều thế sao mình vẫn thấy đúng? Vì câu chữ. Năm 1949, thầy Bertram Forer phát cho sinh viên mỗi người một bản mô tả tính cách “riêng”. Cả lớp chấm trung bình 4,26 trên 5. Thật ra ai cũng nhận cùng một tờ, chép từ sách chiêm tinh. Câu kiểu “bạn vui vẻ nhưng đôi khi hay lo” là chiếc áo thun rộng: ai mặc cũng vừa, và ai cũng tưởng may cho mình.",["taykiem_fo49","taykiem_frr","taykiem_sci","taykiem_bar"],
    {
     "svg": H.forer
    }
@@ -386,7 +386,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "28 nhà chiêm tinh ghép lá số với người không hơn may rủi, dù tự duyệt luật thi.",["taykiem_smi","taykiem_car"]
+   "28 nhà chiêm tinh ghép lá số với người không hơn may rủi, dù tự duyệt luật thi.",["taykiem_c85","taykiem_car","taykiem_smi"]
   ],
   [
    "BC",
@@ -405,7 +405,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Cả lớp nhận cùng một bản mô tả mà chấm trung bình 4,26 trên 5.",["taykiem_frr","taykiem_sci"]
+   "Cả lớp nhận cùng một bản mô tả mà chấm trung bình 4,26 trên 5.",["taykiem_fo49","taykiem_frr","taykiem_sci"]
   ]
  ],
  "vd": [
@@ -503,7 +503,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Chiêm tinh hứa rằng vị trí sao lúc sinh gắn với tính nết và đời người.",["taykiem_smi","taykiem_car","taykiem_hor"]
+    "Chiêm tinh hứa rằng vị trí sao lúc sinh gắn với tính nết và đời người.",["taykiem_car","taykiem_smi","taykiem_hor"]
    ],
    [
     "GT",
@@ -519,7 +519,7 @@ window.BAI=(window.BAI||[]).concat([{
   "chuoi": [
    [
     "BC",
-    "Ghép người: bằng may rủi, kể cả khi nhà chiêm tinh tự duyệt luật.",["taykiem_smi","taykiem_car"]
+    "Ghép người: bằng may rủi, kể cả khi nhà chiêm tinh tự duyệt luật.",["taykiem_c85","taykiem_car","taykiem_smi"]
    ],
    [
     "BC",

@@ -10,3 +10,4 @@ bennuoc_wiki:{"t":"Wikipedia. Rade people. Đã đọc phần họ mẹ, nhà d�
 bennuoc_wikivi:{"t":"Wikipedia tiếng Việt. Người Ê Đê. Đã đọc phần dân số, tôn giáo, nhà cửa.","u":"https://vi.wikipedia.org/wiki/Ng%C6%B0%E1%BB%9Di_%C3%8A_%C4%90%C3%AA"}
 });
 Object.assign(window.NGUON,{"bennuoc_n53":{"t":"Tổng cục Thống kê (2020). Đặc trưng 53 dân tộc thiểu số Việt Nam năm 2019: người Ê Đê 398.671. Bản tóm của công cụ đọc web.","u":"https://www.nso.gov.vn/wp-content/uploads/2020/07/Dac-trung-53-dan-toc-thieu-so-2019_ban-in.pdf"}});
+Object.assign(window.NGUON,{"bennuoc_ali":{"t":"H Wen Aliô và cộng sự, 2025. Văn hoá bến nước của người Êđê ở thành phố Buôn Ma Thuột. Tạp chí Khoa học Tây Nguyên 19(3): chủ bến nước là người phụ nữ đứng đầu dòng họ, con gái út kế thừa. Bản tóm của công cụ đọc web.","u":"https://tnjos.vn/index.php/tckh/article/download/625/445/10362"}});
