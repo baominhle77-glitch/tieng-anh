@@ -1021,5 +1021,14 @@
  ],
  "phsau": [
   "tls9"
+ ],
+ "phtama": [
+  "tls10"
+ ],
+ "phtamb": [
+  "tls11"
+ ],
+ "phchin": [
+  "tls12"
  ]
 }
