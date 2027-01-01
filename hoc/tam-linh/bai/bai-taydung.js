@@ -183,7 +183,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vị trí hành tinh lấy ở đâu? Người xưa tra một quyển bảng dày gọi là lịch sao, ghi từng ngày Mặt Trời, Mặt Trăng, các hành tinh ở độ nào. Bây giờ phần mềm tính trong nháy mắt. Các phần mềm thiên văn đều dựa trên cơ học, nên hai chương trình tử tế cho ra số gần như trùng nhau. Nếu lệch cả độ, thường do gõ sai ngày, sai múi giờ, hoặc một bên dùng cung theo chòm sao của Ấn Độ.",["taydung_tay","taydung_hor","taydung_side"]
+   "Vị trí hành tinh lấy ở đâu? Người xưa tra một quyển bảng dày gọi là lịch sao, ghi từng ngày Mặt Trời, Mặt Trăng, các hành tinh ở độ nào. Bây giờ phần mềm tính trong nháy mắt. Các phần mềm thiên văn đều dựa trên cơ học, nên hai chương trình tử tế cho ra số gần như trùng nhau. Nếu lệch cả độ, thường do gõ sai ngày, sai múi giờ, hoặc một bên dùng cung theo chòm sao của Ấn Độ.",["taydung_heindel","taydung_tay","taydung_hor","taydung_side"]
   ],
   [
    "BC",
@@ -409,7 +409,7 @@ window.BAI=(window.BAI||[]).concat([{
    "Miền Nam dùng giờ sớm hơn một tiếng từ hết năm 1959 tới 13/6/1975.",["taydung_tz","taydung_tph","taydung_gio"]
   ],
   [
-   "BC",
+   "GT",
    "Bình minh thì cung mọc trùng cung Mặt Trời.",["taydung_tay","taydung_hor"]
   ],
   [
@@ -528,7 +528,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Cung mọc nhích một độ chừng bốn tới năm phút.",["taydung_tay","taydung_hor"]
+    "Cung mọc nhích một độ chừng bốn tới năm phút.",["taydung_heindel","taydung_tay","taydung_hor"]
    ],
    [
     "GT",

@@ -22,7 +22,7 @@ window.BAI=(window.BAI||[]).concat([{"id":"tlf48","m":"tamlinh","mon":"18","nhom
 "baitap":[{"q":"Lấy câu “có tính Phật rồi, sao còn tu?” và chuyện cây quạt, viết lời đáp trong hai câu.","da":"Gió có sẵn khắp nơi, nhưng không quạt thì không mát. Tính Phật có sẵn, và nó có mặt ngay lúc ta sống theo nó."},{"q":"Đại Huệ chê lối lặng soi. Phần nào của lời chê đáng giữ?","da":"Phần cảnh báo đừng mê cái yên và dùng nó để trốn đời. Phần gọi người khác là tà thì nên nghi, vì ông cũng là một bên trong cuộc tranh."},{"q":"Theo Bạch Ẩn, vì sao thấy tính không chỉ là vị thứ nhất?","da":"Vì thấy xong còn phải nhận ra nó trong từng vật, bước ra, giúp người và trở về đời thường. Dừng ở vị đầu thì nó thành cái bẫy."}],
 "tukho":[["Lâm Tế","dòng thiền dùng hỏi đáp, công án","huấn luyện viên dồn vào góc sân"],["Tào Động","dòng thiền ngồi lặng mà sáng","người ngồi bên ao trăng"],["Năm vị","năm chặng của Động Sơn","đi lên núi rồi xuống chợ"],["Chỉ ngồi","ngồi thiền không nhắm đạt gì, tiếng Nhật là shikantaza","mẹ bế con, không để làm gì khác"],["Hiện thành công án","bài viết năm 1233 của Đạo Nguyên","câu hỏi đang hiện ra trước mắt"],["Điển toạ","người coi bếp trong chùa","bếp trưởng của cả làng"]],
 "y":[["BC","Bản Lâm Tế lục thông dụng in khoảng 1120, sau Lâm Tế chừng 250 năm.",["hetngoi_wel","hetngoi_li"]],
-["BC","Đại Huệ công kích lối lặng soi của Tào Động.",["hetngoi_moz","hetngoi_da"]],
+["BC","Đại Huệ công kích lối lặng soi của Tào Động.",["hetngoi_prot","hetngoi_moz","hetngoi_da"]],
 ["BC","Đạo Nguyên học được bài lớn từ hai người coi bếp ở Trung Hoa.",["hetngoi_te"]],
 ["BC","Đạo Nguyên dạy tu và ngộ là một.",["hetngoi_na"]],
 ["BC","Thuỷ Nguyệt đem Tào Động về miền Bắc Việt Nam thế kỷ mười bảy.",["hetngoi_lan","hetngoi_ca"]]],

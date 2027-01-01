@@ -189,7 +189,7 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
+   "GT",
    "Lá số Ấn sao toàn ô vuông? Vì người ta vẽ khung, không vẽ vòng tròn. Có ba kiểu: Nam Ấn, Bắc Ấn và Đông Ấn. Kiểu Nam Ấn dễ nhất cho người mới: mười hai ô chạy quanh một ô giữa trống, mỗi cung ở yên một chỗ, năm nào cũng vậy. Kiểu Bắc Ấn thì ngược lại, nhà ở yên, cung chạy. Cùng một dữ liệu, ba bản vẽ, như bản đồ xoay hướng khác nhau.",["andung_kdg","andung_kun"],
    {
     "svg": H.khungnam

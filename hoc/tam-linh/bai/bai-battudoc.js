@@ -197,11 +197,8 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Có thần tốt và thần xấu không? Sách Tử Bình Chân Thuyên chia vậy. Tài, Quan, Ấn, Thực là nhóm lành, để thuận mà nuôi. Sát, Thương, Kiêu, Nhận là nhóm dữ, phải có chữ khác kềm lại. Nhưng dữ mà được kềm thì vẫn thành cách tốt. Cho nên chỉ nghe “anh có Thất Sát” mà sợ là nghe mới nửa câu. Hỏi tiếp: có chữ nào kềm nó chưa?",
-   [
-    "battudoc_chan"
-   ]
+   "GT",
+   "Có thần tốt và thần xấu không? Sách Tử Bình Chân Thuyên chia vậy. Tài, Quan, Ấn, Thực là nhóm lành, để thuận mà nuôi. Sát, Thương, Kiêu, Nhận là nhóm dữ, phải có chữ khác kềm lại. Nhưng dữ mà được kềm thì vẫn thành cách tốt. Cho nên chỉ nghe “anh có Thất Sát” mà sợ là nghe mới nửa câu. Hỏi tiếp: có chữ nào kềm nó chưa?",["battudoc_chan"]
   ],
   [
    "BC",

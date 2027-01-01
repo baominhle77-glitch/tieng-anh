@@ -212,11 +212,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Con lắc sao biết ý tôi? Bạn cầm sợi dây có vật nặng, nghĩ quay phải, nó quay phải. Rợn người. Năm 1852, William Carpenter đặt tên cho chuyện này: vận động ý niệm. Khi bạn nghĩ tới một cử động, cơ bắp đã nhúc nhích rất nhỏ mà bạn không biết. Sợi dây dài khuếch đại cái nhúc nhích ấy thành vòng tròn. Bảng cầu cơ, que tìm nước cũng cùng họ. Con lắc nói thật đấy, nó nói ra điều bạn đang mong.",
-   [
-    "sieunhan_ide",
-    "sieunhan_tpo"
-   ],
+   "Con lắc sao biết ý tôi? Bạn cầm sợi dây có vật nặng, nghĩ quay phải, nó quay phải. Rợn người. Năm 1852, William Carpenter đặt tên cho chuyện này: vận động ý niệm. Khi bạn nghĩ tới một cử động, cơ bắp đã nhúc nhích rất nhỏ mà bạn không biết. Sợi dây dài khuếch đại cái nhúc nhích ấy thành vòng tròn. Bảng cầu cơ, que tìm nước cũng cùng họ. Con lắc nói thật đấy, nó nói ra điều bạn đang mong.",["sieunhan_carp","sieunhan_ide","sieunhan_tpo"],
    {
     "svg": H.conlac
    }
@@ -241,11 +237,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy ai cũng đi được à? Đừng. Vẫn có người bỏng: đứng lại lâu, chạy nên chân lún sâu, than còn ướt, chân ướt dính than, hay lẫn miếng kim loại. Chính bác sĩ dạy cảm xạ trong bài Tiền Phong cũng nói chưa ai biết đi trên than có tác dụng chữa bệnh. Điều đáng để ý là người tổ chức hay nói: anh qua được là nhờ năng lượng. Còn khi bỏng thì nói: do anh thiếu niềm tin. Vật lý ít ra không trách ai.",
-   [
-    "sieunhan_fir",
-    "sieunhan_tpo"
-   ],
+   "Vậy ai cũng đi được à? Đừng. Ở một lễ tại Đài Loan, 12 người bỏng lòng bàn chân, vết bỏng sâu. Người ta dễ bỏng khi đứng lại lâu, chạy nên chân lún sâu, than còn ướt, chân ướt dính than, hay lẫn miếng kim loại. Chính bác sĩ dạy cảm xạ trong bài Tiền Phong cũng nói chưa ai biết đi trên than có tác dụng chữa bệnh. Điều đáng để ý là người tổ chức hay nói: anh qua được là nhờ năng lượng. Còn khi bỏng thì nói: do anh thiếu niềm tin. Vật lý ít ra không trách ai.",["sieunhan_bong","sieunhan_fir","sieunhan_tpo"],
    {
     "svg": H.bong
    }
@@ -273,10 +265,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có vụ nào đi quá xa không? Có. Năm 2023, VietNamNet viết về ông Lê Văn Phúc, được gọi là chú Phúc, đứng đầu nhóm Năng lượng gốc. Ông nói đã khai mở trống đồng để gom năng lượng chữa bệnh, và rằng Việt Nam sẽ giàu khi người nước ngoài tới học. Ông từng làm tiệm giặt, tiệm nail ở Mỹ. Nghề nào cũng quý. Chỉ là từ sơn móng tay tới chữa ung thư thì nên có một trường y ở giữa. Ông không đưa được giấy tờ hay bằng cấp nào chứng minh trình độ.",
-   [
-    "sieunhan_vnp"
-   ],
+   "Có vụ nào đi quá xa không? Có. Năm 2023, VietNamNet viết về ông Lê Văn Phúc, được gọi là chú Phúc, đứng đầu nhóm Năng lượng gốc. Ông nói đã khai mở trống đồng để gom năng lượng chữa bệnh, và rằng Việt Nam sẽ giàu khi người nước ngoài tới học. Ông từng làm tiệm giặt, tiệm nail ở Mỹ. Nghề nào cũng quý. Chỉ là từ sơn móng tay tới chữa ung thư thì nên có một trường y ở giữa. Ông không đưa được giấy tờ hay bằng cấp nào chứng minh trình độ.",["sieunhan_hat","sieunhan_vnp"],
    {
     "svg": H.phuc
    }
@@ -293,10 +282,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Pháp luật nói gì? Bài VietNamNet nhắc rằng năng lượng con người, một môn tương tự hứa chữa ung thư và HIV, từ lâu đã bị cấm ở Việt Nam. Các vụ ở bài nhân điện cũng cho thấy thanh tra y tế dừng nơi chữa bệnh chưa được phép. Bài này chưa đọc được nguyên văn quyết định cấm, nên không trích số. Quy tắc dễ nhớ: tập cùng nhau thì là câu lạc bộ, nhận bệnh nhân thì là khám chữa bệnh, và khám chữa bệnh phải có giấy phép.",
-   [
-    "sieunhan_vnp"
-   ]
+   "Pháp luật nói gì? Bài VietNamNet nhắc rằng năng lượng con người, một môn tương tự hứa chữa ung thư và HIV, từ lâu đã bị cấm ở Việt Nam. Các vụ ở bài nhân điện cũng cho thấy thanh tra y tế dừng nơi chữa bệnh chưa được phép. Bài này chưa đọc được nguyên văn quyết định cấm, nên không trích số. Quy tắc dễ nhớ: tập cùng nhau thì là câu lạc bộ, nhận bệnh nhân thì là khám chữa bệnh, và khám chữa bệnh phải có giấy phép.",["sieunhan_hat","sieunhan_vnp"]
   ],
   [
    "GT",
@@ -547,11 +533,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Người trình diễn hay gắn chúng với khả năng chữa bệnh.",
-    [
-     "sieunhan_tpo",
-     "sieunhan_vnp"
-    ]
+    "Người trình diễn hay gắn chúng với khả năng chữa bệnh.",["sieunhan_hat","sieunhan_tpo","sieunhan_vnp"]
    ],
    [
     "BC",
