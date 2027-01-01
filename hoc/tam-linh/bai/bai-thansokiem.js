@@ -216,7 +216,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vậy sao đọc tờ giải số lại thấy trúng tim? Chuyện này được thử kỹ hơn cả thần số học. Năm 1948, thầy Bertram Forer cho 39 sinh viên làm bài trắc nghiệm. Một tuần sau, mỗi bạn nhận một tờ mô tả “riêng cho mình” và chấm xem đúng tới đâu. Trung bình được 4,3 trên 5. Chỉ 5 người chấm dưới 4. Rồi thầy cho cả lớp biết: 39 tờ y hệt nhau, phần lớn chép từ một cuốn chiêm tinh mua ở sạp báo. Cả lớp chắc im lặng được vài giây, rồi quay sang nhìn nhau.",["thansokiem_for","thansokiem_att","thansokiem_bar"],
+   "Vậy sao đọc tờ giải số lại thấy trúng tim? Chuyện này được thử kỹ hơn cả thần số học. Năm 1948, thầy Bertram Forer cho 39 sinh viên làm bài trắc nghiệm. Một tuần sau, mỗi bạn nhận một tờ mô tả “riêng cho mình” và chấm xem đúng tới đâu. Trung bình được 4,3 trên 5. Chỉ 5 người chấm dưới 4. Rồi thầy cho cả lớp biết: 39 tờ y hệt nhau, phần lớn chép từ một cuốn chiêm tinh mua ở sạp báo. Cả lớp chắc im lặng được vài giây, rồi quay sang nhìn nhau.",["thansokiem_fo49","thansokiem_att","thansokiem_bar"],
    {
     "svg": H.forer
    }
@@ -445,7 +445,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "39 sinh viên chấm cùng một tờ mô tả 4,3 trên 5 điểm.",["thansokiem_for","thansokiem_att","thansokiem_bar"]
+   "39 sinh viên chấm cùng một tờ mô tả 4,3 trên 5 điểm.",["thansokiem_fo49","thansokiem_att","thansokiem_bar"]
   ],
   [
    "BC",
@@ -581,7 +581,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Một tờ mô tả giống nhau vẫn được chấm 4,3 trên 5.",["thansokiem_for","thansokiem_att","thansokiem_bar"]
+    "Một tờ mô tả giống nhau vẫn được chấm 4,3 trên 5.",["thansokiem_fo49","thansokiem_att","thansokiem_bar"]
    ]
   ],
   "chuoi": [
@@ -592,7 +592,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Nhưng tờ chép chung cho cả lớp vẫn nghe đúng.",["thansokiem_for","thansokiem_att","thansokiem_bar"]
+    "Nhưng tờ chép chung cho cả lớp vẫn nghe đúng.",["thansokiem_fo49","thansokiem_att","thansokiem_bar"]
    ],
    [
     "GT",

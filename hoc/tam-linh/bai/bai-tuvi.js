@@ -1575,7 +1575,7 @@ window.BAI=(window.BAI||[]).concat([
   ],
   [
    "BC",
-   "Tử vi ở Việt Nam. Bài của Nguyễn Văn Thông năm 2007 cho thấy tử vi và tướng số nằm sâu trong tục ngữ, và nhắc ảnh hưởng văn hoá Hán qua chữ Hán. Bài không ghi tử vi vào nước ta năm nào. Tôi đã tìm theo các từ “lịch sử tử vi Việt Nam”, “Lê Quý Đôn tử vi”, “sách tử vi Hán Nôm” mà không thấy nghiên cứu học thuật nào đưa được mốc có chứng cứ, nên bài này không nêu mốc.",
+   "Tử vi ở Việt Nam. Bài của Nguyễn Văn Thông năm 2007 cho thấy tử vi và tướng số nằm sâu trong tục ngữ, và nhắc ảnh hưởng văn hoá Hán qua chữ Hán. Bài không ghi tử vi vào nước ta năm nào. Tôi đã tìm theo các từ “lịch sử tử vi Việt Nam”, “Lê Quý Đôn tử vi”, “sách tử vi Hán Nôm” mà không thấy nghiên cứu học thuật nào đưa được mốc có chứng cứ. Vì vậy bài này không nêu mốc.",
    [
     "tuvi_nvthong"
    ]
