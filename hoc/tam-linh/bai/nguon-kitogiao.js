@@ -14,3 +14,4 @@ kitogiao_sel:{"t":"The Selah Pilot Study of Spiritual, Mindfulness, and Stress I
 });
 Object.assign(window.NGUON,{"kitogiao_ben":{"t":"Tu luật thánh Biển Đức, chương 48, bản tiếng Anh ở Dự án Gutenberg: giờ dành riêng cho việc đọc sách, tuỳ mùa. Bản tóm của công cụ đọc web.","u":"https://gutenberg.org/cache/epub/50040/pg50040-images.html"}});
 Object.assign(window.NGUON,{"kitogiao_coh":{"t":"Contemplative Outreach, hội do Thomas Keating lập. History of Centering Prayer: ba tu sĩ, tu viện Spencer, thập niên 1970. Bản tóm của công cụ đọc web.","u":"https://contemplativeoutreach.org/history-of-centering-prayer"}});
+Object.assign(window.NGUON,{"kitogiao_oca":{"t":"Saint Gregory Palamas. The Orthodox Faith, tập III: Lịch sử Giáo hội. Giáo hội Chính thống giáo ở Mỹ: thế ngồi và hơi thở, Barlaam, các công đồng 1341, 1347, 1351. Bản tóm của công cụ đọc web.","u":"https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas"}});

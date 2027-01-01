@@ -13,3 +13,4 @@ pathen_laichau:{"t":"Trần Thị Phương Anh, Trần Văn Đại. Đạo Tin L
 pathen_lymoi:{"t":"Trần Thị Mai Lan. Lý cũ và lý mới trong tang lễ của người Hmông ở tỉnh Điện Biên. Tạp chí Dân tộc học số 3, 2016. Đã đọc các phần chính.","u":"https://vjol.info.vn/tapchiviendantochoc/article/download/126194/103540/"},
 pathen_thang:{"t":"Nguyễn Văn Thắng. Để giữ cái riêng của văn hoá Hmông: ý kiến của người trong cuộc. Tạp chí Dân tộc học số 1&2, 2016. Đã đọc các phần chính.","u":"https://vjol.info.vn/tapchiviendantochoc/article/download/125974/103372/"}
 });
+Object.assign(window.NGUON,{"pathen_pitt":{"t":"David Willey. Firewalking: Myth vs Physics. Khoa Vật lý, Đại học Pittsburgh: than và tro dẫn nhiệt rất kém, mỗi bước chừng nửa giây, kim loại thì dẫn nhiệt tốt. Bản tóm của công cụ đọc web.","u":"https://sites.pitt.edu/~dwilley/Fire/FireTxt/fire.html"}});

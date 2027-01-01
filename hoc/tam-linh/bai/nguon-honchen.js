@@ -9,3 +9,4 @@ honchen_wiki:{"t":"Thiên Y A Na. Wikipedia tiếng Anh, dẫn Nguyễn Thế An
 honchen_vnplus:{"t":"VietnamPlus (8/2026). Huế tổ chức Lễ hội Điện Huệ Nam, dự kiến thu hút 30.000 người. Báo.","u":"https://www.vietnamplus.vn/hue-to-chuc-le-hoi-dien-hue-nam-du-kien-thu-hut-30000-nguoi-post1129432.vnp"},
 honchen_dbnd:{"t":"Báo Đại biểu Nhân dân (31/8/2025). Linh thiêng Lễ hội điện Huệ Nam. Báo.","u":"https://daibieunhandan.vn/linh-thieng-le-hoi-dien-hue-nam-hoi-tu-niem-tin-luu-giu-hon-xua-dat-hue-10385294.html"}
 });
+Object.assign(window.NGUON,{"honchen_phuc":{"t":"Nguyễn Hữu Phúc, 2022. Tín ngưỡng thờ Mẫu Tứ phủ ở Thừa Thiên Huế nhìn từ hệ thống thần linh của Thiên Tiên Thánh giáo. Nghiên cứu Tôn giáo, số 2: lễ tháng Bảy có Mẫu tuần du làng Hải Cát. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/rsr/article/download/86176/73318"}});

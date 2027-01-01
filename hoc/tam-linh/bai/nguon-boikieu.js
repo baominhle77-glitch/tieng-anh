@@ -8,3 +8,5 @@ boikieu_thai:{"t":"Nghiên cứu bói xương gà của các tộc người ở 
 boikieu_vnn:{"t":"First-footing on Lunar New Year’s Day in Vietnam. VietNamNet. Đã đọc.","u":"https://vietnamnet.vn/en/first-footing-on-lunar-new-years-day-in-vietnam-E123839.html"},
 boikieu_ff:{"t":"Tục lệ mời trai đẹp xông đất đầu năm. Báo VnExpress, 2021. Đã đọc.","u":"https://vnexpress.net/tuc-le-moi-trai-dep-xong-dat-dau-nam-4234464.html"}
 });
+Object.assign(window.NGUON,{"boikieu_ent":{"t":"Nancy C. McEntire. First-Footing in the North of Scotland, Past and Present. The Ritual Year. Bản tóm của công cụ đọc web.","u":"https://www.folklore.ee/ritual_year/RY/article/download/20/35/78"}});
+Object.assign(window.NGUON,{"boikieu_qua":{"t":"The Quaaltagh. Manx Society tập 16, 1869: tục người đầu tiên vào nhà sáng mồng một ở đảo Man, tóc sẫm thì may, tóc sáng thì xui. Bản tóm của công cụ đọc web.","u":"https://isle-of-man.com/manxnotebook/manxsoc/msvol16/p135.htm"}});

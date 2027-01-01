@@ -24,3 +24,5 @@ trson_trangtri:{"t":"Hiển Cừ, Sắc màu văn hóa dân tộc Co, Báo Nhân
 trson_thansam:{"t":"Lễ cúng thần Sấm của người Cor, Ủy ban Nhà nước về người Việt Nam ở nước ngoài, theo Làng Việt. Đã đọc.","u":"https://scov.gov.vn/ban-sac-van-hoa/tu-dien-van-hoa/le-cung-than-sam-cua-nguoi-cor.html"},
 trson_ngara:{"t":"Ngọc Diên, Tết Ngã rạ: Nét văn hóa độc đáo của dân tộc Cor Quảng Ngãi, Báo Văn Hóa, 24/11/2019. Đã đọc.","u":"https://baovanhoa.vn/van-hoa/tet-nga-ra-net-van-hoa-doc-dao-cua-dan-toc-cor-quang-ngai-46976.html"}
 });
+Object.assign(window.NGUON,{"trson_trung":{"t":"Nguyễn Văn Trung, 2011. Trống trong đời sống của người Ma Coong. Tạp chí Dân tộc học, số 3. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/tapchiviendantochoc/article/download/128253/105206/"}});
+Object.assign(window.NGUON,{"trson_phong":{"t":"Trần Nguyễn Khánh Phong, 2012. Lễ hội Ariêu piing của người Pa Cô. Tạp chí Nghiên cứu và Phát triển 2(91): thường 5 đến 10 năm một lần. Chỉ đọc tóm tắt.","u":"https://vjol.info.vn/ncpt-hue/article/view/7058"}});

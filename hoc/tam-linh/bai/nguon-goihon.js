@@ -42,3 +42,4 @@ goihon_tt2022:{t:"Tuổi Trẻ (27/7/2022). Tìm lại tên cho anh, kỳ cuối
 goihon_klyver:{t:"Klyver, N. và Reiser, M. Comparison of Psychics, Detectives, and Students in the Investigation of Major Crimes. NCJ 77253, thư viện Bộ Tư pháp Mỹ. Đã đọc: tóm tắt.",u:"https://ojp.gov/ncjrs/virtual-library/abstracts/comparison-psychics-detectives-and-students-investigation-major"}
 });
 Object.assign(window.NGUON,{goihon_tp2011b:{t:"Tiền Phong (20/7/2011). Băn khoăn dùng ngoại cảm tìm mộ. Báo, lời các cơ quan tại hội thảo ở Hoà Bình.",u:"https://tienphong.vn/Thoi-Su/545547/Ban-khoan-dung-ngoai-cam-tim-mo-tpp.html"}});
+Object.assign(window.NGUON,{"goihon_dav":{"t":"Reuben Briggs Davenport, 1888. The Death-Blow to Spiritualism: Being the True Story of the Fox Sisters. Đã dò chữ trong toàn văn.","u":"https://archive.org/details/deathblowtospiri00daverich"}});
