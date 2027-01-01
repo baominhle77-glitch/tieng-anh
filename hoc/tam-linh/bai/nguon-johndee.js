@@ -13,3 +13,4 @@ Object.assign(window.NGUON,{"johndee_antiquity":{"t":"The mirror, the magus and 
 "johndee_sciam":{"t":"Locking Eyes with a Monster. Scientific American, chuyên mục Illusion Chasers. Đã đọc bài.","u":"https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/"},
 "johndee_zipf":{"t":"Zipf’s Law and Angelic Languages. Bài phân tích của một người viết tự do trên Medium, chưa qua bình duyệt. Đã đọc bài.","u":"https://medium.com/viridisgreen/zipfs-law-and-angelic-languages-96f05109e8f3"}});
 Object.assign(window.NGUON,{"johndee_lay":{"t":"Donald C. Laycock. The Complete Enochian Dictionary, phần mở đầu. Đã dò chữ trong toàn văn bản quét.","u":"https://archive.org/details/jesuits-vatican-templar-Rosicrucian"}});
+Object.assign(window.NGUON,{"johndee_fel":{"t":"Charlotte Fell Smith, 1909. John Dee (1527–1608). Tiểu sử dựa trên nhật ký của Dee. Đã dò chữ trong toàn văn.","u":"https://archive.org/details/cu31924028928327"}});

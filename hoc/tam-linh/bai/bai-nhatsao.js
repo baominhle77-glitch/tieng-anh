@@ -160,7 +160,7 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Người Nhật học âm dương ở đâu? Từ Trung Hoa và bán đảo Triều Tiên, khoảng thế kỷ 5, 6, đi cùng đạo Phật. Một nhà sư từ Bách Tế mang theo sách lịch, sách sao. Lúc đầu chỉ có sư và thầy thuốc đọc được chữ Hán nên họ ôm luôn việc xem điềm. Tới giữa thế kỷ 7 thì triều đình cần nhiều quá, người ngoài chùa cũng được học. Nghề nào cũng vậy, khách đông thì phải tuyển thêm người.",["nhatsao_onm","nhatsao_am"],
+   "Người Nhật học âm dương ở đâu? Từ Trung Hoa và bán đảo Triều Tiên, khoảng thế kỷ 5, 6, đi cùng đạo Phật. Một nhà sư từ Bách Tế mang theo sách lịch, sách sao. Lúc đầu chỉ có sư và thầy thuốc đọc được chữ Hán nên họ ôm luôn việc xem điềm. Tới giữa thế kỷ 7 thì triều đình cần nhiều quá, người ngoài chùa cũng được học. Nghề nào cũng vậy, khách đông thì phải tuyển thêm người.",["nhatsao_nih","nhatsao_onm","nhatsao_am"],
    {
     "svg": H.tulucdia
    }

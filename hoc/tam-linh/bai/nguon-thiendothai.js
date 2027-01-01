@@ -18,3 +18,4 @@ Object.assign(window.NGUON,{"thiendothai_wet":{"t":"Wetter M. (2026). Abraham Ab
 Object.assign(window.NGUON,{"thiendothai_jvl":{"t":"Aryeh Kaplan. Jewish Virtual Library. Đã đối chiếu: học khoa học rồi đi dạy đạo, ba cuốn về thiền Do Thái.","u":"https://www.jewishvirtuallibrary.org/kaplan-aryeh"}});
 Object.assign(window.NGUON,{"thiendothai_jpo":{"t":"Boker tov, Vietnam. The Jerusalem Post. Đã đối chiếu: khoảng 1.000 người năm 1939, phần lớn rời đi sau 1954, nhà Chabad đầu tiên năm 2006.","u":"https://jpost.com/travel/travel-news/boker-tov-vietnam"}});
 Object.assign(window.NGUON,{"thiendothai_scr":{"t":"Golshevsky Y. (2021). Screaming Inside. Breslov Research Institute, dẫn lời Rabbi Nachman về tiếng thét lặng.","u":"https://breslov.org/screaming-inside/"}});
+Object.assign(window.NGUON,{"thiendothai_jew":{"t":"Mục Abulafia, Abraham ben Samuel. Jewish Encyclopedia, 1906. Bản tóm của công cụ đọc web.","u":"https://www.jewishencyclopedia.com/articles/699"}});
