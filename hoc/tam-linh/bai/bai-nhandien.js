@@ -326,10 +326,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Hôm nay còn không? Còn, đổi tên. Báo VietNamNet năm 2023 viết về nhóm Năng lượng gốc, và nhắc rằng một môn tương tự tên năng lượng con người, quảng cáo chữa ung thư, HIV, từ lâu đã bị cấm ở Việt Nam. Bảng hiệu thay, câu nói gần như cũ: đỉnh đầu, vũ trụ, truyền từ xa. Vì vậy học thuộc tên nhóm xấu thì không đủ. Học thuộc bốn câu hỏi ở bài đầu môn thì dùng được cả với nhóm chưa ra đời.",
-   [
-    "nhandien_vnp"
-   ]
+   "Hôm nay còn không? Còn, đổi tên. Báo VietNamNet năm 2023 viết về nhóm Năng lượng gốc, và nhắc rằng một môn tương tự tên năng lượng con người, quảng cáo chữa ung thư, HIV, từ lâu đã bị cấm ở Việt Nam. Bảng hiệu thay, câu nói gần như cũ: đỉnh đầu, vũ trụ, truyền từ xa. Vì vậy học thuộc tên nhóm xấu thì không đủ. Học thuộc bốn câu hỏi ở bài đầu môn thì dùng được cả với nhóm chưa ra đời.",["nhandien_hat","nhandien_vnp"]
   ]
  ],
  "thuchanh": [

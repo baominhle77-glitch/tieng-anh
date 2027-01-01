@@ -13,3 +13,4 @@ nhandien_ja5:{"t":"Jain S. và cộng sự. Clinical Studies of Biofield Therapi
 nhandien_ema:{"t":"Rosa L., Rosa E., Sarner L., Barrett S. A Close Look at Therapeutic Touch. JAMA, 1998. Thí nghiệm đã kể kỹ ở bài Therapeutic touch và cô bé Emily của môn này.","u":"https://jhanley.biostat.mcgill.ca/c607/ch05/therapeutic_touch.pdf"}
 });
 Object.assign(window.NGUON,{"nhandien_skk":{"t":"The Skeptic’s Dictionary. Kirlian photography. Đã đối chiếu: Kirlian tình cờ gặp năm 1939, hình do hơi ẩm và khí bị ion hoá, trong chân không thì không có quầng.","u":"https://skepdic.com/kirlian.html"}});
+Object.assign(window.NGUON,{"nhandien_hat":{"t":"Cổng thông tin tỉnh Hà Tĩnh, 30/6/2023: lời đại diện Bộ Công an tại họp báo về Hội thánh Đức Chúa Trời Mẹ và nhóm Năng lượng gốc. Đã đọc.","u":"https://hatinh.gov.vn/vi/bai-viet/bo-cong-an-canh-bao-ve-hoi-thanh-duc-chua-troi-xac-minh-tin-nang-luong-goc-lua-dao"}});

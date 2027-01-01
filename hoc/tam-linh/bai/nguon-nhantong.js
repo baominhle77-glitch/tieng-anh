@@ -10,3 +10,4 @@ nhantong_tntw:{"t":"Trần Nhân Tông. Wikipedia tiếng Anh, bản lưu cuối
 nhantong_hq14:{"t":"Nguyễn Công Lý (2014). Huyền Quang (1254–1334): Vị thi tăng tài hoa đời Trần. Tạp chí Khoa học ĐHSP TP.HCM, số 63. Đã đọc qua công cụ đọc web.","u":"https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/835/826"}
 });
 Object.assign(window.NGUON,{"nhantong_ght":{"t":"Giác Ngộ. Huyền Trân công chúa và vấn đề mở rộng lãnh thổ về phía Nam. Đã đối chiếu: chuyến đi năm 1301 chừng chín tháng, năm 1306, hai châu Ô, Lý.","u":"https://giacngo.vn/huyen-tran-cong-chua-va-van-de-mo-rong-lanh-tho-ve-phia-nam-cua-dai-viet-post80861.html"}});
+Object.assign(window.NGUON,{"nhantong_baogiac":{"t":"Thích nữ Bảo Giác. Cư trần lạc đạo, vị thiền nhập thế và trung đạo hiện thực. Tạp chí Nghiên cứu Phật học. Đã đọc đoạn giải “đối cảnh vô tâm”.","u":"https://www.tapchinghiencuuphathoc.vn/2pdf/cu-tran-lac-dao-vi-thien-nhap-the-va-trung-dao-hien-thuc"}});

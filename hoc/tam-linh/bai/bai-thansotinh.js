@@ -273,21 +273,15 @@ window.BAI=(window.BAI||[]).concat([{
    }
   ],
   [
-   "BC",
-   "Biểu đồ ngày sinh vẽ sao? Kẻ chín ô. Hàng trên 3, 6, 9. Hàng giữa 2, 5, 8. Hàng dưới 1, 4, 7. Rồi bỏ từng chữ số ngày sinh vào đúng ô, số 0 thì bỏ qua, số nào lặp thì viết lặp. Lần này không cộng gì hết. Cô Mai có 2, 4, 8, 1, 9, 9, 5. Ô số 9 được hai con 9. Trống ba ô: 3, 6, 7. Nhìn như bàn cờ đang đánh dở mà một bên đi ngủ.",
-   [
-    "thansotinh_luoi"
-   ],
+   "GT",
+   "Biểu đồ ngày sinh vẽ sao? Kẻ chín ô. Hàng trên 3, 6, 9. Hàng giữa 2, 5, 8. Hàng dưới 1, 4, 7. Rồi bỏ từng chữ số ngày sinh vào đúng ô, số 0 thì bỏ qua, số nào lặp thì viết lặp. Lần này không cộng gì hết. Cô Mai có 2, 4, 8, 1, 9, 9, 5. Ô số 9 được hai con 9. Trống ba ô: 3, 6, 7. Nhìn như bàn cờ đang đánh dở mà một bên đi ngủ.",["thansotinh_luoi"],
    {
     "svg": H.chino
    }
   ],
   [
-   "BC",
-   "Đọc biểu đồ thế nào? Có tám đường: ba ngang, ba dọc, hai chéo. Đường nào đủ cả ba số thì gọi là một mũi tên. Cô Mai đầy đường 2, 5, 8, trang hướng dẫn gọi là trục cảm xúc, nhạy với người khác. Đầy cả đường 1, 5, 9, trục nguyên tắc, thấy chuyện lớn từ chi tiết. Tên các trục mỗi sách đặt mỗi khác. Bạn gọi chúng là hàng Lan, hàng Huệ thì phép đếm vẫn vậy.",
-   [
-    "thansotinh_luoi"
-   ],
+   "GT",
+   "Đọc biểu đồ thế nào? Có tám đường: ba ngang, ba dọc, hai chéo. Đường nào đủ cả ba số thì gọi là một mũi tên. Cô Mai đầy đường 2, 5, 8, trang hướng dẫn gọi là trục cảm xúc, nhạy với người khác. Đầy cả đường 1, 5, 9, trục nguyên tắc, thấy chuyện lớn từ chi tiết. Tên các trục mỗi sách đặt mỗi khác. Bạn gọi chúng là hàng Lan, hàng Huệ thì phép đếm vẫn vậy.",["thansotinh_luoi"],
    {
     "svg": H.muiten
    }
@@ -456,11 +450,8 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Biểu đồ chín ô bỏ số 0 và có tám đường để xem.",
-   [
-    "thansotinh_luoi"
-   ]
+   "GT",
+   "Biểu đồ chín ô bỏ số 0 và có tám đường để xem.",["thansotinh_luoi"]
   ],
   [
    "GT",
@@ -640,11 +631,8 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   "ketqua": [
    [
-    "BC",
-    "Các sách và trang đọc cho bài này chỉ dạy cách tính và kể nghĩa. Trang biểu đồ chín ô tự ghi rằng nội dung chỉ để tham khảo.",
-    [
-     "thansotinh_luoi"
-    ]
+    "GT",
+    "Các sách và trang đọc cho bài này chỉ dạy cách tính và kể nghĩa. Trang biểu đồ chín ô tự ghi rằng nội dung chỉ để tham khảo.",["thansotinh_luoi"]
    ]
   ],
   "khac": [

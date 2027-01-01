@@ -171,39 +171,23 @@ window.BAI=(window.BAI||[]).concat([{
    "Môn này dùng để làm gì? Ngày xưa gắn với việc quân: đi hướng nào, giờ nào, đóng quân ở đâu. Ngày nay người ta hỏi chuyện làm ăn, ký hợp đồng, đi xa, tìm chỗ đặt bàn làm việc. Tuỳ câu hỏi mà nhìn lớp khác nhau: hỏi bệnh thì xem sao, hỏi đi lại hay tranh chấp thì xem cửa và thần. Một cái bàn, nhiều kiểu câu hỏi.",["kymon_ho","kymon_wiki"]
   ],
   [
-   "BC",
-   "Truyền thuyết kể gì? Hoàng Đế đánh Xi Vưu ở Trác Lộc mãi không thắng. Cửu Thiên Huyền Nữ, một vị nữ thần, trao cho ông phép này. Bề tôi Phong Hậu chép lại thành sách cùng với Thái Ất và Lục Nhâm. Chuyện hay, nhưng không kèm năm tháng nào kiểm được. Môn nào cổ cũng hay nhận một ông vua thần thoại làm tổ, giống dòng họ thích có cụ tổ làm quan.",
-   [
-    "kymon_zhwiki",
-    "kymon_seanchan"
-   ]
+   "GT",
+   "Truyền thuyết kể gì? Hoàng Đế đánh Xi Vưu ở Trác Lộc mãi không thắng. Cửu Thiên Huyền Nữ, một vị nữ thần, trao cho ông phép này. Bề tôi Phong Hậu chép lại thành sách cùng với Thái Ất và Lục Nhâm. Chuyện hay, nhưng không kèm năm tháng nào kiểm được. Môn nào cổ cũng hay nhận một ông vua thần thoại làm tổ, giống dòng họ thích có cụ tổ làm quan.",["kymon_zhwiki","kymon_seanchan"]
   ],
   [
-   "BC",
-   "Khổng Minh có dùng Kỳ Môn không? Tiểu thuyết Tam quốc diễn nghĩa cho ông dùng. Còn sử thì khác. Một người chuyên bán dịch vụ Kỳ Môn, khi viết về lịch sử môn này, thừa nhận không có chứng cứ nào nối Gia Cát Lượng với các sách mang tên ông. Các sách gắn tên Lưu Bá Ôn đời Minh cũng phần lớn không chứng minh được. Người trong nghề đã nói vậy thì ta nên nghe.",
-   [
-    "kymon_seanchan",
-    "kymon_zhwiki"
-   ]
+   "GT",
+   "Khổng Minh có dùng Kỳ Môn không? Tiểu thuyết Tam quốc diễn nghĩa cho ông dùng. Còn sử thì khác. Một người chuyên bán dịch vụ Kỳ Môn, khi viết về lịch sử môn này, thừa nhận không có chứng cứ nào nối Gia Cát Lượng với các sách mang tên ông. Các sách gắn tên Lưu Bá Ôn đời Minh cũng phần lớn không chứng minh được. Người trong nghề đã nói vậy thì ta nên nghe.",["kymon_seanchan","kymon_zhwiki"]
   ],
   [
-   "BC",
-   "Vậy dấu vết thật ở đâu? Cát Hồng đời Tấn kể mình từng học sách độn giáp. Sử nhà Tuỳ liệt kê hơn 50 cuốn mang tên độn giáp, nay phần lớn đã mất. Sách binh pháp của Lý Thuyên đời Đường, khoảng năm 759, dành hẳn một quyển cho nó. Đầu thế kỷ 12, triều Tống cho học trò quan thiên văn thi ba môn Tam thức. Từng có thời đây là môn thi.",
-   [
-    "kymon_zhwiki",
-    "kymon_seanchan"
-   ],
+   "GT",
+   "Vậy dấu vết thật ở đâu? Cát Hồng đời Tấn kể mình từng học sách độn giáp. Sử nhà Tuỳ liệt kê hơn 50 cuốn mang tên độn giáp, nay phần lớn đã mất. Sách binh pháp của Lý Thuyên đời Đường, khoảng năm 759, dành hẳn một quyển cho nó. Đầu thế kỷ 12, triều Tống cho học trò quan thiên văn thi ba môn Tam thức. Từng có thời đây là môn thi.",["kymon_zhwiki","kymon_seanchan"],
    {
     "svg": H.dongtg
    }
   ],
   [
-   "BC",
-   "Vì sao lại là chín ô? Bàn theo ô vuông Lạc thư: hàng trên 4, 9, 2; hàng giữa 3, 5, 7; hàng dưới 8, 1, 6. Cộng hàng ngang, dọc, chéo đều ra 15. Hình chín số kiểu này có trên bàn bói chôn trong mộ khoảng năm 165 trước Công nguyên. Tám ô ngoài ứng với tám hướng, ô giữa là chỗ đứng. Con số thật là đẹp. Đẹp thì chưa chắc biết chuyện ngày mai.",
-   [
-    "kymon_seanchan",
-    "kymon_mo"
-   ],
+   "GT",
+   "Vì sao lại là chín ô? Bàn theo ô vuông Lạc thư: hàng trên 4, 9, 2; hàng giữa 3, 5, 7; hàng dưới 8, 1, 6. Cộng hàng ngang, dọc, chéo đều ra 15. Hình chín số kiểu này có trên bàn bói chôn trong mộ khoảng năm 165 trước Công nguyên. Tám ô ngoài ứng với tám hướng, ô giữa là chỗ đứng. Con số thật là đẹp. Đẹp thì chưa chắc biết chuyện ngày mai.",["kymon_seanchan","kymon_mo"],
    {
     "svg": H.lacthu
    }
@@ -295,11 +279,8 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   ],
   [
-   "BC",
-   "Có ai chứng minh Kỳ Môn đoán trúng chưa? Sách, phần mềm, lớp học thì nhiều. Trong đó, người viết sử Kỳ Môn mà bài này dẫn lại đang bán dịch vụ dự báo và một công cụ máy tính. Ông thẳng thắn về truyền thuyết, nhưng không đưa ra thống kê trúng trật nào. Khi người bán không có số, người mua nên hỏi số. Không có số thì coi như chưa biết.",
-   [
-    "kymon_seanchan"
-   ]
+   "GT",
+   "Có ai chứng minh Kỳ Môn đoán trúng chưa? Sách, phần mềm, lớp học thì nhiều. Trong đó, người viết sử Kỳ Môn mà bài này dẫn lại đang bán dịch vụ dự báo và một công cụ máy tính. Ông thẳng thắn về truyền thuyết, nhưng không đưa ra thống kê trúng trật nào. Khi người bán không có số, người mua nên hỏi số. Không có số thì coi như chưa biết.",["kymon_seanchan"]
   ],
   [
    "GT",
@@ -419,11 +400,8 @@ window.BAI=(window.BAI||[]).concat([{
    "Ba cửa tốt là Khai, Hưu, Sinh; ba cửa xấu là Tử, Kinh, Thương.",["kymon_sg","kymon_bili","kymon_zhwiki"]
   ],
   [
-   "BC",
-   "Không có chứng cứ nối Gia Cát Lượng với sách Kỳ Môn mang tên ông.",
-   [
-    "kymon_seanchan"
-   ]
+   "GT",
+   "Không có chứng cứ nối Gia Cát Lượng với sách Kỳ Môn mang tên ông.",["kymon_seanchan"]
   ],
   [
    "BC",

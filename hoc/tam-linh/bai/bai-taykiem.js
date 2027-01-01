@@ -503,7 +503,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Chiêm tinh hứa rằng vị trí sao lúc sinh gắn với tính nết và đời người.",["taykiem_car","taykiem_smi","taykiem_hor"]
+    "Chiêm tinh hứa rằng vị trí sao lúc sinh gắn với tính nết và đời người.",["taykiem_ptol","taykiem_car","taykiem_smi","taykiem_hor"]
    ],
    [
     "GT",

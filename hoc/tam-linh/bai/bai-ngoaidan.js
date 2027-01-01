@@ -348,10 +348,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Hôm nay ở Việt Nam còn gì đáng lo? Còn. Tháng 4 năm 2024, Bệnh viện Nhi trung ương điều trị một bé 3 tuổi bị động kinh. Gia đình cho uống viên thuốc nam không rõ nguồn gốc. Chì trong máu bé trên 100 microgam mỗi decilit, trong khi mức chấp nhận là dưới 10. Bố mẹ bé không tìm bất tử. Họ chỉ muốn con hết co giật. Kể chuyện này không để trách ai. Để bạn nhớ hỏi một câu: trong viên này có gì, ai kiểm?",
-   [
-    "ngoaidan_tre"
-   ],
+   "Hôm nay ở Việt Nam còn gì đáng lo? Còn. Tháng 4 năm 2024, Bệnh viện Nhi trung ương điều trị một bé 3 tuổi bị động kinh. Gia đình cho uống viên thuốc nam không rõ nguồn gốc. Chì trong máu bé trên 100 microgam mỗi decilit, trong khi mức chấp nhận là dưới 10. Bố mẹ bé không tìm bất tử. Họ chỉ muốn con hết co giật. Kể chuyện này không để trách ai. Để bạn nhớ hỏi một câu: trong viên này có gì, ai kiểm?",["ngoaidan_cam","ngoaidan_tre"],
    {
     "svg": H.chi100
    }
@@ -469,10 +466,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ngộ độc chì do thuốc không rõ nguồn gốc vẫn xảy ra ở Việt Nam năm 2024.",
-   [
-    "ngoaidan_tre"
-   ]
+   "Ngộ độc chì do thuốc không rõ nguồn gốc vẫn xảy ra ở Việt Nam năm 2024.",["ngoaidan_cam","ngoaidan_tre"]
   ]
  ],
  "vd": [

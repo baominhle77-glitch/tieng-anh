@@ -15,3 +15,4 @@ hieunghia_ongdao:{"t":"Nguyễn Xuân Hậu. Các Ông Đạo khai lập Phật 
 hieunghia_kinhsach:{"t":"Nguyễn Xuân Hậu. Tìm hiểu đặc điểm kinh sách, giáo lý Phật giáo Hiếu Nghĩa Tà Lơn ở Đồng bằng sông Cửu Long. Nghiên cứu Tôn giáo số 11, 2018. Đã đọc tóm tắt.","u":"https://vjol.info.vn/rsr/article/view/51066"}
 });
 Object.assign(window.NGUON,{"hieunghia_vnp":{"t":"VietnamPlus (2019). 40 năm chiến thắng chế độ Pol Pot: chứng tích đau thương. Đã đối chiếu: 18 tới 30/4/1978, 3.157 người, hơn 800 người ở chùa Tam Bửu, chùa Phi Lai, nhà mồ.","u":"https://www.vietnamplus.vn/40-nam-chien-thang-che-do-pol-pot-chung-tich-dau-thuong-post545289.vnp"}});
+Object.assign(window.NGUON,{"hieunghia_agiang":{"t":"Cổng thông tin tỉnh An Giang. Trang về khu di tích nhà mồ Ba Chúc: 3.157 người bị giết. Đã đọc.","u":"https://angiang.gov.vn/en/deputy-prime-minister-pham-thi-thanh-tra-visited-ba-chuc-mass-grave-historical-site-and-conducted-survey-oc-eo-ba-relic-site"}});

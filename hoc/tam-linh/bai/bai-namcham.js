@@ -287,10 +287,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Trong nhà có gì phải sợ? Trẻ nuốt. Tháng 11 năm 2026, báo ghi một bé 26 tháng ở Quảng Ninh nuốt ba viên nam châm nhỏ dính vào nhau. Bác sĩ Nguyễn Kim Hiếu giải thích: khác với đồng xu có thể trôi ra ngoài, nhiều viên nam châm hút nhau qua thành ruột, kẹp ruột ở giữa, có thể gây thủng và viêm phúc mạc. Nghi nuốt từ hai viên trở lên thì đi viện ngay, đừng đợi đi ngoài. Đây là chỗ nam châm làm được đúng điều người ta quảng cáo: hút xuyên qua cơ thể.",
-   [
-    "namcham_caf"
-   ],
+   "Trong nhà có gì phải sợ? Trẻ nuốt. Tháng 11 năm 2026, báo ghi một bé 26 tháng ở Quảng Ninh nuốt ba viên nam châm nhỏ dính vào nhau. Bác sĩ Nguyễn Kim Hiếu giải thích: khác với đồng xu có thể trôi ra ngoài, nhiều viên nam châm hút nhau qua thành ruột, kẹp ruột ở giữa, có thể gây thủng. Một nghiên cứu năm 2024 theo 88 em nuốt nhiều viên: 44 trong 100 em bị thủng. Nghi nuốt từ hai viên trở lên thì đi viện ngay, đừng đợi đi ngoài. Đây là chỗ nam châm làm được đúng điều người ta quảng cáo: hút xuyên qua cơ thể.",["namcham_nuot","namcham_caf"],
    {
     "svg": H.nuot
    }
@@ -416,10 +413,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Trẻ nuốt nhiều viên nam châm nhỏ là cấp cứu.",
-   [
-    "namcham_caf"
-   ]
+   "Trẻ nuốt nhiều viên nam châm nhỏ là cấp cứu.",["namcham_nuot","namcham_caf"]
   ]
  ],
  "vd": [

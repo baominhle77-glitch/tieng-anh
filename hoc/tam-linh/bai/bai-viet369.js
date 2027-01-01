@@ -21,7 +21,7 @@ window.BAI=(window.BAI||[]).concat([{"id":"tlp9","mon":"17","nhom":"Manifest và
 "tukho":[["369","viết điều muốn 3, 6, 9 lần ba buổi","chép bài ba cữ"],["Câu trích ma","lời gán cho người nổi tiếng mà không có nguồn","“Einstein nói” trên ảnh hoa sen"],["Thần số học","gán ý nghĩa cho con số","số 8 là phát"],["Ám ảnh cưỡng chế","bệnh khiến người ta phải lặp, phải đếm để đỡ lo","rửa tay mãi chưa thấy sạch"],["Nghi thức","việc nhỏ làm đều theo cùng một kiểu","pha ấm trà trước khi ngồi viết"],["Nếu–thì","câu định sẵn: gặp A thì làm B","trời mưa thì đi xe buýt"]],
 "y":[["BC","Viết một câu 3 lần sáng, 6 lần chiều, 9 lần tối.",["viet369_zr","viet369_rf"]],
 ["BC","Karin Yee đặt ra; Clark Kegley làm nổi trên TikTok năm 2020.",["viet369_zr"]],
-["BC","Câu trích gán cho Tesla chưa có nguồn chắc chắn.",["viet369_mf"]],
+["GT","Câu trích gán cho Tesla chưa có nguồn chắc chắn.",["viet369_mf"]],
 ["GT","Phần có ích có lẽ là chọn một điều và được nhắc ba lần một ngày.",["viet369_or"]],
 ["GT","Đổi ruột thành ba dòng, sáu phút, chín chữ thì buổi viết dẫn tới việc làm.",["viet369_mc"]]],
 "vd":[{"t":"Chị Thu chép “Tôi có 100 triệu” đủ 33 ngày, hết nửa cuốn vở của con. Con hỏi: “Mẹ bị cô phạt hả?” Chị cười, lật trang mới, viết ba dòng: muốn bán thêm bánh, vướng là không ai biết, nếu ngại đăng thì nhờ con chụp. Tuần đó thêm sáu hộp. Chuyện dựng để học.","n":["viet369_mc"]},{"t":"Ca khó. Huy làm 369 cho kỳ thi bằng lái, và đậu. Huy bảo linh. Nhưng Huy cũng tập xe mỗi chiều. Muốn biết cây bút góp bao nhiêu thì khó, vì hai thứ đi chung. Cứ giữ cả hai cũng được, miễn đừng khuyên em mình “khỏi tập, chép là đậu”. Chuyện dựng để học.","n":["viet369_zr"]}],

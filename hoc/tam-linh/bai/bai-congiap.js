@@ -408,7 +408,7 @@ window.BAI=(window.BAI||[]).concat([{
    "28 trạm sao theo vòng trăng 27,32 ngày, chia cho bốn con thú.",["congiap_xuj","congiap_tu"]
   ],
   [
-   "BC",
+   "GT",
    "12 con giáp dựa trên vòng gần 12 năm của Sao Mộc.",["congiap_ngz","congiap_thaitue"]
   ],
   [
