@@ -7,3 +7,6 @@ capsac_ttx:{"t":"VietnamPlus, TTXVN. Đặc sắc lễ cấp sắc 12 đèn, di 
 capsac_wiki:{"t":"Wikipedia tiếng Việt. Lễ cấp sắc. Đã đọc toàn trang.","u":"https://vi.wikipedia.org/wiki/L%E1%BB%85_c%E1%BA%A5p_s%E1%BA%AFc"},
 capsac_daogiao:{"t":"Wikipedia. Yao Taoism, dẫn sách của Eli Alberts (2006) và Ralph Litzinger (2000). Đã đọc phần giáo sĩ và xã hội.","u":"https://en.wikipedia.org/wiki/Yao_Taoism"}
 });
+Object.assign(window.NGUON,{"capsac_yao":{"t":"Yao Dao Project, Đại học Hong Kong. Daoism among the Yao: mọi con trai đều được phong làm thầy trong lễ trưởng thành. Bản tóm của công cụ đọc web.","u":"https://yaodao.hku.hk/?p=68"}});
+Object.assign(window.NGUON,{"capsac_est":{"t":"Estévez, J. (2024). Bài về nghi lễ của người Lanten, một nhóm Dao ở Lào. De Gruyter, kho Đại học Hong Kong: mọi trai trẻ đều qua lễ, chừng một phần mười thành thầy làm nghề. Bản tóm của công cụ đọc web.","u":"https://hub.hku.hk/bitstream/10722/360532/1/content.pdf"}});
+Object.assign(window.NGUON,{"capsac_son":{"t":"Trần Hữu Sơn (2025). Lễ cấp sắc (độ giới) của dân tộc Dao. Nghiên cứu Tôn giáo số 1: có tên âm để chết về với tổ tiên, và phải thề trước đàn thờ. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/rsr/article/download/126470/103803"}});

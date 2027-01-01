@@ -10,3 +10,5 @@ kymon_lien:{"t":"Đàm Liên, Tìm hiểu văn hoá phương Đông: Kỳ Môn �
 kymon_golf:{"t":"Damisch và cộng sự, 2010, thí nghiệm bóng golf may mắn; số liệu theo bài làm lại của Calin-Jageman và Caldwell, 2014. Đã đọc các phần chính.","u":"https://econtent.hogrefe.com/doi/full/10.1027/1864-9335/a000190"},
 kymon_lam:{"t":"Calin-Jageman, Caldwell 2014, trang tổng hợp các nghiên cứu làm lại của FORRT. Đã đọc.","u":"https://forrt.org/flora-replication-atlas/doi/10.1177/0956797610372631/"}
 });
+Object.assign(window.NGUON,{"kymon_ho":{"t":"Ho Peng Yoke (2003). Chinese Mathematical Astrology. Kỳ Môn dùng nhiều nhất cho việc quân; bàn có đĩa đất, đĩa trời, chín sao, tám cửa. Bản tóm của công cụ đọc web.","u":"https://issuu.com/cavalheiro/docs/chinese"}});
+Object.assign(window.NGUON,{"kymon_sg":{"t":"Mystery Gates. Tài liệu của thư viện lịch pháp stem-branch, dẫn sách Độn Giáp Diễn Nghĩa và Ho Peng Yoke: các lớp của bàn, nghĩa từng cửa. Bản tóm của công cụ đọc web.","u":"https://h4x0r.github.io/stem-branch/mystery-gates"}});

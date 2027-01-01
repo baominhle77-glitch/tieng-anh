@@ -179,17 +179,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Tục này có từ bao giờ? Sách Đạo giáo gán nó cho đời Tấn, khoảng thế kỷ 3. Đó là lời kể của sách chứ chưa phải vật khảo cổ. Nó sống qua nhiều biến động, tới nay vẫn thấy ở chùa miếu khắp Đông Á và Đông Nam Á. Một học giả đã gom tới 420 bộ xăm khác nhau, chia thành 24 nhóm lớn. Vậy nên hỏi “lá số 5 nghĩa là gì” thì phải hỏi thêm: của bộ nào?",
-   [
-    "xinxam_kau"
-   ]
+   "Tục này có từ bao giờ? Chưa ai chắc. Có người cho là từ đời Hán, có sách gán cho đời Tấn, nhưng đó là lời kể chứ chưa phải vật khảo cổ. Tới đời Đường thì đã có những bộ thơ xăm. Mỗi đền dùng một bộ riêng, thường từ 60 tới 100 bài. Vậy nên hỏi “lá số 5 nghĩa là gì” thì phải hỏi thêm: của bộ nào?",["xinxam_choi","xinxam_hor","xinxam_kau"]
   ],
   [
    "BC",
-   "Nước khác có không? Có. Người Hoa gọi là cầu thiêm. Thái Lan gọi là siêm si, theo chân người Hoa sang. Nhật có omikuji, tờ giấy nhỏ rút ở đền chùa, quẻ xấu thì buộc lại ở đó rồi về. Mỹ cũng từng mê: năm 1915 có bộ đồ chơi 78 thẻ mang tên Chi Chi. Cùng một ống tre, chỗ là nghi lễ, chỗ là trò trong phòng khách.",
-   [
-    "xinxam_kau"
-   ]
+   "Nước khác có không? Có. Người Hoa gọi là cầu thiêm. Thái Lan gọi là siêm si, theo chân người Hoa sang. Nhật có omikuji, tờ giấy nhỏ rút ở đền chùa, quẻ xấu thì buộc lại ở đó rồi về. Mỹ cũng từng mê: năm 1915 có bộ đồ chơi 78 thẻ mang tên Chi Chi. Cùng một ống tre, chỗ là nghi lễ, chỗ là trò trong phòng khách.",["xinxam_sora","xinxam_kau"]
   ],
   [
    "BC",
@@ -551,10 +545,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Hồng Kông có hồ sơ số thẻ từng năm, năm nào tốt, năm nào xấu.",
-    [
-     "xinxam_hk"
-    ]
+    "Hồng Kông có hồ sơ số thẻ từng năm, năm nào tốt, năm nào xấu.",["xinxam_rth","xinxam_scm","xinxam_hk"]
    ],
    [
     "BC",

@@ -22,3 +22,5 @@ causieu_sciam:{"t":"Buddhist Ceremonial Release of Captive Birds May Harm Wildli
 causieu_pswiki:{"t":"Life release (phóng sinh), Wikipedia tiếng Anh. Đã đọc.","u":"https://en.wikipedia.org/wiki/Life_release"},
 causieu_scmp:{"t":"Hong Kong Buddhists' release of animals into wild needs regulating, South China Morning Post. Đã đọc phần đầu bài.","u":"https://www.scmp.com/lifestyle/article/1944582/hong-kong-buddhists-release-animals-wild-needs-regulating-kadoorie-farm"}
 });
+Object.assign(window.NGUON,{"causieu_pv":{"t":"Chuyện ngạ quỷ 2.2, mẹ của Xá Lợi Phất, bản dịch Kiribathgoda Gnananda. Bản tóm của công cụ đọc web.","u":"https://daily.readingfaithfully.org/pv-2-2-sariputtatherassa-matu-sutta-sariputta-bhantes-mother/"}});
+Object.assign(window.NGUON,{"causieu_shiu":{"t":"Shiu, H., & Stokes, L. (2008). Buddhist Animal Release Practices. Ghi chép sớm nhất ở sách Liệt Tử, sư Trí Khải đào ao phóng sinh thế kỷ 6. Bản tóm của công cụ đọc web.","u":"https://Www.Gwern.net/doc/philosophy/ethics/2008-shiu.pdf"}});

@@ -161,10 +161,7 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Thập thần là mười ông thần à? Không, là mười tên quan hệ. Lấy can ngày làm mình, rồi hỏi mỗi chữ khác: cùng hành với tôi, tôi sinh ra nó, tôi khắc nó, nó khắc tôi, hay nó sinh ra tôi. Có năm câu trả lời, giống năm vai quanh một người: anh em, đứa con, món tiền, ông sếp, bà mẹ. Cả môn đọc bát tự xây trên năm vai này.",
-   [
-    "battudoc_wiki"
-   ],
+   "Thập thần là mười ông thần à? Không, là mười tên quan hệ. Lấy can ngày làm mình, rồi hỏi mỗi chữ khác: cùng hành với tôi, tôi sinh ra nó, tôi khắc nó, nó khắc tôi, hay nó sinh ra tôi. Có năm câu trả lời, giống năm vai quanh một người: anh em, đứa con, món tiền, ông sếp, bà mẹ. Cả môn đọc bát tự xây trên năm vai này.",["battudoc_chan","battudoc_mini","battudoc_wiki"],
    {
     "svg": H.namvai
    }
@@ -290,10 +287,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao nghe thầy nói cứ thấy trúng? Năm 1948, nhà tâm lý Forer phát cho 39 sinh viên bản nhận xét tính cách. Các em chấm độ đúng trung bình 4,30 trên 5. Thật ra cả lớp nhận cùng một bản, chép từ sách chiêm tinh bán ở sạp. Lời mơ hồ, khen nhiều, lại tưởng viết riêng cho mình thì rất dễ gật. “Ngoài cứng trong mềm” là câu kiểu đó.",
-   [
-    "battudoc_forer"
-   ],
+   "Sao nghe thầy nói cứ thấy trúng? Năm 1948, nhà tâm lý Forer phát cho 39 sinh viên bản nhận xét tính cách. Các em chấm độ đúng trung bình khoảng 4,3 trên 5. Thật ra cả lớp nhận cùng một bản, chép từ sách chiêm tinh bán ở sạp. Lời mơ hồ, khen nhiều, lại tưởng viết riêng cho mình thì rất dễ gật. “Ngoài cứng trong mềm” là câu kiểu đó.",["battudoc_for","battudoc_forer"],
    {
     "svg": H.forer
    }
@@ -425,10 +419,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Mười thần sinh ra từ năm quan hệ ngũ hành nhân hai theo âm dương.",
-   [
-    "battudoc_wiki"
-   ]
+   "Mười thần sinh ra từ năm quan hệ ngũ hành nhân hai theo âm dương.",["battudoc_chan","battudoc_mini","battudoc_wiki"]
   ],
   [
    "BC",
@@ -447,10 +438,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "39 sinh viên cùng chấm 4,30 trên 5 cho một bản nhận xét giống hệt nhau.",
-   [
-    "battudoc_forer"
-   ]
+   "39 sinh viên chấm trung bình 4,3 trên 5 cho một bản nhận xét giống hệt nhau.",["battudoc_for","battudoc_forer"]
   ],
   [
    "BC",
@@ -579,10 +567,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Lời mơ hồ và khen nhiều dễ được cho là đúng.",
-    [
-     "battudoc_forer"
-    ]
+    "Lời mơ hồ và khen nhiều dễ được cho là đúng.",["battudoc_for","battudoc_forer"]
    ]
   ],
   "chuoi": [

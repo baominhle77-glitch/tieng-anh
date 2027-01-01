@@ -9,3 +9,4 @@ bennuoc_vnb:{"t":"VnBusiness. Nét đẹp văn hóa trong lễ cúng bến nư�
 bennuoc_wiki:{"t":"Wikipedia. Rade people. Đã đọc phần họ mẹ, nhà dài và lễ nhà mới.","u":"https://en.wikipedia.org/wiki/Rade_people"},
 bennuoc_wikivi:{"t":"Wikipedia tiếng Việt. Người Ê Đê. Đã đọc phần dân số, tôn giáo, nhà cửa.","u":"https://vi.wikipedia.org/wiki/Ng%C6%B0%E1%BB%9Di_%C3%8A_%C4%90%C3%AA"}
 });
+Object.assign(window.NGUON,{"bennuoc_n53":{"t":"Tổng cục Thống kê (2020). Đặc trưng 53 dân tộc thiểu số Việt Nam năm 2019: người Ê Đê 398.671. Bản tóm của công cụ đọc web.","u":"https://www.nso.gov.vn/wp-content/uploads/2020/07/Dac-trung-53-dan-toc-thieu-so-2019_ban-in.pdf"}});

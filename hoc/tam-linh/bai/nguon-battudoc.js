@@ -10,3 +10,4 @@ battudoc_forer:{"t":"Barnum effect. Wikipedia tiếng Anh, phần thí nghiệm 
 battudoc_may:{"t":"Nghiên cứu thử bát tự với mô hình ngôn ngữ trên bộ câu hỏi Celebrity 50. arXiv 2510.23337, 2025, bản chưa bình duyệt. Đã đọc các phần chính.","u":"https://arxiv.org/pdf/2510.23337v1"},
 battudoc_geng:{"t":"Geng Li, Fate Calculation Experts: Diviners Seeking Legitimation in Contemporary China. Berghahn Books. Đã đọc phần mở đầu.","u":"https://mail.berghahnbooks.com/downloads/intros/LiFate_intro.pdf"}
 });
+Object.assign(window.NGUON,{"battudoc_for":{"t":"Forer, B. R. (1949). The fallacy of personal validation. Bài gốc: 39 sinh viên, điểm trung bình khoảng 4,3 trên 5, lời nhận xét lấy phần lớn từ sách chiêm tinh bán ở sạp báo. Bản tóm của công cụ đọc web.","u":"https://raggeduniversity.co.uk/wp-content/uploads/2025/01/10.1037_h0059240.pdf"}});

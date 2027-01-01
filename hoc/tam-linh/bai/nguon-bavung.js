@@ -13,3 +13,9 @@ bavung_akker:{"t":"Van den Akker, Time, History and Ritual in a K’iche’ Comm
 bavung_rojas:{"t":"Rojas, Casting maize seeds in an Ayöök community, Ancient Mesoamerica, 2016. Đã đọc phần tóm tắt.","u":"https://doi.org/10.1017/s0956536116000304"},
 bavung_borgia:{"t":"Wikipedia tiếng Anh, Codex Borgia. Đã đọc phần mô tả.","u":"https://en.wikipedia.org/wiki/Codex_Borgia"}
 });
+Object.assign(window.NGUON,{"bavung_rub":{"t":"Rubin Museum, Wrathful Tantric Imagery at the Seat of the Tibetan State Oracle. Bản tóm của công cụ đọc web.","u":"https://rubinmuseum.org/projecthimalayanart/essays/nechung-monastery-murals/"}});
+Object.assign(window.NGUON,{"bavung_rota":{"t":"Rotary News, Ask the parrot, phóng sự về thầy vẹt ở Tamil Nadu. Bản tóm của công cụ đọc web.","u":"https://rotarynewsonline.org/ask-the-parrot/"}});
+Object.assign(window.NGUON,{"bavung_fede":{"t":"The Federal, Nadi astrology: the dramatic art of fate. Bản tóm của công cụ đọc web.","u":"https://thefederal.com/the-eighth-column/nadi-astrology-the-dramatic-art-of-fate"}});
+Object.assign(window.NGUON,{"bavung_shya":{"t":"Shyamasundara Dasa, người học nghề kể lại một buổi Ashtamangala Deva Prashna ông dự. Bản tóm của công cụ đọc web.","u":"https://www.shyamasundaradasa.com/jyotish/resources/articles/adp/ashtamangala_deva_prasna_3.html"}});
+Object.assign(window.NGUON,{"bavung_spra":{"t":"Šprajc, Inomata, Aveni, Origins of Mesoamerican astronomy and calendar, Science Advances 9, 2023. Bản tóm của công cụ đọc web.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9821873/"}});
+Object.assign(window.NGUON,{"bavung_nmai":{"t":"Bảo tàng Quốc gia Người da đỏ châu Mỹ, Smithsonian: nghĩa các ngày trong lịch thiêng Maya. Bản tóm của công cụ đọc web.","u":"https://maya.nmai.si.edu/sites/default/files/resources/The%20Meaning%20of%20the%20Days%20in%20the%20Maya%20Sacred%20Calendar.pdf"}});

@@ -11,3 +11,5 @@ shaman_holm:{"t":"Holm, D. (2019). Literate Shamanism: The Priests Called Then a
 shaman_xo:{"t":"How shamans were persecuted in the Soviet Union. Gateway to Russia. Đã đọc cả bài.","u":"https://www.gw2ru.com/history/1906-how-shamans-were-persecuted"},
 shaman_npr:{"t":"Shamanism endures in both Koreas, but in the North, shamans risk arrest or worse. NPR, 8/5/2021. Đã đọc cả bài.","u":"https://www.npr.org/2021/05/08/973254913/shamanism-endures-in-both-koreas-but-in-the-north-shamans-risk-arrest-or-worse"}
 });
+Object.assign(window.NGUON,{"shaman_ou":{"t":"Đại học Mở Anh, OpenLearn. Bài học về tranh “shaman Tungus” của Witsen năm 1692, dẫn Znamenski (2007): chữ gốc Evenki, móng vuốt do người châu Âu vẽ. Bản tóm của công cụ đọc web.","u":"https://www.open.edu/openlearn/history-the-arts/who-gets-be-human-religion-colonial-histories-and-indigenous-resistance/content-section-3.1"}});
+Object.assign(window.NGUON,{"shaman_hut":{"t":"Hutton, R. Điểm sách Shamans Through Time, Times Higher Education: chưa có bằng chứng tốt rằng các shaman khắp nơi chung một bộ niềm tin. Bản tóm của công cụ đọc web.","u":"https://www.timeshighereducation.com/node/86197"}});

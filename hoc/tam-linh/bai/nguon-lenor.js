@@ -14,3 +14,4 @@ lenor_ts:{"t":"Introducing: Lenormand Cards, Tarotically Speaking. Đã đọc."
 lenor_laby:{"t":"An Introduction to Lenormand Cards, plus Lenormand Card Meaning List, Labyrinthos. Đã đọc bảng nghĩa.","u":"https://labyrinthos.co/blogs/learn-tarot-with-labyrinthos-academy/an-introduction-to-lenormand-cards-plus-lenormand-card-meaning-list"},
 lenor_giay:{"t":"Paper tools for broken hearts: fortune-telling with cards in France, c. 1803–1937, French History, 2023. Đã đọc tóm tắt.","u":"https://doi.org/10.1093/fh/crad043"}
 });
+Object.assign(window.NGUON,{"lenor_nap":{"t":"Fondation Napoléon. Tiểu sử Marie-Anne Lenormand: sinh ở Alençon năm 1772, học trường dòng, bị giam mấy lần, mất năm 1843, để lại 500.000 franc cho người cháu. Bản tóm của công cụ đọc web.","u":"https://www.napoleon.org/histoire-des-2-empires/biographies/lenormand-mlle-anne-marie-adelaide-1772-1843-la-devineresse-la-plus-celebre-de-lepoque/"}});

@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Có giờ nào, hướng nào ra khỏi nhà là dễ thành việc hơn không, và Khổng Minh có dùng phép này thật không?",
  "noi": "Thái Ất hỏi vận cả nước theo năm. Kỳ Môn thu nhỏ lại: giờ này, hướng kia, việc trước mắt.",
  "sau": "Bài sau học Lục Nhâm, môn thứ ba, chuyên hỏi từng việc cụ thể.",
- "tom": "Kỳ Môn Độn Giáp bày trời, đất, cửa và thần lên chín ô rồi chọn hướng, chọn giờ. Bài giải thích tên gọi, dạy đặt lớp đất cho một cục có sẵn đáp án, chỉ ba cửa tốt ba cửa xấu, gỡ chuyện Khổng Minh, rồi hỏi: tin mình đang gặp may có giúp làm tốt hơn không?",
+ "tom": "Kỳ Môn Độn Giáp bày trời, đất, cửa và thần lên chín ô rồi chọn hướng, chọn giờ. Bài giải thích tên gọi, dạy đặt lớp đất cho một cục có sẵn đáp án, và chỉ ba cửa tốt ba cửa xấu. Rồi bài gỡ chuyện Khổng Minh và hỏi: tin mình đang gặp may có giúp làm tốt hơn không?",
  "gap": [
   "Tên Kỳ Môn Độn Giáp nghĩa là ba chữ lạ, tám cửa, và chữ Giáp ẩn mình.",
   "Bàn Kỳ Môn có chín ô, xếp như ô vuông thần kỳ cộng hàng nào cũng 15.",
@@ -168,10 +168,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Môn này dùng để làm gì? Ngày xưa gắn với việc quân: đi hướng nào, giờ nào, đóng quân ở đâu. Ngày nay người ta hỏi chuyện làm ăn, ký hợp đồng, đi xa, tìm chỗ đặt bàn làm việc. Tuỳ câu hỏi mà nhìn lớp khác nhau: hỏi bệnh thì xem sao, hỏi đi lại hay tranh chấp thì xem cửa và thần. Một cái bàn, nhiều kiểu câu hỏi.",
-   [
-    "kymon_wiki"
-   ]
+   "Môn này dùng để làm gì? Ngày xưa gắn với việc quân: đi hướng nào, giờ nào, đóng quân ở đâu. Ngày nay người ta hỏi chuyện làm ăn, ký hợp đồng, đi xa, tìm chỗ đặt bàn làm việc. Tuỳ câu hỏi mà nhìn lớp khác nhau: hỏi bệnh thì xem sao, hỏi đi lại hay tranh chấp thì xem cửa và thần. Một cái bàn, nhiều kiểu câu hỏi.",["kymon_ho","kymon_wiki"]
   ],
   [
    "BC",
@@ -213,11 +210,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Trên chín ô có gì? Có bốn lớp chồng nhau như bốn tờ giấy bóng. Tờ dưới cùng là đất, đứng yên trong một cục. Tờ thứ hai là trời, mang chín sao. Tờ thứ ba là tám cửa, nói chuyện người. Tờ trên cùng là tám thần. Mỗi giờ, ba tờ trên xoay một kiểu. Người đọc nhìn một ô, thấy bốn lớp chữ, rồi ghép thành câu.",
-   [
-    "kymon_wiki",
-    "kymon_zhwiki"
-   ],
+   "Trên chín ô có gì? Có bốn lớp chồng nhau như bốn tờ giấy bóng. Tờ dưới cùng là đất, đứng yên trong một cục. Tờ thứ hai là trời, mang chín sao. Tờ thứ ba là tám cửa, nói chuyện người. Tờ trên cùng là tám thần. Mỗi giờ, ba tờ trên xoay một kiểu. Người đọc nhìn một ô, thấy bốn lớp chữ, rồi ghép thành câu.",["kymon_ho","kymon_sg","kymon_wiki","kymon_zhwiki"],
    {
     "svg": H.bonlop
    }
@@ -253,10 +246,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Tám cửa là những cửa nào? Tốt có ba: Khai là mở, Hưu là nghỉ, Sinh là sống. Xấu có ba: Tử là chết, Kinh là sợ, Thương là bị thương. Hai cửa còn lại ở giữa: Đỗ là đóng kín, Cảnh là phong cảnh. Người hỏi ký hợp đồng thì chọn hướng có cửa Khai. Người trốn nợ, kỳ lạ thay, sách lại khuyên cửa Đỗ, vì nó kín.",
-   [
-    "kymon_zhwiki"
-   ],
+   "Tám cửa là những cửa nào? Tốt có ba: Khai là mở, Hưu là nghỉ, Sinh là sống. Xấu có ba: Tử là chết, Kinh là sợ, Thương là bị thương. Hai cửa còn lại ở giữa: Đỗ là đóng kín, Cảnh là phong cảnh. Người hỏi ký hợp đồng thì chọn hướng có cửa Khai. Người trốn nợ, kỳ lạ thay, sách lại khuyên cửa Đỗ, vì nó kín.",["kymon_sg","kymon_bili","kymon_zhwiki"],
    {
     "svg": H.tamcua
    }
@@ -422,18 +412,11 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Kỳ Môn có bốn lớp đất, trời, cửa, thần trên chín ô.",
-   [
-    "kymon_wiki",
-    "kymon_zhwiki"
-   ]
+   "Kỳ Môn có bốn lớp đất, trời, cửa, thần trên chín ô.",["kymon_ho","kymon_sg","kymon_wiki","kymon_zhwiki"]
   ],
   [
    "BC",
-   "Ba cửa tốt là Khai, Hưu, Sinh; ba cửa xấu là Tử, Kinh, Thương.",
-   [
-    "kymon_zhwiki"
-   ]
+   "Ba cửa tốt là Khai, Hưu, Sinh; ba cửa xấu là Tử, Kinh, Thương.",["kymon_sg","kymon_bili","kymon_zhwiki"]
   ],
   [
    "BC",
@@ -554,10 +537,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Tám cửa có ba tốt, ba xấu, hai trung bình.",
-    [
-     "kymon_zhwiki"
-    ]
+    "Tám cửa có ba tốt, ba xấu, hai trung bình.",["kymon_sg","kymon_bili","kymon_zhwiki"]
    ],
    [
     "BC",

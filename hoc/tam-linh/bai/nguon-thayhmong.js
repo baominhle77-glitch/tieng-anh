@@ -7,3 +7,6 @@ thayhmong_tucle:{"t":"Wikipedia tiếng Anh. Hmong customs and culture. Đã đ�
 thayhmong_tet:{"t":"Wikipedia tiếng Việt. Người H'Mông. Đã đọc phần đón Tết ở Việt Nam.","u":"https://vi.wikipedia.org/wiki/Ng%C6%B0%E1%BB%9Di_H%27M%C3%B4ng"},
 thayhmong_khen:{"t":"Wikipedia tiếng Anh. Lusheng (qeej). Đã đọc phần dùng trong tang lễ.","u":"https://en.wikipedia.org/wiki/Qeej"}
 });
+Object.assign(window.NGUON,{"thayhmong_conq":{"t":"Dwight Conquergood và Paja Thao, I Am a Shaman: A Hmong Life Story, Đại học Minnesota, 1989. Bản tóm của công cụ đọc web.","u":"https://core.ac.uk/download/228206195.pdf"}});
+Object.assign(window.NGUON,{"thayhmong_carl":{"t":"Carleton College, Religions in Minnesota: một buổi ua neeb được chép lại. Bản tóm của công cụ đọc web.","u":"https://religionsmn.carleton.edu/exhibits/show/hmong-religiosity/hmong-rituals-birth-marriage-d/ua-neeb--healing-via-the-spiri"}});
+Object.assign(window.NGUON,{"thayhmong_falk":{"t":"Catherine Falk, Hmong Instructions to the Dead, phần 2: lời của chiếc khèn, Asian Folklore Studies 63, 2004. Bản tóm của công cụ đọc web.","u":"https://asianethnology.org/article/504/download"}});

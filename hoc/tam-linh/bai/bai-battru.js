@@ -187,10 +187,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ai nghĩ ra môn này? Sách thường kể Lý Hư Trung, sống khoảng 761–813 đời Đường, xem mệnh bằng ba trụ năm, tháng, ngày. Sang đời Tống, Từ Tử Bình thêm trụ giờ, thành bốn trụ tám chữ. Vì thế nhiều thầy gọi đây là phép Tử Bình. Riêng việc ghi ngày bằng can chi thì cổ hơn nhiều: đã có trên xương bói đời Thương.",
-   [
-    "battru_wiki"
-   ]
+   "Ai nghĩ ra môn này? Sách thường kể Lý Hư Trung, sống khoảng 761–813 đời Đường, xem mệnh bằng ba trụ năm, tháng, ngày. Sang đời Tống, Từ Tử Bình lấy can của ngày sinh làm trung tâm, lối xem bốn trụ tám chữ thành hình. Vì thế nhiều thầy gọi đây là phép Tử Bình. Riêng việc ghi ngày bằng can chi thì cổ hơn nhiều: đã có trên xương bói đời Thương.",["battru_hkz","battru_hku","battru_wiki"]
   ],
   [
    "BC",
@@ -297,10 +294,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vì sao phải hỏi nơi sinh và năm sinh? Đồng hồ miền Nam từng chạy khác. Từ 1/1/1960 tới 12/6/1975, Sài Gòn dùng giờ sớm hơn Hà Nội một tiếng. Giấy khai sinh ghi 9 giờ 30 sáng 20/8/1965 ở Sài Gòn thì theo giờ bây giờ là 8 giờ 30. Trụ giờ đổi từ Quý Tỵ về Nhâm Thìn. Nhiều cô bác xem cả đời bằng một lá số lệch.",
-   [
-    "battru_mui"
-   ],
+   "Vì sao phải hỏi nơi sinh và năm sinh? Đồng hồ miền Nam từng chạy khác. Từ 1/1/1960 tới 12/6/1975, Sài Gòn dùng giờ sớm hơn Hà Nội một tiếng. Giấy khai sinh ghi 9 giờ 30 sáng 20/8/1965 ở Sài Gòn thì theo giờ bây giờ là 8 giờ 30. Trụ giờ đổi từ Quý Tỵ về Nhâm Thìn. Nhiều cô bác xem cả đời bằng một lá số lệch.",["battru_tz","battru_mui"],
    {
     "svg": H.muigio
    }
@@ -475,17 +469,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Miền Nam dùng giờ sớm hơn một tiếng từ 1/1/1960 tới 12/6/1975.",
-   [
-    "battru_mui"
-   ]
+   "Miền Nam dùng giờ sớm hơn một tiếng từ 1/1/1960 tới 12/6/1975.",["battru_tz","battru_mui"]
   ],
   [
    "BC",
-   "Theo truyền thống, Từ Tử Bình thêm trụ giờ vào lối xem ba trụ.",
-   [
-    "battru_wiki"
-   ]
+   "Theo truyền thống, Từ Tử Bình là người lấy can của ngày sinh làm trung tâm.",["battru_hkz","battru_wiki"]
   ],
   [
    "BC",

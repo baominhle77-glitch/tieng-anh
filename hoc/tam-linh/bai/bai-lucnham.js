@@ -157,17 +157,11 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Lục Nhâm nghĩa là gì? Nhâm là can thứ chín, thuộc nước. Trong vòng 60 cặp can chi, chữ Nhâm hiện ra sáu lần: Nhâm Thân, Nhâm Ngọ, Nhâm Thìn, Nhâm Dần, Nhâm Tý, Nhâm Tuất. Sáu lần Nhâm nên gọi Lục Nhâm. Môn này có từ cuối thời Chiến Quốc, ban đầu lo việc quân, sau lan ra hỏi bệnh, cưới xin, sinh nở, đi xa, tìm kẻ trộm, đoán mưa nắng.",
-   [
-    "lucnham_wiki"
-   ]
+   "Lục Nhâm nghĩa là gì? Nhâm là can thứ chín, thuộc nước. Trong vòng 60 cặp can chi, chữ Nhâm hiện ra sáu lần: Nhâm Thân, Nhâm Ngọ, Nhâm Thìn, Nhâm Dần, Nhâm Tý, Nhâm Tuất. Sáu lần Nhâm nên gọi Lục Nhâm. Dấu vết sớm nhất còn lại là một bàn bói trong mộ khoảng năm 165 trước Công nguyên. Người ta dùng nó hỏi bệnh, cưới xin, sinh nở, đi xa, tìm kẻ trộm, đoán mưa nắng.",["lucnham_sdl","lucnham_dlr","lucnham_wiki"]
   ],
   [
    "BC",
-   "Bàn Lục Nhâm trông thế nào? Hai lớp. Lớp dưới là đất, mười hai chi đứng yên quanh bốn phía như số trên mặt đồng hồ. Lớp trên là trời, cũng mười hai chi nhưng xoay được. Người ta còn giữ một bàn thời Lục triều, thế kỷ 3 tới 6, đế khắc 28 chòm sao và 36 con vật. Hỏi việc nghĩa là xoay lớp trên tới đúng chỗ rồi đọc chữ nào đè lên chữ nào.",
-   [
-    "lucnham_wiki"
-   ],
+   "Bàn Lục Nhâm trông thế nào? Hai lớp. Lớp dưới là đất, mười hai chi đứng yên quanh bốn phía như số trên mặt đồng hồ. Lớp trên là trời, cũng mười hai chi nhưng xoay được. Một bảo tàng ở Montréal còn giữ một bàn đồng thế kỷ 3 tới 7, khắc 28 chòm sao và 36 con vật. Hỏi việc nghĩa là xoay lớp trên tới đúng chỗ rồi đọc chữ nào đè lên chữ nào.",["lucnham_mba","lucnham_sdl","lucnham_wiki"],
    {
     "svg": H.ban
    }

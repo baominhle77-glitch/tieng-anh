@@ -9,3 +9,8 @@ ifa_oyo:{"t":"Owumi, Okewole, Ifa Therapeutic Practices among Yoruba People in O
 ifa_ebo:{"t":"Olaleye, Gbadamosi, Adekoya, Ebo (Sacrifice) in Ifa Religious Tradition of the Yoruba and Its Implications for Public Health, 2025. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.47679/makein.2025218"},
 ifa_mama:{"t":"Ogunnaike, Mamalawo?, Utambuzi, 2024. Đã đọc các phần chính trong bản đầy đủ.","u":"https://doi.org/10.36615/3zmy7732"}
 });
+Object.assign(window.NGUON,{"ifa_skin":{"t":"Stephen Skinner, Terrestrial Astrology: Divination by Geomancy, 1980, chương về Fa và Ifa, có dẫn khảo sát của William Bascom. Đã đọc đoạn bốc hạt, thứ tự vẽ, dây bói, bảng mười sáu dấu.","u":"https://archive.org/details/stephen-skinner-terrestrial-astrology-divination-by-geomancy"}});
+Object.assign(window.NGUON,{"ifa_dall":{"t":"Bảo tàng Nghệ thuật Dallas, chiếc dùi gõ Ifa bằng ngà (iro Ifa), trang Google Arts & Culture. Bản tóm của công cụ đọc web.","u":"https://artsandculture.google.com/asset/ifa-divination-tapper-iro-ifa/YAHyJI4Qg_B-rA"}});
+Object.assign(window.NGUON,{"ifa_agne":{"t":"Bảo tàng Agnes, Đại học Queen’s, Canada: khay bói opon ifa. Bản tóm của công cụ đọc web.","u":"https://agnes.queensu.ca/explore/collections/object/divination-tray-opon-ifa/"}});
+Object.assign(window.NGUON,{"ifa_smit":{"t":"Smithsonian Folklife, Introduction to Fa Divination of Benin. Bản tóm của công cụ đọc web.","u":"https://festival.si.edu/blog/introduction-to-fa-divination-of-benin"}});
+Object.assign(window.NGUON,{"ifa_pogo":{"t":"Pogoson và Akande, Ifa Divination Trays from Isale-Oyo, Cadernos de Estudos Africanos 21, 2011. Bản tóm của công cụ đọc web.","u":"https://www.redalyc.org/pdf/2930/293023454001.pdf"}});

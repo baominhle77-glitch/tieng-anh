@@ -16,3 +16,4 @@ khatsi_giadanh:{"t":"Ai đã và đang ủng hộ nhóm người giả danh tu s
 khatsi_daidoanket:{"t":"Vài nét về truyền thống khất thực trong đạo Phật, báo Đại Đoàn Kết. Đã đọc.","u":"https://daidoanket.vn/vai-net-ve-truyen-thong-khat-thuc-trong-dao-phat-10253074.html"},
 khatsi_mcleod:{"t":"Mark W. McLeod, The Way of the Mendicants, Journal of Vietnamese Studies, 2009. Đã đọc phần tóm tắt.","u":"https://doi.org/10.1525/vs.2009.4.2.69"}
 });
+Object.assign(window.NGUON,{"khatsi_bns":{"t":"Thích Minh Cang. Biên niên sử Hệ phái Khất sĩ Việt Nam. Thư viện Hoa Sen: tịnh xá lập năm 1965, đất do một Phật tử cúng, làm trụ sở giáo hội từ năm 1966, có tháp Ngọc Phật và phòng Tuệ Tĩnh Đường. Bản tóm của công cụ đọc web.","u":"https://thuvienhoasen.org/images/file/GxxrbGx62AgQAHUI/bien-nien-su-he-phai-khat-si-viet-nam-thich-minh-cang.pdf"}});

@@ -175,17 +175,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Khác bát tự, tử vi ở đâu? Bát tự cần ngày giờ sinh của một người. Thái Ất cần một năm, và lời đoán dành cho cả nước. Về sau có nhánh đem dùng cho mệnh từng người, nhưng việc chính vẫn là quân sự và các hiện tượng trời đất khác thường. Hai người cùng nước, cùng năm thì chung một lời đoán Thái Ất, dù một người đang cưới, một người đang có tang.",
-   [
-    "thaiat_wiki"
-   ]
+   "Khác bát tự, tử vi ở đâu? Bát tự cần ngày giờ sinh của một người. Thái Ất cần một năm, và lời đoán dành cho cả nước. Về sau có nhánh đem dùng cho mệnh từng người, nhưng việc chính vẫn là chuyện thịnh suy của triều đại. Hai người cùng nước, cùng năm thì chung một lời đoán Thái Ất, dù một người đang cưới, một người đang có tang.",["thaiat_hoi","thaiat_wiki"]
   ],
   [
    "BC",
-   "Có bằng chứng xưa nào không? Có. Năm 1977, khi mở rộng sân bay Phụ Dương, Trung Quốc, người ta đào trúng mộ Nhữ Âm hầu, niêm phong khoảng năm 165 trước Công nguyên. Trong mộ có những bàn bói cổ nhất từng tìm được: đĩa tròn 9,5 cm là trời, đặt trên đế vuông 13,5 cm là đất. Một chiếc có hình chín cung với chữ khắc về việc Thái Ất đi qua chín cung.",
-   [
-    "thaiat_mo"
-   ],
+   "Có bằng chứng xưa nào không? Có. Năm 1977, khi mở rộng sân bay Phụ Dương, Trung Quốc, người ta đào trúng mộ Nhữ Âm hầu, niêm phong khoảng năm 165 trước Công nguyên. Trong mộ có những bàn bói cổ nhất từng tìm được: đĩa tròn 9,5 cm là trời, đặt trên đế vuông 13,5 cm là đất. Một chiếc có hình chín cung với chữ khắc về việc Thái Ất đi qua chín cung.",["thaiat_kal","thaiat_sdl","thaiat_mo"],
    {
     "svg": H.banboi
    }
@@ -410,10 +404,7 @@ window.BAI=(window.BAI||[]).concat([{
  "y": [
   [
    "BC",
-   "Thái Ất dùng cho việc nước như trận mạc, thiên tượng lạ.",
-   [
-    "thaiat_wiki"
-   ]
+   "Thái Ất dùng xét việc nước, chuyện thịnh suy của triều đại.",["thaiat_hoi","thaiat_wiki"]
   ],
   [
    "BC",
@@ -424,10 +415,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Bàn bói cổ nhất tìm được có từ khoảng năm 165 trước Công nguyên.",
-   [
-    "thaiat_mo"
-   ]
+   "Bàn bói cổ nhất tìm được có từ khoảng năm 165 trước Công nguyên.",["thaiat_sdl","thaiat_kal","thaiat_mo"]
   ],
   [
    "BC",
@@ -555,11 +543,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Năm 1882 mất thành Hà Nội; năm 1954 thắng Điện Biên Phủ.",
-    [
-     "thaiat_hn",
-     "thaiat_dbp"
-    ]
+    "Năm 1882 mất thành Hà Nội; năm 1954 thắng Điện Biên Phủ.",["thaiat_htl","thaiat_ndb","thaiat_hn","thaiat_dbp"]
    ]
   ],
   "chuoi": [
