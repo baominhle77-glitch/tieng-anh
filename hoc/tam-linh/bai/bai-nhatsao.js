@@ -167,7 +167,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Thành chức quan thật à? Thật. Trong thế kỷ 7, triều đình lập một ty riêng với chức onmyōji, dịch nôm là thầy âm dương. Việc trong ngày của họ khá đời: giữ lịch, xem sao, chọn đất dời đô, bói trước việc lớn. Lương nhà nước, có phẩm hàm. Tưởng tượng một sở ở thành phố bạn có phòng Chọn Ngày, sáng chấm công, chiều họp giao ban về một ngôi sao chổi. Ngày ấy là chuyện nghiêm túc.",["nhatsao_onm","nhatsao_am"],
+   "Thành chức quan thật à? Thật. Trong thế kỷ 7, triều đình lập một ty riêng với chức onmyōji, dịch nôm là thầy âm dương. Việc trong ngày của họ khá đời: giữ lịch, xem sao, chọn đất dời đô, bói trước việc lớn. Lương nhà nước, có phẩm hàm. Tưởng tượng một sở ở thành phố bạn có phòng Chọn Ngày, sáng chấm công, chiều họp giao ban về một ngôi sao chổi. Ngày ấy là chuyện nghiêm túc.",["nhatsao_hay","nhatsao_onm","nhatsao_am"],
    {
     "svg": H.chucquan
    }
@@ -181,7 +181,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Tránh hướng xấu là sao? Quý tộc thời Heian tin mỗi mùa, mỗi giờ có một hướng dữ. Lỡ nhà mình nằm đúng hướng ấy thì tối không về thẳng, mà ghé ngủ nhờ nơi khác, sáng đi vòng lại. Có người vì thế mà vắng chầu, bỏ cả lời mời của người quyền thế. Mệt thì có mệt. Nhưng thử nghĩ: mai mốt cần một cớ không đi nhậu, câu “hôm nay hướng ấy xấu” nghe lịch sự hơn nhiều câu khác.",["nhatsao_gen","nhatsao_onm","nhatsao_am"],
+   "Tránh hướng xấu là sao? Quý tộc thời Heian tin mỗi mùa, mỗi giờ có một hướng dữ. Lỡ nhà mình nằm đúng hướng ấy thì tối không về thẳng, mà ghé ngủ nhờ nơi khác, sáng đi vòng lại. Có người vì thế mà vắng chầu, bỏ cả lời mời của người quyền thế. Mệt thì có mệt. Nhưng thử nghĩ: mai mốt cần một cớ không đi nhậu, câu “hôm nay hướng ấy xấu” nghe lịch sự hơn nhiều câu khác.",["nhatsao_hay","nhatsao_gen","nhatsao_onm","nhatsao_am"],
    {
     "svg": H.tranhhuong
    }

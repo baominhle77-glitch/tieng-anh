@@ -224,14 +224,14 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Lên chùa thì làm gì? Ở chùa Shwedagon tại Yangon, quanh tháp có tám góc, mỗi góc một tượng Phật nhỏ, sau lưng là vị thần canh hành tinh, bên dưới là con vật. Trước tượng có vòi nước, bể và mấy cái chén. Bạn tới góc của mình, múc nước rót lên tượng. Người đi làm ghé qua, bà cụ ghé qua, trẻ con cũng ghé. Giữa trưa nắng, tiếng nước chảy xuống nền đá nghe đã mát.",["tangmien_thg","tangmien_trudo"],
+   "Lên chùa thì làm gì? Ở chùa Shwedagon tại Yangon, quanh tháp có tám góc, mỗi góc một tượng Phật nhỏ, sau lưng là vị thần canh hành tinh, bên dưới là con vật. Trước tượng có vòi nước, bể và mấy cái chén. Bạn tới góc của mình, múc nước rót lên tượng. Người đi làm ghé qua, bà cụ ghé qua, trẻ con cũng ghé. Giữa trưa nắng, tiếng nước chảy xuống nền đá nghe đã mát.",["tangmien_sco","tangmien_thg","tangmien_trudo"],
    {
     "svg": H.rotnuoc
    }
   ],
   [
    "BC",
-   "Tên người Miến có dính tới ngày sinh không? Có. Bảng chữ cái Miến được chia cho bảy ngày. Bé sinh ngày nào thì hay được đặt tên bắt đầu bằng chữ của ngày ấy. Người Tây Tạng cũng có nét tương tự: Nyima là Mặt Trời, tên thường gặp của người sinh Chủ nhật. Dawa là Mặt Trăng, thứ Hai. Lhakpa là Sao Thuỷ, thứ Tư. Mai mốt nghe tên một người leo núi Lhakpa, bạn biết mẹ người ấy trở dạ hôm nào.",["tangmien_thg","tangmien_mien","tangmien_lich"]
+   "Tên người Miến có dính tới ngày sinh không? Có. Bảng chữ cái Miến được chia cho bảy ngày. Bé sinh ngày nào thì hay được đặt tên bắt đầu bằng chữ của ngày ấy. Người Tây Tạng cũng có nét tương tự: Nyima là Mặt Trời, tên thường gặp của người sinh Chủ nhật. Dawa là Mặt Trăng, thứ Hai. Lhakpa là Sao Thuỷ, thứ Tư. Mai mốt nghe tên một người leo núi Lhakpa, bạn biết mẹ người ấy trở dạ hôm nào.",["tangmien_sco","tangmien_thg","tangmien_mien","tangmien_lich"]
   ],
   [
    "GT",
@@ -374,7 +374,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Quanh chùa Shwedagon có các góc theo ngày sinh để rót nước.",["tangmien_thg","tangmien_trudo"]
+   "Quanh chùa Shwedagon có các góc theo ngày sinh để rót nước.",["tangmien_sco","tangmien_thg","tangmien_trudo"]
   ],
   [
    "GT",
