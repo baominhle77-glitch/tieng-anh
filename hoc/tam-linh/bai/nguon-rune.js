@@ -15,3 +15,10 @@ rune_charm:{"t":"Healing charms and leechcraft. Chương trong sách Runic Amule
 rune_barnum:{"t":"Barnum effect. Wikipedia tiếng Anh. Đã đọc phần tổng quan và các thí nghiệm đầu tiên.","u":"https://en.wikipedia.org/wiki/Barnum_effect"},
 rune_elder:{"t":"Elder Futhark. Wikipedia tiếng Anh. Đã đọc phần tên chữ và đồ khắc còn lại.","u":"https://en.wikipedia.org/wiki/Elder_Futhark"}
 });
+Object.assign(window.NGUON,{"rune_mees":{"t":"MacLeod và Mees, Runic Amulets and Magic Objects, 2006. Dò chữ trong toàn văn: nghĩa gốc của chữ rune.","u":"https://archive.org/details/runic-amulets-and-magic-objects-2006-mindy-macleod-bernard-mees"}});
+Object.assign(window.NGUON,{"rune_seim":{"t":"Karin Fjellhammer Seim, A Review of the Runic Material, The Bryggen Papers, 1988. Bản tóm của công cụ đọc web.","u":"https://boap.uib.no/index.php/bryggen/issue/download/409/71"}});
+Object.assign(window.NGUON,{"rune_ansk":{"t":"Rimbert, Life of Anskar, bản tiếng Anh trên Medieval Sourcebook, Đại học Fordham: đoạn vua cho bốc thăm ngoài trời. Bản tóm của công cụ đọc web.","u":"https://fordham.edu/Halsall/basis/anskar.asp"}});
+Object.assign(window.NGUON,{"rune_list":{"t":"Guido von List, The Secret of the Runes, bản tiếng Anh. Dò chữ trong toàn văn: mười tám rune ghép với thơ Odin.","u":"https://archive.org/details/guido-von-list-secret-of-the-runes_202501"}});
+Object.assign(window.NGUON,{"rune_blum":{"t":"Ralph Blum, The New Book of Runes. Dò chữ trong toàn văn: viên trống là thứ thêm về sau, lối đọc xuôi ngược.","u":"https://archive.org/details/andrew.chumbleyazoetia"}});
+Object.assign(window.NGUON,{"rune_carr":{"t":"R. T. Carroll, Forer effect, The Skeptic’s Dictionary.","u":"https://skepdic.com/forer.html"}});
+Object.assign(window.NGUON,{"rune_adl":{"t":"Anti-Defamation League, mục Othala Rune. Bản tóm của công cụ đọc web.","u":"https://www.adl.org/resources/hate-symbol/othala-rune"}});

@@ -186,37 +186,25 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Đổ chì đoán năm mới là gì? Đêm giao thừa ở Đức, Áo, Phần Lan và nhiều nước, người ta nung chảy thìa chì hoặc thiếc rồi đổ xuống nước. Cục nguội ra hình gì thì đoán năm ấy ra thế. Ở Phần Lan, mặt sủi bọt là có tiền, hình thuyền là đi xa, hình con ngựa là mua xe mới. Vì chì độc, châu Âu siết bán bộ đồ chơi có chì từ 2018.",
-   [
-    "vetmo_molyb"
-   ],
+   "Đổ chì đoán năm mới là gì? Đêm giao thừa ở Đức, Áo, Phần Lan và nhiều nước, người ta nung chảy thìa chì hoặc thiếc rồi đổ xuống nước. Cục nguội ra hình gì thì đoán năm ấy ra thế. Ở Phần Lan, mặt sủi bọt là có tiền, hình thuyền là đi xa, hình con ngựa là mua xe mới. Vì chì độc, ở Đức việc đổ chì bị cấm từ năm 2018, người ta chuyển sang thiếc hoặc sáp.",["vetmo_uba","vetmo_molyb"],
    {
     "svg": H.chi
    }
   ],
   [
    "BC",
-   "Bói bã trà từ đâu ra? Có lẽ từ Trung Hoa, truyền miệng sau khi có tục uống trà. Ở châu Âu trước đó đã có người đọc vệt sáp, vệt chì. Cuối thế kỷ 19 bói tách trà thành trò phòng khách rất được ưa ở Anh, có cả bộ tách in sẵn hình. Người Roma hay được nhắc tới với nghề này, nhưng chỗ ấy nguồn còn cãi nhau, bài này để ngỏ.",
-   [
-    "vetmo_tass"
-   ]
+   "Bói bã trà từ đâu ra? Chưa ai chắc. Nhiều người đoán là từ Trung Hoa, theo tục uống trà mà đi. Một cuốn sách dạy bói trà ở Anh ngày trước thì nối nó với trò nhìn rượu vẩy ra chậu của người Hy Lạp xưa. Ở châu Âu trước đó đã có người đọc vệt sáp, vệt chì. Cuối thế kỷ 19 bói tách trà thành trò phòng khách rất được ưa ở Anh, có cả bộ tách in sẵn hình. Người Roma hay được nhắc tới với nghề này, nhưng chỗ ấy nguồn còn cãi nhau, bài này để ngỏ.",["vetmo_seer","vetmo_tass"]
   ],
   [
    "BC",
-   "Đọc một tách trà ra sao? Pha trà lá rời, không lọc. Người hỏi uống gần cạn, lắc nhẹ cho bã bám thành, úp ra đĩa cho ráo. Lật lên và nhìn. Theo một lối phổ biến, bã gần miệng tách là chuyện sắp tới, bã sát đáy là chuyện còn xa, cọng trà là người. Đọc từ hình to rồi mới đến hình nhỏ. Cách chia này do người ta đặt ra, mỗi nhà một kiểu.",
-   [
-    "vetmo_tass"
-   ],
+   "Đọc một tách trà ra sao? Pha trà lá rời, không lọc. Người hỏi uống gần cạn, lắc nhẹ cho bã bám thành, úp ra đĩa cho ráo. Lật lên và nhìn. Theo một lối phổ biến, bã gần miệng tách là chuyện sắp tới, bã sát đáy là chuyện còn xa, hình càng to thì chuyện càng lớn. Đọc từ hình to rồi mới đến hình nhỏ. Cách chia này do người ta đặt ra, mỗi nhà một kiểu.",["vetmo_seer","vetmo_tass"],
    {
     "svg": H.tach
    }
   ],
   [
-   "BC",
-   "Cà phê thì khác gì? Dùng cà phê kiểu Thổ, xay mịn, bã đọng rất dày. Uống xong úp tách lên đĩa, chờ nguội. Nửa dưới tách là quá khứ, nửa trên là tương lai. Bên trái nghiêng về xui, bên phải nghiêng về may. Có người bảo tách chỉ nhìn xa được bốn mươi ngày. Cà phê phin nhà mình còn quá ít bã nên tách thường sạch trơn, chẳng có gì mà đọc.",
-   [
-    "vetmo_tass"
-   ],
+   "GT",
+   "Cà phê thì khác gì? Dùng cà phê kiểu Thổ, xay mịn, bã đọng rất dày. Uống xong úp tách lên đĩa, chờ nguội. Nửa dưới tách là quá khứ, nửa trên là tương lai. Bên trái nghiêng về xui, bên phải nghiêng về may. Có người bảo tách chỉ nhìn xa được bốn mươi ngày. Cà phê phin nhà mình còn quá ít bã nên tách thường sạch trơn, chẳng có gì mà đọc.",["vetmo_koc","vetmo_tass"],
    {
     "svg": H.caphe
    }
@@ -230,17 +218,11 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Nhìn mặt nước, gương, than hồng thì sao? Cùng một họ: nhìn lâu vào vật bóng hoặc sáng cho tới khi thấy hình. Kinh Thánh nhắc một chiếc chén bạc dùng để bói. Sử thi Ba Tư thế kỷ 10 kể chiếc chén của vua Jamshid soi được cả thế gian. Người ta cũng kể Nostradamus nhìn vào chậu nước. Chuyện thì đẹp, còn bằng chứng thấy trước tương lai thì chưa có.",
-   [
-    "vetmo_scry"
-   ]
+   "Nhìn mặt nước, gương, than hồng thì sao? Cùng một họ: nhìn lâu vào vật bóng hoặc sáng cho tới khi thấy hình. Kinh Thánh nhắc một chiếc chén bạc dùng để bói. Sử thi Ba Tư thế kỷ 10 kể chiếc chén của vua Jamshid soi được cả thế gian. Người ta cũng kể Nostradamus nhìn vào chậu nước. Chuyện thì đẹp, còn bằng chứng thấy trước tương lai thì chưa có.",["vetmo_guong","vetmo_scry"]
   ],
   [
    "BC",
-   "Vì sao nhìn gương lâu lại thấy mặt lạ? Năm 2010, nhà nghiên cứu Caputo mô tả một ảo giác làm lại được: ngồi trước gương trong ánh sáng yếu, một lúc sau thấy mặt mình méo đi, thành người lạ. Ông đoán rằng bóng tối trên mặt chập chờn, bộ nhận mặt trong não đọc nhầm. Biết vậy thì bớt sợ: khuôn mặt lạ là do mắt mỏi, chẳng có ai đứng sau lưng.",
-   [
-    "vetmo_scry"
-   ],
+   "Vì sao nhìn gương lâu lại thấy mặt lạ? Năm 2010, nhà nghiên cứu Caputo cho 50 người ngồi trước gương trong ánh sáng yếu. Sau mười phút, 66 trên 100 người thấy mặt mình méo đi, gần một nửa thấy hình kỳ quái. Ông đoán rằng bóng tối trên mặt chập chờn, bộ nhận mặt trong não đọc nhầm. Biết vậy thì bớt sợ: khuôn mặt lạ là do mắt mỏi, chẳng có ai đứng sau lưng.",["vetmo_capu","vetmo_scry"],
    {
     "svg": H.guong
    }
@@ -254,37 +236,25 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Não làm gì khi thấy vệt mờ? Nó tìm mặt người trước tiên. Đo bằng máy ghi từ trường não năm 2009, vật trông giống khuôn mặt làm vùng nhận mặt sáng lên sau khoảng 165 phần nghìn giây, gần bằng mặt thật là 130. Nhanh hơn cả lúc mình kịp nghĩ. Thấy mặt ông cụ trên vết ố tường là não chạy đúng thiết kế, không có gì bất thường.",
-   [
-    "vetmo_par"
-   ],
+   "Não làm gì khi thấy vệt mờ? Nó tìm mặt người trước tiên. Đo bằng máy ghi từ trường não năm 2009, vật trông giống khuôn mặt làm vùng nhận mặt sáng lên sau khoảng 165 phần nghìn giây, gần bằng mặt thật là 130. Nhanh hơn cả lúc mình kịp nghĩ. Thấy mặt ông cụ trên vết ố tường là não chạy đúng thiết kế, không có gì bất thường.",["vetmo_hadj","vetmo_par"],
    {
     "svg": H.nao
    }
   ],
   [
    "BC",
-   "Chuyên gia có nhìn nhầm không? Có. Năm 1877 người nhìn sao Hoả qua kính thấy những đường thẳng và cho là kênh đào. Ảnh chụp rõ hơn sau này: chẳng có đường nào. “Khuôn mặt” trên sao Hoả cũng vậy, ảnh năm 2001 dưới ánh sáng khác chỉ còn là một quả đồi. Hình càng rõ, chuyện ly kỳ càng tan. Tách trà thì chẳng bao giờ rõ, nên chuyện còn mãi.",
-   [
-    "vetmo_par"
-   ]
+   "Chuyên gia có nhìn nhầm không? Có. Năm 1877 người nhìn sao Hoả qua kính thấy những đường thẳng và cho là kênh đào. Ảnh chụp rõ hơn sau này: chẳng có đường nào. “Khuôn mặt” trên sao Hoả cũng vậy, ảnh năm 2001 dưới ánh sáng khác chỉ còn là một quả đồi. Hình càng rõ, chuyện ly kỳ càng tan. Tách trà thì chẳng bao giờ rõ, nên chuyện còn mãi.",["vetmo_sciam","vetmo_par"]
   ],
   [
-   "BC",
-   "Có phải mồi trước thì thấy sau? Có dấu hiệu như vậy. Trong một thí nghiệm liên quan tấm vải liệm Turin, người xem càng được gợi ý trước về tôn giáo thì càng kể ra nhiều chữ tôn giáo: 2, rồi 12, rồi 37 chữ tuỳ mức gợi. Ở bàn bói, câu “chị đang vướng chuyện tình cảm phải không” chính là lời gợi. Nghe xong, trái tim hiện ra ngay dưới đáy tách.",
-   [
-    "vetmo_par"
-   ],
+   "GT",
+   "Có phải mồi trước thì thấy sau? Có dấu hiệu như vậy. Trong một thí nghiệm liên quan tấm vải liệm Turin, người xem càng được gợi ý trước về tôn giáo thì càng kể ra nhiều chữ tôn giáo: 2, rồi 12, rồi 37 chữ tuỳ mức gợi. Ở bàn bói, câu “chị đang vướng chuyện tình cảm phải không” chính là lời gợi. Nghe xong, trái tim hiện ra ngay dưới đáy tách.",["vetmo_par"],
    {
     "svg": H.moi
    }
   ],
   [
-   "BC",
-   "Bác sĩ có dùng vết loang không? Có, tấm vết mực Rorschach là trò cùng họ: đưa vệt mực, hỏi thấy gì. Ý tưởng là điều trong lòng được chiếu lên vệt mực. Nhưng người ta hỏi về người đang nhìn, không hỏi vệt mực báo chuyện gì sắp tới. Đó cũng là cách dùng lành nhất cho một tách trà.",
-   [
-    "vetmo_par"
-   ]
+   "GT",
+   "Bác sĩ có dùng vết loang không? Có, tấm vết mực Rorschach là trò cùng họ: đưa vệt mực, hỏi thấy gì. Ý tưởng là điều trong lòng được chiếu lên vệt mực. Nhưng người ta hỏi về người đang nhìn, không hỏi vệt mực báo chuyện gì sắp tới. Đó cũng là cách dùng lành nhất cho một tách trà.",["vetmo_par"]
   ],
   [
    "GT",
@@ -421,31 +391,19 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Từ 2018 châu Âu hạn chế bán bộ đồ đổ chì vì chì độc.",
-   [
-    "vetmo_molyb"
-   ]
+   "Từ năm 2018 nước Đức cấm đổ chì vì chì độc.",["vetmo_uba","vetmo_molyb"]
   ],
   [
    "BC",
-   "Vật giống khuôn mặt làm vùng nhận mặt trong não đáp lại sau khoảng 165 phần nghìn giây.",
-   [
-    "vetmo_par"
-   ]
+   "Vật giống khuôn mặt làm vùng nhận mặt trong não đáp lại sau khoảng 165 phần nghìn giây.",["vetmo_hadj","vetmo_par"]
   ],
   [
    "BC",
-   "Ảo giác mặt lạ trong gương được Caputo mô tả năm 2010 và làm lại được.",
-   [
-    "vetmo_scry"
-   ]
+   "Ảo giác mặt lạ trong gương được Caputo mô tả năm 2010 và làm lại được.",["vetmo_capu","vetmo_scry"]
   ],
   [
    "BC",
-   "Theo một lối đọc trà, gần miệng là sắp tới, sát đáy là còn xa.",
-   [
-    "vetmo_tass"
-   ]
+   "Theo một lối đọc trà, gần miệng là sắp tới, sát đáy là còn xa.",["vetmo_seer","vetmo_tass"]
   ]
  ],
  "vd": [
@@ -550,10 +508,7 @@ window.BAI=(window.BAI||[]).concat([{
   "tiende": [
    [
     "BC",
-    "Não đọc vật mờ thành mặt người rất nhanh, trước khi mình kịp nghĩ.",
-    [
-     "vetmo_par"
-    ]
+    "Não đọc vật mờ thành mặt người rất nhanh, trước khi mình kịp nghĩ.",["vetmo_hadj","vetmo_par"]
    ],
    [
     "GT",
@@ -568,25 +523,16 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   "chuoi": [
    [
-    "BC",
-    "Có gợi trước thì người xem kể ra nhiều hơn hẳn: 2, 12, rồi 37 chữ tôn giáo.",
-    [
-     "vetmo_par"
-    ]
+    "GT",
+    "Có gợi trước thì người xem kể ra nhiều hơn hẳn: 2, 12, rồi 37 chữ tôn giáo.",["vetmo_par"]
    ],
    [
     "BC",
-    "Ngay cách chia tách cũng khác nhau: trà tính miệng và đáy theo gần, xa; cà phê tính trên, dưới theo tương lai, quá khứ.",
-    [
-     "vetmo_tass"
-    ]
+    "Ngay cách chia tách cũng khác nhau: trà tính miệng và đáy theo gần, xa; cà phê tính trên, dưới theo tương lai, quá khứ.",["vetmo_seer","vetmo_koc","vetmo_tass"]
    ],
    [
     "BC",
-    "Khi ảnh rõ lên, hình tưởng thấy biến mất, như ở sao Hoả.",
-    [
-     "vetmo_par"
-    ]
+    "Khi ảnh rõ lên, hình tưởng thấy biến mất, như ở sao Hoả.",["vetmo_sciam","vetmo_par"]
    ],
    [
     "GT",
