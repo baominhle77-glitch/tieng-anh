@@ -1,0 +1,8 @@
+/* Đã mở và đọc 29/12/2026 */
+Object.assign(window.NGUON,{
+alce_sach:{"t":"Alchemy: Ancient and Modern. H. Stanley Redgrove, in lần hai, London, William Rider & Son, 1922. Dịch thẳng từ bản quét trên archive.org, đã đọc trọn phần chữ.","u":"https://archive.org/details/alchemyancientmo00redg_0"},
+alce_cern:{"t":"CERN. ALICE detects the conversion of lead into gold at the LHC. Đã đọc: từ 2015 tới 2018 bốn thí nghiệm tạo chừng 86 tỉ hạt nhân vàng, tổng 29 phần nghìn tỉ gam, tồn tại chưa tới một giây.","u":"https://home.cern/alice-detects-conversion-lead-gold-lhc/"},
+alce_sciam:{"t":"Scientific American. Fact or Fiction: Lead Can Be Turned into Gold. Đã đọc qua phần tóm: năm 1980 nhóm ở Berkeley bắn bismut ra vàng, lượng cực nhỏ, Seaborg nói tốn hơn một triệu tỉ đô la một ounce.","u":"https://www.scientificamerican.com/article/fact-or-fiction-lead-can-be-turned-into-gold/"},
+alce_cw:{"t":"Chemistry World. Modern alchemy: occultism and the emergence of atomic theory. Đã đọc qua phần tóm: các thí nghiệm của Ramsay về sau bị thấy là lỗi, có lần liti tới từ thuốc lá của ông; Redgrove cùng lập Hội Giả kim năm 1912.","u":"https://chemistryworld.com/culture/occult-chemistry-and-the-gold-standard/3006513.article"},
+alce_mm:{"t":"Encyclopedia.com. The Michelson-Morley Experiment, the Luminiferous Ether, and Precision Measurement. Đã đọc qua phần tóm: thí nghiệm 1887 không thấy trái đất chuyển động so với ê-te; thuyết của Einstein năm 1905 làm ê-te thành không cần thiết.","u":"https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/michelson-morley-experiment-luminiferous-ether-and-precision-measurement"}
+});
