@@ -8,3 +8,5 @@ chiemfox_kardec:{"t":"Wehrstein, K. M. Allan Kardec. Psi Encyclopedia, Hội Ngh
 chiemfox_caodai:{"t":"Lévy, P. Caodaïsme. Encyclopædia Universalis. Đã đọc phần mở.","u":"https://www.universalis.fr/encyclopedie/caodaisme/"},
 chiemfox_faraday:{"t":"Faraday, M. (1853). On Table-turning. Bản gốc trên Wikisource. Đã đọc cả bài.","u":"https://en.wikisource.org/wiki/Experimental_Researches_in_Chemistry_and_Physics/Table-turning"}
 });
+Object.assign(window.NGUON,{"chiemfox_und":{"t":"A. Leah Underhill, chị cả nhà Fox, 1885. The Missing Link in Modern Spiritualism, chương 1, có in lời khai của bà mẹ. Đã dò chữ trong toàn văn.","u":"https://archive.org/details/themissinglinkin40485gut"}});
+Object.assign(window.NGUON,{"chiemfox_nic":{"t":"Joe Nickell. A Skeleton’s Tale: The Origins of Modern Spiritualism. Skeptical Inquirer, 7–8/2008. Bản tóm của công cụ đọc web.","u":"https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2008/07/22164505/p17.pdf"}});

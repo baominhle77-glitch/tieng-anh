@@ -12,3 +12,5 @@ Object.assign(window.NGUON,{"sachphep_wiki":{"t":"Grimoire. Wikipedia tiếng An
 "sachphep_isaw":{"t":"The Necronomicon and the Misappropriation of Ancient Texts. Gabriel McKee, Thư viện ISAW, Đại học New York, 27/10/2015. Đã đọc bài.","u":"https://isaw.nyu.edu/library/blog/necronomicon"}});
 Object.assign(window.NGUON,{"sachphep_puc":{"t":"Puca A. The Grimoire Tradition. Đã đối chiếu: gốc chữ từ grammaire, nghĩa sách phép có từ khoảng thế kỷ 18, sách in rẻ đi tới tay người thường.","u":"https://drangelapuca.substack.com/p/the-grimoire-tradition"}});
 Object.assign(window.NGUON,{"sachphep_vam":{"t":"Vamzzz. Grimoires. Đã đối chiếu: gốc chữ, nghĩa “khó hiểu” trong tiếng Pháp, tiếng Anh mượn ở thế kỷ 19, sách in rẻ.","u":"https://vamzzz.com/blog/grimoires/"}});
+Object.assign(window.NGUON,{"sachphep_aca":{"t":"Grimoire et grammaire. Viện Hàn lâm Pháp, mục “Dire, ne pas dire”. Bản tóm của công cụ đọc web.","u":"https://dictionnaire-academie.fr/article/DNP0552"}});
+Object.assign(window.NGUON,{"sachphep_ety":{"t":"Mục từ grimoire. Từ điển gốc chữ Etymonline. Bản tóm của công cụ đọc web.","u":"https://www.etymonline.com/fr/word/grimoire"}});

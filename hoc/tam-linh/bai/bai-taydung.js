@@ -168,7 +168,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Vì sao phải đổi giờ? Vì bảng sao trên thế giới dùng một chiếc đồng hồ chung, gọi là giờ quốc tế. Việt Nam đi trước bảy tiếng. Bé Na sinh 8 giờ sáng thì giờ quốc tế là 1 giờ sáng cùng ngày. Ai sinh trước 7 giờ sáng thì nhớ lùi cả ngày: 5 giờ sáng ngày 15 ở Hà Nội là 22 giờ ngày 14 giờ quốc tế. Đây là chỗ người mới sai nhiều nhất.",["taydung_tph","taydung_gio","taydung_hor"]
+   "Vì sao phải đổi giờ? Vì bảng sao trên thế giới dùng một chiếc đồng hồ chung, gọi là giờ quốc tế. Việt Nam đi trước bảy tiếng. Bé Na sinh 8 giờ sáng thì giờ quốc tế là 1 giờ sáng cùng ngày. Ai sinh trước 7 giờ sáng thì nhớ lùi cả ngày: 5 giờ sáng ngày 15 ở Hà Nội là 22 giờ ngày 14 giờ quốc tế. Đây là chỗ người mới sai nhiều nhất.",["taydung_tz","taydung_tph","taydung_gio","taydung_hor"]
   ],
   [
    "BC",
@@ -406,7 +406,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Miền Nam dùng giờ sớm hơn một tiếng từ hết năm 1959 tới 13/6/1975.",["taydung_tph","taydung_gio"]
+   "Miền Nam dùng giờ sớm hơn một tiếng từ hết năm 1959 tới 13/6/1975.",["taydung_tz","taydung_tph","taydung_gio"]
   ],
   [
    "BC",

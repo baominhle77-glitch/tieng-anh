@@ -241,7 +241,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Có bằng chứng người Maya nghĩ còn ngày mai không? Có, khắc trên đá. Ở Palenque, vua Pakal lên ngôi năm 615. Người ta khắc một ngày kỷ niệm rơi vào 21/10/4772. Hơn bốn nghìn năm sau vẫn định ăn mừng. Ở Xultún, bảng thiên văn trên tường tính tới 17 bʼakʼtun. Một nhà khảo cổ nói gọn: ta cứ đi tìm đoạn kết, còn người Maya tìm lời bảo đảm rằng mọi thứ vẫn tiếp tục. Vua ấy chắc đặt bàn sớm nhất lịch sử.",["maya_nge","maya_npr","maya_hai"],
+   "Có bằng chứng người Maya nghĩ còn ngày mai không? Có, khắc trên đá. Ở Palenque, vua Pakal lên ngôi năm 615. Người ta khắc một ngày kỷ niệm rơi vào 21/10/4772. Hơn bốn nghìn năm sau vẫn định ăn mừng. Ở Xultún, bảng số trên tường, viết khoảng đầu thế kỷ 9, có những quãng dài tới hơn 6.700 năm. Một nhà khảo cổ nói gọn: ta cứ đi tìm đoạn kết, còn người Maya tìm lời bảo đảm rằng mọi thứ vẫn tiếp tục. Vua ấy chắc đặt bàn sớm nhất lịch sử.",["maya_gue","maya_sat","maya_nge","maya_npr","maya_hai"],
    {
     "svg": H.palenque
    }
@@ -495,7 +495,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Bản khắc Maya có ngày xa hơn 2012, như năm 4772.",["maya_nge","maya_hai"]
+    "Bản khắc Maya có ngày xa hơn 2012, như năm 4772.",["maya_gue","maya_nge","maya_hai"]
    ],
    [
     "BC",
@@ -510,7 +510,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Họ đã khắc, với mốc cách hơn bốn nghìn năm.",["maya_nge","maya_hai"]
+    "Họ đã khắc, với mốc cách hơn bốn nghìn năm.",["maya_gue","maya_nge","maya_hai"]
    ],
    [
     "GT",

@@ -423,7 +423,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Đồ vật dính người do ma sát và da dính; phấn rôm làm mất.",["sieunhan_lsb","sieunhan_hma"]
+   "Đồ vật dính người do ma sát và da dính; phấn rôm làm mất.",["sieunhan_mcg","sieunhan_lsb","sieunhan_hma"]
   ],
   [
    "BC",
@@ -569,7 +569,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Phấn rôm và la bàn cho thấy giải thích thường là đủ.",["sieunhan_lsb","sieunhan_hma"]
+    "Phấn rôm và la bàn cho thấy giải thích thường là đủ.",["sieunhan_mcg","sieunhan_lsb","sieunhan_hma"]
    ],
    [
     "GT",

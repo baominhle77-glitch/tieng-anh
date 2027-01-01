@@ -11,3 +11,5 @@ viet369_fb:{"t":"Flynn, M. K., Bordieri, M. J. (2020). On the failure to replica
 viet369_mc:{"t":"Wang, G., Wang, Y., Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology. Đã đọc.","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892"},
 viet369_or:{"t":"Oettingen, G., Reininger, K. M. (2016). The power of prospection: mental contrasting and behavior change. Đã đọc.","u":"https://www.psy.uni-hamburg.de/arbeitsbereiche/paedagogische-psychologie-und-motivation/personen/oettingen-gabriele/dokumente/oettingen-reininger-2016.pdf"}
 });
+Object.assign(window.NGUON,{"viet369_tes":{"t":"Nikola Tesla, 1919. My Inventions, tr. 7. Ông tự kể về thói quen thời trẻ. Bản tóm của công cụ đọc web.","u":"https://ubnt.ni.ac.rs/legacy/images/pdf/Tesla/pdf/1_Autobiografije/1_1_Autobiografije/1919_My_Inventions.pdf"}});
+Object.assign(window.NGUON,{"viet369_one":{"t":"John J. O’Neill, 1944. Prodigal Genius: The Life of Nikola Tesla. Đã dò chữ trong toàn văn.","u":"https://archive.org/details/Prodigal_Genius_-_Biography_of_Nikola_Tesla"}});

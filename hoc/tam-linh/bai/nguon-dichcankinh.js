@@ -7,3 +7,4 @@ dichcankinh_vx:{"t":"VnExpress (16/3/2013). Thực hư “vẩy tay chữa bá b
 dichcankinh_mt:{"t":"MPG Taijiquan (2016). Yi Jin Jing Qigong. Trang của một lớp dạy; dùng để lấy thứ tự tên mười hai thế theo bài khí công sức khoẻ hiện nay.","u":"https://mpgtaijiquan.blogspot.com/2016/04/yi-jin-jing-qigong.html"},
 dichcankinh_sm:{"t":"Study Martial Arts. Yi Jin Jing. Trang của trường võ; dùng cho lời dặn về hơi thở, chỗ để ý và cách dùng sức ở tám thế. Trang của riêng bài này đã đóng, link dẫn tới trang chủ nơi đăng.","u":"https://studymartialarts.org/"}
 });
+Object.assign(window.NGUON,{"dichcankinh_mpi":{"t":"Bài nghiên cứu của Viện Lịch sử Khoa học Max Planck, Berlin, có so mười hai thế trong sách in năm 1882 của Vương Tổ Nguyên với bài dạy ngày nay. Bản tóm của công cụ đọc web.","u":"https://mpiwg-berlin.mpg.de/sites/default/files/migrated/p486.pdf"}});

@@ -226,7 +226,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao mình có mèo mà Trung Hoa có thỏ? Việt Nam thay thỏ bằng mèo, thay bò bằng trâu. Một cách giải thích hay được nhắc: chữ Mão đọc gần giống “mèo”. Cách khác: nhà nông quý con mèo giữ lúa. Người soạn chưa thấy bằng chứng chốt được cách nào. Có điều chắc là: một em bé sinh năm 2023 ở Hà Nội cầm tinh con mèo, sinh cùng giờ ở Bắc Kinh thì cầm tinh con thỏ. Tính nết em theo bản nào?",["congiap_npr","congiap_giap"],
+   "Sao mình có mèo mà Trung Hoa có thỏ? Việt Nam thay thỏ bằng mèo, thay bò bằng trâu. Một cách giải thích hay được nhắc: chữ Mão đọc gần giống “mèo”. Cách khác: nhà nông quý con mèo giữ lúa. Người soạn chưa thấy bằng chứng chốt được cách nào. Có điều chắc là: một em bé sinh năm 2023 ở Hà Nội cầm tinh con mèo, sinh cùng giờ ở Bắc Kinh thì cầm tinh con thỏ. Tính nết em theo bản nào?",["congiap_pit","congiap_npr","congiap_giap"],
    {
     "svg": H.meotho
    }

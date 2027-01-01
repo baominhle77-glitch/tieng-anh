@@ -17,3 +17,4 @@ viaba_vn:{"t":"Viet Nam News, 23/2/2021. Buddhism festival recognised as Nationa
 });
 Object.assign(window.NGUON,{"viaba_mbx":{"t":"Miếu Bà Chúa Xứ Núi Sam. Vay lộc, trả lễ. Đã đối chiếu: vay lộc đầu năm, trả lễ, người làm ăn buôn bán hay vay.","u":"https://mieubachuaxunuisam.com/tin-tuc/vay-loc-tra-le-ba-chua-xu-hieu-dung"}});
 Object.assign(window.NGUON,{"viaba_dlu":{"t":"Đại học Đà Lạt. Giá trị văn hoá của tín ngưỡng thờ Bà Chúa Xứ núi Sam. Đã đối chiếu: khách vay tiền Bà về buôn bán, có vay thì phải trả và tạ lễ.","u":"https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/144267/1/CVv392S22021037.pdf"}});
+Object.assign(window.NGUON,{"viaba_dth":{"t":"Hồ Thị Đào, Nguyễn Quốc Bình, 2021. Giá trị văn hóa của tín ngưỡng thờ Bà Chúa Xứ Núi Sam trong phát triển du lịch tỉnh An Giang. Tạp chí Khoa học Đại học Đồng Tháp 10(2), tr. 37–46. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/index.php/dthus/article/download/55448/46075/"}});

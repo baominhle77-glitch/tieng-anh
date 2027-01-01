@@ -10,3 +10,4 @@ vulan_hn:{"t":"Tạp chí Hán Nôm số 1, 2024. Về văn bản và tác giả
 vulan_tr:{"t":"Báo Tuổi Trẻ, chuyên mục cúng cô hồn, các tin 8/2024 và 9/2025.","u":"https://tuoitre.vn/cung-co-hon.html"},
 vulan_tw:{"t":"Halla M., Liu C.-L., Liu J.-T. The Effect of Superstition on Health: Evidence from the Taiwanese Ghost Month. IZA DP 12066, 2019. Bản thảo thảo luận.","u":"https://docs.iza.org/dp12066.pdf"}
 });
+Object.assign(window.NGUON,{"vulan_pv":{"t":"Thầy shares about “A Rose for Your Pocket”. Trang của Làng Mai, lời kể của chính thiền sư. Bản tóm của công cụ đọc web.","u":"https://plumvillage.org/thay-shares-about-a-rose-for-your-pocket"}});

@@ -244,10 +244,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Nếu là giả dược thì có ích không? Có thể có. Giáo sư Ted Kaptchuk ở Harvard, chuyên về giả dược, nói lợi ích do giả dược nên được khuyến khích hơn là gạt đi. Ông chưa nghiên cứu đá. Giả dược giúp được những thứ đi qua cảm nhận: đau, mệt, lo, buồn nôn. Nó không làm khối u nhỏ lại, không nối xương. Vậy viên đá có thể giúp bạn bớt sợ kim tiêm. Nó không thay được mũi tiêm.",
-   [
-    "phale_tim"
-   ],
+   "Nếu là giả dược thì có ích không? Có thể có. Giáo sư Ted Kaptchuk ở Harvard, chuyên về giả dược, nói lợi ích do giả dược nên được khuyến khích hơn là gạt đi. Ông chưa nghiên cứu đá. Giả dược giúp được những thứ đi qua cảm nhận: đau, mệt, lo, buồn nôn. Nó không làm khối u nhỏ lại, không nối xương. Vậy viên đá có thể giúp bạn bớt sợ kim tiêm. Nó không thay được mũi tiêm.",["phale_fre","phale_tim"],
    {
     "svg": H.giaduoc
    }

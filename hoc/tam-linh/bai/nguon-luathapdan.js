@@ -12,3 +12,4 @@ luathapdan_ko:{"t":"Kappes, H. B., Oettingen, G. (2011). Positive fantasies abou
 });
 Object.assign(window.NGUON,{"luathapdan_rad":{"t":"Radford B. The Pseudoscience of The Secret. Live Science. Đã đối chiếu: ý giống hút giống ngược với nam châm, không nói được cơ chế, người mua vé số cũng nghĩ tới trúng mà ít ai trúng.","u":"https://www.livescience.com/5303-pseudoscience-secret.html"}});
 Object.assign(window.NGUON,{"luathapdan_psy":{"t":"PsyPost. The law of attraction debunked. Đã đối chiếu: bán hơn 35 triệu bản, chứng cứ chỉ là lời kể, ai không được thì bị đổ tại nghĩ chưa đủ.","u":"https://www.psypost.org/the-law-of-attraction-debunked-a-psychology-professor-explains-whats-wrong-with-rhonda-byrnes-the-secret/"}});
+Object.assign(window.NGUON,{"luathapdan_she":{"t":"Michael Shermer, 2007. The (Other) Secret. Scientific American. Bản tóm của công cụ đọc web.","u":"https://www.scientificamerican.com/article/the-other-secret/"}});

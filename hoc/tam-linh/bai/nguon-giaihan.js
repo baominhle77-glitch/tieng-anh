@@ -13,3 +13,4 @@ giaihan_vov19:{"t":"VOV (2/2019). Hàng nghìn người ngồi tràn ra đườn
 giaihan_cv33:{"t":"Giáo dục Việt Nam (2/2019). Giáo hội Phật giáo Việt Nam thông báo chính thức về việc “dâng sao giải hạn” (công văn 033/CV-HĐTS ngày 20/2/2019).","u":"https://giaoduc.net.vn/gdvn-post195837.gd"},
 giaihan_cv16:{"t":"Tiền Phong (8/1/2020). Giáo hội khuyến cáo không dùng từ “dâng sao giải hạn”, “cắt oan gia trái chủ” (công văn 016/CV-HĐTS ngày 6/1/2020).","u":"https://tienphong.vn/giao-hoi-khuyen-cao-khong-dung-tu-dang-sao-giai-han-cat-oan-gia-trai-chu-post1162046.tpo"}
 });
+Object.assign(window.NGUON,{"giaihan_ncg":{"t":"Lê Hoàng Hải, Hoàng Văn Chung, 2022. Thực hành nghi lễ Mông Sơn thí thực trong Phật giáo Việt Nam hiện nay. Nghiên cứu Tôn giáo số 5. Có nhắc công văn năm 2020 của Giáo hội về chữ “giải hạn”. Bản tóm của công cụ đọc web.","u":"https://vjol.info.vn/rsr/article/download/86216/73357"}});
