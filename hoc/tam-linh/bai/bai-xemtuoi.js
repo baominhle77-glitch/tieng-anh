@@ -212,7 +212,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Thử hỏi một nơi nhỏ thì sao? Năm 2017, hai nhà nghiên cứu hỏi 48 cặp vợ chồng giáo viên ở một xã huyện Chợ Lách, Bến Tre. Nhóm rất hợp, hợp, bình thường không khác nhau rõ về thu nhập, sức khoẻ, công việc hay cuộc sống. Mẫu 48 cặp thì quá nhỏ để thấy chênh lệch 2–3%. Điều đáng nhớ: 58% nói nếu con không hợp tuổi thì để con tự quyết, chỉ 4% phản đối.",
+   "Thử hỏi một nơi nhỏ thì sao? Năm 2017, hai nhà nghiên cứu hỏi 48 cặp vợ chồng giáo viên ở một xã huyện Chợ Lách, Bến Tre (nay thuộc Vĩnh Long). Nhóm rất hợp, hợp, bình thường không khác nhau rõ về thu nhập, sức khoẻ, công việc hay cuộc sống. Mẫu 48 cặp thì quá nhỏ để thấy chênh lệch 2–3%. Điều đáng nhớ: 58% nói nếu con không hợp tuổi thì để con tự quyết, chỉ 4% phản đối.",
    [
     "xemtuoi_bt"
    ]

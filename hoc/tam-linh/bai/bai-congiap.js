@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Năm 1966, Nhật Bản bỗng thiếu gần nửa triệu em bé. Năm ấy là năm gì?",
  "noi": "Đi qua Tây và Ấn rồi, giờ về nhà. Con giáp thì ai cũng thuộc, nhưng nó từ đâu ra và nó làm được gì cho mình?",
  "sau": "Từ gốc Trung Hoa này, con giáp đi lên Tây Tạng, gặp bánh xe Ấn Độ ở đó. Bài sau kể chuyện ấy, thêm nước Miến Điện xem số bằng thứ trong tuần.",
- "tom": "Người Trung Hoa chia đường trăng đi thành 28 trạm, chia trời thành bốn con thú canh bốn hướng, và đếm năm bằng 12 con vật. Bài dạy cách tự tính can chi, kể vì sao Việt Nam có mèo mà không có thỏ, rồi xem số liệu thật: năm Rồng đông trẻ, năm Bính Ngọ vắng trẻ, và một nghiên cứu nổi tiếng về năm sinh xấu mà khi làm lại thì không còn.",
+ "tom": "Người Trung Hoa chia đường trăng đi thành 28 trạm, chia trời thành bốn con thú canh bốn hướng, và đếm năm bằng 12 con vật. Bài dạy cách tự tính can chi, kể vì sao Việt Nam có mèo mà không có thỏ. Sau đó bài xem số liệu thật: năm Rồng đông trẻ, năm Bính Ngọ vắng trẻ, và một nghiên cứu nổi tiếng về năm sinh xấu mà khi làm lại thì không còn.",
  "gap": [
   "Con giáp gắn với vòng 12 năm của Sao Mộc, không phải với Mặt Trời như cung Tây.",
   "28 trạm sao là đường trăng đi trong chừng 27,3 ngày.",
@@ -226,7 +226,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao mình có mèo mà Trung Hoa có thỏ? Việt Nam thay thỏ bằng mèo, thay bò bằng trâu. Một cách giải thích hay được nhắc: chữ Mão đọc gần giống “mèo”. Cách khác: nhà nông quý con mèo giữ lúa. Người soạn chưa thấy bằng chứng chốt được cách nào. Có điều chắc là: một em bé sinh năm 2023 ở Hà Nội cầm tinh con mèo, sinh cùng giờ ở Bắc Kinh thì cầm tinh con thỏ. Tính nết em theo bản nào?",["congiap_npr","congiap_giap"],
+   "Sao mình có mèo mà Trung Hoa có thỏ? Việt Nam thay thỏ bằng mèo, thay bò bằng trâu. Một cách giải thích hay được nhắc: chữ Mão đọc gần giống “mèo”. Cách khác: nhà nông quý con mèo giữ lúa. Người soạn chưa thấy bằng chứng chốt được cách nào. Có điều chắc là: một em bé sinh năm 2023 ở Hà Nội cầm tinh con mèo, sinh cùng giờ ở Bắc Kinh thì cầm tinh con thỏ. Tính nết em theo bản nào?",["congiap_pit","congiap_npr","congiap_giap"],
    {
     "svg": H.meotho
    }

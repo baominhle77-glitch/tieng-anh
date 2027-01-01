@@ -322,7 +322,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ở Việt Nam chữ này nay ra sao? Rất phổ biến, từ lớp thiền, đá, chuông, tới nhân điện, trường sinh học. Báo VietNamNet năm 2023 điều tra nhóm Năng lượng gốc: có ở Việt Nam từ năm 2015, quảng cáo chữa bách bệnh, kể cả ung thư, hướng dẫn tưởng tượng năng lượng vũ trụ đi vào đỉnh đầu ba lượt, lôi kéo hàng chục nghìn người. Chuyện ấy ta sẽ trở lại ở bài về trường sinh học. Giờ bạn đã có một cái chìa: nghĩa nào?",
+   "Ở Việt Nam chữ này nay ra sao? Rất phổ biến, từ lớp thiền, đá, chuông, tới nhân điện, trường sinh học. Báo VietNamNet năm 2023 điều tra nhóm Năng lượng gốc. Có ở Việt Nam từ năm 2015, quảng cáo chữa bách bệnh, kể cả ung thư, hướng dẫn tưởng tượng năng lượng vũ trụ đi vào đỉnh đầu ba lượt, lôi kéo hàng chục nghìn người. Chuyện ấy ta sẽ trở lại ở bài về trường sinh học. Giờ bạn đã có một cái chìa: nghĩa nào?",
    [
     "nangluong_vnn"
    ]

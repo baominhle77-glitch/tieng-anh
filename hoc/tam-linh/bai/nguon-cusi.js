@@ -11,3 +11,4 @@ cusi_vnn:{"t":"VietNamNet, bản tiếng Anh. Explore the strangest religious sh
 });
 Object.assign(window.NGUON,{"cusi_ddn":{"t":"Diễn Đàn. Ông Đạo Dừa, một thời cồn Phụng. Hồi ức của người từng gặp. Đã đối chiếu: năm sinh 1910, sang Pháp 1928, đi tu 1945, thư năm 1958, lập đạo 1963, sau 1975, cái chết năm 1990.","u":"https://www.diendan.org/nhung-con-nguoi/ong-dao-dua-mot-thoi-con-phung/Ong-Dao-Dua.pdf"}});
 Object.assign(window.NGUON,{"cusi_trd":{"t":"Tricycle. The Coconut Monk. Đã đối chiếu: áo tu và thánh giá, thư xin hoà bình, bị công an giữ nhiều lần.","u":"https://tricycle.org/magazine/coconut-monk/"}});
+Object.assign(window.NGUON,{"cusi_ta":{"t":"Vũ Chân Thư, 3/2/2022. Có một nơi bình đẳng, chan hòa… Tạp chí Tòa án nhân dân điện tử. Bản tóm của công cụ đọc web.","u":"https://tapchitoaan.vn/co-mot-noi-binh-dang-chan-hoa%E2%80%A65776.html"}});

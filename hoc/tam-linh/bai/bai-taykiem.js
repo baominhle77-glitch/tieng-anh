@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Nếu các nhà chiêm tinh tự chọn đề, tự duyệt luật thi, họ được mấy điểm?",
  "noi": "Ba bài trước học dựng và đọc lá số. Bài này trả lời câu ai cũng muốn hỏi: có đúng không?",
  "sau": "Sang Ấn Độ: một nền chiêm tinh khác, nhìn đúng chòm sao thật, chia trời thành 27 nhà trăng.",
- "tom": "Chiêm tinh Tây đã được kiểm rất nhiều lần, bằng nhiều cách: nhà chiêm tinh ghép lá số với người, trẻ sinh cách nhau vài phút, dữ liệu hôn nhân của cả một nước, hồ sơ bệnh của hơn mười triệu người. Bài kể từng cuộc thử cho người ngoài nghề hiểu, chỉ ra cú lừa của việc thử quá nhiều thứ, giải thích vì sao vẫn thấy đúng, và dạy tự làm một cuộc thử ở nhà.",
+ "tom": "Chiêm tinh Tây đã được kiểm rất nhiều lần, bằng nhiều cách. Nhà chiêm tinh ghép lá số với người, trẻ sinh cách nhau vài phút, dữ liệu hôn nhân của cả một nước, hồ sơ bệnh của hơn mười triệu người. Bài kể từng cuộc thử cho người ngoài nghề hiểu, chỉ ra cú lừa của việc thử quá nhiều thứ, giải thích vì sao vẫn thấy đúng, và dạy tự làm một cuộc thử ở nhà.",
  "gap": [
   "28 nhà chiêm tinh có tiếng nhận đề và tự nhận là đề công bằng.",
   "Khi họ tự tin nhất, họ vẫn không trúng hơn.",

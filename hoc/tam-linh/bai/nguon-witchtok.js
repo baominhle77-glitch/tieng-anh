@@ -7,3 +7,4 @@ Object.assign(window.NGUON,{"witchtok_miller":{"t":"How Modern Witches Enchant T
 "witchtok_etsy":{"t":"Etsy Won’t Let Witches Sell Spells. Smithsonian Magazine, 2015. Đã đọc bài.","u":"https://www.smithsonianmag.com/smart-news/etsy-wont-let-witches-sell-spells-180955631/"},
 "witchtok_gardner":{"t":"The Meaning of Witchcraft. Gerald Gardner, 1959. Đã đọc đoạn về giới hạn của phép trên bản quét.","u":"https://archive.org/details/in.gov.ignca.18813"},
 "witchtok_inform":{"t":"Paganism: Wicca. Inform, trung tâm thông tin về tôn giáo mới tại Anh, 2020. Đã đọc tài liệu.","u":"https://inform.ac/wp-content/uploads/2021/10/Paganism-Wicca-2020.pdf"}});
+Object.assign(window.NGUON,{"witchtok_mdp":{"t":"How Modern Witches Enchant TikTok: Intersections of Digital, Consumer, and Material Culture(s) on #WitchTok. Religions 13(2):118, 2022. Bản tóm của công cụ đọc web.","u":"https://mdpi.com/2077-1444/13/2/118"}});

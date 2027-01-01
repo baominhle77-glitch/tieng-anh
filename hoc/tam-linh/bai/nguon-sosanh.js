@@ -22,3 +22,4 @@ sosanh_fb:{"t":"Flynn, M. K., Bordieri, M. J. (2020). On the failure to replicat
 sosanh_ut:{"t":"Đại học Toronto (21/11/2018). Exposure to ‘prosperity gospel’ can lead to unrealistic optimism. Thông cáo về nghiên cứu Hobson, MacDonald, Kim. Đã đọc.","u":"https://www.utoronto.ca/news/exposure-prosperity-gospel-can-lead-unrealistic-optimism-and-risky-financial-behaviour-u-t"},
 sosanh_at:{"t":"LibriVox. Thought Vibration, or The Law of Attraction in the Thought World của W. W. Atkinson (1906). Đọc phần giới thiệu tác giả.","u":"https://archive.org/details/thought_vibration_ap_librivox"}
 });
+Object.assign(window.NGUON,{"sosanh_dix":{"t":"Dixon, Hornsey, Hartley, 2023. “The Secret” to Success? The Psychology of Belief in Manifestation. Personality and Social Psychology Bulletin. Đã đọc 100.000 chữ cái đầu qua công cụ đọc web.","u":"https://journals.sagepub.com/doi/full/10.1177/01461672231181162"}});

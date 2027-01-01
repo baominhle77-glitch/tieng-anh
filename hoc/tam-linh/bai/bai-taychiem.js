@@ -234,7 +234,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Sao nó sống lại được? Nhờ một em bé. Tháng 8/1930, công chúa Margaret chào đời. Tờ Sunday Express muốn có lá số cho vui. Ông thầy nổi tiếng Cheiro bận, người phụ việc là R. H. Naylor viết thay. Bài hút khách. Rồi Naylor viết rằng máy bay Anh sẽ gặp nguy từ ngày 8 tới 15/10. Ngày 5/10, sớm hơn hạn ông nêu, khinh khí cầu R101 rơi ở Pháp. Thế là ông có hẳn một cột báo hằng tuần.",["taychiem_smi","taychiem_nay"]
+   "Sao nó sống lại được? Nhờ một em bé. Tháng 8/1930, công chúa Margaret chào đời. Tờ Sunday Express muốn có lá số cho vui. Ông thầy nổi tiếng Cheiro bận, người phụ việc là R. H. Naylor viết thay. Bài hút khách. Rồi Naylor viết rằng máy bay Anh sẽ gặp nguy từ ngày 8 tới 15/10. Ngày 5/10, sớm hơn hạn ông nêu, khinh khí cầu R101 rơi ở Pháp. Thế là ông có hẳn một cột báo hằng tuần.",["taychiem_ors","taychiem_smi","taychiem_nay"]
   ],
   [
    "BC",
@@ -386,7 +386,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Trong hàng thế kỷ thử, dự đoán của chiêm tinh không hơn mức may rủi.",["taychiem_smi","taychiem_sci"]
+   "Mười cuộc thử với gần 300 người: chọn lá số của chính mình không hơn mức may rủi.",["taychiem_dea","taychiem_smi","taychiem_sci"]
   ]
  ],
  "vd": [
@@ -496,7 +496,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Qua nhiều cuộc thử có kiểm soát, lời đoán không hơn may rủi.",["taychiem_smi","taychiem_sci"]
+    "Qua nhiều cuộc thử có kiểm soát, lời đoán không hơn may rủi.",["taychiem_dea","taychiem_fre","taychiem_smi","taychiem_sci"]
    ],
    [
     "GT",
@@ -552,7 +552,7 @@ window.BAI=(window.BAI||[]).concat([{
   "ketqua": [
    [
     "BC",
-    "Các thử nghiệm kiểu này đã làm nhiều lần: trong 10 nghiên cứu, người tham gia chọn lá số của chính mình không hơn may rủi.",["taychiem_smi","taychiem_sci"]
+    "Các thử nghiệm kiểu này đã làm nhiều lần: trong 10 nghiên cứu với gần 300 người, người tham gia chọn lá số của chính mình không hơn may rủi.",["taychiem_dea","taychiem_smi","taychiem_sci"]
    ]
   ],
   "khac": [

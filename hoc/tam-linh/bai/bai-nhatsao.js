@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Người bệnh đã khoẻ mà nằm viện thêm mấy hôm để chờ ngày đẹp. Chuyện có thật, và người ta đã tính ra tiền. Bao nhiêu?",
  "noi": "Từ rừng Maya về lại Đông Á. Ở Nhật, coi sao từng là một chức quan, và ngày tốt ngày xấu vẫn in trên lịch treo tường.",
  "sau": "Khép lại 12 bài chiêm tinh các nước. Muốn quay về đầu nguồn thì mở lại bài gốc phương Tây, hoặc sang môn Thần số học.",
- "tom": "Nhật Bản nhận âm dương ngũ hành từ lục địa, lập hẳn một ty trong triều năm 701, nuôi ra nhân vật nổi tiếng Abe no Seimei. Bài kể nghề ấy lên và xuống ra sao, dạy tự tính ngôi sao năm sinh trong Cửu tinh khí học, đọc lịch sáu ngày, hiểu tuổi hạn, rồi xem một nghiên cứu ở bệnh viện Kyoto đo được sức nặng của một ngày tốt.",
+ "tom": "Nhật Bản nhận âm dương ngũ hành từ lục địa, lập hẳn một ty trong triều năm 701, nuôi ra nhân vật nổi tiếng Abe no Seimei. Bài kể nghề ấy lên và xuống ra sao, dạy tự tính ngôi sao năm sinh trong Cửu tinh khí học, đọc lịch sáu ngày, hiểu tuổi hạn. Sau đó bài xem một nghiên cứu ở bệnh viện Kyoto đo được sức nặng của một ngày tốt.",
  "gap": [
   "Năm 701, coi âm dương thành việc của quan chức Nhật.",
   "Quý tộc xưa ngủ nhờ nhà khác vì hướng về nhà bị xấu.",
@@ -160,7 +160,7 @@ window.BAI=(window.BAI||[]).concat([{
  "giai": [
   [
    "BC",
-   "Người Nhật học âm dương ở đâu? Từ Trung Hoa và bán đảo Triều Tiên, khoảng thế kỷ 5, 6, đi cùng đạo Phật. Một nhà sư từ Bách Tế mang theo sách lịch, sách sao. Lúc đầu chỉ có sư và thầy thuốc đọc được chữ Hán nên họ ôm luôn việc xem điềm. Tới giữa thế kỷ 7 thì triều đình cần nhiều quá, người ngoài chùa cũng được học. Nghề nào cũng vậy, khách đông thì phải tuyển thêm người.",["nhatsao_onm","nhatsao_am"],
+   "Người Nhật học âm dương ở đâu? Từ Trung Hoa và bán đảo Triều Tiên, khoảng thế kỷ 5, 6, đi cùng đạo Phật. Một nhà sư từ Bách Tế mang theo sách lịch, sách sao. Lúc đầu chỉ có sư và thầy thuốc đọc được chữ Hán nên họ ôm luôn việc xem điềm. Tới giữa thế kỷ 7 thì triều đình cần nhiều quá, người ngoài chùa cũng được học. Nghề nào cũng vậy, khách đông thì phải tuyển thêm người.",["nhatsao_nih","nhatsao_onm","nhatsao_am"],
    {
     "svg": H.tulucdia
    }

@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Hai miếng gỗ rơi một sấp một ngửa là thần đồng ý. Vậy khả năng thần đồng ý là bao nhiêu, và ta có đang vô tình hỏi tới khi được không?",
  "noi": "Bài xin xăm có nhắc: rút xăm xong thường gieo keo để hỏi lá ấy có đúng của mình không.",
  "sau": "Bài sau xem bói Kiều, chân gà và tục xông đất.",
- "tom": "Xin keo dùng hai mảnh gỗ cong, xin âm dương dùng hai đồng tiền. Một sấp một ngửa là được. Bài dạy cách gieo, cách đọc bốn kết quả, tính khả năng của từng kiểu hỏi, kể hội thi gieo keo có hơn một triệu lượt người ở Đài Loan, và chỉ vì sao cả nhà hay xin được đúng điều mình muốn.",
+ "tom": "Xin keo dùng hai mảnh gỗ cong, xin âm dương dùng hai đồng tiền. Một sấp một ngửa là được. Bài dạy cách gieo, cách đọc bốn kết quả, tính khả năng của từng kiểu hỏi, kể hội thi gieo keo có hơn một triệu lượt người ở Đài Loan. Cuối bài chỉ ra vì sao cả nhà hay xin được đúng điều mình muốn.",
  "gap": [
   "Một sấp một ngửa là được, khả năng khoảng một nửa.",
   "Bỏ lần “cười” để gieo lại thì khả năng được tăng lên hai phần ba.",

@@ -280,7 +280,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Các thầy có đọc giống nhau không? Một nghiên cứu đăng năm 2019 theo chân bốn thầy saju ở Hàn Quốc: người khởi nghiệp ở quán cà phê bói rồi mở lớp, người từ công viên dời về nhà, người ngồi lều vỉa hè, người có văn phòng kín ở Seoul. Mỗi người một kiểu diễn giải. Tác giả thấy phận số trong lời họ mềm hơn là cứng. Cùng tám chữ, lời đọc còn tuỳ người đọc.",
+   "Các thầy có đọc giống nhau không? Một nghiên cứu đăng năm 2019 theo chân bốn thầy saju ở Hàn Quốc. Người khởi nghiệp ở quán cà phê bói rồi mở lớp, người từ công viên dời về nhà, người ngồi lều vỉa hè, người có văn phòng kín ở Seoul. Mỗi người một kiểu diễn giải. Tác giả thấy phận số trong lời họ mềm hơn là cứng. Cùng tám chữ, lời đọc còn tuỳ người đọc.",
    [
     "battudoc_kim"
    ]

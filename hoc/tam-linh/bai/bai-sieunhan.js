@@ -184,7 +184,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Báo có nói gì về bằng chứng? Có, và khá thật thà. Tác giả kể nhiều người khỏi, từ cảm cúm tới tiểu đường, rồi viết rằng vẫn chưa có quyết định chính thức nào công nhận khả năng chữa bệnh của năng lượng sinh học, và nó từng bị gọi là mê tín. Tức là hai mươi năm trước, người có thiện cảm cũng ghi vậy. Bài bạn đang đọc không tìm được quyết định nào như thế từ đó tới nay. Không tìm được chưa phải là không có, nhưng ai nói có thì xin số văn bản.",
+   "Báo có nói gì về bằng chứng? Có, và khá thật thà. Tác giả kể nhiều người khỏi, từ cảm cúm tới tiểu đường. Nhưng cũng chính tác giả viết rằng vẫn chưa có quyết định chính thức nào công nhận khả năng chữa bệnh của năng lượng sinh học, và nó từng bị gọi là mê tín. Tức là hai mươi năm trước, người có thiện cảm cũng ghi vậy. Bài bạn đang đọc không tìm được quyết định nào như thế từ đó tới nay. Không tìm được chưa phải là không có, nhưng ai nói có thì xin số văn bản.",
    [
     "sieunhan_hnm"
    ]
@@ -423,7 +423,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Đồ vật dính người do ma sát và da dính; phấn rôm làm mất.",["sieunhan_lsb","sieunhan_hma"]
+   "Đồ vật dính người do ma sát và da dính; phấn rôm làm mất.",["sieunhan_mcg","sieunhan_lsb","sieunhan_hma"]
   ],
   [
    "BC",
@@ -569,7 +569,7 @@ window.BAI=(window.BAI||[]).concat([{
    ],
    [
     "BC",
-    "Phấn rôm và la bàn cho thấy giải thích thường là đủ.",["sieunhan_lsb","sieunhan_hma"]
+    "Phấn rôm và la bàn cho thấy giải thích thường là đủ.",["sieunhan_mcg","sieunhan_lsb","sieunhan_hma"]
    ],
    [
     "GT",
