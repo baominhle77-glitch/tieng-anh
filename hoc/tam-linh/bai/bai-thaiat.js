@@ -295,7 +295,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "GT",
-   "Bây giờ học Thái Ất để làm gì? Để đọc hiểu sách của cụ Trạng, cụ Lê; để thấy người xưa ghép thiên văn, số học và nỗi lo mất nước vào một cái bàn ra sao; để luyện phép chia có dư với một câu chuyện thú vị. Đừng dùng nó để rút tiền tiết kiệm vì “năm nay cục xấu”. Chuyện tiền nong của nhà bạn không nằm trong 72 ngăn kéo.",
+   "Bây giờ học Thái Ất để làm gì? Để đọc hiểu sách của cụ Trạng, cụ Lê. Để thấy người xưa ghép thiên văn, số học và nỗi lo mất nước vào một cái bàn ra sao. Để luyện phép chia có dư với một câu chuyện thú vị. Đừng dùng nó để rút tiền tiết kiệm vì “năm nay cục xấu”. Chuyện tiền nong của nhà bạn không nằm trong 72 ngăn kéo.",
    [
     "thaiat_lqd",
     "thaiat_nbk"

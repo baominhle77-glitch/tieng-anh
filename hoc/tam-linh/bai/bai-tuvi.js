@@ -2185,7 +2185,7 @@ window.BAI=(window.BAI||[]).concat([
      ]
     },
     {
-     "t": "Tìm Thiên Phủ theo cặp đối xứng: Tử Vi và Thiên Phủ cùng ở Dần hoặc cùng ở Thân; các cặp còn lại là Mão với Sửu, Thìn với Tý, Tỵ với Hợi, Ngọ với Tuất, Mùi với Dậu.",
+     "t": "Tìm Thiên Phủ theo cặp đối xứng: Tử Vi và Thiên Phủ cùng ở Dần hoặc cùng ở Thân. Các cặp còn lại là Mão với Sửu, Thìn với Tý, Tỵ với Hợi, Ngọ với Tuất, Mùi với Dậu.",
      "n": [
       "tuvi_toanthu"
      ]

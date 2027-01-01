@@ -526,7 +526,7 @@ window.BAI=(window.BAI||[]).concat([
    ],
    [
     "BC",
-    "Truyền thuyết và niên đại nghiên cứu. Truyền thống kể rằng Phục Hy vẽ ra các quẻ, rồi Văn Vương và Chu Công viết lời vào thế kỷ 11 trước Công nguyên. Nhà Hán học Shaughnessy, dựa vào chữ nghĩa và hiện vật, cho rằng sách không thể được viết sớm hơn nhiều so với khoảng năm 800, và chữ đã gần như ổn định không muộn hơn năm 300 trước Công nguyên. Vì vậy câu “Văn Vương viết Kinh Dịch” nên hiểu là lời truyền lại. Riêng thứ tự các quẻ có thể đã có từ sớm: hai chiếc bàn đập gốm khắc những quẻ số xếp đúng theo thứ tự sách ngày nay, và có thể thuộc cuối thời Tây Chu, tuy niên đại của chúng chưa chắc.",
+    "Truyền thuyết và niên đại nghiên cứu. Truyền thống kể rằng Phục Hy vẽ ra các quẻ, rồi Văn Vương và Chu Công viết lời vào thế kỷ 11 trước Công nguyên. Nhà Hán học Shaughnessy, dựa vào chữ nghĩa và hiện vật, cho rằng sách không thể được viết sớm hơn nhiều so với khoảng năm 800, và chữ đã gần như ổn định không muộn hơn năm 300 trước Công nguyên. Vì vậy câu “Văn Vương viết Kinh Dịch” nên hiểu là lời truyền lại. Riêng thứ tự các quẻ có thể đã có từ sớm. Hai chiếc bàn đập gốm khắc những quẻ số xếp đúng theo thứ tự sách ngày nay, và có thể thuộc cuối thời Tây Chu, tuy niên đại của chúng chưa chắc.",
     [
      "kinhdich_sep",
      "kinhdich_shau2022",
@@ -979,7 +979,7 @@ window.BAI=(window.BAI||[]).concat([
     ],
     [
      "BC",
-     "Giá trị lịch sử và tư tưởng của Kinh Dịch thì có bằng chứng chắc: có hiện vật từ khoảng 300 năm trước Công nguyên, và một dòng chú giải kéo dài từ Hán tới Tống rồi sang Việt Nam.",
+     "Giá trị lịch sử và tư tưởng của Kinh Dịch thì có bằng chứng chắc. Có hiện vật từ khoảng 300 năm trước Công nguyên, và một dòng chú giải kéo dài từ Hán tới Tống rồi sang Việt Nam.",
      [
       "kinhdich_shau2005",
       "kinhdich_sep",

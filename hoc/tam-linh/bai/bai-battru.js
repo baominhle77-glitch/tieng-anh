@@ -198,7 +198,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ngày nay còn nhiều người xem không? Một nhà nhân học đi thực địa ở Đài Bắc, Bắc Kinh, Khai Phong từ 2007 tới 2011 coi bát tự là lối xem mệnh chính hiện nay; có cả lãnh đạo doanh nghiệp đi học lớp buổi tối. Ở Hàn Quốc môn này tên là saju. Sáu ứng dụng bói lớn nhất nước đó có hơn 7,7 triệu người dùng tuổi 10–39 trong sáu tháng năm 2024.",
+   "Ngày nay còn nhiều người xem không? Một nhà nhân học đi thực địa ở Đài Bắc, Bắc Kinh, Khai Phong từ 2007 tới 2011 coi bát tự là lối xem mệnh chính hiện nay. Có cả lãnh đạo doanh nghiệp đi học lớp buổi tối. Ở Hàn Quốc môn này tên là saju. Sáu ứng dụng bói lớn nhất nước đó có hơn 7,7 triệu người dùng tuổi 10–39 trong sáu tháng năm 2024.",
    [
     "battru_homola",
     "battru_app"
@@ -492,7 +492,7 @@ window.BAI=(window.BAI||[]).concat([{
    ]
   },
   {
-   "t": "Ca khó. Anh Tuấn sinh 22 giờ 15 ngày 4/2/1984 ở Huế, ngay trước lập xuân vài phút. Ba trang web cho ba kết quả: trang một Giáp Tý vì đổi năm ở mùng Một Tết, tức 2/2; trang hai cũng Giáp Tý vì coi cả ngày 4/2 đã là xuân; trang ba Quý Hợi vì so tới từng phút. Anh không chọn trang nói hay nhất. Anh làm ba việc: hỏi mỗi trang dùng múi giờ nào, tự tính mốc lập xuân theo giờ Việt Nam, và hỏi mẹ giờ sinh chắc tới đâu. Mẹ bảo “khoảng hơn mười giờ”. Kết luận đúng nhất là không xác định được. Biết mình không biết cũng là một kết quả. Đây là câu chuyện dựng để học.",
+   "t": "Ca khó. Anh Tuấn sinh 22 giờ 15 ngày 4/2/1984 ở Huế, ngay trước lập xuân vài phút. Ba trang web cho ba kết quả: trang một Giáp Tý vì đổi năm ở mùng Một Tết, tức 2/2. Trang hai cũng Giáp Tý vì coi cả ngày 4/2 đã là xuân. Trang ba Quý Hợi vì so tới từng phút. Anh không chọn trang nói hay nhất. Anh làm ba việc: hỏi mỗi trang dùng múi giờ nào, tự tính mốc lập xuân theo giờ Việt Nam, và hỏi mẹ giờ sinh chắc tới đâu. Mẹ bảo “khoảng hơn mười giờ”. Kết luận đúng nhất là không xác định được. Biết mình không biết cũng là một kết quả. Đây là câu chuyện dựng để học.",
    "n": [
     "battru_algo",
     "battru_mini"

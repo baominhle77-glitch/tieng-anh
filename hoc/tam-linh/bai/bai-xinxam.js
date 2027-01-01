@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Một thẻ tre rơi khỏi ống thì nói được gì về năm mới của mình, và vì sao lá xăm nào đọc cũng thấy trúng?",
  "noi": "Các bài trước gieo quẻ Dịch bằng đồng xu, bằng con số. Xin xăm đơn giản hơn: lắc ống, lấy số, đọc thơ.",
  "sau": "Bài sau nói về hai miếng gỗ xin keo, thứ dùng để hỏi “lá xăm này có đúng của con không”.",
- "tom": "Xin xăm là lắc ống thẻ cho rơi một thẻ có số, rồi đọc bài thơ mang số ấy. Bài kể gốc tích, cách xin ở chùa Việt, xăm thuốc ở Lăng Ông Bà Chiểu, ngôi chùa Nhật nhiều quẻ xấu mà có người mua thử 100 lá, và chuyện chính quyền Hồng Kông rút xăm mỗi đầu năm để ta đem lời xăm so với chuyện đã xảy ra.",
+ "tom": "Xin xăm là lắc ống thẻ cho rơi một thẻ có số, rồi đọc bài thơ mang số ấy. Bài kể gốc tích, cách xin ở chùa Việt, xăm thuốc ở Lăng Ông Bà Chiểu, ngôi chùa Nhật nhiều quẻ xấu mà có người mua thử 100 lá. Cuối bài kể chuyện chính quyền Hồng Kông rút xăm mỗi đầu năm để ta đem lời xăm so với chuyện đã xảy ra.",
  "gap": [
   "Một bộ xăm thường có 100 lá đánh số.",
   "Tỷ lệ lá tốt, lá xấu do người soạn bộ xăm quyết định.",

@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Cầm viên thạch anh, tay bạn ấm và râm ran. Tráo nó bằng cục thuỷ tinh mà không nói. Tay có hết râm ran không?",
  "noi": "Bài trước, người ta gõ đúng huyệt và gõ sai huyệt. Bài này người ta cầm đá thật và đá giả.",
  "sau": "Đá nằm trong tay. Còn nhân điện thì nói chính bàn tay phát ra điện. Bài kế nhìn vào Việt Nam.",
- "tom": "Đá đẹp thật. Nó im lặng, mát, và nặng vừa đủ để người ta muốn giữ lại một điều gì. Bài này không lấy đá khỏi tay bạn. Nó kể chuyện một nhà bác học La Mã đã gọi lời đồn về đá là lời dối của pháp sư, chuyện 160 người cầm đá mà không phân biệt được thật giả, và chuyện viên đá ấy từ đâu tới.",
+ "tom": "Đá đẹp thật. Nó im lặng, mát, và nặng vừa đủ để người ta muốn giữ lại một điều gì. Bài này không lấy đá khỏi tay bạn. Nó kể chuyện một nhà bác học La Mã đã gọi lời đồn về đá là lời dối của pháp sư, chuyện 160 người cầm đá mà không phân biệt được thật giả. Cuối bài kể chuyện viên đá ấy từ đâu tới.",
  "gap": [
   "Pliny chê lời đồn đá chống say từ gần 2.000 năm trước.",
   "80 người, 5 phút, nửa cầm đá nửa cầm thuỷ tinh.",
@@ -268,7 +268,7 @@ window.BAI=(window.BAI||[]).concat([{
   ],
   [
    "BC",
-   "Ở Việt Nam giá ra sao? Báo Znews năm 2015 ghi tại một cửa hàng phong thuỷ ở quận 10, TP.HCM: bộ bảy thanh thạch anh trắng hơn 2 tỷ đồng, khối mã não hồng dự kiến trên 1 tỷ, viên thạch anh nhỏ rẻ nhất khoảng 150.000. Các công dụng chữa bệnh trong bài đều do người bán nói. Hai tỷ thì xây được mấy phòng học, hoặc mua được bảo hiểm cho cả dòng họ. Bệnh nào khỏi với giá ấy thì bệnh viện cũng muốn biết.",
+   "Ở Việt Nam giá ra sao? Báo Znews năm 2015 ghi tại một cửa hàng phong thuỷ ở quận 10, TP.HCM. Bộ bảy thanh thạch anh trắng hơn 2 tỷ đồng, khối mã não hồng dự kiến trên 1 tỷ, viên thạch anh nhỏ rẻ nhất khoảng 150.000. Các công dụng chữa bệnh trong bài đều do người bán nói. Hai tỷ thì xây được mấy phòng học, hoặc mua được bảo hiểm cho cả dòng họ. Bệnh nào khỏi với giá ấy thì bệnh viện cũng muốn biết.",
    [
     "phale_zne"
    ],

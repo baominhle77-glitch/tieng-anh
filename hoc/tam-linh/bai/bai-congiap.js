@@ -8,7 +8,7 @@ window.BAI=(window.BAI||[]).concat([{
  "hoi": "Năm 1966, Nhật Bản bỗng thiếu gần nửa triệu em bé. Năm ấy là năm gì?",
  "noi": "Đi qua Tây và Ấn rồi, giờ về nhà. Con giáp thì ai cũng thuộc, nhưng nó từ đâu ra và nó làm được gì cho mình?",
  "sau": "Từ gốc Trung Hoa này, con giáp đi lên Tây Tạng, gặp bánh xe Ấn Độ ở đó. Bài sau kể chuyện ấy, thêm nước Miến Điện xem số bằng thứ trong tuần.",
- "tom": "Người Trung Hoa chia đường trăng đi thành 28 trạm, chia trời thành bốn con thú canh bốn hướng, và đếm năm bằng 12 con vật. Bài dạy cách tự tính can chi, kể vì sao Việt Nam có mèo mà không có thỏ, rồi xem số liệu thật: năm Rồng đông trẻ, năm Bính Ngọ vắng trẻ, và một nghiên cứu nổi tiếng về năm sinh xấu mà khi làm lại thì không còn.",
+ "tom": "Người Trung Hoa chia đường trăng đi thành 28 trạm, chia trời thành bốn con thú canh bốn hướng, và đếm năm bằng 12 con vật. Bài dạy cách tự tính can chi, kể vì sao Việt Nam có mèo mà không có thỏ. Sau đó bài xem số liệu thật: năm Rồng đông trẻ, năm Bính Ngọ vắng trẻ, và một nghiên cứu nổi tiếng về năm sinh xấu mà khi làm lại thì không còn.",
  "gap": [
   "Con giáp gắn với vòng 12 năm của Sao Mộc, không phải với Mặt Trời như cung Tây.",
   "28 trạm sao là đường trăng đi trong chừng 27,3 ngày.",
